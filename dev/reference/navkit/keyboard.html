@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.keyboard - Navigator</title>
+<meta name="description" content="Source: navkit/keyboard.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/keyboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.keyboard</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html" aria-current="page">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.keyboard</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/keyboard.py" rel="noopener" class="external"><code>navkit/keyboard.py</code></a></p>
+<p>Where a letter of another script sits on a US keyboard.</p>
+<p>A shortcut is named after a Latin key -- Alt+X, Ctrl+O -- and a user typing
+Hebrew, Arabic, Persian, Urdu or Georgian presses that same key with the
+layout still switched to their own script.  kitty's keyboard protocol reports
+the Latin key beside the letter (its <em>base layout key</em>); a legacy terminal
+sends only the letter, as <code>ESC</code> + <code>ס</code> for Alt+X, and these tables are the
+one way back to <code>x</code>.  The same tables let a menu whose caption marks a
+letter of that script open on a US keyboard: Alt+E for a Hebrew <code>~ק~</code>.</p>
+<p>The positions are the standard layouts' -- Israel's SI-1452, the Arabic (101)
+layout, and the default variants X11's XKB ships for Iran (<code>ir</code>, ISIRI 9147),
+Pakistan (<code>pk</code>, Urdu phonetic) and Georgia (<code>ge</code>) -- for the keys that type
+a letter without Shift.  A key that types ASCII (Hebrew's <code>q</code> is <code>/</code>)
+already arrives as itself, and Arabic's lam-alef key types two characters,
+which no single key event carries.</p>
+<p>Persian and Urdu put letters Arabic also has on other keys (Arabic's <code>د</code> is
+<code>]</code>, Persian's <code>n</code>), and share letters with each other on different keys
+too (<code>ی</code> is Persian's <code>d</code>, Urdu's <code>i</code>), so no one table can hold them
+all: the interface language picks its own, and every other letter is looked
+up in the shared one (Hebrew, Arabic and Georgian, whose letters do not meet).
+Russian, Armenian and the other scripts have no table: Alt with their own
+layout types the marked letter itself, which a menu compares directly.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="latin"><code>latin()</code><a class="anchor" href="#latin" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">latin</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The US key typing <em>char</em> on the layout of its script, or None: the
+interface language's own layout first (Persian's, Urdu's), then the
+shared one.</p>
+<h3 id="same_key"><code>same_key()</code><a class="anchor" href="#same_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">same_key</span><span class="p">(</span><span class="n">typed</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mark</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>typed</em> is the key in the place of <em>mark</em>, a marked letter, on
+another layout: <code>s</code> for a Hebrew menu's ד, ס for a Latin <code>x</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="latin-1"><code>LATIN</code><a class="anchor" href="#latin-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LATIN</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">_HEBREW</span> <span class="o">|</span> <span class="n">_ARABIC</span> <span class="o">|</span> <span class="n">_GEORGIAN</span>
+</code></pre>
+<p>The shared table: every letter here sits on one key whatever the language.</p>
+<h3 id="layouts"><code>LAYOUTS</code><a class="anchor" href="#layouts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LAYOUTS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fa'</span><span class="p">:</span> <span class="n">_PERSIAN</span><span class="p">,</span> <span class="s1">'ur'</span><span class="p">:</span> <span class="n">_URDU</span><span class="p">}</span>
+</code></pre>
+<p>A language's own table, looked in before <a href="#latin-1"><code>LATIN</code></a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="i18n.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="notify.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/keyboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

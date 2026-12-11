@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.file_ops.filecopy - Navigator</title>
+<meta name="description" content="Source: navigator/lib/file_ops/filecopy.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/file_ops/filecopy.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.file_ops.filecopy</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="acl.html">acl</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="advfilter.html">advfilter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="checksum.html">checksum</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="clip.html">clip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dircompare.html">dircompare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirlength.html">dirlength</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirsync.html">dirsync</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="duplicates.html">duplicates</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileattr.html">fileattr</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filecopy.html" aria-current="page">filecopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filediff.html">filediff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileerase.html">fileerase</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filefind.html">filefind</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filelink.html">filelink</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filereplace.html">filereplace</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fsflags.html">fsflags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hardlinks.html">hardlinks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="makelist.html">makelist</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="multirename.html">multirename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panelize.html">panelize</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="splitfile.html">splitfile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="textconv.html">textconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="uncopy.html">uncopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="undo.html">undo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="uucode.html">uucode</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.file_ops.filecopy</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/file_ops/filecopy.py" rel="noopener" class="external"><code>navigator/lib/file_ops/filecopy.py</code></a></p>
+<p>Copying and moving files: DOS Navigator's <code>FILECOPY.PAS</code>.</p>
+<p>The model half of F5 and F6, with no widget in it.  <a href="#run"><code>run()</code></a> is the worker
+the file manager starts on a thread; everything it needs to tell the user or
+ask of them goes through a <a href="#copyjob"><code>CopyJob</code></a>, which is the only thing the
+thread and the loop share -- <a href="../system/job.html#job"><code>navigator.lib.system.job.Job</code></a>'s <em>Stop</em>, pause and
+one question at a time, and the progress fields the worker writes and the
+loop reads.  Nothing reactive crosses, which is the loop's alone
+(<code>viewer.SearchJob</code> is the same shape, smaller).</p>
+<p>What is DN's and what is not:</p>
+<ul>
+<li><strong>The five copy modes are DN's</strong> (<code>cpmOverwrite</code> ... <code>cpmRefresh</code>), in
+its order, so a mode is the radio button's index.  <em>Ask</em> puts DN's
+<em>Confirm</em> query, whose Overwrite, Append and Skip can be made to stand for
+every file after it, and whose Rename never can.</li>
+<li><strong>The option bits keep DN's positions</strong>, so <em>Remove source</em> is still
+<code>$08</code>; the two DOS-isms beside it are Linux's own options instead --
+<em>Preserve attributes</em> where <em>Verify disk writes</em> was, <em>Follow symlinks</em>
+where <em>Copy descriptions</em> was.</li>
+<li><strong>A move renames first</strong>, as DN's <code>DoRename</code> did on one drive, and falls
+back to copying and deleting when the kernel says <code>EXDEV</code>.</li>
+<li><strong>The target is read as DN read it</strong>: an existing directory, or a name
+ending in <code>/</code>, is where the files go; a name with <code>*</code> or <code>?</code> in it is
+a mask each name is renamed by (DN's <code>MkName</code>); anything else is the new
+name of a single file.  For several, a plain name not there is <strong>a
+directory to create</strong> -- a departure: DN made it the mask (<code>Mask := Nm+Xt</code>), so every file went to that one name and all but the last were
+lost.  <code>TEMP:</code>, <code>LINK:</code>, archives and DOS devices are not ported.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="copyrequest"><code>CopyRequest</code><a class="anchor" href="#copyrequest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CopyRequest</span>
+</code></pre>
+<p>What the Copy dialog answered.</p>
+<h4 id="copyrequestsources"><code>CopyRequest.sources</code><a class="anchor" href="#copyrequestsources" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sources</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">]</span>
+</code></pre>
+<h4 id="copyrequesttarget"><code>CopyRequest.target</code><a class="anchor" href="#copyrequesttarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="copyrequestmode"><code>CopyRequest.mode</code><a class="anchor" href="#copyrequestmode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">ASK</span>
+</code></pre>
+<h4 id="copyrequestoptions"><code>CopyRequest.options</code><a class="anchor" href="#copyrequestoptions" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">options</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">PRESERVE</span>
+</code></pre>
+<h4 id="copyrequestflush"><code>CopyRequest.flush</code><a class="anchor" href="#copyrequestflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flush</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>System Setup's <em>Flush buffers</em>: each file written is synced to disk
+before it counts as copied -- and before a move deletes its source.
+A departure: DN flushed once, at the end, after the sources had gone.</p>
+<h4 id="copyrequestflatten"><code>CopyRequest.flatten</code><a class="anchor" href="#copyrequestflatten" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flatten</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p><em>Extract</em> without path names (<code>dlgExtract</code>'s box unticked): every
+file under a directory copied goes into the target itself, no
+directory made for it.</p>
+<h4 id="copyrequestpairs"><code>CopyRequest.pairs</code><a class="anchor" href="#copyrequestpairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pairs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Each source with its own target, <code>(source, target)</code>, in place of
+<em>sources</em> and <em>target</em>: the target is the very path the source is
+copied to, and its directory is there, or in <em>directories</em>.
+Navigator's own, for <em>Synchronize</em> (<a href="dirsync.html"><code>navigator.lib.file_ops.dirsync</code></a>),
+whose copies go both ways in one job.</p>
+<h4 id="copyrequestdirectories"><code>CopyRequest.directories</code><a class="anchor" href="#copyrequestdirectories" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">directories</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>With <em>pairs</em>: directories made first, and any missing above them --
+where a file mask has <em>Synchronize</em> copy files out of a directory the
+other side lacks, rather than the directory whole.</p>
+<h4 id="copyrequestarchive"><code>CopyRequest.archive</code><a class="anchor" href="#copyrequestarchive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">archive</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>File &gt; Archive &gt; <em>Create archive...</em>'s: how the new archive the target names is
+packed (<code>archive.ArchiveOptions</code>); None packs as an F5 into one does.</p>
+<h4 id="copyrequestfrom_listing"><code>CopyRequest.from_listing</code><a class="anchor" href="#copyrequestfrom_listing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">from_listing</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The sources are a <em>Find:</em> listing's, from many directories (DN's
+<code>cpoFromTemp</code>): a move to a mask with no directory renames each
+where it is (<a href="#in_place_name"><code>in_place_name()</code></a>).</p>
+<h4 id="copyrequestmove"><code>CopyRequest.move</code><a class="anchor" href="#copyrequestmove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">move</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether this is a move (F6) rather than a copy.</p>
+<h3 id="overwrite"><code>Overwrite</code><a class="anchor" href="#overwrite" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Overwrite</span>
+</code></pre>
+<p>DN's <code>dlgOverwriteQuery</code>: <em>dest</em> is there already.</p>
+<p>Answered with an <a href="#overwriteanswer"><code>OverwriteAnswer</code></a>, or <code>None</code> for Cancel.</p>
+<h4 id="overwritesource"><code>Overwrite.source</code><a class="anchor" href="#overwritesource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h4 id="overwritedest"><code>Overwrite.dest</code><a class="anchor" href="#overwritedest" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dest</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h4 id="overwritesource_size"><code>Overwrite.source_size</code><a class="anchor" href="#overwritesource_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="overwritesource_mtime"><code>Overwrite.source_mtime</code><a class="anchor" href="#overwritesource_mtime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source_mtime</span><span class="p">:</span> <span class="nb">float</span>
+</code></pre>
+<h4 id="overwritedest_size"><code>Overwrite.dest_size</code><a class="anchor" href="#overwritedest_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dest_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="overwritedest_mtime"><code>Overwrite.dest_mtime</code><a class="anchor" href="#overwritedest_mtime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dest_mtime</span><span class="p">:</span> <span class="nb">float</span>
+</code></pre>
+<h3 id="overwriteanswer"><code>OverwriteAnswer</code><a class="anchor" href="#overwriteanswer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OverwriteAnswer</span>
+</code></pre>
+<p>What the user answered the overwrite query (<a href="../../widgets/file_ops/overwrite_query/overwrite_query.html#overwritequery"><code>OverwriteQuery</code></a>).</p>
+<h4 id="overwriteansweraction"><code>OverwriteAnswer.action</code><a class="anchor" href="#overwriteansweraction" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">action</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>&quot;overwrite&quot;</code>, <code>&quot;append&quot;</code>, <code>&quot;rename&quot;</code> or <code>&quot;skip&quot;</code>.</p>
+<h4 id="overwriteanswerall"><code>OverwriteAnswer.all</code><a class="anchor" href="#overwriteanswerall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">all</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p><em>Accept choice for all files</em>; ignored for a rename, as DN ignored it.</p>
+<h4 id="overwriteanswername"><code>OverwriteAnswer.name</code><a class="anchor" href="#overwriteanswername" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>The new name, for a rename.</p>
+<h3 id="noroom"><code>NoRoom</code><a class="anchor" href="#noroom" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NoRoom</span>
+</code></pre>
+<p><code>erNotDiskSpace1</code>: <em>Copy other files?</em>  True skips this one, False stops.</p>
+<h4 id="noroomdest"><code>NoRoom.dest</code><a class="anchor" href="#noroomdest" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dest</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h4 id="noroomsize"><code>NoRoom.size</code><a class="anchor" href="#noroomsize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="noroomfree"><code>NoRoom.free</code><a class="anchor" href="#noroomfree" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">free</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="noroomdrive"><code>NoRoom.drive</code><a class="anchor" href="#noroomdrive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">drive</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>Where the target's file system is: DN's drive letter, here the
+mount point (or the server, for a remote drive).</p>
+<h3 id="failure"><code>Failure</code><a class="anchor" href="#failure" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Failure</span>
+</code></pre>
+<p>Something went wrong with <em>path</em>.  True skips it, False stops, and
+<a href="#as_root"><code>AS_ROOT</code></a>, when <em>elevate</em> says it may be, does it again as root.</p>
+<p><em>reason</em> may be a callable giving a template for <em>values</em>, so that a
+worker thread names a message that is put into words on the loop, where
+the language is read.</p>
+<h4 id="failurepath"><code>Failure.path</code><a class="anchor" href="#failurepath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h4 id="failurereason"><code>Failure.reason</code><a class="anchor" href="#failurereason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reason</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<h4 id="failurevalues"><code>Failure.values</code><a class="anchor" href="#failurevalues" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">values</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="failureelevate"><code>Failure.elevate</code><a class="anchor" href="#failureelevate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">elevate</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The step was refused permission on the disk and is not root's yet.</p>
+<h4 id="failuremessage"><code>Failure.message</code><a class="anchor" href="#failuremessage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">message</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><a href="#failurereason"><code>reason</code></a> in words, its values filled in: read on the loop, where the language is.</p>
+<h3 id="createdirectory"><code>CreateDirectory</code><a class="anchor" href="#createdirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CreateDirectory</span>
+</code></pre>
+<p><code>dlQueryCreateDir</code>: the target directory does not exist.  True makes it.</p>
+<h4 id="createdirectorypath"><code>CreateDirectory.path</code><a class="anchor" href="#createdirectorypath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h3 id="copyjob"><code>CopyJob</code><a class="anchor" href="#copyjob" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CopyJob</span><span class="p">(</span><span class="n">Job</span><span class="p">)</span>
+</code></pre>
+<p>A running copy, as the thread doing it and the loop watching it see it.</p>
+<h4 id="copyjob__init__"><code>CopyJob.__init__()</code><a class="anchor" href="#copyjob__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">asker</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="copyjoblost_attributes"><code>CopyJob.lost_attributes()</code><a class="anchor" href="#copyjoblost_attributes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lost_attributes</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em>'s attributes could not all be kept: <em>error</em> why.</p>
+<h3 id="destination"><code>Destination</code><a class="anchor" href="#destination" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Destination</span>
+</code></pre>
+<p>Where each source goes: into <em>directory</em>, named as <a href="#destinationname_for"><code>name_for()</code></a> says.</p>
+<p><em>directory</em> is a <code>Path</code> on the disk and a
+<a href="../drives/location.html#location"><code>Location</code></a> anywhere else.</p>
+<h4 id="destinationdirectory"><code>Destination.directory</code><a class="anchor" href="#destinationdirectory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h4 id="destinationname"><code>Destination.name</code><a class="anchor" href="#destinationname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>The new name of a single source, or <code>&quot;&quot;</code> to keep each source's own.</p>
+<h4 id="destinationmask"><code>Destination.mask</code><a class="anchor" href="#destinationmask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mask</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>A rename mask, or <code>&quot;&quot;</code>.</p>
+<h4 id="destinationcreate"><code>Destination.create</code><a class="anchor" href="#destinationcreate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">create</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>True when <em>directory</em> does not exist yet and has to be made.</p>
+<h4 id="destinationname_for"><code>Destination.name_for()</code><a class="anchor" href="#destinationname_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">name_for</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The name <em>source</em> gets at the destination: the single new name, else the rename mask applied,
+else its own.</p>
+<h4 id="destinationpath_for"><code>Destination.path_for()</code><a class="anchor" href="#destinationpath_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">path_for</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<p>Where <em>source</em> goes: <a href="#destinationdirectory"><code>directory</code></a> and <a href="#destinationname_for"><code>name_for()</code></a>.</p>
+<h3 id="elevated"><code>Elevated</code><a class="anchor" href="#elevated" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Elevated</span>
+</code></pre>
+<p>What a worker that may go on as root keeps: once <em>As root</em> is answered,
+every step on the disk after it is the root helper's, without asking
+again (DN's <em>All</em>).</p>
+<h4 id="elevatedelevated"><code>Elevated.elevated</code><a class="anchor" href="#elevatedelevated" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">elevated</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="elevated_offer"><code>Elevated._offer()</code><a class="anchor" href="#elevated_offer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_offer</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a failure of <em>error</em> at <em>location</em> may be answered <em>As root</em>.</p>
+<h4 id="elevated_try"><code>Elevated._try()</code><a class="anchor" href="#elevated_try" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_try</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">step</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">passing</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">to</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>step</em>, done again as root if the user answers so: True once it
+went, False when it failed and was skipped.  An error whose errno is
+in <em>passing</em> is raised for the caller.  <em>what</em> names the step for the
+box (<a href="#step_failure"><code>step_failure()</code></a>), <em>to</em> a rename's other end.</p>
+<h4 id="elevated_finish_as_root"><code>Elevated._finish_as_root()</code><a class="anchor" href="#elevated_finish_as_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_finish_as_root</span><span class="p">(</span><span class="n">place</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">OSError</span><span class="p">,</span> <span class="n">drive</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>finish_drives</code>' <em>elevate</em>: an archive on the disk whose rewrite
+was refused permission, offered <em>As root</em> -- True to finish it again
+through the root helper (<code>ArchiveDrive.go_root</code>), False skipped.
+None for any other failure, which is said as it was.</p>
+<h4 id="elevated_release"><code>Elevated._release()</code><a class="anchor" href="#elevated_release" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_release</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The operation is over: root's helper let go of, as <code>root_timeout</code> says.</p>
+<h4 id="elevated_failed"><code>Elevated._failed()</code><a class="anchor" href="#elevated_failed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_failed</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">OSError</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">to</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">at</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Say <em>error</em> at <em>path</em>: True to try it again (now as root), False
+skipped.  <em>what</em> names the step (<a href="#step_failure"><code>step_failure()</code></a>), said of <em>at</em>
+when the box names another place than the one <em>As root</em> is offered
+for.</p>
+<h3 id="_stage"><code>_Stage</code><a class="anchor" href="#_stage" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Stage</span>
+</code></pre>
+<p>The step of a copy a failure is said of: <code>open</code>, <code>create</code>,
+<code>read</code> or <code>write</code>; <a href="#_stagereading"><code>reading()</code></a> tells the last two apart.</p>
+<h4 id="_stage__init__"><code>_Stage.__init__()</code><a class="anchor" href="#_stage__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">now</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_stagereading"><code>_Stage.reading()</code><a class="anchor" href="#_stagereading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reading</span><span class="p">(</span><span class="n">reader</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_split_ext"><code>_split_ext()</code><a class="anchor" href="#_split_ext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_split_ext</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><code>&quot;a.tar.gz&quot;</code> -&gt; <code>(&quot;a.tar&quot;, &quot;gz&quot;)</code>; a dot-file's leading dot is not one.</p>
+<h3 id="apply_mask"><code>apply_mask()</code><a class="anchor" href="#apply_mask" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply_mask</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mask</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>DN's <code>MkName</code>: <em>name</em> renamed by <em>mask</em>, part by part.</p>
+<p><code>*</code> takes the rest of the source's part from where it stands, <code>?</code> the
+source's character in its place, and anything else is itself; the name
+and the extension are masked separately, as DOS did.</p>
+<p>A mask with no dot masks the whole name, which <code>*</code> alone therefore
+keeps -- a departure: DN padded the mask to 8.3 (<code>Norm12</code>), so a
+dotless one had a blank extension and <code>*</code> stripped every file's.  A
+POSIX name has no 8.3 split.  The <code>*</code> itself stays DN's positional
+one, over the whole name: it takes the source from its own position and
+ignores what follows it (<code>bak_*</code> on <code>report.txt</code> is <code>bak_rt.txt</code>,
+<code>*_old</code> changes nothing).</p>
+<h3 id="target_location"><code>target_location()</code><a class="anchor" href="#target_location" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">target_location</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p>The dialog's target line as a location: a URL is where it says, a
+plain absolute path the disk -- as in DN only a prefix (<code>LINK:</code>) took
+a copy off it -- and anything else is relative to <em>cwd</em>, on its drive.
+<code>~</code> is the local home.</p>
+<h3 id="resolve_target"><code>resolve_target()</code><a class="anchor" href="#resolve_target" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve_target</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sources</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">],</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Destination</span>
+</code></pre>
+<p>Read the dialog's target line as DN's <code>CopyDialog</code> read it -- but
+for several sources and a plain name not there, which is a directory to
+create, where DN made it the mask every file was renamed to (a
+departure: that kept one file of N).</p>
+<p>Asks the drive whether directories are there, so a thread runs it once
+the target may be remote.</p>
+<h3 id="in_place_name"><code>in_place_name()</code><a class="anchor" href="#in_place_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">in_place_name</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sources</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">],</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>DN's SoftMode: for a move out of a <em>Find:</em> listing, how each source is
+renamed beside itself -- or None when the line says somewhere else.</p>
+<p>DN set <code>cpoDirEmpty</code> for a line with no directory part, one naming a
+directory having become one first, and a move from its temporary or
+find drive with it renamed each file in its own directory
+(<code>FILECOPY.PAS:2333</code>, <code>:1799</code>).  So: no <code>/</code>, not <code>~</code>, not an
+existing directory; then a mask, or a plain name for one source.  Several
+to a plain name stay a directory to create (<a href="#resolve_target"><code>resolve_target()</code></a>'s
+departure).  Asks the drive, so a thread runs it.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">request</span><span class="p">:</span> <span class="n">CopyRequest</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">CopyJob</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span><span class="p">]</span>
+</code></pre>
+<p>Copy (or move) what <em>request</em> says; answer the sources done in full.</p>
+<p>A source skipped, or one that failed in part, is not in the answer -- the
+file manager untags only what went, once the copy ends: a departure, DN
+deselected each as it finished (<code>cmCopyUnselect</code>).  The end is DN's, and
+a directory with anything skipped inside keeps its tag to try again.
+Stopped, what went whole is still answered.
+The sources and the target may be on any drives
+(<a href="../drives/index.html"><code>navigator.lib.drives</code></a>): the work is the same steps, asked of each
+end's drive.</p>
+<h3 id="_cross_device"><code>_cross_device()</code><a class="anchor" href="#_cross_device" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cross_device</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="ne">OSError</span>
+</code></pre>
+<p>What a rename between two drives fails with: <code>EXDEV</code>, as the kernel
+says it between two file systems, so a move falls back the same way.</p>
+<h3 id="_open_target_archive"><code>_open_target_archive()</code><a class="anchor" href="#_open_target_archive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_open_target_archive</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">options</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A copy into an archive not open yet: opened -- or, named but not there,
+made empty (DN's <code>ArchiveFiles</code>, packing by the target's name, as
+<em>options</em> say) -- for the copy.  Its location, to let go of after; None
+for any other target.</p>
+<h3 id="finish_drives"><code>finish_drives()</code><a class="anchor" href="#finish_drives" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">finish_drives</span><span class="p">(</span><span class="n">places</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">fail</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">elevate</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Location</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Drive.finish</code> once on each drive <em>places</em> are on: an archive
+written into or erased in is written anew, counted into <em>job</em> when
+given.  A failure is said through <em>fail</em> (or passed over without one).
+<em>elevate(place, error, drive)</em>, given, is asked first: True to finish
+again (now as root), False when it has said the failure itself, None to
+leave it to <em>fail</em>.</p>
+<h3 id="discard_drives"><code>discard_drives()</code><a class="anchor" href="#discard_drives" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">discard_drives</span><span class="p">(</span><span class="n">places</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Each archive <em>places</em> are in, its unwritten changes dropped: a copy
+into it stopped while it was being packed.</p>
+<h3 id="stream"><code>stream()</code><a class="anchor" href="#stream" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stream</span><span class="p">(</span><span class="n">reader</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">writer</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">chunk</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>reader</em>'s bytes into <em>writer</em>, <em>chunk</em> at a time: the inner loop of
+every copy, whichever drives its ends are on.  Counts into <em>job</em>'s
+<code>file_done</code> and <code>done_bytes</code>, and stops (<a href="../system/job.html#stopped"><code>Stopped</code></a>) between
+chunks when <em>job</em> is paused or stopped.  <em>chunk</em> is <a href="#chunk"><code>CHUNK</code></a> unless
+given, read at the call.</p>
+<h3 id="error_message"><code>error_message()</code><a class="anchor" href="#error_message" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">error_message</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">OSError</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>name: reason</code>, as an error box shows an <code>OSError</code>.</p>
+<h3 id="step_failure"><code>step_failure()</code><a class="anchor" href="#step_failure" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">step_failure</span><span class="p">(</span><span class="n">what</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">OSError</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">to</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Failure</span>
+</code></pre>
+<p>The <a href="#failure"><code>Failure</code></a> for <em>error</em> at <em>path</em> in the step <em>what</em>: DN's
+sentence naming the step and the place, then the system's reason.  A
+write the disk had no room for is DN's <em>Disk full</em>.  No step (a
+<code>stat</code>, an archive's finish): <a href="#error_message"><code>error_message()</code></a>'s <code>name: reason</code>.</p>
+<h3 id="_drive_name"><code>_drive_name()</code><a class="anchor" href="#_drive_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drive_name</span><span class="p">(</span><span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>dest</em>'s file system, as DN named the drive: the mount point on the
+disk, the server's root anywhere else.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="check_free"><code>CHECK_FREE</code><a class="anchor" href="#check_free" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHECK_FREE</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<p>The option bits, which are the dialog's check boxes in order.</p>
+<h3 id="preserve"><code>PRESERVE</code><a class="anchor" href="#preserve" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PRESERVE</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<h3 id="follow_links"><code>FOLLOW_LINKS</code><a class="anchor" href="#follow_links" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FOLLOW_LINKS</span> <span class="o">=</span> <span class="mi">4</span>
+</code></pre>
+<h3 id="move"><code>MOVE</code><a class="anchor" href="#move" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOVE</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<h3 id="chunk"><code>CHUNK</code><a class="anchor" href="#chunk" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHUNK</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">20</span>
+</code></pre>
+<p>How much is read and written at a time.</p>
+<h3 id="as_root"><code>AS_ROOT</code><a class="anchor" href="#as_root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">AS_ROOT</span> <span class="o">=</span> <span class="s1">'as-root'</span>
+</code></pre>
+<p>The answer to a <a href="#failure"><code>Failure</code></a> that may be tried as root: do the step
+again through <a href="../drives/root.html#root_drive"><code>ROOT_DRIVE</code></a> (a departure;
+<code>navigator.lib.system.elevate</code>).</p>
+<h3 id="note_exists"><code>NOTE_EXISTS</code><a class="anchor" href="#note_exists" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTE_EXISTS</span> <span class="o">=</span> <span class="s1">'exists'</span>
+</code></pre>
+<p>What the copy box says beside the file (<code>CopyJob.note</code>), set on the
+thread and put into words on the loop: DN's <code>dlFC_Exists</code> (<em>Skip</em>),
+<code>dlFC_Older</code> (<em>Refresh</em>) and <code>dlDeletingSource</code> (a move).</p>
+<h3 id="note_older"><code>NOTE_OLDER</code><a class="anchor" href="#note_older" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTE_OLDER</span> <span class="o">=</span> <span class="s1">'older'</span>
+</code></pre>
+<h3 id="note_deleting"><code>NOTE_DELETING</code><a class="anchor" href="#note_deleting" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTE_DELETING</span> <span class="o">=</span> <span class="s1">'deleting'</span>
+</code></pre>
+<h3 id="attributes_kept"><code>ATTRIBUTES_KEPT</code><a class="anchor" href="#attributes_kept" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ATTRIBUTES_KEPT</span> <span class="o">=</span> <span class="mi">100</span>
+</code></pre>
+<p>How many of the attributes not kept a copy remembers, to say the first.</p>
+<h3 id="_step_text"><code>_STEP_TEXT</code><a class="anchor" href="#_step_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_STEP_TEXT</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'open'</span><span class="p">:</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s1">'Could not open the file </span><span class="si">{path}</span><span class="se">\n</span><span class="si">{reason}</span><span class="s1">'</span><span class="p">),</span> <span class="s1">'read'</span><span class="p">:</span> <span class="n">lamb</span><span class="o">...</span>
+</code></pre>
+<p>What each step's box says (DN's <code>dlFBBNoOpen</code>, <code>dlFBBNotReadSource</code>,
+<code>erCantCreateFile</code>, <code>dlFBBNoWrite</code>, <code>dlFBBDiskFull2</code>,
+<code>dlFCNoRename1/2</code>, <code>dlFCNoCreateDir</code>, <code>dlErasingNoFile</code>,
+<code>dlEraseCantDelDir</code>; <code>list</code> is Navigator's own), the system's reason
+on the last line.  Templates, put into words on the loop.</p>
+<h3 id="_umask"><code>_UMASK</code><a class="anchor" href="#_umask" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_UMASK</span> <span class="o">=</span> <span class="n">_read_umask</span><span class="p">()</span>
+</code></pre>
+<p>Read once, at import, which is on the loop's thread: <code>os.umask</code> can only
+be read by setting it, and setting it from the worker would race every
+other thread creating a file.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="fileattr.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="filediff.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/file_ops/filecopy.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

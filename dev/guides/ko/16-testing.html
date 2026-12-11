@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>테스트 - Navigator</title>
+<meta name="description" content="Navigator의 테스트는 실제 애플리케이션을 헤드리스로 실행합니다. 가짜 터미널이 그려질 내용을 기록하고, 이벤트는 키보드로 치는 대신 루프에 게시됩니다. 여기 나오는 모든 것은 navigator.testing에 있으며, tests/conftest.py가 이를 다시 내보내고 플러그인은 직접 임포트합니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ko/16-testing.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/16-testing.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/16-testing.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/16-testing.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/16-testing.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/16-testing.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/16-testing.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/16-testing.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/16-testing.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/16-testing.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/16-testing.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/16-testing.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/16-testing.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/16-testing.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/16-testing.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/16-testing.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/16-testing.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/16-testing.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/16-testing.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/16-testing.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/16-testing.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/16-testing.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/16-testing.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/16-testing.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/16-testing.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/16-testing.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/16-testing.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/16-testing.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/16-testing.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/16-testing.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/16-testing.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/16-testing.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/16-testing.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/16-testing.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/16-testing.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/16-testing.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/16-testing.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/16-testing.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/16-testing.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/16-testing.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/16-testing.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/16-testing.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/16-testing.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/16-testing.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/16-testing.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/16-testing.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/16-testing.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/16-testing.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/16-testing.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/16-testing.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/16-testing.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/16-testing.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/16-testing.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/16-testing.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/16-testing.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/16-testing.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/16-testing.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/16-testing.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/16-testing.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/16-testing.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/16-testing.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/16-testing.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/16-testing.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/16-testing.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">테스트</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ko/index.html"><span class="hot">목</span>차</a>
+    <a href="../../../install/index.html"><span class="hot">설</span>치</a>
+    <a href="index.html"><span class="hot">가</span>이드</a>
+    <a href="../../reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/16-testing.html" lang="en">English</a></li>
+<li><a href="../lv/16-testing.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/16-testing.html" lang="ru">Русский</a></li>
+<li><a href="../he/16-testing.html" lang="he">עברית</a></li>
+<li><a href="../ar/16-testing.html" lang="ar">العربية</a></li>
+<li><a href="../ja/16-testing.html" lang="ja">日本語</a></li>
+<li><a href="../zh/16-testing.html" lang="zh">中文</a></li>
+<li><a href="../de/16-testing.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/16-testing.html" lang="fr">Français</a></li>
+<li><a href="../es/16-testing.html" lang="es">Español</a></li>
+<li><a href="../pt/16-testing.html" lang="pt">Português</a></li>
+<li><a href="../it/16-testing.html" lang="it">Italiano</a></li>
+<li><a href="16-testing.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/16-testing.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/16-testing.html" lang="uk">Українська</a></li>
+<li><a href="../pl/16-testing.html" lang="pl">Polski</a></li>
+<li><a href="../tr/16-testing.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/16-testing.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/16-testing.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/16-testing.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/16-testing.html" lang="th">ไทย</a></li>
+<li><a href="../hi/16-testing.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/16-testing.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/16-testing.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/16-testing.html" lang="ur">اردو</a></li>
+<li><a href="../cs/16-testing.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/16-testing.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/16-testing.html" lang="ro">Română</a></li>
+<li><a href="../hu/16-testing.html" lang="hu">Magyar</a></li>
+<li><a href="../el/16-testing.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/16-testing.html" lang="da">Dansk</a></li>
+<li><a href="../fi/16-testing.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/16-testing.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/16-testing.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/16-testing.html" lang="bg">Български</a></li>
+<li><a href="../hr/16-testing.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/16-testing.html" lang="sr">Српски</a></li>
+<li><a href="../sl/16-testing.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/16-testing.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/16-testing.html" lang="et">Eesti</a></li>
+<li><a href="../ca/16-testing.html" lang="ca">Català</a></li>
+<li><a href="../ms/16-testing.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/16-testing.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/16-testing.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/16-testing.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/16-testing.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/16-testing.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/16-testing.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/16-testing.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/16-testing.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/16-testing.html" lang="gl">Galego</a></li>
+<li><a href="../eu/16-testing.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/16-testing.html" lang="sq">Shqip</a></li>
+<li><a href="../is/16-testing.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/16-testing.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/16-testing.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/16-testing.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/16-testing.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/16-testing.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/16-testing.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/16-testing.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/16-testing.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/16-testing.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">개발자용</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">프로그래밍 가이드</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">개요</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">이벤트 루프</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">위젯</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">반응형 값</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">이벤트, 명령, 키</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">스타일시트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 언어</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">컴포넌트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">대화 상자와 컨트롤</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">창과 메뉴</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python에서 위젯 다루기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">데이터베이스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">번역과 오른쪽에서 왼쪽으로 쓰는 텍스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator의 내부</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">플러그인 작성하기</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html" aria-current="page">테스트</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0">테스트 실행하기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%97%A4%EB%93%9C%EB%A6%AC%EC%8A%A4-navigator">헤드리스 Navigator</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%95%A1%EC%85%98">액션</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%8A%A4%EB%A0%88%EB%93%9C%EC%97%90%EC%84%9C-%ED%95%98%EB%8A%94-%EC%9E%91%EC%97%85-%EA%B8%B0%EB%8B%A4%EB%A6%AC%EA%B8%B0">스레드에서 하는 작업 기다리기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%A3%A8%ED%94%84%EB%A5%BC-%EC%A7%81%EC%A0%91-%EB%8F%8C%EB%A6%AC%EA%B8%B0">루프를 직접 돌리기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%9C%84%EC%A0%AF%EC%9D%B4%EB%82%98-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%A7%81%EC%A0%91-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0">위젯이나 모델을 직접 테스트하기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%94%84%EB%A0%88%EC%9E%84%EC%9D%B8%EA%B0%80-%EB%A0%8C%EB%8D%94%EC%9D%B8%EA%B0%80">프레임인가 렌더인가</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4">테스트에서의 데이터베이스</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EA%B2%BD%EC%9F%81-%EC%83%81%ED%83%9C-%EC%B0%BE%EC%95%84%EB%82%B4%EA%B8%B0">경쟁 상태 찾아내기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%EC%8B%A4%EC%A0%9C-%ED%84%B0%EB%AF%B8%EB%84%90%EC%97%90%EC%84%9C">실제 터미널에서</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">라이브러리 레퍼런스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">테스트</h1>
+<article>
+<p>Navigator의 테스트는 실제 애플리케이션을 헤드리스로 실행합니다. 가짜 터미널이 그려질 내용을 기록하고, 이벤트는 키보드로 치는 대신 루프에 게시됩니다. 여기 나오는 모든 것은 <a href="../../reference/navigator/testing.html"><code>navigator.testing</code></a>에 있으며, <code>tests/conftest.py</code>가 이를 다시 내보내고 플러그인은 직접 임포트합니다.</p>
+<h2 id="테스트-실행하기">테스트 실행하기<a class="anchor" href="#%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w">                                   </span><span class="c1"># everything (minutes)</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py<span class="w">                 </span><span class="c1"># one file</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py::test_cursor_movement_is_clamped
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-k<span class="w"> </span><span class="s2">"rescan and cursor"</span><span class="w">            </span><span class="c1"># by name</span>
+</code></pre>
+<p><code>pytest | tail</code>은 결과와 관계없이 0으로 끝납니다. 요약 줄을 읽으십시오.</p>
+<h2 id="헤드리스-navigator">헤드리스 Navigator<a class="anchor" href="#%ED%97%A4%EB%93%9C%EB%A6%AC%EC%8A%A4-navigator" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navigator/testing.html#faketerminal"><code>FakeTerminal</code></a>로 <code>Navigator</code>를 만들어 액션 목록과 함께 <a href="../../reference/navigator/testing.html#run_app"><code>run_app()</code></a>에 넘깁니다. <code>run_app</code>은 루프를 시작하고, 액션을 차례로 적용한 다음, 애플리케이션을 종료하고 돌아옵니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"listing"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">files</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"a.txt"</span><span class="p">,</span> <span class="s2">"b.txt"</span><span class="p">,</span> <span class="s2">"c.txt"</span><span class="p">):</span>
+    <span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="n">name</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>        <span class="c1"># settings, database, XDG dirs: all throwaway</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">files</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">25</span><span class="p">))</span>
+    <span class="n">seen</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+        <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">),</span>  <span class="c1"># the directory is read</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"end"</span><span class="p">),</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"insert"</span><span class="p">),</span>                     <span class="c1"># tag it</span>
+        <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">cursor</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">selected</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">marked</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">marked</span><span class="p">),</span>
+    <span class="p">])</span>
+
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">{</span><span class="s2">"cursor"</span><span class="p">:</span> <span class="s2">"c.txt"</span><span class="p">,</span> <span class="s2">"marked"</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">"c.txt"</span><span class="p">})}</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">is_running</span> <span class="ow">and</span> <span class="n">app</span><span class="o">.</span><span class="n">terminal</span><span class="o">.</span><span class="n">frames</span>
+</code></pre>
+<p>Navigator 자체의 테스트 모음 안에서는 <code>tests/conftest.py</code>의 autouse 픽스처가 이미 <code>Sandbox</code>가 하는 일(빈 <code>:memory:</code> 데이터베이스, 기본 설정, <code>tmp_path</code> 아래의 XDG 디렉터리, 훅 구독자 없음)을 하므로, 테스트는 앱을 만들기만 하면 됩니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">conftest</span><span class="w"> </span><span class="kn">import</span> <span class="n">LISTED</span><span class="p">,</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_ctrl_h_hides_dot_files</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">):</span>
+    <span class="p">(</span><span class="n">tmp_path</span> <span class="o">/</span> <span class="s2">".hidden"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">,</span> <span class="n">tmp_path</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">))</span>
+    <span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="n">LISTED</span><span class="p">,</span>
+                  <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">)])</span>
+    <span class="k">assert</span> <span class="s2">".hidden"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">seen</span>
+</code></pre>
+<h2 id="액션">액션<a class="anchor" href="#%EC%95%A1%EC%85%98" aria-hidden="true">§</a></h2>
+<p>각 액션은 다음 중 하나입니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>액션</th>
+<th><code>run_app</code>이 하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Event</code> (<code>KeyEvent(&quot;f5&quot;)</code>, <code>KeyEvent(&quot;a&quot;, &quot;a&quot;)</code>, <code>PasteEvent(&quot;text&quot;)</code>, <code>MouseClickEvent(3, 4, &quot;left&quot;)</code>)</td>
+<td>게시한 다음, 처리되고 그려질 때까지 기다립니다</td>
+</tr>
+<tr>
+<td>앱을 받는 호출 가능 객체</td>
+<td>루프에서 호출한 다음, 같은 방식으로 기다립니다</td>
+</tr>
+<tr>
+<td><a href="../../reference/navigator/testing.html#until"><code>Until</code></a><code>(predicate, timeout=2.0)</code></td>
+<td><code>predicate(app)</code>가 참이 될 때까지 기다립니다. 시간이 초과되면 테스트가 실패합니다</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>키 이름은 키 테이블에서와 같습니다. <code>KeyEvent(&quot;f8&quot;)</code>, <code>KeyEvent(&quot;h&quot;, ctrl=True)</code>, <code>KeyEvent(&quot;x&quot;, alt=True)</code>. 입력하는 문자에는 그 텍스트가 필요합니다. <code>KeyEvent(&quot;n&quot;, &quot;n&quot;)</code>.</p>
+<p>호출 가능 객체 하나에서 게시한 이벤트는 한 배치에 들어가며, 이것이 &quot;배치당 프레임 하나&quot;를 테스트하는 방법입니다. 액션 안의 예외는 그 예외로 테스트를 실패시킵니다. <code>run_app</code>은 <code>app.exit(result)</code>에 주어진 값을 돌려줍니다.</p>
+<h2 id="스레드에서-하는-작업-기다리기">스레드에서 하는 작업 기다리기<a class="anchor" href="#%EC%8A%A4%EB%A0%88%EB%93%9C%EC%97%90%EC%84%9C-%ED%95%98%EB%8A%94-%EC%9E%91%EC%97%85-%EA%B8%B0%EB%8B%A4%EB%A6%AC%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p><code>run_app</code>은 게시된 이벤트를 기다릴 뿐, 이벤트가 시작하기만 한 작업(파일 읽기, 복사, 핸들러가 spawn한 대화 상자)은 기다리지 않습니다. 결과를 <code>Until</code>로 기다리고, 짐작한 개수의 빈 단계로 기다리지 마십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">IDLE</span><span class="p">,</span> <span class="n">LISTED</span><span class="p">,</span> <span class="n">Until</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f7"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">),</span>          <span class="c1"># a box a handler spawned is up</span>
+    <span class="n">PasteEvent</span><span class="p">(</span><span class="s2">"reports"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="p">(</span><span class="n">place</span> <span class="o">/</span> <span class="s2">"reports"</span><span class="p">)</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()),</span> <span class="c1"># the result itself</span>
+    <span class="n">IDLE</span><span class="p">,</span>                                          <span class="c1"># every spawned task finished (a save, a copy)</span>
+    <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">reload</span><span class="p">(),</span>
+    <span class="n">LISTED</span><span class="p">,</span>                                        <span class="c1"># no panel has a directory read in flight</span>
+    <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">),</span>
+<span class="p">])</span>
+</code></pre>
+<ul>
+<li><a href="../../reference/navigator/testing.html#idle"><code>IDLE</code></a>: <code>spawn</code>이 시작한 모든 태스크가 끝났습니다. 열려 있는 대화 상자에는 쓰지 마십시오. 그것은 저절로 끝나지 않습니다.</li>
+<li><a href="../../reference/navigator/testing.html#listed"><code>LISTED</code></a>: 모든 패널의 목록이 도착했습니다. 패널을 옮기거나, 다시 정렬하거나, 검색 결과로 채운 뒤에 쓰십시오.</li>
+<li><code>app.modal</code>은 맨 위의 대화 상자이거나 None입니다.</li>
+</ul>
+<h2 id="루프를-직접-돌리기">루프를 직접 돌리기<a class="anchor" href="#%EB%A3%A8%ED%94%84%EB%A5%BC-%EC%A7%81%EC%A0%91-%EB%8F%8C%EB%A6%AC%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>앱과 더 길게 주고받으려면 자신의 코루틴에서 <code>run_async()</code>를 실행하고 <a href="../../reference/navigator/testing.html#started"><code>started()</code></a>, <a href="../../reference/navigator/testing.html#wait_until"><code>wait_until()</code></a>, <a href="../../reference/navigator/testing.html#handled"><code>handled()</code></a>로 기다리십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span><span class="p">,</span> <span class="n">PasteEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">started</span><span class="p">,</span> <span class="n">wait_until</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"made"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">files</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">files</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">25</span><span class="p">))</span>
+    <span class="n">task</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">create_task</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">run_async</span><span class="p">())</span>
+    <span class="k">await</span> <span class="n">started</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="p">)</span>           <span class="c1"># running, painted, the panel listed</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f7"</span><span class="p">))</span>             <span class="c1"># Make directory</span>
+        <span class="k">await</span> <span class="n">wait_until</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">PasteEvent</span><span class="p">(</span><span class="s2">"reports"</span><span class="p">))</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">))</span>
+        <span class="k">await</span> <span class="n">wait_until</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="s2">"reports"</span> <span class="ow">in</span> <span class="p">[</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">])</span>
+    <span class="k">finally</span><span class="p">:</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+        <span class="k">await</span> <span class="n">task</span>
+
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>
+    <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+
+<span class="k">assert</span> <span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"reports"</span><span class="p">)</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()</span>
+</code></pre>
+<p><code>handled(app)</code>는 게시된 모든 이벤트가 처리되고 그려질 때까지 기다립니다. 키가 눈에 보이는 아무것도 바꾸지 않아야 할 때 기다릴 대상이 이것입니다.</p>
+<h2 id="위젯이나-모델을-직접-테스트하기">위젯이나 모델을 직접 테스트하기<a class="anchor" href="#%EC%9C%84%EC%A0%AF%EC%9D%B4%EB%82%98-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%A7%81%EC%A0%91-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>루프가 돌지 않으면 반응형 이펙트의 큐를 비우는 것이 없습니다. 위젯의 모델을 직접 바꾸는 테스트는 루프가 배치 사이에 하듯 동작과 단언 사이에 <a href="../../reference/navigator/testing.html#settle"><code>settle()</code></a>을 호출합니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">()</span>
+<span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">effect</span><span class="p">(</span><span class="n">counter</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">c</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">value</span><span class="p">))</span>   <span class="c1"># runs once now</span>
+
+<span class="n">counter</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span>                                 <span class="c1"># queued, not run yet</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+</code></pre>
+<p>위젯의 이펙트는 <code>mounted()</code>에서 시작하므로, 위젯이 먼저 살아 있는 트리 안에 있어야 합니다. 가짜 터미널 위의 <code>Application</code>의 루트로 만드십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.appearance.scheme</span><span class="w"> </span><span class="kn">import</span> <span class="n">default_scheme</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">settle</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.panel.panel</span><span class="w"> </span><span class="kn">import</span> <span class="n">Panel</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"panel"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"sub"</span><span class="p">)</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"a.txt"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"a"</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>
+    <span class="n">panel</span> <span class="o">=</span> <span class="n">Panel</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">panel</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">default_scheme</span><span class="p">()</span>
+    <span class="n">Application</span><span class="p">(</span><span class="n">panel</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>   <span class="c1"># mounted: its effects run</span>
+    <span class="n">settle</span><span class="p">()</span>
+    <span class="k">assert</span> <span class="p">[</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">panel</span><span class="o">.</span><span class="n">items</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">".."</span><span class="p">,</span> <span class="s2">"sub"</span><span class="p">,</span> <span class="s2">"a.txt"</span><span class="p">]</span>
+
+    <span class="n">panel</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="mi">99</span>
+    <span class="n">settle</span><span class="p">()</span>                                            <span class="c1"># the panel clamps it in an effect</span>
+    <span class="k">assert</span> <span class="n">panel</span><span class="o">.</span><span class="n">selected</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s2">"a.txt"</span>
+</code></pre>
+<p><code>run_app</code>을 거치는 테스트에는 <code>settle()</code>이 전혀 필요 없습니다. 비동기 핸들러 하나를 직접 호출하려면 <code>awaited(coro)</code>가 그것을 끝까지 실행합니다.</p>
+<h2 id="프레임인가-렌더인가">프레임인가 렌더인가<a class="anchor" href="#%ED%94%84%EB%A0%88%EC%9E%84%EC%9D%B8%EA%B0%80-%EB%A0%8C%EB%8D%94%EC%9D%B8%EA%B0%80" aria-hidden="true">§</a></h2>
+<p><code>FakeTerminal.frames</code>에는 무언가를 쓴 플러시마다 항목이 하나씩 생기고, <code>FakeTerminal.painted</code>는 그것을 모두 이은 것입니다. 위젯 자신의 렌더 횟수는 그리기 패스의 수입니다. 셀을 하나도 바꾸지 않은 패스는 아무것도 쓰지 않으므로 둘은 다릅니다. 의도한 쪽을 단언하십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pad</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">renders</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>                 <span class="c1"># asks for a repaint that paints the same cells</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">renders</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">"#"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">burst</span><span class="p">(</span><span class="n">app</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="s2">"abc"</span><span class="p">:</span>                     <span class="c1"># three events, one batch</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">key</span><span class="p">))</span>
+
+
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">pad</span> <span class="o">=</span> <span class="n">Pad</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">pad</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">),</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">burst</span><span class="p">])</span>
+
+<span class="k">assert</span> <span class="n">pad</span><span class="o">.</span><span class="n">renders</span> <span class="o">==</span> <span class="mi">3</span>                   <span class="c1"># the first paint, after "x", after the batch</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>          <span class="c1"># only the first changed anything</span>
+<span class="k">assert</span> <span class="s2">"#"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">painted</span>
+</code></pre>
+<p><code>FakeTerminal</code>은 애플리케이션이 터미널에 요청한 것도 기록합니다. <code>bells</code>, <code>clipboard</code>, <code>notifications</code>, <code>title</code>.</p>
+<h2 id="테스트에서의-데이터베이스">테스트에서의 데이터베이스<a class="anchor" href="#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4" aria-hidden="true">§</a></h2>
+<p>모든 테스트는 빈 <code>:memory:</code> 데이터베이스를 받습니다(<code>_fresh_database</code> 픽스처. <code>Sandbox</code>도 같은 일을 합니다). 모델은 애플리케이션에서처럼 클래스를 통해 사용합니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.config.bookmarks</span><span class="w"> </span><span class="kn">import</span> <span class="n">seed_bookmarks</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.models.marker</span><span class="w"> </span><span class="kn">import</span> <span class="n">Marker</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_seeding_happens_once</span><span class="p">():</span>
+    <span class="n">seed_bookmarks</span><span class="p">()</span>
+    <span class="n">seed_bookmarks</span><span class="p">()</span>
+    <span class="k">assert</span> <span class="n">Marker</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<p>테스트가 쓴 것은 아무것도 <code>~/.local/state/navigator/navigator.db</code>에 닿지 않습니다. 파일을 여는 것은 <code>main()</code>뿐입니다.</p>
+<h2 id="경쟁-상태-찾아내기">경쟁 상태 찾아내기<a class="anchor" href="#%EA%B2%BD%EC%9F%81-%EC%83%81%ED%83%9C-%EC%B0%BE%EC%95%84%EB%82%B4%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>두 환경 변수가 스레드 타이밍을 적대적으로 만들어, 운에 기대는 테스트가 백 번에 한 번이 아니라 매번 실패하게 합니다.</p>
+<pre class="code" dir="ltr"><code><span class="nv">NAVIGATOR_SLOW_THREADS</span><span class="o">=</span><span class="m">0</span>.05<span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_editor.py
+<span class="nv">NAVIGATOR_SLOW_THREADS</span><span class="o">=</span><span class="m">0</span>.05<span class="w"> </span><span class="nv">NAVIGATOR_SLOW_SCANS</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py
+</code></pre>
+<ul>
+<li><code>NAVIGATOR_SLOW_THREADS=SECONDS</code>는 스레드 풀로 보내는 모든 것(<code>asyncio.to_thread</code>, <code>Background</code>)과 navkit, navml, Navigator의 모든 스레드를 늦춥니다. 무언가를 열거나, 읽거나, 저장하거나, 목록을 만드는 테스트를 쓴 뒤 실행하십시오.</li>
+<li><code>NAVIGATOR_SLOW_SCANS=1</code>은 패널의 디렉터리 스캔도 늦춥니다. 이것이 있을 때만 실패하는 테스트에는 <code>LISTED</code>가 필요합니다.</li>
+</ul>
+<h2 id="실제-터미널에서">실제 터미널에서<a class="anchor" href="#%EC%8B%A4%EC%A0%9C-%ED%84%B0%EB%AF%B8%EB%84%90%EC%97%90%EC%84%9C" aria-hidden="true">§</a></h2>
+<p>가짜 터미널이 보여 줄 수 없는 것(raw 모드, 실제로 보내지는 이스케이프 코드, <code>SIGWINCH</code>)은 <code>python -m navigator</code>를 pty에서 실행하여 테스트합니다. <code>tests/test_pty_end_to_end.py</code>가 그렇게 하며, 요청하지 않으면 건너뜁니다.</p>
+<pre class="code" dir="ltr"><code><span class="nv">NAVIGATOR_PTY_TESTS</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_pty_end_to_end.py
+</code></pre>
+<p>방법은 이렇습니다. pty 위에서 fork하고, 크기를 설정하고, 키 바이트를 쓰고, 돌아오는 것을 읽어 <code>pyte</code>에 넣습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">fcntl</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pty</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">struct</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">termios</span>
+
+<span class="n">pid</span><span class="p">,</span> <span class="n">fd</span> <span class="o">=</span> <span class="n">pty</span><span class="o">.</span><span class="n">fork</span><span class="p">()</span>
+<span class="k">if</span> <span class="n">pid</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>                                       <span class="c1"># the child: the pty is its tty</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">execvp</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="p">[</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="s2">"-m"</span><span class="p">,</span> <span class="s2">"navigator"</span><span class="p">,</span> <span class="s2">"--database"</span><span class="p">,</span> <span class="s2">"/tmp/t.db"</span><span class="p">,</span>
+                               <span class="s2">"--config"</span><span class="p">,</span> <span class="s2">"/tmp/t.ini"</span><span class="p">,</span> <span class="s2">"--on-error"</span><span class="p">,</span> <span class="s2">"crash"</span><span class="p">])</span>
+<span class="n">fcntl</span><span class="o">.</span><span class="n">ioctl</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="n">termios</span><span class="o">.</span><span class="n">TIOCSWINSZ</span><span class="p">,</span> <span class="n">struct</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="s2">"HHHH"</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>  <span class="c1"># rows, columns</span>
+<span class="n">os</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x1b</span><span class="s2">x"</span><span class="p">)</span>                             <span class="c1"># Alt+X</span>
+<span class="n">output</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="mi">65536</span><span class="p">)</span>                        <span class="c1"># what it painted</span>
+</code></pre>
+<p>자식 프로세스에는 자신만의 <code>--database</code>와 <code>--config</code>, 그리고 <code>HOME</code>과 <code>XDG_*</code>가 임시 디렉터리를 가리키는 환경을 주어, 여러분의 파일에 아무것도 닿지 않게 하십시오.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ko/index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="15-plugins.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="17-editor-extensions.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ko/16-testing.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

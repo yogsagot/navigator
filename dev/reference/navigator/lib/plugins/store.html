@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.plugins.store - Navigator</title>
+<meta name="description" content="Source: navigator/lib/plugins/store.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/plugins/store.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.plugins.store</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="authoring.html">authoring</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cli.html">cli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="index-module.html">index</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="manifest.html">manifest</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="overview.html">overview</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="store.html" aria-current="page">store</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.plugins.store</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/plugins/store.py" rel="noopener" class="external"><code>navigator/lib/plugins/store.py</code></a></p>
+<p>The plugins Navigator installed itself: <code>$XDG_DATA_HOME/navigator/plugins/</code>.</p>
+<pre class="code" dir="ltr"><code>plugins/
+  git/active                  the version in use: &quot;1.2.0&quot;
+  git/1.2.0/lib/...           the plugin&#x27;s wheel and its dependencies&#x27; wheels, unpacked
+  git/1.2.0/INSTALLED.json    what it came from, its sha256s, its dependencies, its files
+  pending.json                removals waiting for the next start
+</code></pre>
+<p><strong>Everything takes effect when Navigator next starts</strong>: installing writes a
+new version directory and points <code>active</code> at it, and Navigator keeps running
+the code it imported; removing is written to <code>pending.json</code> and done by
+<a href="#apply_pending"><code>apply_pending()</code></a> before any plugin is imported, with the plugin's data
+too when asked (<em>purge</em>: what its manifest's <code>[data]</code> names, deleted without
+running a line of the plugin).  Enabled and disabled are <code>[plugins] disabled` in `navigator.ini</code> (<a href="#set_enabled"><code>set_enabled()</code></a>), for every plugin
+whatever installed it.</p>
+<p>A version directory is unpacked under a temporary name and renamed into place
+once whole, and <code>INSTALLED.json</code> is written into it before that: a version
+without one is an install that did not finish, never loaded and pruned at the
+next start.</p>
+<p><strong>The store must be the user's own</strong>: a directory of it another user could
+write to would let them put code into Navigator, so <a href="#check_safe"><code>check_safe()</code></a>
+refuses it, as ssh refuses a <code>~/.ssh</code> others can write.  Navigator run as
+root (<code>sudo -E</code>) with a user's <code>XDG_DATA_HOME</code> therefore loads none of
+that user's plugins.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="storeerror"><code>StoreError</code><a class="anchor" href="#storeerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StoreError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>An install or removal that cannot be done: why, in words for the user.</p>
+<h3 id="installed"><code>Installed</code><a class="anchor" href="#installed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Installed</span>
+</code></pre>
+<p>One plugin in the store, at its active version.</p>
+<h4 id="installedid"><code>Installed.id</code><a class="anchor" href="#installedid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">id</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="installedversion"><code>Installed.version</code><a class="anchor" href="#installedversion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">version</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="installedpath"><code>Installed.path</code><a class="anchor" href="#installedpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<p><code>plugins/&lt;id&gt;/&lt;version&gt;</code>.</p>
+<h4 id="installedpackage"><code>Installed.package</code><a class="anchor" href="#installedpackage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">package</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The plugin's import package, in <code>lib/</code>.</p>
+<h4 id="installedsource"><code>Installed.source</code><a class="anchor" href="#installedsource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p><code>file:PATH</code>, <code>url:URL</code>, later <code>index:ID</code>.</p>
+<h4 id="installedsha256"><code>Installed.sha256</code><a class="anchor" href="#installedsha256" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sha256</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="installedunreviewed"><code>Installed.unreviewed</code><a class="anchor" href="#installedunreviewed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">unreviewed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Installed from a file or address no index vouched for.</p>
+<h4 id="installeddependencies"><code>Installed.dependencies</code><a class="anchor" href="#installeddependencies" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dependencies</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<p><code>[(name, version)]</code>: the dependency wheels unpacked beside it.</p>
+<h4 id="installedinstalled_at"><code>Installed.installed_at</code><a class="anchor" href="#installedinstalled_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">installed_at</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+</code></pre>
+<h4 id="installedremoving"><code>Installed.removing</code><a class="anchor" href="#installedremoving" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">removing</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Waiting for the next start to be removed (and its data with it: <em>purge</em>).</p>
+<h4 id="installedpurge"><code>Installed.purge</code><a class="anchor" href="#installedpurge" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">purge</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="installedlib"><code>Installed.lib</code><a class="anchor" href="#installedlib" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">lib</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<p>The directory its package and dependency wheels are unpacked into.</p>
+<h4 id="installedmanifest_path"><code>Installed.manifest_path</code><a class="anchor" href="#installedmanifest_path" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">manifest_path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<p>Its <code>plugin.toml</code>, in its package under <a href="#installedlib"><code>lib</code></a>.</p>
+<h4 id="installedrecord"><code>Installed.record()</code><a class="anchor" href="#installedrecord" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">record</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The fields the store's record file keeps: all but <a href="#installedpath"><code>path</code></a>, <a href="#installedremoving"><code>removing</code></a> and <a href="#installedpurge"><code>purge</code></a>.</p>
+<h3 id="places"><code>Places</code><a class="anchor" href="#places" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Places</span>
+</code></pre>
+<p>The files a purge edits: navigator.ini, keybindings.ini, the database.</p>
+<h4 id="placessettings"><code>Places.settings</code><a class="anchor" href="#placessettings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">settings</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="placeskeybindings"><code>Places.keybindings</code><a class="anchor" href="#placeskeybindings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keybindings</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="placesdatabase"><code>Places.database</code><a class="anchor" href="#placesdatabase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">database</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="outcome"><code>Outcome</code><a class="anchor" href="#outcome" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Outcome</span>
+</code></pre>
+<p>What an install did, and what it said.</p>
+<h4 id="outcomerecord"><code>Outcome.record</code><a class="anchor" href="#outcomerecord" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">record</span><span class="p">:</span> <span class="n">Installed</span>
+</code></pre>
+<h4 id="outcomenotes"><code>Outcome.notes</code><a class="anchor" href="#outcomenotes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">notes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="base"><code>base()</code><a class="anchor" href="#base" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">base</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p><code>$XDG_DATA_HOME/navigator/plugins</code>.</p>
+<h3 id="check_safe"><code>check_safe()</code><a class="anchor" href="#check_safe" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_safe</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>StoreError</code> unless <em>path</em> -- and the directory it is in -- belong to
+the user Navigator runs as and no one else can write to them.  A path not
+there yet is fine.  Group write is allowed when the group is the user's
+own (a user private group, the <code>umask 002</code> distributions' default), as
+OpenSSH allows it.</p>
+<h3 id="_private_group"><code>_private_group()</code><a class="anchor" href="#_private_group" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_private_group</span><span class="p">(</span><span class="n">gid</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>gid</em> is a group of the user alone: their own, with no other members.</p>
+<h3 id="_make"><code>_make()</code><a class="anchor" href="#_make" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_make</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> and what is missing above it, each made <code>0755</code> -- not group
+writable whatever the umask, so <a href="#check_safe"><code>check_safe()</code></a> holds for what the
+store made itself.</p>
+<h3 id="installed-1"><code>installed()</code><a class="anchor" href="#installed-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">installed</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Installed</span><span class="p">]</span>
+</code></pre>
+<p>Every plugin in the store at its active version, removals pending
+included (marked), by id.</p>
+<h3 id="active"><code>active()</code><a class="anchor" href="#active" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">active</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Installed</span><span class="p">]</span>
+</code></pre>
+<p>What the loader loads from the store: <a href="#installed-1"><code>installed()</code></a> but those
+being removed.  <code>StoreError</code> when the store is not safe to load from.</p>
+<h3 id="find"><code>find()</code><a class="anchor" href="#find" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Installed</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The plugin <em>plugin_id</em> installed in the store (<em>where</em>, else the user's), or None.</p>
+<h3 id="mark_removal"><code>mark_removal()</code><a class="anchor" href="#mark_removal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mark_removal</span><span class="p">(</span><span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">purge</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Installed</span>
+</code></pre>
+<p><em>plugin_id</em> removed at the next start -- with its data, <em>purge</em>: what
+its manifest's <code>[data]</code> says, read now, while the plugin is there.</p>
+<h3 id="apply_pending"><code>apply_pending()</code><a class="anchor" href="#apply_pending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply_pending</span><span class="p">(</span><span class="n">places</span><span class="p">:</span> <span class="n">Places</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>At start, before any plugin is imported: the removals waiting, each
+with its data when purged, and what is left of old versions and
+unfinished installs.  What was done, as lines for the terminal.</p>
+<h3 id="purge"><code>purge()</code><a class="anchor" href="#purge" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">purge</span><span class="p">(</span><span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">places</span><span class="p">:</span> <span class="n">Places</span><span class="p">,</span> <span class="n">policy</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>What <em>plugin_id</em> kept, by name: its <code>[plugin_&lt;id&gt;*]</code> sections of
+<code>navigator.ini</code> and <code>keybindings.ini</code>, its <code>plugin_&lt;id&gt;_*</code> tables,
+its data and cache directories -- each as <em>policy</em> (its manifest's
+<code>[data]</code>) allows; the directories always.</p>
+<h3 id="_drop_sections"><code>_drop_sections()</code><a class="anchor" href="#_drop_sections" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drop_sections</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">owned</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">Pattern</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The <code>[NAME]</code> sections <em>owned</em> matches taken out of the ini file at
+<em>path</em>, each from its header to the next; the rest as it was, comments
+and all.</p>
+<h3 id="_drop_tables"><code>_drop_tables()</code><a class="anchor" href="#_drop_tables" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drop_tables</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The <code>plugin_&lt;id&gt;_*</code> tables dropped from the database at <em>path</em>, and
+their schema records with them -- on the file, before Navigator opens it.</p>
+<h3 id="set_enabled"><code>set_enabled()</code><a class="anchor" href="#set_enabled" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_enabled</span><span class="p">(</span><span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">enabled</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">settings_path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">live</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>[plugins] disabled</code> in <em>settings_path</em> without <em>plugin_id</em>
+(<em>enabled</em>) or with it; also in <em>live</em> (the running <code>SETTINGS</code>) when
+given.  Whether anything changed.</p>
+<h3 id="environment"><code>environment()</code><a class="anchor" href="#environment" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">environment</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The distributions Navigator's Python has, by canonical name: its own
+dependencies, what pip put there.  Its <code>site-packages</code> only: a plugin
+this store installed puts its own <code>lib/</code> on <code>sys.path</code> when it loads,
+and reading that too would take the running plugin (and the libraries it
+brought) for a pip install -- refusing to update it.</p>
+<h3 id="_satisfies"><code>_satisfies()</code><a class="anchor" href="#_satisfies" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_satisfies</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">version</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether <em>version</em> is in <em>spec</em>; None when <em>spec</em> uses what
+<a href="manifest.html#matches"><code>manifest.matches()</code></a> does not read (<code>~=</code> is turned into its two
+clauses, <code>===</code> is not read).</p>
+<h3 id="_others"><code>_others()</code><a class="anchor" href="#_others" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_others</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The dependencies the other installed plugins brought: <code>{name: (version, plugin)}</code>.</p>
+<h3 id="resolve"><code>resolve()</code><a class="anchor" href="#resolve" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve</span><span class="p">(</span><span class="n">plugin</span><span class="p">:</span> <span class="n">Wheel</span><span class="p">,</span> <span class="n">dependencies</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Wheel</span><span class="p">],</span> <span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">have</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">others</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Wheel</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The dependency wheels to unpack beside <em>plugin</em>, and notes.
+<code>StoreError</code> for a requirement nothing meets, or a dependency that
+differs from Navigator's own or another plugin's of the same name: one
+Python holds one version of a module.</p>
+<h3 id="install_wheels"><code>install_wheels()</code><a class="anchor" href="#install_wheels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">install_wheels</span><span class="p">(</span><span class="n">plugin_path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">dependency_paths</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="o">*</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">unreviewed</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">have</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Outcome</span>
+</code></pre>
+<p>The plugin wheel at <em>plugin_path</em>, and those of <em>dependency_paths</em> it
+needs, installed in the store and made its active version (at the next
+start).  <code>StoreError</code> -- nothing written -- when it is not a plugin, is
+for another Python, platform or Navigator, or its dependencies do not fit.</p>
+<h3 id="_unpack"><code>_unpack()</code><a class="anchor" href="#_unpack" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unpack</span><span class="p">(</span><span class="n">wheel</span><span class="p">:</span> <span class="n">Wheel</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">already</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>wheel</em> into <em>target</em> beside what is there (<code>Wheel.unpack</code> wants a
+new directory): a file two wheels both have refuses the install.</p>
+<h3 id="_place"><code>_place()</code><a class="anchor" href="#_place" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_place</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">record</span><span class="p">:</span> <span class="n">Installed</span><span class="p">,</span> <span class="n">fill</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A new version directory for <em>record</em>, filled by <em>fill(lib)</em> under a
+temporary name, its <code>INSTALLED.json</code> written, renamed into place, and
+<code>active</code> pointed at it; the removal of the plugin, if one was waiting,
+called off.</p>
+<h3 id="install_zip"><code>install_zip()</code><a class="anchor" href="#install_zip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">install_zip</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">unreviewed</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Outcome</span>
+</code></pre>
+<p>A <code>.zip</code> holding a plugin's package -- <code>pkg/plugin.toml</code> at its top,
+or one directory down (<code>project/pkg/plugin.toml</code>, as an archive of a
+repository has it) -- installed as a wheel would be.  It can bring no
+dependencies: a wheel can.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="record"><code>RECORD</code><a class="anchor" href="#record" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RECORD</span> <span class="o">=</span> <span class="s1">'INSTALLED.json'</span>
+</code></pre>
+<p><code>INSTALLED.json</code>, the record of a finished install.</p>
+<h3 id="pending"><code>PENDING</code><a class="anchor" href="#pending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PENDING</span> <span class="o">=</span> <span class="s1">'pending.json'</span>
+</code></pre>
+<p>Removals that wait for the next start.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="overview.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="wheel.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/plugins/store.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

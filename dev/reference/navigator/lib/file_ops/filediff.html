@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.file_ops.filediff - Navigator</title>
+<meta name="description" content="Source: navigator/lib/file_ops/filediff.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/file_ops/filediff.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.file_ops.filediff</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="acl.html">acl</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="advfilter.html">advfilter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="checksum.html">checksum</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="clip.html">clip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dircompare.html">dircompare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirlength.html">dirlength</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirsync.html">dirsync</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="duplicates.html">duplicates</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileattr.html">fileattr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filecopy.html">filecopy</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filediff.html" aria-current="page">filediff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileerase.html">fileerase</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filefind.html">filefind</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filelink.html">filelink</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filereplace.html">filereplace</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fsflags.html">fsflags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hardlinks.html">hardlinks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="makelist.html">makelist</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="multirename.html">multirename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panelize.html">panelize</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="splitfile.html">splitfile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="textconv.html">textconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="uncopy.html">uncopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="undo.html">undo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="uucode.html">uucode</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.file_ops.filediff</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/file_ops/filediff.py" rel="noopener" class="external"><code>navigator/lib/file_ops/filediff.py</code></a></p>
+<p>Two files side by side, line against line: File &gt; <em>Compare files</em>.</p>
+<p><strong>A departure</strong>: DOS Navigator compared files only to tell whether they were
+the same (<code>CompareFiles</code> in <code>DISKTOOL.PAS</code>, behind <em>Compare directories</em>'
+<em>Compare contents</em>) and never showed where they differed.  What is shown here
+is Midnight Commander's <code>mcdiff</code>, meld's and WinMerge's: the two files in
+two columns, a line that is in one alone faced by an empty filler row in the
+other, so that what is the same stays level across.</p>
+<p>The model half, with no widget in it, run on a thread (<a href="#compare"><code>compare()</code></a>):</p>
+<ul>
+<li><strong>Lines are compared without their <code>\r</code></strong>, so a file saved on DOS and
+its copy saved here are the same text; one differing in its line endings
+alone says so (<a href="#textdiffendings_differ"><code>TextDiff.endings_differ</code></a>) instead of every line
+being a difference.</li>
+<li><strong>A binary file is not split into lines</strong>, nor one larger than
+<a href="#text_limit"><code>TEXT_LIMIT</code></a>: either is answered with where the two first differ
+(<a href="#differsat"><code>DiffersAt</code></a>), the byte and the line it is on, as <code>cmp</code> would.</li>
+<li><strong>Every drive</strong>: both files are read through their drives
+(<a href="../drives/index.html"><code>navigator.lib.drives</code></a>), a server's or an archive's as the disk's.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="diffjob"><code>DiffJob</code><a class="anchor" href="#diffjob" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DiffJob</span><span class="p">(</span><span class="n">Job</span><span class="p">)</span>
+</code></pre>
+<p>A comparison running: bytes read of both files, out of their sum (0
+while the lines are being aligned, which has no measure).</p>
+<h4 id="diffjob__init__"><code>DiffJob.__init__()</code><a class="anchor" href="#diffjob__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="identical"><code>Identical</code><a class="anchor" href="#identical" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Identical</span>
+</code></pre>
+<p>The two files hold the same bytes.</p>
+<h4 id="identicalsize"><code>Identical.size</code><a class="anchor" href="#identicalsize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="differsat"><code>DiffersAt</code><a class="anchor" href="#differsat" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DiffersAt</span>
+</code></pre>
+<p>Where two files not compared by lines first differ: <em>offset</em> bytes in,
+on <em>line</em> (from 1).  <em>reason</em> is <code>&quot;binary&quot;</code> or <code>&quot;large&quot;</code>.</p>
+<h4 id="differsatoffset"><code>DiffersAt.offset</code><a class="anchor" href="#differsatoffset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="differsatline"><code>DiffersAt.line</code><a class="anchor" href="#differsatline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="differsatleft_size"><code>DiffersAt.left_size</code><a class="anchor" href="#differsatleft_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">left_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="differsatright_size"><code>DiffersAt.right_size</code><a class="anchor" href="#differsatright_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">right_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="differsatreason"><code>DiffersAt.reason</code><a class="anchor" href="#differsatreason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reason</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="textdiff"><code>TextDiff</code><a class="anchor" href="#textdiff" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TextDiff</span>
+</code></pre>
+<p>Two texts aligned: one row for each line shown, on both sides.</p>
+<p><code>left_line[row]</code> is the index in <a href="#textdiffleft"><code>left</code></a> of the line the row
+shows on the left, or -1 where the left has a filler row there; the same
+for the right.  <code>kinds[row]</code> is <code>EQUAL</code>, <a href="../drives/execdrive.html#replace"><code>REPLACE</code></a>,
+<code>DELETE</code> or <a href="../../widgets/editor/option_items.html#insert"><code>INSERT</code></a>.  Kept as arrays, so a file of a million
+lines is a few megabytes, not a million objects.</p>
+<h4 id="textdiffleft"><code>TextDiff.left</code><a class="anchor" href="#textdiffleft" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">left</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<h4 id="textdiffright"><code>TextDiff.right</code><a class="anchor" href="#textdiffright" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">right</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<h4 id="textdiffleft_line"><code>TextDiff.left_line</code><a class="anchor" href="#textdiffleft_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">left_line</span><span class="p">:</span> <span class="n">array</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">array</span><span class="p">(</span><span class="s1">'l'</span><span class="p">))</span>
+</code></pre>
+<h4 id="textdiffright_line"><code>TextDiff.right_line</code><a class="anchor" href="#textdiffright_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">right_line</span><span class="p">:</span> <span class="n">array</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="n">array</span><span class="p">(</span><span class="s1">'l'</span><span class="p">))</span>
+</code></pre>
+<h4 id="textdiffkinds"><code>TextDiff.kinds</code><a class="anchor" href="#textdiffkinds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kinds</span><span class="p">:</span> <span class="nb">bytearray</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">bytearray</span><span class="p">)</span>
+</code></pre>
+<h4 id="textdiffhunks"><code>TextDiff.hunks</code><a class="anchor" href="#textdiffhunks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hunks</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>The first row of each run of rows that are not <code>EQUAL</code>.</p>
+<h4 id="textdiffadded"><code>TextDiff.added</code><a class="anchor" href="#textdiffadded" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">added</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="textdiffremoved"><code>TextDiff.removed</code><a class="anchor" href="#textdiffremoved" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">removed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="textdiffchanged"><code>TextDiff.changed</code><a class="anchor" href="#textdiffchanged" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">changed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="textdiffendings_differ"><code>TextDiff.endings_differ</code><a class="anchor" href="#textdiffendings_differ" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">endings_differ</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Every line is the same, but the bytes are not: <code>\\r\\n</code> against
+<code>\\n</code>, or a last line ended on one side only.</p>
+<h4 id="textdiffrows"><code>TextDiff.rows</code><a class="anchor" href="#textdiffrows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">rows</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many rows the aligned texts take.</p>
+<h4 id="textdiffline"><code>TextDiff.line()</code><a class="anchor" href="#textdiffline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line</span><span class="p">(</span><span class="n">side</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What <em>side</em> (<code>&quot;left&quot;</code> or <code>&quot;right&quot;</code>) shows on <em>row</em>; None for a filler row.</p>
+<h4 id="textdiffhunk_at"><code>TextDiff.hunk_at()</code><a class="anchor" href="#textdiffhunk_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hunk_at</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The index of the last difference starting at or above <em>row</em>; -1 above the first.</p>
+<h4 id="textdiffhunk_end"><code>TextDiff.hunk_end()</code><a class="anchor" href="#textdiffhunk_end" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hunk_end</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The row after the last of difference <em>index</em>.</p>
+<h4 id="textdiffnext_hunk"><code>TextDiff.next_hunk()</code><a class="anchor" href="#textdiffnext_hunk" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">next_hunk</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The index of the first difference starting below <em>row</em>, or None.</p>
+<h4 id="textdiffprevious_hunk"><code>TextDiff.previous_hunk()</code><a class="anchor" href="#textdiffprevious_hunk" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">previous_hunk</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The index of the last difference starting above <em>row</em>, or None.</p>
+<h3 id="_matcher"><code>_Matcher</code><a class="anchor" href="#_matcher" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Matcher</span><span class="p">(</span><span class="n">SequenceMatcher</span><span class="p">)</span>
+</code></pre>
+<p><code>SequenceMatcher</code> that a stopped job stops: the search for each
+matching block looks at it first, so <em>Cancel</em> is not a wait for a
+quadratic alignment to end.</p>
+<h4 id="_matcher__init__"><code>_Matcher.__init__()</code><a class="anchor" href="#_matcher__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">b</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_matcherfind_longest_match"><code>_Matcher.find_longest_match()</code><a class="anchor" href="#_matcherfind_longest_match" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_longest_match</span><span class="p">(</span><span class="n">alo</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">ahi</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">blo</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">bhi</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="split_lines"><code>split_lines()</code><a class="anchor" href="#split_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">split_lines</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>data</em>'s lines without their ends: <code>\n</code> and one <code>\r</code> before it.</p>
+<h3 id="align"><code>align()</code><a class="anchor" href="#align" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">align</span><span class="p">(</span><span class="n">left_data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">right_data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">TextDiff</span>
+</code></pre>
+<p>The rows two texts are shown in, the same lines level across.</p>
+<h3 id="_opcodes"><code>_opcodes()</code><a class="anchor" href="#_opcodes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_opcodes</span><span class="p">(</span><span class="n">left</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">right</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p><code>get_opcodes()</code> for two lists of lines.</p>
+<p>A range small enough (<a href="#matcher_limit"><code>MATCHER_LIMIT</code></a>) goes to <code>SequenceMatcher</code>,
+whose alignment is the better one.  A larger one is cut by <strong>patience
+diff</strong> first: the lines that occur once on each side are paired, the
+longest run of pairs in order on both sides kept as anchors, and only
+what lies between two anchors handed on, the equal lines around each
+taken with it.  git's <code>--patience</code>: near linear where the matcher
+alone, on a large file with a third of its lines changed, takes minutes.
+A large range with no unique line is one change.</p>
+<h3 id="_anchors"><code>_anchors()</code><a class="anchor" href="#_anchors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_anchors</span><span class="p">(</span><span class="n">left</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">right</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">alo</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ahi</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">blo</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bhi</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>The lines unique to both ranges, paired, the longest run of them in
+order on both sides (patience sorting).</p>
+<h3 id="_merged"><code>_merged()</code><a class="anchor" href="#_merged" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_merged</span><span class="p">(</span><span class="n">blocks</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>Matching blocks, sorted, with each that runs on into the next joined to it.</p>
+<h3 id="first_difference"><code>first_difference()</code><a class="anchor" href="#first_difference" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">first_difference</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">head_a</span><span class="p">:</span> <span class="nb">bytes</span><span class="o">=</span><span class="sa">b</span><span class="s1">''</span><span class="p">,</span> <span class="n">head_b</span><span class="p">:</span> <span class="nb">bytes</span><span class="o">=</span><span class="sa">b</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where the readers <em>a</em> and <em>b</em> first differ: <code>(offset, line)</code>, the
+line counted from 1; None when they hold the same bytes.  <em>head_a</em> and
+<em>head_b</em> are what was read of each already.  One that ends first differs
+where it ends.</p>
+<h3 id="_mismatch"><code>_mismatch()</code><a class="anchor" href="#_mismatch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mismatch</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The first index where the equally long <em>x</em> and <em>y</em> differ, halving
+the slices compared rather than looking at each byte in Python.</p>
+<h3 id="compare"><code>compare()</code><a class="anchor" href="#compare" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">compare</span><span class="p">(</span><span class="n">left</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Any</span><span class="p">,</span> <span class="n">right</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Any</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Identical</span> <span class="o">|</span> <span class="n">DiffersAt</span> <span class="o">|</span> <span class="n">TextDiff</span>
+</code></pre>
+<p>Compare the files at <em>left</em> and <em>right</em>, on any drives.  Raises
+<code>OSError</code> for one that cannot be read, <a href="../system/job.html#stopped"><code>Stopped</code></a> when <em>job</em> is
+stopped.</p>
+<h3 id="_read"><code>_read()</code><a class="anchor" href="#_read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read</span><span class="p">(</span><span class="n">reader</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Up to <em>count</em> bytes, however few a drive hands over at a time.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="text_limit"><code>TEXT_LIMIT</code><a class="anchor" href="#text_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TEXT_LIMIT</span> <span class="o">=</span> <span class="mi">16</span> <span class="o">&lt;&lt;</span> <span class="mi">20</span>
+</code></pre>
+<p>Larger than this, on either side, is compared byte by byte, not line by
+line: the alignment is no faster than quadratic at worst.</p>
+<h3 id="head"><code>HEAD</code><a class="anchor" href="#head" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HEAD</span> <span class="o">=</span> <span class="mi">8</span> <span class="o">&lt;&lt;</span> <span class="mi">10</span>
+</code></pre>
+<p>How much of each file is looked at for a NUL byte, which says binary
+(git's own test).</p>
+<h3 id="chunk"><code>CHUNK</code><a class="anchor" href="#chunk" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHUNK</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">16</span>
+</code></pre>
+<p>How much is read at a time.</p>
+<h3 id="matcher_limit"><code>MATCHER_LIMIT</code><a class="anchor" href="#matcher_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MATCHER_LIMIT</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">20</span>
+</code></pre>
+<p>The largest range -- lines on the left times lines on the right -- handed
+to <code>SequenceMatcher</code> whole; a larger one is cut at anchors first, and one
+with no line unique to both sides is shown as one change.  The matcher is quadratic at worst
+(each of thousands of small blocks found by a scan of the whole range), and
+a gap of repeated lines alone is where that worst is met.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="filecopy.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="fileerase.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/file_ops/filediff.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

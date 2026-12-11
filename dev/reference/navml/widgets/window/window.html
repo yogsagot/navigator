@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.window.window - Navigator</title>
+<meta name="description" content="Source: navml/widgets/window/window.py, window.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/window/window.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.window.window</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">window</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="window.html" aria-current="page">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.window.window</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/window/window.py" rel="noopener" class="external"><code>navml/widgets/window/window.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/window/window.nml" rel="noopener" class="external"><code>window.nml</code></a></p>
+<p>The chrome and the dragging behind <code>window.nml</code>.</p>
+<p>Four things are worth reading this file for.</p>
+<p><strong>The first click on a background window is not swallowed.</strong>  A press on a
+window that is not the active one brings it forward and restores its focus,
+and is <em>then</em> delivered as though it had been active all along -- Turbo
+Vision's rule, and the one that lets a click on a file in the other window
+both select that window and move the cursor to the file.  The one exception
+is the chrome: an icon on a window that was not active a moment ago is not
+there to be clicked, because an inactive window does not paint it.</p>
+<p><strong>Chrome is tested before the children, not after.</strong>  A frameless window --
+the file manager, whose panels' frames <em>are</em> its frame -- has children on
+row 0, and they would otherwise claim every press on its title.  So
+<code>dispatch_mouse()</code> asks <code>chrome_hit()</code> first, and painting and
+hit-testing read one column table, so the two cannot drift apart.</p>
+<p><strong>A drag holds the mouse.</strong>  Routing is by position and the pointer outruns
+the window routinely, so a move or a resize calls
+<a href="../../../navkit/app/focus.html#focuscapture_mouse"><code>capture_mouse()</code></a> and every action until
+the release arrives here, in this window's coordinates, whatever is under the
+pointer.</p>
+<p><strong>The rectangle is state.</strong>  Nothing binds <code>x</code>, <code>y</code>, <code>width</code> or
+<code>height</code>, because everything here assigns them.  <code>layout()</code> is
+consequently not the cascade <a href="../../../navkit/widget.html#widget"><code>Widget</code></a> runs: a window
+keeps its own size, and the desktop's size only clamps it -- or, zoomed,
+becomes it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="window"><code>Window</code><a class="anchor" href="#window" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Window</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>A detached window on a desktop.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/window/window.nml" rel="noopener" class="external"><code>window.nml</code></a></p>
+<h4 id="windowtitle"><code>Window.title</code><a class="anchor" href="#windowtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">title</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>Shown centred on the top edge of a framed window.</p>
+<h4 id="windownumber"><code>Window.number</code><a class="anchor" href="#windownumber" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">number</span><span class="p">:</span> <span class="mi">0</span>
+</code></pre>
+<p>The window's place in Win+1 .. Win+9 and the window strip, given by
+the desktop when the window opens: the lowest of 1 .. 9 no other
+window holds, kept while windows are raised and lowered, and moved
+down when one before it closes (<code>Desktop._renumber</code>).  Turbo
+Vision's <code>TWindow.Number</code>; 0 is its <code>wnNoNumber</code>, a tenth window's.</p>
+<h4 id="windowclosable"><code>Window.closable</code><a class="anchor" href="#windowclosable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">closable</span><span class="p">:</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the <code>[■]</code> icon is painted, and answers a click.</p>
+<h4 id="windowfirst_focus"><code>Window.first_focus</code><a class="anchor" href="#windowfirst_focus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">first_focus</span><span class="p">:</span> <span class="kc">None</span>
+</code></pre>
+<p>The control the keyboard goes to first, or None for the first one in
+the tab order -- <code>first_focus: tree</code>.  Asked whenever the keyboard is
+handed in; one that is hidden or cannot take it is passed over.
+Read by <a href="#windowtake_keyboard"><code>take_keyboard()</code></a> on every activation, never from
+<code>mounted()</code>: that runs inside <code>Desktop.open</code>'s <code>add()</code>, before
+<code>activate</code> has saved which panel the window below had, so closing
+this one would hand the keyboard to the left panel.</p>
+<h4 id="windowlocal_menu"><code>Window.local_menu</code><a class="anchor" href="#windowlocal_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">local_menu</span><span class="p">:</span> <span class="kc">None</span>
+</code></pre>
+<p>The menu a right click or Shift+F10 opens over the window, or None for
+none: usually its own menu on the bar -- <code>local_menu: volumes_menu</code>
+-- so the two are one list.  A departure, as every context menu is.</p>
+<h4 id="windowzoomable"><code>Window.zoomable</code><a class="anchor" href="#windowzoomable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">zoomable</span><span class="p">:</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the <code>[↑]</code> icon is painted, and the title answers a double
+click.</p>
+<h4 id="windowresizable"><code>Window.resizable</code><a class="anchor" href="#windowresizable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">resizable</span><span class="p">:</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the bottom-right corner is a grip.</p>
+<h4 id="windowtileable"><code>Window.tileable</code><a class="anchor" href="#windowtileable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">tileable</span><span class="p">:</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether Window &gt; Tile and Cascade arrange it.  Turbo Vision's
+<code>ofTileable</code>, but <strong>on by default</strong>, where Turbo Vision had it off and
+DOS Navigator set it on only some of its windows (not the tree window):
+every window on a desktop is free-floating and takes part.  Kept as the
+way out for a window that must stay where it is.</p>
+<h4 id="windowmin_width"><code>Window.min_width</code><a class="anchor" href="#windowmin_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">min_width</span><span class="p">:</span> <span class="mi">16</span>
+</code></pre>
+<p>The smallest a resize may make it.  Turbo Vision's <code>minWinSize</code>.</p>
+<h4 id="windowmin_height"><code>Window.min_height</code><a class="anchor" href="#windowmin_height" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">min_height</span><span class="p">:</span> <span class="mi">6</span>
+</code></pre>
+<p>The lowest a resize may make it.</p>
+<h4 id="windowhelp_topic"><code>Window.help_topic</code><a class="anchor" href="#windowhelp_topic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">help_topic</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>What F1 shows while this window is active: a topic the application
+understands, as a modal's <code>help_topic</code> is.  Empty, the application
+looks further out.</p>
+<h4 id="windowzoomed"><code>Window.zoomed</code><a class="anchor" href="#windowzoomed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">zoomed</span><span class="p">:</span> <span class="kc">False</span>
+</code></pre>
+<p>Filling the whole desktop, with the rectangle it came from kept aside.
+Declared here so that a derived document can open zoomed with one
+literal line; toggled by <a href="#windowtoggle_zoom"><code>toggle_zoom()</code></a>, never bound.</p>
+<h4 id="windowborder"><code>Window.border</code><a class="anchor" href="#windowborder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">border</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s1">'single'</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">BOX_CHARSETS</span><span class="p">))</span>
+</code></pre>
+<p>Single when inactive; <code>Window:active { border: double }</code> in a sheet is
+what makes the one with the keyboard stand out, as in the original.</p>
+<h4 id="windowparts"><code>Window.parts</code><a class="anchor" href="#windowparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'title'</span><span class="p">,</span> <span class="s1">'icon'</span><span class="p">)</span>
+</code></pre>
+<p>The title across the top edge, and the icons beside it.</p>
+<h4 id="windowshadow"><code>Window.shadow</code><a class="anchor" href="#windowshadow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shadow</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>A window casts Turbo Vision's shadow (<code>sfShadow</code>), framed or not.
+Zoomed, it falls outside the desktop and is clipped away.</p>
+<h4 id="windowframed"><code>Window.framed</code><a class="anchor" href="#windowframed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">framed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether this window draws its own frame.  A class-level fact about what
+the window <em>is</em> rather than a look, so it is not a sheet property: the
+file manager is frameless because its panels already are the frame, and
+a sheet cannot change that.  A frameless window paints its icons in
+<a href="#windowrender_after"><code>render_after()</code></a>, on top of whatever its children drew on row 0.</p>
+<h4 id="window__init__"><code>Window.__init__()</code><a class="anchor" href="#window__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="windowdesktop"><code>Window.desktop</code><a class="anchor" href="#windowdesktop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">desktop</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>The desktop this window is on, or None.  Anything with <code>activate</code>.</p>
+<h4 id="windowactive"><code>Window.active</code><a class="anchor" href="#windowactive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">active</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether this is the desktop's top window.  The <code>:active</code> state.</p>
+<h4 id="windowtake_keyboard"><code>Window.take_keyboard()</code><a class="anchor" href="#windowtake_keyboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">take_keyboard</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Give the keyboard to the first control inside, or hold it here.</p>
+<p><strong>A window with nothing focusable holds the keyboard itself</strong>, as a
+Turbo Vision <code>TWindow</code> was the selected view when it had nothing
+else to select.  Left with no focus at all, a key would reach no
+widget -- not this window's own key table, not the desktop's window
+keys -- and the only ways out would be the mouse and the application's
+table.  Decided again on every activation, so a window that has since
+gained a control hands it the keyboard instead.</p>
+<h4 id="windowcontext_menu"><code>Window.context_menu()</code><a class="anchor" href="#windowcontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The menu a right click or Shift+F10 opens: <a href="#windowlocal_menu"><code>local_menu</code></a>.</p>
+<p>A window whose context menu is built at run time overrides this, and
+its own <code>on_context_menu</code>/<code>on_show_context_menu</code> with it.</p>
+<h4 id="windowprepare_context"><code>Window.prepare_context()</code><a class="anchor" href="#windowprepare_context" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing to move before the box opens; a list in a window overrides.</p>
+<h4 id="windowcontext_point"><code>Window.context_point()</code><a class="anchor" href="#windowcontext_point" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_point</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Where Shift+F10 opens the box: under the caret, else just inside.</p>
+<h4 id="windowenables"><code>Window.enables()</code><a class="anchor" href="#windowenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+F10 only where there is a menu to open, as before a window
+answered it at all; everything else as the base says.</p>
+<h4 id="windowon_context_menu"><code>Window.on_context_menu()</code><a class="anchor" href="#windowon_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_context_menu</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ContextMenuEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A right click: the window's menu at the pointer, if it names one;
+otherwise the click goes on outward, as it did.</p>
+<h4 id="windowon_show_context_menu"><code>Window.on_show_context_menu()</code><a class="anchor" href="#windowon_show_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_show_context_menu</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ShowContextMenu</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The Menu key or Shift+F10: the window's menu at <a href="#windowcontext_point"><code>context_point()</code></a>.</p>
+<h4 id="windowlist_name"><code>Window.list_name()</code><a class="anchor" href="#windowlist_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">list_name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the window list calls this window: DOS Navigator's <code>cmGetName</code>.</p>
+<p>The title, unless a window knows better.  An empty name keeps a window
+out of the list altogether, as it did in the original.</p>
+<h4 id="windowshort_name"><code>Window.short_name()</code><a class="anchor" href="#windowshort_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">short_name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the window strip calls this window, where room is short.</p>
+<p><a href="#windowlist_name"><code>list_name()</code></a>, unless a window has a shorter way to say it -- a
+file's name rather than its whole path.</p>
+<h4 id="windowlayout"><code>Window.layout()</code><a class="anchor" href="#windowlayout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">layout</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fit into a desktop of <em>width</em> x <em>height</em> -- by clamping, not filling.</p>
+<p>Zoomed, the desktop's size <em>is</em> this window's.  Otherwise the window
+keeps its own rectangle and is only pulled back far enough to leave a
+title to take hold of, and shrunk if the desktop got smaller than it.
+A window nobody has sized yet opens at three quarters of the desktop,
+centred.  The children are not cascaded into: a component's children
+are placed by its markup, and a hand-written window places its own.</p>
+<h4 id="windowmove_to"><code>Window.move_to()</code><a class="anchor" href="#windowmove_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">move_to</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put the top-left corner at <em>x</em>, <em>y</em> of the desktop, within reason.</p>
+<h4 id="windowresize_to"><code>Window.resize_to()</code><a class="anchor" href="#windowresize_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resize_to</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take <em>width</em> x <em>height</em>, no smaller than the minimum and no larger
+than what is left of the desktop to the right of and below it.</p>
+<h4 id="windowlocate"><code>Window.locate()</code><a class="anchor" href="#windowlocate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">locate</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take this rectangle outright, as Tile and Cascade hand it out.</p>
+<p>Turbo Vision's <code>Locate</code>: the size is raised to the minimum and
+nothing else is checked, and a zoomed window stops being one -- its
+rectangle is no longer the desktop's.</p>
+<h4 id="windowtoggle_zoom"><code>Window.toggle_zoom()</code><a class="anchor" href="#windowtoggle_zoom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">toggle_zoom</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fill the desktop, or go back to the rectangle that filling it replaced.</p>
+<h4 id="window_icons"><code>Window._icons()</code><a class="anchor" href="#window_icons" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_icons</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Which icons are showing, and the column each one starts at.</p>
+<p>The one table both <a href="#windowrender"><code>render()</code></a> and <a href="#windowchrome_hit"><code>chrome_hit()</code></a> read.  Only
+the active window has them, as in Turbo Vision: a background window's
+frame is plain, and clicking where an icon would be only brings the
+window forward.</p>
+<h4 id="windowchrome_hit"><code>Window.chrome_hit()</code><a class="anchor" href="#windowchrome_hit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chrome_hit</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What the chrome at <em>x</em>, <em>y</em> does: close, zoom, move, resize or nothing.</p>
+<h4 id="windowtooltip_at"><code>Window.tooltip_at()</code><a class="anchor" href="#windowtooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a chrome icon does, and the key that does it too; elsewhere,
+the window's own tooltip.  Read off <a href="#windowchrome_hit"><code>chrome_hit()</code></a>, so it names
+what a press there would do.</p>
+<h4 id="window_title_tooltip"><code>Window._title_tooltip()</code><a class="anchor" href="#window_title_tooltip" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_title_tooltip</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The top frame's: the window's own tooltip, else the whole title
+where it was cut, and what the mouse does with the frame.</p>
+<h4 id="windowrender"><code>Window.render()</code><a class="anchor" href="#windowrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="window_title_span"><code>Window._title_span()</code><a class="anchor" href="#window_title_span" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_title_span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The top edge's columns the title may take: between the close and
+zoom icons that are showing (a blank clear of each), else the corners
+-- Turbo Vision's <code>TFrame</code> kept it off them too.  It is centred on
+the whole edge where it fits, and slid clear where it does not.</p>
+<h4 id="windowrender_after"><code>Window.render_after()</code><a class="anchor" href="#windowrender_after" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_after</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgetrender_after"><code>Widget.render_after</code></a>:</em></p>
+<p>Paint over this widget's children, into the same <em>surface</em>.</p>
+<p>Empty by default.  For a widget whose own decoration has to sit on top
+of what its children draw -- a frameless window whose icons go on the
+top edge of the panels inside it.  Everything else paints in
+<a href="#windowrender"><code>render()</code></a> and never needs this.</p>
+<h4 id="windowkey_hints"><code>Window.key_hints()</code><a class="anchor" href="#windowkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>While the keyboard moves or sizes this window (Ctrl+F5), which keys
+do what -- for the key bar, as Turbo Vision's <code>dmDragMove</code> said
+nothing and its keys are no key table's.</p>
+<h4 id="windowmust_ask"><code>Window.must_ask()</code><a class="anchor" href="#windowmust_ask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether closing this window needs its say first: <code>Valid(cmClose)</code>.</p>
+<p>False unless a window has something to lose -- an editor with a text
+that has changed.  Asked synchronously so that closing a window with
+nothing to lose stays one call, with no task started for it.</p>
+<h4 id="windowask_to_close"><code>Window.ask_to_close()</code><a class="anchor" href="#windowask_to_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Say whether the window may close; asked only when <a href="#windowmust_ask"><code>must_ask()</code></a>.</p>
+<p>A dialog may be shown from here, since the callers start this as a
+task rather than awaiting it inside a handler.</p>
+<h4 id="windowrequest_close"><code>Window.request_close()</code><a class="anchor" href="#windowrequest_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">request_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Close as the user asked to: at once, or after <a href="#windowask_to_close"><code>ask_to_close()</code></a>.</p>
+<p>What the close icon, Esc and Ctrl+F4 do.  <a href="#windowclose"><code>close()</code></a> is the
+unconditional one, for a window that has already been asked.</p>
+<h4 id="windowclose_asking"><code>Window.close_asking()</code><a class="anchor" href="#windowclose_asking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">close_asking</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask if need be, close if allowed, and say whether it closed.</p>
+<h4 id="windowclose"><code>Window.close()</code><a class="anchor" href="#windowclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take this window off its desktop, which activates the next one.</p>
+<h4 id="windowdispatch_mouse"><code>Window.dispatch_mouse()</code><a class="anchor" href="#windowdispatch_mouse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">dispatch_mouse</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring the window forward, then try the chrome, then the children.</p>
+<p><em>event</em> is in the desktop's coordinates, as for any widget.</p>
+<p><strong>Always claimed</strong>: a window is opaque, as a Turbo Vision one was, so
+an action nothing inside it wants -- a right click, say -- stops here
+rather than falling through to the window underneath, which would
+raise that one on any press and so swap the two on every click.</p>
+<h4 id="windowon_mouse_click"><code>Window.on_mouse_click()</code><a class="anchor" href="#windowon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A drag in progress -- delivered here by the capture, not by position.</p>
+<h4 id="window_drag_out_of_zoom"><code>Window._drag_out_of_zoom()</code><a class="anchor" href="#window_drag_out_of_zoom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drag_out_of_zoom</span><span class="p">(</span><span class="n">grab_x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The first move of a drag that began on a zoomed title.</p>
+<p>The window goes back to its own size under the pointer rather than
+wherever it used to be, and the drag carries on as an ordinary move.</p>
+<h4 id="windowon_double_click"><code>Window.on_double_click()</code><a class="anchor" href="#windowon_double_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_double_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DoubleClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A double click on the title zooms, as in Turbo Vision.</p>
+<h4 id="windowmoving"><code>Window.moving</code><a class="anchor" href="#windowmoving" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">moving</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the keyboard is moving or sizing this window.</p>
+<h4 id="windowbegin_move"><code>Window.begin_move()</code><a class="anchor" href="#windowbegin_move" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">begin_move</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take the keyboard: arrows move, Shift+arrows resize, Enter keeps it,
+Escape puts it back.  Turbo Vision's <code>dmDragMove</code>, off Ctrl+F5.</p>
+<h4 id="windowend_move"><code>Window.end_move()</code><a class="anchor" href="#windowend_move" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">end_move</span><span class="p">(</span><span class="n">keep</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Leave keyboard move/size mode, giving the keyboard back.</p>
+<h4 id="windowon_key"><code>Window.on_key()</code><a class="anchor" href="#windowon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgeton_key"><code>Widget.on_key</code></a>:</em></p>
+<p>Handle a key press.  Return True to stop it propagating.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_fit"><code>_fit()</code><a class="anchor" href="#_fit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fit</span><span class="p">(</span><span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">marker</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>label</em> in <em>room</em> painted cells, ending in <em>marker</em> and a blank when cut.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="close_x"><code>CLOSE_X</code><a class="anchor" href="#close_x" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLOSE_X</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>Where the close icon starts, counted from the left edge.</p>
+<h3 id="keep_visible"><code>KEEP_VISIBLE</code><a class="anchor" href="#keep_visible" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEEP_VISIBLE</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>How much of a window a drag must leave on the desktop, so that there is
+always a title to take hold of again.</p>
+<h3 id="_moves"><code>_MOVES</code><a class="anchor" href="#_moves" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MOVES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'left'</span><span class="p">:</span> <span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="s1">'right'</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="s1">'up'</span><span class="p">:</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'down'</span><span class="p">:</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)}</span>
+</code></pre>
+<p>The keyboard move/size mode, one cell per press.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../window_list/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/window/window.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

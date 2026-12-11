@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.events - Navigator</title>
+<meta name="description" content="Source: navkit/events.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/events.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.events</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html" aria-current="page">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.events</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/events.py" rel="noopener" class="external"><code>navkit/events.py</code></a></p>
+<p>Terminal events.</p>
+<p>Everything the outside world does to the application arrives as one of these:
+keys, mouse actions, terminal resizes and bracketed pastes.  A widget's own
+events -- &quot;this button was pressed&quot; -- are the same objects travelling the
+other way, through <a href="widget.html#widgetemit"><code>navkit.widget.Widget.emit()</code></a>.  Events are
+immutable value objects: handlers report that they consumed an event by
+returning <code>True</code>, never by mutating it.</p>
+<p>Every event class knows the name of the handler that receives it.  It is
+derived from the class name rather than registered anywhere -- strip a
+trailing <code>Event</code>, snake-case the rest, prefix <code>on_</code> -- so <code>KeyEvent</code>
+reaches <code>on_key</code> and a <code>ClickEvent</code> declared elsewhere reaches
+<code>on_click</code> without asking anybody.  The rule is old enough here that the
+classes are named to fit it rather than the other way round -- which is why
+<a href="#mouseclickevent"><code>MouseClickEvent</code></a> is called that and not <code>MouseEvent</code>, and why
+nothing below sets <code>handler</code> by hand.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="event"><code>Event</code><a class="anchor" href="#event" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Event</span>
+</code></pre>
+<p>Base class for everything the event loop dispatches.</p>
+<p><a href="#eventhandler"><code>handler</code></a> is the attribute name a dispatcher looks for -- on a
+widget, on one of its ancestors, or on the application.  A subclass gets
+its own rather than inheriting one, so <code>DoubleClickEvent</code> reaches
+<code>on_double_click</code> and not the <code>on_click</code> it refines; declare
+<code>handler: ClassVar[str] = &quot;on_whatever&quot;</code> in the class body to override.</p>
+<h4 id="eventhandler"><code>Event.handler</code><a class="anchor" href="#eventhandler" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handler</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'on_event'</span>
+</code></pre>
+<p>Where this event is delivered.  Derived in <code>__init_subclass__</code>.</p>
+<h3 id="keyevent"><code>KeyEvent</code><a class="anchor" href="#keyevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A single key press.</p>
+<p><code>key</code> is the canonical name of the key: a single character for printable
+keys (always lower case -- capitals are reported as <code>shift</code> plus the
+letter's <code>char</code>), or a name such as <code>&quot;f10&quot;</code>, <code>&quot;pagedown&quot;</code>, <code>&quot;enter&quot;</code>
+or <code>&quot;escape&quot;</code>.  <code>char</code> carries the text the key produces, if any.</p>
+<h4 id="keyeventkey"><code>KeyEvent.key</code><a class="anchor" href="#keyeventkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="keyeventchar"><code>KeyEvent.char</code><a class="anchor" href="#keyeventchar" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">char</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="keyeventctrl"><code>KeyEvent.ctrl</code><a class="anchor" href="#keyeventctrl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ctrl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyeventalt"><code>KeyEvent.alt</code><a class="anchor" href="#keyeventalt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">alt</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyeventshift"><code>KeyEvent.shift</code><a class="anchor" href="#keyeventshift" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shift</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyeventsuper_"><code>KeyEvent.super_</code><a class="anchor" href="#keyeventsuper_" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">super_</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The Super (Windows, Command) key, which only the kitty keyboard
+protocol reports; <code>super_</code> because <code>super</code> is the builtin.</p>
+<h4 id="keyeventreleases"><code>KeyEvent.releases</code><a class="anchor" href="#keyeventreleases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">releases</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">compare</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Whether a <a href="#keyreleaseevent"><code>KeyReleaseEvent</code></a> will follow this press.  True only
+for a key the terminal sent in the kitty keyboard protocol's form, the
+one route that reports a release; a widget that acts on the release
+reads this to know whether it may wait for one.  Not compared, because
+it says how the key travelled rather than which key it was.</p>
+<h4 id="keyeventbase"><code>KeyEvent.base</code><a class="anchor" href="#keyeventbase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">base</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">compare</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>The Latin key in the same place on a US keyboard, when the layout in
+use (Hebrew, Arabic) typed something else under a modifier: Alt+ס is
+<code>key=&quot;ס&quot;</code>, <code>base=&quot;x&quot;</code>.  kitty's protocol reports it; for a legacy
+terminal's Alt it comes from <a href="keyboard.html"><code>navkit.keyboard</code></a>.  Not compared,
+like <code>releases</code>: it is another name for the same key.  The
+application offers the key as typed first, everywhere, and only a key
+nobody took is offered again as <a href="#keyeventas_base"><code>as_base()</code></a> -- so a Hebrew menu's
+Alt+ק opens its menu, and Alt+ס, which nothing claims, still quits.</p>
+<h4 id="keyeventas_base"><code>KeyEvent.as_base()</code><a class="anchor" href="#keyeventas_base" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">as_base</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">KeyEvent</span>
+</code></pre>
+<p>This key as the Latin key in its place (<a href="#keyeventbase"><code>base</code></a>) was pressed.</p>
+<h4 id="keyeventname"><code>KeyEvent.name</code><a class="anchor" href="#keyeventname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The full key name including modifiers, e.g. <code>&quot;ctrl+alt+f5&quot;</code>.</p>
+<h4 id="keyeventmatches"><code>KeyEvent.matches()</code><a class="anchor" href="#keyeventmatches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="o">*</span><span class="n">specs</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if this key press is any of <em>specs</em> (<code>&quot;ctrl+q&quot;</code>, <code>&quot;f10&quot;</code>).</p>
+<h4 id="keyeventis_printable"><code>KeyEvent.is_printable</code><a class="anchor" href="#keyeventis_printable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_printable</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if this key produced text that a text widget should insert.</p>
+<h3 id="keyreleaseevent"><code>KeyReleaseEvent</code><a class="anchor" href="#keyreleaseevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyReleaseEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A key let go, named exactly as its <a href="#keyevent"><code>KeyEvent</code></a> was.</p>
+<p>A class of its own rather than a flag on <a href="#keyevent"><code>KeyEvent</code></a>, so no key
+table, <code>on_key</code> or child program ever sees a release it was not written
+for.  Only a terminal speaking the kitty keyboard protocol sends one --
+<a href="#keyeventreleases"><code>KeyEvent.releases</code></a> says whether to expect it -- and it is offered
+to the focused widget alone, because a release means something only to
+whoever took the press.</p>
+<h4 id="keyreleaseeventkey"><code>KeyReleaseEvent.key</code><a class="anchor" href="#keyreleaseeventkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="keyreleaseeventchar"><code>KeyReleaseEvent.char</code><a class="anchor" href="#keyreleaseeventchar" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">char</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="keyreleaseeventctrl"><code>KeyReleaseEvent.ctrl</code><a class="anchor" href="#keyreleaseeventctrl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ctrl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyreleaseeventalt"><code>KeyReleaseEvent.alt</code><a class="anchor" href="#keyreleaseeventalt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">alt</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyreleaseeventshift"><code>KeyReleaseEvent.shift</code><a class="anchor" href="#keyreleaseeventshift" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shift</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyreleaseeventsuper_"><code>KeyReleaseEvent.super_</code><a class="anchor" href="#keyreleaseeventsuper_" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">super_</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="keyreleaseeventname"><code>KeyReleaseEvent.name</code><a class="anchor" href="#keyreleaseeventname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The full key name including modifiers, as <a href="#keyeventname"><code>KeyEvent.name</code></a>.</p>
+<h4 id="keyreleaseeventmatches"><code>KeyReleaseEvent.matches()</code><a class="anchor" href="#keyreleaseeventmatches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="o">*</span><span class="n">specs</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if this release is of any of <em>specs</em>, as <a href="#keyeventmatches"><code>KeyEvent.matches()</code></a>.</p>
+<h3 id="mouseclickevent"><code>MouseClickEvent</code><a class="anchor" href="#mouseclickevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MouseClickEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A mouse action at zero-based cell coordinates <em>x</em>, <em>y</em>.</p>
+<p><code>button</code> is one of <code>left</code>, <code>middle</code>, <code>right</code>, <code>wheel_up</code>,
+<code>wheel_down</code>, <code>wheel_left</code>, <code>wheel_right</code> or <code>none</code>; <code>action</code> is
+<code>press</code>, <code>release</code> or <code>move</code>.</p>
+<p><strong>The name is narrower than the class, and deliberately so.</strong>  This is
+every mouse action the terminal reports, a drag and a wheel notch
+included -- not only a click.  It is named for the handler rather than the
+other way round: <code>on_mouse_click</code> is what the derivation rule produces
+from this class name, and pinning the handler with an explicit
+<code>handler</code> instead would have put the first hole in a table whose value
+is that a reader can predict one from the other.  So <strong>check <code>action</code>
+and <code>button</code></strong>; a handler that assumes a click will also run on every
+move of a held button.  <code>navkit/DESIGN.md</code>, <em>The handler name is read
+off the event class</em>, records the trade.</p>
+<h4 id="mouseclickeventx"><code>MouseClickEvent.x</code><a class="anchor" href="#mouseclickeventx" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">x</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="mouseclickeventy"><code>MouseClickEvent.y</code><a class="anchor" href="#mouseclickeventy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">y</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="mouseclickeventbutton"><code>MouseClickEvent.button</code><a class="anchor" href="#mouseclickeventbutton" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">button</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'none'</span>
+</code></pre>
+<h4 id="mouseclickeventaction"><code>MouseClickEvent.action</code><a class="anchor" href="#mouseclickeventaction" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">action</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'press'</span>
+</code></pre>
+<h4 id="mouseclickeventctrl"><code>MouseClickEvent.ctrl</code><a class="anchor" href="#mouseclickeventctrl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ctrl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="mouseclickeventalt"><code>MouseClickEvent.alt</code><a class="anchor" href="#mouseclickeventalt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">alt</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="mouseclickeventshift"><code>MouseClickEvent.shift</code><a class="anchor" href="#mouseclickeventshift" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shift</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="mouseclickeventis_wheel"><code>MouseClickEvent.is_wheel</code><a class="anchor" href="#mouseclickeventis_wheel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_wheel</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether this is a wheel turn rather than a button press.</p>
+<h4 id="mouseclickeventtranslated"><code>MouseClickEvent.translated()</code><a class="anchor" href="#mouseclickeventtranslated" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">translated</span><span class="p">(</span><span class="n">dx</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">dy</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">MouseClickEvent</span>
+</code></pre>
+<p>The same action, moved into another widget's coordinates.</p>
+<h3 id="doubleclickevent"><code>DoubleClickEvent</code><a class="anchor" href="#doubleclickevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DoubleClickEvent</span><span class="p">(</span><span class="n">MouseClickEvent</span><span class="p">)</span>
+</code></pre>
+<p>One button pressed twice at one cell, inside the double-click window.</p>
+<p>A statement about <em>input</em>, not about meaning.  navkit says the two presses
+happened close together in one place and never that the thing under them
+should open -- that is the application's, exactly as navkit says F10 was
+pressed and never that F10 quits.  The terminal reports no such thing
+itself: SGR gives <code>press</code>, <code>release</code> and <code>move</code>, so this is
+synthesised from two presses and a clock, the way a lone <code>ESC</code> becomes
+an escape key.  See <em>Double-click: a timer, not a meaning</em> in
+<code>navkit/DESIGN.md</code>.</p>
+<p>It carries the press it completed -- same cell, same button, same
+modifiers, <code>action</code> still <code>&quot;press&quot;</code> -- so a handler filters by button
+the way one reading a plain press already does.</p>
+<p>Delivered to <code>on_double_click</code> and never to <code>on_mouse_click</code>: the handler
+name is derived from the class and both dispatch walks read it.  A widget
+defining no <code>on_double_click</code> is skipped, and skipped is what &quot;did not
+claim it&quot; already means there, so the event falls outward to an ancestor
+exactly as an unhandled press does and nothing needs a stub.</p>
+<p><strong>A <code>MouseClickEvent</code>, so that routing costs nothing.</strong>  <a href="#mouseclickeventtranslated"><code>translated()</code></a>
+rebuilds through <code>replace()</code>, which keeps the subclass,
+so the inward coordinate shift, the hit test and the modal reroute all
+work on one of these without knowing it exists.  The price is that
+<code>isinstance(event, MouseClickEvent)</code> is true of it -- relied on in
+<code>Application._handle</code>, and a trap anywhere that meant <em>only</em> a plain
+mouse action.</p>
+<h4 id="doubleclickeventof"><code>DoubleClickEvent.of()</code><a class="anchor" href="#doubleclickeventof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">press</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DoubleClickEvent</span>
+</code></pre>
+<p>The same press, re-raised as the double-click it completed.</p>
+<h3 id="clickoutsideevent"><code>ClickOutsideEvent</code><a class="anchor" href="#clickoutsideevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClickOutsideEvent</span><span class="p">(</span><span class="n">MouseClickEvent</span><span class="p">)</span>
+</code></pre>
+<p>A press that landed outside the modal holding the input.</p>
+<p>Such a press reaches nothing in the tree -- the widgets under it are out
+of reach -- so navkit offers it to the modal itself, in the modal's own
+coordinates (which put it beyond its edges), under <code>on_click_outside</code>.
+Delivered for a button press only, never a wheel, a move, a release or a
+double-click.  What it <em>means</em> is the modal's: navkit dismisses nothing,
+and a modal with no <code>on_click_outside</code> ignores it as it always did.</p>
+<h4 id="clickoutsideeventof"><code>ClickOutsideEvent.of()</code><a class="anchor" href="#clickoutsideeventof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">press</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ClickOutsideEvent</span>
+</code></pre>
+<p>The same press, re-raised as one that missed the modal.</p>
+<h3 id="contextmenuevent"><code>ContextMenuEvent</code><a class="anchor" href="#contextmenuevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ContextMenuEvent</span><span class="p">(</span><span class="n">MouseClickEvent</span><span class="p">)</span>
+</code></pre>
+<p>A right press, offered a second time as a request for a context menu.</p>
+<p>Like <a href="#doubleclickevent"><code>DoubleClickEvent</code></a>, a statement about <em>input</em> raised after the
+press it came from: the press is delivered first, as it always was, so a
+widget that gives the right button a meaning of its own (DOS Navigator's
+panels selected with it) still has it; then this follows the same route
+under <code>on_context_menu</code>.  A widget that took the press for itself
+declines this one by not claiming it.  What a menu <em>is</em> belongs to the
+widget library -- navkit only says where the user asked for one.</p>
+<p>Not raised while a widget holds the mouse capture, nor for a press outside
+the modal.</p>
+<h4 id="contextmenueventof"><code>ContextMenuEvent.of()</code><a class="anchor" href="#contextmenueventof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">press</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ContextMenuEvent</span>
+</code></pre>
+<p>The same press, re-raised as a request for the menu under it.</p>
+<h3 id="resizeevent"><code>ResizeEvent</code><a class="anchor" href="#resizeevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ResizeEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The terminal window changed size.</p>
+<h4 id="resizeeventwidth"><code>ResizeEvent.width</code><a class="anchor" href="#resizeeventwidth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">width</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="resizeeventheight"><code>ResizeEvent.height</code><a class="anchor" href="#resizeeventheight" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">height</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="pasteevent"><code>PasteEvent</code><a class="anchor" href="#pasteevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PasteEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>Text pasted while bracketed paste mode was active.</p>
+<p><em>origin</em> is where it came from: <code>&quot;terminal&quot;</code>, a paste the terminal made
+on its own; <code>&quot;answer&quot;</code>, the terminal's reply to an OSC 52 query; or
+<code>&quot;private&quot;</code>, the application's own copy, pasted because the desktop's
+clipboard could not be read (<a href="application.html#applicationrequest_clipboard"><code>Application.request_clipboard()</code></a>).</p>
+<h4 id="pasteeventtext"><code>PasteEvent.text</code><a class="anchor" href="#pasteeventtext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="pasteeventorigin"><code>PasteEvent.origin</code><a class="anchor" href="#pasteeventorigin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">origin</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'terminal'</span>
+</code></pre>
+<h3 id="modifiersevent"><code>ModifiersEvent</code><a class="anchor" href="#modifiersevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ModifiersEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The set of modifier keys held down changed.</p>
+<p><em>modifiers</em> is what is held now -- some of <code>ctrl</code>, <code>alt</code> and
+<code>shift</code> -- not what changed.  Only a terminal speaking the kitty keyboard
+protocol reports a bare modifier or a release, so on any other this never
+arrives and <a href="application.html#applicationmodifiers"><code>Application.modifiers</code></a> stays empty.  The parser owns
+the state and raises this only when it moves; the application turns it
+into that reactive attribute and dispatches it no further.  See <em>The held
+modifier: the kitty keyboard protocol</em> in <code>navkit/DESIGN.md</code>.</p>
+<h4 id="modifierseventmodifiers"><code>ModifiersEvent.modifiers</code><a class="anchor" href="#modifierseventmodifiers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">modifiers</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h3 id="focusevent"><code>FocusEvent</code><a class="anchor" href="#focusevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FocusEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The terminal's window gained (<em>focused</em>) or lost the focus.</p>
+<p>Sent by a terminal asked for focus reports (<code>CSI ? 1004 h</code>) as
+<code>CSI I</code> and <code>CSI O</code>.  A terminal that does not know them sends
+nothing, so <a href="application.html#applicationterminal_focused"><code>Application.terminal_focused</code></a> stays <code>None</code>,
+unknown, rather than guessing.  Like a <a href="#modifiersevent"><code>ModifiersEvent</code></a> a fact
+the application keeps, offered to no widget.</p>
+<h4 id="focuseventfocused"><code>FocusEvent.focused</code><a class="anchor" href="#focuseventfocused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focused</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h3 id="wakeevent"><code>WakeEvent</code><a class="anchor" href="#wakeevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WakeEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>Internal: wakes the event loop so it can repaint or shut down.</p>
+<h3 id="terminalreplyevent"><code>TerminalReplyEvent</code><a class="anchor" href="#terminalreplyevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TerminalReplyEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The terminal answering a question the application asked it.</p>
+<p><em>kind</em> is which question: <code>&quot;graphics&quot;</code>, the kitty graphics protocol's
+reply (<em>text</em> what came between <code>ESC _ G</code> and <code>ESC \</code>); <code>&quot;da1&quot;</code>,
+Primary Device Attributes (<em>params</em> the numbers after <code>CSI ?</code>);
+<code>&quot;cell&quot;</code>, <code>CSI 16 t</code>'s cell size (<em>params</em> height and width in
+pixels).  The application keeps these to itself, the way it keeps a
+<a href="#modifiersevent"><code>ModifiersEvent</code></a>: no widget is offered one.</p>
+<h4 id="terminalreplyeventkind"><code>TerminalReplyEvent.kind</code><a class="anchor" href="#terminalreplyeventkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="terminalreplyeventparams"><code>TerminalReplyEvent.params</code><a class="anchor" href="#terminalreplyeventparams" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">params</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="terminalreplyeventtext"><code>TerminalReplyEvent.text</code><a class="anchor" href="#terminalreplyeventtext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="handler_name"><code>handler_name()</code><a class="anchor" href="#handler_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">handler_name</span><span class="p">(</span><span class="n">class_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The handler <code>class_name</code> is delivered to: <code>KeyEvent</code> -&gt; <code>on_key</code>.</p>
+<h3 id="emitted"><code>emitted()</code><a class="anchor" href="#emitted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">emitted</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">type</span><span class="p">[</span><span class="n">Event</span><span class="p">]]</span>
+</code></pre>
+<p>Every event <em>cls</em> and its bases declare they emit.</p>
+<p>The counterpart of <a href="reactive.html#declarations"><code>navkit.reactive.declarations()</code></a> for events, and
+the one place a widget's emitted surface is answered for -- a reader, a
+type checker and navml's code generator all ask this rather than looking
+for <code>emit</code> calls.</p>
+<p><strong>It unions over the MRO rather than shadowing</strong>, which is where it parts
+company with <code>declarations()</code>: an override there replaces what it
+inherits, because two declarations of one name are two versions of the
+same attribute.  A subclass that emits something new is <em>adding</em> to what
+its base emits, never replacing it, so a derived component need not name
+its base's events to keep them.</p>
+<h3 id="_normalize"><code>_normalize()</code><a class="anchor" href="#_normalize" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_normalize</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Canonicalise a key spec such as <code>&quot;Ctrl+F10&quot;</code> into <code>&quot;ctrl+f10&quot;</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_camel"><code>_CAMEL</code><a class="anchor" href="#_camel" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CAMEL</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'(?&lt;!^)(?=[A-Z])'</span><span class="p">)</span>
+</code></pre>
+<p>Splits a CamelCase name before each capital that is not the first.</p>
+<h3 id="_key_names"><code>_KEY_NAMES</code><a class="anchor" href="#_key_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KEY_NAMES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">' '</span><span class="p">:</span> <span class="s1">'space'</span><span class="p">,</span> <span class="s1">'+'</span><span class="p">:</span> <span class="s1">'plus'</span><span class="p">}</span>
+</code></pre>
+<p>Keys whose <code>key</code> a spec cannot spell, and the name they go by instead.
+A spec may hold no blank, and <code>+</code> is what joins a modifier to its key,
+so <code>&quot;ctrl++&quot;</code> would parse as nothing.  The <code>key</code> itself is unchanged
+-- it is what types -- and only <a href="#keyeventname"><code>KeyEvent.name</code></a> reads this.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="database.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="glyphs.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/events.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

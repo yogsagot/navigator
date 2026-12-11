@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="hr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programerski vodiči - Navigator</title>
+<meta name="description" content="Svaki vodič ima malo proze i mnogo koda. Prvi ih put čitajte redom: svaki se nadovezuje na prethodne. Nazivi vode u referentni priručnik knjižnice.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/hr/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Programerski vodiči</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../hr/index.html"><span class="hot">S</span>adržaj</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalacija</a>
+    <a href="index.html"><span class="hot">V</span>odiči</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferenca</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ezik</summary>
+      <ul class="menubox">
+<li><a href="../en/index.html" lang="en">English</a></li>
+<li><a href="../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../he/index.html" lang="he">עברית</a></li>
+<li><a href="../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../es/index.html" lang="es">Español</a></li>
+<li><a href="../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/index.html" lang="bg">Български</a></li>
+<li><a href="index.html" lang="hr" aria-current="true">Hrvatski</a></li>
+<li><a href="../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemski font stalne širine</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sadržaj</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sadržaj">
+    <div class="frame">
+      <p class="caption">Sadržaj</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Za programere</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html" aria-current="page">Programerski vodiči</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Pregled</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Petlja događaja</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgeti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktivne vrijednosti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Događaji, naredbe i tipke</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stilske tablice</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Jezik .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponente</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dijaloški okviri i kontrole</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Prozori i izbornici</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgeti iz Pythona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Baza podataka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Prijevod i tekst zdesna nalijevo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Unutar Navigatora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Pisanje dodatka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testiranje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Referentni priručnik knjižnice</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Programerski vodiči</h1>
+<p class="note" lang="hr">Engleska stranica promijenila se nakon prijevoda ove stranice; prijevod je možda zastario.</p>
+<article>
+<p>Svaki vodič ima malo proze i mnogo koda. Prvi ih put čitajte redom: svaki se nadovezuje na prethodne.
+Nazivi vode u <a href="../../reference/index.html">referentni priručnik knjižnice</a>.</p>
+<h2 id="navkit-jezgra-aplikacije">navkit: jezgra aplikacije<a class="anchor" href="#navkit-jezgra-aplikacije" aria-hidden="true">§</a></h2>
+<ol>
+<li><a href="01-overview.html">Pregled</a> -- tri sloja, repozitorij, prva aplikacija</li>
+<li><a href="02-event-loop.html">Petlja događaja</a> -- jedna asyncio petlja, skupine, efekti, okviri, zadaci i niti</li>
+<li><a href="03-widgets.html">Widgeti</a> -- geometrija, iscrtavanje, fokus, unos, stablo widgeta i njegov životni ciklus</li>
+<li><a href="04-reactive.html">Reaktivne vrijednosti</a> -- <code>reactive</code>, <code>computed</code>, <code>effect</code> i vezanja</li>
+<li><a href="05-events-commands-keys.html">Događaji, naredbe i tipke</a> -- odašiljanje događaja, naredbe, tablice tipki, traka
+tipki</li>
+<li><a href="06-stylesheets.html">Stilske tablice</a> -- <code>.nss</code>, kaskada, dijelovi i stilska svojstva</li>
+</ol>
+<h2 id="navml-označavanje-i-knjižnica-widgeta">navml: označavanje i knjižnica widgeta<a class="anchor" href="#navml-ozna%C4%8Davanje-i-knji%C5%BEnica-widgeta" aria-hidden="true">§</a></h2>
+<ol start="7">
+<li><a href="07-nml-syntax.html">Jezik <code>.nml</code></a> -- dokument od vrha do dna</li>
+<li><a href="08-components.html">Komponente</a> -- polovice u označavanju i u Pythonu, <code>navml build</code>, mixini</li>
+<li><a href="09-dialogs-and-controls.html">Dijaloški okviri i kontrole</a> -- izrada dijaloškog okvira, pokretanje, čitanje odgovora</li>
+<li><a href="10-windows-and-menus.html">Prozori i izbornici</a> -- radna površina, prozori, traka izbornika, kontekstni izbornici</li>
+<li><a href="11-widgets-from-python.html">Widgeti iz Pythona</a> -- stvaranje, mijenjanje, vezanje, uklanjanje i zatvaranje u kodu</li>
+<li><a href="12-database.html">Baza podataka</a> -- modeli, upiti i dokumenti modela</li>
+<li><a href="13-i18n.html">Prijevod i tekst zdesna nalijevo</a> -- <code>tr</code>, katalozi, iscrtavanje teksta sigurno za bidi</li>
+</ol>
+<h2 id="navigator-upravitelj-datoteka">Navigator: upravitelj datoteka<a class="anchor" href="#navigator-upravitelj-datoteka" aria-hidden="true">§</a></h2>
+<ol start="14">
+<li><a href="14-navigator-app.html">Unutar Navigatora</a> -- aplikacija, ploče, naredbe, postavke, operacije nad datotekama, pogoni</li>
+<li><a href="15-plugins.html">Pisanje dodatka</a> -- dodatak od <code>plugin.toml</code> do registrirane naredbe</li>
+<li><a href="16-testing.html">Testiranje</a> -- pokretanje aplikacije bez zaslona i provjere nad njom</li>
+</ol>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../hr/index.html" data-key="F1"><span class="key">1</span>Pomoć</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalacija</a>
+<a href="01-overview.html" data-key="F4" rel="next"><span class="key">4</span>Sljedeća</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/hr/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Izvorni kod</a>
+</footer>
+</body>
+</html>

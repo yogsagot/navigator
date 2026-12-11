@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="gl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon S3 - Navigator</title>
+<meta name="description" content="The S3 plugin opens buckets in a panel: on Amazon S3, or on any service that speaks its protocol, such as MinIO, Ceph, Cloudflare R2, Backblaze B2, Wasabi or DigitalOcean Spaces. Browse them, view...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/gl/plugin_s3/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_s3/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_s3/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_s3/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_s3/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_s3/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_s3/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_s3/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_s3/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_s3/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_s3/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_s3/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_s3/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_s3/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_s3/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_s3/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_s3/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_s3/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_s3/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_s3/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_s3/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_s3/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_s3/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_s3/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_s3/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_s3/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_s3/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_s3/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_s3/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_s3/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_s3/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_s3/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_s3/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_s3/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_s3/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_s3/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_s3/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_s3/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_s3/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_s3/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_s3/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_s3/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_s3/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_s3/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_s3/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_s3/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_s3/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_s3/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_s3/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_s3/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_s3/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_s3/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_s3/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_s3/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_s3/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_s3/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_s3/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_s3/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_s3/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_s3/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_s3/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_s3/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_s3/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_s3/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Amazon S3</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">C</span>ontido</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalación</a>
+    <a href="../../dev/guides/gl/index.html"><span class="hot">G</span>uías</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">I</span>dioma</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_s3/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_s3/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_s3/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_s3/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_s3/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_s3/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_s3/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_s3/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_s3/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_s3/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_s3/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_s3/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_s3/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_s3/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_s3/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_s3/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_s3/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_s3/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_s3/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_s3/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_s3/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_s3/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_s3/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_s3/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_s3/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_s3/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_s3/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_s3/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_s3/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_s3/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_s3/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_s3/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_s3/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_s3/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_s3/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_s3/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_s3/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_s3/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_s3/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_s3/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_s3/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_s3/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_s3/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_s3/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_s3/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_s3/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_s3/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_s3/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_s3/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_s3/index.html" lang="be">Беларуская</a></li>
+<li><a href="index.html" lang="gl" aria-current="true">Galego</a></li>
+<li><a href="../../eu/plugin_s3/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_s3/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_s3/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_s3/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_s3/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_s3/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_s3/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_s3/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_s3/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_s3/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_s3/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_s3/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">T</span>ipo de letra</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> O tipo de letra de ancho fixo do sistema</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contido</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contido">
+    <div class="frame">
+      <p class="caption">Contido</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Axuda de Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ficheiros e directorios</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneis</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operacións con ficheiros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arquivos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Comparar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Árbores de directorios</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Lugares distintos do disco</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Traballar como root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Conexións</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Marcadores</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ver ficheiros e modificalos</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">O visor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">O editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Traballar con Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">A liña de ordes e a consola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Iniciar Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Xanelas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Caixas de diálogo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Copiar e pegar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Configuración</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Teclas e cores</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">O menú de usuario e as asociacións de ficheiros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Complementos</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ferramentas</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">A calculadora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilidades</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">O xogo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Axuda sobre a axuda</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Complementos</span></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Amazon S3</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#opening-a-bucket">Opening a bucket</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#what-is-shown">What is shown</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#when-it-fails">When it fails</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Cifrado</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Cliente API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Cliente IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Lista de procesos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Proxectos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Servidores de linguaxe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Servizos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Tamaño dos directorios</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Vista previa dividida</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Amazon S3</h1>
+<p class="note" lang="gl">Esta páxina aínda non está traducida; móstrase en inglés.</p>
+<article>
+<p>The S3 plugin opens buckets in a panel: on Amazon S3, or on any service that speaks its protocol, such as MinIO,
+Ceph, Cloudflare R2, Backblaze B2, Wasabi or DigitalOcean Spaces. Browse them, view and edit files, and copy files in
+and out with <kbd>F5</kbd>. It needs the <code>boto3</code> Python package, which installing the plugin brings.</p>
+<h2 id="opening-a-bucket">Opening a bucket<a class="anchor" href="#opening-a-bucket" aria-hidden="true">§</a></h2>
+<p><code>Utilities &gt; Link &gt; S3 (Amazon S3)...</code> (or <em>S3</em> under <em>Link</em> in the <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> box) opens a link manager
+like the other protocols' (Help's <em>Connections</em> page), with these lines:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Endpoint</em></td>
+<td>The service's address. A new link starts with Amazon's, <code>s3.amazonaws.com</code>; a regional one such as <code>s3.eu-west-1.amazonaws.com</code> works too. Any other address, such as <code>minio.lan:9000</code>, is a service of its own</td>
+</tr>
+<tr>
+<td><em>Access key</em></td>
+<td>Who you are. Empty uses the AWS credentials already set up (the environment, <code>~/.aws</code>, an instance's role); the name of a <code>~/.aws</code> profile uses that profile; anything else is an access key ID, and its secret key is asked for as a password</td>
+</tr>
+<tr>
+<td><em>Bucket/dir</em></td>
+<td>The bucket, and a directory inside it, where the panel starts. Empty lists the buckets</td>
+</tr>
+<tr>
+<td><em>Encrypt with TLS (HTTPS)</em></td>
+<td>Ticked, the service is reached over HTTPS (<code>s3://</code>); unticked, over plain HTTP (<code>s3+http://</code>), as a MinIO on the next machine often is</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The secret key can be kept in the desktop's keyring when it is asked for; it is never written anywhere else.</p>
+<p>From the command line: <code>nav s3://s3.amazonaws.com/bucket/dir</code>, or <code>nav s3+http://KEY@minio.lan:9000/bucket</code>.</p>
+<h2 id="what-is-shown">What is shown<a class="anchor" href="#what-is-shown" aria-hidden="true">§</a></h2>
+<p>The root lists the account's buckets. A key that may not list them can still open a bucket by name. Inside a
+bucket, directories are the objects' prefixes up to a <code>/</code>.</p>
+<ul>
+<li>A file is uploaded whole when it is copied in: a large one goes up in parts as it is read.</li>
+<li>Renaming a file copies it on the server and deletes the original. A directory is copied and then deleted.</li>
+<li>Objects have no permissions, owners or links to set, and their time is when they were uploaded.</li>
+</ul>
+<h2 id="when-it-fails">When it fails<a class="anchor" href="#when-it-fails" aria-hidden="true">§</a></h2>
+<p>An endpoint that cannot be reached closes the connection, and the panel goes back to the disk. A wrong secret key is
+asked for again. With no credentials at all, Navigator says to give an access key or set one up in <code>~/.aws</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Axuda</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalación</a>
+<a href="../help.html" data-key="F3" rel="previous"><span class="key">3</span>Anterior</a>
+<a href="../plugin_assistant/index.html" data-key="F4" rel="next"><span class="key">4</span>Seguinte</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/s3/navigator_plugin_s3/docs/en/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Código fonte</a>
+</footer>
+</body>
+</html>

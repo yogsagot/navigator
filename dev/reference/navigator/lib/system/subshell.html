@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.subshell - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/subshell.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/subshell.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.subshell</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="diskinfo.html">diskinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="elevate.html">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gio.html">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="job.html">job</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rootservices/index.html">rootservices</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="subshell.html" aria-current="page">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="title.html">title</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="udisks.html">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.subshell</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/subshell.py" rel="noopener" class="external"><code>navigator/lib/system/subshell.py</code></a></p>
+<p>The shell behind the command line: one, long-lived, and its prompt held back.</p>
+<p>DOS Navigator ran each command line by quitting to its loader, which handed the
+string to <code>COMSPEC /C</code> and restarted the file manager afterwards
+(<code>RUNCMD.INC</code>'s <code>ExecString</code>, <code>DN.ASM</code>).  The current directory survived
+the round trip because DOS kept it globally, so a <code>cd</code> typed on the command
+line moved the panel the file manager came back to.  A POSIX process cannot
+change its parent's directory, so the nearest thing that keeps that property is
+a shell that outlives every command: the user's <code>$SHELL</code>, on the console's
+pty, with their own rc files loaded -- aliases, functions and variables
+included -- and one hook added after them.</p>
+<p><strong>The hook is how the shell talks back.</strong>  Before every prompt it prints a
+private OSC carrying the last command's status and the shell's <code>$PWD</code>, and it
+brackets the prompt itself between two more.  So Navigator learns</p>
+<ul>
+<li><em>when a command finished</em>, which is when the panels come back;</li>
+<li><em>where the shell is</em>, which is how a typed <code>cd</code> moves the active panel;</li>
+<li><em>which bytes are the prompt</em>, which are <strong>held back</strong> rather than painted.
+The command line is the prompt the user types at; a second one sitting in the
+console would be a lie about where the keys go.  The held-back prompt is
+what the command line shows, and it is painted into the console only when
+a command is sent, immediately before the shell echoes it, so the console
+log reads <code>user@host:~$ ls</code> -- the shape of DOS Navigator's
+<code>DosWrite(ActiveDir + &#x27;&gt;&#x27; + S)</code>, with the user's own prompt in it.</li>
+</ul>
+<p><strong>The prompt is the user's</strong>, bracketed rather than replaced: the hook keeps
+whatever <code>PS1</code> the rc files or a prompt command set, and puts the two marks
+around it, so the shell does every expansion -- <code>\w</code>, colours, a git
+segment -- exactly as it would in a plain terminal.  DOS Navigator ignored
+<code>PROMPT</code> and drew <code>&lt;dir&gt;&gt;</code>; that is the one departure, taken on purpose,
+and it survives as the fallback for a shell with no prompt of its own and for
+<code>sh</code>, which has no hook to bracket one with.</p>
+<p>Each mark is <code>ESC ] 6973 ; &lt;nonce&gt; ; &lt;kind&gt; [; &lt;data&gt;] BEL</code>.  The nonce is
+random per shell, so a program that happens to print something mark-shaped --
+a nested shell with the same rc, a <code>cat</code> of this file -- cannot forge a
+finished command.  A mark with a foreign nonce is not a mark and goes to the
+screen, where the emulator drops an OSC it does not know.</p>
+<p><strong>The directory flows both ways.</strong>  The shell tells Navigator where it is after
+every command; Navigator tells the shell where the active panel is before one,
+with a <em>silent</em> <code>cd</code>: a leading space keeps it out of the history, and
+everything the shell prints until its next prompt is swallowed.  Only when the
+two differ, so an ordinary command costs no extra round trip.  The same <code>cd</code>
+is sent whenever the active panel moves while the shell is idle
+(<a href="#subshellsync"><code>Subshell.sync()</code></a>), which is what keeps the prompt on the command line
+naming the panel's directory.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="commandfinished"><code>CommandFinished</code><a class="anchor" href="#commandfinished" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandFinished</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The shell is back at its prompt after a command the command line sent.</p>
+<p>Posted to the application rather than called from the pty's reader, so
+whatever it changes -- the panels coming back, the focus, a panel's
+directory -- is dispatched and painted with a batch like any keystroke.</p>
+<h4 id="commandfinishedstatus"><code>CommandFinished.status</code><a class="anchor" href="#commandfinishedstatus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">status</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="commandfinishedcwd"><code>CommandFinished.cwd</code><a class="anchor" href="#commandfinishedcwd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="historyready"><code>HistoryReady</code><a class="anchor" href="#historyready" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HistoryReady</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The shell's history, newest first, for Up on the idle console.</p>
+<h4 id="historyreadyentries"><code>HistoryReady.entries</code><a class="anchor" href="#historyreadyentries" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">entries</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h3 id="historychosen"><code>HistoryChosen</code><a class="anchor" href="#historychosen" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HistoryChosen</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>What atuin's search handed back: empty if it was cancelled.</p>
+<h4 id="historychosentext"><code>HistoryChosen.text</code><a class="anchor" href="#historychosentext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="pickchosen"><code>PickChosen</code><a class="anchor" href="#pickchosen" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PickChosen</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>What fzf handed back (<a href="#subshellpick"><code>Subshell.pick()</code></a>): a line a choice, empty if
+it was cancelled.</p>
+<h4 id="pickchosentext"><code>PickChosen.text</code><a class="anchor" href="#pickchosentext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="completionsready"><code>CompletionsReady</code><a class="anchor" href="#completionsready" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CompletionsReady</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The shell answered Tab: <em>candidates</em> for <code>line[start:point]</code>.</p>
+<p>Posted, like <a href="#commandfinished"><code>CommandFinished</code></a>, so it is applied in a batch.  It
+carries the line and caret it was asked about, and is dropped if the
+command line has moved on since.</p>
+<h4 id="completionsreadyline"><code>CompletionsReady.line</code><a class="anchor" href="#completionsreadyline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="completionsreadypoint"><code>CompletionsReady.point</code><a class="anchor" href="#completionsreadypoint" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">point</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="completionsreadystart"><code>CompletionsReady.start</code><a class="anchor" href="#completionsreadystart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">start</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="completionsreadycandidates"><code>CompletionsReady.candidates</code><a class="anchor" href="#completionsreadycandidates" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">candidates</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h3 id="subshell"><code>Subshell</code><a class="anchor" href="#subshell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Subshell</span>
+</code></pre>
+<p>The user's shell on a pty, driven by the command line.</p>
+<p><em>screen</em> is the console's; everything the shell prints goes there except
+the marks and the prompt.  <em>on_output</em> is called after anything reached
+the screen, which is the console bumping its revision.  <em>on_finished</em> is
+called with the status and the shell's directory when a command the
+command line sent is done; <em>on_exit</em> when the shell itself goes, after
+which the next command starts another.  <em>on_prompt</em> is called with every
+prompt the shell prints, held back as it is, and the directory it was
+printed in.  <em>on_busy</em> is called with <a href="#subshellbusy"><code>busy</code></a> whenever it changes.</p>
+<h4 id="subshellpicks"><code>Subshell.PICKS</code><a class="anchor" href="#subshellpicks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">PICKS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'history'</span><span class="p">,</span> <span class="s1">'directories'</span><span class="p">,</span> <span class="s1">'cd'</span><span class="p">,</span> <span class="s1">'files'</span><span class="p">)</span>
+</code></pre>
+<p>What <a href="#subshellpick"><code>pick()</code></a> can run fzf over.</p>
+<h4 id="subshell__init__"><code>Subshell.__init__()</code><a class="anchor" href="#subshell__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">screen</span><span class="p">:</span> <span class="n">ConsoleScreen</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">shell</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on_output</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on_finished</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on_exit</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on_prompt</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">on_busy</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bool</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="subshellis_running"><code>Subshell.is_running</code><a class="anchor" href="#subshellis_running" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_running</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the shell's process is running.</p>
+<h4 id="subshellcatching_up"><code>Subshell.catching_up</code><a class="anchor" href="#subshellcatching_up" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">catching_up</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A <a href="#subshellsync"><code>sync()</code></a> is on its way: the next prompt is printed where it asked.</p>
+<h4 id="subshellstart"><code>Subshell.start()</code><a class="anchor" href="#subshellstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Start the shell if it is not running already.</p>
+<h4 id="subshell_new_nonce"><code>Subshell._new_nonce()</code><a class="anchor" href="#subshell_new_nonce" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_new_nonce</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A new shell's nonce, and the pattern its marks are found by.</p>
+<h4 id="subshell_started_as"><code>Subshell._started_as()</code><a class="anchor" href="#subshell_started_as" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_started_as</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What a new shell named <em>name</em> can do, and nothing of the last one's state.</p>
+<h4 id="subshellheld_prompt"><code>Subshell.held_prompt</code><a class="anchor" href="#subshellheld_prompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">held_prompt</span><span class="p">:</span> <span class="nb">bytes</span>
+</code></pre>
+<p>The prompt last held back from the screen: what the command line shows.</p>
+<h4 id="subshellstop"><code>Subshell.stop()</code><a class="anchor" href="#subshellstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>End the shell, and forget everything waiting on it.</p>
+<h4 id="subshellset_size"><code>Subshell.set_size()</code><a class="anchor" href="#subshellset_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_size</span><span class="p">(</span><span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Tell the shell's terminal it is <em>columns</em> by <em>lines</em>.</p>
+<h4 id="subshellwrite"><code>Subshell.write()</code><a class="anchor" href="#subshellwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Type <em>data</em> at whatever is running -- a key while a command runs.</p>
+<h4 id="subshellpaste"><code>Subshell.paste()</code><a class="anchor" href="#subshellpaste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">paste</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Paste <em>text</em> at whatever is running, bracketed if it asked for that.</p>
+<h4 id="subshellrun"><code>Subshell.run()</code><a class="anchor" href="#subshellrun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run <em>command</em> in <em>cwd</em>, starting the shell if it has to be.</p>
+<p>Sent at once if the shell is at its prompt, and queued until it is
+otherwise -- which is every time on the first command, while the rc
+files are still loading.</p>
+<h4 id="subshellcomplete"><code>Subshell.complete()</code><a class="anchor" href="#subshellcomplete" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">complete</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">point</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask the shell what the word at <em>point</em> in <em>line</em> could become.</p>
+<p>Asked silently, like the <code>cd</code>: the query never reaches the history
+or the screen.  <em>callback</em> is called with where the word starts and
+the candidates, once, when the shell answers -- in <em>cwd</em>, where the
+command would run.  False, and no callback, if the shell cannot be
+asked: not running, running a command, or a shell with no hook.</p>
+<h4 id="subshellset_environment"><code>Subshell.set_environment()</code><a class="anchor" href="#subshellset_environment" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_environment</span><span class="p">(</span><span class="n">changes</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Tell the running shell what Utilities &gt; Edit environment changed:
+a line it runs unseen, as the <code>cd</code> is -- <code>export</code> and <code>unset</code>.
+Only a shell with Navigator's hook in it is told, and that is bash or
+zsh whatever <code>$SHELL</code> says: a fish user's command line runs bash
+(<a href="#command_shell"><code>command_shell()</code></a>), which fish's <code>set -gx</code> would only make
+complain.  Another keeps its copy until it starts again, when it takes
+Navigator's own.  False if it was not told.</p>
+<h4 id="subshellhistory"><code>Subshell.history()</code><a class="anchor" href="#subshellhistory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">history</span><span class="p">(</span><span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask for the shell's history, newest first -- what readline's Up walks.</p>
+<p>Silent, like <a href="#subshellcomplete"><code>complete()</code></a>.  False if the shell cannot be asked.</p>
+<h4 id="subshellsearch_history"><code>Subshell.search_history()</code><a class="anchor" href="#subshellsearch_history" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">search_history</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">args</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Run atuin's search on the console, as the user's Up or Ctrl+R would.</p>
+<p>Its interface is drawn on the console and gets every key while it runs
+-- <a href="#subshellbusy"><code>busy</code></a> is set, as for a command -- but the line that started
+it is never shown and its end finishes no command.  <em>callback</em> gets
+what was chosen: empty if the search was cancelled, and prefixed
+<code>__atuin_accept__:</code> if the user asked for it to run at once.</p>
+<h4 id="subshellpick"><code>Subshell.pick()</code><a class="anchor" href="#subshellpick" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pick</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="kc">None</span><span class="p">],</span> <span class="n">listing</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Run fzf on the console over <em>kind</em> (<a href="#subshellpicks"><code>PICKS</code></a>), <em>line</em> its query.</p>
+<p>Run as <a href="#subshellsearch_history"><code>search_history()</code></a> runs atuin: drawn on the console with
+every key while it runs, the line that started it never shown.
+<em>listing</em> is a file of Navigator's own entries, put before the shell's
+(<code>history</code>) or after zoxide's (<code>directories</code>).  <em>callback</em> gets
+what fzf printed -- a line for each choice, empty if it was cancelled.
+False if the shell cannot run it: no fzf, or no hook to run it with.</p>
+<h4 id="subshellscratch"><code>Subshell.scratch()</code><a class="anchor" href="#subshellscratch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scratch</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where a file this shell alone reads -- a <a href="#subshellpick"><code>pick()</code></a> listing -- may
+be written: its own private directory, gone with it.  None while no
+shell runs.</p>
+<h4 id="subshellsync"><code>Subshell.sync()</code><a class="anchor" href="#subshellsync" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sync</span><span class="p">(</span><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Send the shell to <em>cwd</em> silently, so its next prompt is printed there.</p>
+<p>At once if it is idle, and otherwise at its next prompt: a running
+command owns the shell, and one that has not started yet has no
+prompt to print.  The prompt that follows is what reaches
+<em>on_prompt</em>.</p>
+<h4 id="subshellbusy"><code>Subshell.busy</code><a class="anchor" href="#subshellbusy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">busy</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A command the command line sent is running.</p>
+<h4 id="subshellpark"><code>Subshell.park()</code><a class="anchor" href="#subshellpark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">park</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep what the shell prints from now on, unpainted, until
+<a href="#subshellunpark"><code>unpark()</code></a> -- the user's shell while the console is root's
+(<code>Console.go_root</code>), so a background job of its own finishing
+does not land among the root shell's output.</p>
+<h4 id="subshellunpark"><code>Subshell.unpark()</code><a class="anchor" href="#subshellunpark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unpark</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What the shell printed while parked, painted now, in order, and
+read as it would have been then: its marks, its held-back prompt.</p>
+<h4 id="subshellparked"><code>Subshell.parked</code><a class="anchor" href="#subshellparked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">parked</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the shell's output is being kept back (<a href="#subshellpark"><code>park()</code></a>).</p>
+<h4 id="subshellparked_dropped"><code>Subshell.parked_dropped</code><a class="anchor" href="#subshellparked_dropped" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">parked_dropped</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Bytes the shell printed while parked that were not kept: the
+oldest, past <a href="#_parked_limit"><code>_PARKED_LIMIT</code></a>.</p>
+<h4 id="subshellstart_relay"><code>Subshell.start_relay()</code><a class="anchor" href="#subshellstart_relay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start_relay</span><span class="p">(</span><span class="n">relay</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Lend the shell the real terminal: Midnight Commander's subshell.</p>
+<p>From now on whatever the console would show -- the prompt included,
+which is no longer held back -- also goes to <em>relay</em>, and the keys
+come from <a href="#subshellrelay_input"><code>relay_input()</code></a>.  The real terminal answers the
+program's queries itself, so the screen stops answering them.  An idle
+shell's prompt is shown at once, unless it is the last thing the
+terminal already shows.</p>
+<h4 id="subshell_relay_prompt"><code>Subshell._relay_prompt()</code><a class="anchor" href="#subshell_relay_prompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_relay_prompt</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show the held-back prompt on the real terminal, once.</p>
+<h4 id="subshellstop_relay"><code>Subshell.stop_relay()</code><a class="anchor" href="#subshellstop_relay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop_relay</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take the real terminal back from the shell.</p>
+<p>A line typed at the prompt and not entered is cleared from the
+shell's editor (Ctrl+E, Ctrl+U -- end of line, then kill it back to
+the start, in both bash and zsh), so the next command the command
+line sends is not appended to it.</p>
+<h4 id="subshellrelay_input"><code>Subshell.relay_input()</code><a class="anchor" href="#subshellrelay_input" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">relay_input</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keys typed at the real terminal while the shell has it.</p>
+<p>A line entered at the prompt starts something this side did not send,
+so the shell is not taken to be ready again until its next prompt.</p>
+<h3 id="rootsubshell"><code>RootSubshell</code><a class="anchor" href="#rootsubshell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RootSubshell</span><span class="p">(</span><span class="n">Subshell</span><span class="p">)</span>
+</code></pre>
+<p>The console's shell as root (Utilities &gt; <em>Elevate root access</em>).</p>
+<p>The root helper starts it -- root's own login shell, its environment and
+rc files, with the same hook -- on a pty it hands the master of back
+(<code>roothelper._Helper.console</code>), so everything a <a href="#subshell"><code>Subshell</code></a> does
+works on it unchanged.  Started in two halves, because asking the helper
+waits: <a href="#rootsubshellopen"><code>open()</code></a> on a thread, <a href="#rootsubshellattach"><code>attach()</code></a> on the loop.  It holds
+root access open while it lives (<code>ELEVATION.hold</code>), and is never
+restarted by <a href="#subshellrun"><code>run()</code></a>: one that ended is the user's shell's turn again.</p>
+<h4 id="rootsubshell__init__"><code>RootSubshell.__init__()</code><a class="anchor" href="#rootsubshell__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">screen</span><span class="p">:</span> <span class="n">ConsoleScreen</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="rootsubshellopen"><code>RootSubshell.open()</code><a class="anchor" href="#rootsubshellopen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">(</span><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Ask the helper for the shell: its pid, pty master and name.
+Blocking: on a thread.  Raises <code>OSError</code>.</p>
+<h4 id="rootsubshellattach"><code>RootSubshell.attach()</code><a class="anchor" href="#rootsubshellattach" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">attach</span><span class="p">(</span><span class="n">pid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">fd</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Start reading the shell <a href="#rootsubshellopen"><code>open()</code></a> was given, on the loop.</p>
+<h4 id="rootsubshellstart"><code>RootSubshell.start()</code><a class="anchor" href="#rootsubshellstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Never from here: <a href="#rootsubshellopen"><code>open()</code></a> and <a href="#rootsubshellattach"><code>attach()</code></a> start it.</p>
+<h4 id="rootsubshell_hang_up"><code>RootSubshell._hang_up()</code><a class="anchor" href="#rootsubshell_hang_up" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_hang_up</span><span class="p">(</span><span class="n">pid</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The helper told to end <em>pid</em>, off the loop: the master let go of
+hangs it up already, this makes sure.</p>
+<h4 id="rootsubshellstop"><code>RootSubshell.stop()</code><a class="anchor" href="#rootsubshellstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#subshellstop"><code>Subshell.stop</code></a>:</em></p>
+<p>End the shell, and forget everything waiting on it.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="command_shell"><code>command_shell()</code><a class="anchor" href="#command_shell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_shell</span><span class="p">(</span><span class="n">shell</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The shell a command runs in: <em>shell</em> (else <code>$SHELL</code>) if it is one
+the hook knows -- bash, zsh, sh, dash -- else bash if it is installed,
+else <code>/bin/sh</code>.  So a command means the same wherever it is run: on the
+command line's shell, or in a window of its own (<code>sh -c</code>).</p>
+<h3 id="shell_argv"><code>shell_argv()</code><a class="anchor" href="#shell_argv" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shell_argv</span><span class="p">(</span><span class="n">shell</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">nonce</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">feeds_zoxide</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The command line and extra environment that start <em>shell</em> with the hook.</p>
+<p>The rc files are written into <em>directory</em>.  bash and zsh are integrated in
+their own terms; anything else -- fish, tcsh -- has no hook written for
+it, so bash stands in if it is installed and a POSIX <code>sh</code> otherwise.</p>
+<h3 id="shell_word"><code>shell_word()</code><a class="anchor" href="#shell_word" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shell_word</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">point</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The word at <em>point</em> in <em>line</em> as a POSIX shell reads it: where it
+starts in <em>line</em>, its text with <code>\</code> escapes and quotes taken off, and
+its index among the words before <em>point</em>.  A blank escaped or quoted is
+part of the word (<code>my\ dir/</code>, <code>&#x27;my dir/</code>); an unclosed quote runs to
+<em>point</em>, as a word being typed does.  After a blank the word is empty,
+starting at <em>point</em>.</p>
+<h3 id="_decode_list"><code>_decode_list()</code><a class="anchor" href="#_decode_list" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_decode_list</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A mark's base64 of NUL-separated strings, or None if it is not one.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="mark"><code>MARK</code><a class="anchor" href="#mark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MARK</span> <span class="o">=</span> <span class="mi">6973</span>
+</code></pre>
+<p>The OSC number the marks are carried under.  Private: no terminal assigns it.</p>
+<h3 id="_mark_limit"><code>_MARK_LIMIT</code><a class="anchor" href="#_mark_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MARK_LIMIT</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">*</span> <span class="mi">1024</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>How long one of our own marks may grow while it waits for its end.  A
+history or completion answer is a single mark of base64 and can run to a
+few hundred kilobytes, arriving over many reads.</p>
+<h3 id="_paste_on"><code>_PASTE_ON</code><a class="anchor" href="#_paste_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PASTE_ON</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?2004h'</span>
+</code></pre>
+<p>Bracketed paste on and off, as the shell's line editor announces them.</p>
+<h3 id="_line_editor_variables"><code>_LINE_EDITOR_VARIABLES</code><a class="anchor" href="#_line_editor_variables" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LINE_EDITOR_VARIABLES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'READLINE_LINE'</span><span class="p">,</span> <span class="s1">'READLINE_POINT'</span><span class="p">,</span> <span class="s1">'READLINE_MARK'</span><span class="p">,</span> <span class="s1">'COMP_LINE'</span><span class="p">,</span> <span class="s1">'COMP_POINT...</span>
+</code></pre>
+<p>What bash sets only while a <code>bind -x</code> binding or a completion function
+runs -- and exports to whatever is started from there, which is <code>nav</code>
+itself when atuin's search runs it with <code>enter_accept</code>.  Inherited by the
+shell, they tell bash-preexec that every command is a keybinding, so its
+<code>preexec</code> never fires and atuin records nothing.</p>
+<h3 id="_bash_complete"><code>_BASH_COMPLETE</code><a class="anchor" href="#_bash_complete" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BASH_COMPLETE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_complete() {</span><span class="se">\n</span><span class="s1"> local line point left cur cmd spec func</span><span class="se">\n</span><span class="s1"> line=$(prin...</span>
+</code></pre>
+<p>Tab on the command line, answered by bash: the candidates for the word at the
+caret, as readline would find them.  <code>$1</code> is the line in base64 and <code>$2</code>
+the caret; the answer is a <code>C</code> mark carrying where the word starts and the
+candidates, NUL-separated and in base64, so nothing in them can end the mark.
+Words are split on blanks, which is readline's split for everything but
+quoted text.  The first word is a command -- <code>compgen -c</code> knows aliases,
+functions and builtins as well as <code>PATH</code> -- and every later one goes to the
+command's own completion: the <code>complete</code> spec, loaded on demand when
+bash-completion is installed, and a <code>-F</code> function called the way readline
+calls it.  Files are the fallback, as they are for readline.</p>
+<h3 id="_zsh_complete"><code>_ZSH_COMPLETE</code><a class="anchor" href="#_zsh_complete" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ZSH_COMPLETE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_complete() {</span><span class="se">\n</span><span class="s1"> local line=$(print -rn -- $1 | base64 -d 2&gt;/dev/null)...</span>
+</code></pre>
+<p>The same for zsh, which cannot be asked what its own completion system
+would offer -- compsys runs only inside the line editor, on a line it is
+editing -- so this is the two things the shell <em>can</em> be asked: which
+commands it knows, and which files a word names.</p>
+<h3 id="_bash_history"><code>_BASH_HISTORY</code><a class="anchor" href="#_bash_history" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BASH_HISTORY</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_forget() {</span><span class="se">\n</span><span class="s1"> local re=</span><span class="se">\'</span><span class="s1">^ *([0-9]+)[ *] </span><span class="se">\'</span><span class="s1"> last</span><span class="se">\n</span><span class="s1"> last=$(HISTTIMEFOR...</span>
+</code></pre>
+<p>Up on the idle console, answered by bash.  <code>__nav_history</code> is the shell's
+own history, newest first, as an <code>H</code> mark -- what readline's Up walks.
+<code>__nav_atuin</code> is what atuin's Up and Ctrl+R bindings run, run the same
+way: its interface on the terminal, the chosen command on the swapped
+descriptor, handed back as an <code>R</code> mark.  The <code>O</code> mark before it is where
+the console starts showing, so the line that ran it is never seen.
+<code>__nav_keys</code> says, once, which of the two the user's Up and Ctrl+R are,
+from <code>bind -X</code>: bash 5.3 prints its bindings <code>&quot;\e[A&quot; &quot;command&quot;</code>, without
+the colon earlier ones put after the key.  <code>__nav_forget</code> drops the line just run if it began with a space, which
+<code>ignorespace</code> would have kept out -- but bash-preexec strips that from
+<code>HISTCONTROL</code>, because it reads the command from <code>history 1</code>, so every
+silent line would be in the history.  Dropped at the next prompt, first,
+it is gone before a prompt command's <code>history -a</code> writes it out and after
+preexec has read it.</p>
+<h3 id="_zsh_history"><code>_ZSH_HISTORY</code><a class="anchor" href="#_zsh_history" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ZSH_HISTORY</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_history() {</span><span class="se">\n</span><span class="s1"> local -a entries</span><span class="se">\n</span><span class="s1"> entries=("${(@f)$(fc -lnr -1000 2&gt;/...</span>
+</code></pre>
+<p>The same three for zsh, whose history is <code>fc</code> too and whose atuin
+bindings are ZLE widgets -- so they are recognised by name and atuin is run
+directly, the way its own widget runs it.</p>
+<h3 id="_bash_fzf"><code>_BASH_FZF</code><a class="anchor" href="#_bash_fzf" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BASH_FZF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_fzf() {</span><span class="se">\n</span><span class="s1"> local kind=$1 query file=${3-} out</span><span class="se">\n</span><span class="s1"> query=$(printf </span><span class="se">\'</span><span class="si">%s</span><span class="se">\'</span><span class="s1">...</span>
+</code></pre>
+<p>fzf on the console, for <a href="#subshellpick"><code>Subshell.pick()</code></a> (a departure: DOS Navigator
+had no fuzzy finder).  <code>__nav_fzf KIND QUERY [FILE]</code> -- <em>QUERY</em> in
+base64, <em>FILE</em> Navigator's own list, put first -- runs fzf over what <em>KIND</em>
+names, the way fzf's own key bindings run it, the user's <code>FZF_*_OPTS</code>
+last so they win: <code>history</code> (Ctrl+R: the file, then the shell's
+history), <code>directories</code> (zoxide's database by frecency, then the file),
+<code>cd</code> (Alt+C: the directories below, <code>FZF_ALT_C_COMMAND</code>'s if set) and
+<code>files</code> (Ctrl+T, several).  fzf draws on the terminal itself, so its
+choice is plainly its output, handed back as an <code>R</code> mark after the <code>O</code>
+mark that starts the console showing.</p>
+<h3 id="_zsh_fzf"><code>_ZSH_FZF</code><a class="anchor" href="#_zsh_fzf" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ZSH_FZF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">__nav_fzf() {</span><span class="se">\n</span><span class="s1"> local kind=$1 query=$(print -rn -- $2 | base64 -d 2&gt;/dev/n...</span>
+</code></pre>
+<p>The same for zsh.  <code>fc -lnr 1</code> is the whole history: zsh refuses an
+event before its first where bash takes the oldest it has.</p>
+<h3 id="_bash_zoxide"><code>_BASH_ZOXIDE</code><a class="anchor" href="#_bash_zoxide" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BASH_ZOXIDE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">declare -F __zoxide_hook &gt;/dev/null &amp;&amp; __zoxide_hook() { return "$?"; }</span><span class="se">\n</span><span class="s1">'</span>
+</code></pre>
+<p>Interface's <em>Feed zoxide</em>: the panels tell zoxide every directory they
+come to, and one the shell <code>cd</code>\ s to the active panel follows -- so
+zoxide's own hook, were it left, would count those twice.  It is made to
+do nothing, keeping the status it was called with.</p>
+<h3 id="_parked_limit"><code>_PARKED_LIMIT</code><a class="anchor" href="#_parked_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PARKED_LIMIT</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">20</span>
+</code></pre>
+<p>How much a parked shell's output is kept of (<a href="#subshellpark"><code>Subshell.park()</code></a>).</p>
+<h3 id="_root_sent"><code>_ROOT_SENT</code><a class="anchor" href="#_root_sent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ROOT_SENT</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'COLORTERM'</span><span class="p">,</span> <span class="s1">'LANG'</span><span class="p">,</span> <span class="s1">'LANGUAGE'</span><span class="p">,</span> <span class="s1">'TERM_PROGRAM'</span><span class="p">,</span> <span class="s1">'TERM_PROGRAM_VERSION'</span><span class="p">)</span>
+</code></pre>
+<p>The variables a root console is sent from Navigator's environment -- the
+helper keeps only these and the <code>LC_*</code> locale (<code>roothelper.CONSOLE_KEEP</code>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="rootservices/sysvinit.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="sysinfo.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/subshell.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

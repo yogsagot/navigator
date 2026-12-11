@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.manager.manager.helpers - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/manager/manager/helpers.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/manager/manager/helpers.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.manager.manager.helpers</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../advanced_search_dialog/index.html">advanced_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../bookmark_label_dialog/index.html">bookmark_label_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../columns_dialog/index.html">columns_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_dialog/index.html">compare_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_progress/index.html">compare_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../delete_bookmark_dialog/index.html">delete_bookmark_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../dir_history_dialog/index.html">dir_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../duplicates_dialog/index.html">duplicates_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../fast_rename.html">fast_rename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../filter_dialog/index.html">filter_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_file_dialog/index.html">find_file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_progress/index.html">find_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../info_panel/index.html">info_panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../make_list_dialog/index.html">make_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="archives.html">archives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="compare.html">compare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="copying.html">copying</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="directories.html">directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="encoding.html">encoding</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="erasing.html">erasing</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html" aria-current="page">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="links.html">links</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="listings.html">listings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="manager.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="navigation.html">navigation</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="opening.html">opening</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="panel_options.html">panel_options</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="renaming.html">renaming</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="sides.html">sides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="undo_trash.html">undo_trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="views.html">views</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../miller/index.html">miller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panel/index.html">panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panel_setup_dialog/index.html">panel_setup_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panelize_dialog/index.html">panelize_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../remember_directory_dialog/index.html">remember_directory_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../select_dialog/index.html">select_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_list/index.html">sync_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_options_dialog/index.html">sync_options_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../sync_window/index.html">sync_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.manager.manager.helpers</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/manager/helpers.py" rel="noopener" class="external"><code>navigator/widgets/manager/manager/helpers.py</code></a></p>
+<p>What the Manager's mixins share: module-level helpers of
+<a href="manager.html"><code>navigator.widgets.manager.manager.manager</code></a>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="sort_captions"><code>sort_captions()</code><a class="anchor" href="#sort_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sort_captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><code>dlSortName</code> .. <code>dlSortUnsorted</code>, in <a href="../panel/helpers.html#sort_modes"><code>SORT_MODES</code></a>' order --
+DN's menu order, <em>Group</em> named <em>Type</em>.</p>
+<h3 id="sort_radio_captions"><code>sort_radio_captions()</code><a class="anchor" href="#sort_radio_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sort_radio_captions</span><span class="p">(</span><span class="n">reverse</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">glyphs</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Sort by</em>'s radio captions in Alt+S and <em>New Manager defaults</em>: plain
+in each mode's own direction; with <em>Reverse order</em> ticked (<em>reverse</em>),
+each but <em>Unsorted</em>'s followed by the way it runs then.</p>
+<h3 id="_radio_captions"><code>_radio_captions()</code><a class="anchor" href="#_radio_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_radio_captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><a href="#sort_captions"><code>sort_captions()</code></a> with the letters the two dialogs leave free: DN's
+<em>Display</em> box beside them had <code>y</code>, <code>o</code> and <code>a</code> (<em>Directory length</em>,
+<em>Totals</em>, <em>Archives first</em>), and <em>Attributes</em> has no letter left.  The
+same as the markup's <code>items</code>, which is what <code>tools/i18n.py check</code>
+reads -- keep the two alike.</p>
+<h3 id="sort_orders"><code>sort_orders()</code><a class="anchor" href="#sort_orders" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sort_orders</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]]</span>
+</code></pre>
+<p>Alt+B's entries as <code>(mode, reverse)</code>: each of <a href="../panel/helpers.html#sort_modes"><code>SORT_MODES</code></a> in
+its own direction and then reversed, <em>Unsorted</em> once (it has none) --
+then the plugins' orders (<code>panel_extras.SORTS</code>), each both ways.</p>
+<h3 id="all_sort_captions"><code>all_sort_captions()</code><a class="anchor" href="#all_sort_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">all_sort_captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every order's caption by mode, Navigator's (<a href="#sort_captions"><code>sort_captions()</code></a>) and
+the plugins' -- these in their own words.</p>
+<h3 id="sort_caption"><code>sort_caption()</code><a class="anchor" href="#sort_caption" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sort_caption</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>mode</em>'s caption; a plugin's not loaded now is its mode as stored.</p>
+<h3 id="sort_order_captions"><code>sort_order_captions()</code><a class="anchor" href="#sort_order_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sort_order_captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><a href="#sort_captions"><code>sort_captions()</code></a> for <a href="#sort_orders"><code>sort_orders()</code></a>: a reversed entry's caption
+without its hot key, so the letter chooses the mode's own direction.</p>
+<h3 id="job_subject"><code>job_subject()</code><a class="anchor" href="#job_subject" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">job_subject</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sources</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a copy, a move or an erase sent to the background was started on,
+for its tooltip: <em>Copy photos to /mnt/backup</em>, <em>Erase 3 files</em>.  <code>&quot;&quot;</code>
+with no <em>sources</em> (Synchronize's pairs), and the title stands in.</p>
+<h3 id="source_base"><code>source_base()</code><a class="anchor" href="#source_base" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">source_base</span><span class="p">(</span><span class="n">sources</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The directory <em>sources</em> are in, which the file in hand is named from.</p>
+<h3 id="relative_to"><code>relative_to()</code><a class="anchor" href="#relative_to" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">relative_to</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>path</em> from <em>base</em> when it is under it, else whole.</p>
+<h3 id="action_caption"><code>action_caption()</code><a class="anchor" href="#action_caption" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">action_caption</span><span class="p">(</span><span class="n">action</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A worker's <code>action</code> -- one of the English words the erase and
+attribute jobs set on their thread -- in the current language.</p>
+<h3 id="_remembered_tooltip"><code>_remembered_tooltip()</code><a class="anchor" href="#_remembered_tooltip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_remembered_tooltip</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a <em>Remembered directories</em> entry keeps, in words.</p>
+<h3 id="bookmark_menu"><code>bookmark_menu()</code><a class="anchor" href="#bookmark_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bookmark_menu</span><span class="p">(</span><span class="n">rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">bookmarked</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">mounts</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">present</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The box's entries for <em>rows</em>, then <em>mounts</em>, and the item that adds or removes.</p>
+<p>An entry whose directory is not there is greyed: one not in <em>present</em>,
+or, without it, one that is not a directory now.</p>
+<p>The home directory is spelled <code>~</code>, as a shell would; a file name's
+tildes are doubled so the caption shows them rather than marking a key.
+A labelled bookmark shows its label, and its path where a menu shows an
+entry's key.</p>
+<p><strong>Each entry's tooltip says what the caption leaves out</strong> (a departure:
+DN's box had none): the whole path where a label or <code>~</code> stands for it,
+that a greyed one is not there now, and that a mount below the line is
+not a bookmark.</p>
+<h3 id="_entry_location"><code>_entry_location()</code><a class="anchor" href="#_entry_location" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_entry_location</span><span class="p">(</span><span class="n">here</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">entry</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p>Where <em>entry</em> of a listing of <em>here</em> is: <code>Panel.entry_location</code> for a
+directory the panel may no longer show.</p>
+<h3 id="_rename_found"><code>_rename_found()</code><a class="anchor" href="#_rename_found" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rename_found</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">moved</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A <em>Find:</em> listing's entries renamed where they are, as DN's record took
+the new name (<code>PFileRec(Own)^.Name</code>): each moved beside itself is
+listed by its new name.  One moved elsewhere is left to drop out on the
+re-read.  The list is replaced, so the change counts.</p>
+<h3 id="_at_root"><code>_at_root()</code><a class="anchor" href="#_at_root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_at_root</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>panel</em> is at <code>root:</code> -- the disk, read as root.</p>
+<h3 id="_disk_only"><code>_disk_only()</code><a class="anchor" href="#_disk_only" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_disk_only</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why a command that works on the disk alone is greyed on <em>panel</em>: a
+<code>root:</code> panel is the disk, but the command would run as the user,
+against a place only root may read (a departure's limit; the
+<code>navigator-elevation</code> skill) -- else it is another drive.</p>
+<h3 id="_real_place"><code>_real_place()</code><a class="anchor" href="#_real_place" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_real_place</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p><em>target</em> with its links resolved, on the disk and if it is there --
+blocking: on a thread.</p>
+<h3 id="_into_itself"><code>_into_itself()</code><a class="anchor" href="#_into_itself" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_into_itself</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">entries</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">here</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The first directory among <em>entries</em> of <em>here</em> that is <em>target</em> or
+above it, or None.</p>
+<h3 id="_move_keys"><code>_move_keys()</code><a class="anchor" href="#_move_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_move_keys</span><span class="p">(</span><span class="n">glyphs</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Ctrl+Up/Ctrl+Down as the key bar says them: arrows, or words in ASCII.</p>
+<h3 id="link_section"><code>link_section()</code><a class="anchor" href="#link_section" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">link_section</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">glyphs</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">glyphs_module</span><span class="o">.</span><span class="n">GLYPHS_UNICODE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The box's <em>Link</em>: DN's <code>SelectDrive</code> listed the other PC's drives
+under <code>LINK</code>; here a submenu of the connection profiles, ticked where
+connected, and a <em>New ... link</em> for each protocol.  Each item's id, to its
+profile -- or, for a <em>New</em>, its scheme.  Greyed, with why, where the
+protocol cannot be had.  The
+bookmarks' own keys act on a profile in it (<code>choose_bookmark</code>).</p>
+<h3 id="_hint"><code>_hint()</code><a class="anchor" href="#_hint" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_hint</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">basis</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">grow</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>widget</em>'s layout hint, written only if it changes.</p>
+<h3 id="_is_archive"><code>_is_archive()</code><a class="anchor" href="#_is_archive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_archive</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>An entry Shift+F2 extracts: a file the <em>archive</em> file type takes.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="bookmark_keys"><code>BOOKMARK_KEYS</code><a class="anchor" href="#bookmark_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BOOKMARK_KEYS</span> <span class="o">=</span> <span class="s1">'1234567890bcdefghijklmnopqsuvwxyz'</span>
+</code></pre>
+<p>The marked keys the bookmarks are chosen by, in order: the digits as DN's
+box had its drive letters, then the letters <em>Add</em>, <em>Remove</em> and <em>Trash</em> leave free.</p>
+<h3 id="move_bookmark_keys"><code>MOVE_BOOKMARK_KEYS</code><a class="anchor" href="#move_bookmark_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOVE_BOOKMARK_KEYS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'ctrl+up'</span><span class="p">,</span> <span class="s1">'ctrl+down'</span><span class="p">)</span>
+</code></pre>
+<p>The keys that move the selected bookmark up and down in the box.</p>
+<h3 id="label_bookmark_key"><code>LABEL_BOOKMARK_KEY</code><a class="anchor" href="#label_bookmark_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LABEL_BOOKMARK_KEY</span> <span class="o">=</span> <span class="s1">'f2'</span>
+</code></pre>
+<p>The key that asks for the selected bookmark's label.</p>
+<h3 id="delete_bookmark_key"><code>DELETE_BOOKMARK_KEY</code><a class="anchor" href="#delete_bookmark_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DELETE_BOOKMARK_KEY</span> <span class="o">=</span> <span class="s1">'delete'</span>
+</code></pre>
+<p>The key that removes the selected bookmark.</p>
+<h3 id="edit_links"><code>EDIT_LINKS</code><a class="anchor" href="#edit_links" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EDIT_LINKS</span> <span class="o">=</span> <span class="s1">'*edit*'</span>
+</code></pre>
+<p>What <code>link_section</code> maps its <em>Edit links</em> item to, in place of a scheme.</p>
+<h3 id="_single_vertical"><code>_SINGLE_VERTICAL</code><a class="anchor" href="#_single_vertical" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SINGLE_VERTICAL</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'║'</span><span class="p">:</span> <span class="s1">'│'</span><span class="p">,</span> <span class="s1">'╗'</span><span class="p">:</span> <span class="s1">'┐'</span><span class="p">,</span> <span class="s1">'╝'</span><span class="p">:</span> <span class="s1">'┘'</span><span class="p">,</span> <span class="s1">'╔'</span><span class="p">:</span> <span class="s1">'┌'</span><span class="p">,</span> <span class="s1">'╚'</span><span class="p">:</span> <span class="s1">'└'</span><span class="p">,</span> <span class="s1">'╖'</span><span class="p">:</span> <span class="s1">'┐'</span><span class="p">,</span> <span class="s1">'╜'</span><span class="p">:</span> <span class="s1">'┘'</span><span class="p">,</span> <span class="s1">'╓'</span><span class="p">:</span> <span class="s1">'...</span>
+</code></pre>
+<p>A double vertical line's box characters, and the single ones the held
+divider is drawn with.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="erasing.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="links.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/manager/manager/helpers.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

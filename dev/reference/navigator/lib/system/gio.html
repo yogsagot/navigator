@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.gio - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/gio.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/gio.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.gio</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="diskinfo.html">diskinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="elevate.html">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gio.html" aria-current="page">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="job.html">job</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rootservices/index.html">rootservices</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="subshell.html">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="title.html">title</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="udisks.html">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.gio</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/gio.py" rel="noopener" class="external"><code>navigator/lib/system/gio.py</code></a></p>
+<p>The desktop's GIO, through its <code>gio</code> command.</p>
+<p>Not DOS Navigator's: DOS had no desktop to ask.  Where GLib's <code>gio</code> is
+installed -- every GNOME, Cinnamon, MATE and Xfce system, most others -- it
+does four things Navigator would otherwise not:</p>
+<ul>
+<li><strong>Volumes</strong> (<a href="#volumes"><code>volumes()</code></a>, <a href="#mount_device"><code>mount_device()</code></a>, <a href="#unmount"><code>unmount()</code></a>,
+<a href="#eject"><code>eject()</code></a>): what udisks and GVfs know of, mounted or not, and
+mounting one without root, as the desktop's file manager does.</li>
+<li><strong>The desktop's applications</strong> (<a href="#open_file"><code>open_file()</code></a>, <a href="#applications"><code>applications()</code></a>,
+<a href="#launch"><code>launch()</code></a>): what a file opens in, by its MIME type.</li>
+<li><strong>GVfs</strong> (<a href="#gvfs_schemes"><code>gvfs_schemes()</code></a>, <a href="#mount_uri"><code>mount_uri()</code></a>, <a href="#local_path"><code>local_path()</code></a>):
+phones over MTP, WebDAV, AFP, Google Drive, NFS..., each reached through
+the FUSE bridge under <code>/run/user/$UID/gvfs</code> once mounted
+(<a href="../drives/gvfs.html"><code>navigator.lib.drives.gvfs</code></a>).</li>
+<li><strong><code>gio trash</code></strong> (<a href="#trash"><code>trash()</code></a>): where the freedesktop Trash of
+<a href="../file_ops/trash.html"><code>navigator.lib.file_ops.trash</code></a> finds no trash directory.</li>
+</ul>
+<p>The command rather than GLib itself, since PyGObject is compiled and
+Navigator's every dependency is pure Python -- as archives drive 7-Zip's.
+No <code>gio</code> on <code>PATH</code> and <a href="#program"><code>program()</code></a> is None.  Callers ask through
+<a href="desktop.html"><code>navigator.lib.system.desktop</code></a>, which picks this module or KDE's
+(<a href="kio.html"><code>navigator.lib.system.kio</code></a>) by <code>[system] desktop_vfs</code> and greys all
+of it out with neither.  Every call but <a href="#program"><code>program()</code></a> and
+<a href="desktop_entry.html#graphical"><code>graphical()</code></a> blocks: a thread runs it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="giovolume"><code>GioVolume</code><a class="anchor" href="#giovolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GioVolume</span>
+</code></pre>
+<p>A volume or a mount <code>gio mount -li</code> knows of.</p>
+<p><em>mounted</em> with <em>uri</em> where it is mounted; <em>device</em> (<code>/dev/sdb2</code>) or
+<em>uuid</em> is what <a href="#mount_device"><code>mount_device()</code></a> is given, <em>activation_root</em> what
+a volume with neither (a phone) is mounted through.</p>
+<h4 id="giovolumename"><code>GioVolume.name</code><a class="anchor" href="#giovolumename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="giovolumedevice"><code>GioVolume.device</code><a class="anchor" href="#giovolumedevice" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">device</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="giovolumeuuid"><code>GioVolume.uuid</code><a class="anchor" href="#giovolumeuuid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uuid</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="giovolumeactivation_root"><code>GioVolume.activation_root</code><a class="anchor" href="#giovolumeactivation_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">activation_root</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="giovolumeuri"><code>GioVolume.uri</code><a class="anchor" href="#giovolumeuri" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="giovolumecan_mount"><code>GioVolume.can_mount</code><a class="anchor" href="#giovolumecan_mount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_mount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="giovolumecan_unmount"><code>GioVolume.can_unmount</code><a class="anchor" href="#giovolumecan_unmount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_unmount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="giovolumecan_eject"><code>GioVolume.can_eject</code><a class="anchor" href="#giovolumecan_eject" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_eject</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="giovolumemounted"><code>GioVolume.mounted</code><a class="anchor" href="#giovolumemounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mounted</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether it is mounted: it has a URI.</p>
+<h4 id="giovolumeident"><code>GioVolume.ident</code><a class="anchor" href="#giovolumeident" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ident</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What <a href="#mount_device"><code>mount_device()</code></a> mounts it by.</p>
+<h4 id="giovolumelocal"><code>GioVolume.local</code><a class="anchor" href="#giovolumelocal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">local</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Its mount point, when <em>uri</em> is a <code>file://</code> one; else <code>&quot;&quot;</code>.</p>
+<h4 id="giovolumetarget"><code>GioVolume.target</code><a class="anchor" href="#giovolumetarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What <a href="#unmount"><code>unmount()</code></a> and <a href="#eject"><code>eject()</code></a> are given: its mount's URI.</p>
+<h3 id="prompted"><code>Prompted</code><a class="anchor" href="#prompted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Prompted</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p><code>gio mount</code> asked something no answer was given for -- or asked for
+the password <em>again</em>, the one given being wrong.</p>
+<p><em>what</em> is the prompt, less its default and colon: <code>User</code>,
+<code>Password</code>; <em>message</em> what it said before its first.</p>
+<h4 id="prompted__init__"><code>Prompted.__init__()</code><a class="anchor" href="#prompted__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">again</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="program"><code>program()</code><a class="anchor" href="#program" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">program</span><span class="p">(</span><span class="n">which</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The <code>gio</code> to run, or None: not installed.  Whether it is <em>used</em> is
+<a href="desktop.html#backend"><code>navigator.lib.system.desktop.backend()</code></a>'s to say (<code>[system] desktop_vfs</code>).</p>
+<p><code>shutil.which</code> is looked up at the call, as <a href="printing.html"><code>printing</code></a> does, so
+that replacing it in a test reaches here.</p>
+<h3 id="_reason"><code>_reason()</code><a class="anchor" href="#_reason" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reason</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>gio</code>'s own words: its last line, less the <code>gio: </code> and the URI it names.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">TIMEOUT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>gio *args*</code>'s output; <code>OSError</code> with its reason when it fails.</p>
+<h3 id="open_file"><code>open_file()</code><a class="anchor" href="#open_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_file</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> opened in the desktop's default application for its type.</p>
+<p><code>gio open</code> returns once the application has been asked, so it is run
+to its end -- its error is the user's to see -- and not detached.</p>
+<h3 id="content_type"><code>content_type()</code><a class="anchor" href="#content_type" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">content_type</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>path</em>'s MIME type as the desktop sees it; <code>&quot;&quot;</code> when it says none.</p>
+<h3 id="parse_mime"><code>parse_mime()</code><a class="anchor" href="#parse_mime" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_mime</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The application ids <code>gio mime TYPE</code> names: the default, then the
+registered and the recommended, each once.</p>
+<h3 id="parse_default"><code>parse_default()</code><a class="anchor" href="#parse_default" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_default</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The default application's id <code>gio mime TYPE</code> names; <code>&quot;&quot;</code> for none.</p>
+<h3 id="applications"><code>applications()</code><a class="anchor" href="#applications" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">applications</span><span class="p">(</span><span class="n">mime</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">dirs</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">App</span><span class="p">]</span>
+</code></pre>
+<p>The applications that open <em>mime</em>, the default first (and marked so), by their names.</p>
+<h3 id="set_default"><code>set_default()</code><a class="anchor" href="#set_default" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_default</span><span class="p">(</span><span class="n">mime</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">App</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>app</em> what <em>mime</em> opens in from now on: <code>gio mime TYPE APP</code>, which
+writes the user's <code>mimeapps.list</code>.</p>
+<h3 id="launch"><code>launch()</code><a class="anchor" href="#launch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">launch</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">App</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> opened in <em>app</em>: <code>gio launch</code>, detached -- it waits for nothing.</p>
+<h3 id="file_path"><code>file_path()</code><a class="anchor" href="#file_path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">file_path</span><span class="p">(</span><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The local path a <code>file://</code> <em>uri</em> names; <code>&quot;&quot;</code> for any other.</p>
+<h3 id="parse_mount_list"><code>parse_mount_list()</code><a class="anchor" href="#parse_mount_list" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_mount_list</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">GioVolume</span><span class="p">]</span>
+</code></pre>
+<p>Every volume and every mount without one, from <code>gio mount -li</code>'s <em>text</em>.</p>
+<p>The output is a tree by indentation: drives, their volumes, their
+mounts.  A volume's mount gives it its URI and <em>can_unmount</em>; a mount
+with no volume above it (a GVfs one, a phone, a share) is listed on its
+own.  Drives are not listed: a drive is no place, its volumes are.</p>
+<h3 id="volumes"><code>volumes()</code><a class="anchor" href="#volumes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">volumes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">GioVolume</span><span class="p">]</span>
+</code></pre>
+<p>What <code>gio mount -li</code> lists now.</p>
+<h3 id="mount_device"><code>mount_device()</code><a class="anchor" href="#mount_device" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_device</span><span class="p">(</span><span class="n">volume</span><span class="p">:</span> <span class="n">GioVolume</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>volume</em> mounted: by its device or UUID, else through its activation root.</p>
+<h3 id="unmount"><code>unmount()</code><a class="anchor" href="#unmount" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmount</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The mount at <em>where</em> (a URI, or a mount point) unmounted.</p>
+<h3 id="eject"><code>eject()</code><a class="anchor" href="#eject" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">eject</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The mount at <em>where</em> unmounted and its medium ejected, or its drive made safe to remove.</p>
+<h3 id="mount_dirs"><code>mount_dirs()</code><a class="anchor" href="#mount_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_dirs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Where GVfs keeps its <code>*.mount</code> files: one per backend it has.</p>
+<h3 id="gvfs_schemes"><code>gvfs_schemes()</code><a class="anchor" href="#gvfs_schemes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">gvfs_schemes</span><span class="p">(</span><span class="n">dirs</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Those of <a href="#gvfs_schemes-1"><code>GVFS_SCHEMES</code></a> whose backend is installed: its <code>*.mount</code> file is there.</p>
+<h3 id="info"><code>info()</code><a class="anchor" href="#info" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">info</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>gio info</code>'s header lines for <em>where</em>: <code>uri</code>, <code>local path</code>...</p>
+<h3 id="local_path"><code>local_path()</code><a class="anchor" href="#local_path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">local_path</span><span class="p">(</span><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where <em>uri</em> is on the disk -- a GVfs mount's FUSE path -- or None:
+not mounted, or no FUSE bridge running.</p>
+<h3 id="uri_of"><code>uri_of()</code><a class="anchor" href="#uri_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">uri_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The URI GIO gives <em>path</em>: under the FUSE bridge, the GVfs one.</p>
+<h3 id="mount_uri"><code>mount_uri()</code><a class="anchor" href="#mount_uri" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_uri</span><span class="p">(</span><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">anonymous</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">MOUNT_TIMEOUT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>uri</em> mounted through GVfs, answering <code>gio mount</code>'s prompts from
+<em>answers</em> (<code>{&quot;User&quot;: ..., &quot;Domain&quot;: ..., &quot;Password&quot;: ...}</code>).</p>
+<p>A prompt with no answer -- or a second <code>Password</code>, GVfs asking again
+after a wrong one -- stops it and raises <a href="#prompted"><code>Prompted</code></a>, for the
+caller to ask the user and try again; a mount there already is no
+error.  <code>OSError</code> with <code>gio</code>'s reason for anything else.</p>
+<h3 id="trash"><code>trash()</code><a class="anchor" href="#trash" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">trash</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> moved to the trash GIO finds for it: <code>gio trash</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="timeout"><code>TIMEOUT</code><a class="anchor" href="#timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TIMEOUT</span> <span class="o">=</span> <span class="mf">15.0</span>
+</code></pre>
+<p>How long a quick question to <code>gio</code> may take.</p>
+<h3 id="mount_timeout"><code>MOUNT_TIMEOUT</code><a class="anchor" href="#mount_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUNT_TIMEOUT</span> <span class="o">=</span> <span class="mf">60.0</span>
+</code></pre>
+<p>How long mounting may take, a password's prompt included.</p>
+<h3 id="no_gio"><code>NO_GIO</code><a class="anchor" href="#no_gio" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_GIO</span> <span class="o">=</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'The gio command (GLib) is not installed'</span><span class="p">)</span>
+</code></pre>
+<p>What says there is no <code>gio</code> to ask.</p>
+<h3 id="gvfs_schemes-1"><code>GVFS_SCHEMES</code><a class="anchor" href="#gvfs_schemes-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GVFS_SCHEMES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'mtp'</span><span class="p">:</span> <span class="s1">'mtp'</span><span class="p">,</span> <span class="s1">'gphoto2'</span><span class="p">:</span> <span class="s1">'gphoto2'</span><span class="p">,</span> <span class="s1">'afc'</span><span class="p">:</span> <span class="s1">'afc'</span><span class="p">,</span> <span class="s1">'dav'</span><span class="p">:</span> <span class="s1">'dav'</span><span class="p">,</span> <span class="s1">'davs'</span><span class="p">:</span> <span class="s1">'dav...</span>
+</code></pre>
+<p>The URI schemes GVfs reaches that Navigator does not itself, and the
+backend's <code>*.mount</code> file each needs.  Written out, since a backend's
+<code>Type=</code> names its mount types (<code>smb-share</code>, <code>afp-server</code>), not the
+schemes it is reached by; the desktop's plumbing (<code>computer://</code>,
+<code>network://</code>, <code>recent://</code>...) and the schemes Navigator speaks
+(sftp, ftp, smb, trash) are left out.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="fuzzy.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="job.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/gio.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

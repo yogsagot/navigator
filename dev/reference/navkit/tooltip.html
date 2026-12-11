@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.tooltip - Navigator</title>
+<meta name="description" content="Source: navkit/tooltip.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/tooltip.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.tooltip</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html" aria-current="page">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.tooltip</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/tooltip.py" rel="noopener" class="external"><code>navkit/tooltip.py</code></a></p>
+<p>The box a tooltip is shown in -- <a href="widget.html#widgettooltip"><code>Widget.tooltip</code></a> made visible.</p>
+<p>Not Turbo Vision's or DOS Navigator's: neither had tooltips.  The application
+puts one on top (<code>Application.overlay()</code>) when the mouse pointer has rested
+on a widget with a tooltip for <code>Application.tooltip_delay</code> milliseconds, and
+takes it away at the next input.  See <em>Tooltips: hover that waits</em> in
+<code>navkit/DESIGN.md</code>.</p>
+<p><strong>Its geometry is bound, not assigned</strong>: the root's <code>layout</code> hands every
+child its own size on a resize, and steps around a size that carries a
+binding.  Each line of <a href="#tooltiptext"><code>Tooltip.text</code></a> is padded a blank either side,
+wrapped where it would pass the parent's width -- a long path, cut at any
+character since it has no blanks to break at --
+and the box sits a cell below and right of <a href="#tooltipanchor"><code>Tooltip.anchor</code></a> -- left of
+it or above it instead where it would pass the parent's edge.</p>
+<p><strong>A key is set apart</strong> where the text is <a href="#markup"><code>Markup</code></a>: its <code>~</code> runs are
+painted in the <code>key</code> part, as the key bar paints a key.  A plain <code>str</code> is
+painted as it is, tildes and all -- so a file name or a path never has to be
+escaped, and only a tooltip built to carry a key (<a href="#with_keys"><code>with_keys()</code></a>) is read
+as markup.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="showtooltip"><code>ShowTooltip</code><a class="anchor" href="#showtooltip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowTooltip</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Show the tooltip of where the keyboard is, beside it, until the next
+key: the focused widget's <a href="widget.html#widgettooltip_at"><code>tooltip_at()</code></a> at its
+<a href="widget.html#widgettooltip_anchor"><code>tooltip_anchor()</code></a>.  For a terminal that never
+reports a resting pointer (no mode 1003), and for whoever does not reach
+for the mouse.  Bound in the application's own key table, which the
+application reads for this one command even while a modal is up -- a
+dialog's check box is what it is most wanted for.</p>
+<h3 id="markup"><code>Markup</code><a class="anchor" href="#markup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Markup</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
+</code></pre>
+<p>A tooltip whose <code>~</code> runs are keys (<a href="text.html#caption_runs"><code>navkit.text.caption_runs()</code></a>),
+<code>~~</code> a tilde.  Concatenating one gives a plain <code>str</code> again, so build
+the whole text with <a href="#with_keys"><code>with_keys()</code></a> or <a href="#lines"><code>lines()</code></a>, which escape what
+they are handed as plain.</p>
+<h3 id="tooltip"><code>Tooltip</code><a class="anchor" href="#tooltip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Tooltip</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>A tooltip's text in a box beside the pointer.</p>
+<h4 id="tooltipparts"><code>Tooltip.parts</code><a class="anchor" href="#tooltipparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'key'</span><span class="p">,)</span>
+</code></pre>
+<p>A key named in <a href="#markup"><code>Markup</code></a>.</p>
+<h4 id="tooltiptext"><code>Tooltip.text</code><a class="anchor" href="#tooltiptext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<p>What it says; a line per <code>\\n</code>.</p>
+<h4 id="tooltipanchor"><code>Tooltip.anchor</code><a class="anchor" href="#tooltipanchor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">anchor</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+</code></pre>
+<p>The pointer's cell, in the parent's coordinates.</p>
+<h4 id="tooltip__init__"><code>Tooltip.__init__()</code><a class="anchor" href="#tooltip__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">anchor</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="tooltip_pieces"><code>Tooltip._pieces</code><a class="anchor" href="#tooltip_pieces" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_pieces</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Each line as shown and which of its characters are a key's, wrapped
+to what the parent leaves inside the padding.</p>
+<h4 id="tooltiplines"><code>Tooltip.lines</code><a class="anchor" href="#tooltiplines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The text's lines as shown, each wrapped to what the parent leaves
+inside the padding.</p>
+<h4 id="tooltip_size"><code>Tooltip._size</code><a class="anchor" href="#tooltip_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The text's width with its padding, and its lines, each no more than
+the parent has.</p>
+<h4 id="tooltip_place"><code>Tooltip._place()</code><a class="anchor" href="#tooltip_place" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_place</span><span class="p">(</span><span class="n">at</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where a box <em>size</em> long starts beside <em>at</em>: after it, else before
+it, else as far along as it fits.</p>
+<h4 id="tooltiprender"><code>Tooltip.render()</code><a class="anchor" href="#tooltiprender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="widget.html#widgetx"><code>x</code></a> and <a href="widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_markup"><code>_markup()</code><a class="anchor" href="#_markup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_markup</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> as markup: itself if it is, its tildes doubled if it is not.</p>
+<h3 id="with_keys"><code>with_keys()</code><a class="anchor" href="#with_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">with_keys</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">keys</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> and the <em>keys</em> that do the same, already spelled for show
+(<code>Ctrl-F4</code>), in brackets after it: <code>Close (Ctrl-F4)</code> with the key set
+apart.  <em>text</em> alone, as it was, when there are no keys.</p>
+<h3 id="plain"><code>plain()</code><a class="anchor" href="#plain" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plain</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> as read, its markup taken away: what a test compares, and what
+a line that cannot show a key's colour (the key bar's hint) shows.</p>
+<h3 id="lines"><code>lines()</code><a class="anchor" href="#lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lines</span><span class="p">(</span><span class="o">*</span><span class="n">texts</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The non-empty <em>texts</em>, a line each -- <a href="#markup"><code>Markup</code></a> if any is.</p>
+<h3 id="_spans"><code>_spans()</code><a class="anchor" href="#_spans" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_spans</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>Where the pieces of <em>line</em> at most <em>room</em> cells wide start and end: at
+the last blank that fits, which is dropped, else wherever the width runs out.</p>
+<h3 id="_wrap"><code>_wrap()</code><a class="anchor" href="#_wrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_wrap</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>line</em> in pieces of at most <em>room</em> cells: at the last blank that fits,
+else wherever the width runs out.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="text.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="widget.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/tooltip.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

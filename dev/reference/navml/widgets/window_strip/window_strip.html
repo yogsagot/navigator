@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.window_strip.window_strip - Navigator</title>
+<meta name="description" content="Source: navml/widgets/window_strip/window_strip.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/window_strip/window_strip.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.window_strip.window_strip</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="index.html">window_strip</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │     └─</span><a class="label" href="window_strip.html" aria-current="page">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.window_strip.window_strip</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/window_strip/window_strip.py" rel="noopener" class="external"><code>navml/widgets/window_strip/window_strip.py</code></a></p>
+<p>The windows of a desktop on one line, by number -- a component in Python alone.</p>
+<p>Not Turbo Vision's or DOS Navigator's: a window behind a zoomed one is out of
+sight and soon out of mind, and DN OSP's answer, the window's number in its
+close icon, says nothing about the others.  This lists them all, in number
+order, the top one marked, and a click on one brings it forward -- the same
+numbers Win+1 .. Win+9 go by.  The wheel anywhere over it steps the top
+window along them, down to the next number and up to the one before, round
+from the last to the first.</p>
+<p>Two forms: the numbers alone, a chip of three cells each, or each number with
+the window's <code>short_name()</code>.  Titles too long
+for the width are cut evenly, down to the numbers alone, and what still does
+not fit is counted at the end as <code>+3</code>.  Nothing is painted while there are
+fewer than two windows, because one is never out of sight.</p>
+<p><strong>Painted from</strong> <a href="../desktop/desktop.html#desktopopen_windows"><code>Desktop.open_windows</code></a> <strong>and</strong> <code>active_window</code>, the
+two reactive things a desktop has; the names are read at every paint, and a
+window's name changing repaints its own frame, so the strip goes with it.</p>
+<p><strong>A chip's tooltip is its window's whole name</strong> (<code>list_name()</code>,
+a chip's being cut or left out) and the key that brings it forward; the <code>+k</code>
+lists the windows it counts, one a line.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="windowstrip"><code>WindowStrip</code><a class="anchor" href="#windowstrip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WindowStrip</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>A desktop's numbered windows, as chips; the top one <code>:selected</code>.</p>
+<h4 id="windowstripdesktop"><code>WindowStrip.desktop</code><a class="anchor" href="#windowstripdesktop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">desktop</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The desktop whose windows are listed.</p>
+<h4 id="windowstriplabels"><code>WindowStrip.labels</code><a class="anchor" href="#windowstriplabels" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">labels</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Whether a chip carries the window's name after its number.</p>
+<h4 id="windowstripalign"><code>WindowStrip.align</code><a class="anchor" href="#windowstripalign" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">align</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">'left'</span><span class="p">)</span>
+</code></pre>
+<p>Which end of its width the chips keep to: <code>&quot;left&quot;</code> or <code>&quot;right&quot;</code>.</p>
+<h4 id="windowstripparts"><code>WindowStrip.parts</code><a class="anchor" href="#windowstripparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'chip'</span><span class="p">,</span> <span class="s1">'number'</span><span class="p">)</span>
+</code></pre>
+<p>A window's chip, <code>:selected</code> for the top one, and the number on it.</p>
+<h4 id="windowstripwindows"><code>WindowStrip.windows()</code><a class="anchor" href="#windowstripwindows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">windows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The numbered windows, in number order.</p>
+<h4 id="windowstripchips"><code>WindowStrip.chips()</code><a class="anchor" href="#windowstripchips" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chips</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p><code>(start, text, window)</code> for each chip shown, left to right.</p>
+<p>A window left out for want of room has no chip; <a href="#windowstriphidden"><code>hidden()</code></a> counts
+them.</p>
+<h4 id="windowstriphidden"><code>WindowStrip.hidden()</code><a class="anchor" href="#windowstriphidden" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hidden</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many windows have no chip for want of room.</p>
+<h4 id="windowstripwindow_at"><code>WindowStrip.window_at()</code><a class="anchor" href="#windowstripwindow_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">window_at</span><span class="p">(</span><span class="n">column</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The window whose chip is under <em>column</em>, or None.</p>
+<h4 id="windowstriptooltip_at"><code>WindowStrip.tooltip_at()</code><a class="anchor" href="#windowstriptooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgettooltip_at"><code>Widget.tooltip_at</code></a>:</em></p>
+<p>The tooltip for <em>x</em>, <em>y</em> in this widget's own coordinates.</p>
+<p><a href="../../../navkit/widget.html#widgettooltip"><code>tooltip</code></a> wherever the point is.  A widget that paints several
+things -- a row of options -- overrides it to say which one is there.</p>
+<h4 id="windowstrip_describe"><code>WindowStrip._describe()</code><a class="anchor" href="#windowstrip_describe" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_describe</span><span class="p">(</span><span class="n">window</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>window</em>'s name, and the key that brings it forward.</p>
+<h4 id="windowstrip_fit"><code>WindowStrip._fit()</code><a class="anchor" href="#windowstrip_fit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fit</span><span class="p">(</span><span class="n">names</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>names</em> cut evenly until every chip fits, or to nothing.</p>
+<h4 id="windowstrip_layout"><code>WindowStrip._layout()</code><a class="anchor" href="#windowstrip_layout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_layout</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]],</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The chips shown, how many windows were left out, and where the
+<code>+k</code> that counts them starts.</p>
+<h4 id="windowstriprender"><code>WindowStrip.render()</code><a class="anchor" href="#windowstriprender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="windowstripon_mouse_click"><code>WindowStrip.on_mouse_click()</code><a class="anchor" href="#windowstripon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h4 id="windowstrip_step"><code>WindowStrip._step()</code><a class="anchor" href="#windowstrip_step" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_step</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring forward the window <em>delta</em> numbers on from the top one.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../../../tools/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/window_strip/window_strip.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

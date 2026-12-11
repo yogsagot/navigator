@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="es" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copiar y pegar en Navigator - Navigator</title>
+<meta name="description" content="Copiar y pegar dentro de un programa de terminal es menos sencillo de lo que parece. Navigator no tiene una ventana propia, así que no puede comunicarse directamente con el portapapeles del...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Copiar y pegar en Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">C</span>ontenido</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalación</a>
+    <a href="../dev/guides/es/index.html"><span class="hot">G</span>uías</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">I</span>dioma</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="clipboard.html" lang="es" aria-current="true">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>uente</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Monoespaciada del sistema</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contenido</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contenido">
+    <div class="frame">
+      <p class="caption">Contenido</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Ayuda de Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Archivos y directorios</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operaciones con archivos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archivos comprimidos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Comparar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Árboles de directorios</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Lugares distintos del disco</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Trabajar como root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Conexiones</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Marcadores</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ver archivos y modificarlos</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">El visor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">El editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Trabajar con Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">La línea de comandos y la consola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Iniciar Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Ventanas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Cuadros de diálogo</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Copiar y pegar</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#inicio-r%C3%A1pido">Inicio rápido</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#teclas">Teclas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#el-rat%C3%B3n-y-la-selecci%C3%B3n-primaria">El ratón y la selección primaria</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#el-pegado-del-propio-terminal">El pegado del propio terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#el-ajuste-portapapeles-del-sistema">El ajuste «Portapapeles del sistema»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#notas-sobre-terminales">Notas sobre terminales</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sin-herramienta-de-portapapeles">Sin herramienta de portapapeles</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#en-un-servidor-remoto-por-ssh">En un servidor remoto por ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#soluci%C3%B3n-de-problemas">Solución de problemas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#cambiar-las-teclas">Cambiar las teclas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Ajustes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Teclas y colores</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">El menú de usuario y las asociaciones de archivos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Complementos</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Herramientas</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">La calculadora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Utilidades</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">El juego</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Ayuda sobre la ayuda</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Complementos</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Cifrado</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Cliente API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Cliente IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Lista de procesos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Proyectos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Servicios</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Servidores de lenguaje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Tamaños de directorios</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Vista previa dividida</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="es" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Copiar y pegar en Navigator</h1>
+<article>
+<p>Copiar y pegar dentro de un programa de terminal es menos sencillo de lo que parece. Navigator no tiene una ventana
+propia, así que no puede comunicarse directamente con el portapapeles del escritorio como lo hace un editor gráfico.
+Tiene dos formas de llegar a él:</p>
+<ul>
+<li><strong>Una pequeña herramienta de portapapeles</strong> instalada en el equipo (<code>xclip</code> o <code>xsel</code> en X11, <code>wl-clipboard</code> en
+Wayland). Navigator le entrega el texto y la herramienta lo pone en el portapapeles. Esta es la forma fiable.</li>
+<li><strong>El terminal.</strong> Navigator puede pedir al terminal que ponga texto en el portapapeles o que lo lea. Algunos
+terminales lo hacen, otros preguntan antes y otros ignoran la petición por completo.</li>
+</ul>
+<p>Además, los terminales se reservan algunas teclas, de modo que una tecla que copia en un terminal puede no llegar
+nunca a Navigator en otro. Esta guía explica qué funciona y dónde, y cómo configurarlo todo para que simplemente
+funcione.</p>
+<h2 id="inicio-rápido">Inicio rápido<a class="anchor" href="#inicio-r%C3%A1pido" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instale una herramienta de portapapeles.</strong> Averigüe qué tipo de sesión de escritorio utiliza:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Después instale la herramienta correspondiente:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesión</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> funciona igual de bien que <code>xclip</code>; basta con una de las dos.</p>
+</li>
+<li>
+<p><strong>En el editor, use Ctrl+C, Ctrl+X y Ctrl+V.</strong> Funcionan en todos los terminales probados hasta ahora.</p>
+</li>
+<li>
+<p><strong>Si usa Ghostty</strong>, añada estas líneas a <code>~/.config/ghostty/config</code> (o <code>config.ghostty</code>) y reinicie Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Eso es todo lo que necesita la mayoría. El resto de la guía es el detalle que hay detrás. ¿Ejecuta Navigator en un
+servidor por ssh? Consulte <a href="#en-un-servidor-remoto-por-ssh">En un servidor remoto por ssh</a>.</p>
+<h2 id="teclas">Teclas<a class="anchor" href="#teclas" aria-hidden="true">§</a></h2>
+<p>Las teclas dependen de dónde se encuentre en Navigator.</p>
+<h3 id="en-el-editor-f4">En el editor (F4)<a class="anchor" href="#en-el-editor-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Para</th>
+<th>Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins o Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Cortar</td>
+<td><strong>Ctrl+X</strong>, Shift+Del o Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Pegar</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins o Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Borrar el bloque marcado sin copiarlo</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Las cuatro están también al principio del menú <strong>Editor</strong> (en la barra de menús mientras hay un editor activo).</p>
+<p>Copiar y Cortar actúan sobre el bloque marcado. Para marcar un bloque, mantenga pulsada Shift mientras mueve el
+cursor, o arrastre con el ratón.</p>
+<p>Hay tres juegos de teclas porque ninguno funciona en todas partes:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> son las teclas originales de DOS Navigator. Algunos terminales se reservan
+Ctrl+Ins y Shift+Ins (consulte <a href="#notas-sobre-terminales">Notas sobre terminales</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> son las teclas que usan todos los demás programas.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> son un juego de reserva, por si el terminal o el escritorio se quedan
+con los otros dos.</li>
+</ul>
+<blockquote>
+<p><strong>¿Viene de DOS Navigator?</strong> Su editor usaba Ctrl+C, Ctrl+X y Ctrl+V para avanzar página, bajar el cursor y
+alternar entre inserción y sobrescritura (teclas de WordStar). Navigator las usa en cambio para el portapapeles.
+PgDn, Down e Ins siguen haciendo esas tareas. Las demás teclas de WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S,
+etc.) tampoco están asignadas de forma predeterminada; cargue <code>keybindings_wordstar.ini</code> desde Opciones &gt;
+Configuración &gt; Asignación de teclas &gt; Cargar para recuperarlas, o <code>keybindings_dn151.ini</code> para tener también
+Ctrl+C/X/V de DN.</p>
+</blockquote>
+<h3 id="en-las-líneas-de-entrada-de-los-diálogos-y-en-la-línea-de-comandos">En las líneas de entrada de los diálogos y en la línea de comandos<a class="anchor" href="#en-las-l%C3%ADneas-de-entrada-de-los-di%C3%A1logos-y-en-la-l%C3%ADnea-de-comandos" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Para</th>
+<th>Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td>Ctrl+Ins: copia la selección, o la línea entera si no hay nada seleccionado. Ctrl+C copia una selección.</td>
+</tr>
+<tr>
+<td>Cortar</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Pegar</td>
+<td>Shift+Ins o Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Para seleccionar texto en una línea, mantenga pulsada Shift y mueva el cursor, o arrastre con el ratón.</p>
+<p>En la línea de comandos bajo los paneles, <strong>Ctrl+E y Ctrl+X retroceden y avanzan por el historial de comandos</strong>,
+así que allí Ctrl+X no corta.</p>
+<h3 id="en-la-consola-ctrlo">En la consola (Ctrl+O)<a class="anchor" href="#en-la-consola-ctrlo" aria-hidden="true">§</a></h3>
+<p>Seleccione texto arrastrando con el ratón, o haga doble clic en una palabra. Después:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Para</th>
+<th>Pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td>Ctrl+Ins, o Ctrl+C cuando no se está ejecutando ningún programa</td>
+</tr>
+<tr>
+<td>Pegar</td>
+<td>La tecla de pegar del propio terminal (normalmente Ctrl+Shift+V), o un clic central</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Cuando se está ejecutando un programa en la consola, Ctrl+C va a ese programa (normalmente para detenerlo), como
+cabe esperar. El texto que pegue también va al programa en ejecución.</p>
+<h3 id="otras-formas-de-copiar">Otras formas de copiar<a class="anchor" href="#otras-formas-de-copiar" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Calculadora</strong>: el botón <em>Copiar</em> (Clásica) y <em>Calculadora &gt; Copiar</em> (en todas las caras) ponen el resultado en
+el portapapeles.</li>
+<li><strong>Captura de pantalla</strong> (Alt+Shift+Ins): mueva el área y ajuste su tamaño con las flechas y Shift+flechas, y
+pulse Enter para copiar esa parte de la pantalla como texto -- o trace el área arrastrando con el ratón; se copia
+al soltar. Esc o un clic derecho salen sin copiar.</li>
+<li><strong>Suma de columna</strong> (Alt+Ins en el editor, con los bloques verticales activados): suma los números de la columna
+marcada y pone el total en el portapapeles.</li>
+</ul>
+<h2 id="el-ratón-y-la-selección-primaria">El ratón y la selección primaria<a class="anchor" href="#el-rat%C3%B3n-y-la-selecci%C3%B3n-primaria" aria-hidden="true">§</a></h2>
+<p>En Linux hay en realidad dos portapapeles:</p>
+<ul>
+<li>el <strong>portapapeles</strong>, que se llena con Copiar y se lee con Pegar;</li>
+<li>la <strong>selección primaria</strong>, que se llena con solo seleccionar texto y se pega con el botón central del ratón.</li>
+</ul>
+<p>Navigator sigue la misma convención. Cuando arrastra sobre texto en el editor, la consola o una línea de entrada,
+este pasa a ser la selección primaria, y un <strong>clic central</strong> pega la selección primaria. Un <strong>doble clic</strong>
+selecciona una palabra.</p>
+<p>Como Navigator usa el ratón por su cuenta, la selección con el ratón del propio terminal no está disponible mientras
+Navigator se ejecuta. Para usarla de todos modos (para seleccionar texto a la manera del terminal, o para abrir su
+menú del clic derecho), <strong>mantenga pulsada Shift</strong> al arrastrar o hacer clic. Funciona en la mayoría de los
+terminales.</p>
+<h2 id="el-pegado-del-propio-terminal">El pegado del propio terminal<a class="anchor" href="#el-pegado-del-propio-terminal" aria-hidden="true">§</a></h2>
+<p>El terminal tiene su propia tecla de pegar, normalmente <strong>Ctrl+Shift+V</strong>, y un elemento Paste en su menú. Ese pegado
+lo hace el terminal: escribe el contenido del portapapeles del escritorio en Navigator como si usted lo hubiera
+tecleado. Funciona sean cuales sean los ajustes de Navigator y haya o no una herramienta de portapapeles instalada.</p>
+<p>Por eso pegar texto copiado en otro programa puede funcionar bien mientras que copiar <em>desde</em> Navigator no: la
+primera dirección es tarea del terminal; la segunda, de Navigator.</p>
+<h2 id="el-ajuste-portapapeles-del-sistema">El ajuste «Portapapeles del sistema»<a class="anchor" href="#el-ajuste-portapapeles-del-sistema" aria-hidden="true">§</a></h2>
+<p><strong>Opciones &gt; Configuración &gt; Sistema &gt; Portapapeles del sistema</strong></p>
+<ul>
+<li><strong>Activado</strong> (el valor predeterminado): Copiar pone el texto en el portapapeles del escritorio, de modo que otros
+programas pueden pegarlo, y Pegar lee el portapapeles del escritorio.</li>
+<li><strong>Desactivado</strong>: Navigator mantiene un portapapeles privado propio, como hacía DOS Navigator. Nada de lo que copie
+sale de Navigator. El pegado del propio terminal (Ctrl+Shift+V) sigue trayendo lo que contenga el portapapeles
+del escritorio.</li>
+</ul>
+<p>Navigator guarda siempre su propia copia de lo último que copió, sea cual sea este ajuste.</p>
+<h2 id="notas-sobre-terminales">Notas sobre terminales<a class="anchor" href="#notas-sobre-terminales" aria-hidden="true">§</a></h2>
+<p>Algunos terminales se quedan con ciertas teclas antes de que Navigator las vea, y se diferencian en si permiten o
+no que un programa use el portapapeles.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Se reserva</th>
+<th>Deja a Navigator usar el portapapeles</th>
+<th>Qué hacer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Copiar: sí. Pegar: pregunta antes</td>
+<td>Liberar las teclas (abajo)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (no se puede cambiar)</td>
+<td>No</td>
+<td>Instalar una herramienta de portapapeles; usar Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm y otros terminales de JetBrains</strong></td>
+<td>–</td>
+<td>No</td>
+<td>Instalar una herramienta de portapapeles</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>De forma predeterminada Ghostty usa <strong>Ctrl+Ins</strong> para copiar su propia selección y <strong>Shift+Ins</strong> para pegar la
+selección primaria, así que esas teclas nunca llegan a Navigator. También usa Shift+PgUp, Shift+PgDn, Shift+Home y
+Shift+End para desplazarse, y el editor las necesita para marcar texto. Añada esto al archivo de configuración de
+Ghostty y reinícielo (cierre todas las ventanas; no basta con una pestaña nueva):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>En el propio Ghostty puede seguir copiando y pegando con Ctrl+Shift+C y Ctrl+Shift+V.</p>
+<p>Ghostty pide permiso antes de que un programa pueda <em>leer</em> el portapapeles. Si no tiene instalada ninguna
+herramienta de portapapeles, Navigator no espera su respuesta y pega en su lugar su propia última copia. Para que
+Navigator lea el portapapeles sin preguntar, añada:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Para ver qué teclas asigna Ghostty, ejecute <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Todos estos terminales se basan en la misma biblioteca (VTE), que gestiona por sí misma <strong>Ctrl+Ins</strong> (copiar) y
+<strong>Shift+Ins</strong> (pegar la selección primaria). No hay ningún ajuste para devolver esas teclas, así que use en su lugar
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (o Ctrl+Alt+C / X / V).</p>
+<p>Además ignoran las peticiones de un programa para usar el portapapeles, por lo que <strong>hace falta una herramienta de
+portapapeles</strong> para copiar desde Navigator.</p>
+<p>En <strong>xfce4-terminal</strong>, abra también <em>Edit &gt; Preferences &gt; Advanced</em> y active <strong>Disable all menu access keys</strong> y
+<strong>Disable menu shortcut key</strong>. De lo contrario, el terminal abre sus propios menús con Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H y F10, que Navigator utiliza. Esto no tiene nada que ver con el portapapeles, pero es lo siguiente con
+lo que se encontraría.</p>
+<h3 id="pycharm-y-otros-ide-de-jetbrains">PyCharm y otros IDE de JetBrains<a class="anchor" href="#pycharm-y-otros-ide-de-jetbrains" aria-hidden="true">§</a></h3>
+<p>El terminal integrado ignora las peticiones de un programa para usar el portapapeles, así que instale una
+herramienta de portapapeles. Con <em>Portapapeles del sistema</em> desactivado, copiar y pegar dentro de Navigator funciona
+sin ella.</p>
+<h2 id="sin-herramienta-de-portapapeles">Sin herramienta de portapapeles<a class="anchor" href="#sin-herramienta-de-portapapeles" aria-hidden="true">§</a></h2>
+<p>Navigator sigue funcionando sin una herramienta de portapapeles instalada:</p>
+<ul>
+<li>Copiar y pegar <strong>dentro de Navigator</strong> funciona. Cuando no se puede leer el portapapeles del escritorio, Navigator
+pega su propia última copia. La primera vez que ocurre, un mensaje sugiere instalar una herramienta de
+portapapeles.</li>
+<li>Copiar <strong>desde Navigator</strong> a otros programas solo funciona si el terminal acepta la petición (Ghostty sí;
+xfce4-terminal, GNOME Terminal y PyCharm no).</li>
+<li>Pegar <strong>en Navigator</strong> desde otros programas funciona siempre con la tecla de pegar del propio terminal
+(Ctrl+Shift+V).</li>
+</ul>
+<p>El inconveniente es que el Pegar de Navigator puede entonces pegar <em>lo último que copió en Navigator</em>, y no lo que
+haya copiado después en otro programa.</p>
+<h2 id="en-un-servidor-remoto-por-ssh">En un servidor remoto por ssh<a class="anchor" href="#en-un-servidor-remoto-por-ssh" aria-hidden="true">§</a></h2>
+<p>Cuando ejecuta Navigator en otra máquina por ssh, Navigator se ejecuta <em>allí</em>, pero el portapapeles que quiere está
+en <em>su</em> equipo. Una herramienta de portapapeles en el servidor no ayuda por sí sola: el servidor no tiene
+escritorio, así que <code>xclip</code> no tiene allí dónde poner el texto. Hay tres formas de salvar la distancia, y puede usar
+más de una.</p>
+<p><strong>Copiar y pegar dentro de Navigator funciona siempre</strong>, configure lo que configure. Cuando no se puede llegar al
+portapapeles de su equipo, Navigator pega su propia última copia.</p>
+<h3 id="pegar-hacia-dentro-la-tecla-de-pegar-del-terminal">Pegar hacia dentro: la tecla de pegar del terminal<a class="anchor" href="#pegar-hacia-dentro-la-tecla-de-pegar-del-terminal" aria-hidden="true">§</a></h3>
+<p>El pegado del propio terminal (normalmente <strong>Ctrl+Shift+V</strong>, o su menú) escribe su portapapeles local en la sesión
+ssh. No necesita configuración y es la forma más rápida de traer texto desde su equipo, ya que nada tiene que viajar
+de vuelta para buscarlo. Las teclas de Pegar de Navigator solo hacen falta para el texto que copió dentro de
+Navigator.</p>
+<h3 id="copiar-hacia-fuera-el-terminal-osc-52">Copiar hacia fuera: el terminal (OSC 52)<a class="anchor" href="#copiar-hacia-fuera-el-terminal-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator pide al terminal local que ponga el texto copiado en su portapapeles, mediante una función del terminal
+llamada OSC 52. La petición viaja por la conexión ssh como cualquier otra salida, así que no necesita nada en el
+servidor. Que funcione depende de su terminal <strong>local</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Copiar hacia fuera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Funciona</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Funciona (<code>clipboard_control</code> debe permitir <code>write-clipboard</code>, como hace de forma predeterminada)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Funciona (<code>osc52</code> en <code>[terminal]</code> no debe ser <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>No compatible; use el reenvío de X11 (abajo)</td>
+</tr>
+<tr>
+<td>PyCharm y otros terminales de JetBrains</td>
+<td>No compatible</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Para probar el terminal sin Navigator, ejecute esto en el servidor y después pegue en su equipo:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Si llega <code>hello</code>, copiar desde Navigator también funciona. Si no, el terminal ignora OSC 52.</p>
+<p>OSC 52 también puede <em>leer</em> el portapapeles, pero la mayoría de los terminales se niegan o preguntan antes, así que
+para pegar hacia dentro use la tecla de pegar del terminal.</p>
+<h3 id="en-ambos-sentidos-reenvío-de-x11">En ambos sentidos: reenvío de X11<a class="anchor" href="#en-ambos-sentidos-reenv%C3%ADo-de-x11" aria-hidden="true">§</a></h3>
+<p>ssh puede llevar conexiones X11 desde el servidor de vuelta a su equipo. El servidor obtiene entonces un <code>DISPLAY</code>
+que conduce a su escritorio, y la herramienta de portapapeles de Navigator en el servidor llega a <strong>su</strong>
+portapapeles, para copiar y para pegar, sea cual sea la compatibilidad de su terminal.</p>
+<p>Necesita:</p>
+<ul>
+<li><strong>En su equipo</strong>: un servidor X. Cualquier escritorio X11 tiene uno; en Wayland, XWayland hace ese papel y comparte
+el portapapeles con los programas de Wayland.</li>
+<li><strong>En el servidor</strong>: <code>xclip</code> (o <code>xsel</code>) y <code>xauth</code> (<code>sudo apt install xclip xauth</code>, o <code>sudo dnf install xclip xorg-x11-xauth</code>), y <code>X11Forwarding yes</code> en <code>/etc/ssh/sshd_config</code>, que la mayoría de las distribuciones ya
+establecen. Compruébelo con <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Después conéctese con <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>La primera vez puede ver <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Es inofensivo: <code>xauth</code> crea
+el archivo y el mensaje no vuelve a aparecer. Para comprobar que funciona:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Inicie Navigator desde esa misma sesión, con <em>Portapapeles del sistema</em> activado. Para reenviar X11 cada vez que se
+conecte a ese servidor, añada esto a <code>~/.ssh/config</code> en su equipo:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Conviene saber:</p>
+<ul>
+<li><strong>Seguridad.</strong> <code>-Y</code> confía su sesión X al servidor: un programa que se ejecute en él, o cualquiera con acceso root
+allí, puede leer sus pulsaciones de teclas, su pantalla y su portapapeles mientras esté conectado. Úselo solo con
+servidores de confianza. El simple <code>-X</code> restringe al servidor, pero esa restricción también puede impedir que
+<code>xclip</code> lea su portapapeles, así que pegar puede no funcionar.</li>
+<li><strong>Pegar tiene un pequeño retraso.</strong> Cada pegado de Navigator inicia <code>xclip</code> en el servidor, que trae su
+portapapeles por la red. Unos cientos de milisegundos es normal a través de Internet. La tecla de pegar del
+terminal evita el viaje de ida y vuelta. Si traerlo tarda más de 2 segundos, Navigator desiste y pega su propia
+última copia.</li>
+<li><strong>Una copia puede desaparecer al desconectarse.</strong> <code>xclip</code> sigue sirviendo el texto copiado desde el servidor, así
+que péguelo en algún lugar de su equipo antes de cerrar la sesión si lo necesita después.</li>
+</ul>
+<h3 id="en-tmux-o-screen">En tmux o screen<a class="anchor" href="#en-tmux-o-screen" aria-hidden="true">§</a></h3>
+<p>Dentro de <strong>tmux</strong>, deje que tmux transmita al terminal las peticiones de copia OSC 52 añadiendo esto a
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>El reenvío de X11 funciona en tmux siempre que la sesión de tmux se haya iniciado desde una sesión ssh con reenvío.
+Una sesión creada antes, o vuelta a conectar desde una conexión nueva, conserva el <code>DISPLAY</code> antiguo. Ejecute allí
+<code>export DISPLAY=...</code> con el valor nuevo, o inicie Navigator en una ventana nueva de tmux.</p>
+<p>Si un terminal muestra basura al copiar, puede desactivar la vía del terminal iniciando Navigator con
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="solución-de-problemas">Solución de problemas<a class="anchor" href="#soluci%C3%B3n-de-problemas" aria-hidden="true">§</a></h2>
+<p><strong>Copiar no hace nada, o el texto no llega a otros programas.</strong>
+No hay ninguna herramienta de portapapeles instalada y el terminal ignora la petición de Navigator. Instale <code>xclip</code>
+o <code>wl-clipboard</code> (consulte <a href="#inicio-r%C3%A1pido">Inicio rápido</a>).</p>
+<p><strong>Pegar pega texto antiguo, no lo que acabo de copiar en otro programa.</strong>
+Navigator no pudo leer el portapapeles del escritorio y usó su propia última copia. Instale una herramienta de
+portapapeles. En Ghostty también puede establecer <code>clipboard-read = allow</code>. Mientras tanto, use la tecla de pegar
+del terminal (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins pega algo distinto de Ctrl+V.</strong>
+El terminal capturó Shift+Ins y pegó la <em>selección primaria</em> (el último texto que resaltó en cualquier sitio) en
+lugar del portapapeles. En Ghostty, libere la tecla como se indica más arriba. En xfce4-terminal y GNOME Terminal,
+use Ctrl+V.</p>
+<p><strong>Una tecla no hace nada en absoluto.</strong>
+Probablemente el terminal o el escritorio se reservan esa tecla. Desde una copia del código fuente de Navigator
+puede ver qué llega realmente:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Pulse la tecla. Si no se imprime nada, el terminal se la quedó. Pulse <code>q</code> dos veces para salir. Use otra de las
+teclas indicadas más arriba, o asigne la suya propia (siguiente sección).</p>
+<p><strong>Por ssh, el texto copiado nunca llega a mi equipo.</strong>
+El servidor no tiene escritorio y su terminal local ignora OSC 52. Use el reenvío de X11 (<code>ssh -Y</code>), o un terminal
+compatible con OSC 52; consulte <a href="#en-un-servidor-remoto-por-ssh">En un servidor remoto por ssh</a>.</p>
+<p><strong>Por ssh, pegar tarda un momento.</strong>
+Con el reenvío de X11, cada pegado trae su portapapeles por la red. Use la tecla de pegar del terminal
+(Ctrl+Shift+V) para el texto de su equipo; no necesita el viaje de ida y vuelta.</p>
+<p><strong>Funciona en un terminal y no en otro.</strong>
+Es lo esperado. Busque ese terminal en <a href="#notas-sobre-terminales">Notas sobre terminales</a>.</p>
+<h2 id="cambiar-las-teclas">Cambiar las teclas<a class="anchor" href="#cambiar-las-teclas" aria-hidden="true">§</a></h2>
+<p>Puede cambiar cualquier tecla en <strong>Opciones &gt; Configuración &gt; Asignación de teclas</strong>, o en
+<code>~/.config/navigator/keybindings.ini</code>. Un comando puede tener varias teclas, separadas por comas:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Una tecla solo puede pertenecer a un comando en un mismo lugar. Para dar Ctrl+C a otra cosa en el editor, quítesela
+antes a <code>clipboard_copy</code>.</p>
+<p>Navigator escribe el archivo con todos sus valores predeterminados la primera vez que se inicia, y respeta lo que
+haya escrito en él. Si su archivo es anterior a un cambio en los valores predeterminados, conserva sus teclas
+antiguas. Elija el comando en el cuadro de diálogo Asignación de teclas y pulse <strong>Predeterm.</strong> para tomar las nuevas.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ayuda</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalación</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Anterior</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Siguiente</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/es/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Código fuente</a>
+</footer>
+</body>
+</html>

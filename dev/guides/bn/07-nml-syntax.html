@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.nml ভাষা - Navigator</title>
+<meta name="description" content="একটি .nml ডকুমেন্ট একটি উইজেট ক্লাস ঘোষণা করে: তার প্রপার্টি, তার চাইল্ড ও সেগুলো কীভাবে বসানো হবে, এবং ইভেন্টের প্রতি এক লাইনের প্রতিক্রিয়া। বিল্ড এটিকে Python-এ পরিণত করে (কম্পোনেন্ট দেখুন)।...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/07-nml-syntax.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/07-nml-syntax.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/07-nml-syntax.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/07-nml-syntax.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/07-nml-syntax.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/07-nml-syntax.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/07-nml-syntax.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/07-nml-syntax.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/07-nml-syntax.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/07-nml-syntax.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/07-nml-syntax.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/07-nml-syntax.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/07-nml-syntax.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/07-nml-syntax.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/07-nml-syntax.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/07-nml-syntax.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/07-nml-syntax.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/07-nml-syntax.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/07-nml-syntax.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/07-nml-syntax.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/07-nml-syntax.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/07-nml-syntax.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/07-nml-syntax.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/07-nml-syntax.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/07-nml-syntax.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/07-nml-syntax.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/07-nml-syntax.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/07-nml-syntax.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/07-nml-syntax.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/07-nml-syntax.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/07-nml-syntax.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/07-nml-syntax.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/07-nml-syntax.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/07-nml-syntax.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/07-nml-syntax.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/07-nml-syntax.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/07-nml-syntax.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/07-nml-syntax.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/07-nml-syntax.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/07-nml-syntax.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/07-nml-syntax.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/07-nml-syntax.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/07-nml-syntax.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/07-nml-syntax.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/07-nml-syntax.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/07-nml-syntax.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/07-nml-syntax.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/07-nml-syntax.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/07-nml-syntax.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">.nml ভাষা</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../bn/index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../en/07-nml-syntax.html" lang="en">English</a></li>
+<li><a href="../lv/07-nml-syntax.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/07-nml-syntax.html" lang="ru">Русский</a></li>
+<li><a href="../he/07-nml-syntax.html" lang="he">עברית</a></li>
+<li><a href="../ar/07-nml-syntax.html" lang="ar">العربية</a></li>
+<li><a href="../ja/07-nml-syntax.html" lang="ja">日本語</a></li>
+<li><a href="../zh/07-nml-syntax.html" lang="zh">中文</a></li>
+<li><a href="../de/07-nml-syntax.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/07-nml-syntax.html" lang="fr">Français</a></li>
+<li><a href="../es/07-nml-syntax.html" lang="es">Español</a></li>
+<li><a href="../pt/07-nml-syntax.html" lang="pt">Português</a></li>
+<li><a href="../it/07-nml-syntax.html" lang="it">Italiano</a></li>
+<li><a href="../ko/07-nml-syntax.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/07-nml-syntax.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/07-nml-syntax.html" lang="uk">Українська</a></li>
+<li><a href="../pl/07-nml-syntax.html" lang="pl">Polski</a></li>
+<li><a href="../tr/07-nml-syntax.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/07-nml-syntax.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/07-nml-syntax.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/07-nml-syntax.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/07-nml-syntax.html" lang="th">ไทย</a></li>
+<li><a href="../hi/07-nml-syntax.html" lang="hi">हिन्दी</a></li>
+<li><a href="07-nml-syntax.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../fa/07-nml-syntax.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/07-nml-syntax.html" lang="ur">اردو</a></li>
+<li><a href="../cs/07-nml-syntax.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/07-nml-syntax.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/07-nml-syntax.html" lang="ro">Română</a></li>
+<li><a href="../hu/07-nml-syntax.html" lang="hu">Magyar</a></li>
+<li><a href="../el/07-nml-syntax.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/07-nml-syntax.html" lang="da">Dansk</a></li>
+<li><a href="../fi/07-nml-syntax.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/07-nml-syntax.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/07-nml-syntax.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/07-nml-syntax.html" lang="bg">Български</a></li>
+<li><a href="../hr/07-nml-syntax.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/07-nml-syntax.html" lang="sr">Српски</a></li>
+<li><a href="../sl/07-nml-syntax.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/07-nml-syntax.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/07-nml-syntax.html" lang="et">Eesti</a></li>
+<li><a href="../ca/07-nml-syntax.html" lang="ca">Català</a></li>
+<li><a href="../ms/07-nml-syntax.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/07-nml-syntax.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/07-nml-syntax.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/07-nml-syntax.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/07-nml-syntax.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/07-nml-syntax.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/07-nml-syntax.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/07-nml-syntax.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/07-nml-syntax.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/07-nml-syntax.html" lang="gl">Galego</a></li>
+<li><a href="../eu/07-nml-syntax.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/07-nml-syntax.html" lang="sq">Shqip</a></li>
+<li><a href="../is/07-nml-syntax.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/07-nml-syntax.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/07-nml-syntax.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/07-nml-syntax.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/07-nml-syntax.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/07-nml-syntax.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/07-nml-syntax.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/07-nml-syntax.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/07-nml-syntax.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/07-nml-syntax.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">ডেভেলপারদের জন্য</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">প্রোগ্রামিং গাইড</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">সংক্ষিপ্ত পরিচিতি</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">ইভেন্ট লুপ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">রিঅ্যাক্টিভ মান</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">ইভেন্ট, কমান্ড ও কী</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">স্টাইলশিট</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html" aria-current="page">.nml ভাষা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%A1%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F">একটি সম্পূর্ণ ডকুমেন্ট</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%AE">লেক্সিক্যাল নিয়ম</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%87%E0%A6%AE%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%93-%E0%A6%B0%E0%A7%81%E0%A6%9F-%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%95">ইমপোর্ট ও রুট ব্লক</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8D%E0%A6%A1-%E0%A6%93-id">চাইল্ড ও id</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8">প্রপার্টি লাইন</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%8F%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%87%E0%A6%9F-name--expression">একবার সেট: name = expression</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE">ঘোষণা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0">হ্যান্ডলার</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%B0%E0%A7%82%E0%A6%AA">চাইল্ডের ইনলাইন রূপ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#style">style:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#keys">keys:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#commands">commands:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#anchors">anchors:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#when-%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%95">when ব্লক</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%BE%E0%A6%AE">সংরক্ষিত নাম</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%B6%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6-%E0%A6%B9%E0%A6%AF%E0%A6%BC">ক্যাপশন অনুবাদ হয়</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">কম্পোনেন্ট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">ডায়ালগ ও কন্ট্রোল</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">উইন্ডো ও মেনু</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python থেকে উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">ডেটাবেস</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">অনুবাদ ও ডান থেকে বাঁয়ে লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator-এর ভেতরে</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">প্লাগইন লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">টেস্টিং</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">লাইব্রেরি রেফারেন্স</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">.nml ভাষা</h1>
+<article>
+<p>একটি <code>.nml</code> ডকুমেন্ট একটি উইজেট ক্লাস ঘোষণা করে: তার প্রপার্টি, তার চাইল্ড ও সেগুলো কীভাবে বসানো হবে, এবং ইভেন্টের প্রতি এক লাইনের প্রতিক্রিয়া। বিল্ড এটিকে Python-এ পরিণত করে (<a href="08-components.html">কম্পোনেন্ট</a> দেখুন)। সিনট্যাক্স ইন্ডেন্টেশন-ভিত্তিক, Kivy-র মতো; মডেলটি QML-এর: উইজেটের একটি ট্রি, যার প্রপার্টির মানগুলো এমন এক্সপ্রেশন যা সবসময় হালনাগাদ থাকে।</p>
+<h2 id="একটি-সম্পূর্ণ-ডকুমেন্ট">একটি সম্পূর্ণ ডকুমেন্ট<a class="anchor" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%A1%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: Ask for a file's new name.</span>
+<span class="nc">RenameDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The name before the rename.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">old_name</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rename"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~N~ew name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~K~eep the extension"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span> <span class="ow">in</span> <span class="n">root</span><span class="o">.</span><span class="n">old_name</span>
+</code></pre>
+<p>ওপর থেকে নিচে: Python ইমপোর্ট, একটি <code>#:</code> ডক কমেন্ট, ক্লাস ও তার বেসের নাম দেওয়া রুট ব্লক, একটি ঘোষিত প্রপার্টি, বেসের ঘোষণা করা প্রপার্টি সেট করা তিনটি লাইন, তারপর তিনটি চাইল্ড, প্রতিটি নিজস্ব একটি ব্লক।</p>
+<h2 id="লেক্সিক্যাল-নিয়ম">লেক্সিক্যাল নিয়ম<a class="anchor" href="#%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%AE" aria-hidden="true">§</a></h2>
+<ul>
+<li>ব্লক তৈরি হয় স্পেস দিয়ে ইন্ডেন্টেশনে। ট্যাব একটি এরর।</li>
+<li>যে লাইন <code>:</code> দিয়ে শেষ হয় এবং তারপর কিছু নেই, সেটি একটি ব্লক খোলে।</li>
+<li>একটি লজিক্যাল লাইন পরের লাইনে চলে শুধু ততক্ষণ, যতক্ষণ কোনো বন্ধনী খোলা থাকে, Python-এর মতো।</li>
+<li><code>#</code> কমেন্ট শুরু করে শুধু তখনই, যখন তার পরে একটি স্পেস, লাইনের শেষ বা <code>:</code> আসে, তাই <code>style:</code> ব্লকে <code>#1e1e2e</code> একটি রং।</li>
+<li>কোনো ঘোষণা, প্রপার্টি লাইন বা চাইল্ডের ঠিক ওপরের <code>#:</code> লাইনগুলো তার ডকুমেন্টেশন। জেনারেটর এগুলো তার লেখা Python-এ কপি করে।</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Banner</span><span class="p">:</span>
+<span class="w">    </span><span class="c1"># An ordinary comment: dropped.</span>
+<span class="w">    </span><span class="cs">#: The text shown.  Kept: it documents the property.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">message</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">message</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e1e2e</span>
+</code></pre>
+<h2 id="ইমপোর্ট-ও-রুট-ব্লক">ইমপোর্ট ও রুট ব্লক<a class="anchor" href="#%E0%A6%87%E0%A6%AE%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%93-%E0%A6%B0%E0%A7%81%E0%A6%9F-%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%95" aria-hidden="true">§</a></h2>
+<p>একটি ডকুমেন্ট তার টাইপগুলোর নাম দেয় সাধারণ Python <code>from ... import ...</code> লাইন দিয়ে, যা হুবহু জেনারেট করা মডিউলে কপি হয়। <code>import *</code> ও <code>from __future__</code> বাতিল করা হয়।</p>
+<p>রুট ব্লকের মাথা ক্লাসের নাম দেয়। <code>Name(Base):</code> একটি ইমপোর্ট করা ক্লাস থেকে ডিরাইভ করে; শুধু <code>Name:</code> ডিরাইভ করে <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> থেকে।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A window on the desktop.</span>
+<span class="nc">NotesWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Notes"</span>
+</code></pre>
+<ul>
+<li>রুট ব্লক কোনো <code>id</code> নেয় না: প্রতিটি এক্সপ্রেশনে এটি <code>root</code>।</li>
+<li>শুধু <code>Banner:</code> লিখুন, কখনো <code>Banner(Widget):</code> নয়; নাম দেওয়া বেস অবশ্যই ইমপোর্ট করা থাকতে হবে।</li>
+<li>চাইল্ডের টাইপ কোনো আর্গুমেন্ট ছাড়াই তৈরি করা যেতে হবে: একটি চাইল্ড ব্লক কম্পাইল হয়ে <code>Type(parent=self)</code> হয়।</li>
+</ul>
+<h2 id="চাইল্ড-ও-id">চাইল্ড ও id<a class="anchor" href="#%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8D%E0%A6%A1-%E0%A6%93-id" aria-hidden="true">§</a></h2>
+<p>একটি ব্লকের ভেতরে বড় হাতের অক্ষরে শুরু হওয়া মাথা একটি চাইল্ড উইজেট। একটি <code>id</code> সেটিকে রুটের একটি অ্যাট্রিবিউট বানায়, যা ডকুমেন্টের প্রতিটি এক্সপ্রেশন থেকে এবং Python অংশ থেকে পাওয়া যায়।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="nc">Prompt</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~Q~uery"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">query</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">query</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">9</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>একটি id ডকুমেন্টে অনন্য, এবং এটি রুটের কোনো প্রপার্টিকে আড়াল করতে পারবে না (<code>name</code> হলো <code>Widget.name</code>, তাই এটি বাতিল হয়)।</li>
+<li>Python-এ চাইল্ডটি হলো <code>prompt.query</code>।</li>
+</ul>
+<h2 id="প্রপার্টি-লাইন">প্রপার্টি লাইন<a class="anchor" href="#%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8" aria-hidden="true">§</a></h2>
+<p><code>name: expression</code> একটি প্রপার্টি সেট করে। যে এক্সপ্রেশন রিঅ্যাক্টিভ কিছু পড়ে, তা একটি <strong>বাইন্ডিং</strong> হয়ে যায়: যা পড়েছে তা বদলালেই এটি আবার মূল্যায়ন হয়।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Status</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">count</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">line</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Nothing"</span> <span class="k">if</span> <span class="n">root</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="o">.</span><span class="n">count</span><span class="p">)</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">height</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</code></pre>
+<p>এক্সপ্রেশনের নামগুলো এই ক্রমে রিজলভ হয়:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>নাম</th>
+<th>অর্থ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>self</code></td>
+<td>যে উইজেটে লাইনটি আছে</td>
+</tr>
+<tr>
+<td><code>parent</code></td>
+<td>সেই উইজেটের প্যারেন্ট</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>ডকুমেন্ট যে কম্পোনেন্ট ঘোষণা করে</td>
+</tr>
+<tr>
+<td>উইজেটের নিজের একটি প্রপার্টি (<code>width</code>, <code>text</code>)</td>
+<td>সেই প্রপার্টি</td>
+</tr>
+<tr>
+<td>একটি <code>id</code></td>
+<td>রুটের সেই চাইল্ড</td>
+</tr>
+<tr>
+<td>অন্য যেকোনো কিছু</td>
+<td>একটি গ্লোবাল: একটি বিল্টইন বা একটি ইমপোর্ট</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>শুধু একটি নাম প্রথমে উইজেটের নিজের প্রপার্টি বোঝায়: একটি <code>Label</code>-এর নিচে <code>text</code> হলো লেবেলের ক্যাপশন, এমনকি <code>id: text</code> থাকলেও। চাইল্ডটিতে পৌঁছাতে <code>root.text</code> লিখুন।</p>
+<p>যে লাইন রিঅ্যাক্টিভ কিছুই পড়ে না, তা সাধারণ অ্যাসাইনমেন্ট (<code>width: 11</code>)। যে লাইন একটি ইমপোর্ট করা মডিউল বা অবজেক্ট পড়ে (<code>SETTINGS.interface.clock</code>), তা বাইন্ড করা হয়, কারণ সেটি বদলাতে পারে।</p>
+<h2 id="একবার-সেট-name--expression">একবার সেট: <code>name = expression</code><a class="anchor" href="#%E0%A6%8F%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%87%E0%A6%9F-name--expression" aria-hidden="true">§</a></h2>
+<p><code>:</code>-এর বদলে <code>=</code> এক্সপ্রেশনটি একবার মূল্যায়ন করে, উইজেট তৈরির সময়, এবং ফলটি অ্যাসাইন করে। এটি এমন প্রপার্টির জন্য ব্যবহার করুন যা উইজেট নিজে পরে বদলায় (প্যানেলের পাথ, উইন্ডোর আয়তক্ষেত্র), যা একটি বাইন্ডিং নিষেধ করত।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: Opens at a fixed place; the user moves it afterwards.</span>
+<span class="nc">ToolWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools"</span>
+</code></pre>
+<p>চালু বাইন্ডিংয়ের ওপর মান অ্যাসাইন করলে এরর ওঠে, তাই যা কিছু একটি প্রপার্টি ধরে চলাফেরা করে, তা সেটিকে বাইন্ড করতে পারবে না।</p>
+<h2 id="ঘোষণা">ঘোষণা<a class="anchor" href="#%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>পাঁচটি ডিরেক্টিভ লাইন রুটের ক্লাসে জিনিস ঘোষণা করে। সবগুলোই রুট ব্লকের লাইন।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+
+<span class="nc">Search</span><span class="p">:</span>
+<span class="w">    </span><span class="cs">#: A new reactive property, with its default.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">case_sensitive</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+
+<span class="w">    </span><span class="cs">#: A property a stylesheet sets: its default, then the other values allowed.</span>
+<span class="w">    </span><span class="kd">style_property</span><span class="w"> </span><span class="nv">icons</span><span class="p">:</span><span class="w"> </span><span class="no">auto</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="no">none</span>
+
+<span class="w">    </span><span class="cs">#: Another name for a child's property, read and written through.</span>
+<span class="w">    </span><span class="kd">alias</span><span class="w"> </span><span class="nv">query</span><span class="p">:</span><span class="w"> </span><span class="n">entry</span><span class="o">.</span><span class="n">value</span>
+
+<span class="w">    </span><span class="cs">#: Override a plain class attribute the base already has.</span>
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">default_height</span><span class="p">:</span> <span class="mi">1</span>
+
+<span class="w">    </span><span class="cs">#: An event class this component emits, created in the generated module.</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Submitted</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+</code></pre>
+<ul>
+<li><code>property</code>-র মানগুলো এক্সপ্রেশন; টাইপ ডিফল্ট মান থেকে অনুমান করা হয়।</li>
+<li><code>style_property</code>-র মানগুলো স্টাইলশিটের মান, Python নয়: <code>auto | none</code>, <code>0</code>, <code>true</code>।</li>
+<li><code>alias</code>-এর লক্ষ্য হলো <code>id.attribute</code>, এক স্তর গভীর। একটি অ্যালিয়াসের মাধ্যমে অ্যাসাইন করা বাইন্ডিং অ্যালিয়াস করা উইজেটের প্রেক্ষিতে মূল্যায়ন হয়।</li>
+<li><code>class</code>-কে এমন একটি অ্যাট্রিবিউটের নাম দিতে হবে যা বেসে আগে থেকেই আছে, এবং এর মান শুধু ইমপোর্টগুলো ব্যবহার করতে পারে।</li>
+<li><code>event Submitted</code> ক্লাসটিকে একটি <code>emits</code> এন্ট্রি ও একটি হ্যান্ডলার নাম, <code>on_submitted</code>, দেয়। যে ইভেন্ট Python অংশ পাঠায়, তা Python-এই ঘোষণা করা হয়, কখনো দুই জায়গায় নয়।</li>
+</ul>
+<h2 id="হ্যান্ডলার">হ্যান্ডলার<a class="anchor" href="#%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0" aria-hidden="true">§</a></h2>
+<p>একটি উইজেটে <code>on_&lt;event&gt;: statement</code> হলো এক লাইনের হ্যান্ডলার। এর একমাত্র আর্গুমেন্ট <code>event</code>; এটি সবসময় ইভেন্টটি গ্রহণ করে নেয়। <code>await</code> চলে।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">AskDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Picked</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">pick</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~P~ick"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="k">await</span> <span class="n">root</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">Picked</span><span class="p">())</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">later</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~L~ater"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"later"</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>একটি লাইন শুধু সেই ইভেন্ট সামলাতে পারে যা উইজেটের ক্লাস পাঠায় (<code>Button</code> পাঠায় <code>ClickEvent</code>, তাই <code>on_click</code>)।</li>
+<li>এক স্টেটমেন্টের চেয়ে লম্বা যেকোনো কিছু Python অংশের একটি মেথড, যাকে লাইনটি ডাকে।</li>
+<li>হ্যান্ডলার থেকে একটি ডায়ালগ বক্স শুরু করতে সেটি <code>spawn</code>-কে দিন: <code>on_click: root.spawn(root.edit_link())</code>। হ্যান্ডলারের ভেতরে কখনো ডায়ালগের জন্য await করবেন না।</li>
+</ul>
+<p><code>id</code> থাকা প্রতিটি চাইল্ড তার ক্লাসের পাঠানো প্রতিটি ইভেন্টের জন্য একটি <code>on_&lt;id&gt;_&lt;event&gt;</code> মেথডও পায়। জেনারেট করা মেথডটি কিছুই করে না; Python অংশে এটি ওভাররাইড করুন:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">PathDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># path_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PathDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_browse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">browse</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">browse</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<p>সেই চাইল্ডে একটি স্পষ্ট <code>on_click:</code> লাইন <code>on_browse_click</code> পথটিকে প্রতিস্থাপন করে।</p>
+<h2 id="চাইল্ডের-ইনলাইন-রূপ">চাইল্ডের ইনলাইন রূপ<a class="anchor" href="#%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%B0%E0%A7%82%E0%A6%AA" aria-hidden="true">§</a></h2>
+<p>একটি চাইল্ডের মাথা তার প্রপার্টিগুলো কীওয়ার্ড আর্গুমেন্ট হিসেবে বহন করতে পারে। প্রতিটি সেই প্রপার্টি লাইনে পরিণত হয় যার প্রতিনিধিত্ব করে, তাই ফল ব্লক রূপের মতোই। এরপরও একটি বডি আসতে পারে।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">ViewerWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~V~iew'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">view_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"What the viewer shows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-Z'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close this window"</span>
+</code></pre>
+<p>মাথায় যা চলে না: <code>id=</code>, <code>on_*=</code>, এবং ব্লকগুলো (<code>style</code>, <code>keys</code>, <code>anchors</code>, <code>when</code>)। রুট ব্লকের কোনো ইনলাইন রূপ নেই।</p>
+<h2 id="style"><code>style:</code><a class="anchor" href="#style" aria-hidden="true">§</a></h2>
+<p>যেকোনো উইজেটে একটি <code>style:</code> ব্লক হলো শুধু সেই উইজেটের জন্য স্টাইলশিট ডিক্লারেশনের একটি সেট। বিল্ডের সময় এটি যাচাই হয়; <code>$variables</code> রিজলভ হয় প্রোগ্রাম চলার সময়। <a href="06-stylesheets.html">স্টাইলশিট</a> দেখুন।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Footer</span><span class="p">:</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$dialog-bg</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ready"</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span>
+<span class="w">            </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</code></pre>
+<h2 id="keys"><code>keys:</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h2>
+<p>শুধু রুটে: কম্পোনেন্টের কী টেবিল, কী স্পেক থেকে কমান্ড।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">LogWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+<span class="w">        </span><span class="ss">f5</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="ss">ctrl+k z</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+</code></pre>
+<p><code>ctrl+k z</code> একটি কর্ড: পরপর দুটি কী। <a href="05-events-commands-keys.html">ইভেন্ট, কমান্ড ও কী</a> দেখুন।</p>
+<h2 id="commands"><code>commands:</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h2>
+<p>শুধু রুটে: এই কম্পোনেন্ট যে কমান্ডগুলো সামলায়, প্রতিটির জন্য একটি স্টেটমেন্ট। একটি কমান্ডের নিচে <code>enabled:</code> ও <code>checked:</code> লাইন বলে দেয় কখন এটি চলতে পারে এবং মেনু এতে টিক দেয় কি না।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Clear</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">EditorWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">commands</span><span class="p">:</span>
+<span class="w">        </span><span class="na">ZoomWindow</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">toggle_zoom</span><span class="p">()</span>
+<span class="w">            </span><span class="na">checked</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">zoomed</span>
+<span class="w">        </span><span class="na">Clear</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">            </span><span class="na">enabled</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">!=</span> <span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>প্রতিটি লাইন কম্পাইল হয়ে সেই মেথড হয় যেখানে কমান্ডটি পৌঁছায় (<code>on_zoom_window</code>, <code>on_clear</code>)। যে হ্যান্ডলারের একাধিক স্টেটমেন্ট লাগে, বা যাকে কমান্ড ফিরিয়ে দিতে হয়, সেটি Python-এই থাকে।</p>
+<h2 id="anchors"><code>anchors:</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h2>
+<p>একটি উইজেট কোথায় বসে, তা প্রান্ত দিয়ে বলা। বিল্ড এগুলোকে <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code> বাইন্ডিংয়ে পরিণত করে।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Picker</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">heading</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">top</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick one"</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">below</span><span class="p">:</span><span class="w"> </span><span class="n">heading</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">ok</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">center</span><span class="p">:</span><span class="w"> </span><span class="n">horizontal</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"O~K~"</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কী</th>
+<th>অর্থ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>left</code>, <code>top</code></td>
+<td>প্যারেন্টের শুরুর প্রান্ত থেকে ভেতরের দূরত্ব</td>
+</tr>
+<tr>
+<td><code>right</code>, <code>bottom</code></td>
+<td>প্যারেন্টের শেষ প্রান্ত থেকে ভেতরের দূরত্ব; একা থাকলে উইজেট তার আকার বজায় রাখে</td>
+</tr>
+<tr>
+<td><code>after: id + gap</code>, <code>below: id + gap</code></td>
+<td>একটি সিবলিংয়ের শেষ প্রান্ত ছাড়িয়ে ততটা দূরে</td>
+</tr>
+<tr>
+<td><code>before: id + gap</code>, <code>above: id + gap</code></td>
+<td>একটি সিবলিংয়ের শুরুর প্রান্তের ততটা আগে</td>
+</tr>
+<tr>
+<td>একই অক্ষে একটি শুরু ও একটি শেষ</td>
+<td>দুটির মধ্যে প্রসারিত</td>
+</tr>
+<tr>
+<td><code>fill: N</code></td>
+<td>চারটি দূরত্বই</td>
+</tr>
+<tr>
+<td><code>center: horizontal</code>, <code>vertical</code>, <code>both</code></td>
+<td>প্যারেন্টের মাঝখানে</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>অ্যাঙ্কর করা দিক প্রপার্টি লাইন হিসেবেও লেখা যায় না। একটি লেআউটের চাইল্ডদের লেআউটই বসায়, এবং তারা কোনো অ্যাঙ্কর নেয় না।</p>
+<h2 id="when-ব্লক"><code>when</code> ব্লক<a class="anchor" href="#when-%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%95" aria-hidden="true">§</a></h2>
+<p><code>when CONDITION:</code> এমন প্রপার্টি লাইন ধারণ করে (এবং সর্বোচ্চ একটি <code>anchors:</code> ব্লক), যা শর্ত সত্য থাকা পর্যন্ত উইজেটের নিজের লাইনগুলো প্রতিস্থাপন করে। এটি যে প্রতিটি লাইন প্রতিস্থাপন করে, তা এর বাইরেও লেখা থাকতে হবে।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="nc">Choice</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ode"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">mode</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mode</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">            </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span>
+<span class="w">            </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~F~ast"</span><span class="p">,</span> <span class="s2">"~S~afe"</span><span class="p">]</span>
+</code></pre>
+<p>একাধিক <code>when</code> ব্লক থাকলে: প্রথম যেটির শর্ত সত্য, সেটি জেতে।</p>
+<h2 id="সংরক্ষিত-নাম">সংরক্ষিত নাম<a class="anchor" href="#%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%BE%E0%A6%AE" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>self</code>, <code>root</code>, <code>parent</code> ও <code>event</code> প্রতিটি এক্সপ্রেশনে কিছু বোঝায়; কোনো id, প্রপার্টি বা ইমপোর্ট এই নামগুলো নিতে পারে না।</li>
+<li><code>when</code> একটি কীওয়ার্ড; কোনো প্রপার্টি বা id-র নাম এটি হতে পারে না।</li>
+<li>জেনারেটর নিজের জন্য যা লেখে তার সবই <code>_</code> দিয়ে শুরু হয়, তাই অন্য যেকোনো নাম মুক্ত।</li>
+</ul>
+<h2 id="ক্যাপশন-অনুবাদ-হয়">ক্যাপশন অনুবাদ হয়<a class="anchor" href="#%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%B6%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6-%E0%A6%B9%E0%A6%AF%E0%A6%BC" aria-hidden="true">§</a></h2>
+<p><code>text</code>, <code>title</code>, <code>label_text</code>, <code>items</code> বা <code>prompt</code>-কে দেওয়া একটি স্ট্রিং লিটারাল স্বয়ংক্রিয়ভাবে অনুবাদ হয় এবং ভাষা বদলালে তা অনুসরণ করে। অন্য প্রপার্টির স্ট্রিং (<code>key:</code>, <code>history_id:</code>) নাম, এবং যেমন লেখা তেমনই থাকে। <a href="13-i18n.html">অনুবাদ ও ডান থেকে বাঁয়ে লেখা</a> দেখুন।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../bn/index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="06-stylesheets.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="08-components.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/bn/07-nml-syntax.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

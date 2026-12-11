@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.file_editor.search - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/file_editor/search.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/file_editor/search.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.file_editor.search</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="block.html">block</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="cursor.html">cursor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="drawing.html">drawing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="edits.html">edits</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="extending.html">extending</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="file_editor.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="line_format.html">line_format</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="mouse.html">mouse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="search.html" aria-current="page">search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="switches.html">switches</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.file_editor.search</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/file_editor/search.py" rel="noopener" class="external"><code>navigator/widgets/editor/file_editor/search.py</code></a></p>
+<p>Searching and replacing, and paragraph formatting (^B and Ctrl+J F).</p>
+<p>A mixin of <a href="file_editor.html#fileeditor"><code>FileEditor</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and <code>checks</code> are in <code>file_editor.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="search"><code>Search</code><a class="anchor" href="#search" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Search</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Searching and replacing, and paragraph formatting (^B and Ctrl+J F).</p>
+<h4 id="searchformats"><code>Search.FORMATS</code><a class="anchor" href="#searchformats" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">FORMATS</span> <span class="o">=</span> <span class="p">{</span><span class="n">FJustify</span><span class="p">:</span> <span class="s1">'justify'</span><span class="p">,</span> <span class="n">FRight</span><span class="p">:</span> <span class="s1">'right'</span><span class="p">,</span> <span class="n">FLeft</span><span class="p">:</span> <span class="s1">'left'</span><span class="p">,</span> <span class="n">FCenter</span><span class="p">:</span> <span class="s1">'center'</span><span class="p">}</span>
+</code></pre>
+<p>Which <code>FormatBlock</code> each command asks for.</p>
+<h4 id="searchword_at_cursor"><code>Search.word_at_cursor()</code><a class="anchor" href="#searchword_at_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">word_at_cursor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>StartSearch</code>'s first guess: the word the cursor is on, or nothing.</p>
+<h4 id="searchsearch_seed"><code>Search.search_seed()</code><a class="anchor" href="#searchsearch_seed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">search_seed</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]</span>
+</code></pre>
+<p>What the Find bar starts with, and the place it searches from: a block
+within one line, else the word at the cursor, either from its start;
+neither, nothing from the cursor.</p>
+<h4 id="searchplace_cursor"><code>Search.place_cursor()</code><a class="anchor" href="#searchplace_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">place_cursor</span><span class="p">(</span><span class="n">pos</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The cursor put on <em>pos</em>, a place in the text, and brought into view.</p>
+<h4 id="search_search_bounds"><code>Search._search_bounds()</code><a class="anchor" href="#search_search_bounds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_search_bounds</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The part of line <em>number</em> the block covers, as indices -- <em>Selected text</em>:
+from its first stretch's start to its last's end; <a href="#searchfind"><code>find()</code></a> passes
+over a match that is not wholly inside one stretch.</p>
+<p>A departure: a stream block over several lines is clipped at its start on
+its first line too, where DN clipped the start column only for a block
+within one line or a column block (<code>MICROED.PAS:1468</code>), searching that
+first line from its beginning.</p>
+<h4 id="searchfind"><code>Search.find()</code><a class="anchor" href="#searchfind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">at</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">SearchData</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The next match of <em>data</em> from <em>at</em>: the whole text, or the block's part of it.
+A pattern reaching across lines finds nothing in a column block, whose
+pieces are not one text.</p>
+<h4 id="searchshow_found"><code>Search.show_found()</code><a class="anchor" href="#searchshow_found" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">show_found</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The cursor after the match -- before it, searching backward -- and the match
+lit (<code>SearchActive</code>) until the cursor or the text moves.</p>
+<h4 id="searchfound_on_display"><code>Search.found_on_display()</code><a class="anchor" href="#searchfound_on_display" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">found_on_display</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SearchOnDisplay</code>: the match still lit, if the cursor and text are as it left them.</p>
+<h4 id="searchreplacement"><code>Search.replacement()</code><a class="anchor" href="#searchreplacement" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replacement</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">],</span> <span class="n">data</span><span class="p">:</span> <span class="n">SearchData</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <em>found</em> is replaced by, a line break in it this text's own.</p>
+<h4 id="searchreplace_found"><code>Search.replace_found()</code><a class="anchor" href="#searchreplace_found" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replace_found</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">],</span> <span class="n">new</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p>One replacement, an undo step of its own as DN's <code>udReplace</code>; where it ends.</p>
+<h4 id="searchreplace_all"><code>Search.replace_all()</code><a class="anchor" href="#searchreplace_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replace_all</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="n">SearchData</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The Find bar's <em>All</em>: every match of <em>data</em> replaced, in one undo step
+(a departure: DN's <em>Change all</em> made each its own); how many.  Last
+first, so the places found before stand.</p>
+<h4 id="search_window_marks"><code>Search._window_marks()</code><a class="anchor" href="#search_window_marks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_window_marks</span><span class="p">(</span><span class="n">query</span><span class="p">:</span> <span class="n">SearchData</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]]</span>
+</code></pre>
+<p><a href="../../../lib/editor/search.html#window_matches"><code>search.window_matches()</code></a> for the lines on screen, kept until the
+text, the view or the query changes -- never the whole text a frame.</p>
+<h4 id="search_found_columns"><code>Search._found_columns()</code><a class="anchor" href="#search_found_columns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_found_columns</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The columns of line <em>number</em> the match lit covers -- a match reaching
+across lines (the Find bar's) on each of them, the break's cell too
+where it goes on past a line's end, as a stream block's does.</p>
+<h4 id="searchformat_block"><code>Search.format_block()</code><a class="anchor" href="#searchformat_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">format_block</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>FormatBlock</code>: the stream block's whole lines as one paragraph, laid out
+between this editor's margins (<a href="../../../lib/editor/paragraph.html"><code>navigator.lib.editor.paragraph</code></a>).</p>
+<p>The lines go in one undo step; the block then covers the new lines,
+from the start of the first to the start of the line after them, and
+the cursor is at its start.</p>
+<h4 id="searchon_f_justify"><code>Search.on_f_justify()</code><a class="anchor" href="#searchon_f_justify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_f_justify</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">FJustify</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmFJustify</code>: the block formatted as one justified paragraph (<a href="#searchformat_block"><code>format_block()</code></a>).</p>
+<h4 id="searchon_f_right"><code>Search.on_f_right()</code><a class="anchor" href="#searchon_f_right" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_f_right</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">FRight</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmFRight</code>: the block formatted as one paragraph flush right (<a href="#searchformat_block"><code>format_block()</code></a>).</p>
+<h4 id="searchon_f_left"><code>Search.on_f_left()</code><a class="anchor" href="#searchon_f_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_f_left</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">FLeft</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmFLeft</code>: the block formatted as one paragraph flush left (<a href="#searchformat_block"><code>format_block()</code></a>).</p>
+<h4 id="searchon_f_center"><code>Search.on_f_center()</code><a class="anchor" href="#searchon_f_center" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_f_center</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">FCenter</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmFCenter</code>: the block formatted as one centred paragraph (<a href="#searchformat_block"><code>format_block()</code></a>).</p>
+<h4 id="searchformat_line"><code>Search.format_line()</code><a class="anchor" href="#searchformat_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">format_line</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>cmLJustify</code>/<code>cmLRight</code>/<code>cmLLeft</code>/<code>cmLCenter</code>: the cursor's
+line made the block, shown, and formatted as the block is
+(<code>EDITOR.PAS</code>: <code>Mark.A.X := 0; Mark.B.X := Length(GetLine(...)); BlockVisible := On; FormatBlock</code>).  The block then covers what the
+line became, as DN's did.  An empty line is an empty block, which
+<a href="#searchformat_block"><code>format_block()</code></a> leaves, as <code>ValidBlock</code> did.</p>
+<h4 id="searchon_l_justify"><code>Search.on_l_justify()</code><a class="anchor" href="#searchon_l_justify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_l_justify</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LJustify</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLJustify</code>: the cursor's line justified (<a href="#searchformat_line"><code>format_line()</code></a>).</p>
+<h4 id="searchon_l_right"><code>Search.on_l_right()</code><a class="anchor" href="#searchon_l_right" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_l_right</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LRight</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLRight</code>: the cursor's line flush right (<a href="#searchformat_line"><code>format_line()</code></a>).</p>
+<h4 id="searchon_l_left"><code>Search.on_l_left()</code><a class="anchor" href="#searchon_l_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_l_left</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LLeft</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLLeft</code>: the cursor's line flush left (<a href="#searchformat_line"><code>format_line()</code></a>).</p>
+<h4 id="searchon_l_center"><code>Search.on_l_center()</code><a class="anchor" href="#searchon_l_center" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_l_center</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LCenter</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLCenter</code>: the cursor's line centred (<a href="#searchformat_line"><code>format_line()</code></a>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="painting.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="switches.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/file_editor/search.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

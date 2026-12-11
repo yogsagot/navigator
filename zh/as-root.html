@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>以 root 身份工作 - Navigator</title>
+<meta name="description" content="当磁盘上的某个步骤因权限不足而被拒绝时，Navigator 可以以 root 身份再执行一次。它通过 sudo 询问你的密码，或者让 pkexec 来询问。密码不会被保存，但 root 权限会在最后一个步骤之后保持打开几分钟，并在 Navigator 退出时关闭。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh/as-root.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/as-root.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/as-root.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/as-root.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/as-root.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/as-root.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/as-root.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/as-root.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/as-root.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/as-root.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/as-root.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/as-root.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/as-root.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/as-root.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/as-root.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/as-root.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/as-root.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/as-root.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/as-root.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/as-root.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/as-root.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/as-root.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/as-root.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/as-root.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/as-root.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/as-root.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/as-root.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/as-root.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/as-root.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/as-root.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/as-root.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/as-root.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/as-root.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/as-root.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/as-root.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/as-root.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/as-root.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/as-root.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/as-root.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/as-root.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/as-root.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/as-root.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/as-root.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/as-root.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/as-root.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/as-root.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/as-root.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/as-root.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/as-root.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/as-root.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/as-root.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/as-root.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/as-root.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/as-root.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/as-root.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/as-root.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/as-root.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/as-root.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/as-root.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/as-root.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/as-root.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/as-root.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/as-root.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/as-root.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">以 root 身份工作</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">目</span>录</a>
+    <a href="../install/index.html"><span class="hot">安</span>装</a>
+    <a href="../dev/guides/zh/index.html"><span class="hot">指</span>南</a>
+    <a href="../dev/reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/as-root.html" lang="en">English</a></li>
+<li><a href="../lv/as-root.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/as-root.html" lang="ru">Русский</a></li>
+<li><a href="../he/as-root.html" lang="he">עברית</a></li>
+<li><a href="../ar/as-root.html" lang="ar">العربية</a></li>
+<li><a href="../ja/as-root.html" lang="ja">日本語</a></li>
+<li><a href="as-root.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../de/as-root.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/as-root.html" lang="fr">Français</a></li>
+<li><a href="../es/as-root.html" lang="es">Español</a></li>
+<li><a href="../pt/as-root.html" lang="pt">Português</a></li>
+<li><a href="../it/as-root.html" lang="it">Italiano</a></li>
+<li><a href="../ko/as-root.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/as-root.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/as-root.html" lang="uk">Українська</a></li>
+<li><a href="../pl/as-root.html" lang="pl">Polski</a></li>
+<li><a href="../tr/as-root.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/as-root.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/as-root.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/as-root.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/as-root.html" lang="th">ไทย</a></li>
+<li><a href="../hi/as-root.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/as-root.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/as-root.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/as-root.html" lang="ur">اردو</a></li>
+<li><a href="../cs/as-root.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/as-root.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/as-root.html" lang="ro">Română</a></li>
+<li><a href="../hu/as-root.html" lang="hu">Magyar</a></li>
+<li><a href="../el/as-root.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/as-root.html" lang="da">Dansk</a></li>
+<li><a href="../fi/as-root.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/as-root.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/as-root.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/as-root.html" lang="bg">Български</a></li>
+<li><a href="../hr/as-root.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/as-root.html" lang="sr">Српски</a></li>
+<li><a href="../sl/as-root.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/as-root.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/as-root.html" lang="et">Eesti</a></li>
+<li><a href="../ca/as-root.html" lang="ca">Català</a></li>
+<li><a href="../ms/as-root.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/as-root.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/as-root.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/as-root.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/as-root.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/as-root.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/as-root.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/as-root.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/as-root.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/as-root.html" lang="gl">Galego</a></li>
+<li><a href="../eu/as-root.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/as-root.html" lang="sq">Shqip</a></li>
+<li><a href="../is/as-root.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/as-root.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/as-root.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/as-root.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/as-root.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/as-root.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/as-root.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/as-root.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/as-root.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/as-root.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator 帮助</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">文件和目录</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">面板</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">文件操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">压缩包</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">比较</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">目录树</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">磁盘以外的位置</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html" aria-current="page">以 root 身份工作</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BB%A5-root-%E8%BA%AB%E4%BB%BD%E8%AF%A2%E9%97%AE">以 root 身份询问</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#root-%E6%9D%83%E9%99%90">root 权限</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E8%AE%BE%E7%BD%AE">设置</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">连接</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">书签</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">查看和修改文件</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">查看器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">编辑器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">宏</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">使用 Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">命令行和控制台</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">启动 Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">窗口</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">对话框</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">复制和粘贴</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">设置</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">按键和颜色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">用户菜单和文件关联</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">插件</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">工具</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">计算器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">工具</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">游戏</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">帮助说明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">插件</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API 客户端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC 客户端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">分栏预览</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">加密</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">服务</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">目录大小</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">语言服务器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">进程列表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_projects/index.html">项目</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">以 root 身份工作</h1>
+<article>
+<p>当磁盘上的某个步骤因权限不足而被拒绝时，Navigator 可以以 root 身份再执行一次。它通过 <code>sudo</code> 询问你的密码，或者让 <code>pkexec</code> 来询问。密码不会被保存，但 root 权限会在最后一个步骤之后保持打开几分钟，并在 Navigator 退出时关闭。</p>
+<h2 id="以-root-身份询问">以 root 身份询问<a class="anchor" href="#%E4%BB%A5-root-%E8%BA%AB%E4%BB%BD%E8%AF%A2%E9%97%AE" aria-hidden="true">§</a></h2>
+<p>当复制、移动、删除、重命名、创建目录或链接、更改属性、在编辑器中保存或读取文件被拒绝时，提示信息会提供 <em>以 root 身份</em>：如果还有更多文件要继续处理（例如复制或删除时），它与 <em>跳过</em> 和 <em>取消</em> 并列，否则只与 <em>取消</em> 并列。选择它并输入密码后，该步骤会以 root 身份重新执行——同一操作此后的每个步骤也都如此，不再询问。</p>
+<p>进入你无权读取的目录时，也会出现同样的询问。回答后，面板以 root 身份列出该目录：其路径显示为 <code>root:///path</code>，复制、删除、查看、编辑等操作在那里与在其他地方一样可用。会以你本人而非 root 身份运行的命令，例如 <em>列入面板</em> 和 <em>显示硬链接</em>，在那里显示为灰色。向上进入你有权读取的目录时，面板会回到普通磁盘。</p>
+<h2 id="root-权限">root 权限<a class="anchor" href="#root-%E6%9D%83%E9%99%90" aria-hidden="true">§</a></h2>
+<p><em>工具 &gt; 获取 root 权限</em> 询问一次密码，并保持 root 权限打开：在关闭之前，你无权读取的目录会直接以 root 身份打开而不再询问，<a href="console.html">控制台</a>运行一个跟随面板的 root shell。root 权限打开期间，菜单栏上时钟旁会显示 <em>ROOT</em>；菜单栏隐藏或显示控制台时，则显示在按键栏上。</p>
+<p><em>工具 &gt; 关闭 root 权限</em>——即 root 权限打开时被改名的同一菜单项——或单击 <em>ROOT</em> 会关闭它：以 root 身份浏览的面板回到普通磁盘，控制台回到你自己的 shell。</p>
+<p>root 权限在一段时间未使用后也会自动关闭，并且在 Navigator 退出时总会关闭。</p>
+<h2 id="设置">设置<a class="anchor" href="#%E8%AE%BE%E7%BD%AE" aria-hidden="true">§</a></h2>
+<p>在设置的<a href="settings.html#%E7%B3%BB%E7%BB%9F">系统</a>页中：</p>
+<ul>
+<li><em>root 权限</em> 选择如何成为 root：<em>自动</em> 使用 <code>sudo</code>，否则使用 <code>pkexec</code>；<em>sudo</em> 和 <em>pkexec</em> 使用对应的程序；<em>从不提供</em> 关闭此功能。选择 <em>从不提供</em>，或两个程序都未安装时，任何地方都不会提供 <em>以 root 身份</em>。</li>
+<li><em>闲置时保持 root</em> 是 root 权限在最后一个步骤之后保持打开的分钟数。设为 <code>0</code> 时，每个操作结束后立即关闭。</li>
+</ul>
+<p>如果已经以 root 身份运行 Navigator，则不会提供任何选项：每个步骤都以 root 身份执行。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="drives.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="connections.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/zh/as-root.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

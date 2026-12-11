@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.app.painting - Navigator</title>
+<meta name="description" content="Source: navkit/app/painting.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/app/painting.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.app.painting</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="dispatch.html">dispatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="focus.html">focus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="input.html">input</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="painting.html" aria-current="page">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.app.painting</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/app/painting.py" rel="noopener" class="external"><code>navkit/app/painting.py</code></a></p>
+<p>Painting: invalidating, lending the terminal to a program and taking it back, composing the
+frame (modals, dimming, the cursor, a mirrored screen), and resizing.</p>
+<p>A mixin of <a href="../application.html#application"><code>Application</code></a> (<a href="../widget.html#mixin"><code>navkit.widget.Mixin</code></a>):
+methods only; its state, keys and <code>checks</code> are in <code>navkit/application.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="painting"><code>Painting</code><a class="anchor" href="#painting" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Painting</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Painting: invalidating, lending the terminal to a program and taking it back, composing the</p>
+<h4 id="paintinginvalidate"><code>Painting.invalidate()</code><a class="anchor" href="#paintinginvalidate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">invalidate</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Request a repaint.  Cheap and safe to call many times per frame.</p>
+<p><em>widget</em> is what changed, when a widget is asking for itself
+(<a href="../widget.html#widgetinvalidate"><code>Widget.invalidate()</code></a>).  A change inside the top modal leaves
+what lies beneath it as it was, which lets <a href="#painting_render"><code>_render()</code></a> reuse
+that; anything else -- no widget named included -- does not.</p>
+<h4 id="painting_reactive_changed"><code>Painting._reactive_changed()</code><a class="anchor" href="#painting_reactive_changed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reactive_changed</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>One of the application's own observables changed: repaint.</p>
+<p>The same hook <code>Widget</code> has, and needed for the same reason.  A
+write reaches <code>_reactive_changed</code> only on the object it was made
+to, and every widget derived from <code>focused</code> or <code>stylesheet</code> is
+merely marked stale -- so without this, moving the focus and nothing
+else (Tab between two panels) restyled both widgets and asked for no
+frame, and the change showed up with the next unrelated key.</p>
+<h4 id="painting_wake"><code>Painting._wake()</code><a class="anchor" href="#painting_wake" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_wake</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nudge the loop when it is parked waiting for input.</p>
+<h4 id="paintingreleased"><code>Painting.released</code><a class="anchor" href="#paintingreleased" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">released</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the terminal is lent out by <a href="#paintingrelease_terminal"><code>release_terminal()</code></a>.</p>
+<h4 id="paintingrelease_terminal"><code>Painting.release_terminal()</code><a class="anchor" href="#paintingrelease_terminal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">release_terminal</span><span class="p">(</span><span class="n">on_input</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">],</span> <span class="nb">bytes</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Lend the real terminal out, as Midnight Commander's Ctrl+O does.</p>
+<p>The screen and its modes are given back (<a href="../terminal.html#terminalsuspend"><code>Terminal.suspend()</code></a>),
+nothing is painted, and every byte read goes raw to <em>on_input</em>, which
+returns whatever of it is still the application's -- the bytes after
+the key that ended the loan, once it has called
+<a href="#paintingreclaim_terminal"><code>reclaim_terminal()</code></a>.  The loop goes on running, so timers, pty
+output and resizes are still handled.</p>
+<h4 id="paintingbell"><code>Painting.bell()</code><a class="anchor" href="#paintingbell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bell</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ring the terminal's bell -- DOS Navigator's <code>Beep</code> -- now: a frame
+is written whole within one turn, so nothing of one is pending here.</p>
+<h4 id="paintingredraw"><code>Painting.redraw()</code><a class="anchor" href="#paintingredraw" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">redraw</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Paint the next frame whole, every cell, whatever the terminal is
+thought to show already -- for a screen something else has written
+over.  Turbo Vision's <code>Application^.Redraw</code>.</p>
+<h4 id="paintinguse_terminal_info"><code>Painting.use_terminal_info()</code><a class="anchor" href="#paintinguse_terminal_info" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">use_terminal_info</span><span class="p">(</span><span class="n">info</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Use <em>info</em> -- a <a href="../capabilities.html#terminalinfo"><code>TerminalInfo</code></a> -- from
+the next frame on, and paint that frame whole.  This is how a running
+application changes its colour depth or glyph tier.</p>
+<h4 id="paintingreclaim_terminal"><code>Painting.reclaim_terminal()</code><a class="anchor" href="#paintingreclaim_terminal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reclaim_terminal</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>End a <a href="#paintingrelease_terminal"><code>release_terminal()</code></a> loan: the screen back, repainted whole.</p>
+<h4 id="painting_render"><code>Painting._render()</code><a class="anchor" href="#painting_render" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_render</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Compose a frame and flush the difference to the terminal.</p>
+<h4 id="painting_render_damage"><code>Painting._render_damage()</code><a class="anchor" href="#painting_render_damage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_render_damage</span><span class="p">(</span><span class="n">modal</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Repaint only what the widgets that asked for this frame cover,
+over the last frame still in <code>_back</code>; False when the whole
+frame has to be painted instead.</p>
+<p>Every widget that asked <code>paints_alone</code>, so what changed is inside
+their rectangles -- where they are now and where they were last
+painted.  The tree is painted as always, through a <a href="../screen.html#clip"><code>Clip</code></a> of
+the rectangles' bounds: a widget wholly outside is skipped with its
+children, and one inside, or partly, paints in its usual order, so
+what lies over the clock -- a tooltip, an open menu -- is painted over
+it again.  Not under a modal (whose dimming is applied to everything
+painted before it), on a mirrored screen, with a picture shown, or
+when clipping would have changed a cell (<code>Clip.spoiled</code>).</p>
+<h4 id="painting_place_of"><code>Painting._place_of()</code><a class="anchor" href="#painting_place_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_place_of</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>widget</em>'s rectangle on the screen, or None when it is not shown --
+detached, or itself or an ancestor hidden.</p>
+<h4 id="painting_painting_modal"><code>Painting._painting_modal()</code><a class="anchor" href="#painting_painting_modal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_painting_modal</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>widget</em>, a modal, is about to paint: dim what is already painted.</p>
+<p>Called by <a href="../widget.html#widgetrender_tree"><code>Widget.render_tree()</code></a> just before a modal widget paints
+itself.  Everything in the frame so far is what the modal is blocking,
+and everything after it -- the modal, its children, and any overlay a
+control inside it opened, such as a history drop-down -- is painted
+over the dimmed cells at full strength.  Only the <em>top</em> modal dims, so
+a dialog opened from a dialog dims the first one once, not twice.</p>
+<p>Rewriting cells after they are painted needs no widget's cooperation,
+which is the reason it is done here rather than by a style state.  It
+only marks the cells <code>dim</code>; what faint <em>looks</em> like is decided at the
+edge, in <a href="../capabilities.html#terminalinfoadapt_style"><code>TerminalInfo.adapt_style()</code></a>, because SGR 2 alone is
+ignored for direct-RGB colours by VTE-based terminals.</p>
+<p>It is also where the frame so far is kept as the modal's underlay,
+which <a href="#painting_render"><code>_render()</code></a> paints over instead of the whole tree while
+nothing beneath the modal changes.</p>
+<h4 id="painting_render_above"><code>Painting._render_above()</code><a class="anchor" href="#painting_render_above" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_render_above</span><span class="p">(</span><span class="n">modal</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Paint <em>modal</em> and everything painted after it, over its underlay.</p>
+<p>The tail of a whole-tree paint, in the same order: the modal's own
+subtree, then -- walking up -- each ancestor's later children and its
+<a href="../widget.html#widgetrender_after"><code>render_after()</code></a>.  What came before is the underlay.</p>
+<h4 id="painting_cursor"><code>Painting._cursor()</code><a class="anchor" href="#painting_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cursor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Screen position, shape and colour of the terminal cursor, or None.</p>
+<p>The colour is the caret widget's <code>::caret</code> (<a href="../widget.html#widgetcaret_color"><code>Widget.caret_color()</code></a>)
+as the <code>(r, g, b)</code> OSC 12 takes, or <code>None</code> for the terminal's own
+-- also where the terminal is not to be sent one, or the colour is a
+palette index only its own theme knows.</p>
+<p><strong>Shown exactly where the keys go.</strong> The widgets asked are the ones
+on the focus path -- the same walk <a href="../widget.html#widgetdispatch_key"><code>Widget.dispatch_key()</code></a> makes,
+so the same modal, the same visibility test and the same answer of
+&quot;nobody&quot; when nothing holds the keyboard. A caret on a widget that
+could not receive what is typed into it would be a lie told once per
+frame.</p>
+<p><strong>The nearest one with a caret wins</strong>, head first, which is the order
+a key is offered in. A widget holding the keyboard with no caret of
+its own -- a list -- declines the printable keys, they walk up, and an
+ancestor that types them somewhere is where they are really going.</p>
+<h4 id="paintingrtl"><code>Painting.rtl</code><a class="anchor" href="#paintingrtl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the screen is mirrored, reading right to left (<a href="../../navigator/settings.html#interfacedatadirection"><code>direction</code></a>).</p>
+<h4 id="painting_mirror_x"><code>Painting._mirror_x()</code><a class="anchor" href="#painting_mirror_x" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mirror_x</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Screen column <em>x</em> of the frame as painted, where a mirrored screen
+shows it -- or, since mirroring is its own inverse, the other way.</p>
+<p>Inside a widget that keeps left to right (<a href="../widget.html#widgetmirrors"><code>Widget.mirrors</code></a>) the
+column is reversed within that widget first, as its cells were.</p>
+<h4 id="painting_unmirror"><code>Painting._unmirror()</code><a class="anchor" href="#painting_unmirror" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unmirror</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Event</span>
+</code></pre>
+<p><em>event</em>, a mouse report in screen columns, in the frame's own.</p>
+<p>Left and Right trade places too, for whatever holds the keyboard on a
+mirrored screen (<a href="../widget.html#widgetarrows_mirrored"><code>Widget.arrows_mirrored()</code></a>): the next menu, the
+next column, the next cell is to the left there.</p>
+<p>Done as the event comes off the queue -- once, so the double-click
+and context menu derived from it are already in the frame's columns.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="input.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../application.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/app/painting.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

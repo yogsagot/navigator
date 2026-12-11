@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="eu" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiatu eta itsatsi Navigator-en - Navigator</title>
+<meta name="description" content="Terminaleko programa baten barruan kopiatzea eta itsastea ez da ematen duen bezain erraza. Navigator-ek ez du leiho propiorik, beraz ezin du zuzenean zure mahaigainaren arbelarekin hitz egin,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiatu eta itsatsi Navigator-en</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">A</span>urkibidea</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalazioa</a>
+    <a href="../dev/guides/eu/index.html"><span class="hot">G</span>idak</a>
+    <a href="../dev/reference/index.html"><span class="hot">E</span>rreferentzia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">H</span>izkuntza</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="clipboard.html" lang="eu" aria-current="true">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">L</span>etra-tipoa</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemaren zabalera finkoko letra-tipoa</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Aurkibidea</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Aurkibidea">
+    <div class="frame">
+      <p class="caption">Aurkibidea</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator laguntza</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fitxategiak eta karpetak</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panelak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Fitxategi-eragiketak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Artxiboak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Alderatzea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Karpeta-zuhaitzak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Diskoa ez diren lekuak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Root gisa lan egitea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Konexioak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Laster-markak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fitxategiak ikustea eta aldatzea</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Ikustailea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editorea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macroak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigatorrekin lan egitea</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Komando-lerroa eta kontsola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator abiaraztea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Leihoak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Elkarrizketa-koadroak</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopiatu eta itsatsi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hasiera-azkarra">Hasiera azkarra</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#teklak">Teklak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sagua-eta-hautapen-primarioa">Sagua eta hautapen primarioa</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#zure-terminalaren-itsasteko-modua">Zure terminalaren itsasteko modua</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sistemako-arbela-ezarpena">«Sistemako arbela» ezarpena</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminalei-buruzko-oharrak">Terminalei buruzko oharrak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#arbel-tresnarik-gabe">Arbel-tresnarik gabe</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#urruneko-zerbitzari-batean-ssh-bidez">Urruneko zerbitzari batean ssh bidez</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#arazoak-konpontzea">Arazoak konpontzea</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#teklak-aldatzea">Teklak aldatzea</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Ezarpenak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Teklak eta koloreak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Erabiltzaile-menua eta fitxategi-elkarteak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Osagarriak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Tresnak</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulagailua</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Tresnak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Jokoa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Laguntzaren laguntza</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Osagarriak</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API bezeroa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Aurrebista zatitua</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Hizkuntza-zerbitzariak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC bezeroa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Karpeten tamainak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Proiektuak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Prozesu-zerrenda</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Zerbitzuak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Zifratzea</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="eu" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiatu eta itsatsi Navigator-en</h1>
+<article>
+<p>Terminaleko programa baten barruan kopiatzea eta itsastea ez da ematen duen bezain erraza. Navigator-ek ez du leiho
+propiorik, beraz ezin du zuzenean zure mahaigainaren arbelarekin hitz egin, editore grafiko batek egiten duen bezala.
+Arbelera heltzeko bi bide ditu:</p>
+<ul>
+<li><strong>Arbel-tresna txiki bat</strong>, zure ordenagailuan instalatua (<code>xclip</code> edo <code>xsel</code> X11-n, <code>wl-clipboard</code> Wayland-en).
+Navigator-ek testua tresnari ematen dio, eta tresnak arbelean jartzen du. Hau da bide fidagarria.</li>
+<li><strong>Zure terminala.</strong> Navigator-ek terminalari eska diezaioke testua arbelean jartzeko edo arbeletik irakurtzeko.
+Terminal batzuek egiten dute, batzuek aurrez galdetzen dizute, eta batzuek eskaera erabat baztertzen dute.</li>
+</ul>
+<p>Horrez gain, terminalek tekla batzuk beretzat gordetzen dituzte, beraz terminal batean kopiatzen duen tekla batek
+agian ez du inoiz Navigator-era iristen beste batean. Gida honek zer dabilen non azaltzen du, eta dena berez
+funtziona dezan nola konfiguratu.</p>
+<h2 id="hasiera-azkarra">Hasiera azkarra<a class="anchor" href="#hasiera-azkarra" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instalatu arbel-tresna bat.</strong> Jakin zer motatako mahaigain-saioa erabiltzen ari zaren:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Gero instalatu horren tresna:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Saioa</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> <code>xclip</code> bezain ondo dabil; bietako bat bakarrik behar duzu.</p>
+</li>
+<li>
+<p><strong>Editorean, erabili Ctrl+C, Ctrl+X eta Ctrl+V.</strong> Orain arte probatutako terminal guztietan dabiltza.</p>
+</li>
+<li>
+<p><strong>Ghostty erabiltzen baduzu</strong>, gehitu lerro hauek <code>~/.config/ghostty/config</code> fitxategian (edo <code>config.ghostty</code>
+fitxategian) eta berrabiarazi Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Jende gehienak hori besterik ez du behar. Gidaren gainerakoa horren azpiko xehetasuna da. Navigator zerbitzari batean
+ssh bidez exekutatzen duzu? Ikus <a href="#urruneko-zerbitzari-batean-ssh-bidez">Urruneko zerbitzari batean ssh bidez</a>.</p>
+<h2 id="teklak">Teklak<a class="anchor" href="#teklak" aria-hidden="true">§</a></h2>
+<p>Teklak Navigator-en non zauden araberakoak dira.</p>
+<h3 id="editorean-f4">Editorean (F4)<a class="anchor" href="#editorean-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zertarako</th>
+<th>Sakatu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiatu</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins edo Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Ebaki</td>
+<td><strong>Ctrl+X</strong>, Shift+Del edo Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Itsatsi</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins edo Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Markatutako blokea kopiatu gabe ezabatu</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Lau aukerak <em>Editorea</em> menuaren goialdean ere badaude (menu-barran, editore bat aktibo dagoenean).</p>
+<p>Kopiatu eta Ebaki markatutako blokean egiten dute lan. Bloke bat markatzeko, eutsi Shift sakatuta kurtsorea mugitzen
+duzun bitartean, edo arrastatu sagua.</p>
+<p>Hiru tekla-multzo daude, ez dagoelako multzo bat toki guztietan dabilenik:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> DOS Navigator-en jatorrizko teklak dira. Terminal batzuek Ctrl+Ins eta
+Shift+Ins beretzat gordetzen dituzte (ikus <a href="#terminalei-buruzko-oharrak">Terminalei buruzko oharrak</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> beste programa guztiek erabiltzen dituzten teklak dira.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> ordezko multzo bat da, zure terminalak edo mahaigainak beste biak hartzen
+baditu.</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator-etik zatoz?</strong> Bere editoreak Ctrl+C, Ctrl+X eta Ctrl+V erabiltzen zituen orrialde-jaitsierarako,
+kurtsorea behera eramateko eta txertatu/gainidatzi txandakatzeko (WordStar teklak). Navigator-ek arbelerako
+erabiltzen ditu. PgDn, Down eta Ins tekletatik lan horiek egiten jarraitzen dute. Gainerako WordStar teklak (Ctrl+K…,
+Ctrl+Q…, Ctrl+E, Ctrl+S eta abar) ere ez daude lotuta berez; kargatu <code>keybindings_wordstar.ini</code> <em>Aukerak &gt;
+Konfigurazioa &gt; Laster-teklak &gt; Kargatu</em> bidez itzultzeko, edo <code>keybindings_dn151.ini</code> DN-ren Ctrl+C/X/V ere
+lortzeko.</p>
+</blockquote>
+<h3 id="elkarrizketa-koadroetako-sarrera-lerroetan-eta-komando-lerroan">Elkarrizketa-koadroetako sarrera-lerroetan eta komando-lerroan<a class="anchor" href="#elkarrizketa-koadroetako-sarrera-lerroetan-eta-komando-lerroan" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zertarako</th>
+<th>Sakatu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiatu</td>
+<td>Ctrl+Ins: hautapena kopiatzen du, edo lerro osoa ezer hautatuta ez badago. Ctrl+C-k hautapen bat kopiatzen du.</td>
+</tr>
+<tr>
+<td>Ebaki</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Itsatsi</td>
+<td>Shift+Ins edo Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Lerro batean testua hautatzeko, eutsi Shift sakatuta kurtsorea mugitzen duzun bitartean, edo arrastatu sagua.</p>
+<p>Panelen azpiko komando-lerroan, <strong>Ctrl+E eta Ctrl+X komandoen historian atzera eta aurrera dabiltza</strong>, beraz Ctrl+X-k
+ez du ebakitzen han.</p>
+<h3 id="kontsolan-ctrlo">Kontsolan (Ctrl+O)<a class="anchor" href="#kontsolan-ctrlo" aria-hidden="true">§</a></h3>
+<p>Hautatu testua sagua arrastatuz, edo egin klik bikoitza hitz batean. Gero:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zertarako</th>
+<th>Sakatu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiatu</td>
+<td>Ctrl+Ins, edo Ctrl+C programarik exekutatzen ari ez denean</td>
+</tr>
+<tr>
+<td>Itsatsi</td>
+<td>Zure terminalaren itsasteko tekla propioa (normalean Ctrl+Shift+V), edo erdiko klika</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kontsolan programa bat exekutatzen ari denean, Ctrl+C programa horri doa (normalean gelditzeko), espero daitekeen
+bezala. Itsasten duzun testua ere exekutatzen ari den programari doa.</p>
+<h3 id="kopiatzeko-beste-modu-batzuk">Kopiatzeko beste modu batzuk<a class="anchor" href="#kopiatzeko-beste-modu-batzuk" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulagailua</strong>: <em>Kopiatu</em> botoiak (Klasikoa) eta <em>Kalkulagailua &gt; Kopiatu</em> aukerak (aurpegi guztietan) emaitza
+arbelean jartzen dute.</li>
+<li><strong>Pantaila-hartzailea</strong> (Alt+Shift+Ins): mugitu eta neurtu eremua geziekin eta Shift+geziekin, eta sakatu Enter
+pantailaren zati hori testu gisa kopiatzeko; edo arrastatu eremua sagua erabiliz, eta askatzen duzunean kopiatzen da.
+Esc edo eskuineko klikak kopiatu gabe irteten dira.</li>
+<li><strong>Zutabe-batuketa</strong> (Alt+Ins editorean, bloke bertikalak aktibatuta): markatutako zutabeko zenbakiak batzen ditu eta
+guztizkoa arbelean jartzen du.</li>
+</ul>
+<h2 id="sagua-eta-hautapen-primarioa">Sagua eta hautapen primarioa<a class="anchor" href="#sagua-eta-hautapen-primarioa" aria-hidden="true">§</a></h2>
+<p>Linux-en bi arbel daude, egiatan:</p>
+<ul>
+<li><strong>arbela</strong>, Kopiatu aginduak betetzen duena eta Itsatsi aginduak irakurtzen duena;</li>
+<li><strong>hautapen primarioa</strong>, testua hautatzearekin soilik betetzen dena eta saguaren erdiko botoiarekin itsasten dena.</li>
+</ul>
+<p>Navigator-ek konbentzio bera jarraitzen du. Editorean, kontsolan edo sarrera-lerro batean testuaren gainean
+arrastatzen duzunean, hautapen primario bihurtzen da, eta <strong>erdiko klik</strong> batek hautapen primarioa itsasten du.
+<strong>Klik bikoitz</strong> batek hitz bat hautatzen du.</p>
+<p>Navigator-ek berak erabiltzen duenez sagua, zure terminalaren sagu-hautapena ez dago eskura Navigator exekutatzen ari
+den bitartean. Hala ere erabiltzeko (testua terminalaren erara hautatzeko edo eskuineko klikeko menura heltzeko),
+<strong>eutsi Shift sakatuta</strong> arrastatzean edo klik egitean. Terminal gehienetan dabil.</p>
+<h2 id="zure-terminalaren-itsasteko-modua">Zure terminalaren itsasteko modua<a class="anchor" href="#zure-terminalaren-itsasteko-modua" aria-hidden="true">§</a></h2>
+<p>Zure terminalak itsasteko tekla propioa du, normalean <strong>Ctrl+Shift+V</strong>, eta Itsatsi elementu bat bere menuan. Itsasketa
+hori terminalak berak egiten du: mahaigainaren arbela Navigator-en idazten du zuk idatziko bazenu bezala. Navigator-en
+ezarpenak edozein direla ere eta arbel-tresnarik instalatuta egon edo ez, dabil.</p>
+<p>Horregatik beste programa batean kopiatutako testua itsasteak ondo funtziona dezake, Navigator-etik <em>kanpora</em>
+kopiatzeak ez bitartean: lehen norabidea terminalaren lana da, bigarrena Navigator-ena.</p>
+<h2 id="sistemako-arbela-ezarpena">«Sistemako arbela» ezarpena<a class="anchor" href="#sistemako-arbela-ezarpena" aria-hidden="true">§</a></h2>
+<p><strong>Aukerak &gt; Konfigurazioa &gt; Sistema &gt; Sistemako arbela</strong></p>
+<ul>
+<li><strong>Aktibatuta</strong> (lehenetsia): Kopiatu aginduak testua zure mahaigainaren arbelean jartzen du, beste programek itsats
+dezaten, eta Itsatsi aginduak mahaigainaren arbela irakurtzen du.</li>
+<li><strong>Desaktibatuta</strong>: Navigator-ek arbel pribatu bat gordetzen du, DOS Navigator-ek bezala. Kopiatzen duzun ezerk ez du
+Navigator uzten. Zure terminalaren itsasteko moduak (Ctrl+Shift+V) mahaigainaren arbelak duena ekartzen jarraitzen
+du.</li>
+</ul>
+<p>Navigator-ek beti gordetzen du kopiatu duzun azken gauzaren kopia propioa, ezarpena edozein dela ere.</p>
+<h2 id="terminalei-buruzko-oharrak">Terminalei buruzko oharrak<a class="anchor" href="#terminalei-buruzko-oharrak" aria-hidden="true">§</a></h2>
+<p>Terminal batzuek tekla batzuk beretzat gordetzen dituzte Navigator-ek ikusi aurretik, eta ezberdinak dira programa bati
+arbela erabiltzen uzteko moduan.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminala</th>
+<th>Beretzat hartzen du</th>
+<th>Navigator-i arbela erabiltzen uzten dio</th>
+<th>Zer egin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiatu: bai. Itsatsi: aurrez galdetzen dizu</td>
+<td>Askatu teklak (jarraian)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (ezin da aldatu)</td>
+<td>Ez</td>
+<td>Instalatu arbel-tresna bat; erabili Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm eta beste JetBrains terminalak</strong></td>
+<td>–</td>
+<td>Ez</td>
+<td>Instalatu arbel-tresna bat</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Berez, Ghostty-k <strong>Ctrl+Ins</strong> erabiltzen du bere hautapena kopiatzeko eta <strong>Shift+Ins</strong> hautapen primarioa
+itsasteko, beraz tekla horiek ez dira inoiz Navigator-era iristen. Shift+PgUp, Shift+PgDn, Shift+Home eta Shift+End
+ere erabiltzen ditu korritzeko, eta editoreak testua markatzeko behar ditu. Gehitu hau Ghostty-ren konfigurazio-
+fitxategian eta berrabiarazi Ghostty (itxi leiho guztiak; ez da nahikoa fitxa berri bat):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty-n bertan kopiatu eta itsats dezakezu oraindik Ctrl+Shift+C eta Ctrl+Shift+V erabiliz.</p>
+<p>Ghostty-k baimena eskatzen du programa batek arbela <em>irakur</em> dezan. Arbel-tresnarik instalatuta ez baduzu, Navigator-ek
+ez du zure erantzunaren zain egongo, eta bere azken kopia itsatsiko du. Navigator-i arbela galdetu gabe irakurtzen
+uzteko, gehitu:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty-k zein tekla lotzen dituen ikusteko, exekutatu <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Terminal hauek guztiak liburutegi berean oinarrituta daude (VTE), eta berak kudeatzen ditu <strong>Ctrl+Ins</strong> (kopiatu) eta
+<strong>Shift+Ins</strong> (hautapen primarioa itsatsi). Ez dago tekla horiek itzultzeko ezarpenik, beraz erabili <strong>Ctrl+C / Ctrl+X /
+Ctrl+V</strong> (edo Ctrl+Alt+C / X / V) horren ordez.</p>
+<p>Programa baten arbela erabiltzeko eskaerak ere ez dituzte kontuan hartzen, beraz Navigator-etik kanpora kopiatzeko
+<strong>arbel-tresna bat beharrezkoa da</strong>.</p>
+<p><strong>xfce4-terminal</strong>-en, ireki ere <em>Edit &gt; Preferences &gt; Advanced</em> eta aktibatu <strong>Disable all menu access keys</strong> eta
+<strong>Disable menu shortcut key</strong>. Bestela, terminalak bere menuak irekitzen ditu Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H eta F10 sakatzean, Navigator-ek erabiltzen dituen teklak. Honek ez du arbelarekin zerikusirik, baina hurrengo
+topatuko zenukeen gauza da.</p>
+<h3 id="pycharm-eta-beste-jetbrains-ideak">PyCharm eta beste JetBrains IDEak<a class="anchor" href="#pycharm-eta-beste-jetbrains-ideak" aria-hidden="true">§</a></h3>
+<p>Integratutako terminalak ez ditu kontuan hartzen programa baten arbela erabiltzeko eskaerak, beraz instalatu arbel-tresna
+bat. <em>Sistemako arbela</em> desaktibatuta, Navigator-en barruan kopiatzeak eta itsasteak tresnarik gabe dabiltza.</p>
+<h2 id="arbel-tresnarik-gabe">Arbel-tresnarik gabe<a class="anchor" href="#arbel-tresnarik-gabe" aria-hidden="true">§</a></h2>
+<p>Navigator-ek arbel-tresnarik instalatuta ez dagoenean ere funtzionatzen du:</p>
+<ul>
+<li><strong>Navigator-en barruan</strong> kopiatzea eta itsastea dabiltza. Mahaigainaren arbela irakurri ezin denean, Navigator-ek
+bere azken kopia itsasten du. Hori lehen aldiz gertatzen denean, mezu batek arbel-tresna bat instalatzea iradokitzen
+du.</li>
+<li>Navigator-etik <strong>beste programetara</strong> kopiatzea zure terminalak eskaera onartzen badu bakarrik dabil (Ghostty-k
+onartzen du; xfce4-terminal, GNOME Terminal eta PyCharm-ek ez).</li>
+<li>Beste programetatik <strong>Navigator-era</strong> itsastea beti dabil zure terminalaren itsasteko tekla propioarekin
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Arazoa da Navigator-en Itsatsi aginduak orduan <em>Navigator-en kopiatu zenuen azken gauza</em> itsats dezakeela, beste programa
+batean geroztik kopiatu duzuna ordez.</p>
+<h2 id="urruneko-zerbitzari-batean-ssh-bidez">Urruneko zerbitzari batean ssh bidez<a class="anchor" href="#urruneko-zerbitzari-batean-ssh-bidez" aria-hidden="true">§</a></h2>
+<p>Navigator beste makina batean ssh bidez exekutatzen duzunean, Navigator <em>han</em> exekutatzen da, baina nahi duzun arbela
+<em>zure</em> ordenagailuan dago. Zerbitzariko arbel-tresna batek ezin du bakarrik lagundu: zerbitzariak ez du mahaigainik,
+beraz han <code>xclip</code>-ek ez du testua non jarri. Zubia egiteko hiru modu daude, eta bat baino gehiago erabil ditzakezu.</p>
+<p><strong>Navigator-en barruan kopiatzea eta itsastea beti dabil</strong>, ezarri duzuna edozein dela ere. Zure ordenagailuko arbela
+eskura ezin denean, Navigator-ek bere azken kopia itsasten du.</p>
+<h3 id="itsasten-zure-terminalaren-itsasteko-tekla">Itsasten: zure terminalaren itsasteko tekla<a class="anchor" href="#itsasten-zure-terminalaren-itsasteko-tekla" aria-hidden="true">§</a></h3>
+<p>Zure terminalaren itsasteko modu propioak (normalean <strong>Ctrl+Shift+V</strong>, edo bere menua) zure arbel lokala ssh saioan
+idazten du. Ez du konfiguraziorik behar eta zure ordenagailuko testua ekartzeko modurik azkarrena da, ez baita ezer
+atzera bidaiatu behar hura ekartzeko. Navigator-en Itsatsi teklak Navigator-en barruan kopiatutako testurako baino ez
+dira behar.</p>
+<h3 id="kopiatzen-zure-terminala-osc-52">Kopiatzen: zure terminala (OSC 52)<a class="anchor" href="#kopiatzen-zure-terminala-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator-ek zure terminal lokalari eskatzen dio kopiatutako testua zure arbelean jartzeko, OSC 52 izeneko terminal-
+eginbide bat erabiliz. Eskaera ssh konexioan zehar doa beste edozein irteera bezala, beraz ez du ezer behar zerbitzarian.
+Dabilen ala ez zure terminal <strong>lokalaren</strong> araberakoa da:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminala</th>
+<th>Kopiatu kanpora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Dabil</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Dabil (<code>clipboard_control</code>-ek <code>write-clipboard</code> onartu behar du, berez egiten duen bezala)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Dabil (<code>[terminal]</code>-eko <code>osc52</code> ez da <code>Disabled</code> izan behar)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Ez da onartzen; erabili X11 birbidalketa (jarraian)</td>
+</tr>
+<tr>
+<td>PyCharm eta beste JetBrains terminalak</td>
+<td>Ez da onartzen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Zure terminala Navigator gabe probatzeko, exekutatu hau zerbitzarian eta gero itsatsi zure ordenagailuan:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p><code>hello</code> iristen bada, Navigator-etik kopiatzeak ere dabil. Ez bada iristen, zure terminalak OSC 52 baztertzen du.</p>
+<p>OSC 52-k arbela <em>irakur</em> ere dezake, baina terminal gehienek uko egiten diote edo aurrez galdetzen dizute, beraz
+itsasteko erabili terminalaren itsasteko tekla.</p>
+<h3 id="bi-norabideetan-x11-birbidalketa">Bi norabideetan: X11 birbidalketa<a class="anchor" href="#bi-norabideetan-x11-birbidalketa" aria-hidden="true">§</a></h3>
+<p>ssh-k X11 konexioak eraman ditzake zerbitzaritik zure ordenagailura. Orduan zerbitzariak zure mahaigainera daraman
+<code>DISPLAY</code> bat lortzen du, eta zerbitzariko Navigator-en arbel-tresnak <strong>zure</strong> arbelera heltzen da, kopiatzeko eta
+itsasteko, zure terminalak zer onartzen duen kontuan hartu gabe.</p>
+<p>Hau behar duzu:</p>
+<ul>
+<li><strong>Zure ordenagailuan</strong>: X zerbitzari bat. X11 mahaigain guztiek dute; Wayland-en, XWayland-ek egiten du lana eta
+arbela Wayland programekin partekatzen du.</li>
+<li><strong>Zerbitzarian</strong>: <code>xclip</code> (edo <code>xsel</code>) eta <code>xauth</code> (<code>sudo apt install xclip xauth</code>, edo <code>sudo dnf install xclip xorg-x11-xauth</code>), eta <code>X11Forwarding yes</code> <code>/etc/ssh/sshd_config</code> fitxategian, banaketa gehienek ezarrita dakartzatena.
+Egiaztatu <code>sudo sshd -T | grep -i x11forwarding</code> komandoarekin.</li>
+</ul>
+<p>Gero konektatu <strong><code>-Y</code></strong> erabiliz:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Lehen aldian, <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> ikus dezakezu. Kaltegabea da: <code>xauth</code>-ek
+fitxategia sortzen du eta mezua ez da itzultzen. Dabilela egiaztatzeko:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Hasi Navigator saio horretatik beretik, <em>Sistemako arbela</em> aktibatuta. Zerbitzari horretara konektatzen zaren bakoitzean
+X11 birbidaltzeko, gehitu hau zure ordenagailuko <code>~/.ssh/config</code> fitxategian:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Jakin beharrekoak:</p>
+<ul>
+<li><strong>Segurtasuna.</strong> <code>-Y</code>-k zerbitzariari zure X saioa fidatzen dio: bertako programa batek, edo hango root-ek, zure
+tekla-sakatzeak, zure pantaila eta zure arbela irakur ditzake konektatuta zauden bitartean. Erabili soilik fidatzen
+zaren zerbitzariekin. <code>-X</code> hutsak zerbitzaria mugatzen du, baina murrizketak <code>xclip</code>-i zure arbela irakurtzea ere
+eragotz diezaioke, beraz agian itsasteak ez du funtzionatuko.</li>
+<li><strong>Itsasteak atzerapen txiki bat du.</strong> Navigator-en Itsatsi bakoitzak <code>xclip</code> abiarazten du zerbitzarian, eta honek
+zure arbela sarean zehar ekartzen du. Ehun milisegundo gutxi normalak dira Interneten. Zure terminalaren itsasteko
+teklak bidaia saihesten du. Ekartzeak 2 segundo baino gehiago badarama, Navigator-ek amore ematen du eta bere azken
+kopia itsasten du.</li>
+<li><strong>Kopia bat desager daiteke deskonektatzean.</strong> <code>xclip</code>-ek kopiatutako testua zerbitzatzen jarraitzen du zerbitzaritik,
+beraz itsatsi zure ordenagailuko beste nonbait irten aurretik gero behar baduzu.</li>
+</ul>
+<h3 id="tmux-edo-screen-barruan">tmux edo screen barruan<a class="anchor" href="#tmux-edo-screen-barruan" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> barruan, utzi tmux-i OSC 52 kopia-eskaerak zure terminalera pasatzen gehituz hau <code>~/.tmux.conf</code> fitxategian:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 birbidalketak tmux-en dabil, tmux saioa birbidalketadun ssh saio batetik hasi bada. Lehenago sortutako saio batek,
+edo konexio berri batetik berriro atxikitakoak, <code>DISPLAY</code> zaharra mantentzen du. Exekutatu han <code>export DISPLAY=...</code>
+balio berriarekin, edo hasi Navigator tmux leiho berri batean.</p>
+<p>Terminal batek zaborra inprimatzen badu kopiatzean, terminal-bidea desaktiba dezakezu Navigator <code>NAVKIT_CLIPBOARD=off nav</code> bidez abiaraziz.</p>
+<h2 id="arazoak-konpontzea">Arazoak konpontzea<a class="anchor" href="#arazoak-konpontzea" aria-hidden="true">§</a></h2>
+<p><strong>Kopiatzeak ez du ezer egiten, edo testua ez da beste programetara iristen.</strong>
+Ez dago arbel-tresnarik instalatuta, eta zure terminalak Navigator-en eskaera baztertzen du. Instalatu <code>xclip</code> edo
+<code>wl-clipboard</code> (ikus <a href="#hasiera-azkarra">Hasiera azkarra</a>).</p>
+<p><strong>Itsasteak testu zaharra itsasten du, ez beste programa batean kopiatu berri dudana.</strong>
+Navigator-ek ezin izan du mahaigainaren arbela irakurri eta bere azken kopia erabili du. Instalatu arbel-tresna bat.
+Ghostty-n <code>clipboard-read = allow</code> ere ezar dezakezu. Ordura arte, erabili zure terminalaren itsasteko tekla
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins-ek Ctrl+V-k baino gauza desberdina itsasten du.</strong>
+Zure terminalak Shift+Ins hartu du eta <em>hautapen primarioa</em> (nonbait nabarmendu duzun azken testua) itsatsi du arbelaren
+ordez. Ghostty-n, askatu goian erakutsi bezala. xfce4-terminal eta GNOME Terminal-en, erabili Ctrl+V.</p>
+<p><strong>Tekla batek ez du ezer egiten.</strong>
+Seguruenik zure terminalak edo mahaigainak tekla hori gordetzen du. Navigator-en iturburu-kopia batetik benetan zer
+iristen den ikus dezakezu:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Sakatu tekla. Ezer inprimatzen ez bada, terminalak gorde du. Sakatu <code>q</code> birritan irteteko. Erabili goian zerrendatutako
+beste tekla bat, edo lotu zurea (hurrengo atala).</p>
+<p><strong>Ssh bidez, kopiatutako testua ez da inoiz nire ordenagailura iristen.</strong>
+Zerbitzariak ez du mahaigainik, eta zure terminal lokalak OSC 52 baztertzen du. Erabili X11 birbidalketa (<code>ssh -Y</code>),
+edo OSC 52 onartzen duen terminal bat; ikus <a href="#urruneko-zerbitzari-batean-ssh-bidez">Urruneko zerbitzari batean ssh bidez</a>.</p>
+<p><strong>Ssh bidez, itsasteak une bat hartzen du.</strong>
+X11 birbidalketarekin, itsatsi bakoitzak zure arbela sarean zehar ekartzen du. Erabili zure terminalaren itsasteko tekla
+(Ctrl+Shift+V) zure ordenagailuko testurako; ez du bidaiarik behar.</p>
+<p><strong>Terminal batean dabil eta beste batean ez.</strong>
+Espero daitekeena da. Begiratu terminal hori <a href="#terminalei-buruzko-oharrak">Terminalei buruzko oharrak</a> atalean.</p>
+<h2 id="teklak-aldatzea">Teklak aldatzea<a class="anchor" href="#teklak-aldatzea" aria-hidden="true">§</a></h2>
+<p>Tekla guztiak zureak dira aldatzeko, <strong>Aukerak &gt; Konfigurazioa &gt; Laster-teklak</strong> atalean, edo
+<code>~/.config/navigator/keybindings.ini</code> fitxategian. Komando batek tekla asko izan ditzake, komaz bereizita:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Tekla bat komando bakar bati dagokio leku berean. Editorean Ctrl+C beste zerbaiti emateko, kendu lehenik
+<code>clipboard_copy</code> komandoari.</p>
+<p>Navigator-ek fitxategia lehenetsi guztiekin idazten du lehen aldiz abiatzen denean, eta bertan idatzitakoa mantentzen
+du. Zure fitxategia lehenetsien aldaketa bat baino zaharragoa bada, zure tekla zaharrak mantentzen ditu. Aukeratu
+komandoa Laster-teklak elkarrizketa-koadroan eta sakatu <strong>Lehenetsia</strong> berriak hartzeko.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Laguntza</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalazioa</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Aurrekoa</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Hurrengoa</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/eu/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Iturburu-kodea</a>
+</footer>
+</body>
+</html>

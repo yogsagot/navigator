@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="th" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>วิดเจ็ต - Navigator</title>
+<meta name="description" content="Widget คือสี่เหลี่ยมในต้นไม้ มันวาดเซลล์ของตัวเอง อาจรับแป้นพิมพ์ และได้รับเหตุการณ์เมาส์ที่เล็งมาที่มัน ทุกสิ่งบนหน้าจอ ตั้งแต่กรอบของแถวในพาเนลไปจนถึงเดสก์ท็อปทั้งหมด ล้วนเป็นวิดเจ็ต">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/th/03-widgets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/03-widgets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/03-widgets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/03-widgets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/03-widgets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/03-widgets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/03-widgets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/03-widgets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/03-widgets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/03-widgets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/03-widgets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/03-widgets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/03-widgets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/03-widgets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/03-widgets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/03-widgets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/03-widgets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/03-widgets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/03-widgets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/03-widgets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/03-widgets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/03-widgets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/03-widgets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/03-widgets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/03-widgets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/03-widgets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/03-widgets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/03-widgets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/03-widgets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/03-widgets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/03-widgets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/03-widgets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/03-widgets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/03-widgets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/03-widgets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/03-widgets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/03-widgets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/03-widgets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/03-widgets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/03-widgets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/03-widgets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/03-widgets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/03-widgets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/03-widgets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/03-widgets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/03-widgets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/03-widgets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/03-widgets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/03-widgets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/03-widgets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/03-widgets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/03-widgets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/03-widgets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/03-widgets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/03-widgets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/03-widgets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/03-widgets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/03-widgets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/03-widgets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/03-widgets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/03-widgets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/03-widgets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/03-widgets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/03-widgets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">วิดเจ็ต</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../th/index.html"><span class="hot">ส</span>ารบัญ</a>
+    <a href="../../../install/index.html"><span class="hot">ก</span>ารติดตั้ง</a>
+    <a href="index.html"><span class="hot">ค</span>ู่มือ</a>
+    <a href="../../reference/index.html"><span class="hot">อ</span>้างอิง</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ภ</span>าษา</summary>
+      <ul class="menubox">
+<li><a href="../en/03-widgets.html" lang="en">English</a></li>
+<li><a href="../lv/03-widgets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/03-widgets.html" lang="ru">Русский</a></li>
+<li><a href="../he/03-widgets.html" lang="he">עברית</a></li>
+<li><a href="../ar/03-widgets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/03-widgets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/03-widgets.html" lang="zh">中文</a></li>
+<li><a href="../de/03-widgets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/03-widgets.html" lang="fr">Français</a></li>
+<li><a href="../es/03-widgets.html" lang="es">Español</a></li>
+<li><a href="../pt/03-widgets.html" lang="pt">Português</a></li>
+<li><a href="../it/03-widgets.html" lang="it">Italiano</a></li>
+<li><a href="../ko/03-widgets.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/03-widgets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/03-widgets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/03-widgets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/03-widgets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/03-widgets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/03-widgets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/03-widgets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="03-widgets.html" lang="th" aria-current="true">ไทย</a></li>
+<li><a href="../hi/03-widgets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/03-widgets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/03-widgets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/03-widgets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/03-widgets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/03-widgets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/03-widgets.html" lang="ro">Română</a></li>
+<li><a href="../hu/03-widgets.html" lang="hu">Magyar</a></li>
+<li><a href="../el/03-widgets.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/03-widgets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/03-widgets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/03-widgets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/03-widgets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/03-widgets.html" lang="bg">Български</a></li>
+<li><a href="../hr/03-widgets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/03-widgets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/03-widgets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/03-widgets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/03-widgets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/03-widgets.html" lang="ca">Català</a></li>
+<li><a href="../ms/03-widgets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/03-widgets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/03-widgets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/03-widgets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/03-widgets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/03-widgets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/03-widgets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/03-widgets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/03-widgets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/03-widgets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/03-widgets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/03-widgets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/03-widgets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/03-widgets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/03-widgets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/03-widgets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/03-widgets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/03-widgets.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/03-widgets.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/03-widgets.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/03-widgets.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/03-widgets.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">แ</span>บบอักษร</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> แบบอักษรความกว้างคงที่ของระบบ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ สารบัญ</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="สารบัญ">
+    <div class="frame">
+      <p class="caption">สารบัญ</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">สำหรับนักพัฒนา</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">คู่มือการเขียนโปรแกรม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">ภาพรวม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">ลูปเหตุการณ์</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html" aria-current="page">วิดเจ็ต</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B9%80%E0%B8%A3%E0%B8%82%E0%B8%B2%E0%B8%84%E0%B8%93%E0%B8%B4%E0%B8%95">เรขาคณิต</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%94">การวาด</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89">ต้นไม้</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%A7%E0%B8%87%E0%B8%88%E0%B8%A3%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-mounted-%E0%B9%81%E0%B8%A5%E0%B8%B0-unmounting">วงจรชีวิต: mounted() และ unmounting()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B9%82%E0%B8%9F%E0%B8%81%E0%B8%B1%E0%B8%AA">โฟกัส</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%8C">ปุ่มและเมาส์</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%95%E0%B9%82%E0%B8%A1%E0%B8%94%E0%B8%B1%E0%B8%A5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C">วิดเจ็ตโมดัลและโอเวอร์เลย์</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C">เคอร์เซอร์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">ค่ารีแอคทีฟ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">เหตุการณ์ คำสั่ง และปุ่ม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">สไตล์ชีต</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">ภาษา .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">คอมโพเนนต์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">กล่องโต้ตอบและตัวควบคุม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">หน้าต่างและเมนู</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">วิดเจ็ตจาก Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">ฐานข้อมูล</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">การแปลและข้อความขวาไปซ้าย</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">ภายใน Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">การเขียนปลั๊กอิน</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">การทดสอบ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">เอกสารอ้างอิงไลบรารี</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="th" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">วิดเจ็ต</h1>
+<article>
+<p><a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> คือสี่เหลี่ยมในต้นไม้ มันวาดเซลล์ของตัวเอง อาจรับแป้นพิมพ์ และได้รับเหตุการณ์เมาส์ที่เล็งมาที่มัน ทุกสิ่งบนหน้าจอ ตั้งแต่กรอบของแถวในพาเนลไปจนถึงเดสก์ท็อปทั้งหมด ล้วนเป็นวิดเจ็ต</p>
+<h2 id="เรขาคณิต">เรขาคณิต<a class="anchor" href="#%E0%B9%80%E0%B8%A3%E0%B8%82%E0%B8%B2%E0%B8%84%E0%B8%93%E0%B8%B4%E0%B8%95" aria-hidden="true">§</a></h2>
+<p><code>x</code>, <code>y</code>, <code>width</code> และ <code>height</code> เป็นค่ารีแอคทีฟและ<strong>สัมพันธ์กับพาเรนต์</strong> วิดเจ็ตรากอยู่ที่จุดกำเนิดของหน้าจอ</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">box</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">"box"</span><span class="p">)</span>
+</code></pre>
+<p>แอปพลิเคชันเรียก <a href="../../reference/navkit/widget.html#widgetlayout"><code>layout(width, height)</code></a> บนวิดเจ็ตรากทุกครั้งที่ปรับขนาด โดยค่าเริ่มต้น วิดเจ็ตจะใช้พื้นที่ทั้งหมดและส่งต่อให้ลูกของมัน โดยข้ามด้านใดก็ตามที่มีการผูกอยู่ ดังนั้น<strong>วิดเจ็ตที่วางจาก Python ต้องผูกด้านของมัน</strong> แทนการกำหนดค่า มิฉะนั้นเลย์เอาต์ครั้งแรกจะทำให้มันใหญ่เท่าพาเรนต์:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+
+<span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>            <span class="c1"># fixed rectangle</span>
+<span class="n">overlay</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                    <span class="c1"># follows the parent's size</span>
+<span class="n">status</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="mi">1</span><span class="p">)</span>        <span class="c1"># a size of its own ...</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>  <span class="c1"># ... and insets from the parent's edges</span>
+</code></pre>
+<p><a href="../../reference/navkit/widget.html#widgetpin_rect"><code>pin_rect()</code></a>, <a href="../../reference/navkit/widget.html#widgetfill_parent"><code>fill_parent()</code></a> และ <a href="../../reference/navkit/widget.html#widgetpin_edges"><code>pin_edges()</code></a> เป็นรูปย่อของ<a href="04-reactive.html">การผูก</a> รูปแบบอื่นใดก็เป็น <code>bind()</code> ที่คุณเขียนเอง:</p>
+<pre class="code" dir="ltr"><code><span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">3</span><span class="p">)</span>
+</code></pre>
+<p>ในมาร์กอัป เรขาคณิตเขียนเป็นพร็อพเพอร์ตีและ <code>anchors:</code> และทั้งหมดถูกผูก</p>
+<h2 id="การวาด">การวาด<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%94" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetrender"><code>render(surface)</code></a> วาดวิดเจ็ตแต่ไม่วาดลูกของมัน <a href="../../reference/navkit/screen.html#surface"><code>Surface</code></a> ครอบคลุมวิดเจ็ตพอดี จึงให้วาดเริ่มจาก <code>0, 0</code> และไม่สามารถเข้าถึงสิ่งใดที่อยู่นอกวิดเจ็ตได้</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">DOUBLE_BOX</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Frame</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"title"</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">charset</span><span class="o">=</span><span class="n">DOUBLE_BOX</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">caption</span> <span class="o">=</span> <span class="s2">" Files "</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">caption</span><span class="p">))</span> <span class="o">//</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">caption</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"title"</span><span class="p">))</span>
+</code></pre>
+<ul>
+<li><a href="../../reference/navkit/screen.html#surfacefill"><code>fill(x, y, w, h, char, style)</code></a> เติมสี่เหลี่ยม</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_text"><code>draw_text(x, y, text, style, max_width)</code></a> วาดสตริงหนึ่งสตริงและคืนจำนวนเซลล์ที่ใช้</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_runs"><code>draw_runs(x, y, runs, max_width)</code></a> วาดสตริงหนึ่งสตริงด้วยหลายสไตล์ โดยให้เป็นคู่ <code>(text, style)</code></li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_box"><code>draw_box(x, y, w, h, style, charset=, fill=)</code></a> วาดกรอบ</li>
+</ul>
+<p><strong>วาดข้อความด้วย <code>draw_text</code>/<code>draw_runs</code> ห้ามวาดทีละเซลล์</strong> เมธอดเหล่านี้จัดวางภาษาฮีบรูและอาหรับ อักขระกว้าง และเครื่องหมายผสม และสะท้อนกลับบนหน้าจอแบบขวาไปซ้าย คำบรรยายที่มีตัวอักษรเน้นหนึ่งตัวต้องวาดด้วย <code>draw_runs</code> เพียงครั้งเดียว:</p>
+<pre class="code" dir="ltr"><code><span class="n">surface</span><span class="o">.</span><span class="n">draw_runs</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="p">[(</span><span class="s2">"~"</span><span class="p">,</span> <span class="n">normal</span><span class="p">),</span> <span class="p">(</span><span class="s2">"C"</span><span class="p">,</span> <span class="n">hot</span><span class="p">),</span> <span class="p">(</span><span class="s2">"opy"</span><span class="p">,</span> <span class="n">normal</span><span class="p">)])</span>
+</code></pre>
+<p>สีมาจากสไตล์ชีต: <code>self.style</code> สำหรับตัววิดเจ็ต และ <code>self.part_style(&quot;row&quot;, selected=True)</code> สำหรับส่วน (part) ที่มีชื่อซึ่งวิดเจ็ตวาด (ดู<a href="06-stylesheets.html">สไตล์ชีต</a>) <a href="../../reference/navkit/widget.html#widgetrender_after"><code>render_after()</code></a> วาดทับลูก สำหรับการตกแต่งที่ต้องอยู่ด้านบน</p>
+<h2 id="ต้นไม้">ต้นไม้<a class="anchor" href="#%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetadd"><code>add(child)</code></a> ต่อท้ายและคืนค่าลูก ลูกตัวสุดท้ายอยู่บนสุด <a href="../../reference/navkit/widget.html#widgetremove"><code>remove(child)</code></a> ถอดลูกและทุกสิ่งที่อยู่ใต้มันออก <code>parent</code> และ <code>children</code> เป็นไปตามชื่อ</p>
+<pre class="code" dir="ltr"><code><span class="n">window</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Window</span><span class="p">())</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">raise_child</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>   <span class="c1"># reorder; never remove and re-add to raise</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>
+</code></pre>
+<p>ลูกยังสามารถรับพาเรนต์ผ่านคอนสตรักเตอร์ได้ด้วย: <code>Label(parent=dialog)</code></p>
+<h2 id="วงจรชีวิต-mounted-และ-unmounting">วงจรชีวิต: <code>mounted()</code> และ <code>unmounting()</code><a class="anchor" href="#%E0%B8%A7%E0%B8%87%E0%B8%88%E0%B8%A3%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-mounted-%E0%B9%81%E0%B8%A5%E0%B8%B0-unmounting" aria-hidden="true">§</a></h2>
+<p>วิดเจ็ตอยู่ในสถานะ<em>เมานต์</em>ตราบเท่าที่อยู่ในต้นไม้ของแอปพลิเคชัน (<a href="../../reference/navkit/widget.html#widgetis_mounted"><code>is_mounted</code></a>) <a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a> ถูกเรียกเมื่อวิดเจ็ตเข้าร่วม (พาเรนต์ก่อน) และ <a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a> ถูกเรียกก่อนที่มันจะออกไป (ลูกก่อน) ทั้งสองเป็นเมธอดแบบซิงโครนัสธรรมดา</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Clock</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># The application, the stylesheet and the size are all there now.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">call_every</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tick</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Release what the reactive layer does not own: timers, processes, files.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_tick</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>
+</code></pre>
+<p>เอฟเฟกต์ก็สร้างใน <code>mounted()</code> เช่นกัน และ <code>remove()</code> จะกำจัดเอฟเฟกต์เหล่านั้น (ดู<a href="04-reactive.html">ค่ารีแอคทีฟ</a>)</p>
+<h2 id="โฟกัส">โฟกัส<a class="anchor" href="#%E0%B9%82%E0%B8%9F%E0%B8%81%E0%B8%B1%E0%B8%AA" aria-hidden="true">§</a></h2>
+<p>ปุ่มไปที่ <a href="../../reference/navkit/application.html#applicationfocused"><code>Application.focused</code></a> วิดเจ็ตที่ต้องการรับปุ่มจะตั้งค่า <code>can_focus = True</code> และรับแป้นพิมพ์ด้วย <a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> ส่วน <a href="../../reference/navkit/app/focus.html#focusfocus_next"><code>focus_next()</code></a> เลื่อนไปตามลำดับแท็บ (วิดเจ็ตที่มองเห็นและรับโฟกัสได้ ตามลำดับในต้นไม้)</p>
+<p>ปุ่มจะไปที่วิดเจ็ตที่มีโฟกัสก่อน แล้วไปยังบรรพบุรุษแต่ละตัว จนกว่าตัวจัดการตัวใดจะคืนค่า <code>True</code> เมื่อไม่มีสิ่งใดได้รับโฟกัส ปุ่มจะไปถึงเฉพาะวิดเจ็ตรากเท่านั้น</p>
+<pre class="code" dir="ltr"><code><span class="n">field</span> <span class="o">=</span> <span class="n">dialog</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">InputLine</span><span class="p">())</span>
+<span class="n">field</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>        <span class="c1"># InputLine already does this</span>
+<span class="n">field</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>                 <span class="c1"># False if it cannot take focus now</span>
+<span class="k">assert</span> <span class="n">field</span><span class="o">.</span><span class="n">focused</span>          <span class="c1"># computed; also the :focused state in a stylesheet</span>
+</code></pre>
+<p>ตั้งค่า <code>can_focus</code> ใน <code>__init__</code> หรือด้วยมาร์กอัป ห้ามตั้งเป็นแอตทริบิวต์ของคลาสแบบธรรมดา เพราะจะบดบังแอตทริบิวต์รีแอคทีฟ</p>
+<h2 id="ปุ่มและเมาส์">ปุ่มและเมาส์<a class="anchor" href="#%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%8C" aria-hidden="true">§</a></h2>
+<p><code>on_key</code> ได้รับ <a href="../../reference/navkit/events.html#keyevent"><code>KeyEvent</code></a>: <code>name</code> คือปุ่มทั้งหมด (<code>&quot;ctrl+shift+f6&quot;</code>), <code>matches()</code> เปรียบเทียบกับข้อกำหนดปุ่ม, <code>char</code> คือข้อความที่พิมพ์ และ <code>is_printable</code> บอกว่าควรแทรกหรือไม่</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"ctrl+y"</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">delete_line</span><span class="p">()</span>
+    <span class="k">elif</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">char</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>  <span class="c1"># not ours: let the ancestors have it</span>
+    <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<p><code>on_mouse_click</code> ได้รับ <a href="../../reference/navkit/events.html#mouseclickevent"><code>MouseClickEvent</code></a> ใน<strong>พิกัดของวิดเจ็ตเอง</strong> มันคือรายงานเมาส์ทุกรายการ รวมถึงการเคลื่อนที่และล้อเมาส์ จึงต้องตรวจสอบ <code>action</code> และ <code>button</code> การดับเบิลคลิกมาถึงเป็น <code>DoubleClickEvent</code> (<code>on_double_click</code>) หลังการกดของมัน และการวางข้อความมาเป็น <code>PasteEvent</code> (<code>on_paste</code>) ซึ่งส่งไปตามเส้นทางโฟกัสเหมือนปุ่ม</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"left"</span> <span class="ow">and</span> <span class="n">event</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"press"</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">y</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_wheel</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">scroll</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span> <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"wheel_up"</span> <span class="k">else</span> <span class="mi">3</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="kc">False</span>
+</code></pre>
+<p>ปุ่มที่ผูกกับคำสั่งเป็นเครื่องมือที่ดีกว่า <code>on_key</code> ยาว ๆ ดู<a href="05-events-commands-keys.html">เหตุการณ์ คำสั่ง และปุ่ม</a></p>
+<h2 id="วิดเจ็ตโมดัลและโอเวอร์เลย์">วิดเจ็ตโมดัลและโอเวอร์เลย์<a class="anchor" href="#%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%95%E0%B9%82%E0%B8%A1%E0%B8%94%E0%B8%B1%E0%B8%A5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/app/focus.html#focusoverlay"><code>Application.overlay(widget)</code></a> เพิ่มวิดเจ็ตเป็นลูกตัวสุดท้ายของวิดเจ็ตราก อยู่เหนือทุกสิ่ง วิดเจ็ตที่มี <code>modal = True</code> จะรับอินพุตทั้งหมดขณะที่เมานต์อยู่: โฟกัสอยู่ภายในมัน การคลิกภายนอกไม่ไปถึงสิ่งใด และตารางปุ่มของแอปพลิเคชันเองจะหลีกทาง การลบมันออกจะคืนโฟกัสกลับ</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Popup</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modal</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Esc closes"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>  <span class="c1"># a modal keeps every key</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Screen</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">):</span>
+            <span class="n">popup</span> <span class="o">=</span> <span class="n">Popup</span><span class="p">()</span>
+            <span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>  <span class="c1"># bound, or it would fill the screen</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">overlay</span><span class="p">(</span><span class="n">popup</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">screen</span> <span class="o">=</span> <span class="n">Screen</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">screen</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="n">screen</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">modals</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">),</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">modals</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span>          <span class="c1"># goes to the popup, not to the screen</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">),</span>          <span class="c1"># back to the screen</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">modals</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">Popup</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">screen</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"f2"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">focused</span> <span class="ow">is</span> <span class="n">screen</span> <span class="ow">and</span> <span class="n">app</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="kc">None</span>
+</code></pre>
+<p>กล่องโต้ตอบ หน้าต่าง และเมนู สร้างขึ้นบนกลไกนี้ <code>Dialog.execute()</code> ของ navml โอเวอร์เลย์ตัวเองและให้คำตอบเมื่อปิด (<a href="09-dialogs-and-controls.html">กล่องโต้ตอบและตัวควบคุม</a>) เรขาคณิตของกล่องโต้ตอบต้องถูกผูกด้วยเหตุผลเดียวกับป๊อปอัปในตัวอย่างนี้</p>
+<h2 id="เคอร์เซอร์">เคอร์เซอร์<a class="anchor" href="#%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C" aria-hidden="true">§</a></h2>
+<p>เคอร์เซอร์ของเทอร์มินัลจะแสดงเฉพาะในตำแหน่งที่วิดเจ็ตบนเส้นทางโฟกัสร้องขอ <a href="../../reference/navkit/widget.html#widgetcursor_position"><code>cursor_position()</code></a> คืนค่า <code>(x, y)</code> ในพิกัดของวิดเจ็ตเอง หรือ <code>None</code> รูปร่างของเคอร์เซอร์คือพร็อพเพอร์ตีสไตล์ <a href="../../reference/navkit/widget.html#widgetcaret"><code>caret</code></a></p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Line</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">),</span> <span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">+=</span> <span class="n">event</span><span class="o">.</span><span class="n">char</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">line</span> <span class="o">=</span> <span class="n">Line</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">line</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">line</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="s2">"h"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"i"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"hi"</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">cursor_position</span><span class="p">()</span> <span class="o">==</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../th/index.html" data-key="F1"><span class="key">1</span>วิธีใช้</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>การติดตั้ง</a>
+<a href="02-event-loop.html" data-key="F3" rel="previous"><span class="key">3</span>ก่อนหน้า</a>
+<a href="04-reactive.html" data-key="F4" rel="next"><span class="key">4</span>ถัดไป</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/th/03-widgets.md" data-key="F8" rel="noopener"><span class="key">8</span>ซอร์สโค้ด</a>
+</footer>
+</body>
+</html>

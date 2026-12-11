@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.utilities.unicode_table - Navigator</title>
+<meta name="description" content="Source: navigator/lib/utilities/unicode_table.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/utilities/unicode_table.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.utilities.unicode_table</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="about.html">about</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="calculator.html">calculator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="scores.html">scores</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="smartpad.html">smartpad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tetris.html">tetris</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="unicode_table.html" aria-current="page">unicode_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.utilities.unicode_table</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/utilities/unicode_table.py" rel="noopener" class="external"><code>navigator/lib/utilities/unicode_table.py</code></a></p>
+<p>What the character table lists: every Unicode character, by block, by
+general category and by name, and a Nerd Font's icons by set.</p>
+<p>Not DOS Navigator's, which charted the 256 characters of code page 437
+(<code>ASCIITAB.PAS</code>, recreated as <code>AsciiChart</code>); that chart is still what a
+terminal in the ASCII glyph tier gets.  This is the model of the one every
+other tier gets instead -- a departure, by request, because a UTF-8 terminal
+can show a hundred and forty thousand characters and the editor and the
+command line can take any of them.</p>
+<p><strong>Three ways to group</strong>, which the dialog switches between:</p>
+<ul>
+<li><em>Blocks</em>, the Unicode Character Database's <code>Blocks.txt</code> (shipped in
+<code>navigator/assets/unicode/</code>, written by <code>tools/unicode_tables.py</code> for the
+newest Unicode any supported Python has, so a block this Python's
+<code>unicodedata</code> has nothing in yet is left out).  Read at once: a block
+is a range, and listing one asks <code>unicodedata</code> only about its own codes.</li>
+<li><em>Categories</em>, the general categories (<code>Lu</code>, <code>Sm</code>, <code>So</code>...), which
+are not ranges, so each is a scan of the whole code space.</li>
+<li><em>Nerd Fonts</em>, in the Nerd glyph tier only: the sets of nerd-fonts'
+<code>glyphnames.json</code> (<code>nerdfont.txt</code> beside <code>Blocks.txt</code>), which also
+give the icons the names <code>unicodedata</code> cannot -- they are in the
+Private Use Area, which has no names by definition.</li>
+</ul>
+<p>The scan and the name list are an <a href="#index"><code>Index</code></a>, built once per process by
+<a href="#build_index"><code>build_index()</code></a> -- half a second, so on a thread
+(<a href="../../../navml/background.html#background"><code>navml.background.Background</code></a>), the dialog showing blocks meanwhile.</p>
+<p><strong>What is never listed</strong>: unassigned codes, surrogates (no string can hold
+one alone) and the Private Use Area outside the Nerd sets, which no font
+agrees about.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="category"><code>Category</code><a class="anchor" href="#category" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Category</span>
+</code></pre>
+<p>One entry of the list on the left: what the grid shows when it is chosen.</p>
+<p><em>kind</em> is <code>recent</code>, <code>found</code> (what the search found), <code>block</code>,
+<code>general</code> or <code>nerd</code>; <em>key</em> says which, and is what the dialog
+remembers to reopen on it.  A block carries its range.</p>
+<h4 id="categorykind"><code>Category.kind</code><a class="anchor" href="#categorykind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="categorykey"><code>Category.key</code><a class="anchor" href="#categorykey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="categoryname"><code>Category.name</code><a class="anchor" href="#categoryname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="categoryfirst"><code>Category.first</code><a class="anchor" href="#categoryfirst" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">first</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="categorylast"><code>Category.last</code><a class="anchor" href="#categorylast" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">last</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span>
+</code></pre>
+<h4 id="categoryident"><code>Category.ident</code><a class="anchor" href="#categoryident" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ident</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>kind:key</code>: what tells the category from every other.</p>
+<h3 id="block"><code>Block</code><a class="anchor" href="#block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Block</span>
+</code></pre>
+<p>One of Unicode's blocks: its first and last code points and its name.</p>
+<h4 id="blockfirst"><code>Block.first</code><a class="anchor" href="#blockfirst" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">first</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="blocklast"><code>Block.last</code><a class="anchor" href="#blocklast" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">last</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="blockname"><code>Block.name</code><a class="anchor" href="#blockname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="index"><code>Index</code><a class="anchor" href="#index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Index</span>
+</code></pre>
+<p>The scan behind <em>Categories</em>, the Nerd sets and the search.</p>
+<h4 id="indexnames"><code>Index.names</code><a class="anchor" href="#indexnames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">names</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<p>Every listed code with what a search looks through: its name, lower-cased.</p>
+<h4 id="indexgeneral"><code>Index.general</code><a class="anchor" href="#indexgeneral" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">general</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>General category -&gt; its codes, in order.</p>
+<h4 id="indexsets"><code>Index.sets</code><a class="anchor" href="#indexsets" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sets</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Nerd set prefix -&gt; its codes, in order.</p>
+<h4 id="indexnerd"><code>Index.nerd</code><a class="anchor" href="#indexnerd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">nerd</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Code -&gt; its Nerd Font names, <code>fa-folder</code> (<code>nf-</code> left off); empty
+outside the Nerd tier.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="blocks"><code>blocks()</code><a class="anchor" href="#blocks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blocks</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Block</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><code>Blocks.txt</code>: every block, in code order.</p>
+<h3 id="_assigned"><code>_assigned()</code><a class="anchor" href="#_assigned" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_assigned</span><span class="p">(</span><span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether this Python's <code>unicodedata</code> has anything in <em>block</em>.</p>
+<h3 id="block_of"><code>block_of()</code><a class="anchor" href="#block_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">block_of</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The name of the block <em>code</em> is in, or <code>&quot;&quot;</code> for none.</p>
+<h3 id="is_listed"><code>is_listed()</code><a class="anchor" href="#is_listed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_listed</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">nerd</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>code</em> is a character the table shows.  A private-use code is
+one only when <em>nerd</em> names it.</p>
+<h3 id="name_of"><code>name_of()</code><a class="anchor" href="#name_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">name_of</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">nerd</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The character's name: <code>unicodedata</code>'s, the Nerd Font's
+<code>nf-</code> names for an icon, <code>&lt;control-0009&gt;</code> as the UCD writes a
+control, which has none.</p>
+<h3 id="display"><code>display()</code><a class="anchor" href="#display" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">display</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the grid paints for <em>code</em>: the character itself, where it draws.</p>
+<p>A control is drawn as its <em>control picture</em> (<code>␉</code> for a tab) or a
+middle dot past the C0 set; a mark on a dotted circle, as the code charts
+draw one, so it has a base to sit on; a format character, which has no
+shape at all, as a dotted square.  The string is one cell's.</p>
+<h3 id="describe"><code>describe()</code><a class="anchor" href="#describe" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">describe</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">nerd</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The info line's two rows: <code>U+2502  │  BOX DRAWINGS LIGHT VERTICAL</code>,
+then its category, its decimal code, its UTF-8 bytes and its block --
+last, the longest, so a narrow line cuts that and not the bytes.</p>
+<h3 id="block_categories"><code>block_categories()</code><a class="anchor" href="#block_categories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">block_categories</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Category</span><span class="p">]</span>
+</code></pre>
+<p>Every block with something listed in it.  The Private Use Area's
+three and the surrogates' are left out, there being nothing in them
+any font agrees about, and so is a block newer than this Python's
+<code>unicodedata</code>, which has nothing assigned in it.</p>
+<h3 id="general_categories"><code>general_categories()</code><a class="anchor" href="#general_categories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">general_categories</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Category</span><span class="p">]</span>
+</code></pre>
+<p>A category for each of Unicode's general categories, named by its code and what it is.</p>
+<h3 id="nerd_categories"><code>nerd_categories()</code><a class="anchor" href="#nerd_categories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">nerd_categories</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Category</span><span class="p">]</span>
+</code></pre>
+<p>A category for each Nerd Fonts icon set, by its name prefix.</p>
+<h3 id="read_nerd"><code>read_nerd()</code><a class="anchor" href="#read_nerd" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_nerd</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre>
+<p><code>nerdfont.txt</code>: code -&gt; its names.</p>
+<h3 id="build_index"><code>build_index()</code><a class="anchor" href="#build_index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">build_index</span><span class="p">(</span><span class="n">nerd</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Index</span>
+</code></pre>
+<p>The whole code space read once: run on a thread.  <em>nerd</em> is whether
+the Nerd sets are wanted -- the Nerd glyph tier.</p>
+<h3 id="characters"><code>characters()</code><a class="anchor" href="#characters" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">characters</span><span class="p">(</span><span class="n">category</span><span class="p">:</span> <span class="n">Category</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n">Index</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What <em>category</em> lists, or None while it waits for <em>index</em>.  Not for
+<em>Recent</em> or a search's results, which the dialog holds itself.</p>
+<h3 id="search"><code>search()</code><a class="anchor" href="#search" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">search</span><span class="p">(</span><span class="n">query</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n">Index</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>What <em>query</em> finds: the characters whose names have every word of it.</p>
+<p>A name holding the words as typed, in order, comes first; then names
+matching more of the words whole (<code>arrow</code> finds
+<code>LEFTWARDS ARROW</code> before <code>ARROWHEAD</code>), the shorter of two names --
+the plainer character -- before the longer, then in code order.  A query that is a
+code -- <code>U+2502</code>, <code>0x2502</code>, <code>2502</code> -- or one character typed puts
+that character first.</p>
+<h3 id="recent"><code>recent()</code><a class="anchor" href="#recent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">recent</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The characters last taken, newest first.</p>
+<h3 id="remember"><code>remember()</code><a class="anchor" href="#remember" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remember</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>code</em> to the front of <em>Recent</em>, and the oldest past the limit out.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="last"><code>LAST</code><a class="anchor" href="#last" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LAST</span> <span class="o">=</span> <span class="mi">1114111</span>
+</code></pre>
+<p>The last code point there is.</p>
+<h3 id="recent_limit"><code>RECENT_LIMIT</code><a class="anchor" href="#recent_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RECENT_LIMIT</span> <span class="o">=</span> <span class="mi">64</span>
+</code></pre>
+<p>How many characters <em>Recent</em> keeps.</p>
+<h3 id="general"><code>GENERAL</code><a class="anchor" href="#general" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GENERAL</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Lu'</span><span class="p">:</span> <span class="s1">'Letter, uppercase'</span><span class="p">,</span> <span class="s1">'Ll'</span><span class="p">:</span> <span class="s1">'Letter, lowercase'</span><span class="p">,</span> <span class="s1">'Lt'</span><span class="p">:</span> <span class="s1">'Letter, titleca...</span>
+</code></pre>
+<p>The general categories, their two-letter codes in the order the Unicode
+Standard lists them (its Table 4-4), with the names it gives them.</p>
+<h3 id="private_use"><code>PRIVATE_USE</code><a class="anchor" href="#private_use" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PRIVATE_USE</span> <span class="o">=</span> <span class="s1">'Other, private use'</span>
+</code></pre>
+<p>What a Nerd Font icon's category is called, which is not one of
+<a href="#general"><code>GENERAL</code></a>'s lists: the icons are the Nerd sets.</p>
+<h3 id="nerd_sets"><code>NERD_SETS</code><a class="anchor" href="#nerd_sets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NERD_SETS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'md'</span><span class="p">:</span> <span class="s1">'Material Design'</span><span class="p">,</span> <span class="s1">'fa'</span><span class="p">:</span> <span class="s1">'Font Awesome'</span><span class="p">,</span> <span class="s1">'fae'</span><span class="p">:</span> <span class="s1">'Font Awesome Extensio...</span>
+</code></pre>
+<p>The Nerd Font sets, by the prefix <code>glyphnames.json</code> gives their names,
+in the order of nerd-fonts' own cheat sheet.  <code>indent</code> and
+<code>indentation</code> are two strays of Seti-UI's range.</p>
+<h3 id="nerd_strays"><code>NERD_STRAYS</code><a class="anchor" href="#nerd_strays" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NERD_STRAYS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'indent'</span><span class="p">:</span> <span class="s1">'seti'</span><span class="p">,</span> <span class="s1">'indentation'</span><span class="p">:</span> <span class="s1">'seti'</span><span class="p">}</span>
+</code></pre>
+<h3 id="dotted_circle"><code>DOTTED_CIRCLE</code><a class="anchor" href="#dotted_circle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DOTTED_CIRCLE</span> <span class="o">=</span> <span class="s1">'◌'</span>
+</code></pre>
+<p>Shown where a character has nothing to draw of its own.</p>
+<h3 id="dotted_square"><code>DOTTED_SQUARE</code><a class="anchor" href="#dotted_square" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DOTTED_SQUARE</span> <span class="o">=</span> <span class="s1">'⬚'</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="tetris.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../viewer/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/utilities/unicode_table.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

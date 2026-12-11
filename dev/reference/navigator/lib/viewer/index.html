@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.viewer - Navigator</title>
+<meta name="description" content="Source: navigator/lib/viewer/__init__.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/viewer/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.viewer</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="index.html" aria-current="page">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="ansi.html">ansi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="dbf.html">dbf</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="html.html">html</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="image.html">image</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="layout.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="lines.html">lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markdown.html">markdown</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markup.html">markup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="registry.html">registry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="sqlite.html">sqlite</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="structured.html">structured</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   └─</span><a class="label" href="table.html">table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.viewer</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/viewer/__init__.py" rel="noopener" class="external"><code>navigator/lib/viewer/__init__.py</code></a></p>
+<p>What F3 shows, before anything paints it: DOS Navigator's <code>TFileViewer</code> model.</p>
+<p><code>FVIEWER.PAS</code> kept a 32K window onto the file and walked it with
+<code>Seek</code>, <code>MakeLines</code>, <code>CountUp</code> and <code>CountDown</code>; this module is those
+four and <code>SearchFileStr</code>, with no widget in it, so every rule about where a
+line starts can be tested without a screen.</p>
+<p><strong>Positions are byte offsets</strong>, as they were in DN: a view's top is the offset
+of the first line it shows, never a line number, so opening a gigabyte costs
+nothing and the scroll bar's value is simply how far into the file the view is.
+A line number would need the whole file counted first.</p>
+<p><strong>The file is read with <code>os.pread</code>, not mapped.</strong>  <code>mmap</code> would give
+<code>rfind</code> and <code>re</code> the whole file for free, and a log truncated while it is
+mapped then kills Navigator with <code>SIGBUS</code> on the next repaint.  A cache of
+fixed chunks costs a copy and cannot crash.</p>
+<p><strong>Text is UTF-8 and an undecodable byte is CP437.</strong>  That is to say, a byte
+that is not part of a valid sequence is drawn as the glyph DOS Navigator would
+have drawn for it -- and so is a control character, which DN drew from the
+same font -- so a binary looks the way it did in 1995 and a UTF-8 file looks
+the way it does in a terminal.</p>
+<h2 id="modules">Modules<a class="anchor" href="#modules" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="ansi.html"><code>ansi</code></a> -- ANSI art for F3's Markup view: a <code>.ans</code> file painted in its own colours.</li>
+<li><a href="dbf.html"><code>dbf</code></a> -- dBase files for File &gt; View &gt; As DataBase: DOS Navigator's <code>TDBFile</code> (DBWATCH.PAS) and the parts of <code>TDBViewer</code> (DBVIEW.PAS) that are not drawing.</li>
+<li><a href="html.html"><code>html</code></a> -- The viewer's <em>HTML</em> reading of a file: a departure, DN's viewer had none.</li>
+<li><a href="image.html"><code>image</code></a> -- The viewer's <em>Image</em> reading of a file: a departure, DN's viewer had none.</li>
+<li><a href="layout.html"><code>layout</code></a> -- The rows a rendered document is painted from: what the viewer's Markdown and HTML readings (<a href="markdown.html"><code>markdown</code></a>, <a href="html.html"><code>html</code></a>) have in common.</li>
+<li><a href="lines.html"><code>lines</code></a> -- View &gt; <em>Filter lines</em> (Ctrl+G): only the lines of a file that match a pattern, each under its own number -- <code>grep</code> inside the viewer.</li>
+<li><a href="markdown.html"><code>markdown</code></a> -- The viewer's <em>Markdown</em> reading of a file: a departure, DN's viewer had none.</li>
+<li><a href="markup.html"><code>markup</code></a> -- F3's <em>Markup view</em> as a library: which format a file is rendered in, and rendering it.</li>
+<li><a href="registry.html"><code>registry</code></a> -- What plugins add to F3: a viewer of their own for some files, and formats Markup view renders (<code>navigator-plugins</code> skill).</li>
+<li><a href="sqlite.html"><code>sqlite</code></a> -- SQLite files for File &gt; View &gt; As DataBase: the dBase viewer's window (<code>TDBWindow</code>/<code>TDBViewer</code>, DBVIEW.PAS) on today's single-file database -- a departure, DN read dBase alone.</li>
+<li><a href="structured.html"><code>structured</code></a> -- F3's structured view: a JSON, YAML, TOML, XML or property-list file's data as a tree -- keys and indices as branches, scalars shown at their key.</li>
+<li><a href="table.html"><code>table</code></a> -- CSV and TSV files for the database window (<code>TDBWindow</code>, the dBase and SQLite viewer's): what DOS Navigator's spreadsheet (CALC.PAS) showed of its own <code>.WKZ</code>, read from a delimited text file -- no widget in it.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="filechanged"><code>FileChanged</code><a class="anchor" href="#filechanged" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileChanged</span><span class="p">(</span><span class="ne">OSError</span><span class="p">)</span>
+</code></pre>
+<p>The file is not the size it was when the viewer opened it: the bytes
+typed would land somewhere else, so nothing is written.</p>
+<h4 id="filechanged__init__"><code>FileChanged.__init__()</code><a class="anchor" href="#filechanged__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="line"><code>Line</code><a class="anchor" href="#line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Line</span>
+</code></pre>
+<p>One screen row of text: its cells, the bytes it covers, and what follows.</p>
+<p><code>cells</code> is one entry per <em>column</em>: a character and the offset of the
+byte it came from.  A wide character is followed by <code>(&quot;&quot;, offset)</code>, the
+column it covers, and a tab by as many blanks as it expands to -- so
+scrolling sideways is a slice, and a search hit is found by offset.</p>
+<h4 id="linecells"><code>Line.cells</code><a class="anchor" href="#linecells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cells</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="linestart"><code>Line.start</code><a class="anchor" href="#linestart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">start</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="linenext"><code>Line.next</code><a class="anchor" href="#linenext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">next</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="viewsource"><code>ViewSource</code><a class="anchor" href="#viewsource" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewSource</span>
+</code></pre>
+<p>A file, read in cached chunks, and walked in lines.</p>
+<h4 id="viewsource__init__"><code>ViewSource.__init__()</code><a class="anchor" href="#viewsource__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span>
+</code></pre>
+<h4 id="viewsourceclose"><code>ViewSource.close()</code><a class="anchor" href="#viewsourceclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Let the file go.  A later read opens it again.</p>
+<h4 id="viewsourcerefresh"><code>ViewSource.refresh()</code><a class="anchor" href="#viewsourcerefresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refresh</span><span class="p">(</span><span class="n">new_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The size looked at again -- <code>fstat</code> on the open descriptor, one
+call, or <em>new_size</em> as a thread found it -- and <code>&quot;grew&quot;</code>,
+<code>&quot;shrank&quot;</code> or <code>&quot;same&quot;</code>.  A file read whole (<code>/proc</code>) stays as
+it is, unless it was an empty file that has since been written to,
+which is read as any other from then on.</p>
+<h4 id="viewsourcecan_follow"><code>ViewSource.can_follow</code><a class="anchor" href="#viewsourcecan_follow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">can_follow</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there is a size to look at again: not a <code>/proc</code> file
+read whole, which has none.</p>
+<h4 id="viewsourcepeek"><code>ViewSource.peek()</code><a class="anchor" href="#viewsourcepeek" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">peek</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The byte at <em>offset</em> if it is already in memory, else None -- never
+a read: what a tooltip asks from the loop, where a disk may not be
+waited on.  What is on screen was just read, so it is there.</p>
+<h4 id="viewsourceread"><code>ViewSource.read()</code><a class="anchor" href="#viewsourceread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Up to <em>count</em> bytes at <em>offset</em>, never past the size taken at open.</p>
+<p>Short if the file shrank since: a truncated log shows what is left
+rather than failing, which is the other half of not mapping it.</p>
+<h4 id="viewsourceeditable"><code>ViewSource.editable</code><a class="anchor" href="#viewsourceeditable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">editable</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether bytes may be typed over: a file of a known size.  A
+<code>/proc</code> file read whole has none to write back to.</p>
+<h4 id="viewsourceedited"><code>ViewSource.edited</code><a class="anchor" href="#viewsourceedited" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">edited</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether any byte differs from the file's.</p>
+<h4 id="viewsourcecan_undo"><code>ViewSource.can_undo</code><a class="anchor" href="#viewsourcecan_undo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">can_undo</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there is a byte typed (or reverted) to take back.</p>
+<h4 id="viewsource_patched"><code>ViewSource._patched()</code><a class="anchor" href="#viewsource_patched" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_patched</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">chunk</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>chunk</em> (number <em>index</em>) as read, with the bytes typed over in it.</p>
+<h4 id="viewsource_show"><code>ViewSource._show()</code><a class="anchor" href="#viewsource_show" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_show</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>byte</em> at <em>offset</em> in a cached chunk, if there is one.</p>
+<h4 id="viewsourcepatch"><code>ViewSource.patch()</code><a class="anchor" href="#viewsourcepatch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">patch</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>byte</em> typed at <em>offset</em>.  Only a byte already read can be typed
+over -- one on screen is -- so this never reads; False if it is not.</p>
+<h4 id="viewsourcerevert"><code>ViewSource.revert()</code><a class="anchor" href="#viewsourcerevert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">revert</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The file's own byte back at <em>offset</em>, undoably; False if it was not changed.</p>
+<h4 id="viewsourceundo"><code>ViewSource.undo()</code><a class="anchor" href="#viewsourceundo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undo</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The last byte typed taken back; its offset, or None with nothing to undo.</p>
+<h4 id="viewsourcestored"><code>ViewSource.stored()</code><a class="anchor" href="#viewsourcestored" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stored</span><span class="p">(</span><span class="n">written</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The bytes <em>written</em> are in the file now: the file's own from here,
+and nothing typed before is left to undo.  A byte typed while they
+were being written stays an edit.</p>
+<h4 id="viewsource_eol"><code>ViewSource._eol()</code><a class="anchor" href="#viewsource_eol" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_eol</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Where the line holding <em>offset</em> ends, and where the next one starts.</p>
+<p>The end is the terminator's offset, or <code>LINE_LIMIT</code> past the line's
+start, or the end of the file.  Remembered for the last line asked
+about, because a wrapped line asks once per row.</p>
+<h4 id="viewsourceline"><code>ViewSource.line()</code><a class="anchor" href="#viewsourceline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Line</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The row that starts at <em>offset</em>, or <code>None</code> past the end.</p>
+<p>With <em>width</em> the row is wrapped at that many columns; without, it runs
+to the end of its line, and <em>max_cols</em> stops the decoding once that
+many columns are known -- what a screen needs, when the rest would only
+be clipped.</p>
+<h4 id="viewsourceprev_line_start"><code>ViewSource.prev_line_start()</code><a class="anchor" href="#viewsourceprev_line_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prev_line_start</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where the row before the one starting at <em>offset</em> starts.</p>
+<p>DN's <code>ScrollUp</code>: back past the terminator ending the previous line,
+back again to the one before <em>that</em>, and then -- when wrapping -- walk
+forward row by row from the hard line start and keep the last row
+that starts before <em>offset</em>.</p>
+<h4 id="viewsource_hard_start"><code>ViewSource._hard_start()</code><a class="anchor" href="#viewsource_hard_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_hard_start</span><span class="p">(</span><span class="n">end</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The offset just after the last line break before <em>end</em>.</p>
+<h4 id="viewsourceline_start"><code>ViewSource.line_start()</code><a class="anchor" href="#viewsourceline_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line_start</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The start of the row holding the byte at <em>offset</em>.</p>
+<h4 id="viewsourcelast_page_top"><code>ViewSource.last_page_top()</code><a class="anchor" href="#viewsourcelast_page_top" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">last_page_top</span><span class="p">(</span><span class="n">rows</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The top that puts the last row of the file on the last screen row.</p>
+<h4 id="viewsourcefind"><code>ViewSource.find()</code><a class="anchor" href="#viewsourcefind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">pattern</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">Pattern</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">start</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">span</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">64</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">SearchJob</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The first match at or after <em>start</em>, or the last one before it.</p>
+<p><em>span</em> is the longest a match can be, which is how far consecutive
+windows overlap so that none is missed across a boundary.  A byte
+before each window is read too, for a whole-word lookbehind to see.</p>
+<p><em>job</em>, when given, is told where the search has got to after every
+window and asked whether to stop -- <code>SearchFileStr</code>'s gauge and
+its <code>CancelSearch</code>.  A stopped search answers <code>None</code>, and the job
+says it was stopped.</p>
+<p><em>edits</em> are the bytes typed in hex and not stored yet, as
+<a href="../../widgets/editor/file_editor/edits.html"><code>edits</code></a> was when the search began: a copy, since the loop may
+type more while this thread reads.</p>
+<h3 id="notyet"><code>NotYet</code><a class="anchor" href="#notyet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NotYet</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>A chunk of a <a href="#chunkedsource"><code>ChunkedSource</code></a> that is not here yet: asked for
+already, and the source will say when it lands.  Whatever needed it is
+done again then.</p>
+<h4 id="notyet__init__"><code>NotYet.__init__()</code><a class="anchor" href="#notyet__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="memorysource"><code>MemorySource</code><a class="anchor" href="#memorysource" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MemorySource</span><span class="p">(</span><span class="n">ViewSource</span><span class="p">)</span>
+</code></pre>
+<p>Bytes held in memory, viewed as a file is: the dBase viewer's memo.</p>
+<p>DN's <code>TMemoStream</code> under a <code>TNFileViewer</code> (<code>DBVIEW.PAS</code>'s
+<code>ViewMemo</code>): the memo has no file of its own -- the <code>.fpt</code> holds every
+record's -- so its bytes are read once and shown from here.  Every read,
+the lines and the search already take a source read whole (<code>_data</code>, as
+<code>/proc</code>'s files are); there is no descriptor, nothing grows, and
+nothing is typed over.</p>
+<h4 id="memorysource__init__"><code>MemorySource.__init__()</code><a class="anchor" href="#memorysource__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="memorysourceclose"><code>MemorySource.close()</code><a class="anchor" href="#memorysourceclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing to let go.</p>
+<h4 id="memorysourcerefresh"><code>MemorySource.refresh()</code><a class="anchor" href="#memorysourcerefresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refresh</span><span class="p">(</span><span class="n">new_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#viewsourcerefresh"><code>ViewSource.refresh</code></a>:</em></p>
+<p>The size looked at again -- <code>fstat</code> on the open descriptor, one
+call, or <em>new_size</em> as a thread found it -- and <code>&quot;grew&quot;</code>,
+<code>&quot;shrank&quot;</code> or <code>&quot;same&quot;</code>.  A file read whole (<code>/proc</code>) stays as
+it is, unless it was an empty file that has since been written to,
+which is read as any other from then on.</p>
+<h4 id="memorysourceeditable"><code>MemorySource.editable</code><a class="anchor" href="#memorysourceeditable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">editable</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="#viewsourceeditable"><code>ViewSource.editable</code></a>:</em></p>
+<p>Whether bytes may be typed over: a file of a known size.  A
+<code>/proc</code> file read whole has none to write back to.</p>
+<h3 id="chunkedsource"><code>ChunkedSource</code><a class="anchor" href="#chunkedsource" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChunkedSource</span><span class="p">(</span><span class="n">ViewSource</span><span class="p">)</span>
+</code></pre>
+<p>A file on another drive, read a chunk at a time as it is looked at.</p>
+<p>What F3 opens on a server, instead of fetching the whole file first. A
+read that needs a chunk not here raises <a href="#notyet"><code>NotYet</code></a> after asking for
+it -- and the few after it -- on a thread; <em>arrived</em>, set by the viewer,
+is called (on that thread) when it lands, so the viewer can paint again
+and do over what was interrupted.  Never blocks the loop.</p>
+<p><em>reader</em> is the drive's random-access handle (<code>Drive.open_random</code>):
+<code>read_at(offset, count)</code> and <code>close()</code>, one read at a time.  Search
+runs on a thread of its own and reads through it directly, waiting.</p>
+<h4 id="chunkedsourceremote"><code>ChunkedSource.remote</code><a class="anchor" href="#chunkedsourceremote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">remote</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="chunkedsource__init__"><code>ChunkedSource.__init__()</code><a class="anchor" href="#chunkedsource__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">origin</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">reader</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="chunkedsourceread_blocking"><code>ChunkedSource.read_blocking()</code><a class="anchor" href="#chunkedsourceread_blocking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_blocking</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Bytes straight from the drive, waiting: never on the loop.  For
+a thread -- search, the highlighter -- one read at a time with the
+fetchers'.</p>
+<h4 id="chunkedsourcerefresh"><code>ChunkedSource.refresh()</code><a class="anchor" href="#chunkedsourcerefresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refresh</span><span class="p">(</span><span class="n">new_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><a href="#viewsourcerefresh"><code>ViewSource.refresh()</code></a>, with the size a thread found by asking
+the drive (<a href="#chunkedsourcestat_size"><code>stat_size()</code></a>): none is looked at here, on the loop.</p>
+<h4 id="chunkedsourcestat_size"><code>ChunkedSource.stat_size()</code><a class="anchor" href="#chunkedsourcestat_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stat_size</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The file's size as its drive says now: waiting, so on a thread.</p>
+<h4 id="chunkedsourceready"><code>ChunkedSource.ready()</code><a class="anchor" href="#chunkedsourceready" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ready</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <code>read(offset, count)</code> would answer now; asks for what it lacks.</p>
+<h4 id="chunkedsourcefind"><code>ChunkedSource.find()</code><a class="anchor" href="#chunkedsourcefind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">pattern</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">Pattern</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">start</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">span</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">64</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">SearchJob</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#viewsourcefind"><code>ViewSource.find()</code></a>, on its thread, through the drive.</p>
+<h4 id="chunkedsourcestream"><code>ChunkedSource.stream()</code><a class="anchor" href="#chunkedsourcestream" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stream</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The whole file, from its drive: what <em>Save as</em> writes out.</p>
+<h4 id="chunkedsourceclose"><code>ChunkedSource.close()</code><a class="anchor" href="#chunkedsourceclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>For good: the drive's handle let go, nothing more fetched or said.</p>
+<h3 id="searchjob"><code>SearchJob</code><a class="anchor" href="#searchjob" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SearchJob</span>
+</code></pre>
+<p>A running search, as the loop and the thread doing it both see it.</p>
+<p>The thread writes <code>position</code> and reads <code>stopped</code>; the loop does the
+reverse.  An int assignment and an <code>Event</code> are all that cross, so there
+is nothing to lock -- and nothing reactive, which is the loop's alone.</p>
+<h4 id="searchjob__init__"><code>SearchJob.__init__()</code><a class="anchor" href="#searchjob__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="searchjobstop"><code>SearchJob.stop()</code><a class="anchor" href="#searchjobstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask the thread to stop.</p>
+<h4 id="searchjobstopped"><code>SearchJob.stopped</code><a class="anchor" href="#searchjobstopped" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">stopped</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <a href="#searchjobstop"><code>stop()</code></a> was asked.</p>
+<h3 id="viewsearch"><code>ViewSearch</code><a class="anchor" href="#viewsearch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewSearch</span>
+</code></pre>
+<p>What the <em>Find</em> dialog asked for: DN's <code>TViewSearch</code> record.</p>
+<h4 id="viewsearchwhat"><code>ViewSearch.what</code><a class="anchor" href="#viewsearchwhat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">what</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="viewsearchcase"><code>ViewSearch.case</code><a class="anchor" href="#viewsearchcase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">case</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="viewsearchwords"><code>ViewSearch.words</code><a class="anchor" href="#viewsearchwords" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">words</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="viewsearchbackward"><code>ViewSearch.backward</code><a class="anchor" href="#viewsearchbackward" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="viewsearchdata"><code>ViewSearch.data</code><a class="anchor" href="#viewsearchdata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The bytes the <em>Hex</em> line made, when they are not <code>what</code> in the
+viewer's encoding (<code>FF</code> in UTF-8): searched as they are in any
+viewer.  The structured view and <em>Filter lines</em> search text, so <code>what</code>.</p>
+<h4 id="viewsearchcompile"><code>ViewSearch.compile()</code><a class="anchor" href="#viewsearchcompile" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">compile</span><span class="p">(</span><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">Pattern</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The bytes pattern and longest match <a href="#compile_search"><code>compile_search()</code></a> makes of this search in <em>encoding</em>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="cp437"><code>cp437()</code><a class="anchor" href="#cp437" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cp437</span><span class="p">(</span><span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The glyph a VGA in code page 437 shows for <em>byte</em>.</p>
+<h3 id="byte_table"><code>byte_table()</code><a class="anchor" href="#byte_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">byte_table</span><span class="p">(</span><span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Every byte's glyph in the one-byte code page <em>codec</em> -- DN's <code>Xlat</code>
+table -- or None for UTF-8, which is no table at all.  The controls
+stay what a VGA drew for them, and a byte the code page leaves
+undefined is drawn as code page 437 would.</p>
+<h3 id="save_as"><code>save_as()</code><a class="anchor" href="#save_as" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">save_as</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The viewer's <em>Save as</em>: <em>source</em> written to <em>target</em> -- as it is, or
+read in the one-byte <em>codec</em> and written in UTF-8, as DN wrote it
+through its <code>Xlat</code> table.  Through a temporary file beside <em>target</em>,
+so a failure leaves nothing half written.  A thread runs it.</p>
+<p><em>append</em> adds to the end of <em>target</em> instead (DN's <em>Append</em>,
+<code>S.Seek(S.GetSize)</code>), straight into it: there is nothing to rename
+over what is to be kept.  <em>limit</em> copies at most that many bytes of
+<em>source</em>, the size it had when the save began -- DN's <code>Sz</code> -- so a
+file appended to itself does not read its own growing tail forever.</p>
+<p><em>as_root</em> writes a target on the disk through the root helper, as the
+editor writes a file there (a departure; <a href="../system/elevate.html"><code>navigator.lib.system.elevate</code></a>).</p>
+<h3 id="_blocks"><code>_blocks()</code><a class="anchor" href="#_blocks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blocks</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>source</em>'s bytes as <em>Save as</em> writes them: at most <em>limit</em> of them,
+<em>edits</em> laid over them (<a href="#overlay"><code>overlay()</code></a>), and recoded from <em>codec</em> to
+UTF-8 unless <em>codec</em> is UTF-8 -- through one decoder across the blocks,
+so a boundary splits nothing.</p>
+<h3 id="_opened"><code>_opened()</code><a class="anchor" href="#_opened" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_opened</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>What <em>Save as</em> reads: a file on the disk, or a <code>ChunkedSource</code>'s
+whole file from its drive.</p>
+<h3 id="_save_elsewhere"><code>_save_elsewhere()</code><a class="anchor" href="#_save_elsewhere" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_save_elsewhere</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#save_as"><code>save_as()</code></a> to another drive: written beside the target under a
+name of its own and renamed over it, as an upload is -- or, with
+<em>append</em>, onto its end.  <em>edits</em>, bytes typed in hex, are laid over what
+is read (<a href="#store_edits"><code>store_edits()</code></a>).</p>
+<h3 id="overlay"><code>overlay()</code><a class="anchor" href="#overlay" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">overlay</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>data</em>, read at <em>base</em>, with the bytes of <em>edits</em> that fall in it.</p>
+<h3 id="_overlaid"><code>_overlaid()</code><a class="anchor" href="#_overlaid" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_overlaid</span><span class="p">(</span><span class="n">read</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>read</em> with <em>edits</em> laid over what it answers.</p>
+<h3 id="edit_runs"><code>edit_runs()</code><a class="anchor" href="#edit_runs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">edit_runs</span><span class="p">(</span><span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]]</span>
+</code></pre>
+<p><em>edits</em> as <code>(offset, bytes)</code> runs of neighbouring bytes, in order:
+one write each.</p>
+<h3 id="store_edits"><code>store_edits()</code><a class="anchor" href="#store_edits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">store_edits</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">ViewSource</span><span class="p">,</span> <span class="n">edits</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Shift+F2, <code>TFileViewer.WriteModify</code>: the bytes typed in hex written
+into the file.  A thread runs it.</p>
+<p>A file on the disk is written in place, each run of neighbouring bytes
+one <code>pwrite</code> -- DN's <code>Seek(FilePos); Write(Buf^, BufSize)</code> -- so a
+gigabyte costs what was typed, and its inode, owner and links stay.  So
+is one read through a drive that can (<code>patch_file</code>: the root helper's,
+<em>As root</em>).  Any other drive has no writing in place, so the whole file
+is written beside it with the bytes laid over and renamed over it, as
+<em>Save as</em> writes there.  <em>as_root</em> writes a file on the disk through the
+root helper (a departure; <a href="../system/elevate.html"><code>navigator.lib.system.elevate</code></a>).</p>
+<p>Raises <a href="#filechanged"><code>FileChanged</code></a> if the file is no longer the size it was.</p>
+<h3 id="write_runs"><code>write_runs()</code><a class="anchor" href="#write_runs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_runs</span><span class="p">(</span><span class="n">fd</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">runs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Each <code>(offset, bytes)</code> run written at its offset, short writes retried.</p>
+<h3 id="decode_cells"><code>decode_cells()</code><a class="anchor" href="#decode_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode_cells</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="o">*</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Append the columns <em>data</em> paints to <em>cells</em>; return the offset reached.</p>
+<p><em>base</em> is the offset of <code>data[0]</code> in the file.  Decoding stops early --
+and the offset returned says where -- when the next character would not
+fit in <em>width</em> columns, or once <em>max_cols</em> columns are known.  With a
+<em>table</em> (<a href="#byte_table"><code>byte_table()</code></a>) each byte is its own character, one column.</p>
+<h3 id="_decode_table"><code>_decode_table()</code><a class="anchor" href="#_decode_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_decode_table</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">max_cols</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><a href="#decode_cells"><code>decode_cells()</code></a> through a one-byte code page's table.</p>
+<h3 id="hex_row_bytes"><code>hex_row_bytes()</code><a class="anchor" href="#hex_row_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex_row_bytes</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Bytes per row in hex mode: DN's <code>HexPos := (Size.X-12) div 4</code>.</p>
+<h3 id="dump_row_bytes"><code>dump_row_bytes()</code><a class="anchor" href="#dump_row_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dump_row_bytes</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Bytes per row in dump mode: <code>((Size.X-9) div 16)*16</code>, and 16 at least.</p>
+<h3 id="hex_char"><code>hex_char()</code><a class="anchor" href="#hex_char" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex_char</span><span class="p">(</span><span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The character column of a hex row: <code>DumpStr</code>'s rules.</p>
+<h3 id="dump_char"><code>dump_char()</code><a class="anchor" href="#dump_char" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dump_char</span><span class="p">(</span><span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A dump row's character: <code>XDumpStr</code>, which leaves 0 to the font.</p>
+<h3 id="hex_row"><code>hex_row()</code><a class="anchor" href="#hex_row" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex_row</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">address</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">per_row</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>AAAAAAAA: 4F 5A ... │ OZ...</code> -- <code>DumpStr</code>, padded to a full row.</p>
+<h3 id="dump_row"><code>dump_row()</code><a class="anchor" href="#dump_row" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dump_row</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">address</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>AAAAAAAA text...</code> -- <code>XDumpStr</code>.</p>
+<h3 id="hex_chars_at"><code>hex_chars_at()</code><a class="anchor" href="#hex_chars_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex_chars_at</span><span class="p">(</span><span class="n">per_row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where a hex row's characters begin, with <em>per_row</em> bytes to a row.</p>
+<h3 id="compile_search"><code>compile_search()</code><a class="anchor" href="#compile_search" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">compile_search</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">case</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">words</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">Pattern</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A bytes pattern finding <em>text</em> in <em>encoding</em>, and the longest match it can make.</p>
+<p>Each character becomes the alternation of its case variants' encodings, so
+<em>Case sensitive</em> off finds <code>Ä</code> for <code>ä</code> too -- which <code>re.IGNORECASE</code>
+on bytes would not, knowing only ASCII.  A character <em>encoding</em> has no
+byte for can match nothing.</p>
+<p><em>data</em>, the <em>Hex</em> line's bytes, is looked for instead, as it is: with
+<em>Case sensitive</em> off an ASCII letter matches either case, and every other
+byte only itself, a raw byte having no case.</p>
+<h3 id="group_digits"><code>group_digits()</code><a class="anchor" href="#group_digits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">group_digits</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>12,345</code>: DN's <code>FStr</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="chunk"><code>CHUNK</code><a class="anchor" href="#chunk" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHUNK</span> <span class="o">=</span> <span class="mi">64</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>How much the cache reads at once, and how many such chunks it keeps.</p>
+<h3 id="cached_chunks"><code>CACHED_CHUNKS</code><a class="anchor" href="#cached_chunks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CACHED_CHUNKS</span> <span class="o">=</span> <span class="mi">32</span>
+</code></pre>
+<h3 id="line_limit"><code>LINE_LIMIT</code><a class="anchor" href="#line_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LINE_LIMIT</span> <span class="o">=</span> <span class="mi">64</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>The longest line the viewer will look for the end of.  DN's <code>Lines[].Len</code>
+was a byte, so an unwrapped line was cut into 255-byte pieces; this is the
+same cut made for a modern screen, and what stops a minified megabyte on
+one line from being scanned whole for every row painted.</p>
+<h3 id="back_limit"><code>BACK_LIMIT</code><a class="anchor" href="#back_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BACK_LIMIT</span> <span class="o">=</span> <span class="mi">16</span> <span class="o">*</span> <span class="n">LINE_LIMIT</span>
+</code></pre>
+<p>How far back a line start is looked for before giving up and cutting.
+Past this a line longer than <code>LINE_LIMIT</code> is still cut into pieces, but
+the pieces going up need not line up with the ones coming down.</p>
+<h3 id="whole_line"><code>WHOLE_LINE</code><a class="anchor" href="#whole_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WHOLE_LINE</span> <span class="o">=</span> <span class="mi">16384</span>
+</code></pre>
+<p>How many columns of a long line are decoded to lay it out right to left:
+what a reordered row paints at its left can come from its far end, past
+what the screen-sized decoding stops at.  Enough for any line a person
+reads, short of a megabyte with no newline.</p>
+<h3 id="search_window"><code>SEARCH_WINDOW</code><a class="anchor" href="#search_window" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SEARCH_WINDOW</span> <span class="o">=</span> <span class="mi">1024</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>How much a search reads between two looks at whether it should stop.</p>
+<h3 id="unsized_limit"><code>UNSIZED_LIMIT</code><a class="anchor" href="#unsized_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UNSIZED_LIMIT</span> <span class="o">=</span> <span class="mi">16</span> <span class="o">*</span> <span class="mi">1024</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>What a regular file reporting size 0 -- <code>/proc</code>, <code>/sys</code> -- is read up to.</p>
+<h3 id="tab"><code>TAB</code><a class="anchor" href="#tab" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TAB</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>Tabs stop every eight columns, as <code>MoveStr</code>'s <code>and dx,7</code> had them.</p>
+<h3 id="filtered"><code>FILTERED</code><a class="anchor" href="#filtered" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FILTERED</span> <span class="o">=</span> <span class="s1">'·'</span>
+</code></pre>
+<p>What DN's filter puts in place of a byte it hides.</p>
+<h3 id="hidden_marks"><code>HIDDEN_MARKS</code><a class="anchor" href="#hidden_marks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HIDDEN_MARKS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">' '</span><span class="p">:</span> <span class="p">(</span><span class="s1">'·'</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">),</span> <span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'→'</span><span class="p">,</span> <span class="s1">'&gt;'</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'↓'</span><span class="p">,</span> <span class="s1">'$'</span><span class="p">),</span> <span class="s1">'</span><span class="se">\r\n</span><span class="s1">'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'⏎'</span><span class="p">,</span> <span class="s1">'$'</span><span class="p">),</span> <span class="s1">'</span><span class="se">\r</span><span class="s1">...</span>
+</code></pre>
+<p>What <em>Hidden characters</em> draws for a blank, a tab (its first column; the
+rest stay blank) and each kind of line ending, as <code>(unicode, ascii)</code> --
+in the cell's own colours made faint.  A departure: DN had no such option.
+<code>⏎</code> rather than <code>↵</code>, which JetBrainsMono Nerd Font lacks.</p>
+<h3 id="filter_tags"><code>FILTER_TAGS</code><a class="anchor" href="#filter_tags" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FILTER_TAGS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">''</span><span class="p">,</span> <span class="s1">'</span><span class="si">{ASCII}</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="si">{Printable}</span><span class="s1">'</span><span class="p">)</span>
+</code></pre>
+<p>The three filters F6 cycles, by the tag the info line gives each.  DN's
+third was <code>{32-255}</code>, every byte of a one-byte code page but the
+controls; in UTF-8 that is every printable character, and says so.</p>
+<h3 id="_cp437_low"><code>_CP437_LOW</code><a class="anchor" href="#_cp437_low" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CP437_LOW</span> <span class="o">=</span> <span class="s1">' ☺☻♥♦♣♠•◘○◙♂♀♪♫☼►◄↕‼¶§▬↨↑↓→←∟↔▲▼'</span>
+</code></pre>
+<p>The glyphs code page 437 puts at 0x00 to 0x1F, which Python's <code>cp437</code>
+codec decodes as control characters instead.  0x00 is a blank on a VGA.</p>
+<h3 id="encodings"><code>ENCODINGS</code><a class="anchor" href="#encodings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ENCODINGS</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'utf-8'</span><span class="p">,</span> <span class="s1">'UTF-8'</span><span class="p">),</span> <span class="o">*</span><span class="p">((</span><span class="n">page</span><span class="o">.</span><span class="n">key</span><span class="p">,</span> <span class="n">page</span><span class="o">.</span><span class="n">caption</span><span class="p">)</span> <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="n">_codepages</span><span class="o">.</span><span class="n">ONE_BY</span><span class="o">...</span>
+</code></pre>
+<p>File &gt; Encoding (Shift+F6): what DN's <code>*.XLT</code> translation tables were
+for -- a file in another code page read in the one on the screen.  Every
+one-byte code page of <a href="../codepages.html#codepages"><code>navigator.lib.codepages.CODEPAGES</code></a> (DN's
+tables translated a dozen of them; the rest are a departure, asked for),
+as <code>(codec, caption)</code>.  <code>utf-8</code> is none: the bytes as they come.</p>
+<h3 id="remote_cached_chunks"><code>REMOTE_CACHED_CHUNKS</code><a class="anchor" href="#remote_cached_chunks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REMOTE_CACHED_CHUNKS</span> <span class="o">=</span> <span class="mi">512</span>
+</code></pre>
+<p>How many chunks a source read across a network keeps: a round trip is
+dear, memory is not -- 32 MiB at 64 KiB a chunk.</p>
+<h3 id="read_ahead"><code>READ_AHEAD</code><a class="anchor" href="#read_ahead" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READ_AHEAD</span> <span class="o">=</span> <span class="mi">3</span>
+</code></pre>
+<p>How many chunks past the one asked for are asked for with it.</p>
+<h3 id="_fetchers"><code>_FETCHERS</code><a class="anchor" href="#_fetchers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_FETCHERS</span> <span class="o">=</span> <span class="n">concurrent</span><span class="o">.</span><span class="n">futures</span><span class="o">.</span><span class="n">ThreadPoolExecutor</span><span class="p">(</span><span class="n">max_workers</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">thread_name_prefix</span><span class="o">=</span><span class="s1">'nav-...</span>
+</code></pre>
+<p>The threads chunks are fetched on: few, as every one is a round trip
+on one connection.</p>
+<h3 id="hex_pairs_at"><code>HEX_PAIRS_AT</code><a class="anchor" href="#hex_pairs_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HEX_PAIRS_AT</span> <span class="o">=</span> <span class="mi">10</span>
+</code></pre>
+<p>Where the hex pairs of a row begin, and where its characters begin.</p>
+<h3 id="dump_chars_at"><code>DUMP_CHARS_AT</code><a class="anchor" href="#dump_chars_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DUMP_CHARS_AT</span> <span class="o">=</span> <span class="mi">9</span>
+</code></pre>
+<h3 id="word_bytes"><code>WORD_BYTES</code><a class="anchor" href="#word_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WORD_BYTES</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">'0-9A-Za-z_</span><span class="se">\\</span><span class="s1">x80-</span><span class="se">\\</span><span class="s1">xff'</span>
+</code></pre>
+<p>What is not part of a word, for <em>Whole words</em>: every byte that is not an
+ASCII letter, digit or underscore, and not part of a UTF-8 sequence.
+A word's bytes for <em>Whole words</em>: DN's <code>BreakChars</code> were blanks and
+punctuation only, so a byte of another alphabet's letter (&gt;= 0x80) is part
+of a word.  Find's search uses it too (<code>filefind.text_pattern</code>).</p>
+<h3 id="last_search"><code>last_search</code><a class="anchor" href="#last_search" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">last_search</span><span class="p">:</span> <span class="n">ViewSearch</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The last search, shared by every viewer as DN's <code>SearchString</code> was, so
+Shift+F7 in a new viewer finds what F7 asked for in the last one.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="../utilities/unicode_table.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="ansi.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/viewer/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

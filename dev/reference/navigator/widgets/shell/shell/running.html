@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.shell.running - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/shell/running.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/shell/running.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.shell.running</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calendar_window/index.html">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_line/index.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_palette/index.html">command_palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../console/index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="colors.html">colors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="command_line.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="completion.html">completion</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="console_keys.html">console_keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="links.html">links</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="running.html" aria-current="page">running</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="shell.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="user_menu.html">user_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="utilities.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.shell.running</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/shell/running.py" rel="noopener" class="external"><code>navigator/widgets/shell/shell/running.py</code></a></p>
+<p>Running what is typed: in the console or a window of its own, Execute OS command, and following
+the shell's directory back into the panel.</p>
+<p>A mixin of <a href="shell.html#shell"><code>Shell</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and <code>checks</code> are in <code>shell.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="running"><code>Running</code><a class="anchor" href="#running" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Running</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Running what is typed: in the console or a window of its own, Execute OS command, and following</p>
+<h4 id="runningexecute_os_command"><code>Running.execute_os_command()</code><a class="anchor" href="#runningexecute_os_command" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">execute_os_command</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>File &gt; Execute OS command: <code>ExecDOSCmd</code> -- DN's <code>InputBox</code>, opened
+on the file at the active panel's cursor if it is one to run (followed
+by a blank, for its arguments), in the command line's history (DN's
+<code>hsExecDOSCmd</code> was apart from it: a departure); OK runs
+it as though it had been typed there.  <em>OS</em> where DN's title said <em>DOS</em>.
+<em>In a window</em> (not DN's) runs it in a window of its own instead, opened
+<em>Zoomed</em> and <em>Modal</em> as ticked.</p>
+<h4 id="runningon_execute_file"><code>Running.on_execute_file()</code><a class="anchor" href="#runningon_execute_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_execute_file</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Enter on an executable in a panel: run it, as though typed.</p>
+<p><code>./name</code> in the panel's directory, which is where a command runs --
+so the console log shows <code>prompt$ ./name</code>, what a user would have
+typed, and the history gets it too.  Not while a program is running:
+the panels are not showing then, and nothing typed would reach them.</p>
+<h4 id="runningon_execute_command_line_in_window"><code>Running.on_execute_command_line_in_window()</code><a class="anchor" href="#runningon_execute_command_line_in_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_execute_command_line_in_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ExecuteCommandLineInWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+Enter: the line run in a window of its own, as <code>&amp;</code> before it would.</p>
+<h4 id="runningrun_command"><code>Running.run_command()</code><a class="anchor" href="#runningrun_command" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run_command</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">typed</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">uses</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run <em>command</em> as though it had been typed on the command line.</p>
+<p><em>typed</em> off is for a command the line did not hold -- a user menu
+item's -- which leaves the line and its history alone.  <em>cwd</em> is where
+it runs, the active panel's directory unless given; <em>uses</em> are the
+files fetched from another drive for it (<code>UseFile</code>), offered back up
+once it is done.</p>
+<p>The line goes to the shell as typed -- a departure: DN's <code>ExecString</code>
+split it at <code>||</code> into a batch file and expanded <code>MakeCMDParams</code>'
+<code>%1</code>..<code>%6</code> / <code>%11</code>..<code>%16</code> (the two cursors' files' parts) and
+<code>%%</code> (<code>RUNCMD.INC:58-77</code>, <code>ADVANCE.PAS:1936-1960</code>).  Here <code>%</code>
+and <code>||</code> are the shell's (<code>date +%Y</code>, <code>a || b</code>); Ctrl+Enter,
+Ctrl+[ and Ctrl+] put the cursor files' names on the line instead, and
+the user menu keeps macros of its own.</p>
+<h4 id="runningrun_in_window"><code>Running.run_in_window()</code><a class="anchor" href="#runningrun_in_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run_in_window</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">zoomed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">modal</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">closes</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">uses</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">cleanup</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Run <em>command</em> in a window of its own (<code>TerminalWindow</code>), not on the console.</p>
+<p><em>cwd</em> is where, the active panel's directory unless given; <em>zoomed</em>
+and <em>modal</em> how the window opens, System Setup's <em>Command windows</em>
+unless given; <em>closes</em>, that the window goes as soon as the command
+ends with status 0 rather than staying with its output -- or a test
+of the wait status saying which ends take it.  <em>uses</em> are files fetched from another drive for it,
+offered back up once the window is closed; <em>cleanup</em> are files written
+for it alone (a user menu item's script), removed then.  <em>title</em> is
+what the window calls it, the command unless given.  Returns the
+window, or None for a blank command.</p>
+<h4 id="running_closed_terminal"><code>Running._closed_terminal()</code><a class="anchor" href="#running_closed_terminal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_closed_terminal</span><span class="p">(</span><span class="n">uses</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">cleanup</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A command window has gone: what it fetched put back, what it wrote removed.</p>
+<h4 id="running_panelize"><code>Running._panelize()</code><a class="anchor" href="#running_panelize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_panelize</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">uses</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>command</em>'s output as the active panel's listing
+(<code>Manager.panelize()</code>); with no file manager open, says so.</p>
+<h4 id="running_command_finished"><code>Running._command_finished()</code><a class="anchor" href="#running_command_finished" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_command_finished</span><span class="p">(</span><span class="n">status</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The shell is back at its prompt: finish in a batch, not in the pty's reader.</p>
+<h4 id="runningcommand_finished"><code>Running.command_finished()</code><a class="anchor" href="#runningcommand_finished" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_finished</span><span class="p">(</span><span class="n">status</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring the windows back, and send the panel wherever the shell went.</p>
+<p>DOS Navigator restarted into its panels the moment the command
+returned and re-read them, and the directory it came back to was the
+one DOS had kept -- so a <code>cd</code> on the command line moved the panel.</p>
+<h4 id="running_put_back"><code>Running._put_back()</code><a class="anchor" href="#running_put_back" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_put_back</span><span class="p">(</span><span class="n">uses</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What a command changed of the files fetched for it, offered back to
+their drive; then the copies go.</p>
+<h4 id="running_is_use_directory"><code>Running._is_use_directory()</code><a class="anchor" href="#running_is_use_directory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_is_use_directory</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>path</em> is one a command on fetched files ran in: the shell
+coming back from there is not a <code>cd</code> for the panel to follow.</p>
+<h4 id="running_follow_shell"><code>Running._follow_shell()</code><a class="anchor" href="#running_follow_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_shell</span><span class="p">(</span><span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Send the active panel wherever the shell went, and re-read both.</p>
+<p>Not with Startup's <em>Preserve directory</em>: DN stored the active panel's
+drive across a command only then (<code>TFilePanelRoot.Store</code>), and
+otherwise let it take the directory DOS came back with.  A <em>Find:</em>
+listing keeps its place, as DN's find drive did (<code>Store</code> kept every
+non-disk drive).  A remote panel goes back to the disk when the
+command <code>cd</code>'d -- a departure: DN's non-disk drives always stayed;
+a <code>cd</code> typed on a server's panel here means the disk is wanted.</p>
+<h4 id="running_panel_to_shell"><code>Running._panel_to_shell()</code><a class="anchor" href="#running_panel_to_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_panel_to_shell</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">cwd</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>panel</em> where the shell went: a directory the user can see is, or
+-- the console being root's -- <code>root:</code> there, for one under a
+directory the user may not even look into (<code>/root/sub</code>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="links.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="shell.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/shell/running.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

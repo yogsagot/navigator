@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.viewer.layout - Navigator</title>
+<meta name="description" content="Source: navigator/lib/viewer/layout.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/viewer/layout.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.viewer.layout</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="ansi.html">ansi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="dbf.html">dbf</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="html.html">html</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="image.html">image</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="layout.html" aria-current="page">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="lines.html">lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markdown.html">markdown</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markup.html">markup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="registry.html">registry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="sqlite.html">sqlite</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="structured.html">structured</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   └─</span><a class="label" href="table.html">table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.viewer.layout</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/viewer/layout.py" rel="noopener" class="external"><code>navigator/lib/viewer/layout.py</code></a></p>
+<p>The rows a rendered document is painted from: what the viewer's Markdown
+and HTML readings (<a href="markdown.html"><code>markdown</code></a>, <a href="html.html"><code>html</code></a>) have in common.</p>
+<p>A reader walks its document and calls a <a href="#builder"><code>Builder</code></a>'s block methods --
+a heading, a paragraph, a code block, a table, a rule -- and pushes and pops
+the containers rows are inside (a quote's gutter, a list item's bullet).  The
+builder wraps, prefixes and draws, and hands back a <a href="#layout"><code>Layout</code></a>.</p>
+<p><strong>Rows are not byte ranges</strong>, which text mode's are: a row carries <code>src</code>,
+the byte offset of the source line its block starts on (a code or table row,
+of its own line), and <code>block</code>, which block it belongs to.  That is what the
+viewer keeps <code>top</code> at, so the scroll bar, the view history and switching back
+to the source still have an offset to go by.</p>
+<p>Three things are here for a reader of whole documents with links between them
+(F1 Help, <code>navigator/lib/help/</code>), and cost the viewer nothing: a heading's
+<strong>anchor</strong> (<a href="#slug"><code>slug()</code></a>, GitHub's), the <strong>links</strong> of a layout
+(<a href="#layoutlinks"><code>Layout.links()</code></a>), and a <strong>picture</strong> block (<a href="#builderpicture"><code>Builder.picture()</code></a>),
+whose rows carry cells already styled.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="glyphs"><code>Glyphs</code><a class="anchor" href="#glyphs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Glyphs</span>
+</code></pre>
+<p>What rules, bullets, quotes and tables are drawn with.</p>
+<h4 id="glyphsbullet"><code>Glyphs.bullet</code><a class="anchor" href="#glyphsbullet" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bullet</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsrule"><code>Glyphs.rule</code><a class="anchor" href="#glyphsrule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rule</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsh1"><code>Glyphs.h1</code><a class="anchor" href="#glyphsh1" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">h1</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsh2"><code>Glyphs.h2</code><a class="anchor" href="#glyphsh2" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">h2</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsquote"><code>Glyphs.quote</code><a class="anchor" href="#glyphsquote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">quote</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphstodo"><code>Glyphs.todo</code><a class="anchor" href="#glyphstodo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">todo</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsdone"><code>Glyphs.done</code><a class="anchor" href="#glyphsdone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">done</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="glyphsbox"><code>Glyphs.box</code><a class="anchor" href="#glyphsbox" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">box</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>A table's frame: across, down, the four corners, the four tees and the cross.</p>
+<h3 id="row"><code>Row</code><a class="anchor" href="#row" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Row</span>
+</code></pre>
+<p>One screen row of a laid-out document: its cells, and the source line and block it comes from.</p>
+<h4 id="rowcells"><code>Row.cells</code><a class="anchor" href="#rowcells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">]</span>
+</code></pre>
+<h4 id="rowsrc"><code>Row.src</code><a class="anchor" href="#rowsrc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">src</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The byte offset of the source line the row's block (or line) starts on.</p>
+<h4 id="rowblock"><code>Row.block</code><a class="anchor" href="#rowblock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">block</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Which block the row belongs to: a search hit is looked for among one
+block's rows.</p>
+<h4 id="rowrtl"><code>Row.rtl</code><a class="anchor" href="#rowrtl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>A row of a right-to-left paragraph or heading: what follows its first
+<em>lead</em> cells (a quote's gutter, a bullet) is ordered right to left and
+set against the right edge, as a browser sets <code>dir=&quot;auto&quot;</code> text.</p>
+<h4 id="rowlead"><code>Row.lead</code><a class="anchor" href="#rowlead" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lead</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="rowpicture"><code>Row.picture</code><a class="anchor" href="#rowpicture" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">picture</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ScreenCell</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A row of a picture (<a href="#builderpicture"><code>Builder.picture()</code></a>): the cells as they are
+painted, their own colours and all, standing after the first <em>lead</em>
+cells.  <code>cells</code> then holds the same characters classed <code>picture</code>,
+so whatever does not know of pictures still has a row of that width.</p>
+<h4 id="rowtext"><code>Row.text</code><a class="anchor" href="#rowtext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The row's characters, as one string.</p>
+<h3 id="link"><code>Link</code><a class="anchor" href="#link" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Link</span>
+</code></pre>
+<p>One link of a layout: where it leads and the cells that are it.</p>
+<p><em>spans</em> are <code>(row, start, end)</code> in the row's <code>cells</code>, more than one
+when the link's text was wrapped.  They are positions in <code>cells</code> as
+laid out left to right; a right-to-left row is reordered when painted.
+<em>image</em>: the <code>[alt]</code> an image is shown as, its link the picture's file.</p>
+<h4 id="linkhref"><code>Link.href</code><a class="anchor" href="#linkhref" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">href</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="linkspans"><code>Link.spans</code><a class="anchor" href="#linkspans" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">spans</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="linkimage"><code>Link.image</code><a class="anchor" href="#linkimage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">image</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="linkrow"><code>Link.row</code><a class="anchor" href="#linkrow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">row</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The row the link begins on.</p>
+<h3 id="layout"><code>Layout</code><a class="anchor" href="#layout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Layout</span>
+</code></pre>
+<p>A rendered document laid out at one width: its rows, and where its headings and links are.</p>
+<h4 id="layoutrows"><code>Layout.rows</code><a class="anchor" href="#layoutrows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Row</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="layoutwidth"><code>Layout.width</code><a class="anchor" href="#layoutwidth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="layoutanchors"><code>Layout.anchors</code><a class="anchor" href="#layoutanchors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">anchors</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Each heading's anchor (<a href="#slug"><code>slug()</code></a>) and the row it begins on.</p>
+<h4 id="layout_srcs"><code>Layout._srcs</code><a class="anchor" href="#layout_srcs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_srcs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Each row's <code>src</code>, for <code>bisect</code>; made on the first look.</p>
+<h4 id="layoutlinks"><code>Layout.links()</code><a class="anchor" href="#layoutlinks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">links</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Link</span><span class="p">]</span>
+</code></pre>
+<p>Every link, in reading order; made on the first look.</p>
+<p>A run of cells with one URL is a span; a span that ends its row and
+one with the same URL that begins the next row's text are one link,
+wrapped -- within one block, so two list items linking the same page
+stay two links.</p>
+<h4 id="layoutrow_for"><code>Layout.row_for()</code><a class="anchor" href="#layoutrow_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">row_for</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The first row of the block holding byte <em>offset</em>: the last row whose
+<code>src</code> is at or before it, taken back to its block's first.</p>
+<h4 id="layoutblock_rows"><code>Layout.block_rows()</code><a class="anchor" href="#layoutblock_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">block_rows</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">range</span>
+</code></pre>
+<p>The rows of the block row <em>index</em> is in.</p>
+<h3 id="builder"><code>Builder</code><a class="anchor" href="#builder" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Builder</span>
+</code></pre>
+<p>Rows made block by block, inside the containers pushed.</p>
+<h4 id="builder__init__"><code>Builder.__init__()</code><a class="anchor" href="#builder__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">line_starts</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">],</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">glyphs</span><span class="p">:</span> <span class="n">Glyphs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="builderline_src"><code>Builder.line_src()</code><a class="anchor" href="#builderline_src" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line_src</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The byte offset of source line <em>number</em>, from 0.</p>
+<h4 id="builderroom"><code>Builder.room()</code><a class="anchor" href="#builderroom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">room</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many cells a row has after its containers' prefixes; 1 at least.</p>
+<h4 id="builderemit"><code>Builder.emit()</code><a class="anchor" href="#builderemit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">emit</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">src</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Add a row of <em>cells</em> from source offset <em>src</em>, behind its containers' prefixes (a container's first
+row gets its <em>first</em>, the rest its <em>rest</em>).</p>
+<h4 id="builderopen_block"><code>Builder.open_block()</code><a class="anchor" href="#builderopen_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A blank row before a block, unless it is the first or <code>gap</code> is off.</p>
+<h4 id="builderclasses"><code>Builder.classes()</code><a class="anchor" href="#builderclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">classes</span><span class="p">(</span><span class="o">*</span><span class="n">own</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The classes of every container the next row is inside, then <em>own</em>.</p>
+<h4 id="builderpush"><code>Builder.push()</code><a class="anchor" href="#builderpush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">push</span><span class="p">(</span><span class="n">first</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">rest</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">inside</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A container: <em>first</em> before its first row, <em>rest</em> (blanks as wide,
+by default) before every other, <em>inside</em> on every cell within.</p>
+<h4 id="builderpop"><code>Builder.pop()</code><a class="anchor" href="#builderpop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Leave the innermost container.</p>
+<h4 id="builderquote"><code>Builder.quote()</code><a class="anchor" href="#builderquote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">quote</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A quote's gutter pushed: every row inside starts <code>│ </code>.</p>
+<h4 id="builderfinish"><code>Builder.finish()</code><a class="anchor" href="#builderfinish" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Layout</span>
+</code></pre>
+<p>The layout made, empty rows at its end dropped.</p>
+<h4 id="builderheading"><code>Builder.heading()</code><a class="anchor" href="#builderheading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">heading</span><span class="p">(</span><span class="n">level</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">src</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>cells</em> (classed <code>heading h&lt;level&gt;</code> by the caller), wrapped; the
+first two levels underlined.</p>
+<h4 id="builderparagraph"><code>Builder.paragraph()</code><a class="anchor" href="#builderparagraph" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">paragraph</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">src</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tight</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>cells</em> wrapped to the room there is.  <em>tight</em>, a tight list item's
+text: no blank row before it when the item has just begun.</p>
+<h4 id="builderrule"><code>Builder.rule()</code><a class="anchor" href="#builderrule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rule</span><span class="p">(</span><span class="n">src</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A horizontal rule across the room left, a block of its own, from source offset <em>src</em>.</p>
+<h4 id="builderpicture"><code>Builder.picture()</code><a class="anchor" href="#builderpicture" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">picture</span><span class="p">(</span><span class="n">rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">ScreenCell</span><span class="p">]],</span> <span class="n">src</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A picture: <em>rows</em> of cells painted as they are (a screenshot's,
+<code>navigator/lib/help/ansi.py</code>), one layout row each.</p>
+<p>Never wrapped or cut: one wider than the room there is makes rows
+wider than the layout, as a code block's are, and whoever paints
+them scrolls sideways (Help does).  False, and nothing emitted, only
+when there are no rows, and the caller shows its alt text.</p>
+<h4 id="buildercode"><code>Builder.code()</code><a class="anchor" href="#buildercode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">code</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">language</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">srcs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A code block: indented, never wrapped, coloured as <em>language</em> (a
+Pygments name, &quot;&quot; for none), each line at its own source offset.</p>
+<h4 id="buildertable"><code>Builder.table()</code><a class="anchor" href="#buildertable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">table</span><span class="p">(</span><span class="n">rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">]]]],</span> <span class="n">aligns</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>rows</em> -- each <code>(src, is_head, cells)</code> -- drawn in box characters
+at the widths that fit, the widest column shrunk first.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_cells"><code>_cells()</code><a class="anchor" href="#_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cells</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">classes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">link</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">]</span>
+</code></pre>
+<p><em>text</em> as cells, a wide character taking two, a control none.</p>
+<h3 id="_in_a_slug"><code>_in_a_slug()</code><a class="anchor" href="#_in_a_slug" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_in_a_slug</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether GitHub keeps <em>char</em> in a heading's anchor: a letter, a digit,
+<code>_</code>, <code>-</code>, a blank -- or a combining mark.  Python's <code>\w</code> has no
+marks, and Thai, Devanagari, Bengali and the rest write vowels with them
+(<code>การคัดลอก</code>), as Arabic and Hebrew write harakat and niqqud: dropping
+them gave an anchor GitHub does not have.</p>
+<h3 id="slug"><code>slug()</code><a class="anchor" href="#slug" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">slug</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">taken</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The anchor GitHub gives a heading reading <em>text</em>: lower case, what is
+neither a letter, a mark, a digit, <code>_</code>, <code>-</code> nor a blank dropped, blanks
+to hyphens.  With <em>taken</em> (anchors already given on the page, and how many
+times), a repeated heading is <code>name-1</code>, <code>name-2</code>, as GitHub numbers
+them; <em>taken</em> is updated.</p>
+<h3 id="_wrap"><code>_wrap()</code><a class="anchor" href="#_wrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_wrap</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">]]</span>
+</code></pre>
+<p><em>cells</em> broken into lines of at most <em>width</em> columns: at blanks, at a
+<code>&quot;\n&quot;</code> cell (a hard break), and through a word longer than a line.</p>
+<h3 id="_reads_rtl"><code>_reads_rtl()</code><a class="anchor" href="#_reads_rtl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reads_rtl</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a paragraph of <em>cells</em> reads right to left: its first strong
+letter's direction, as <code>dir=&quot;auto&quot;</code> decides.</p>
+<h3 id="line_starts"><code>line_starts()</code><a class="anchor" href="#line_starts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line_starts</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The byte offset of every line of <em>data</em>.</p>
+<h3 id="decode"><code>decode()</code><a class="anchor" href="#decode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>data</em> as text, as the viewer reads it: an undecodable byte in UTF-8
+replaced, a one-byte code page's every byte a character.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="render_limit"><code>RENDER_LIMIT</code><a class="anchor" href="#render_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RENDER_LIMIT</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">*</span> <span class="mi">1024</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>The most a file may hold to be rendered: it is read and parsed whole,
+where text mode reads only the rows it shows.</p>
+<h3 id="code_indent"><code>CODE_INDENT</code><a class="anchor" href="#code_indent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CODE_INDENT</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>Columns a code block is indented by, and a tab's stops inside one.</p>
+<h3 id="tab_size"><code>TAB_SIZE</code><a class="anchor" href="#tab_size" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TAB_SIZE</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<h3 id="cell"><code>Cell</code><a class="anchor" href="#cell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Cell</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="s1">'str | None'</span><span class="p">]</span>
+</code></pre>
+<p>A cell: its character (&quot;&quot; for the second column of a wide one), its
+classes, and the URL it links to.</p>
+<h3 id="blank"><code>BLANK</code><a class="anchor" href="#blank" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BLANK</span><span class="p">:</span> <span class="n">Cell</span> <span class="o">=</span> <span class="p">(</span><span class="s1">' '</span><span class="p">,</span> <span class="p">(),</span> <span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>A blank, of no class.</p>
+<h3 id="unicode"><code>UNICODE</code><a class="anchor" href="#unicode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UNICODE</span> <span class="o">=</span> <span class="n">Glyphs</span><span class="p">(</span><span class="s1">'•'</span><span class="p">,</span> <span class="s1">'─'</span><span class="p">,</span> <span class="s1">'═'</span><span class="p">,</span> <span class="s1">'─'</span><span class="p">,</span> <span class="s1">'│'</span><span class="p">,</span> <span class="s1">'☐'</span><span class="p">,</span> <span class="s1">'☒'</span><span class="p">,</span> <span class="s1">'─│┌┐└┘├┤┬┴┼'</span><span class="p">)</span>
+</code></pre>
+<h3 id="ascii"><code>ASCII</code><a class="anchor" href="#ascii" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ASCII</span> <span class="o">=</span> <span class="n">Glyphs</span><span class="p">(</span><span class="s1">'*'</span><span class="p">,</span> <span class="s1">'-'</span><span class="p">,</span> <span class="s1">'='</span><span class="p">,</span> <span class="s1">'-'</span><span class="p">,</span> <span class="s1">'|'</span><span class="p">,</span> <span class="s1">'[ ]'</span><span class="p">,</span> <span class="s1">'[x]'</span><span class="p">,</span> <span class="s1">'-|+++++++++'</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="image.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="lines.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/viewer/layout.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

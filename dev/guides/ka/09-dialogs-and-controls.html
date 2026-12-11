@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="ka" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>დიალოგები და მართვის ელემენტები - Navigator</title>
+<meta name="description" content="დიალოგი არის Dialog: ჩარჩოში ჩასმული, ცენტრში მოთავსებული მოდალური ფანჯარა ღილაკების რიგით და პასუხით. ამ გვერდზე ერთ დიალოგს ავაგებთ, გავუშვებთ და წავიკითხავთ, რას პასუხობს.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ka/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/09-dialogs-and-controls.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/09-dialogs-and-controls.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">დიალოგები და მართვის ელემენტები</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ka/index.html"><span class="hot">ს</span>არჩევი</a>
+    <a href="../../../install/index.html"><span class="hot">ი</span>ნსტალაცია</a>
+    <a href="index.html"><span class="hot">ს</span>ახელმძღვანელოები</a>
+    <a href="../../reference/index.html"><span class="hot">ბ</span>იბლიოთეკა</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ე</span>ნა</summary>
+      <ul class="menubox">
+<li><a href="../en/09-dialogs-and-controls.html" lang="en">English</a></li>
+<li><a href="../lv/09-dialogs-and-controls.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/09-dialogs-and-controls.html" lang="ru">Русский</a></li>
+<li><a href="../he/09-dialogs-and-controls.html" lang="he">עברית</a></li>
+<li><a href="../ar/09-dialogs-and-controls.html" lang="ar">العربية</a></li>
+<li><a href="../ja/09-dialogs-and-controls.html" lang="ja">日本語</a></li>
+<li><a href="../zh/09-dialogs-and-controls.html" lang="zh">中文</a></li>
+<li><a href="../de/09-dialogs-and-controls.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/09-dialogs-and-controls.html" lang="fr">Français</a></li>
+<li><a href="../es/09-dialogs-and-controls.html" lang="es">Español</a></li>
+<li><a href="../pt/09-dialogs-and-controls.html" lang="pt">Português</a></li>
+<li><a href="../it/09-dialogs-and-controls.html" lang="it">Italiano</a></li>
+<li><a href="../ko/09-dialogs-and-controls.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/09-dialogs-and-controls.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/09-dialogs-and-controls.html" lang="uk">Українська</a></li>
+<li><a href="../pl/09-dialogs-and-controls.html" lang="pl">Polski</a></li>
+<li><a href="../tr/09-dialogs-and-controls.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/09-dialogs-and-controls.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/09-dialogs-and-controls.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/09-dialogs-and-controls.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/09-dialogs-and-controls.html" lang="th">ไทย</a></li>
+<li><a href="../hi/09-dialogs-and-controls.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/09-dialogs-and-controls.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/09-dialogs-and-controls.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/09-dialogs-and-controls.html" lang="ur">اردو</a></li>
+<li><a href="../cs/09-dialogs-and-controls.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/09-dialogs-and-controls.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/09-dialogs-and-controls.html" lang="ro">Română</a></li>
+<li><a href="../hu/09-dialogs-and-controls.html" lang="hu">Magyar</a></li>
+<li><a href="../el/09-dialogs-and-controls.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/09-dialogs-and-controls.html" lang="da">Dansk</a></li>
+<li><a href="../fi/09-dialogs-and-controls.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/09-dialogs-and-controls.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/09-dialogs-and-controls.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/09-dialogs-and-controls.html" lang="bg">Български</a></li>
+<li><a href="../hr/09-dialogs-and-controls.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/09-dialogs-and-controls.html" lang="sr">Српски</a></li>
+<li><a href="../sl/09-dialogs-and-controls.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/09-dialogs-and-controls.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/09-dialogs-and-controls.html" lang="et">Eesti</a></li>
+<li><a href="../ca/09-dialogs-and-controls.html" lang="ca">Català</a></li>
+<li><a href="../ms/09-dialogs-and-controls.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/09-dialogs-and-controls.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/09-dialogs-and-controls.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/09-dialogs-and-controls.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/09-dialogs-and-controls.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/09-dialogs-and-controls.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="09-dialogs-and-controls.html" lang="ka" aria-current="true">ქართული</a></li>
+<li><a href="../hy/09-dialogs-and-controls.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/09-dialogs-and-controls.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/09-dialogs-and-controls.html" lang="gl">Galego</a></li>
+<li><a href="../eu/09-dialogs-and-controls.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/09-dialogs-and-controls.html" lang="sq">Shqip</a></li>
+<li><a href="../is/09-dialogs-and-controls.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/09-dialogs-and-controls.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/09-dialogs-and-controls.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/09-dialogs-and-controls.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/09-dialogs-and-controls.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/09-dialogs-and-controls.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/09-dialogs-and-controls.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/09-dialogs-and-controls.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/09-dialogs-and-controls.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/09-dialogs-and-controls.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">შ</span>რიფტი</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> სისტემის მონოსივრცული შრიფტი</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ სარჩევი</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="სარჩევი">
+    <div class="frame">
+      <p class="caption">სარჩევი</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">დეველოპერებს</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">პროგრამირების სახელმძღვანელოები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">მიმოხილვა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">მოვლენების ციკლი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">ვიჯეტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">რეაქტიული მნიშვნელობები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">მოვლენები, ბრძანებები და ღილაკები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">სტილების ცხრილები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">ენა .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">კომპონენტები</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html" aria-current="page">დიალოგები და მართვის ელემენტები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98-%E1%83%9B%E1%83%90%E1%83%A0%E1%83%99%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%A8%E1%83%98">დიალოგი მარკირებაში</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%98%E1%83%A1-%E1%83%94%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98">მართვის ელემენტები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98">ღილაკები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%90">დიალოგის გაშვება</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#python-%E1%83%A8%E1%83%98-%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98-%E1%83%94%E1%83%99%E1%83%A0%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94-headless-%E1%83%92%E1%83%90%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98">Python-ში აგებული დიალოგი, ეკრანის გარეშე (headless) გაშვებული</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%AA%E1%83%98%E1%83%90">ვალიდაცია</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%9D%E1%83%97%E1%83%AE%E1%83%98-%E1%83%AC%E1%83%94%E1%83%A1%E1%83%98">ოთხი წესი</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E1%83%92%E1%83%90%E1%83%9C%E1%83%9A%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98">განლაგებები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">ფანჯრები და მენიუები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">ვიჯეტები Python-იდან</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">მონაცემთა ბაზა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">თარგმანი და მარჯვნიდან მარცხნივ ტექსტი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator შიგნიდან</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">დანამატის დაწერა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">ტესტირება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">ბიბლიოთეკის ცნობარი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ka" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">დიალოგები და მართვის ელემენტები</h1>
+<article>
+<p>დიალოგი არის <a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialog"><code>Dialog</code></a>: ჩარჩოში ჩასმული, ცენტრში
+მოთავსებული მოდალური ფანჯარა ღილაკების რიგით და პასუხით. ამ გვერდზე ერთ დიალოგს ავაგებთ, გავუშვებთ და წავიკითხავთ,
+რას პასუხობს.</p>
+<h2 id="დიალოგი-მარკირებაში">დიალოგი მარკირებაში<a class="anchor" href="#%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98-%E1%83%9B%E1%83%90%E1%83%A0%E1%83%99%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%A8%E1%83%98" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="cs">#: Find files by name.</span>
+<span class="nc">FindDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">13</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Find files"</span>
+<span class="w">    </span><span class="na">help_topic</span><span class="p">:</span><span class="w"> </span><span class="s2">"find.md"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mask</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ask"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">history_id</span><span class="p">:</span><span class="w"> </span><span class="s2">"find_mask"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~C~ase sensitive"</span><span class="p">,</span> <span class="s2">"~H~idden files"</span><span class="p">]</span>
+
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">7</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~W~here"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">where</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">where</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">7</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~H~ere"</span><span class="p">,</span> <span class="s2">"~E~verywhere"</span><span class="p">]</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># find_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FindDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""What OK answers: the mask, the two options and where to look."""</span>
+        <span class="k">return</span> <span class="p">(</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">mask</span><span class="o">.</span><span class="n">value</span><span class="p">,</span>
+            <span class="nb">bool</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">value</span> <span class="o">&amp;</span> <span class="mi">1</span><span class="p">),</span>
+            <span class="nb">bool</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">value</span> <span class="o">&amp;</span> <span class="mi">2</span><span class="p">),</span>
+            <span class="p">(</span><span class="s2">"here"</span><span class="p">,</span> <span class="s2">"everywhere"</span><span class="p">)[</span><span class="bp">self</span><span class="o">.</span><span class="n">where</span><span class="o">.</span><span class="n">value</span><span class="p">],</span>
+        <span class="p">)</span>
+</code></pre>
+<ul>
+<li><code>modal_width</code>/<code>modal_height</code> ფანჯრის ზომას ადგენს; საბაზო კლასი მას ცენტრში ათავსებს.</li>
+<li>თუ <code>buttons:</code> ხაზი არ არის, დიალოგი ქვემოთ აჩვენებს ღილაკებს <em>OK</em> და <em>გაუქმება</em>.</li>
+<li>Tab მართვის ელემენტებს ხის რიგით გადის, დიალოგის საკუთარ ღილაკებს ბოლოს. Alt+ასო გადადის იმ მართვის ელემენტზე,
+რომლის წარწერაშიც ეს ასო ნიშნით <code>~</code> არის აღნიშნული.</li>
+</ul>
+<h2 id="მართვის-ელემენტები">მართვის ელემენტები<a class="anchor" href="#%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%98%E1%83%A1-%E1%83%94%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>მართვის ელემენტი</th>
+<th>რას შეიცავს</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/static_text/static_text.html#statictext"><code>StaticText</code></a></td>
+<td><code>text</code>, გადატანილი პარამეტრით <code>wrap: True</code>; ფოკუსს არასოდეს იღებს</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/label/label.html#label"><code>Label</code></a></td>
+<td>წარწერა, რომლის ასო <code>~X~</code> ფოკუსს გადაიტანს მის ელემენტზე <code>link</code></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/input_line/input_line.html#inputline"><code>InputLine</code></a></td>
+<td>ტექსტის ერთი ხაზი, <code>value</code>; <code>password: True</code> აჩვენებს სიმბოლოს <code>*</code></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/field/field.html#field"><code>Field</code></a></td>
+<td><code>Label</code>, <code>InputLine</code> და არასავალდებულო ისტორიის ღილაკი ერთ რიგში; <code>value</code>, <code>label_text</code>, <code>label_width</code>, <code>history_id</code></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/check_boxes/check_boxes.html#checkboxes"><code>CheckBoxes</code></a></td>
+<td><code>items</code>; <code>value</code> ბიტების სიმრავლეა, ბიტი <em>i</em> ელემენტისთვის <em>i</em></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/radio_buttons/radio_buttons.html#radiobuttons"><code>RadioButtons</code></a></td>
+<td><code>items</code>; <code>value</code> არჩეულის ინდექსია</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/button/button.html#button"><code>Button</code></a></td>
+<td><code>text</code>, <code>default</code>, <code>command</code>; აგზავნის მოვლენას <code>ClickEvent</code></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/dialog/list_viewer/list_viewer.html#listviewer"><code>ListViewer</code></a></td>
+<td><code>items</code> და <code>cursor</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ერთრიგიანი მართვის ელემენტები (<code>Label</code>, <code>InputLine</code>, <code>Field</code>, <code>StaticText</code>) ნაგულისხმევად ერთი რიგის სიმაღლისაა;
+მათ ქვეშ <code>height: 1</code> არ დაწეროთ.</p>
+<h3 id="ისტორია">ისტორია<a class="anchor" href="#%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%90" aria-hidden="true">§</a></h3>
+<p><code>history_id</code> ველზე <code>Field</code> ამატებს ღილაკს <code>▐↓▌</code>, რომელიც ჩამოშლის იმავე id-ის ველებში ადრე აკრეფილ ხაზებს. <em>OK</em>
+ხაზს იმახსოვრებს, <em>გაუქმება</em> — არა. id-ები ჩვეულებრივი სტრიქონებია, საერთო ყველა დიალოგისთვის:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="nc">GotoDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Go to"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">target</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~D~irectory"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">history_id</span><span class="p">:</span><span class="w"> </span><span class="s2">"goto"</span>
+</code></pre>
+<p>ისტორიის ნაცვლად ფიქსირებული სია: ველის <code>choices</code> Python-იდან დააყენეთ (<code>self.target.choices = [&quot;/&quot;, &quot;/tmp&quot;]</code>).</p>
+<h2 id="ღილაკები">ღილაკები<a class="anchor" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p><code>buttons:</code> ირჩევს, ღილაკების რომელ რიგს აჩვენებს დიალოგი:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th><code>buttons</code></th>
+<th>რიგი</th>
+<th>პასუხები</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&quot;ok&quot;</code></td>
+<td>OK</td>
+<td><code>accept()</code></td>
+</tr>
+<tr>
+<td><code>&quot;ok-cancel&quot;</code> (ნაგულისხმევი)</td>
+<td>OK, გაუქმება</td>
+<td><code>accept()</code>, <code>None</code></td>
+</tr>
+<tr>
+<td><code>&quot;ok-cancel-help&quot;</code></td>
+<td>OK, გაუქმება, ცნობარი</td>
+<td>როგორც ზემოთ</td>
+</tr>
+<tr>
+<td><code>&quot;yes-no&quot;</code></td>
+<td>დიახ, არა</td>
+<td><code>True</code>, <code>False</code>; Esc <code>None</code></td>
+</tr>
+<tr>
+<td><code>&quot;yes-no-cancel&quot;</code></td>
+<td>დიახ, არა, გაუქმება</td>
+<td><code>True</code>, <code>False</code>, <code>None</code></td>
+</tr>
+<tr>
+<td><code>&quot;none&quot;</code></td>
+<td>არაფერი</td>
+<td>რასაც დიალოგის საკუთარი ღილაკები იტყვის</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>სხვა ღილაკები: დაწერეთ <code>buttons: &quot;none&quot;</code>, საკუთარი ღილაკები ჩასვით ვიჯეტში
+<a href="../../reference/navml/widgets/dialog/button_row/button_row.html#buttonrow"><code>ButtonRow</code></a> და ჩამოთვალეთ სიაში
+<code>buttons_row</code>, რათა ფოკუსის რიგში ბოლოს მოხვდნენ.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button_row</span><span class="w"> </span><span class="kn">import</span> <span class="n">ButtonRow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Help</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">OverwriteQuery</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">46</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"File exists"</span>
+<span class="w">    </span><span class="na">prompt</span><span class="p">:</span><span class="w"> </span><span class="s2">"Overwrite the file?"</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="na">buttons_row</span><span class="p">:</span><span class="w"> </span><span class="p">(</span><span class="n">overwrite</span><span class="p">,</span> <span class="n">skip</span><span class="p">,</span> <span class="n">cancel_all</span><span class="p">,</span> <span class="n">helper</span><span class="p">)</span>
+
+<span class="w">    </span><span class="nc">ButtonRow</span><span class="p">:</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+
+<span class="w">        </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">overwrite</span>
+<span class="w">            </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~O~verwrite"</span>
+<span class="w">            </span><span class="na">default</span><span class="p">:</span><span class="w"> </span><span class="kc">True</span>
+<span class="w">            </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"overwrite"</span><span class="p">)</span>
+
+<span class="w">        </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">skip</span>
+<span class="w">            </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~S~kip"</span>
+<span class="w">            </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"skip"</span><span class="p">)</span>
+
+<span class="w">        </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">cancel_all</span>
+<span class="w">            </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Cancel"</span>
+<span class="w">            </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+
+<span class="w">        </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">helper</span>
+<span class="w">            </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Help"</span>
+<span class="w">            </span><span class="na">command</span><span class="p">:</span><span class="w"> </span><span class="n">Help</span>
+</code></pre>
+<ul>
+<li><code>default: True</code> არის ღილაკი, რომელსაც Enter აჭერს, სადაც არ უნდა იყოს ფოკუსი.</li>
+<li><code>command:</code> აიძულებს ღილაკს, დაწკაპუნების გაგზავნის ნაცვლად ბრძანება მოითხოვოს, როგორც ამას მისი ღილაკი
+კლავიატურაზე გააკეთებდა.</li>
+<li><code>prompt</code> არის შეტყობინება ღილაკების ზემოთ; ჩანს მხოლოდ მაშინ, როცა ცარიელი არ არის.</li>
+</ul>
+<h2 id="დიალოგის-გაშვება">დიალოგის გაშვება<a class="anchor" href="#%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%90" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialogexecute"><code>Dialog.execute()</code></a> აჩვენებს დიალოგს და მისი
+დახურვისას აბრუნებს მის პასუხს. <strong>დამმუშავებელი მას იწყებს და ბრუნდება; არასოდეს ელოდება (await)</strong>, რადგან
+დამმუშავებელს უჭირავს ის ციკლი, რომელიც დიალოგს დახატავდა. თუ სცადეთ, <code>execute()</code> გამონაკლისს აგდებს.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FindFiles</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Find"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Browser</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_find_files</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">FindFiles</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">find</span><span class="p">())</span>          <span class="c1"># start it; do not await it here</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">mypackage.find_dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">FindDialog</span>
+
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">FindDialog</span><span class="p">()</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>               <span class="c1"># Cancel, Esc or the close icon</span>
+            <span class="k">return</span>
+        <span class="n">mask</span><span class="p">,</span> <span class="n">case</span><span class="p">,</span> <span class="n">hidden</span><span class="p">,</span> <span class="n">where</span> <span class="o">=</span> <span class="n">answer</span>
+        <span class="o">...</span>
+</code></pre>
+<p>შეტყობინების ფანჯარას საკუთარი დოკუმენტი არ სჭირდება:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">confirm_delete</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+    <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span>
+        <span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Delete"</span><span class="p">),</span>
+        <span class="n">prompt</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Delete </span><span class="si">{name}</span><span class="s2">?"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="n">name</span><span class="p">),</span>
+        <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span><span class="p">,</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span>
+</code></pre>
+<h2 id="python-ში-აგებული-დიალოგი-ეკრანის-გარეშე-headless-გაშვებული">Python-ში აგებული დიალოგი, ეკრანის გარეშე (headless) გაშვებული<a class="anchor" href="#python-%E1%83%A8%E1%83%98-%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98-%E1%83%94%E1%83%99%E1%83%A0%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94-headless-%E1%83%92%E1%83%90%E1%83%A8%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98" aria-hidden="true">§</a></h2>
+<p>იგივე მარკირების გარეშეც მუშაობს. დიალოგის შვილები ინარჩუნებენ მათთვის მიცემულ გეომეტრიას:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Field</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">AskName</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Name"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name_field</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">36</span><span class="p">,</span> <span class="n">label_text</span><span class="o">=</span><span class="s2">"~N~ame"</span><span class="p">,</span> <span class="n">label_width</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">upper</span> <span class="o">=</span> <span class="n">CheckBoxes</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">36</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">items</span><span class="o">=</span><span class="p">[</span><span class="s2">"~U~pper case"</span><span class="p">])</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">name_field</span><span class="o">.</span><span class="n">value</span>
+        <span class="k">return</span> <span class="n">text</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">upper</span><span class="o">.</span><span class="n">value</span> <span class="o">&amp;</span> <span class="mi">1</span> <span class="k">else</span> <span class="n">text</span>
+
+
+<span class="n">answers</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">answers</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="k">await</span> <span class="n">AskName</span><span class="p">()</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">))</span>
+
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">Widget</span><span class="p">(),</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="mi">16</span><span class="p">))</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="n">ask</span><span class="p">(</span><span class="n">app</span><span class="p">)),</span>
+    <span class="o">*</span><span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="n">c</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s2">"ada"</span><span class="p">],</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"u"</span><span class="p">,</span> <span class="n">alt</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>        <span class="c1"># Alt+U ticks "Upper case"</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"enter"</span><span class="p">),</span>              <span class="c1"># the default button: OK</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">answers</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">answers</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"ADA"</span><span class="p">]</span>
+</code></pre>
+<h2 id="ვალიდაცია">ვალიდაცია<a class="anchor" href="#%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%AA%E1%83%98%E1%83%90" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialogvalid"><code>valid()</code></a> იკითხება მანამ, სანამ <em>OK</em> დიალოგს
+დახურავს. დააბრუნეთ False, რომ დიალოგი ღია დარჩეს მომხმარებლის აკრეფილით; მიზეზი თავად თქვით.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PortDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">valid</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">port</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">text</span><span class="o">.</span><span class="n">isdigit</span><span class="p">()</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;</span> <span class="nb">int</span><span class="p">(</span><span class="n">text</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">65536</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">prompt</span> <span class="o">=</span> <span class="s2">"A port is a number from 1 to 65535."</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">port</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">port</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+</code></pre>
+<p>დახურვამდე კითხვა (Esc, დახურვის ხატულა, დაწკაპუნება გარეთ) არის
+<a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialogmust_ask"><code>must_ask()</code></a> და
+<a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialogask_to_close"><code>ask_to_close()</code></a>, იგივე წყვილი, რაც
+ფანჯარას აქვს (იხ. <a href="10-windows-and-menus.html#%E1%83%93%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%95%E1%83%90%E1%83%9B%E1%83%93%E1%83%94-%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%95%E1%83%90">ფანჯრები და მენიუები</a>).</p>
+<p>Python-იდან <a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialogclose"><code>close(result)</code></a> დიალოგს ამ პასუხით
+ხურავს.</p>
+<h2 id="ოთხი-წესი">ოთხი წესი<a class="anchor" href="#%E1%83%9D%E1%83%97%E1%83%AE%E1%83%98-%E1%83%AC%E1%83%94%E1%83%A1%E1%83%98" aria-hidden="true">§</a></h2>
+<ul>
+<li><strong>დამმუშავებელი დიალოგს იწყებს; მას არ ელოდება.</strong> <code>self.spawn(self.work())</code>, შემდეგ <code>await dialog.execute()</code>
+მეთოდის <code>work</code> შიგნით.</li>
+<li><strong>დიალოგის გეომეტრია მიბმულია.</strong> დააყენეთ <code>modal_width</code>/<code>modal_height</code>, არასოდეს <code>width</code>/<code>height</code>: ლიტერალური
+ზომა დიალოგის ჩვენებისას მთელ ეკრანზე გადაიწერება, ხოლო საბაზო კლასის მიბმაზე მინიჭება გამონაკლისს აგდებს.</li>
+<li><strong>წარმოებული დიალოგის მართვის ელემენტები ხეში საბაზო კლასის ღილაკების შემდეგ მოდის.</strong> <code>Dialog</code> თავის ღილაკებს
+ფოკუსის რიგის ბოლოში გადაიტანს; საკუთარი ღილაკების მქონე დიალოგი მათ სიაში <code>buttons_row</code> ჩამოთვლის.</li>
+<li><strong>ეფექტები იწერება მეთოდში <code>mounted()</code> და არა მეთოდში <code>__init__</code></strong>, რადგან დიალოგი დახურვისას იხსნება და ეს მათ აუქმებს.</li>
+</ul>
+<h2 id="განლაგებები">განლაგებები<a class="anchor" href="#%E1%83%92%E1%83%90%E1%83%9C%E1%83%9A%E1%83%90%E1%83%92%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p>განლაგება თავის შვილებს თავად ათავსებს; ისინი თვისებებს <code>x</code>/<code>y</code>/<code>anchors</code> არ იღებენ. ყოველი შვილი ადგილს სტილის
+მინიშნებებით ითხოვს: <code>basis</code> (უჯრები), <code>grow</code> (დარჩენილის წილი, ნაგულისხმევად 1).</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.layout.horizontal_layout</span><span class="w"> </span><span class="kn">import</span> <span class="n">HorizontalLayout</span>
+
+<span class="nc">TwoLists</span><span class="p">(</span><span class="nc">HorizontalLayout</span><span class="p">):</span>
+<span class="w">    </span><span class="na">spacing</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">left</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="na">basis</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span>
+<span class="w">            </span><span class="na">grow</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">right</span>
+</code></pre>
+<p><code>HorizontalLayout</code>, <code>VerticalLayout</code>, <code>GridLayout</code>, <code>DockLayout</code> და <code>StackLayout</code> მდებარეობს საქაღალდეში <code>navml/widgets/layout/</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ka/index.html" data-key="F1"><span class="key">1</span>ცნობარი</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>ინსტალაცია</a>
+<a href="08-components.html" data-key="F3" rel="previous"><span class="key">3</span>წინა</a>
+<a href="10-windows-and-menus.html" data-key="F4" rel="next"><span class="key">4</span>შემდეგი</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ka/09-dialogs-and-controls.md" data-key="F8" rel="noopener"><span class="key">8</span>წყარო კოდი</a>
+</footer>
+</body>
+</html>

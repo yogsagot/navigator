@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="nb" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oversettelse og høyre-til-venstre-tekst - Navigator</title>
+<meta name="description" content="Engelsk tekst er nøkkelen; hvert språk er en TOML-katalog. Tekst oversettes der den vises, med tr(), og tegnes med kall som legger ut hebraisk og arabisk riktig.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/nb/13-i18n.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/13-i18n.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/13-i18n.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/13-i18n.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/13-i18n.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/13-i18n.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/13-i18n.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/13-i18n.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/13-i18n.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/13-i18n.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/13-i18n.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/13-i18n.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/13-i18n.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/13-i18n.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/13-i18n.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/13-i18n.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/13-i18n.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/13-i18n.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/13-i18n.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/13-i18n.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/13-i18n.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/13-i18n.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/13-i18n.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/13-i18n.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/13-i18n.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/13-i18n.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/13-i18n.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/13-i18n.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/13-i18n.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/13-i18n.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/13-i18n.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/13-i18n.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/13-i18n.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/13-i18n.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/13-i18n.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/13-i18n.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/13-i18n.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/13-i18n.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/13-i18n.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/13-i18n.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/13-i18n.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/13-i18n.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/13-i18n.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/13-i18n.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/13-i18n.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/13-i18n.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/13-i18n.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/13-i18n.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/13-i18n.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/13-i18n.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/13-i18n.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/13-i18n.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/13-i18n.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/13-i18n.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/13-i18n.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/13-i18n.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/13-i18n.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/13-i18n.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/13-i18n.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/13-i18n.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/13-i18n.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/13-i18n.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/13-i18n.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/13-i18n.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Oversettelse og høyre-til-venstre-tekst</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../nb/index.html"><span class="hot">I</span>nnhold</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstallasjon</a>
+    <a href="index.html"><span class="hot">V</span>eiledninger</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferanse</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>pråk</summary>
+      <ul class="menubox">
+<li><a href="../en/13-i18n.html" lang="en">English</a></li>
+<li><a href="../lv/13-i18n.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/13-i18n.html" lang="ru">Русский</a></li>
+<li><a href="../he/13-i18n.html" lang="he">עברית</a></li>
+<li><a href="../ar/13-i18n.html" lang="ar">العربية</a></li>
+<li><a href="../ja/13-i18n.html" lang="ja">日本語</a></li>
+<li><a href="../zh/13-i18n.html" lang="zh">中文</a></li>
+<li><a href="../de/13-i18n.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/13-i18n.html" lang="fr">Français</a></li>
+<li><a href="../es/13-i18n.html" lang="es">Español</a></li>
+<li><a href="../pt/13-i18n.html" lang="pt">Português</a></li>
+<li><a href="../it/13-i18n.html" lang="it">Italiano</a></li>
+<li><a href="../ko/13-i18n.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/13-i18n.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/13-i18n.html" lang="uk">Українська</a></li>
+<li><a href="../pl/13-i18n.html" lang="pl">Polski</a></li>
+<li><a href="../tr/13-i18n.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/13-i18n.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/13-i18n.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/13-i18n.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/13-i18n.html" lang="th">ไทย</a></li>
+<li><a href="../hi/13-i18n.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/13-i18n.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/13-i18n.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/13-i18n.html" lang="ur">اردو</a></li>
+<li><a href="../cs/13-i18n.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/13-i18n.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/13-i18n.html" lang="ro">Română</a></li>
+<li><a href="../hu/13-i18n.html" lang="hu">Magyar</a></li>
+<li><a href="../el/13-i18n.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/13-i18n.html" lang="da">Dansk</a></li>
+<li><a href="../fi/13-i18n.html" lang="fi">Suomi</a></li>
+<li><a href="13-i18n.html" lang="nb" aria-current="true">Norsk bokmål</a></li>
+<li><a href="../sk/13-i18n.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/13-i18n.html" lang="bg">Български</a></li>
+<li><a href="../hr/13-i18n.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/13-i18n.html" lang="sr">Српски</a></li>
+<li><a href="../sl/13-i18n.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/13-i18n.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/13-i18n.html" lang="et">Eesti</a></li>
+<li><a href="../ca/13-i18n.html" lang="ca">Català</a></li>
+<li><a href="../ms/13-i18n.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/13-i18n.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/13-i18n.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/13-i18n.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/13-i18n.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/13-i18n.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/13-i18n.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/13-i18n.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/13-i18n.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/13-i18n.html" lang="gl">Galego</a></li>
+<li><a href="../eu/13-i18n.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/13-i18n.html" lang="sq">Shqip</a></li>
+<li><a href="../is/13-i18n.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/13-i18n.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/13-i18n.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/13-i18n.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/13-i18n.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/13-i18n.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/13-i18n.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/13-i18n.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/13-i18n.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/13-i18n.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>krifttype</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets skrifttype med fast bredde</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Innhold</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Innhold">
+    <div class="frame">
+      <p class="caption">Innhold</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">For utviklere</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programmeringsveiledninger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Oversikt</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Hendelsesløkken</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgeter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktive verdier</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Hendelser, kommandoer og taster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stilark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Språket .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialogbokser og kontroller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Vinduer og menyer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgeter fra Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Databasen</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html" aria-current="page">Oversettelse og høyre-til-venstre-tekst</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tr-og-reglene-for-den">tr() og reglene for den</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tekster-i-markering">Tekster i markering</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#levende-tekst-fra-python">Levende tekst fra Python</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kataloger">Kataloger</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#velge-spr%C3%A5ket">Velge språket</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#holde-katalogene-i-takt">Holde katalogene i takt</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#m%C3%A5le-tekst">Måle tekst</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#tegne-tekst-p%C3%A5-den-bidi-sikre-m%C3%A5ten">Tegne tekst på den bidi-sikre måten</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Inne i Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Skrive en utvidelse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Bibliotekreferanse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="nb" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Oversettelse og høyre-til-venstre-tekst</h1>
+<article>
+<p>Engelsk tekst er nøkkelen; hvert språk er en TOML-katalog. Tekst oversettes der den vises, med
+<a href="../../reference/navkit/i18n.html#tr"><code>tr()</code></a>, og tegnes med kall som legger ut hebraisk og arabisk riktig.</p>
+<h2 id="tr-og-reglene-for-den"><code>tr()</code> og reglene for den<a class="anchor" href="#tr-og-reglene-for-den" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+
+<span class="n">title</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy"</span><span class="p">)</span>                                               <span class="c1"># a literal key</span>
+<span class="n">message</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy </span><span class="si">{name}</span><span class="s2"> to </span><span class="si">{target}</span><span class="s2">?"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"a.txt"</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">"/tmp"</span><span class="p">)</span>
+<span class="n">count</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>                         <span class="c1"># "3 files"</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">folder</span><span class="o">=</span><span class="s2">"docs"</span><span class="p">)</span>
+<span class="n">button</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~B~ackground"</span><span class="p">,</span> <span class="n">context</span><span class="o">=</span><span class="s2">"job"</span><span class="p">)</span>                       <span class="c1"># one caption, two meanings</span>
+</code></pre>
+<ul>
+<li><strong>Nøkkelen er en literal.</strong> Uttrekkeren finner nøkler ved å lese kildekoden; <code>tr(variable)</code> blir aldri trukket ut.</li>
+<li><strong>Hele setninger, navngitte plassholdere.</strong> Lim aldri sammen oversatte biter: <code>tr(&quot;Copy&quot;) + &quot; &quot; + name</code> kan ikke
+oversettes til et språk som setter navnet først.</li>
+<li><strong>Antall går gjennom <a href="../../reference/navkit/i18n.html#tr_n"><code>tr_n()</code></a></strong>, aldri <code>&quot;s&quot; if n != 1</code>: mange språk har tre
+eller flere former. Den formaterer <code>{n}</code> og nøkkelordargumentene selv.</li>
+<li><strong><code>context=</code></strong> skiller én engelsk tekst som betyr to ting; nøkkelen i katalogen er <code>&quot;job|~B~ackground&quot;</code>.</li>
+<li><strong><code>~X~</code> markerer en hurtigtast.</strong> Oversetteren velger den oversatte bokstaven.</li>
+</ul>
+<p>To hjelpere for tekst som ikke oversettes der den skrives:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_noop</span><span class="p">,</span> <span class="n">verbatim</span>
+
+<span class="n">SORT_ORDERS</span> <span class="o">=</span> <span class="p">(</span><span class="n">tr_noop</span><span class="p">(</span><span class="s2">"Name"</span><span class="p">),</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s2">"Size"</span><span class="p">))</span>   <span class="c1"># extracted, stays English here</span>
+<span class="n">shown</span> <span class="o">=</span> <span class="p">[</span><span class="n">tr</span><span class="p">(</span><span class="n">order</span><span class="p">)</span> <span class="k">for</span> <span class="n">order</span> <span class="ow">in</span> <span class="n">SORT_ORDERS</span><span class="p">]</span>        <span class="c1"># translated where shown</span>
+<span class="n">symbol</span> <span class="o">=</span> <span class="n">verbatim</span><span class="p">(</span><span class="s2">"Aa"</span><span class="p">)</span>                             <span class="c1"># in markup: a caption never translated</span>
+</code></pre>
+<p>Ikke oversatt: titlene til kommandoklasser (tastelinjen oversetter dem), tastespesifikasjoner, historikk-id-er, stier,
+loggtekst og programmeringsfeil. En feil som vises til brukeren, oversettes der den kastes.</p>
+<h2 id="tekster-i-markering">Tekster i markering<a class="anchor" href="#tekster-i-markering" aria-hidden="true">§</a></h2>
+<p>En strengliteral gitt til <code>text</code>, <code>title</code>, <code>label_text</code>, <code>items</code> eller <code>prompt</code> pakkes inn i <code>tr()</code> av generatoren og
+følger et språkbytte mens programmet kjører. Ingenting å skrive:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">OptionsDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Options"</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">36</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~S~how hidden files"</span><span class="p">,</span> <span class="s2">"~C~onfirm deletion"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">tooltips</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Files whose names start with a dot"</span><span class="p">,</span> <span class="s2">""</span><span class="p">]</span>
+</code></pre>
+<p>Alt annet kaller <code>tr</code> selv; en slik linje er også bundet, siden den leser språket:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Summary</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">files</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">folder</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="n">root</span><span class="o">.</span><span class="n">files</span><span class="p">,</span> <span class="n">folder</span><span class="o">=</span><span class="n">root</span><span class="o">.</span><span class="n">folder</span><span class="p">)</span>
+</code></pre>
+<h2 id="levende-tekst-fra-python">Levende tekst fra Python<a class="anchor" href="#levende-tekst-fra-python" aria-hidden="true">§</a></h2>
+<p>Tekst som tegnes i <code>render()</code>, følger språket av seg selv. Tekst som tildeles én gang til en widget som blir værende
+på skjermen, må være en binding, ellers beholder den språket den ble laget i; en boks som lages på nytt hver gang den
+vises, kan ta et vanlig <code>tr()</code>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">label</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p><code>yielding=True</code> lar senere kode tildele en annen tekst over den.</p>
+<h2 id="kataloger">Kataloger<a class="anchor" href="#kataloger" aria-hidden="true">§</a></h2>
+<p><code>navml/locales/CODE.toml</code> inneholder widgetbibliotekets tekst, <code>navigator/locales/CODE.toml</code> programmets; brukerens
+egen <code>locales/</code> ved siden av <code>navigator.ini</code> leses sist og vinner.</p>
+<pre class="code" dir="ltr"><code><span class="k">[meta]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Latviešu"</span>
+<span class="n">flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"LV"</span>
+
+<span class="k">[strings]</span>
+<span class="c1"># navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37</span>
+<span class="s2">"~D~irectory name"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"~D~irektorija nosaukums"</span>
+<span class="s2">"Copy {name}?"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Kopēt {name}?"</span>
+<span class="c1"># one, other, zero: Latvian's plural forms, in its rule's order</span>
+<span class="s2">"{n} file"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"{n} fails"</span><span class="p">,</span><span class="w"> </span><span class="s2">"{n} faili"</span><span class="p">,</span><span class="w"> </span><span class="s2">"{n} failu"</span><span class="p">]</span>
+<span class="s2">"job|~B~ackground"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"~F~onā"</span>
+</code></pre>
+<p>En tom verdi er uoversatt og viser engelsk. <code>[meta] direction = &quot;rtl&quot;</code> speilvender hele skjermen (hebraisk, arabisk).</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">LOCALE</span><span class="p">,</span> <span class="n">register_directory</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">locales</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"locales"</span><span class="p">)</span>
+<span class="n">locales</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+<span class="p">(</span><span class="n">locales</span> <span class="o">/</span> <span class="s2">"lv.toml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">[meta]</span>
+<span class="s2">name = "Latviešu"</span>
+
+<span class="s2">[strings]</span>
+<span class="s2">"~N~ame" = "~V~ārds"</span>
+<span class="s2">"Copy </span><span class="si">{name}</span><span class="s2">?" = "Kopēt </span><span class="si">{name}</span><span class="s2">?"</span>
+<span class="s2">"</span><span class="si">{n}</span><span class="s2"> file" = ["</span><span class="si">{n}</span><span class="s2"> fails", "</span><span class="si">{n}</span><span class="s2"> faili", "</span><span class="si">{n}</span><span class="s2"> failu"]</span>
+<span class="s2">"""</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+<span class="n">register_directory</span><span class="p">(</span><span class="n">locales</span><span class="p">)</span>
+
+<span class="n">label</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="n">LOCALE</span><span class="o">.</span><span class="n">code</span> <span class="o">=</span> <span class="s2">"lv"</span>                      <span class="c1"># what --language lv does</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy </span><span class="si">{name}</span><span class="s2">?"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"a.txt"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"Kopēt a.txt?"</span>
+    <span class="k">assert</span> <span class="p">[</span><span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files"</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">10</span><span class="p">)]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"1 fails"</span><span class="p">,</span> <span class="s2">"2 faili"</span><span class="p">,</span> <span class="s2">"10 failu"</span><span class="p">]</span>
+    <span class="k">assert</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Not in the catalogue"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"Not in the catalogue"</span>
+    <span class="k">assert</span> <span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~V~ārds"</span>     <span class="c1"># the binding followed</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">LOCALE</span><span class="o">.</span><span class="n">code</span> <span class="o">=</span> <span class="s2">"en"</span>
+<span class="k">assert</span> <span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~N~ame"</span>
+</code></pre>
+<h2 id="velge-språket">Velge språket<a class="anchor" href="#velge-spr%C3%A5ket" aria-hidden="true">§</a></h2>
+<p><code>nav --language lv</code>, deretter <em>Språk</em> i Alternativer &gt; Grensesnitt, deretter <code>$LC_ALL</code>/<code>$LC_MESSAGES</code>/<code>$LANG</code>, deretter
+engelsk. I koden er <a href="../../reference/navkit/i18n.html#localecode"><code>LOCALE.code</code></a> det gjeldende språket; å tildele den
+bytter alt som er bundet til <code>tr()</code>.</p>
+<h2 id="holde-katalogene-i-takt">Holde katalogene i takt<a class="anchor" href="#holde-katalogene-i-takt" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>extract<span class="w"> </span>de<span class="w"> </span>--name<span class="w"> </span>Deutsch<span class="w">   </span><span class="c1"># both layers: add what is missing</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>check<span class="w">                       </span><span class="c1"># exit 1 on gaps, unused keys, hotkey clashes</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>check<span class="w"> </span>lv
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>extract<span class="w"> </span>de<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w">       </span><span class="c1"># the same for any package</span>
+./venv/bin/python<span class="w"> </span>tools/fitcheck.py<span class="w"> </span>--language<span class="w"> </span>de<span class="w"> </span>--check<span class="w">   </span><span class="c1"># every caption fits its control</span>
+</code></pre>
+<p><code>extract</code> beholder det som er oversatt, legger til nye nøkler som <code>&quot;&quot;</code> med hvor de brukes, og flytter nøkler som ingen
+lenger bruker, til en <code>[unused]</code>-tabell. En test kjører <code>check</code>.</p>
+<h2 id="måle-tekst">Måle tekst<a class="anchor" href="#m%C3%A5le-tekst" aria-hidden="true">§</a></h2>
+<p>Et CJK-tegn er to celler, et kombinerende tegn ingen. Mål, kutt og fyll ut vist tekst med
+<a href="../../reference/navkit/bidi.html"><code>navkit.bidi</code></a>, aldri <code>len()</code>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.bidi</span><span class="w"> </span><span class="kn">import</span> <span class="n">display_width</span><span class="p">,</span> <span class="n">fit_cells</span><span class="p">,</span> <span class="n">pad_cells</span>
+
+<span class="k">assert</span> <span class="n">display_width</span><span class="p">(</span><span class="s2">"名前"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">fit_cells</span><span class="p">(</span><span class="s2">"名前です"</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"名前"</span>
+<span class="k">assert</span> <span class="n">pad_cells</span><span class="p">(</span><span class="s2">"OK"</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="s2">"center"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"  OK  "</span>
+</code></pre>
+<h2 id="tegne-tekst-på-den-bidi-sikre-måten">Tegne tekst på den bidi-sikre måten<a class="anchor" href="#tegne-tekst-p%C3%A5-den-bidi-sikre-m%C3%A5ten" aria-hidden="true">§</a></h2>
+<p>Tegn tekst med <a href="../../reference/navkit/screen.html#surfacedraw_text"><code>draw_text()</code></a> eller
+<a href="../../reference/navkit/screen.html#surfacedraw_runs"><code>draw_runs()</code></a>, aldri tegn for tegn med <code>set_cell()</code>: et tekstløp
+legges ut som en helhet, slik at hebraisk og arabisk kommer ut i leserekkefølge og sammenbundet, og på en speilvendt
+skjerm snus teksten riktig vei igjen.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScreenBuffer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.style</span><span class="w"> </span><span class="kn">import</span> <span class="n">Style</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_shortcut</span><span class="p">,</span> <span class="n">shortcut_runs</span>
+
+<span class="n">screen</span> <span class="o">=</span> <span class="n">ScreenBuffer</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+
+<span class="c1"># One run: Hebrew is reordered as a whole.</span>
+<span class="n">screen</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"abc שלום"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">8</span><span class="p">))</span> <span class="o">==</span> <span class="s2">"abc םולש"</span>
+
+<span class="c1"># A caption with a highlighted letter is ONE draw_runs call, several styles.</span>
+<span class="n">caption</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">letter</span> <span class="o">=</span> <span class="n">parse_shortcut</span><span class="p">(</span><span class="s2">"~S~ave"</span><span class="p">)</span>
+<span class="n">used</span> <span class="o">=</span> <span class="n">screen</span><span class="o">.</span><span class="n">draw_runs</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">shortcut_runs</span><span class="p">(</span><span class="n">caption</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">Style</span><span class="p">(),</span> <span class="n">Style</span><span class="p">(</span><span class="n">bold</span><span class="o">=</span><span class="kc">True</span><span class="p">)))</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">caption</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="n">used</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="s2">"Save"</span><span class="p">,</span> <span class="s2">"s"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bold</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bold</span>
+</code></pre>
+<ul>
+<li>Flere tekstløp som leses som én tekst (en nøkkel og verdien dens, en tekst og hurtigtasten dens) er ett
+<code>draw_runs()</code>-kall; to kall er to avsnitt, hvert lagt ut for seg.</li>
+<li>Et symbol som peker i oppsettets retning (en undermenys <code>►</code>), er et <code>set_cell()</code>, slik at speilingen snur det.</li>
+<li>En widget hvis innhold har sin egen retning (en terminal, en fil i visningen, en kommandolinje), setter
+<code>mirrors = False</code> og forblir venstre-til-høyre på en speilvendt skjerm.</li>
+<li><code>--direction {auto,ltr,rtl}</code> overstyrer det katalogen sier, for å prøve ut et oppsett.</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../nb/index.html" data-key="F1"><span class="key">1</span>Hjelp</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Installasjon</a>
+<a href="12-database.html" data-key="F3" rel="previous"><span class="key">3</span>Forrige</a>
+<a href="14-navigator-app.html" data-key="F4" rel="next"><span class="key">4</span>Neste</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/nb/13-i18n.md" data-key="F8" rel="noopener"><span class="key">8</span>Kildekode</a>
+</footer>
+</body>
+</html>

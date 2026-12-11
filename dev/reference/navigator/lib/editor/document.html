@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.editor.document - Navigator</title>
+<meta name="description" content="Source: navigator/lib/editor/document.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/editor/document.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.editor.document</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="buffer.html">buffer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="columns.html">columns</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="console_editors.html">console_editors</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="document.html" aria-current="page">document</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="encodings.html">encodings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="extensions.html">extensions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="linedraw.html">linedraw</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="lock.html">lock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="paragraph.html">paragraph</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="save.html">save</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="search.html">search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="softwrap.html">softwrap</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.editor.document</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/editor/document.py" rel="noopener" class="external"><code>navigator/lib/editor/document.py</code></a></p>
+<p>The text an editor holds: lines, and the terminator each one ended with.</p>
+<p><strong>Every line keeps its own terminator</strong>, so a file with CRLF in one half and LF
+in the other is written back exactly as it was read.  <code>endings[i]</code> is what
+follows <code>lines[i]</code> -- <code>&quot;\r\n&quot;</code>, <code>&quot;\n&quot;</code>, <code>&quot;\r&quot;</code>, or <code>&quot;&quot;</code> for the last
+line, which a file ending in a newline leaves empty.  A line break the user
+types takes <a href="#documentnewline"><code>Document.newline</code></a>, the ending the file uses most.</p>
+<p>Text crossing the model's boundary -- what an edit inserts, what a delete
+returns -- is a plain string whose line breaks are the terminators themselves.
+Deleting a range and inserting what came back therefore restores the endings
+too, which is all undo needs.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="pos"><code>Pos</code><a class="anchor" href="#pos" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Pos</span>
+</code></pre>
+<p>A place in the text: a line, and a string index into it.</p>
+<h4 id="posline"><code>Pos.line</code><a class="anchor" href="#posline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="posindex"><code>Pos.index</code><a class="anchor" href="#posindex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">index</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="linereader"><code>LineReader</code><a class="anchor" href="#linereader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LineReader</span>
+</code></pre>
+<p>A text read a chunk at a time into lines and their terminators.</p>
+<p>Gives exactly what <a href="#documentfrom_bytes"><code>Document.from_bytes()</code></a> gives for the whole, however
+the bytes are cut.  Each chunk is decoded up to its last line break in one
+call -- a CR or LF byte is never part of a UTF-8 sequence, nor of a
+legacy code page's (<code>navigator.lib.codepages</code> admits none that is), so a run of whole lines decodes as its lines would
+one by one -- and what follows the break waits for the next chunk.  <strong>A CR
+at a chunk's very end waits too</strong>, since the LF that would make it one
+CRLF may be the next chunk's first byte: DN's <code>ReadBlock</code> stepped its
+file back one byte for the same CR.</p>
+<p>The encoding is <em>encoding</em>, or what the first bytes' byte order mark says
+(<a href="encodings.html#sniff"><code>sniff()</code></a>), the mark taken off.
+UTF-16 and UTF-32, whose CR and LF are more than a byte, go through an
+incremental decoder first and are cut the same way as text.  <em>fallback</em>,
+a legacy code page, is what a sniffed UTF-8 text that turned out not to be is read
+as instead (<code>[editor] fallback_encoding</code>).</p>
+<h4 id="linereader__init__"><code>LineReader.__init__()</code><a class="anchor" href="#linereader__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linereaderfeed"><code>LineReader.feed()</code><a class="anchor" href="#linereaderfeed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">feed</span><span class="p">(</span><span class="n">chunk</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take the next <em>chunk</em> of bytes: the lines it completes are decoded and kept, the rest held for the next.</p>
+<h4 id="linereader_feed_text"><code>LineReader._feed_text()</code><a class="anchor" href="#linereader_feed_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_feed_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>UTF-16 and UTF-32 <a href="#linereaderfeed"><code>feed()</code></a>: the same cut, on what the decoder gave.</p>
+<h4 id="linereaderfinish"><code>LineReader.finish()</code><a class="anchor" href="#linereaderfinish" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>The document, with whatever followed the last break as its last line.</p>
+<p>Raises <code>UnicodeDecodeError</code> for UTF-16 or UTF-32 that does not decode.</p>
+<h4 id="linereaderestimate"><code>LineReader.estimate</code><a class="anchor" href="#linereaderestimate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">estimate</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Roughly what the text read so far takes in memory, in bytes.</p>
+<h3 id="document"><code>Document</code><a class="anchor" href="#document" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Document</span>
+</code></pre>
+<p>Lines of text, their terminators, the terminator new lines take, and the
+encoding the bytes are in (<a href="encodings.html"><code>navigator.lib.editor.encodings</code></a>).</p>
+<p><code>counts</code> tallies the terminators, kept by <a href="#documentinsert"><code>insert()</code></a> and
+<a href="#documentdelete"><code>delete()</code></a>, so the bottom frame can say LF, CRLF, CR or Mixed without
+walking the text.</p>
+<h4 id="documentlines"><code>Document.lines</code><a class="anchor" href="#documentlines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="p">[</span><span class="s1">''</span><span class="p">])</span>
+</code></pre>
+<h4 id="documentendings"><code>Document.endings</code><a class="anchor" href="#documentendings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">endings</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="p">[</span><span class="s1">''</span><span class="p">])</span>
+</code></pre>
+<h4 id="documentnewline"><code>Document.newline</code><a class="anchor" href="#documentnewline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">newline</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">DEFAULT_NEWLINE</span>
+</code></pre>
+<h4 id="documentencoding"><code>Document.encoding</code><a class="anchor" href="#documentencoding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">encodings</span><span class="o">.</span><span class="n">UTF8</span>
+</code></pre>
+<h4 id="documentcounts"><code>Document.counts</code><a class="anchor" href="#documentcounts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">counts</span><span class="p">:</span> <span class="n">Counter</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">compare</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="documentdefaults"><code>Document.defaults</code><a class="anchor" href="#documentdefaults" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">defaults</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">compare</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>What <code>highlight.ini</code>'s masks say for this file, read with it on the
+reading thread (<code>navigator.widgets.editor.loading</code>); the editor
+applies it when it takes the text up.  Not part of the text.</p>
+<h4 id="documentfrom_bytes"><code>Document.from_bytes()</code><a class="anchor" href="#documentfrom_bytes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">from_bytes</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p><em>data</em> as a text, read as <a href="#read_document"><code>read_document()</code></a> reads a file.</p>
+<h4 id="documentload"><code>Document.load()</code><a class="anchor" href="#documentload" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>Read <em>path</em>.  Raises <code>OSError</code> for anything that is not a regular file.</p>
+<p>A file that does not exist is not an error here: the caller decides
+whether an editor may start one.</p>
+<h4 id="documentencode"><code>Document.encode()</code><a class="anchor" href="#documentencode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">mark</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>The bytes this document is: exactly what it was read from, if unedited.</p>
+<p>In <a href="#documentencoding"><code>encoding</code></a>, its byte order mark first unless <em>mark</em> is False.
+Raises <code>UnicodeEncodeError</code> for a character the encoding has not.</p>
+<h4 id="documentreinterpreted"><code>Document.reinterpreted()</code><a class="anchor" href="#documentreinterpreted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reinterpreted</span><span class="p">(</span><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>The same bytes read as <em>encoding</em>: <em>Reopen with encoding</em>, done on the
+text in memory, so a changed text keeps its changes.  A byte order mark
+is not part of it: the new text gets <em>encoding</em>'s, if any.</p>
+<p>Raises <code>UnicodeDecodeError</code> when the bytes are not <em>encoding</em>, or
+<code>UnicodeEncodeError</code> when the text has characters its own encoding
+cannot write.</p>
+<h4 id="documentline_ending"><code>Document.line_ending</code><a class="anchor" href="#documentline_ending" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">line_ending</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>LF</code>, <code>CRLF</code> or <code>CR</code> for the one terminator the text uses,
+<code>Mixed</code> for more than one, and the one new lines take for none.</p>
+<h4 id="documentend"><code>Document.end</code><a class="anchor" href="#documentend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">end</span><span class="p">:</span> <span class="n">Pos</span>
+</code></pre>
+<p>The position just after the last character.</p>
+<h4 id="documentclamp"><code>Document.clamp()</code><a class="anchor" href="#documentclamp" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clamp</span><span class="p">(</span><span class="n">pos</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p><em>pos</em> moved inside the text: onto its last line at most, and no further than that line's end.</p>
+<h4 id="documenttext"><code>Document.text()</code><a class="anchor" href="#documenttext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">text</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What lies between <em>start</em> and <em>end</em>, terminators included.</p>
+<h4 id="documentinsert"><code>Document.insert()</code><a class="anchor" href="#documentinsert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">insert</span><span class="p">(</span><span class="n">at</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p>Put <em>text</em> at <em>at</em> and return where it ends.</p>
+<h4 id="documentdelete"><code>Document.delete()</code><a class="anchor" href="#documentdelete" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">delete</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Take out what lies between <em>start</em> and <em>end</em>, and return it.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="shifted"><code>shifted()</code><a class="anchor" href="#shifted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shifted</span><span class="p">(</span><span class="n">pos</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">stay</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p>Where <em>pos</em> is after an edit: <code>&quot;insert&quot;</code> put text from <em>start</em> to
+<em>end</em>, or <code>&quot;delete&quot;</code> took out what lay between them.</p>
+<p>A place inside what was deleted closes up to <em>start</em>.  Text inserted
+right at <em>pos</em> goes before it, unless <em>stay</em> -- a block's end, which
+should not swallow what is typed after it.</p>
+<h3 id="split_text"><code>split_text()</code><a class="anchor" href="#split_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">split_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><em>text</em> as lines and the terminators between them; the last has <code>&quot;&quot;</code>.</p>
+<h3 id="decode"><code>decode()</code><a class="anchor" href="#decode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>UTF-8, with every byte that is not kept as a lone surrogate.</p>
+<h3 id="encode"><code>encode()</code><a class="anchor" href="#encode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>The inverse of <a href="#decode"><code>decode()</code></a>, exactly.</p>
+<h3 id="_split"><code>_split()</code><a class="anchor" href="#_split" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_split</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><a href="#split_text"><code>split_text()</code></a> without the final <code>&quot;&quot;</code>, done in C.</p>
+<p>Not <code>str.splitlines</code>, which breaks at form feeds and <code>\u2028</code> too.</p>
+<h3 id="_newline"><code>_newline()</code><a class="anchor" href="#_newline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_newline</span><span class="p">(</span><span class="n">counts</span><span class="p">:</span> <span class="n">Counter</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The terminator used most; a tie goes to the one met first.</p>
+<h3 id="encode_lines"><code>encode_lines()</code><a class="anchor" href="#encode_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode_lines</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">endings</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">step</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">65536</span><span class="p">,</span> <span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">encodings</span><span class="o">.</span><span class="n">UTF8</span><span class="p">)</span>
+</code></pre>
+<p><em>lines</em> and their <em>endings</em> as bytes, <em>step</em> lines to a chunk: a save's.</p>
+<p>A <em>job</em> sees <code>position</code> as the lines done so far.  Each chunk is joined
+and encoded in one call, so a thread writing it hardly holds the loop up.
+The bytes are in <em>encoding</em>, its byte order mark first.  A character it
+cannot write raises <code>UnicodeEncodeError</code> -- check first with
+<a href="encodings.html#first_unencodable"><code>first_unencodable()</code></a> to say where.</p>
+<h3 id="read_text"><code>read_text()</code><a class="anchor" href="#read_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_text</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">chunk</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">READ_CHUNK</span><span class="p">,</span> <span class="n">budget</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>path</em>'s text as one string, line breaks and all: ^K R's block.</p>
+<p>Read as <a href="#read_document"><code>read_document()</code></a> reads, a chunk at a time.</p>
+<h3 id="read_document"><code>read_document()</code><a class="anchor" href="#read_document" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_document</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">chunk</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">READ_CHUNK</span><span class="p">,</span> <span class="n">budget</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>Read <em>path</em> a chunk at a time, for a thread to do while the loop paints.</p>
+<p>Raises <code>OSError</code> for anything that is not a regular file -- looked at
+before it is opened, so a FIFO cannot hang the reader on <code>open</code>.  A
+<em>job</em> sees <code>total</code> and <code>position</code> as bytes and stops the read by
+<code>stop()</code>, which raises <a href="../system/job.html#stopped"><code>Stopped</code></a>.</p>
+<p>With a <em>budget</em> in bytes, raises <a href="../system/memory.html#notenoughmemory"><code>NotEnoughMemory</code></a>
+rather than go past it, as DN's <code>ReadBlock</code> checked <code>MemAvail</code>: at
+once, for a file larger than the budget; after each chunk, for a text
+whose lines so far say the whole will not fit; and for what was read, for
+a file whose size said nothing (<code>/proc</code>) or whose tail is denser.</p>
+<p><em>as_root</em> reads it through the root helper
+(<a href="../drives/root.html#root_drive"><code>ROOT_DRIVE</code></a>).</p>
+<p>The text is in <em>encoding</em>, else in what its byte order mark says, else
+UTF-8 -- or the legacy <em>fallback</em> when it is not.  A text that claims
+UTF-16 or UTF-32 by its mark and does not decode is read again as UTF-8.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="break"><code>BREAK</code><a class="anchor" href="#break" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BREAK</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">r</span><span class="se">\\</span><span class="s1">n|</span><span class="se">\\</span><span class="s1">r|</span><span class="se">\\</span><span class="s1">n'</span><span class="p">)</span>
+</code></pre>
+<p>A line break, longest first so CRLF is one break and not two.</p>
+<h3 id="_break_split"><code>_BREAK_SPLIT</code><a class="anchor" href="#_break_split" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BREAK_SPLIT</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'(</span><span class="se">\\</span><span class="s1">r</span><span class="se">\\</span><span class="s1">n|</span><span class="se">\\</span><span class="s1">r|</span><span class="se">\\</span><span class="s1">n)'</span><span class="p">)</span>
+</code></pre>
+<p>The same, captured, so <code>split</code> hands back the breaks between the lines.</p>
+<h3 id="read_chunk"><code>READ_CHUNK</code><a class="anchor" href="#read_chunk" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READ_CHUNK</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">&lt;&lt;</span> <span class="mi">20</span>
+</code></pre>
+<p>How much of a file is read at a time: large, so the work per read is a
+handful of calls into C and the thread holds the interpreter only briefly
+between them -- the loop keeps painting while a file is read.</p>
+<h3 id="_line_cost"><code>_LINE_COST</code><a class="anchor" href="#_line_cost" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LINE_COST</span> <span class="o">=</span> <span class="mi">64</span>
+</code></pre>
+<p>What a line costs in memory beyond its characters: the string's header
+and its slot in <code>lines</code> and in <code>endings</code>.  A CRLF ending is a string of
+its own besides; a lone CR or LF is one CPython shares.</p>
+<h3 id="default_newline"><code>DEFAULT_NEWLINE</code><a class="anchor" href="#default_newline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DEFAULT_NEWLINE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>
+</code></pre>
+<p>What a new file's line breaks are, unless the editor is told otherwise.</p>
+<h3 id="newlines"><code>NEWLINES</code><a class="anchor" href="#newlines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NEWLINES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'lf'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'crlf'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\r\n</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'cr'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\r</span><span class="s1">'</span><span class="p">}</span>
+</code></pre>
+<p>The Editor setup's <em>Line divisor</em> choices, as the terminators they name.</p>
+<h3 id="ending_names"><code>ENDING_NAMES</code><a class="anchor" href="#ending_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ENDING_NAMES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'LF'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\r\n</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'CRLF'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\r</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'CR'</span><span class="p">}</span>
+</code></pre>
+<p>What the bottom frame calls each terminator.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="console_editors.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="encodings.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/editor/document.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

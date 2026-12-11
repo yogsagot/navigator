@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="hr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Version control - Navigator</title>
+<meta name="description" content="The version control plugin marks files in the panels for Mercurial, Subversion and Jujutsu working copies, the way the git plugin marks them for git. In a directory of a working copy each changed...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/hr/plugin_vcs/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_vcs/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_vcs/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_vcs/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_vcs/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_vcs/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_vcs/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_vcs/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_vcs/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_vcs/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_vcs/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_vcs/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_vcs/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_vcs/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_vcs/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_vcs/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_vcs/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_vcs/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_vcs/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_vcs/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_vcs/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_vcs/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_vcs/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_vcs/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_vcs/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_vcs/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_vcs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_vcs/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_vcs/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_vcs/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_vcs/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_vcs/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_vcs/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_vcs/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_vcs/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_vcs/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_vcs/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_vcs/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_vcs/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_vcs/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_vcs/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_vcs/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_vcs/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_vcs/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_vcs/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_vcs/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_vcs/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_vcs/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_vcs/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_vcs/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_vcs/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_vcs/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_vcs/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_vcs/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_vcs/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_vcs/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_vcs/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_vcs/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_vcs/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_vcs/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_vcs/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_vcs/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_vcs/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_vcs/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Version control</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>adržaj</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalacija</a>
+    <a href="../../dev/guides/hr/index.html"><span class="hot">V</span>odiči</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferenca</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ezik</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_vcs/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_vcs/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_vcs/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_vcs/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_vcs/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_vcs/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_vcs/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_vcs/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_vcs/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_vcs/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_vcs/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_vcs/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_vcs/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_vcs/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_vcs/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_vcs/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_vcs/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_vcs/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_vcs/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_vcs/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_vcs/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_vcs/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_vcs/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_vcs/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_vcs/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_vcs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_vcs/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_vcs/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_vcs/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_vcs/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_vcs/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_vcs/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_vcs/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_vcs/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_vcs/index.html" lang="bg">Български</a></li>
+<li><a href="index.html" lang="hr" aria-current="true">Hrvatski</a></li>
+<li><a href="../../sr/plugin_vcs/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_vcs/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_vcs/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_vcs/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_vcs/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_vcs/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_vcs/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_vcs/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_vcs/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_vcs/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_vcs/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_vcs/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_vcs/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_vcs/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_vcs/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_vcs/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_vcs/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_vcs/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_vcs/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_vcs/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_vcs/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_vcs/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_vcs/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_vcs/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_vcs/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_vcs/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_vcs/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemski font stalne širine</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sadržaj</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sadržaj">
+    <div class="frame">
+      <p class="caption">Sadržaj</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Pomoć za Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Datoteke i mape</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Ploče</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Radnje s datotekama</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Usporedba</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Stabla mapa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mjesta osim diska</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Rad kao root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Veze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Knjižne oznake</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Pregledavanje i mijenjanje datoteka</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Preglednik</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Uređivač</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makronaredbe</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Rad s Navigatorom</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Naredbeni redak i konzola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Pokretanje Navigatora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Prozori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dijaloški okviri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopiranje i lijepljenje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Postavke</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tipke i boje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Korisnički izbornik i pridruživanja datoteka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Dodaci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Alati</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Alati</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Igra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Pomoć o pomoći</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Dodaci</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API klijent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC klijent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Jezični poslužitelji</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Podijeljeni pregled</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Popis procesa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projekti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Usluge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Veličine mapa</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Version control</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#jujutsu-and-git-together">Jujutsu and git together</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#settings">Settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_encryption/index.html">Šifriranje</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Version control</h1>
+<p class="note" lang="hr">Ova stranica još nije prevedena; prikazuje se na engleskom.</p>
+<article>
+<p>The version control plugin marks files in the panels for Mercurial, Subversion and Jujutsu working copies, the way
+the git plugin marks them for git. In a directory of a working copy each changed entry gets a letter after its name, in
+the <em>VCS</em> colours of <code>Options &gt; Colors</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Modified</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Added</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Deleted, or missing from the disk</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Renamed, or replaced</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>In conflict</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Not tracked (Mercurial and Subversion; Jujutsu tracks every file)</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ignored, when that is asked for in the settings</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A directory takes the strongest letter of what has changed beneath it, so you can follow a change down from the top.</p>
+<p>The letters are read by running <code>hg status</code>, <code>svn status</code> or <code>jj diff --summary</code> in the background when the panel
+reads its directory: the panel does not wait for them, and they appear a moment later. They are read again whenever the
+panel is (<kbd>Ctrl+R</kbd>, after a copy, when a file is saved). Nothing is written to the working copy, and nothing is asked of
+a server: Subversion's status is the working copy's alone. Jujutsu records the working copy's changes first, as every
+<code>jj</code> command does.</p>
+<p>The command for each kind must be installed (<code>hg</code>, <code>svn</code>, <code>jj</code>); without it, that kind's working copies simply show
+no letters.</p>
+<h2 id="jujutsu-and-git-together">Jujutsu and git together<a class="anchor" href="#jujutsu-and-git-together" aria-hidden="true">§</a></h2>
+<p>A Jujutsu repository made with <code>jj git init --colocate</code> is a git one too, and the git plugin's letters show
+there. The plugin leaves such a repository to git unless <em>colocated_jj</em> is set, when Jujutsu's letter is shown as well,
+to the left of git's.</p>
+<h2 id="settings">Settings<a class="anchor" href="#settings" aria-hidden="true">§</a></h2>
+<p>In <code>navigator.ini</code>, under <code>[plugin_vcs]</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mercurial</code>, <code>subversion</code>, <code>jujutsu</code></td>
+<td>Each kind on or off (all on at first)</td>
+</tr>
+<tr>
+<td><code>colocated_jj</code></td>
+<td>Jujutsu's letters in a repository that is also git's (off at first)</td>
+</tr>
+<tr>
+<td><code>show_ignored</code></td>
+<td>Mark ignored files with <code>!</code> (off at first: it is slower in large working copies)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Pomoć</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalacija</a>
+<a href="../plugin_dirsizes/index.html" data-key="F3" rel="previous"><span class="key">3</span>Prethodna</a>
+<a href="../plugin_share/index.html" data-key="F4" rel="next"><span class="key">4</span>Sljedeća</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/vcs/navigator_plugin_vcs/docs/en/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Izvorni kod</a>
+</footer>
+</body>
+</html>

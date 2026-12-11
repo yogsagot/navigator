@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.viewer.dbf - Navigator</title>
+<meta name="description" content="Source: navigator/lib/viewer/dbf.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/viewer/dbf.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.viewer.dbf</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="ansi.html">ansi</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="dbf.html" aria-current="page">dbf</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="html.html">html</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="image.html">image</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="layout.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="lines.html">lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markdown.html">markdown</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markup.html">markup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="registry.html">registry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="sqlite.html">sqlite</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="structured.html">structured</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   └─</span><a class="label" href="table.html">table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.viewer.dbf</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/viewer/dbf.py" rel="noopener" class="external"><code>navigator/lib/viewer/dbf.py</code></a></p>
+<p>dBase files for File &gt; View &gt; As DataBase: DOS Navigator's <code>TDBFile</code>
+(DBWATCH.PAS) and the parts of <code>TDBViewer</code> (DBVIEW.PAS) that are not drawing.</p>
+<p>A <code>.dbf</code> is a 32-byte header -- the record count at 4, the header's length
+at 8 and a record's at 10 -- then a 32-byte descriptor a field, each a name
+of up to eleven characters, a type letter, a length and a count of decimals.
+A record is a flag byte (<code>*</code> deleted) and its fields side by side.  A file
+whose field lengths do not add up to its record length is refused, as
+<code>TDBFile.Init</code> refused it.  Records are read when wanted, by <code>pread</code>, so
+a file of any size opens at once.</p>
+<p>Memo fields name a block in a <code>.dbt</code> (dBase III: 512-byte blocks, the text
+ending at <code>^Z</code>) or an <code>.fpt</code> (FoxPro: the block size big-endian in its
+header, each block a type and a big-endian length), as <code>ViewMemo</code> looked
+for them.</p>
+<p>DN drew the bytes in the screen's code page, CP437 in the English DN and
+CP866 in the Russian one.  Here a table says its own (<a href="#code_page_of"><code>code_page_of()</code></a>):
+a <code>.cpg</code> beside it (a shapefile's, a departure), else the language-driver
+byte at offset 29 (<a href="#language_drivers"><code>LANGUAGE_DRIVERS</code></a>), else CP437, DN's.  Shift+F6
+chooses another (<a href="#dbfileset_codec"><code>DBFile.set_codec()</code></a>).</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="dbferror"><code>DBFError</code><a class="anchor" href="#dbferror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DBFError</span><span class="p">(</span><span class="ne">ValueError</span><span class="p">)</span>
+</code></pre>
+<p>Not a dBase file <code>TDBFile.Init</code> would open.</p>
+<h3 id="field"><code>Field</code><a class="anchor" href="#field" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Field</span>
+</code></pre>
+<p><code>FieldRec</code>: a column -- its name, type letter, length, decimals, its
+offset in a record, and how wide it is shown (<code>Ln</code>).</p>
+<h4 id="fieldname"><code>Field.name</code><a class="anchor" href="#fieldname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="fieldkind"><code>Field.kind</code><a class="anchor" href="#fieldkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="fieldlength"><code>Field.length</code><a class="anchor" href="#fieldlength" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">length</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="fielddecimals"><code>Field.decimals</code><a class="anchor" href="#fielddecimals" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">decimals</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="fieldoffset"><code>Field.offset</code><a class="anchor" href="#fieldoffset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="fieldraw_name"><code>Field.raw_name</code><a class="anchor" href="#fieldraw_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">raw_name</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">''</span>
+</code></pre>
+<p>The name as stored, decoded again when the code page changes.</p>
+<h4 id="fieldwidth"><code>Field.width</code><a class="anchor" href="#fieldwidth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How wide the field's column is: its name or its value, whichever is wider.</p>
+<h3 id="dbfile"><code>DBFile</code><a class="anchor" href="#dbfile" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DBFile</span>
+</code></pre>
+<p><code>TDBFile</code>: the header and fields of <em>path</em>, and its records on demand.</p>
+<h4 id="dbfilecache"><code>DBFile.CACHE</code><a class="anchor" href="#dbfilecache" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CACHE</span> <span class="o">=</span> <span class="mi">256</span>
+</code></pre>
+<p>Records read at a time around the one wanted, as DN's <code>Buf</code> held them.</p>
+<h4 id="dbfilememo_kinds"><code>DBFile.memo_kinds</code><a class="anchor" href="#dbfilememo_kinds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">memo_kinds</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'M'</span><span class="p">})</span>
+</code></pre>
+<p>The kinds <em>Memo view</em> (F3) opens on: memo fields alone.  A SQLite
+table (<code>navigator.lib.viewer.sqlite</code>) answers the same questions.</p>
+<h4 id="dbfileeditable"><code>DBFile.editable</code><a class="anchor" href="#dbfileeditable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">editable</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>F4 changes a field in the file.</p>
+<h4 id="dbfile__init__"><code>DBFile.__init__()</code><a class="anchor" href="#dbfile__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="dbfilerecord"><code>DBFile.record()</code><a class="anchor" href="#dbfilerecord" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">record</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Record <em>index</em>, from 0, or None past either end (<code>GetRecord</code>).</p>
+<h4 id="dbfileclose"><code>DBFile.close()</code><a class="anchor" href="#dbfileclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Close the file, if it is open.</p>
+<h4 id="dbfileset_codec"><code>DBFile.set_codec()</code><a class="anchor" href="#dbfileset_codec" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_codec</span><span class="p">(</span><span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Shift+F6: the table read in <em>codec</em> from now on -- its cells and
+its field names.</p>
+<h4 id="dbfileflag"><code>DBFile.flag()</code><a class="anchor" href="#dbfileflag" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flag</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The first column: <code>*</code> for a deleted record.</p>
+<h4 id="dbfileraw"><code>DBFile.raw()</code><a class="anchor" href="#dbfileraw" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">raw</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>field</em>'s bytes in <em>record</em>, decoded as they are, padding and all.</p>
+<h4 id="dbfileshown"><code>DBFile.shown()</code><a class="anchor" href="#dbfileshown" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a cell shows (<code>TDBViewer.Draw</code>): a memo as <code>Memo</code> or, empty,
+<code>memo</code>; a date day first; the rest as it is stored.</p>
+<h4 id="dbfilememo"><code>DBFile.memo()</code><a class="anchor" href="#dbfilememo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">memo</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#dbfilememo_data"><code>memo_data()</code></a> read as text, in the table's code page.</p>
+<h4 id="dbfilememo_data"><code>DBFile.memo_data()</code><a class="anchor" href="#dbfilememo_data" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">memo_data</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ViewMemo</code>: the bytes of the memo <em>field</em> of <em>record</em> points at,
+from the first of <a href="#memo_files"><code>memo_files()</code></a> there is; None for none.</p>
+<p>Read as DN read them: a <code>.dbt</code> the dBase III way, from <code>block * 512` up to `0x1A`; any other (`.fpt`, `.sct`, `.frt</code>) the
+FoxPro way -- the block size big-endian at offset 4, and at <code>block * size</code> a type and a big-endian length before the text.  Raises
+<code>FileNotFoundError</code> (<em>Could not find MEMO file</em>) with neither.</p>
+<h4 id="dbfilewrite_field"><code>DBFile.write_field()</code><a class="anchor" href="#dbfilewrite_field" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_field</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>StoreField</code>: <em>text</em>, padded to the field, written into record
+<em>index</em>, in the table's code page.  What does not fit is cut, never
+in the middle of a character.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="memo_files"><code>memo_files()</code><a class="anchor" href="#memo_files" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">memo_files</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Where <em>path</em>'s memos may be, in the order <code>ViewMemo</code> tried them.</p>
+<p><code>if (XT[0] = #4) and (XT &lt;&gt; &#x27;.DBF&#x27;) then XT[4] := &#x27;T&#x27; else XT := &#x27;.FPT&#x27;`, then `.dbt`: a four-character extension other than `.dbf</code>
+with its last letter <code>T</code> (<code>.scx</code> -&gt; <code>.sct</code>, <code>.frx</code> -&gt; <code>.frt</code>),
+else <code>.fpt</code>.  DN upper-cased the name, which a POSIX name cannot be:
+each is tried in the table's own case first, then the other.</p>
+<h3 id="cpg_files"><code>cpg_files()</code><a class="anchor" href="#cpg_files" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cpg_files</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Where <em>path</em>'s <code>.cpg</code> may be: the table's own case first.</p>
+<h3 id="companions"><code>companions()</code><a class="anchor" href="#companions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">companions</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>The files read with the table <em>path</em>: its memo files and its <code>.cpg</code>,
+which a copy fetched from another drive or as root brings along.</p>
+<h3 id="cpg_codec"><code>cpg_codec()</code><a class="anchor" href="#cpg_codec" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cpg_codec</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The code page a <code>.cpg</code> names (<code>UTF-8</code>, <code>1251</code>, <code>CP1252</code>), as
+Python knows it; None for one it does not.</p>
+<h3 id="code_page_of"><code>code_page_of()</code><a class="anchor" href="#code_page_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">code_page_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">driver</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The code page the table <em>path</em> is in: what its <code>.cpg</code> says (a
+departure -- a shapefile's, where the byte is mostly 0), else what its
+language-driver byte <em>driver</em> says, else <a href="#codec"><code>CODEC</code></a>.</p>
+<h3 id="date_shown"><code>date_shown()</code><a class="anchor" href="#date_shown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">date_shown</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>YYYYMMDD</code> as <code>DD-MM-YYYY</code> (<code>DateToHuman</code>); blank stays blank.</p>
+<h3 id="date_stored"><code>date_stored()</code><a class="anchor" href="#date_stored" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">date_stored</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A <code>DD-MM-YYYY</code> typed back as <code>YYYYMMDD</code>; a two-digit year is this
+century's, as DN read one.  None for something that is not a date.</p>
+<h3 id="is_number"><code>is_number()</code><a class="anchor" href="#is_number" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_number</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>text</em> reads as a number (an empty one is 0, as <code>Val</code> read it).</p>
+<h3 id="number_stored"><code>number_stored()</code><a class="anchor" href="#number_stored" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">number_stored</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A number typed into a numeric field, right-aligned to its length with
+its decimals (<code>Str(R:Len:Dec)</code>); None for one that is not a number.</p>
+<h3 id="find"><code>find()</code><a class="anchor" href="#find" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">db</span><span class="p">:</span> <span class="n">DBFile</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">case</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">all_fields</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">record</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">work</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ContSearch</code>: the first cell after record <em>record</em> holding <em>text</em> --
+or before it, <em>backward</em> -- in the cursor's field (<em>field</em>) or in all of
+them; <code>(record, field)</code>, or None.</p>
+<p>DN started a record's fields from the wrong end, so that only one of
+them was looked at; here every one in the scope is, in order.  Any
+source with <code>fields</code>, <code>count</code>, <code>record</code> and <code>raw</code> will do -- a
+SQLite table too.  <em>work</em>, given, is told where it is and may stop it.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="codec"><code>CODEC</code><a class="anchor" href="#codec" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CODEC</span> <span class="o">=</span> <span class="s1">'cp437'</span>
+</code></pre>
+<p>The code page a table is read in when it says none: DN's English screen.</p>
+<h3 id="language_drivers"><code>LANGUAGE_DRIVERS</code><a class="anchor" href="#language_drivers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LANGUAGE_DRIVERS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="o">**</span><span class="nb">dict</span><span class="o">.</span><span class="n">fromkeys</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">21</span><span class="p">,</span> <span class="mi">24</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">27</span><span class="p">),</span> <span class="s1">'cp437'</span><span class="p">),</span> <span class="o">**</span><span class="nb">dict</span><span class="o">.</span><span class="n">fro</span><span class="o">...</span>
+</code></pre>
+<p>The language-driver byte (header offset 29) to the code page it names,
+from dBase's and FoxPro's tables -- the one-byte pages alone, which
+Shift+F6's box offers.  The Chinese, Japanese and Korean drivers (0x13,
+0x4D-0x4F, 0x78-0x7B) read as <a href="#codec"><code>CODEC</code></a>.</p>
+<h3 id="types"><code>TYPES</code><a class="anchor" href="#types" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TYPES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'N'</span><span class="p">:</span> <span class="s1">'Numeric'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">:</span> <span class="s1">'Character'</span><span class="p">,</span> <span class="s1">'M'</span><span class="p">:</span> <span class="s1">'Memo'</span><span class="p">,</span> <span class="s1">'L'</span><span class="p">:</span> <span class="s1">'Logical'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">:</span> <span class="s1">'Date'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p><code>TFieldListBox.GetText</code>'s type names.</p>
+<h3 id="date_width"><code>DATE_WIDTH</code><a class="anchor" href="#date_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DATE_WIDTH</span> <span class="o">=</span> <span class="mi">10</span>
+</code></pre>
+<p>Columns a date takes: <code>DD-MM-YYYY</code>, the panels' order.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="ansi.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="html.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/viewer/dbf.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

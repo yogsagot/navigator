@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.file_editor.edits - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/file_editor/edits.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/file_editor/edits.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.file_editor.edits</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="block.html">block</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="cursor.html">cursor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="drawing.html">drawing</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="edits.html" aria-current="page">edits</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="extending.html">extending</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="file_editor.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="line_format.html">line_format</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="mouse.html">mouse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="search.html">search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="switches.html">switches</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.file_editor.edits</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/file_editor/edits.py" rel="noopener" class="external"><code>navigator/widgets/editor/file_editor/edits.py</code></a></p>
+<p>Edits: typing and inserting, new lines, tabs, deleting, undo and redo, and the keys the table
+cannot name.</p>
+<p>A mixin of <a href="file_editor.html#fileeditor"><code>FileEditor</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and <code>checks</code> are in <code>file_editor.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="edits"><code>Edits</code><a class="anchor" href="#edits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Edits</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Edits: typing and inserting, new lines, tabs, deleting, undo and redo, and the keys the table</p>
+<h4 id="editsbracket_pairs"><code>Edits.BRACKET_PAIRS</code><a class="anchor" href="#editsbracket_pairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">BRACKET_PAIRS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'('</span><span class="p">:</span> <span class="s1">'()'</span><span class="p">,</span> <span class="s1">'{'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{}</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'['</span><span class="p">:</span> <span class="s1">'[]'</span><span class="p">}</span>
+</code></pre>
+<p><code>InputChar</code>'s three pairs.</p>
+<h4 id="edits_overwrites_blocks"><code>Edits._overwrites_blocks()</code><a class="anchor" href="#edits_overwrites_blocks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_overwrites_blocks</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>DN's <code>EdOpt and (ebfPbl + ebfObl) = ebfObl</code>: <em>Overwrite blocks</em> on and
+<em>Persistent blocks</em> off, the one pair under which an edit takes the block.</p>
+<h4 id="edits_cursor_in_block"><code>Edits._cursor_in_block()</code><a class="anchor" href="#edits_cursor_in_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cursor_in_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the cursor stands in the shown block, either end included.</p>
+<p>A stream block runs from its start to its end in the text; a column
+block is its rectangle, the column just past its right edge counting as
+that edge, where Shift+Right leaves the cursor.</p>
+<h4 id="edits_takes_block"><code>Edits._takes_block()</code><a class="anchor" href="#edits_takes_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_takes_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether an edit at the cursor replaces the block instead.</p>
+<p>DN's rule, <a href="#edits_overwrites_blocks"><code>_overwrites_blocks()</code></a>, and -- a departure, asked for --
+whenever the cursor stands in the block, whatever the setup says: what
+is typed or pasted there replaces it, and Del, Backspace or Enter there
+takes it, as a modern editor's selection does.</p>
+<h4 id="edits_block_off"><code>Edits._block_off()</code><a class="anchor" href="#edits_block_off" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_block_off</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>BlockOff</code>: with <em>Persistent blocks</em> off the block goes; on, it stays.</p>
+<h4 id="edits_begin_typed"><code>Edits._begin_typed()</code><a class="anchor" href="#edits_begin_typed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_begin_typed</span><span class="p">(</span><span class="n">merge</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>_begin()</code> what is typed or pasted: <code>InputChar</code>'s and <code>PasteBlock</code>'s
+<code>DeleteBlock</code> under <a href="#edits_overwrites_blocks"><code>_overwrites_blocks()</code></a>, then <code>BlockOff</code>.</p>
+<p>A block taken goes in the same undo group as what replaces it, and
+starts a group of its own rather than joining a run of typing before it.</p>
+<h4 id="edits_deleting_block"><code>Edits._deleting_block()</code><a class="anchor" href="#edits_deleting_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_deleting_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Del's <code>DeleteBlock</code> under <a href="#edits_takes_block"><code>_takes_block()</code></a>: the block alone.</p>
+<p>Otherwise the block goes (<code>BlockOff</code>, with <em>Persistent blocks</em> off)
+and Del deletes as ever.</p>
+<h4 id="edits_pad"><code>Edits._pad()</code><a class="anchor" href="#edits_pad" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_pad</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p>The cursor as a place in the text, blanks written up to it first.</p>
+<p>Turbo Vision's cursor may stand past a line's end; typing there fills
+the gap with blanks, which is what DN's <code>WorkString</code> held anyway.</p>
+<h4 id="editstype_text"><code>Edits.type_text()</code><a class="anchor" href="#editstype_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">type_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Characters typed at the cursor, inserted or over what is there.</p>
+<p>Typed at or past the right margin with <em>Auto wrap</em> on, the line then
+wraps (<a href="#edits_wrap"><code>_wrap()</code></a>), as <code>InputChar</code> called <code>SplitString</code> once
+<code>LastX &gt;= RightSide</code>.</p>
+<h4 id="edits_bracket_pair"><code>Edits._bracket_pair()</code><a class="anchor" href="#edits_bracket_pair" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_bracket_pair</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The pair <em>AutoBrackets</em> types for <em>text</em>, or None.</p>
+<p>Only in insert mode -- overwrite put the character alone -- and only at
+the line's end or before a blank (<code>LastX &gt;= WL</code> or a <code>&#x27; &#x27;</code> there), so
+a bracket typed in front of a word stays single.</p>
+<h4 id="edits_wrap"><code>Edits._wrap()</code><a class="anchor" href="#edits_wrap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_wrap</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SplitString</code>: the cursor's line split at the margin, an undo step of its own.</p>
+<h4 id="editsinsert_text"><code>Edits.insert_text()</code><a class="anchor" href="#editsinsert_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">insert_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A paste: line breaks become the file's own, the cursor after what went in.</p>
+<p>A departure, asked for: DN's <code>InsertBlock(..., On)</code> marked the paste and
+left the cursor at its start; here nothing is marked, as in a modern editor.</p>
+<p>Text a column block was copied as goes back in as a rectangle
+(<a href="#edits_insert_rectangle"><code>_insert_rectangle()</code></a>) -- and so does any text while <em>Vertical
+blocks</em> is on, cut at its breaks, as <code>InsertBlock</code> put every paste
+in under <code>VertBlock</code>.  In overwrite a rectangle's pieces replace
+their width of each line.</p>
+<h4 id="edits_insert_rectangle"><code>Edits._insert_rectangle()</code><a class="anchor" href="#edits_insert_rectangle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_insert_rectangle</span><span class="p">(</span><span class="n">pieces</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Each piece at the cursor's column, one line under another.</p>
+<p>Short lines are padded out to the column and lines are added past the
+text's end; a piece with nothing after it loses its padding.  The
+cursor stays at the top-left corner.</p>
+<h4 id="edits_put_rectangle"><code>Edits._put_rectangle()</code><a class="anchor" href="#edits_put_rectangle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_put_rectangle</span><span class="p">(</span><span class="n">pieces</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">col</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">replace</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#edits_insert_rectangle"><code>_insert_rectangle()</code></a>'s edits, inside a group the caller opened.</p>
+<p><em>replace</em> (overwrite) first takes each piece's width of its line from
+<em>col</em> on, as <code>InsertBlock</code>'s <code>Delete(S2, Delta.X+1, Length(S1))</code>.</p>
+<h4 id="editson_new_line"><code>Edits.on_new_line()</code><a class="anchor" href="#editson_new_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_new_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">NewLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>MakeEnter</code>.</p>
+<p>In overwrite, no split: the cursor to the next line's start, a line
+added past the last.  Inserting, the line is split at the cursor, the
+part kept losing its trailing blanks and the part moved down the line's
+last ones.  With <em>Autoindent</em> the moved part's leading blanks give way to
+the indent of the part kept -- of the whole line, if that part is blank
+-- and the cursor goes to it; without, it moves as it is and the cursor
+to its start.  A new line with nothing after its indent is left empty,
+the cursor waiting at the indent, as DN's trimmed it once left.  Tabs
+count as blanks in the trimming, as they do in the indent: DN, which
+expanded tabs, only ever had spaces to trim.</p>
+<p>A departure: with <em>Autoindent</em>, a line of nothing but blanks gives the
+cursor's column -- its own blanks up to the cursor, then the virtual
+columns past its end -- so Enter after Enter stays at the indent, where
+DN's had no text to take one from and went back to the start.  The new
+line is still left empty.</p>
+<p>Inserting with the cursor in the block, the block goes first and the
+break takes its place, one undo step (<a href="#edits_cursor_in_block"><code>_cursor_in_block()</code></a>, a
+departure).</p>
+<h4 id="edits_split_line"><code>Edits._split_line()</code><a class="anchor" href="#edits_split_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_split_line</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>MakeEnter</code>'s split at the cursor, inside a group the caller opened
+(see <a href="#editson_new_line"><code>on_new_line()</code></a>): the column the moved part's text starts in.</p>
+<h4 id="editson_duplicate_line"><code>Edits.on_duplicate_line()</code><a class="anchor" href="#editson_duplicate_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_duplicate_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DuplicateLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmDuplicateLine</code>: <code>FileLines^.AtInsert(LastY+1, GetLine(LastY))</code>, one undo
+step.  The copy is put after the line's own text, so the line keeps its
+ending and the copy takes the file's usual break before it.</p>
+<h4 id="editson_insert_line"><code>Edits.on_insert_line()</code><a class="anchor" href="#editson_insert_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_insert_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">InsertLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmInsLine</code>: <code>BlockOff</code>, then <code>MakeEnter</code> with the cursor put back.</p>
+<p>Inserting, Enter's split (<a href="#edits_split_line"><code>_split_line()</code></a>: the part kept losing
+its trailing blanks, the part moved its indent under <em>Autoindent</em>),
+the cursor staying where it was.  In overwrite <code>MakeEnter</code> splits
+nothing: on the last line an empty one is added after it, elsewhere
+nothing happens.  A block is let go, never taken (<code>BlockOff</code>).</p>
+<h4 id="editson_tab_key"><code>Edits.on_tab_key()</code><a class="anchor" href="#editson_tab_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_tab_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">TabKey</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>DoTab</code>: blanks to under the next word of the line above
+(<a href="../../../lib/editor/columns.html#smart_tab"><code>smart_tab()</code></a>) -- or, on the first
+line or past the end of the one above, <code>MakeTab</code>'s next stop; over
+them, not in, in overwrite.</p>
+<p>With the cursor in the block, ^K I by a tab stop instead
+(<a href="block.html#blockon_indent_block"><code>on_indent_block()</code></a>) -- a departure, asked for, as Shift+Tab is ^K U.</p>
+<h4 id="edits_overwrite_tab"><code>Edits._overwrite_tab()</code><a class="anchor" href="#edits_overwrite_tab" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_overwrite_tab</span><span class="p">(</span><span class="n">stop</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>InsertSpace</code> in overwrite: each column crossed inside the text made
+a blank -- a character crossed becomes as many blanks as it is wide,
+so the columns after it stay -- and past the end the cursor just goes
+on, nothing written, as DN's <code>Inc(LastX)</code> left it (the next
+character typed pads to it).</p>
+<h4 id="edits_tab_stop"><code>Edits._tab_stop()</code><a class="anchor" href="#edits_tab_stop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_tab_stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where Tab takes the cursor: under the line above as <code>DoTab</code> reads
+it, else the next multiple of the tab size (<code>MakeTab</code>).</p>
+<h4 id="edits_unindent"><code>Edits._unindent()</code><a class="anchor" href="#edits_unindent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unindent</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>MakeBack</code>'s <code>BackIndent</code>: back to the indent of a line above.</p>
+<p>Only on a line's first character -- blanks before the cursor and none
+under it -- or anywhere on an all-blank line, and not on the first line.
+The nearest line above with text and a narrower indent says how far;
+the blanks before the cursor become that many spaces, as DN wrote
+them.  No such line, and Backspace is the plain one.  A departure: a
+tab counts as indentation by its width, where DN had expanded tabs on
+loading and met only spaces.</p>
+<h4 id="editson_delete_back"><code>Edits.on_delete_back()</code><a class="anchor" href="#editson_delete_back" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_back</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteBack</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>MakeBack</code>: the character before the cursor, or the line break.</p>
+<p>In the line's leading blanks, under the Editor setup's <em>Backspace
+unindents</em>, <a href="#edits_unindent"><code>_unindent()</code></a> instead.  With the cursor in the block,
+the block alone (<a href="#edits_cursor_in_block"><code>_cursor_in_block()</code></a>, a departure); elsewhere it
+is not taken, and with <em>Persistent blocks</em> off only goes (<code>BlockOff; MakeBack</code>).</p>
+<h4 id="edits_overwrite_back"><code>Edits._overwrite_back()</code><a class="anchor" href="#edits_overwrite_back" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_overwrite_back</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>MakeBack</code> in overwrite: at column 0 nothing -- no join -- and
+otherwise the character before the cursor made blanks as wide as it
+(<code>udReplaceChar</code>), the cursor a column left.  A tab is blank already:
+the cursor alone moves.</p>
+<h4 id="editson_delete_char"><code>Edits.on_delete_char()</code><a class="anchor" href="#editson_delete_char" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_char</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteChar</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>MakeDel</code>: the character under the cursor, or join the next line.</p>
+<p>With <em>Overwrite blocks</em> on and <em>Persistent blocks</em> off, a marked block alone.</p>
+<h4 id="edits_join_next"><code>Edits._join_next()</code><a class="anchor" href="#edits_join_next" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_join_next</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>MakeDel</code> at a line's end: the next line joined on, blanks written up to the cursor first.</p>
+<h4 id="editson_delete_word_left"><code>Edits.on_delete_word_left()</code><a class="anchor" href="#editson_delete_word_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_word_left</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteWordLeft</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmDelWordLeft</code> (<code>MICROED.PAS:3160</code>): blanks, then the word before them, on this line alone.</p>
+<p>At column 0, after punctuation, or on an empty line it is Backspace (<code>MakeBack</code>), so it joins
+only at the line's start and takes one <code>.</code> at a time: <code>foo. |</code> keeps <code>foo.</code>.</p>
+<h4 id="editson_delete_word_right"><code>Edits.on_delete_word_right()</code><a class="anchor" href="#editson_delete_word_right" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_word_right</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteWordRight</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmDelWordRight</code>: the word and the blanks after it, or the line break.</p>
+<p>At a line's end (<code>MICROED.PAS:3140</code>) the next line is joined on and its leading blanks
+go with the break -- and an empty line joined leaves the end there, so the next is joined too.</p>
+<h4 id="editson_delete_line"><code>Edits.on_delete_line()</code><a class="anchor" href="#editson_delete_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmDeleteLine</code> (DN's <code>DeleteLine</code>, <code>MICROED.PAS:2389</code>): the line and its break, the
+cursor to its start; the last line is only emptied.  Presses on one line are one undo step,
+as <code>udDelLine</code> gathered them.</p>
+<h4 id="editson_delete_to_end"><code>Edits.on_delete_to_end()</code><a class="anchor" href="#editson_delete_to_end" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_delete_to_end</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DeleteToEnd</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmDeltoEOLN</code> (^Q^Y): the cursor's line deleted from the cursor to its end, as one undo step.</p>
+<h4 id="editson_undo"><code>Edits.on_undo()</code><a class="anchor" href="#editson_undo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_undo</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Undo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmUndo</code>: the last edit taken back, the cursor where it was made.</p>
+<h4 id="editson_redo"><code>Edits.on_redo()</code><a class="anchor" href="#editson_redo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_redo</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Redo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The cursor where the group redone ended, as other editors leave it.</p>
+<h4 id="editson_select_all"><code>Edits.on_select_all()</code><a class="anchor" href="#editson_select_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_select_all</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SelectAll</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The whole text as the block -- a departure: DN's editor had no
+<em>Select all</em>, and the context menu offers it as every editor's does.
+A column block, while vertical blocks are on, as wide as the widest
+line.</p>
+<h4 id="editson_key"><code>Edits.on_key()</code><a class="anchor" href="#editson_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A printable key typed at the cursor (<a href="#editstype_text"><code>type_text()</code></a>), and told to the text's extensions (a
+language server's trigger); Esc puts away the Find bar while its matches are lit.</p>
+<h4 id="editson_paste"><code>Edits.on_paste()</code><a class="anchor" href="#editson_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_paste</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PasteEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A bracketed paste inserted at the cursor (<a href="#editsinsert_text"><code>insert_text()</code></a>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="drawing.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="extending.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/file_editor/edits.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

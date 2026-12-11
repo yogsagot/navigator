@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.testing - Navigator</title>
+<meta name="description" content="Source: navigator/testing.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/testing.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.testing</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="settings.html">settings</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="testing.html" aria-current="page">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.testing</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/testing.py" rel="noopener" class="external"><code>navigator/testing.py</code></a></p>
+<p>Driving Navigator in a test: a terminal that records, actions run once the
+loop is live, waits that fail instead of hanging -- and, for a plugin's own
+tests, a sandbox and the plugin loaded the way Navigator loads it.</p>
+<p>Navigator's own suite imports these (<code>tests/conftest.py</code>); a plugin's tests
+import them from here, with whatever test runner they use:</p>
+<pre class="code" dir="ltr"><code>from pathlib import Path
+
+from navigator.testing import Sandbox, Until, plugin_app, run_app
+
+PACKAGE = Path(__file__).resolve().parent.parent / &quot;navigator_plugin_hello&quot;
+
+def test_the_menu_item(tmp_path):
+    with Sandbox(tmp_path):
+        app = plugin_app(PACKAGE)
+        run_app(app, [Until(lambda a: a.plugins.get(&quot;hello&quot;).state == &quot;started&quot;), ...])
+</code></pre>
+<p>Nothing here needs pytest.  The application takes over a real tty, which a
+test cannot provide, so it runs against <a href="#faketerminal"><code>FakeTerminal</code></a> and is driven
+with <code>Application.post_event</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="faketerminal"><code>FakeTerminal</code><a class="anchor" href="#faketerminal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FakeTerminal</span>
+</code></pre>
+<p>A terminal that records what would have been written.</p>
+<p><code>frames</code> holds one entry per flush, so its length is the number of
+repaints the application actually performed.</p>
+<h4 id="faketerminal__init__"><code>FakeTerminal.__init__()</code><a class="anchor" href="#faketerminal__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="faketerminalstart"><code>FakeTerminal.start()</code><a class="anchor" href="#faketerminalstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record that the application started the terminal.</p>
+<h4 id="faketerminalstop"><code>FakeTerminal.stop()</code><a class="anchor" href="#faketerminalstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record that the application stopped the terminal.</p>
+<h4 id="faketerminalsuspend"><code>FakeTerminal.suspend()</code><a class="anchor" href="#faketerminalsuspend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">suspend</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record that the terminal was handed to a child program.</p>
+<h4 id="faketerminalresume"><code>FakeTerminal.resume()</code><a class="anchor" href="#faketerminalresume" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resume</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record that the terminal came back from a child program.</p>
+<h4 id="faketerminalwrite_bytes"><code>FakeTerminal.write_bytes()</code><a class="anchor" href="#faketerminalwrite_bytes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_bytes</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep <em>data</em>, written raw, in <code>relayed</code>.</p>
+<h4 id="faketerminalset_title"><code>FakeTerminal.set_title()</code><a class="anchor" href="#faketerminalset_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_title</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep the window title asked for in <code>title</code>.</p>
+<h4 id="faketerminalbell"><code>FakeTerminal.bell()</code><a class="anchor" href="#faketerminalbell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bell</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Count a bell in <code>bells</code>.</p>
+<h4 id="faketerminalset_clipboard"><code>FakeTerminal.set_clipboard()</code><a class="anchor" href="#faketerminalset_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_clipboard</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep what was copied in <code>clipboard</code>, as <code>(text, primary)</code>.</p>
+<h4 id="faketerminalnotify"><code>FakeTerminal.notify()</code><a class="anchor" href="#faketerminalnotify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">notify</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Keep the notification in <code>notifications</code>; always shown.</p>
+<h4 id="faketerminalquery_clipboard"><code>FakeTerminal.query_clipboard()</code><a class="anchor" href="#faketerminalquery_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">query_clipboard</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep the clipboard read asked for in <code>clipboard_queries</code>.</p>
+<h4 id="faketerminalread"><code>FakeTerminal.read()</code><a class="anchor" href="#faketerminalread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Nothing: no key ever arrives this way.</p>
+<h4 id="faketerminalwrite"><code>FakeTerminal.write()</code><a class="anchor" href="#faketerminalwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Hold <em>text</em> until the next <a href="#faketerminalflush"><code>flush()</code></a>.</p>
+<h4 id="faketerminalflush"><code>FakeTerminal.flush()</code><a class="anchor" href="#faketerminalflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make what was written since the last flush one entry of <code>frames</code>.</p>
+<h4 id="faketerminalpainted"><code>FakeTerminal.painted</code><a class="anchor" href="#faketerminalpainted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">painted</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Everything painted so far, as one string.</p>
+<h3 id="until"><code>Until</code><a class="anchor" href="#until" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Until</span>
+</code></pre>
+<p>A <code>run_app</code> action that waits until <code>predicate(app)</code> holds.</p>
+<p>For work that runs on a thread -- a file read, a search -- whose end is
+not a fixed number of steps away.  Fails the test if <em>timeout</em> passes
+first, rather than letting the next action act too soon.</p>
+<h4 id="until__init__"><code>Until.__init__()</code><a class="anchor" href="#until__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">predicate</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="sandbox"><code>Sandbox</code><a class="anchor" href="#sandbox" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Sandbox</span>
+</code></pre>
+<p>What a plugin's test needs so that it touches nothing of the user's:
+every XDG directory under <em>base</em> (<code>navigator.ini</code>, the store, the
+caches, the Trash), the default settings, an empty in-memory database,
+English, no hook subscriber, an empty Undo -- put back as they were on
+the way out.  A context manager:</p>
+<pre class="code" dir="ltr"><code>with Sandbox(tmp_path):
+    ...
+</code></pre>
+<p>It is what Navigator's own suite does around every test (<code>tests/conftest.py</code>),
+for a test runner of the plugin's choosing.</p>
+<h4 id="sandboxxdg"><code>Sandbox.XDG</code><a class="anchor" href="#sandboxxdg" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">XDG</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'CONFIG'</span><span class="p">,</span> <span class="s1">'DATA'</span><span class="p">,</span> <span class="s1">'CACHE'</span><span class="p">,</span> <span class="s1">'STATE'</span><span class="p">)</span>
+</code></pre>
+<h4 id="sandbox__init__"><code>Sandbox.__init__()</code><a class="anchor" href="#sandbox__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">base</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_listed"><code>_listed()</code><a class="anchor" href="#_listed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_listed</span><span class="p">(</span><span class="n">app</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>No panel has a read in flight: every directory moved to, re-read or
+re-sorted is listed.  A local listing normally lands within <code>SCAN_GRACE</code>
+in the step that asked for it; on a loaded machine it lands later.</p>
+<h3 id="run_app"><code>run_app()</code><a class="anchor" href="#run_app" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">actions</span><span class="o">=</span><span class="p">(),</span> <span class="o">*</span><span class="p">,</span> <span class="n">settle</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">0.02</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>Run <em>app</em> until it exits, applying <em>actions</em> once the loop is live.</p>
+<p>Each action is either an <a href="../navkit/events.html#event"><code>Event</code></a> to post, an
+<a href="#until"><code>Until</code></a> to wait on, or a callable taking the application.  The
+application is asked to exit after the last action unless it already
+stopped on its own.</p>
+<p><em>timeout</em> is how long a stuck loop is given before the test fails: five
+seconds over what the driver spends by design -- a <em>settle</em> after every
+step, and each <a href="#until"><code>Until</code></a>'s own wait -- unless given.  It was a flat
+five once, and two hundred keys' settles were four of them: a loaded
+machine took the fifth and the test failed with nothing wrong.</p>
+<h3 id="awaited"><code>awaited()</code><a class="anchor" href="#awaited" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">awaited</span><span class="p">(</span><span class="n">coro</span><span class="p">)</span>
+</code></pre>
+<p>Run one awaitable to completion, for a test calling a handler directly.</p>
+<p>Every event handler is <code>async def</code>, so a test that reaches past the
+event loop -- <code>awaited(root.dispatch_key(KeyEvent(&quot;a&quot;)))</code> -- needs a loop
+of its own.  <code>asyncio.run</code> rather than a pytest plugin: the project
+carries one runtime dependency and pytest alone for development, and this
+is one line.</p>
+<h3 id="wait_until"><code>wait_until()</code><a class="anchor" href="#wait_until" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">wait_until</span><span class="p">(</span><span class="n">predicate</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Inside a test's own coroutine: wait until <em>predicate</em> holds -- a box
+up, a box gone, a caption painted -- rather than sleeping a guessed time,
+which a loaded machine outlasts.  <code>AssertionError</code> after <em>timeout</em>.</p>
+<h3 id="handled"><code>handled()</code><a class="anchor" href="#handled" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">handled</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every event <a href="../navkit/app/focus.html#focuspost_event"><code>Application.post_event()</code></a> queued handled and painted
+(<code>Application.busy</code>): what to wait for when a key is meant to change
+nothing new -- a dialog staying up, a mark toggled -- so there is no state
+to wait for.  Not work an event only started: a box a handler spawns
+opens later, so wait for the box itself (<a href="#wait_until"><code>wait_until()</code></a>).</p>
+<h3 id="started"><code>started()</code><a class="anchor" href="#started" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">started</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="o">*</span><span class="n">panels</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A test driving <code>run_async</code> itself: the application running and
+painted once, and each of <em>panels</em> done reading its directory (its rows
+there, <code>scanning</code> off) -- what a guessed sleep after starting the loop
+stood for, and what a test putting the cursor on a file next needs.</p>
+<h3 id="settle"><code>settle()</code><a class="anchor" href="#settle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">settle</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run the effects a change has queued, as the event loop would.</p>
+<p>Only needed by tests that drive a widget's model directly: with no
+application running, nothing is draining the shared scheduler, so a
+deferred reaction such as rescanning a directory has not happened yet.</p>
+<h3 id="plugin_app"><code>plugin_app()</code><a class="anchor" href="#plugin_app" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plugin_app</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span><span class="o">=</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">30</span><span class="p">),</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">strict</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A <code>Navigator</code> on a <a href="#faketerminal"><code>FakeTerminal</code></a> of <em>size</em>, with the plugin
+whose package is <em>package</em> (the directory holding its <code>plugin.toml</code>)
+found and registered by Navigator's own loader -- started, and stopped,
+by <a href="#run_app"><code>run_app()</code></a> as Navigator does.  Its panels open on <em>directory</em>
+(else the package's parent).  With <em>strict</em>, a
+plugin that did not register is <code>AssertionError</code> with the loader's
+reason.  Use it inside a <a href="#sandbox"><code>Sandbox</code></a>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="idle"><code>IDLE</code><a class="anchor" href="#idle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">IDLE</span> <span class="o">=</span> <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">_tasks</span><span class="p">)</span>
+</code></pre>
+<h3 id="listed"><code>LISTED</code><a class="anchor" href="#listed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LISTED</span> <span class="o">=</span> <span class="n">Until</span><span class="p">(</span><span class="n">_listed</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="settings.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="widgets/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/testing.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

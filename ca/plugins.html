@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="ca" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connectors - Navigator</title>
+<meta name="description" content="Un connector és codi escrit per algú que no són els autors del Navigator, que el Navigator carrega quan s&#x27;inicia. Un connector pot afegir ordres, elements de menú, finestres, paràmetres, columnes...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Connectors</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">C</span>ontingut</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstal·lació</a>
+    <a href="../dev/guides/ca/index.html"><span class="hot">G</span>uies</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferència</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>lengua</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="plugins.html" lang="ca" aria-current="true">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">T</span>ipus de lletra</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> El tipus de lletra monoespai del sistema</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contingut</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contingut">
+    <div class="frame">
+      <p class="caption">Contingut</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Ajuda del Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fitxers i directoris</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Plafons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operacions amb fitxers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arxius</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Comparació</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Arbres de directoris</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Llocs que no són el disc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Treballar com a root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Connexions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Marcadors</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Mirar fitxers i canviar-los</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">El visualitzador</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">L&#x27;editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Treballar amb Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">La línia d&#x27;ordres i la consola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Iniciar Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Finestres</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Quadres de diàleg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Copiar i enganxar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Configuració</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tecles i colors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">El menú d&#x27;usuari i les associacions de fitxers</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Connectors</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#on-afegeixen-els-connectors-als-men%C3%BAs">On afegeixen els connectors als menús</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#els-connectors-propis-del-navigator">Els connectors propis del Navigator</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#el-quadre-connectors">El quadre Connectors</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#quan-un-connector-falla">Quan un connector falla</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#el-cat%C3%A0leg">El catàleg</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#installar-des-dun-fitxer">Instal·lar des d&#x27;un fitxer</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#des-de-la-l%C3%ADnia-dordres">Des de la línia d&#x27;ordres</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#on-es-guarden-els-connectors">On es guarden els connectors</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Eines</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">La calculadora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Utilitats</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">El joc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Ajuda sobre l&#x27;ajuda</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Connectors</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Client de l&#x27;API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Client IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Llista de processos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Mides dels directoris</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projectes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Serveis</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Servidors de llenguatge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Visualització dividida</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Xifratge</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ca" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Connectors</h1>
+<article>
+<p>Un connector és codi escrit per algú que no són els autors del Navigator, que el Navigator carrega quan s'inicia.
+Un connector pot afegir ordres, elements de menú, finestres, paràmetres, columnes del plafó, connexions i formats
+d'arxiu, o refusar una operació (un connector pot impedir que s'esborrin certs fitxers, per exemple). Els connectors
+no formen part del DOS Navigator, que no en tenia cap.</p>
+<p><strong>Un connector s'executa amb els vostres drets</strong>: pot llegir i canviar tot el que podeu llegir i canviar vós.
+Instal·leu connectors del catàleg, els connectors del qual algú ha llegit, o de persones de qui us fieu.</p>
+<p>Qualsevol canvi en els connectors té efecte la propera vegada que s'inicia el Navigator. El Navigator mai no carrega
+ni descarrega un connector mentre s'executa.</p>
+<h2 id="on-afegeixen-els-connectors-als-menús">On afegeixen els connectors als menús<a class="anchor" href="#on-afegeixen-els-connectors-als-men%C3%BAs" aria-hidden="true">§</a></h2>
+<p>Els connectors no allarguen els menús del Navigator. Un joc és a <code>≡ &gt; Jocs</code>, que ocupa el lloc de <em>Joc</em> un cop
+instal·lat un connector de joc, amb el joc propi del Navigator en primer lloc. El que un connector afegeix a un altre
+menú és al submenú <em>Connectors</em> d'aquell menú (<code>Utilitats &gt; Connectors</code>, <code>Disc &gt; Connectors</code>), igual que el que
+afegeix a un menú del clic dret és al submenú <em>Connectors</em> d'aquell menú. Cadascun apareix només quan algun
+connector hi ha posat alguna cosa.</p>
+<p>Una funció que formava part del Navigator abans de convertir-se en un dels <a href="#els-connectors-propis-del-navigator">connectors propis del
+Navigator</a> conserva el seu lloc antic: <em>Fitxer &gt; Projectes</em>, <em>Fitxer &gt;
+Codificació &gt; Xifratge</em>, <em>Editor &gt; Opcions &gt; Visualització dividida</em>, <em>Editor &gt; Servidor de llenguatge</em>, <em>Disc &gt; Mida dels directoris</em>, i les entrades d'<em>Utilitats &gt; Enllaç</em> i d'<em>Utilitats &gt;
+Intèrpret remot</em>.</p>
+<h2 id="els-connectors-propis-del-navigator">Els connectors propis del Navigator<a class="anchor" href="#els-connectors-propis-del-navigator" aria-hidden="true">§</a></h2>
+<p>Els autors del Navigator també escriuen aquests connectors, però no formen part dels paquets del Navigator:
+instal·leu-ne un des del <a href="#el-cat%C3%A0leg">catàleg</a> o amb <code>nav plugin install ID</code>. Un cop instal·lat, el seu manual
+apareix a <em>Connectors</em>, al final del sumari de l'Ajuda.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Connector</th>
+<th>Què afegeix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>Servidors FTP i FTPS, recursos compartits de Windows i Samba, Amazon S3 i emmagatzematge compatible, i tots els remots que té rclone</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Contenidors de Docker i Podman, dispositius Android per adb, pods de Kubernetes</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument i altres, mostrats com a pàgina amb <kbd>F3</kbd></td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Fitxer &gt; Codificació &gt; Xifratge</em>, amb GnuPG o age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Disc &gt; Mida dels directoris</em>: què ocupa l'espai dins d'un directori</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Editor &gt; Opcions &gt; Visualització dividida</em>: Mostra un text Markdown o HTML processat al seu costat</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Editor &gt; Servidor de llenguatge</em>: Obre el text al servidor de llenguatge que lsp.ini hi indica</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Utilitats &gt; Connectors &gt; Client de l'API</em>: peticions HTTP enviades i desades com ho fa Bruno, amb entorns i historial; importació de Postman, OpenAPI i cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Utilitats &gt; Connectors &gt; Client IRC</em>: IRC a la manera de mIRC, una pestanya per a cada canal i conversa privada, amb registres i transferències de fitxers per DCC</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Fitxer &gt; Projectes</em>: l'arbre d'una carpeta al costat de l'editor, els seus fitxers en pestanyes</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>La llista de processos i el monitor del sistema; els serveis del sistema</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>El registre, les comissions i les branques de git; lletres d'estat per a git, Mercurial, Subversion i Jujutsu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El catàleg recull la resta: còpies de seguretat, instantànies, caixes fortes, etiquetes, fotos, música, eines de
+PDF, un reproductor de música, tasques de cron, una compartició web, un assistent i jocs.</p>
+<h2 id="el-quadre-connectors">El quadre Connectors<a class="anchor" href="#el-quadre-connectors" aria-hidden="true">§</a></h2>
+<p><code>Opcions &gt; Connectors</code> llista tots els connectors, amb la seva versió i el seu estat:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Estat</th>
+<th>Què vol dir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>En execució</td>
+<td>Carregat i funcionant</td>
+</tr>
+<tr>
+<td>Desactivat</td>
+<td>Desactivat; el Navigator no el carrega</td>
+</tr>
+<tr>
+<td>Ha fallat</td>
+<td>Ha generat un error en carregar-se o iniciar-se, i s'ha deixat fora. Les línies sota la llista diuen per què, primer; <a href="#quan-un-connector-falla"><code>Per què</code></a> mostra l'informe sencer</td>
+</tr>
+<tr>
+<td>D'un altre Navigator</td>
+<td>S'ha escrit per a una altra versió del Navigator, o de la seva interfície de connectors, i no es carrega</td>
+</tr>
+<tr>
+<td>Activat en reiniciar, Desactivat en reiniciar, Suprimit en reiniciar, <em>versió</em> en reiniciar</td>
+<td>Un canvi que espera que el Navigator s'iniciï de nou</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Les línies sota la llista tracten del connector sota el cursor: per què ha fallat o s'ha deixat fora, si és el cas,
+després la seva descripció, la categoria i les etiquetes, i després d'on ve: instal·lat pel Navigator, instal·lat
+amb pip, o un directori a <code>plugins/</code> al costat de <code>navigator.ini</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Botó</th>
+<th>Què fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activa, Desactiva</td>
+<td>Activa o desactiva el connector a partir del proper inici. S'escriu a <code>navigator.ini</code>, sota <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Suprimeix</td>
+<td>Suprimeix un connector que ha instal·lat el Navigator, i pregunta si també cal suprimir-ne els paràmetres, les taules a la base de dades i els fitxers. Un connector instal·lat amb pip se suprimeix amb pip; un de <code>plugins/</code>, esborrant-ne el directori</td>
+</tr>
+<tr>
+<td>Instal·la</td>
+<td>Instal·la un connector des d'un fitxer o una adreça (vegeu més avall)</td>
+</tr>
+<tr>
+<td>Catàleg</td>
+<td>Obre el <a href="#el-cat%C3%A0leg">catàleg</a></td>
+</tr>
+<tr>
+<td>Paràmetres</td>
+<td>Obre la pàgina del connector a <code>Opcions &gt; Configuració</code>, per a un connector en execució que en tingui</td>
+</tr>
+<tr>
+<td>Per què</td>
+<td>Per a un connector que ha fallat o s'ha deixat fora: <a href="#quan-un-connector-falla">per què</a>, sencer</td>
+</tr>
+<tr>
+<td>Reinicia</td>
+<td>Torna a iniciar el Navigator, conservant les finestres de l'escriptori, perquè els canvis tinguin efecte. Pregunta pels textos no desats i la feina en segon pla com en sortir</td>
+</tr>
+<tr>
+<td>Tanca</td>
+<td>Tanca el quadre. El que han fet els botons es conserva</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="quan-un-connector-falla">Quan un connector falla<a class="anchor" href="#quan-un-connector-falla" aria-hidden="true">§</a></h2>
+<p><code>Per què</code> obre un quadre amb el motiu pel qual ha fallat el connector i, a sota, l'informe que el Navigator ha
+escrit a <code>errors.log</code> (al costat de la seva base de dades) quan el connector ha generat un error mentre s'importava,
+es registrava o s'iniciava: l'error i les línies de codi d'on ve, l'última línia l'error mateix. <code>Copia</code> posa el
+motiu i l'informe al porta-retalls, per enviar-los a qui mantingui el connector. Un connector deixat fora abans
+que se n'executés cap codi (no s'ha pogut llegir el seu <code>plugin.toml</code>, o és per a un altre Navigator) no té
+informe: el motiu és tot el que hi ha.</p>
+<p>Motius habituals:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Motiu</th>
+<th>Què cal fer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>El connector necessita una biblioteca que no està instal·lada. Reinstal·leu-lo des del catàleg, que instal·la el que necessita, o instal·leu la biblioteca</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Un punt d'entrada anomena un paquet que Python no troba: un connector suprimit amb pip però no del tot. Reinstal·leu-lo o suprimiu-lo amb pip</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>Dos connectors tenen el mateix id; es carrega el primer que es troba i l'altre es deixa fora</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="el-catàleg">El catàleg<a class="anchor" href="#el-cat%C3%A0leg" aria-hidden="true">§</a></h2>
+<p><code>Catàleg</code> llegeix l'índex de connectors, la llista dels connectors que han llegit els mantenidors del Navigator, i
+els mostra en una graella tan gran com permet la pantalla. Escriviu a <code>Cerca</code> (o simplement escriviu a la graella)
+per quedar-vos amb els connectors que tenen cada paraula escrita al nom, la descripció o les etiquetes. <code>Categoria</code>
+es queda amb els d'un tipus: fitxers i unitats, visors i documents, desenvolupament, sistema, multimèdia,
+productivitat, IA, jocs, o tots. Cada fila mostra:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>Què mostra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Estat</td>
+<td><em>Instal·lat</em>, <em>Actualització</em> (ha sortit una versió més nova que la vostra), <em>No disponible</em> (cap versió no és adequada per a aquest Navigator, Python o ordinador), o res: no instal·lat</td>
+</tr>
+<tr>
+<td>Connector, Nom</td>
+<td>L'id del connector i el seu nom</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>De quin tipus és el connector (en una pantalla prou ampla; si no, es mostra sota la graella)</td>
+</tr>
+<tr>
+<td>Darrera</td>
+<td>La seva versió més nova adequada per a aquest Navigator, Python i ordinador</td>
+</tr>
+<tr>
+<td>Instal·lat</td>
+<td>La versió que teniu, si en teniu</td>
+</tr>
+<tr>
+<td>Descripció</td>
+<td>Què fa (en una pantalla prou ampla; si no, es mostra sota la graella)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Els connectors instal·lats es dibuixen amb el color de ressaltat de la llista, les actualitzacions en negreta, i els
+no disponibles atenuats. Feu clic al títol d'una columna per ordenar-hi, i de nou per invertir l'ordre. La línia
+sobre la graella compta els connectors llistats, quants n'hi ha d'instal·lats i quants tenen una actualització.
+Sota la graella hi ha la descripció del connector del cursor, la seva categoria i etiquetes, i què n'hi ha
+d'instal·lat.</p>
+<p>El botó del costat diu què farà: <code>Instal·la</code> instal·la la versió adequada més nova, <code>Actualitza</code> substitueix la
+vostra versió per aquesta, i hi diu <code>Instal·lat</code> (i no fa res) quan teniu la darrera. Fer doble clic en una fila, o
+<kbd>Enter</kbd> a sobre, fa el mateix. El catàleg es queda obert, i la seva fila passa a <em>Instal·lat</em>, de manera que podeu
+continuar amb el connector següent. <code>Actualitza-ho tot</code>, a dalt, actualitza tots els connectors que tenen una
+actualització, l'un rere l'altre sota una barra de progrés; <code>Cancel·la</code> s'atura quan s'acaba el connector que
+s'està instal·lant, i un connector que falla s'indica al final mentre la resta s'actualitza igualment. El que s'ha
+instal·lat s'executa a partir del proper inici del Navigator: tancar el catàleg torna al quadre Connectors, on ho fa
+<code>Reinicia</code>.</p>
+<p>Cada connector i cada biblioteca que necessita es baixen i es comproven amb la suma de verificació que dona
+l'índex; un fitxer que no coincideix es refusa. L'índex està signat, i el Navigator en comprova la signatura quan
+<code>gpg</code> està instal·lat. Quan la línia del peu del catàleg diu que l'índex no està verificat, el Navigator no l'ha
+pogut comprovar, i es refia de la connexió segura i de les sumes de verificació.</p>
+<h2 id="installar-des-dun-fitxer">Instal·lar des d'un fitxer<a class="anchor" href="#installar-des-dun-fitxer" aria-hidden="true">§</a></h2>
+<p><code>Instal·la</code> demana el wheel d'un connector (un fitxer <code>.whl</code>), un <code>.zip</code> del seu paquet, o una adreça <code>https://</code>
+de qualsevol dels dos. Ningú no ha revisat un connector instal·lat d'aquesta manera, així que el Navigator pregunta
+abans d'instal·lar-lo.</p>
+<h2 id="des-de-la-línia-dordres">Des de la línia d'ordres<a class="anchor" href="#des-de-la-l%C3%ADnia-dordres" aria-hidden="true">§</a></h2>
+<p>L'ordre <code>nav plugin</code> fa el mateix sense obrir el Navigator:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    tots els connectors i el seu estat
+nav plugin search WORDS            els connectors del catàleg amb aquestes paraules (--category ID: d&#x27;un tipus)
+nav plugin install NAME            un connector del catàleg (NAME==VERSION per a una versió concreta)
+nav plugin install FILE.whl        un connector des d&#x27;un fitxer o una adreça https://, després de preguntar
+nav plugin update                  versions més noves del que ha instal·lat el catàleg
+nav plugin disable NAME            i enable
+nav plugin remove NAME             --purge també en suprimeix els paràmetres, les taules i els fitxers
+nav plugin info NAME               què diu el connector de si mateix, i on és
+</code></pre>
+<p><code>nav --no-plugins</code> inicia el Navigator sense cap connector, cosa que ajuda quan un connector impedeix que el
+Navigator funcioni.</p>
+<h2 id="on-es-guarden-els-connectors">On es guarden els connectors<a class="anchor" href="#on-es-guarden-els-connectors" aria-hidden="true">§</a></h2>
+<p>El Navigator guarda els connectors que instal·la a <code>~/.local/share/navigator/plugins/</code> (sota <code>$XDG_DATA_HOME</code> quan
+està definida), i els fitxers propis d'un connector a <code>~/.local/share/navigator/plugin-data/</code>. El Navigator no
+carrega cap connector d'un directori que pugui canviar un altre usuari. Les pàgines d'ajuda d'un connector apareixen
+a la pàgina de sumari d'aquesta ajuda, a <em>Connectors</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ajuda</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instal·lació</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Anterior</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Següent</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ca/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Codi font</a>
+</footer>
+</body>
+</html>

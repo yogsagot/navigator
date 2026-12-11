@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.stylesheet - Navigator</title>
+<meta name="description" content="Source: navkit/stylesheet.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/stylesheet.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.stylesheet</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html" aria-current="page">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.stylesheet</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/stylesheet.py" rel="noopener" class="external"><code>navkit/stylesheet.py</code></a></p>
+<p>The stylesheet language and its lookup engine.</p>
+<p>A <code>.nss</code> file is CSS in shape -- selectors, a brace-delimited block of
+declarations, a cascade ordered by specificity -- resolving to the
+<a href="style.html#style"><code>Style</code></a> values <a href="style.html"><code>navkit.style</code></a> defines.  What it is
+<em>not</em> is CSS in scope: there is no layout here, so every declaration either
+names a field of <code>Style</code> or names a property the widget itself interprets.</p>
+<p><code>navkit.DESIGN</code> records why each of those decisions went the way it did.
+The parts worth knowing to read this module:</p>
+<ul>
+<li><strong>Declarations cascade per property, not per rule.</strong>  Sorting the matching
+rules by <code>(specificity, order)</code> and updating a dict in that order is the
+whole of it, because a later update overwrites only the keys it carries.</li>
+<li><strong>Variables are substituted, not looked up.</strong>  They merge across sheets in
+load order and are resolved into the rule values here, so nothing downstream
+ever sees a <code>$name</code>.</li>
+<li><strong>A part is not a widget.</strong>  <code>Panel::row</code> styles something a widget paints
+itself; the widget supplies the part's state when it asks, because it is the
+only thing that knows a row is selected.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="stylesheeterror"><code>StylesheetError</code><a class="anchor" href="#stylesheeterror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StylesheetError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>A stylesheet could not be read.  Carries the source line.</p>
+<h4 id="stylesheeterror__init__"><code>StylesheetError.__init__()</code><a class="anchor" href="#stylesheeterror__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">message</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;stylesheet&gt;'</span><span class="p">)</span>
+</code></pre>
+<h3 id="propertyspec"><code>PropertySpec</code><a class="anchor" href="#propertyspec" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PropertySpec</span>
+</code></pre>
+<p>What a sheet is allowed to <em>say</em> about one widget property.</p>
+<p>Not what it means, and not what it falls back to.  A default belongs to the
+widget class that declared it, and two classes may sensibly disagree about
+one -- a dialog framed <code>double</code> where a plain widget is framed <code>single</code>
+-- while both accept exactly the same four words from a sheet.  This
+registry is global, so it holds only the half every declaration of a key
+has to agree on.</p>
+<p>The type is the default's own rather than a thing separately spelled --
+<code>StyleProperty(0)</code> takes a number and <code>StyleProperty(&quot;auto&quot;)</code> a keyword
+-- which is the inference navml's <code>property</code> directive already makes from
+its right-hand side.  <code>kind</code> of <code>None</code> means nothing was said about the
+type, which is what the bare <a href="#register_property"><code>register_property()</code></a> leaves behind.</p>
+<h4 id="propertyspeckind"><code>PropertySpec.kind</code><a class="anchor" href="#propertyspeckind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">type</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="propertyspecvalues"><code>PropertySpec.values</code><a class="anchor" href="#propertyspecvalues" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">values</span><span class="p">:</span> <span class="nb">frozenset</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="propertyspecof"><code>PropertySpec.of()</code><a class="anchor" href="#propertyspecof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">default</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">values</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PropertySpec</span>
+</code></pre>
+<p>A spec typed after <em>default</em> (untyped when None), limited to <em>values</em> when given; raises
+<code>ValueError</code> if the default is not one of them.</p>
+<h3 id="styleproperty"><code>StyleProperty</code><a class="anchor" href="#styleproperty" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StyleProperty</span>
+</code></pre>
+<p>A declaration about a widget that <a href="style.html#style"><code>Style</code></a> cannot hold.</p>
+<p>A border character set is the first of them: it produces no SGR sequence
+and is meaningless for the overwhelming majority of cells, so it is an
+input to a drawing operation rather than an appearance a cell can carry --
+see <em>Widget properties</em> in <code>navkit/DESIGN.md</code>.  It is still stylable,
+and this is how a widget says so:</p>
+<pre class="code" dir="ltr"><code>class Panel(Widget):
+    icons = StyleProperty(&quot;auto&quot;, values=(&quot;auto&quot;, &quot;none&quot;))
+</code></pre>
+<p>Three facts that were in three places -- the name, in a module-level
+<code>register_property</code> call; the default, at the read site; the vocabulary,
+implied by whatever the read site compared against -- are one line beside
+the widget that reads them.  The name comes from the attribute, and
+<code>__set_name__</code> registers it, so a sheet may not name a property no
+widget declares and a widget cannot declare one the parser has not been
+told about.</p>
+<p>The type is the default's own: <code>StyleProperty(0)</code> takes a number,
+<code>StyleProperty(True)</code> a flag, <code>StyleProperty(&quot;auto&quot;)</code> a keyword, and
+<code>values</code> narrows that further to a fixed vocabulary.  Both halves are
+then checked where the declaration is read, with its <code>.nss</code> line.</p>
+<p>Reading is the cascade's answer, so it inherits nothing and changes with
+the sheet; writing raises, because a stylable property is authored in a
+sheet or in <code>inline_style</code> and nowhere else.</p>
+<h4 id="styleproperty__init__"><code>StyleProperty.__init__()</code><a class="anchor" href="#styleproperty__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">default</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">values</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h3 id="compound"><code>Compound</code><a class="anchor" href="#compound" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Compound</span>
+</code></pre>
+<p>One compound selector -- <code>Panel#left.wide:active::row:selected</code>.</p>
+<p>Everything before <code>::</code> constrains the widget, everything after it
+constrains the part, which is why the two sets of classes and states are
+kept apart rather than merged.</p>
+<h4 id="compoundtype_name"><code>Compound.type_name</code><a class="anchor" href="#compoundtype_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">type_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="compoundname"><code>Compound.name</code><a class="anchor" href="#compoundname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="compoundclasses"><code>Compound.classes</code><a class="anchor" href="#compoundclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">classes</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h4 id="compoundstates"><code>Compound.states</code><a class="anchor" href="#compoundstates" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">states</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h4 id="compoundpart"><code>Compound.part</code><a class="anchor" href="#compoundpart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">part</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="compoundpart_classes"><code>Compound.part_classes</code><a class="anchor" href="#compoundpart_classes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">part_classes</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h4 id="compoundpart_states"><code>Compound.part_states</code><a class="anchor" href="#compoundpart_states" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">part_states</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h4 id="compoundnegated"><code>Compound.negated</code><a class="anchor" href="#compoundnegated" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">negated</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Compound</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>One compound per <code>:not(...)</code> written before the <code>::part</code>, each
+of which must fail to match the widget.</p>
+<h4 id="compoundpart_negated"><code>Compound.part_negated</code><a class="anchor" href="#compoundpart_negated" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">part_negated</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Compound</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>One per <code>:not(...)</code> written after it.  These hold classes and states
+alone, which are the only things a part carries.</p>
+<h4 id="compoundspecificity"><code>Compound.specificity</code><a class="anchor" href="#compoundspecificity" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">specificity</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>This compound's share of <a href="#selectorspecificity"><code>Selector.specificity</code></a>.</p>
+<p>A <code>:not(x)</code> adds what <code>x</code> would, as CSS counts it: the negation
+itself is free, and <code>:not(#left)</code> still outranks any number of
+classes.</p>
+<h4 id="compoundstate_names"><code>Compound.state_names</code><a class="anchor" href="#compoundstate_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">state_names</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The widget states this compound reads, negated ones included.</p>
+<h4 id="compoundmatches"><code>Compound.matches()</code><a class="anchor" href="#compoundmatches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">PartRequest</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>widget</em>'s <em>request</em> matches this compound alone: part, type, name, classes and
+states, and none of the negations.</p>
+<h3 id="selector"><code>Selector</code><a class="anchor" href="#selector" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Selector</span>
+</code></pre>
+<p>A compound, optionally qualified by ancestors.</p>
+<p><em>ancestors</em> runs outermost-first and pairs each compound with the
+combinator joining it to what follows -- <code>&quot; &quot;</code> for a descendant, <code>&quot;&gt;&quot;</code>
+for a child.</p>
+<h4 id="selectorsubject"><code>Selector.subject</code><a class="anchor" href="#selectorsubject" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">subject</span><span class="p">:</span> <span class="n">Compound</span>
+</code></pre>
+<h4 id="selectorancestors"><code>Selector.ancestors</code><a class="anchor" href="#selectorancestors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ancestors</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Compound</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="selectorspecificity"><code>Selector.specificity</code><a class="anchor" href="#selectorspecificity" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">specificity</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><code>(names, classes + states, types)</code>, compared left to right.</p>
+<p>The columns do not add: one <code>#name</code> beats any number of classes,
+which is what makes this a tuple rather than a weighted sum.</p>
+<h4 id="selectormatches"><code>Selector.matches()</code><a class="anchor" href="#selectormatches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">PartRequest</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>widget</em>'s <em>request</em> matches the subject and the ancestors stand in the parent
+chain as the combinators require.</p>
+<h3 id="partrequest"><code>PartRequest</code><a class="anchor" href="#partrequest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PartRequest</span>
+</code></pre>
+<p>What is being styled: the widget itself, or one part of it.</p>
+<h4 id="partrequestpart"><code>PartRequest.part</code><a class="anchor" href="#partrequestpart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">part</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="partrequestclasses"><code>PartRequest.classes</code><a class="anchor" href="#partrequestclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">classes</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h4 id="partrequeststates"><code>PartRequest.states</code><a class="anchor" href="#partrequeststates" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">states</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">()</span>
+</code></pre>
+<h3 id="rule"><code>Rule</code><a class="anchor" href="#rule" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Rule</span>
+</code></pre>
+<p>One selector and the declarations it carries, with its source position.</p>
+<h4 id="ruleselector"><code>Rule.selector</code><a class="anchor" href="#ruleselector" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">selector</span><span class="p">:</span> <span class="n">Selector</span>
+</code></pre>
+<h4 id="ruledeclarations"><code>Rule.declarations</code><a class="anchor" href="#ruledeclarations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declarations</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<h4 id="ruleorder"><code>Rule.order</code><a class="anchor" href="#ruleorder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">order</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="ruleline"><code>Rule.line</code><a class="anchor" href="#ruleline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="rulesort_key"><code>Rule.sort_key</code><a class="anchor" href="#rulesort_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">sort_key</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>What orders rules in the cascade: specificity, then the order they were written.</p>
+<h3 id="stylesheet"><code>Stylesheet</code><a class="anchor" href="#stylesheet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Stylesheet</span>
+</code></pre>
+<p>Parsed rules and the variable table they were resolved against.</p>
+<h4 id="stylesheetrules"><code>Stylesheet.rules</code><a class="anchor" href="#stylesheetrules" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rules</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Rule</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="stylesheetvariables"><code>Stylesheet.variables</code><a class="anchor" href="#stylesheetvariables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">variables</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="stylesheet_candidates"><code>Stylesheet._candidates</code><a class="anchor" href="#stylesheet_candidates" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_candidates</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Rule</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">init</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">compare</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>The rules that could match a widget of a class asked about a part,
+by <code>(class, part)</code>, in cascade order -- see <a href="#stylesheetdeclarations_for"><code>declarations_for()</code></a>.</p>
+<h4 id="stylesheetstate_names"><code>Stylesheet.state_names</code><a class="anchor" href="#stylesheetstate_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">state_names</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every widget state any selector in this sheet names.</p>
+<p>Small and bounded by the sheet, which is what lets a caller ask &quot;which
+of these is true right now&quot; cheaply -- see
+<a href="widget.html#widgetpart_style"><code>part_style()</code></a>, where the answer has to go
+into a cache key because a state appearing only in a part rule never
+changes the widget's own style and so invalidates nothing.</p>
+<p>Worked out once, when the sheet is made: <code>part_style</code> asks on every
+call, and walking every rule each time was half of a frame's render.</p>
+<h4 id="stylesheetdeclarations_for"><code>Stylesheet.declarations_for()</code><a class="anchor" href="#stylesheetdeclarations_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">declarations_for</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">PartRequest</span><span class="o">=</span><span class="n">_WIDGET</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Cascade every rule matching <em>widget</em> into one set of declarations.</p>
+<p>Per property rather than per rule: a lower-specificity rule still
+supplies whatever the winner did not mention, which falls out of
+updating a dict in ascending order.</p>
+<h4 id="stylesheet_rules_for"><code>Stylesheet._rules_for()</code><a class="anchor" href="#stylesheet_rules_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rules_for</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">part</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Rule</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The rules whose subject names <em>part</em> and a type <em>cls</em> is (or
+none), sorted for the cascade: what is left to match is everything
+else.  Worked out once per class and part, since testing every rule
+against every widget was most of styling a frame.</p>
+<h3 id="_lines"><code>_Lines</code><a class="anchor" href="#_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Lines</span>
+</code></pre>
+<p><code>_line_of()</code> for positions asked in increasing order, counting
+only the newlines since the last one -- counting from the top for every
+rule made reading a theme quadratic, a third of its time.</p>
+<h4 id="_lines__init__"><code>_Lines.__init__()</code><a class="anchor" href="#_lines__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register_property"><code>register_property()</code><a class="anchor" href="#register_property" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_property</span><span class="p">(</span><span class="o">*</span><span class="n">names</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">default</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">values</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Declare <em>names</em> as stylable widget properties.</p>
+<p>The spec applies to each name given.  Registration is global because a
+stylesheet is parsed without knowing which widgets it will meet;
+<a href="#styleproperty"><code>StyleProperty</code></a> is the declared route to it and this is the bare
+one, kept for a property nothing holds an attribute for.</p>
+<p>Registering a name twice agreeably is a no-op, so a module imported twice
+is harmless and a subclass may re-declare a property with a different
+<em>default</em> -- which is not part of the spec, for the reason
+<a href="#propertyspec"><code>PropertySpec</code></a> gives.  Registering it twice with conflicting
+vocabularies raises, because the two would disagree about what a sheet may
+say and the loser would be whichever imported last.</p>
+<h3 id="parts_of"><code>parts_of()</code><a class="anchor" href="#parts_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parts_of</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every part <em>cls</em> and its bases declare they paint.</p>
+<p>The counterpart of <a href="events.html#emitted"><code>navkit.events.emitted()</code></a>, and it <strong>unions over the
+MRO</strong> for the same reason: a subclass that paints a new part is adding to
+what its base paints, never replacing it, so <code>ListBox</code> keeps its base's
+<code>row</code> without restating it.</p>
+<p>This is what makes a part name checkable at all.  A <code>::part</code> selector
+cannot be checked when a sheet is parsed -- selectors match by class
+<em>name</em> over the MRO, so the parser has no class to ask, and a sheet may
+legally name a type it could not import.  The check therefore lives where
+the class is in hand: <a href="widget.html#widgetpart_style"><code>navkit.widget.Widget.part_style()</code></a> refuses a
+part its widget never declared, which fires at the first paint, in the
+widget, naming both.</p>
+<h3 id="declared_property"><code>declared_property()</code><a class="anchor" href="#declared_property" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">declared_property</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PropertySpec</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What a sheet may say about <em>name</em>, or <code>None</code> if it may not say it.</p>
+<p>The read side of the registry, for anything that has to check a
+declaration without parsing a sheet -- a code generator validating markup
+against the same union the parser uses.</p>
+<h3 id="check_value"><code>check_value()</code><a class="anchor" href="#check_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_value</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;stylesheet&gt;'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Hold <em>value</em> against what the widget declaring <em>key</em> said it may be.</p>
+<p>Deliberately a second pass over <a href="#parse_value"><code>parse_value()</code></a>'s result rather than a
+branch inside it: that function answers <code>true</code>, <code>false</code> and a digit
+string before it ever reaches the widget-property branch, so a check
+written there would pass <code>icons: true</code> through untouched.  Checking the
+value it produced covers every form it can produce.</p>
+<h3 id="_listed"><code>_listed()</code><a class="anchor" href="#_listed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_listed</span><span class="p">(</span><span class="n">items</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>a</code>, <code>a or b</code>, <code>a, b or c</code> -- an error message reads better than a repr.</p>
+<h3 id="_is_a"><code>_is_a()</code><a class="anchor" href="#_is_a" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_a</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">type_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if <em>widget</em> is of a class called <em>type_name</em>, subclasses included.</p>
+<p>Matched by name rather than by identity, as CSS, Qt and Textual all do.
+Two unrelated classes sharing a name therefore both match, which is the
+accepted cost of a stylesheet being able to name a type it cannot import.</p>
+<h3 id="type_names"><code>type_names()</code><a class="anchor" href="#type_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">type_names</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The names a type selector matches <em>cls</em> by: its MRO's, mixins left out.</p>
+<p>A class split into mixins (<a href="widget.html#mixin"><code>navkit.widget.Mixin</code></a>) is still the one
+class; <code>Links</code> or <code>Views</code> is how its source is divided, not a type a
+sheet means.</p>
+<h3 id="appearance"><code>appearance()</code><a class="anchor" href="#appearance" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">appearance</span><span class="p">(</span><span class="n">declarations</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The subset of <em>declarations</em> a <a href="style.html#style"><code>Style</code></a> can hold.</p>
+<h3 id="properties"><code>properties()</code><a class="anchor" href="#properties" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">properties</span><span class="p">(</span><span class="n">declarations</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The subset of <em>declarations</em> the widget itself has to interpret.</p>
+<h3 id="_blank"><code>_blank()</code><a class="anchor" href="#_blank" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blank</span><span class="p">(</span><span class="n">match</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">Match</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>match</em>'s text as blanks, its newlines kept: a string op rather than
+a regular expression per comment, two thousand of them in a theme.</p>
+<h3 id="_blank_comments"><code>_blank_comments()</code><a class="anchor" href="#_blank_comments" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blank_comments</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Replace comments with whitespace, keeping every newline in place.</p>
+<p>Line numbers in errors are worth more than the few bytes this wastes.</p>
+<h3 id="_parse_negation"><code>_parse_negation()</code><a class="anchor" href="#_parse_negation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_parse_negation</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Compound</span>
+</code></pre>
+<p>The argument of one <code>:not(...)</code>: a single compound, and a plain one.</p>
+<p>One compound because a combinator inside would have to be matched against
+a chain the negation cannot see, and CSS 3 drew the line in the same
+place.  Several things to exclude are written <code>:not(.a):not(.b)</code>, and
+a nested <code>:not</code> cannot be read at all, the parentheses being unbalanced
+for <code>_COMPOUND</code>.</p>
+<h3 id="_collect_variables"><code>_collect_variables()</code><a class="anchor" href="#_collect_variables" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_variables</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>Every <code>$name: value;</code> in <em>text</em>, with the line each was defined on.</p>
+<h3 id="variables_in"><code>variables_in()</code><a class="anchor" href="#variables_in" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">variables_in</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every <code>$name: value</code> <em>text</em> defines, as written: a reference to
+another variable is left a reference.  What a palette editor reads a
+sheet of definitions with, to write it back.</p>
+<h3 id="_resolve_variables"><code>_resolve_variables()</code><a class="anchor" href="#_resolve_variables" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_resolve_variables</span><span class="p">(</span><span class="n">raw</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Chase <code>$a: $b</code> chains, refusing cycles and undefined names.</p>
+<h3 id="parse_value"><code>parse_value()</code><a class="anchor" href="#parse_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_value</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">variables</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;stylesheet&gt;'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">defer</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>One declaration value, as the literal it denotes.</p>
+<p>Substitution happens first, so a variable may hold any of the forms below
+-- and by the time this returns, nothing downstream ever sees a <code>$name</code>.</p>
+<p>Unless <em>defer</em> is set, which is how something checking a declaration
+<em>before</em> any sheet exists asks for the grammar to be read and the variable
+left alone: the reference is returned as it was written, for whatever
+resolves it later.  <a href="#check_declarations"><code>check_declarations()</code></a> is the caller that wants
+this, and it exists for markup -- see <em>The <code>style</code> block</em> in
+<code>navml/DESIGN.md</code>.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;stylesheet&gt;'</span><span class="p">,</span> <span class="n">order</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p>Read one sheet.</p>
+<p><em>order</em> offsets the rule numbering so several sheets keep their load order
+when merged -- which is what makes a theme sheet loaded last win a tie
+without needing to out-specify anything.</p>
+<h3 id="load"><code>load()</code><a class="anchor" href="#load" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">sheets</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p>Merge several sheets, given as <code>(filename, text)</code> pairs, in load order.</p>
+<p>Variables merge with later definitions winning, and are then resolved for
+every sheet at once -- so a theme may redefine a name the default sheet's
+rules use.  Rule order continues across sheets, which is what the tie-break
+rests on.</p>
+<h3 id="load_cached"><code>load_cached()</code><a class="anchor" href="#load_cached" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load_cached</span><span class="p">(</span><span class="n">sheets</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p><a href="#load"><code>load()</code></a>, its result kept in <em>directory</em> for the next start.</p>
+<p>Parsing Navigator's three sheets is ~15 ms of a ~0.3 s start; reading the
+result back is ~4.  The key is everything a parse depends on: the sheets'
+names and text, the declared properties (<a href="#register_property"><code>register_property()</code></a>, so
+the widgets must be imported first, as for <a href="#load"><code>load()</code></a>), the Python
+version and this module's and <a href="style.html"><code>navkit.style</code></a>'s code.  Only a sheet
+that parsed is kept, so a broken one fails each time with its line.  A
+cache that cannot be read or written is parsed past, never an error.
+<em>directory</em> None is <a href="#load"><code>load()</code></a>.</p>
+<h3 id="_store"><code>_store()</code><a class="anchor" href="#_store" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_store</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Write <em>value</em> to <em>path</em> whole or not at all, and keep the directory
+to the <a href="#_cache_keep"><code>_CACHE_KEEP</code></a> most recently used.</p>
+<h3 id="read"><code>read()</code><a class="anchor" href="#read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="o">*</span><span class="n">sources</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p>Load sheets from disk, in order, and merge them.</p>
+<p>A source is a path to a <code>.nss</code> file, or a <code>(name, text)</code> pair for one
+that is not on disk.  Order is load order, so the theming story is just
+<code>read(default_path, user_theme_path)</code>: the later file redefines the
+variables the earlier one's rules use, and wins any tie without having to
+out-specify anything.</p>
+<h3 id="_split_group"><code>_split_group()</code><a class="anchor" href="#_split_group" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_split_group</span><span class="p">(</span><span class="n">selectors</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>A selector list, split on the commas that are not inside <code>:not(...)</code>.</p>
+<p>A comma inside is refused rather than supported: <code>:not(.a, .b)</code> is CSS 4,
+and <code>:not(.a):not(.b)</code> already says it.</p>
+<h3 id="_parse_with"><code>_parse_with()</code><a class="anchor" href="#_parse_with" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_parse_with</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">variables</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">order</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p><a href="#parse"><code>parse()</code></a>, but against an already-merged variable table.</p>
+<h3 id="parse_declarations"><code>parse_declarations()</code><a class="anchor" href="#parse_declarations" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_declarations</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">variables</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>An inline declaration set -- <code>&quot;bg: red&quot;</code> -- as a mapping.</p>
+<p>Accepts a mapping unchanged, which is what <a href="widget.html#widgetmerge_style"><code>Widget.merge_style()</code></a>
+stores: merging two strings by concatenating them would grow without bound.</p>
+<p>A whole <a href="style.html#style"><code>Style</code></a> is accepted too, and becomes the seven
+declarations it actually makes.  That it then overrides all seven is not a
+special case -- it is what stating all seven means.</p>
+<h3 id="check_declarations"><code>check_declarations()</code><a class="anchor" href="#check_declarations" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_declarations</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;declarations&gt;'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Read a declaration set for its grammar alone, resolving no variable.</p>
+<p>What a code generator asks before any sheet has been loaded: every
+property name is held against the same union <a href="#parse"><code>parse()</code></a> checks -- the
+<code>Style</code> fields and whatever widgets have declared -- and every literal
+value against the same grammar, while a <code>$name</code> is passed over because
+what it will hold is not knowable yet.  Raises
+<a href="#stylesheeterror"><code>StylesheetError</code></a> naming <em>filename</em> and <em>line</em>, which is the half
+<a href="#parse_declarations"><code>parse_declarations()</code></a> cannot do: it is for an inline string arriving
+at run time and has no position to give.</p>
+<p>Returns nothing.  The declarations it produces would be half-resolved, and
+a caller that wanted them would have to know which half.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="style_fields"><code>STYLE_FIELDS</code><a class="anchor" href="#style_fields" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STYLE_FIELDS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">(</span><span class="n">Style</span><span class="o">.</span><span class="n">__dataclass_fields__</span><span class="p">)</span> <span class="o">-</span> <span class="p">{</span><span class="s1">'link'</span><span class="p">,</span> <span class="s1">'terminal_palette'</span><span class="p">,</span> <span class="s1">'image'</span><span class="p">}</span>
+</code></pre>
+<p>Every declaration key that ends up inside a <a href="style.html#style"><code>Style</code></a>.
+Anything else a sheet declares is a widget property -- see
+<a href="#register_property"><code>register_property()</code></a>.  <code>link</code> is a <code>Style</code> field and not a
+declaration: where a cell points is content, which a widget knows and a
+sheet does not, so it is set while painting and never cascades.
+<code>terminal_palette</code> is the same: it says whose colours a child program's
+cells are, which only the widget showing them knows.  <code>image</code> too: the
+picture a cell lies under.</p>
+<h3 id="color_names"><code>COLOR_NAMES</code><a class="anchor" href="#color_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COLOR_NAMES</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span> <span class="n">value</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">((</span><span class="s1">'BLACK'</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="s1">'RED'</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="s1">'GREEN'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p>The sixteen colours <a href="style.html"><code>navkit.style</code></a> names, as a sheet spells them.
+Listed rather than introspected so that a future integer constant in that
+module cannot quietly become a colour name.</p>
+<h3 id="_properties"><code>_PROPERTIES</code><a class="anchor" href="#_properties" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PROPERTIES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">PropertySpec</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Declaration keys that are not <code>Style</code> fields but are still legal, because
+some widget interprets them.  A widget class declares its own -- see
+<a href="#styleproperty"><code>StyleProperty</code></a> -- and the parser checks against this, so a
+misspelled property fails with a line number instead of being silently
+dropped the way a CSS typo is.</p>
+<h3 id="_widget"><code>_WIDGET</code><a class="anchor" href="#_widget" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_WIDGET</span> <span class="o">=</span> <span class="n">PartRequest</span><span class="p">()</span>
+</code></pre>
+<p>The widget itself rather than any part of it.</p>
+<h3 id="empty"><code>EMPTY</code><a class="anchor" href="#empty" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EMPTY</span> <span class="o">=</span> <span class="n">Stylesheet</span><span class="p">()</span>
+</code></pre>
+<p>A sheet that says nothing, so a widget with no stylesheet still resolves.</p>
+<h3 id="_block"><code>_BLOCK</code><a class="anchor" href="#_block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BLOCK</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">{([^</span><span class="si">{}</span><span class="s1">]*)</span><span class="se">\\</span><span class="s1">}'</span><span class="p">)</span>
+</code></pre>
+<p>A declaration block.  Deliberately <em>not</em> <code>([^{}]*)\{([^{}]*)\}</code> with the
+selector in front: a pattern starting with an unanchored <code>[^{}]*</code> gives the
+engine no literal to seek, so on a sheet that is mostly declarations it
+retries at every character and scans to the end each time -- quadratic, and
+about a second on a 17 kB palette sheet.  Seeking <code>{</code> first is a literal
+search, and the selector is simply the text since the last block closed.</p>
+<h3 id="inherit"><code>INHERIT</code><a class="anchor" href="#inherit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">INHERIT</span> <span class="o">=</span> <span class="nb">object</span><span class="p">()</span>
+</code></pre>
+<p>What <code>inherit</code> on a <code>Style</code> field parses to: the declaration is dropped,
+so the field cascades as if the rule had never named it.  Written by hand
+it is CSS's keyword; its use is a variable that may hold a value or not --
+<code>bold: $cursor-bold</code> with <code>$cursor-bold: inherit</code> leaves the cursor row
+bold over a directory, as a rule silent on <code>bold</code> would.</p>
+<h3 id="_not"><code>_NOT</code><a class="anchor" href="#_not" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_NOT</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">':not</span><span class="se">\\</span><span class="s1">(([^()]*)</span><span class="se">\\</span><span class="s1">)'</span><span class="p">)</span>
+</code></pre>
+<p>A <code>:not(...)</code> anywhere in a selector, found before the selector is split
+into compounds so that what is inside the parentheses can be refused whole.</p>
+<h3 id="_cache_format"><code>_CACHE_FORMAT</code><a class="anchor" href="#_cache_format" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CACHE_FORMAT</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<p>Bumped when what <a href="#load_cached"><code>load_cached()</code></a> stores changes shape.</p>
+<h3 id="_cache_keep"><code>_CACHE_KEEP</code><a class="anchor" href="#_cache_keep" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CACHE_KEEP</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>How many parsed sheets a cache directory keeps, the most recently used.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="style.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="terminal.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/stylesheet.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

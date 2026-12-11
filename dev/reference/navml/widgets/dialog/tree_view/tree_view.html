@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.dialog.tree_view.tree_view - Navigator</title>
+<meta name="description" content="Source: navml/widgets/dialog/tree_view/tree_view.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/dialog/tree_view/tree_view.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.dialog.tree_view.tree_view</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button/index.html">button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button_row/index.html">button_row</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../check_boxes/index.html">check_boxes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_field/index.html">choice_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_line/index.html">choice_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../cluster/index.html">cluster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../color_selector/index.html">color_selector</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../control/index.html">control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_button/index.html">date_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_field/index.html">date_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../drop_down/index.html">drop_down</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../field/index.html">field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_dialog/index.html">file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_list/index.html">file_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../group_box/index.html">group_box</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../hex_line/index.html">hex_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../history/index.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../input_line/index.html">input_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../label/index.html">label</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../list_viewer/index.html">list_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_field/index.html">masked_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_line/index.html">masked_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../modal/index.html">modal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../radio_buttons/index.html">radio_buttons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../scroll_bar/index.html">scroll_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../static_text/index.html">static_text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../tab_page/index.html">tab_page</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../tab_view/index.html">tab_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_button/index.html">time_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_field/index.html">time_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="index.html">tree_view</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │   └─</span><a class="label" href="tree_view.html" aria-current="page">tree_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.dialog.tree_view.tree_view</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/dialog/tree_view/tree_view.py" rel="noopener" class="external"><code>navml/widgets/dialog/tree_view/tree_view.py</code></a></p>
+<p>A tree of named nodes, drawn and driven the way DOS Navigator's
+<code>TTreeView</code> is (<code>TREE.PAS</code>).</p>
+<p><strong>The rows are a flat list</strong>, as DOS Navigator's <code>DC</code> collection is: the
+visible nodes depth first, each knowing its level.  So the tree is a
+<a href="../list_viewer/list_viewer.html#listviewer"><code>ListViewer</code></a> -- its frame, its scroll
+bar on the frame, its cursor and its wheel -- whose items are those rows,
+re-flattened whenever a branch opens or closes.  A node is data, as a listing
+row is, never a widget.</p>
+<p><strong>Nodes load lazily.</strong>  A <a href="#treenode"><code>TreeNode</code></a> holds a name, whatever the program
+hangs on it, and either its children or a <em>loader</em> that produces them the
+first time the branch is opened.  DOS Navigator read a drive's whole tree up
+front, which a filesystem rooted at <code>/</code> cannot afford; whether an unopened
+node has children at all is asked only of a row about to be painted, and
+remembered.</p>
+<p><strong>Every measurement is <code>TTreeView.Draw</code>'s</strong>, with DOS Navigator's column 0
+at the first column inside the frame:</p>
+<ul>
+<li>Level 0 -- the root -- starts at column 2, and each level indents three.</li>
+<li>An ancestor that still has siblings below draws <code>│</code> in its column.</li>
+<li>A node's branch is <code>├───</code>, or <code>└───</code> for a last child.  In the
+collapsible view one with children is <code>├─[+] </code> or <code>├─[-] </code>; in the
+expanded view -- <code>collapsible</code> off -- it is <code>├──┬</code>.</li>
+<li><strong>The cursor is <code>name</code> in the cursor colour, begun one column early</strong>,
+over the last cell of its branch.  The line under the cursor is not filled,
+as a listing's is: only the name is marked.</li>
+<li>The view scrolls sideways to keep the cursor's name in sight.</li>
+</ul>
+<p>The seven colours are <code>TTreeView</code>'s: the lines and the ground are the
+widget's own style (<em>Normal tree</em>), and the <code>node</code> part takes <code>:selected</code>
+for the cursor -- <em>Selected node</em> while the tree has the keyboard, <em>Selected
+passive</em> while it has not, which a sheet says with the owner's <code>:focused</code>.</p>
+<p><strong>The keys are <code>TTreeView.HandleCommand</code>'s, but for two.</strong>  Left and
+Backspace go to the parent node, and Backspace closes it behind them; Right
+opens the branch under the cursor and goes to its first child, or down a row
+when it has none -- where <code>TTreeView</code> moved Left and Right up and down,
+which duplicated the arrows beside them.
+Space, <code>+</code> and <code>-</code> open or close the branch under the cursor; <code>*</code> opens
+every branch already read; Enter emits <a href="#chosenevent"><code>ChosenEvent</code></a>.  A click on the
+<code>[+]</code> of a row opens it.</p>
+<p><strong>The quick search is a path, not a scan</strong> -- <code>TTreeView</code>'s own
+(<code>SearchForMask</code>).  Ctrl+S, or typing where <code>type_to_search</code> is on,
+starts it; what is typed moves the cursor to the next row from it whose name
+begins so (the panel's rule: case folded, <code>*</code> and <code>?</code> wildcards, a
+character that would name nothing refused), and Ctrl+S again finds the next.
+<strong><code>/</code> descends</strong>, as DN's <code>\</code> did: the branch matched opens, the cursor
+goes to its first child, and what is typed next is matched among that
+branch's children alone -- so <code>us/lo/bi</code> walks to <code>/usr/local/bin</code>,
+reading the three directories it names and no other.  That is the answer to
+the tree being lazy: the search never needs a branch nobody has opened,
+because it opens the one it goes into.  <code>/</code> before anything is typed
+searches from the root, Backspace past a <code>/</code> climbs back out, Esc ends it
+where it stands, and any other key ends it and does its job -- Enter chooses,
+as it did in DN's.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="treenode"><code>TreeNode</code><a class="anchor" href="#treenode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TreeNode</span>
+</code></pre>
+<p>One named node, its data, and its children or the means to read them.</p>
+<h4 id="treenode__init__"><code>TreeNode.__init__()</code><a class="anchor" href="#treenode__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">children</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">loader</span><span class="p">:</span> <span class="n">Loader</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">probe</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">TreeNode</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">expanded</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="treenodeloaded"><code>TreeNode.loaded</code><a class="anchor" href="#treenodeloaded" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">loaded</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the children have been read.</p>
+<h4 id="treenodechildren"><code>TreeNode.children()</code><a class="anchor" href="#treenodechildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span>
+</code></pre>
+<p>The children, read now if they have not been.</p>
+<h4 id="treenodeset_children"><code>TreeNode.set_children()</code><a class="anchor" href="#treenodeset_children" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_children</span><span class="p">(</span><span class="n">children</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make <em>children</em> this node's, each with it as parent.</p>
+<h4 id="treenodeforget"><code>TreeNode.forget()</code><a class="anchor" href="#treenodeforget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">forget</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Drop the children read so far, to be read again when next asked.</p>
+<h4 id="treenodehas_children"><code>TreeNode.has_children()</code><a class="anchor" href="#treenodehas_children" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">has_children</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there is anything to open, asked as cheaply as possible.</p>
+<h4 id="treenodenames"><code>TreeNode.names()</code><a class="anchor" href="#treenodenames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">names</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The names from the root down to this node.</p>
+<h3 id="treerow"><code>TreeRow</code><a class="anchor" href="#treerow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TreeRow</span>
+</code></pre>
+<p>A node as the flat list shows it: where it is, and what to draw left of it.</p>
+<h4 id="treerownode"><code>TreeRow.node</code><a class="anchor" href="#treerownode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span>
+</code></pre>
+<h4 id="treerowlevel"><code>TreeRow.level</code><a class="anchor" href="#treerowlevel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">level</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="treerowmore"><code>TreeRow.more</code><a class="anchor" href="#treerowmore" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">more</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a sibling follows this node, which picks <code>├</code> over <code>└</code>.</p>
+<h4 id="treerowrails"><code>TreeRow.rails</code><a class="anchor" href="#treerowrails" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rails</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>For each ancestor level from 1 to <code>level - 1</code>, whether that ancestor
+has a sibling below it -- where <code>│</code> continues past this row.</p>
+<h3 id="chosenevent"><code>ChosenEvent</code><a class="anchor" href="#chosenevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChosenEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>Enter on a node, or a double click.  Reaches <code>on_chosen</code>.</p>
+<h4 id="choseneventnode"><code>ChosenEvent.node</code><a class="anchor" href="#choseneventnode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">node</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="treeview"><code>TreeView</code><a class="anchor" href="#treeview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TreeView</span><span class="p">(</span><span class="n">ListViewer</span><span class="p">)</span>
+</code></pre>
+<p>The rows of a <a href="#treenode"><code>TreeNode</code></a> tree, with branches drawn between them.</p>
+<h4 id="treeviewemits"><code>TreeView.emits</code><a class="anchor" href="#treeviewemits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">ChosenEvent</span><span class="p">,)</span>
+</code></pre>
+<h4 id="treeviewparts"><code>TreeView.parts</code><a class="anchor" href="#treeviewparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'node'</span><span class="p">,)</span>
+</code></pre>
+<p>The node names are painted in this part; <code>:selected</code> for the cursor.</p>
+<h4 id="treeviewroot"><code>TreeView.root</code><a class="anchor" href="#treeviewroot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">root</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The tree.  Assigning another one shows it from the top.</p>
+<h4 id="treeviewcollapsible"><code>TreeView.collapsible</code><a class="anchor" href="#treeviewcollapsible" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">collapsible</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Whether branches open and close (<code>[+]</code> and <code>[-]</code>), or the whole tree
+is always shown (<code>┬</code>) -- <code>TTreeView</code>'s <code>Parital</code>.</p>
+<h4 id="treeviewrevision"><code>TreeView.revision</code><a class="anchor" href="#treeviewrevision" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">revision</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Bumped whenever a branch opens, closes or is re-read: the node model is
+not reactive, and this one counter stands for all of it.</p>
+<h4 id="treeviewkeys"><code>TreeView.keys</code><a class="anchor" href="#treeviewkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ctrl+s'</span><span class="p">:</span> <span class="n">QuickSearch</span><span class="p">}</span>
+</code></pre>
+<h4 id="treeviewsearch"><code>TreeView.search</code><a class="anchor" href="#treeviewsearch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">search</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>What has been typed of the name being searched for since the last
+<code>/</code>, or None while the quick search is off.</p>
+<h4 id="treeviewsearch_scope"><code>TreeView.search_scope</code><a class="anchor" href="#treeviewsearch_scope" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">search_scope</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The node whose children the search is confined to, after a <code>/</code>;
+None searches every row.</p>
+<h4 id="treeviewsearch_trail"><code>TreeView.search_trail</code><a class="anchor" href="#treeviewsearch_trail" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">search_trail</span><span class="p">:</span> <span class="nb">tuple</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+</code></pre>
+<p>One <code>(scope, typed, node)</code> per <code>/</code>: the scope before it, what had
+been typed, and the node it went into -- what Backspace climbs back to.</p>
+<h4 id="treeviewtype_to_search"><code>TreeView.type_to_search</code><a class="anchor" href="#treeviewtype_to_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">type_to_search</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Whether a printable key starts a search, as in DOS Navigator's tree.
+Off where typing belongs to a command line, and Ctrl+S starts it there.</p>
+<h4 id="treeviewcaret_on_name"><code>TreeView.caret_on_name</code><a class="anchor" href="#treeviewcaret_on_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">caret_on_name</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether a frameless tree puts the search's caret on the cursor's name.
+An owner that shows <a href="#treeviewsearch_label"><code>search_label()</code></a> on a frame of its own turns it
+off and places the caret there itself.</p>
+<h4 id="treeviewprobe_in_background"><code>TreeView.probe_in_background</code><a class="anchor" href="#treeviewprobe_in_background" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">probe_in_background</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether an unopened node's probe runs on a thread, for a tree whose
+probes may wait -- a directory on a dead mount.  The row shows <code>[+]</code>
+until the answer is in, which is what a node with no probe shows.</p>
+<h4 id="treeview_probing"><code>TreeView._probing</code><a class="anchor" href="#treeview_probing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_probing</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The nodes whose probe is on a thread now.</p>
+<h4 id="treeviewload_in_background"><code>TreeView.load_in_background</code><a class="anchor" href="#treeviewload_in_background" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">load_in_background</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether an opened node's children are read on a thread too, for a tree
+whose every read is a round trip -- a server's directories.  The branch
+shows open and empty until they land, then fills in.</p>
+<h4 id="treeview_loading"><code>TreeView._loading</code><a class="anchor" href="#treeview_loading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_loading</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The nodes whose children are being read on a thread now.</p>
+<h4 id="treeview_after_load"><code>TreeView._after_load</code><a class="anchor" href="#treeview_after_load" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_after_load</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="kc">None</span><span class="p">]]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>What to do once a node's children are in: <a href="#treeviewwhen_loaded"><code>when_loaded()</code></a>.</p>
+<h4 id="treeview_search_wait"><code>TreeView._search_wait</code><a class="anchor" href="#treeview_search_wait" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_search_wait</span><span class="p">:</span> <span class="n">TreeNode</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The node a <code>/</code> waits on, while its children are read on a thread,
+and the search's keys typed meanwhile -- played once they land, so a
+fast typist on a slow mount loses no letter.</p>
+<h4 id="treeviewmounted"><code>TreeView.mounted()</code><a class="anchor" href="#treeviewmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="treeviewselected_node"><code>TreeView.selected_node</code><a class="anchor" href="#treeviewselected_node" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">selected_node</span><span class="p">:</span> <span class="n">TreeNode</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The node on the selected row, or None.</p>
+<h4 id="treeviewchildren_of"><code>TreeView.children_of()</code><a class="anchor" href="#treeviewchildren_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children_of</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span>
+</code></pre>
+<p><em>node</em>'s children as the rows show them: read now -- or, with
+<a href="#treeviewload_in_background"><code>load_in_background</code></a> and the loop running, asked for on a
+thread and none until they are in.</p>
+<h4 id="treeviewwhen_loaded"><code>TreeView.when_loaded()</code><a class="anchor" href="#treeviewwhen_loaded" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">when_loaded</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">,</span> <span class="n">then</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>then()</em> once <em>node</em>'s children are in hand: at once if they are,
+else when their read on a thread lands (<a href="#treeviewchildren_of"><code>children_of()</code></a> starts
+it) -- how a key that needs a branch's rows waits without the loop
+waiting with it.</p>
+<h4 id="treeviewindex_of"><code>TreeView.index_of()</code><a class="anchor" href="#treeviewindex_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index_of</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The row showing <em>node</em>, or -1 while a closed branch hides it.</p>
+<h4 id="treeviewrefresh"><code>TreeView.refresh()</code><a class="anchor" href="#treeviewrefresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refresh</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Re-flatten after the node model changed behind the view's back.</p>
+<h4 id="treeviewexpand"><code>TreeView.expand()</code><a class="anchor" href="#treeviewexpand" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">expand</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Open <em>node</em> and list the rows again; nothing if it is open already.</p>
+<h4 id="treeviewcollapse"><code>TreeView.collapse()</code><a class="anchor" href="#treeviewcollapse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">collapse</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Close <em>node</em>; a cursor inside the closed branch moves onto it.</p>
+<h4 id="treeviewtoggle"><code>TreeView.toggle()</code><a class="anchor" href="#treeviewtoggle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">toggle</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>CollapseBranch</code>: open a closed branch, close an open one.</p>
+<h4 id="treeviewdescend"><code>TreeView.descend()</code><a class="anchor" href="#treeviewdescend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">descend</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Open <em>node</em> and put the cursor on its first child, or on the next
+row when it has none -- once its children are in, when they are read
+on a thread (<a href="#treeviewwhen_loaded"><code>when_loaded()</code></a>); a cursor moved away meanwhile is
+left where it went.</p>
+<h4 id="treeviewexpand_all"><code>TreeView.expand_all()</code><a class="anchor" href="#treeviewexpand_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">expand_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>*</code>: open every branch that has been read already.</p>
+<p>Not every branch there is -- a tree rooted at <code>/</code> would read the
+whole disk -- but every branch whose children are in hand.</p>
+<h4 id="treeviewselect"><code>TreeView.select()</code><a class="anchor" href="#treeviewselect" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">select</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put the cursor on <em>node</em>, opening every branch above it.</p>
+<h4 id="treeviewlocate"><code>TreeView.locate()</code><a class="anchor" href="#treeviewlocate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">locate</span><span class="p">(</span><span class="n">names</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">TreeNode</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Find the node at the path <em>names</em> from the root and put the cursor on it.</p>
+<p>Reads every branch on the way at once, whatever <a href="#treeviewload_in_background"><code>load_in_background</code></a>
+says: for a tree whose reads cannot wait (Navigator's directory
+trees walk down on a thread of their own).</p>
+<p>As far as the path goes: a name that is not there stops the walk, and
+the cursor lands on the deepest node that was found.</p>
+<h4 id="treeview_chars"><code>TreeView._chars()</code><a class="anchor" href="#treeview_chars" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_chars</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>├ └ ─ │ ┬</code> -- always single, whatever frame the widget has.</p>
+<h4 id="treeviewbranch"><code>TreeView.branch()</code><a class="anchor" href="#treeviewbranch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">branch</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n">TreeRow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The branch drawn left of a row's name, as <code>TTreeView.Draw</code> builds it.</p>
+<h4 id="treeviewnode_has_children"><code>TreeView.node_has_children()</code><a class="anchor" href="#treeviewnode_has_children" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">node_has_children</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><a href="#treenodehas_children"><code>TreeNode.has_children()</code></a>, for painting: never waits on a probe
+when <a href="#treeviewprobe_in_background"><code>probe_in_background</code></a> says it may be slow.</p>
+<h4 id="treeviewname_column"><code>TreeView.name_column()</code><a class="anchor" href="#treeviewname_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">name_column</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n">TreeRow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where a row's name starts, in DOS Navigator's columns.</p>
+<h4 id="treeviewshift"><code>TreeView.shift</code><a class="anchor" href="#treeviewshift" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">shift</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How far the rows are scrolled sideways: <code>Delta.X</code>.</p>
+<p>Far enough that the cursor's name ends inside the view, and never so
+far that its own branch leaves it.</p>
+<h4 id="treeviewrow_selected"><code>TreeView.row_selected()</code><a class="anchor" href="#treeviewrow_selected" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">row_selected</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Never: a tree marks the cursor's name, not the line it is on.</p>
+<h4 id="treeviewrender_row"><code>TreeView.render_row()</code><a class="anchor" href="#treeviewrender_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_row</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">TreeRow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../list_viewer/list_viewer.html#listviewerrender_row"><code>ListViewer.render_row</code></a>:</em></p>
+<p>Paint one row into the already-filled band at <em>y</em>.</p>
+<h4 id="treeviewrow_tooltip"><code>TreeView.row_tooltip()</code><a class="anchor" href="#treeviewrow_tooltip" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">row_tooltip</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">TreeRow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The node's whole name while <a href="#treeviewrender_row"><code>render_row()</code></a> cut it: its start
+scrolled off the left (<a href="#treeviewshift"><code>shift</code></a>), or its end past the right edge
+-- a deep branch's names run out of room first.  Placed as
+<code>render_row</code> places it, so the two cannot disagree.</p>
+<h4 id="treeviewsearch_label"><code>TreeView.search_label()</code><a class="anchor" href="#treeviewsearch_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">search_label</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>Search: us/lo/b</code> while searching, else &quot;&quot;: what a frame shows.</p>
+<p>The tree's own footer when it is framed; a frameless tree's owner may
+put it on a frame of its own, as the tree window does.</p>
+<h4 id="treeviewkey_hints"><code>TreeView.key_hints()</code><a class="anchor" href="#treeviewkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>While searching, Ctrl+S again finds the next -- for the key bar.</p>
+<h4 id="treeviewfooter_text"><code>TreeView.footer_text()</code><a class="anchor" href="#treeviewfooter_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">footer_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>While searching, the path typed so far; otherwise the list's own.</p>
+<h4 id="treeviewcursor_position"><code>TreeView.cursor_position()</code><a class="anchor" href="#treeviewcursor_position" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>While searching, the caret after what has been typed: on the footer
+when there is a frame to carry one, else on the cursor's name, as
+<code>TTreeView.Draw</code> put it.</p>
+<h4 id="treeviewedits_text"><code>TreeView.edits_text</code><a class="anchor" href="#treeviewedits_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">edits_text</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True while searching, so a command line's Enter, Home, End and Tab
+step aside and reach the search, which ends on them.</p>
+<h4 id="treeviewsearch_path"><code>TreeView.search_path</code><a class="anchor" href="#treeviewsearch_path" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">search_path</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Everything typed: each segment a <code>/</code> went through, then the current one.</p>
+<h4 id="treeviewstart_search"><code>TreeView.start_search()</code><a class="anchor" href="#treeviewstart_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start_search</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ctrl+S: start searching, with nothing typed yet.</p>
+<h4 id="treeviewend_search"><code>TreeView.end_search()</code><a class="anchor" href="#treeviewend_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">end_search</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>End the quick search, forgetting what was typed.</p>
+<h4 id="treeview_end_search_unfocused"><code>TreeView._end_search_unfocused()</code><a class="anchor" href="#treeview_end_search_unfocused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_end_search_unfocused</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The search ends when the keyboard leaves the tree.</p>
+<h4 id="treeview_end_search_on_new_root"><code>TreeView._end_search_on_new_root()</code><a class="anchor" href="#treeview_end_search_on_new_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_end_search_on_new_root</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>And when the tree is read again from a new root: its nodes are gone.</p>
+<h4 id="treeview_find"><code>TreeView._find()</code><a class="anchor" href="#treeview_find" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_find</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The first row from <em>start</em> on, wrapping, inside the search's scope,
+whose name <em>text</em> begins.</p>
+<h4 id="treeview_descend_search"><code>TreeView._descend_search()</code><a class="anchor" href="#treeview_descend_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_descend_search</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>/</code>: confine the search to the branch it matched, opened.</p>
+<h4 id="treeview_search_key"><code>TreeView._search_key()</code><a class="anchor" href="#treeview_search_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_search_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A key while searching: True if the search took it.</p>
+<p>Esc ends the search where it stands.  Any other key that is not the
+search's ends it too and is declined, so it goes on to do what it
+always does -- Down moves, Enter chooses.</p>
+<h4 id="treeviewon_quick_search"><code>TreeView.on_quick_search()</code><a class="anchor" href="#treeviewon_quick_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_quick_search</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">QuickSearch</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+S starts the search, and while one is on finds the next match.</p>
+<h4 id="treeviewenables"><code>TreeView.enables()</code><a class="anchor" href="#treeviewenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetenables"><code>Widget.enables</code></a>:</em></p>
+<p>Whether this widget will run <em>command</em> now.  Asked only of a widget
+that has the handler, and only when it is the nearest one to the focus
+that does -- see <a href="../../../../navkit/commands.html#target"><code>navkit.commands.target()</code></a>.</p>
+<p>Override it to say <em>not here, not now</em>: a window that cannot be zoomed
+vetoes <code>Zoom</code>.  Read it from reactive state, and a key bar or a menu
+showing the command greys it out by itself.</p>
+<p>The default is <a href="../../../../navkit/widget.html#widgetrefusal"><code>refusal()</code></a> saying nothing; a widget that can say
+<em>why</em> not overrides that instead, and this follows from it.</p>
+<h4 id="treeviewon_key"><code>TreeView.on_key()</code><a class="anchor" href="#treeviewon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_key"><code>Widget.on_key</code></a>:</em></p>
+<p>Handle a key press.  Return True to stop it propagating.</p>
+<h4 id="treeviewon_mouse_click"><code>TreeView.on_mouse_click()</code><a class="anchor" href="#treeviewon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A press on a row's <code>[+]</code> opens it; anywhere else, as a list.</p>
+<h4 id="treeviewchoose"><code>TreeView.choose()</code><a class="anchor" href="#treeviewchoose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">choose</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../list_viewer/list_viewer.html#listviewerchoose"><code>ListViewer.choose</code></a>:</em></p>
+<p>What Enter or a double click means.  Nothing, until a subclass.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_load"><code>_load()</code><a class="anchor" href="#_load" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_load</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">TreeNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">TreeNode</span><span class="p">]</span>
+</code></pre>
+<p><em>node</em>'s children, read on a thread -- not yet attached: the loop does that.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="loader"><code>Loader</code><a class="anchor" href="#loader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Loader</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[[</span><span class="s1">'TreeNode'</span><span class="p">],</span> <span class="n">Iterable</span><span class="p">[</span><span class="s1">'TreeNode'</span><span class="p">]]</span>
+</code></pre>
+<p>Produces a node's children, the first time they are asked for.</p>
+<h3 id="_probes"><code>_PROBES</code><a class="anchor" href="#_probes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PROBES</span> <span class="o">=</span> <span class="n">Background</span><span class="p">(</span><span class="s1">'navml-probe'</span><span class="p">,</span> <span class="n">workers</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+</code></pre>
+<p>Where unopened nodes are probed, for a tree that probes off the loop.</p>
+<h3 id="_loads"><code>_LOADS</code><a class="anchor" href="#_loads" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LOADS</span> <span class="o">=</span> <span class="n">Background</span><span class="p">(</span><span class="s1">'navml-tree-load'</span><span class="p">,</span> <span class="n">workers</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+</code></pre>
+<p>Where opened nodes read their children, for a tree that reads off the loop.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../../layout/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/dialog/tree_view/tree_view.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

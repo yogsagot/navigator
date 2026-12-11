@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.drives.sessions - Navigator</title>
+<meta name="description" content="Source: navigator/lib/drives/sessions.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/drives/sessions.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.drives.sessions</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="archive.html">archive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="arctool.html">arctool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="base.html">base</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cpio.html">cpio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="credentials.html">credentials</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="debpkg.html">debpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="execdrive.html">execdrive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="forwards.html">forwards</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gvfs.html">gvfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="listing.html">listing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="local.html">local</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="location.html">location</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="members.html">members</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="pool.html">pool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="profiles.html">profiles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="recent.html">recent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="remote_shell.html">remote_shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="root.html">root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rpmpkg.html">rpmpkg</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sessions.html" aria-current="page">sessions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sftp.html">sftp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="squashfs.html">squashfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="stream.html">stream</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="usefile.html">usefile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="zstd.html">zstd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.drives.sessions</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/drives/sessions.py" rel="noopener" class="external"><code>navigator/lib/drives/sessions.py</code></a></p>
+<p>Connections to other drives: opening one, and what happens when it ends.</p>
+<p>DN's Navigator Link had one cable and one PC on the other end of it; here a
+connection is per <a href="location.html#site"><code>Site</code></a>, and
+<a href="#sessions"><code>SESSIONS</code></a> keeps them.  <a href="#sessionmanagerconnect"><code>SessionManager.connect()</code></a> opens one --
+blocking, so a thread runs it -- and mounts its drive, so that
+<a href="index.html#drive_of"><code>drive_of()</code></a> finds it; when it cannot go on
+without the user it raises what it needs (<a href="#needpassword"><code>NeedPassword</code></a>,
+<a href="#needpassphrase"><code>NeedPassphrase</code></a>, <a href="#unknownhostkey"><code>UnknownHostKey</code></a>), and the caller asks on
+the loop and tries again with the <a href="#answers"><code>Answers</code></a>.</p>
+<p><strong>Closing is DN's</strong> <code>cmCloseLinked</code>: every listener hears the site and why
+(<code>&quot;closed&quot;</code> or <code>&quot;lost&quot;</code>), and the shell sends each panel that was on it
+back to the disk.  Listeners are called on whatever thread closed it.</p>
+<p>Which protocol a scheme is, is <a href="#schemes"><code>SCHEMES</code></a>' business: each names the
+module that speaks it, imported only when a connection is made, so a
+missing optional package (<code>navigator-fm[sftp]</code>) costs nothing until then
+and says so through <a href="#available"><code>available()</code></a>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="linkform"><code>LinkForm</code><a class="anchor" href="#linkform" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LinkForm</span>
+</code></pre>
+<p>How the generic link manager and connect box read a plugin's
+protocol's lines (<code>register_scheme(form=)</code>), where they differ from
+host, login, port and directory.</p>
+<p><em>plain</em> is the scheme the <em>Encrypt with TLS</em> box gives unticked -- the
+registered scheme is the ticked one -- registered by the plugin too
+(<code>s3</code> and <code>s3+http</code>); <em>tls</em> that box's caption.  <em>rooted</em>: the first
+name of the directory is the share or the bucket, so a typed one gets
+its leading <code>/</code>.  <em>labels</em> caption the link manager's lines
+(<code>&quot;host&quot;</code>, <code>&quot;user&quot;</code>, <code>&quot;port&quot;</code>, <code>&quot;directory&quot;</code>); <em>box_labels</em> and
+<em>box_tls</em> the connect box's (F2 on a saved link), where other captions
+hold other hotkeys -- the manager's when not given.  <em>hidden</em> names the
+lines the protocol has no use for, and <em>tooltips</em> say what a line
+(<code>&quot;directory&quot;</code>...) takes.  <em>start</em> is the host a new connection starts
+from (S3's AWS endpoint).  <em>password</em> -- <code>password(who, wrong) -&gt; str</code>
+-- words the question when the connection asks for its password (S3's:
+the secret key).</p>
+<p><em>title</em> and <em>edit_title</em> are the boxes' titles (else <code>&quot;{protocol} link&quot;`).  A live protocol&#x27;s (`register_scheme(live=)</code>) list says
+<em>live_heading</em> above what is there now (else <em>Running</em>) and
+<em>live_empty</em> when nothing is; <em>missing_host</em> is what an empty host line
+is told.  <em>shell_title</em> -- <code>shell_title(site) -&gt; str</code> -- titles its
+Remote shell's window (<code>docker exec web</code>).</p>
+<p><em>plain_first</em>: a new connection starts with the TLS box unticked (FTP's;
+S3's starts ticked).  <em>whole_host</em>: the host line is the name entire --
+no <code>user@</code> nor <code>:port</code> taken out of it, and no port (an rclone
+remote's name may hold an <code>@</code>).  <em>button</em> -- <code>(caption, tooltip)</code> --
+shows a button in the link manager, which closes the box asking for
+<em>pressed</em> -- <code>pressed(shell)</code> -- to be run (rclone's <em>Configure...</em>
+runs <code>rclone config</code> in a window).</p>
+<h4 id="linkformplain"><code>LinkForm.plain</code><a class="anchor" href="#linkformplain" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">plain</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformtls"><code>LinkForm.tls</code><a class="anchor" href="#linkformtls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tls</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformrooted"><code>LinkForm.rooted</code><a class="anchor" href="#linkformrooted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rooted</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="linkformlabels"><code>LinkForm.labels</code><a class="anchor" href="#linkformlabels" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">labels</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="linkformbox_labels"><code>LinkForm.box_labels</code><a class="anchor" href="#linkformbox_labels" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">box_labels</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkformbox_tls"><code>LinkForm.box_tls</code><a class="anchor" href="#linkformbox_tls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">box_tls</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformhidden"><code>LinkForm.hidden</code><a class="anchor" href="#linkformhidden" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hidden</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="linkformstart"><code>LinkForm.start</code><a class="anchor" href="#linkformstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">start</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformpassword"><code>LinkForm.password</code><a class="anchor" href="#linkformpassword" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">password</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bool</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkformtooltips"><code>LinkForm.tooltips</code><a class="anchor" href="#linkformtooltips" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tooltips</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="linkformtitle"><code>LinkForm.title</code><a class="anchor" href="#linkformtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformedit_title"><code>LinkForm.edit_title</code><a class="anchor" href="#linkformedit_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">edit_title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformlive_heading"><code>LinkForm.live_heading</code><a class="anchor" href="#linkformlive_heading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">live_heading</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformlive_empty"><code>LinkForm.live_empty</code><a class="anchor" href="#linkformlive_empty" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">live_empty</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformmissing_host"><code>LinkForm.missing_host</code><a class="anchor" href="#linkformmissing_host" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">missing_host</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkformshell_title"><code>LinkForm.shell_title</code><a class="anchor" href="#linkformshell_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shell_title</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Site</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkformplain_first"><code>LinkForm.plain_first</code><a class="anchor" href="#linkformplain_first" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">plain_first</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="linkformwhole_host"><code>LinkForm.whole_host</code><a class="anchor" href="#linkformwhole_host" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">whole_host</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="linkformbutton"><code>LinkForm.button</code><a class="anchor" href="#linkformbutton" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">button</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkformpressed"><code>LinkForm.pressed</code><a class="anchor" href="#linkformpressed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pressed</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="linkentry"><code>LinkEntry</code><a class="anchor" href="#linkentry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LinkEntry</span>
+</code></pre>
+<p>A plugin's protocol where Navigator lists its own (<a href="#register_scheme"><code>register_scheme()</code></a>):
+a <em>New ... link</em> in the Alt+F1 box's <em>Link</em> and an item in Utilities &gt;
+<em>Link</em>, both called <em>caption</em> (with its <code>~hotkey~</code>, translated by the
+plugin), for <em>scheme</em>.</p>
+<p>What choosing it does: <code>connect(shell, panel)</code> -- an <code>async def</code> that
+asks what it needs, connects through <code>shell.go_remote(panel, Location(...))</code> and answers whether the panel got there -- or, without
+one, the generic link manager <em>manager</em> gave the scheme.  <em>edit</em> -- <code>async edit(app, entry | None) -&gt; profiles.Entry | None</code> -- is the plugin's own
+box for a saved link (Saved links' <em>Add</em> and <em>Edit</em>, F2 in the Alt+F1
+box); without one the generic box is.  <em>shell</em> -- <code>shell(location) -&gt; argv</code> -- makes Utilities &gt; <em>Remote shell</em> list it too, the place picked in
+its link manager.  <em>closes</em> -- <code>closes(exit_code) -&gt; bool</code> -- says whether
+that shell's window closes when its program exits with <em>exit_code</em>
+(without it: unless 255, <code>ssh</code>'s own failure).  <em>live</em> -- <code>live() -&gt; [(caption, profiles.Entry)]</code>, on a thread -- lists under the link
+manager's saved links what is there to connect to now (Docker's running
+containers are listed so), again on Ctrl+R.  <em>form</em> (<a href="#linkform"><code>LinkForm</code></a>)
+is how the generic boxes read its lines.</p>
+<h4 id="linkentryscheme"><code>LinkEntry.scheme</code><a class="anchor" href="#linkentryscheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="linkentrycaption"><code>LinkEntry.caption</code><a class="anchor" href="#linkentrycaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="linkentryconnect"><code>LinkEntry.connect</code><a class="anchor" href="#linkentryconnect" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">connect</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkentryowner"><code>LinkEntry.owner</code><a class="anchor" href="#linkentryowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="linkentryedit"><code>LinkEntry.edit</code><a class="anchor" href="#linkentryedit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">edit</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkentryshell"><code>LinkEntry.shell</code><a class="anchor" href="#linkentryshell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shell</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkentrymanager"><code>LinkEntry.manager</code><a class="anchor" href="#linkentrymanager" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">manager</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="linkentrycloses"><code>LinkEntry.closes</code><a class="anchor" href="#linkentrycloses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">closes</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkentrylive"><code>LinkEntry.live</code><a class="anchor" href="#linkentrylive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">live</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="linkentryform"><code>LinkEntry.form</code><a class="anchor" href="#linkentryform" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">form</span><span class="p">:</span> <span class="n">LinkForm</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="needpassword"><code>NeedPassword</code><a class="anchor" href="#needpassword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NeedPassword</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>The server wants a password, and none that was tried was right.</p>
+<h4 id="needpassword__init__"><code>NeedPassword.__init__()</code><a class="anchor" href="#needpassword__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">host</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">wrong</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">hop</span><span class="p">:</span> <span class="n">Hop</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="needpassphrase"><code>NeedPassphrase</code><a class="anchor" href="#needpassphrase" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NeedPassphrase</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>A private key is locked, and its passphrase was not given (or was wrong).</p>
+<h4 id="needpassphrase__init__"><code>NeedPassphrase.__init__()</code><a class="anchor" href="#needpassphrase__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">key_file</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">wrong</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">hop</span><span class="p">:</span> <span class="n">Hop</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="unknownhostkey"><code>UnknownHostKey</code><a class="anchor" href="#unknownhostkey" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnknownHostKey</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>The server's host key is in no <code>known_hosts</code>: accept it, or not.</p>
+<h4 id="unknownhostkey__init__"><code>UnknownHostKey.__init__()</code><a class="anchor" href="#unknownhostkey__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">hostname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">port</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">key_type</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fingerprint</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">hop</span><span class="p">:</span> <span class="n">Hop</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="hostkeychanged"><code>HostKeyChanged</code><a class="anchor" href="#hostkeychanged" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HostKeyChanged</span><span class="p">(</span><span class="ne">OSError</span><span class="p">)</span>
+</code></pre>
+<p>The server's host key is not the one <code>known_hosts</code> has for it.</p>
+<h3 id="answers"><code>Answers</code><a class="anchor" href="#answers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Answers</span>
+</code></pre>
+<p>What the user said so far, for one connection being made.</p>
+<h4 id="answerspassword"><code>Answers.password</code><a class="anchor" href="#answerspassword" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">password</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="answerspassphrase"><code>Answers.passphrase</code><a class="anchor" href="#answerspassphrase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">passphrase</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="answershost_key"><code>Answers.host_key</code><a class="anchor" href="#answershost_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">host_key</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The host key: <code>&quot;once&quot;</code> for this connection, <code>&quot;save&quot;</code> into
+<code>known_hosts</code> too, None not asked yet.</p>
+<h4 id="answerssave_password"><code>Answers.save_password</code><a class="anchor" href="#answerssave_password" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">save_password</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p><em>Save in keyring</em> ticked: the password is kept once it has worked.</p>
+<h4 id="answerstried_keyring"><code>Answers.tried_keyring</code><a class="anchor" href="#answerstried_keyring" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tried_keyring</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether the keyring's password has been tried already.</p>
+<h4 id="answersstart"><code>Answers.start</code><a class="anchor" href="#answersstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">start</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>Where on the drive the connection is being made to: the path of the
+location asked for -- SMB's first name in it is the share.</p>
+<h4 id="answersinteractive"><code>Answers.interactive</code><a class="anchor" href="#answersinteractive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">interactive</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>What answers a server's own questions mid-login (SSH's
+keyboard-interactive: a one-time code, say): called on the connecting
+thread with <code>(title, instructions, [(prompt, echo), ...])</code>, it waits
+for the user and answers the replies, or None to give up.</p>
+<h4 id="answershops"><code>Answers.hops</code><a class="anchor" href="#answershops" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hops</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">Answers</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>What was said for each <code>ProxyJump</code> host on the way, by <code>(host, port)</code>.</p>
+<h4 id="answersforwards"><code>Answers.forwards</code><a class="anchor" href="#answersforwards" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">forwards</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>SSH's: the port forwards to open over the connection while it is up
+(<a href="forwards.html"><code>navigator.lib.drives.forwards</code></a>), the link manager's or the
+profile's for the place; None or empty, none.</p>
+<h4 id="answerskeyring_refused"><code>Answers.keyring_refused</code><a class="anchor" href="#answerskeyring_refused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keyring_refused</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>Why the keyring would not keep the password <em>Save in keyring</em> asked to
+keep (<code>credentials.save_password</code>); <code>&quot;&quot;</code> once kept, or not asked.</p>
+<h4 id="answersfor_hop"><code>Answers.for_hop()</code><a class="anchor" href="#answersfor_hop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">for_hop</span><span class="p">(</span><span class="n">hop</span><span class="p">:</span> <span class="n">Hop</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Answers</span>
+</code></pre>
+<p>The answers for <em>hop</em> -- these, for None (the server itself).</p>
+<h3 id="sessionmanager"><code>SessionManager</code><a class="anchor" href="#sessionmanager" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SessionManager</span>
+</code></pre>
+<p>Every connection open, by site.</p>
+<h4 id="sessionmanager__init__"><code>SessionManager.__init__()</code><a class="anchor" href="#sessionmanager__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="sessionmanageradd_listener"><code>SessionManager.add_listener()</code><a class="anchor" href="#sessionmanageradd_listener" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_listener</span><span class="p">(</span><span class="n">listener</span><span class="p">:</span> <span class="n">Listener</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>listener</em> told of each connection closed.  A bound method is held
+weakly: <a href="#sessions"><code>SESSIONS</code></a> outlives every widget, and must not keep one
+-- and the application it is in -- alive (a shell that is never
+unmounted, in a process that runs many).</p>
+<h4 id="sessionmanagerremove_listener"><code>SessionManager.remove_listener()</code><a class="anchor" href="#sessionmanagerremove_listener" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_listener</span><span class="p">(</span><span class="n">listener</span><span class="p">:</span> <span class="n">Listener</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>listener</em> no longer told of connections closed; listeners already gone are
+dropped with it.</p>
+<h4 id="sessionmanageris_open"><code>SessionManager.is_open()</code><a class="anchor" href="#sessionmanageris_open" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_open</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a drive on <em>site</em> is connected now.</p>
+<h4 id="sessionmanagerconnect"><code>SessionManager.connect()</code><a class="anchor" href="#sessionmanagerconnect" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">connect</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="n">Answers</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Drive</span>
+</code></pre>
+<p><em>site</em>'s drive, connected now if it is not already.  Blocks.</p>
+<h4 id="sessionmanagertouch"><code>SessionManager.touch()</code><a class="anchor" href="#sessionmanagertouch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">touch</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>site</em> marked as used now, for <a href="#sessionmanagerreap"><code>reap()</code></a>'s idle time.</p>
+<h4 id="sessionmanagerclose"><code>SessionManager.close()</code><a class="anchor" href="#sessionmanagerclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">why</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'closed'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>site</em>'s connection closed, and everyone told; False if none was open.</p>
+<h4 id="sessionmanagerreason"><code>SessionManager.reason()</code><a class="anchor" href="#sessionmanagerreason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reason</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why <em>site</em>'s connection was lost, as its drive said (<code>Drive.lost_reason</code>),
+once: <code>&quot;&quot;</code> when it did not say.</p>
+<h4 id="sessionmanagerclose_all"><code>SessionManager.close_all()</code><a class="anchor" href="#sessionmanagerclose_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every connection closed, and everyone told: what quitting does.</p>
+<h4 id="sessionmanagerreap"><code>SessionManager.reap()</code><a class="anchor" href="#sessionmanagerreap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reap</span><span class="p">(</span><span class="n">in_use</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="n">Site</span><span class="p">],</span> <span class="n">idle</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Site</span><span class="p">]</span>
+</code></pre>
+<p>The connections nothing uses, idle for <em>idle</em> seconds, closed:
+<em>Communications</em>' <em>Close an idle connection after</em>.  Answers them.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register_scheme"><code>register_scheme()</code><a class="anchor" href="#register_scheme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_scheme</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">sign</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">hint</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">as_written</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">connect</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">edit</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">shell</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">manager</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">closes</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">live</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">form</span><span class="p">:</span> <span class="n">LinkForm</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make <em>scheme</em> a connection: <code>scheme://...</code> places go to <em>module</em>
+(a module name, importable: <code>available() -&gt; str | None</code> and <code>connect(site, answers) -&gt; Drive</code>, as <a href="#schemes"><code>SCHEMES</code></a> says), named <em>name</em> in boxes and
+<em>sign</em> in a panel's title; <em>hint</em> is what to install when <code>available()</code>
+says no.  <em>as_written</em>: the host is a name, kept in its case and
+percent-encoded (<code>location.AS_WRITTEN</code>).</p>
+<p>With a <em>caption</em> it is listed where Navigator's protocols are
+(<a href="#linkentry"><code>LinkEntry</code></a>): it needs its own <em>connect</em> or <em>manager</em> -- a link
+manager of Navigator's, generic (host, login, port, directory), whose
+saved links are the scheme's -- and may give <em>edit</em> and, with <em>manager</em>,
+<em>shell</em>, and <em>form</em>, how the generic boxes read its lines (<a href="#linkform"><code>LinkForm</code></a>).
+<code>ValueError</code> for a scheme that is not one, one that is spoken
+already (Navigator's, GVfs's, KIO's, the Trash's), or a link entry
+missing what it needs.  Undone by <a href="#unregister_scheme"><code>unregister_scheme()</code></a>.</p>
+<h3 id="unregister_scheme"><code>unregister_scheme()</code><a class="anchor" href="#unregister_scheme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unregister_scheme</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>scheme</em> no longer spoken: its connections closed, its tables cleared.</p>
+<h3 id="link_entry"><code>link_entry()</code><a class="anchor" href="#link_entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">link_entry</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">LinkEntry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The plugin's <em>New ... link</em> for <em>scheme</em>, if it has one.</p>
+<h3 id="form_entry"><code>form_entry()</code><a class="anchor" href="#form_entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">form_entry</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">LinkEntry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The plugin's link entry with a <a href="#linkform"><code>LinkForm</code></a> whose scheme <em>scheme</em>
+is -- or whose unencrypted <em>plain</em> scheme it is (<code>s3+http</code>, S3's).</p>
+<h3 id="protocol_sign"><code>protocol_sign()</code><a class="anchor" href="#protocol_sign" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">protocol_sign</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>SFTP</code>: what a panel's title puts in front of the place.</p>
+<h3 id="protocol_name"><code>protocol_name()</code><a class="anchor" href="#protocol_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">protocol_name</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>SFTP (SSH)</code>: what the boxes call the protocol.</p>
+<h3 id="module_name"><code>module_name()</code><a class="anchor" href="#module_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">module_name</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The module that speaks <em>scheme</em>: Navigator's own, else the desktop's
+-- KIO's where its plumbing is KDE's and KIO reaches it, else GVfs's
+for a scheme GVfs reaches, else KIO's for one only KIO does; None for
+one nothing does.  A scheme both reach (<code>mtp</code>) goes to the one in use.</p>
+<h3 id="is_connection"><code>is_connection()</code><a class="anchor" href="#is_connection" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_connection</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a drive on <em>scheme</em> is a connection Disconnect (Alt+H) closes.</p>
+<h3 id="scheme_module"><code>scheme_module()</code><a class="anchor" href="#scheme_module" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scheme_module</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The drive module that speaks <em>scheme</em> (<a href="#module_name"><code>module_name()</code></a>), imported;
+<a href="base.html#drivegone"><code>DriveGone</code></a> when none does.</p>
+<h3 id="available"><code>available()</code><a class="anchor" href="#available" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">available</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Why <em>scheme</em> cannot be connected to here, or None if it can.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="schemes"><code>SCHEMES</code><a class="anchor" href="#schemes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCHEMES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'sftp'</span><span class="p">:</span> <span class="s1">'navigator.lib.drives.sftp'</span><span class="p">}</span>
+</code></pre>
+<p>The schemes a connection can be made to, and the module that makes it.
+Each module has <code>available() -&gt; str | None</code> (why not, or None) and
+<code>connect(site, answers) -&gt; Drive</code>.</p>
+<h3 id="gvfs"><code>GVFS</code><a class="anchor" href="#gvfs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GVFS</span> <span class="o">=</span> <span class="s1">'navigator.lib.drives.gvfs'</span>
+</code></pre>
+<p>The module of every scheme GVfs reaches (<a href="../system/gio.html#gvfs_schemes-1"><code>navigator.lib.system.gio.GVFS_SCHEMES</code></a>):
+not in <a href="#schemes"><code>SCHEMES</code></a>, which are Navigator's own, but found by
+<a href="#module_name"><code>module_name()</code></a> all the same.</p>
+<h3 id="kio"><code>KIO</code><a class="anchor" href="#kio" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KIO</span> <span class="o">=</span> <span class="s1">'navigator.lib.drives.kio'</span>
+</code></pre>
+<p>The module of every scheme KIO reaches (<a href="../system/kio.html#kio_schemes-1"><code>navigator.lib.system.kio.KIO_SCHEMES</code></a>),
+where the desktop's plumbing is KDE's.</p>
+<h3 id="extra_hint"><code>EXTRA_HINT</code><a class="anchor" href="#extra_hint" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EXTRA_HINT</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'sftp'</span><span class="p">:</span> <span class="s1">'navigator-fm[sftp]'</span><span class="p">}</span>
+</code></pre>
+<p>What a menu says beside a scheme that is not there: the extra to install.</p>
+<h3 id="protocols"><code>PROTOCOLS</code><a class="anchor" href="#protocols" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PROTOCOLS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'sftp'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'SFTP'</span><span class="p">,</span> <span class="s1">'SFTP (SSH)'</span><span class="p">),</span> <span class="s1">'mtp'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'MTP'</span><span class="p">,</span> <span class="s1">'MTP (phone or player)'</span><span class="p">),</span> <span class="s1">'gp...</span>
+</code></pre>
+<p>What each scheme is called wherever a connection is named -- the menu, the
+boxes, the panel's title -- so it is never in doubt what is on the wire.
+The <em>sign</em> is DN's archive and link drives' <code>GetSign</code> (<code>ZIP:</code>,
+<code>LINK:</code>), in front of the place in a panel's title.  Proper names, not
+translated.</p>
+<h3 id="link_entries"><code>LINK_ENTRIES</code><a class="anchor" href="#link_entries" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LINK_ENTRIES</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">LinkEntry</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>The plugins' protocols where Navigator lists its own, in the order registered.</p>
+<h3 id="hop"><code>Hop</code><a class="anchor" href="#hop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Hop</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Each question below has a <em>hop</em>: None when the server asked it, or the
+<code>(host, port)</code> of the <code>ProxyJump</code> host on the way that did -- whose
+answer goes in <code>Answers.for_hop</code>.</p>
+<h3 id="sessions"><code>SESSIONS</code><a class="anchor" href="#sessions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SESSIONS</span> <span class="o">=</span> <span class="n">SessionManager</span><span class="p">()</span>
+</code></pre>
+<p>The connections.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="rpmpkg.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="sftp.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/drives/sessions.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

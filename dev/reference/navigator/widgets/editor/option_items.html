@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.option_items - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/option_items.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/option_items.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.option_items</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_editor/index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="margins_dialog/index.html">margins_dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="option_items.html" aria-current="page">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.option_items</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/option_items.py" rel="noopener" class="external"><code>navigator/widgets/editor/option_items.py</code></a></p>
+<p>What the editor's and the viewer's option strips show (<code>navml</code>'s <code>OptionStrip</code>).</p>
+<p>A departure, as the strip is: DN showed these options only as the <code>On</code>/<code>Off</code>
+of the Editor menu's key column.  Switches are spelled by the glyph tier the
+window may draw with -- a word on a plain terminal, a symbol on a Unicode one, a
+Font Awesome icon on a Nerd Font (<a href="../../lib/appearance/icons.html"><code>navigator.lib.appearance.icons</code></a>) -- and values (the
+viewer's mode, the encoding, the file type) are always words.  The symbols were
+chosen from what JetBrainsMono Nerd Font carries, so none falls back to another
+font: <code>⎀</code> and <code>↵</code> gave way to <code>⌶</code> and <code>↩</code> for that reason.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_type_label"><code>_type_label()</code><a class="anchor" href="#_type_label" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_type_label</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The file type in effect, with its icon before it at the Nerd tier: the
+file's own while the type is automatic, the chosen type's once one is
+picked from <em>File type</em> (a text file's for <code>plain</code>).</p>
+<h3 id="add_editor_option"><code>add_editor_option()</code><a class="anchor" href="#add_editor_option" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_editor_option</span><span class="p">(</span><span class="n">make</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>make(editor)</code> asked for an item each time an editor window builds its
+strip -- None for none -- shown after the editor's own switches; the entry,
+for <a href="#remove_editor_option"><code>remove_editor_option()</code></a>.</p>
+<h3 id="remove_editor_option"><code>remove_editor_option()</code><a class="anchor" href="#remove_editor_option" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_editor_option</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take back an <a href="#add_editor_option"><code>add_editor_option()</code></a>; nothing if it is gone already.</p>
+<h3 id="_added_options"><code>_added_options()</code><a class="anchor" href="#_added_options" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_added_options</span><span class="p">(</span><span class="n">editor</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">OptionItem</span><span class="p">]</span>
+</code></pre>
+<p>What <a href="#editor_options"><code>EDITOR_OPTIONS</code></a> give <em>editor</em>; one that raises is reported and left out.</p>
+<h3 id="editor_items"><code>editor_items()</code><a class="anchor" href="#editor_items" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">editor_items</span><span class="p">(</span><span class="n">editor</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">OptionItem</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The editor's: Insert/Overwrite, the block's kind, Autoindent, Auto wrap,
+AutoBrackets, Syntax highlight, Hidden characters, what plugins add
+(<a href="#add_editor_option"><code>add_editor_option()</code></a>: the preview plugin's <em>Split</em>), and the file type.</p>
+<p>The block's kind is the info line's <code>(↔)</code>/<code>(↕)</code> moved here, lit under
+<em>Vertical blocks</em>.  The info line shows it again while the strip is
+switched off.</p>
+<h3 id="_format_label"><code>_format_label()</code><a class="anchor" href="#_format_label" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_format_label</span><span class="p">(</span><span class="n">viewer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Markup view's switch, spelled for the format it renders.</p>
+<h3 id="viewer_items"><code>viewer_items()</code><a class="anchor" href="#viewer_items" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">viewer_items</span><span class="p">(</span><span class="n">viewer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">OptionItem</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The viewer's: the mode, Wrap, Syntax highlight, Hidden characters, the
+encoding, the file type and Markup view (<code>MD</code>, <code>HTML</code>, <code>ANSI</code> or a plugin format's).</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="stream_blocks"><code>STREAM_BLOCKS</code><a class="anchor" href="#stream_blocks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STREAM_BLOCKS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'↔'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_STREAM_BLOCKS</span><span class="p">)</span>
+</code></pre>
+<p>Each switch's spelling at the Unicode and the Nerd tier; the word for a
+plain terminal is the caller's, so the catalogue extraction finds it.</p>
+<h3 id="column_blocks"><code>COLUMN_BLOCKS</code><a class="anchor" href="#column_blocks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COLUMN_BLOCKS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'↕'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_COLUMN_BLOCKS</span><span class="p">)</span>
+</code></pre>
+<h3 id="insert"><code>INSERT</code><a class="anchor" href="#insert" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">INSERT</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'⌶'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_INSERT</span><span class="p">)</span>
+</code></pre>
+<h3 id="indent"><code>INDENT</code><a class="anchor" href="#indent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">INDENT</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'⇥'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_INDENT</span><span class="p">)</span>
+</code></pre>
+<h3 id="tabs"><code>TABS</code><a class="anchor" href="#tabs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TABS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'↹'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_TABS</span><span class="p">)</span>
+</code></pre>
+<h3 id="wrap"><code>WRAP</code><a class="anchor" href="#wrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WRAP</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'↩'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_WRAP</span><span class="p">)</span>
+</code></pre>
+<h3 id="brackets"><code>BRACKETS</code><a class="anchor" href="#brackets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BRACKETS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'()'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_BRACKETS</span><span class="p">)</span>
+</code></pre>
+<h3 id="highlight"><code>HIGHLIGHT</code><a class="anchor" href="#highlight" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HIGHLIGHT</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'§'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_HIGHLIGHT</span><span class="p">)</span>
+</code></pre>
+<h3 id="hidden"><code>HIDDEN</code><a class="anchor" href="#hidden" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HIDDEN</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'¶'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_HIDDEN</span><span class="p">)</span>
+</code></pre>
+<h3 id="markdown"><code>MARKDOWN</code><a class="anchor" href="#markdown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MARKDOWN</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'M↓'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_MARKDOWN</span><span class="p">)</span>
+</code></pre>
+<p>The Markdown mark, <code>M↓</code>, and a tag for HTML.</p>
+<h3 id="html"><code>HTML</code><a class="anchor" href="#html" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HTML</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'&lt;/&gt;'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_HTML</span><span class="p">)</span>
+</code></pre>
+<h3 id="ansi"><code>ANSI</code><a class="anchor" href="#ansi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANSI</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'▓▒'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_ANSI</span><span class="p">)</span>
+</code></pre>
+<p>ANSI art: shades of a block, as the art is drawn with.</p>
+<h3 id="image"><code>IMAGE</code><a class="anchor" href="#image" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">IMAGE</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Img'</span><span class="p">,</span> <span class="n">icons</span><span class="o">.</span><span class="n">OPTION_IMAGE</span><span class="p">)</span>
+</code></pre>
+<h3 id="editor_options"><code>EDITOR_OPTIONS</code><a class="anchor" href="#editor_options" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EDITOR_OPTIONS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>What else the editor's strip shows, after its own switches and before the
+file type: <code>(make, owner)</code>, <code>make(editor) -&gt; OptionItem | None</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="margins_dialog/margins_dialog.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="panes.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/option_items.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

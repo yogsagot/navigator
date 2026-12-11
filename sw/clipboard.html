@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="sw" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunakili na kubandika katika Navigator - Navigator</title>
+<meta name="description" content="Kunakili na kubandika ndani ya programu ya terminal si rahisi kama inavyoonekana. Navigator haimiliki dirisha, kwa hiyo haiwezi kuzungumza moja kwa moja na ubao wa kunakili wa eneo-kazi lako kama...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kunakili na kubandika katika Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">Y</span>aliyomo</a>
+    <a href="../install/index.html"><span class="hot">U</span>sakinishaji</a>
+    <a href="../dev/guides/sw/index.html"><span class="hot">M</span>iongozo</a>
+    <a href="../dev/reference/index.html"><span class="hot">M</span>arejeo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>ugha</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="clipboard.html" lang="sw" aria-current="true">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onti</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fonti ya mfumo yenye upana usiobadilika</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Yaliyomo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Yaliyomo">
+    <div class="frame">
+      <p class="caption">Yaliyomo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Usaidizi wa Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Faili na folda</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operesheni za faili</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Majalada</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Kulinganisha</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Miti ya folda</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Mahali pengine zaidi ya diski</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Kufanya kazi kama root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Miunganisho</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Alamisho</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Kutazama faili na kuzibadilisha</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Kitazamaji</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Kihariri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Kufanya kazi na Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Mstari wa amri na kiweko</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Kuanzisha Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Madirisha</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Visanduku vya mazungumzo</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Nakili na bandika</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kuanza-haraka">Kuanza haraka</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#funguo">Funguo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kipanya-na-uteuzi-msingi">Kipanya na uteuzi msingi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kubandika-kwa-terminal-yako-mwenyewe">Kubandika kwa terminal yako mwenyewe</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mpangilio-wa-tumia-ubao-wa-kunakili-wa-mfumo">Mpangilio wa &quot;Tumia ubao wa kunakili wa mfumo&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#maelezo-ya-terminal">Maelezo ya terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bila-zana-ya-ubao-wa-kunakili">Bila zana ya ubao wa kunakili</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kwenye-seva-ya-mbali-kupitia-ssh">Kwenye seva ya mbali kupitia ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#utatuzi-wa-matatizo">Utatuzi wa matatizo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#kubadilisha-funguo">Kubadilisha funguo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Mipangilio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Vitufe na rangi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Menyu ya mtumiaji na uhusiano wa faili</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Programu-jalizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Zana</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kikokotoo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Vifaa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Mchezo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Usaidizi kuhusu usaidizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Programu-jalizi</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Huduma</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Miradi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Mteja wa API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Mteja wa IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Onyesho la kugawanya</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Orodha ya michakato</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Seva za lugha</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Ukubwa wa folda</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Usimbaji fiche</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sw" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kunakili na kubandika katika Navigator</h1>
+<article>
+<p>Kunakili na kubandika ndani ya programu ya terminal si rahisi kama inavyoonekana. Navigator haimiliki dirisha, kwa
+hiyo haiwezi kuzungumza moja kwa moja na ubao wa kunakili wa eneo-kazi lako kama kihariri cha michoro kinavyoweza.
+Ina njia mbili za kuufikia:</p>
+<ul>
+<li><strong>Zana ndogo ya ubao wa kunakili</strong> iliyosakinishwa kwenye kompyuta yako (<code>xclip</code> au <code>xsel</code> kwenye X11,
+<code>wl-clipboard</code> kwenye Wayland). Navigator huipa zana maandishi, na zana huyaweka kwenye ubao wa kunakili. Hii ndiyo
+njia ya kuaminika.</li>
+<li><strong>Terminal yako.</strong> Navigator inaweza kuiomba terminal iweke maandishi kwenye ubao wa kunakili, au iyasome tena.
+Baadhi ya terminal hufanya hivi, baadhi hukuuliza kwanza, na baadhi hupuuza ombi kabisa.</li>
+</ul>
+<p>Zaidi ya hayo, terminal huweka funguo fulani kwa matumizi yake yenyewe, kwa hiyo kitufe kinachonakili kwenye terminal
+moja huenda kisifike kamwe kwa Navigator kwenye nyingine. Mwongozo huu unaeleza kinachofanya kazi wapi, na jinsi ya
+kusanidi ili kila kitu kifanye kazi tu.</p>
+<h2 id="kuanza-haraka">Kuanza haraka<a class="anchor" href="#kuanza-haraka" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Sakinisha zana ya ubao wa kunakili.</strong> Jua ni aina gani ya kikao cha eneo-kazi unachotumia:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Kisha sakinisha zana yake:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kikao</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> hufanya kazi vizuri kama <code>xclip</code>; unahitaji moja tu kati yake.</p>
+</li>
+<li>
+<p><strong>Kwenye kihariri, tumia Ctrl+C, Ctrl+X na Ctrl+V.</strong> Zinafanya kazi katika kila terminal iliyojaribiwa hadi sasa.</p>
+</li>
+<li>
+<p><strong>Ikiwa unatumia Ghostty</strong>, ongeza mistari hii kwenye <code>~/.config/ghostty/config</code> (au <code>config.ghostty</code>) na uanzishe
+Ghostty upya:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Hicho ndicho watu wengi wanachohitaji. Sehemu iliyobaki ya mwongozo huu ni maelezo yaliyo nyuma yake. Unaendesha
+Navigator kwenye seva kupitia ssh? Tazama <a href="#kwenye-seva-ya-mbali-kupitia-ssh">Kwenye seva ya mbali kupitia ssh</a>.</p>
+<h2 id="funguo">Funguo<a class="anchor" href="#funguo" aria-hidden="true">§</a></h2>
+<p>Funguo hutegemea mahali ulipo ndani ya Navigator.</p>
+<h3 id="kwenye-kihariri-f4">Kwenye kihariri (F4)<a class="anchor" href="#kwenye-kihariri-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ili</th>
+<th>Bonyeza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kunakili</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins au Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Kukata</td>
+<td><strong>Ctrl+X</strong>, Shift+Del au Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Kubandika</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins au Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Kufuta kipande kilichowekwa alama bila kukinakili</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Zote nne pia ziko juu ya menyu ya <strong>Kihariri</strong> (kwenye upau wa menyu wakati kihariri kiko hai).</p>
+<p>Kunakili na Kukata hufanya kazi kwenye kipande kilichowekwa alama. Ili kuweka alama kwenye kipande, shikilia Shift
+ukihamisha kielekezi, au buruta kwa kipanya.</p>
+<p>Kuna seti tatu za funguo kwa sababu hakuna seti moja inayofanya kazi kila mahali:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> ni funguo asilia za DOS Navigator. Baadhi ya terminal huweka Ctrl+Ins na
+Shift+Ins kwa ajili yake (tazama <a href="#maelezo-ya-terminal">Maelezo ya terminal</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> ni funguo ambazo kila programu nyingine hutumia.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> ni seti ya akiba, endapo terminal au eneo-kazi lako litachukua zile mbili
+nyingine.</li>
+</ul>
+<blockquote>
+<p><strong>Unatoka DOS Navigator?</strong> Kihariri chake kilitumia Ctrl+C, Ctrl+X na Ctrl+V kwa Page Down, kielekezi chini na
+kubadili kuingiza/kuandikia juu (funguo za WordStar). Navigator inazitumia kwa ubao wa kunakili badala yake. PgDn,
+Down na Ins bado hufanya kazi hizo. Funguo nyingine za WordStar (Ctrl+K..., Ctrl+Q..., Ctrl+E, Ctrl+S na kadhalika)
+pia hazijafungwa kwa chaguo-msingi; pakia <code>keybindings_wordstar.ini</code> kutoka <em>Chaguo &gt; Usanidi &gt; Njia za mkato &gt;
+Pakia</em> ili kuzirudisha, au <code>keybindings_dn151.ini</code> ili kupata pia Ctrl+C/X/V za DN.</p>
+</blockquote>
+<h3 id="kwenye-mistari-ya-ingizo-ya-kisanduku-cha-mazungumzo-na-kwenye-mstari-wa-amri">Kwenye mistari ya ingizo ya kisanduku cha mazungumzo na kwenye mstari wa amri<a class="anchor" href="#kwenye-mistari-ya-ingizo-ya-kisanduku-cha-mazungumzo-na-kwenye-mstari-wa-amri" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ili</th>
+<th>Bonyeza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kunakili</td>
+<td>Ctrl+Ins: hunakili uteuzi, au mstari mzima ikiwa hakuna kilichochaguliwa. Ctrl+C hunakili uteuzi.</td>
+</tr>
+<tr>
+<td>Kukata</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Kubandika</td>
+<td>Shift+Ins au Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ili kuchagua maandishi kwenye mstari, shikilia Shift ukihamisha kielekezi, au buruta kwa kipanya.</p>
+<p>Kwenye mstari wa amri chini ya paneli, <strong>Ctrl+E na Ctrl+X hurudi nyuma na mbele kwenye historia ya amri</strong>, kwa hiyo
+Ctrl+X haikati huko.</p>
+<h3 id="kwenye-kiweko-ctrlo">Kwenye kiweko (Ctrl+O)<a class="anchor" href="#kwenye-kiweko-ctrlo" aria-hidden="true">§</a></h3>
+<p>Chagua maandishi kwa kuburuta kwa kipanya, au bofya mara mbili neno. Kisha:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ili</th>
+<th>Bonyeza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kunakili</td>
+<td>Ctrl+Ins, au Ctrl+C wakati hakuna programu inayoendeshwa</td>
+</tr>
+<tr>
+<td>Kubandika</td>
+<td>Kitufe cha terminal yako cha kubandika (kwa kawaida Ctrl+Shift+V), au kubofya katikati</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Programu inapoendeshwa kwenye kiweko, Ctrl+C huenda kwa programu hiyo (kwa kawaida kuisimamisha), kama unavyotarajia.
+Maandishi unayobandika pia huenda kwa programu inayoendeshwa.</p>
+<h3 id="njia-nyingine-za-kunakili">Njia nyingine za kunakili<a class="anchor" href="#njia-nyingine-za-kunakili" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kikokotoo</strong>: kitufe cha <em>Nakili</em> (Classic) na <em>Kikokotoo &gt; Nakili</em> (kila sura) huweka matokeo kwenye ubao wa
+kunakili.</li>
+<li><strong>Nasa skrini</strong> (Alt+Shift+Ins): hamisha na ubadilishe ukubwa wa eneo kwa mishale na Shift+mishale, kisha bonyeza
+Enter ili kunakili sehemu hiyo ya skrini kama maandishi -- au buruta eneo kwa kipanya, nalo hunakiliwa ukiachia. Esc
+au kubofya kulia huondoka bila kunakili.</li>
+<li><strong>Jumla ya safu wima</strong> (Alt+Ins kwenye kihariri, vipande vya wima vikiwa vimewashwa): huongeza namba zilizo
+kwenye safu wima iliyowekwa alama na kuweka jumla kwenye ubao wa kunakili.</li>
+</ul>
+<h2 id="kipanya-na-uteuzi-msingi">Kipanya na uteuzi msingi<a class="anchor" href="#kipanya-na-uteuzi-msingi" aria-hidden="true">§</a></h2>
+<p>Kwenye Linux kuna mbao mbili za kunakili kwa kweli:</p>
+<ul>
+<li><strong>ubao wa kunakili</strong>, unaojazwa na Nakili na kusomwa na Bandika;</li>
+<li><strong>uteuzi msingi</strong>, unaojazwa kwa kuchagua maandishi tu na kubandikwa kwa kitufe cha kati cha kipanya.</li>
+</ul>
+<p>Navigator hufuata desturi hiyohiyo. Unapoburuta juu ya maandishi kwenye kihariri, kiweko au mstari wa ingizo,
+huwa uteuzi msingi, na <strong>kubofya katikati</strong> hubandika uteuzi msingi. <strong>Kubofya mara mbili</strong> huchagua neno.</p>
+<p>Kwa kuwa Navigator hutumia kipanya yenyewe, uteuzi wa kipanya wa terminal yako haupatikani wakati Navigator
+inaendeshwa. Ili kuutumia hata hivyo (kuchagua maandishi kwa njia ya terminal, au kufikia menyu yake ya kubofya
+kulia), <strong>shikilia Shift</strong> unaposogeza au kubofya. Hilo hufanya kazi katika terminal nyingi.</p>
+<h2 id="kubandika-kwa-terminal-yako-mwenyewe">Kubandika kwa terminal yako mwenyewe<a class="anchor" href="#kubandika-kwa-terminal-yako-mwenyewe" aria-hidden="true">§</a></h2>
+<p>Terminal yako ina kitufe chake cha kubandika, kwa kawaida <strong>Ctrl+Shift+V</strong>, na kipengee cha Bandika kwenye menyu
+yake. Kubandika huko hufanywa na terminal: huandika ubao wa kunakili wa eneo-kazi ndani ya Navigator kana kwamba
+umeuandika wewe. Hufanya kazi bila kujali mipangilio ya Navigator na iwe zana ya ubao wa kunakili imesakinishwa au
+la.</p>
+<p>Ndiyo sababu kubandika maandishi yaliyonakiliwa katika programu nyingine kunaweza kufanya kazi vizuri wakati kunakili
+<em>kutoka</em> Navigator hakufanyi: mwelekeo wa kwanza ni kazi ya terminal, wa pili ni wa Navigator.</p>
+<h2 id="mpangilio-wa-tumia-ubao-wa-kunakili-wa-mfumo">Mpangilio wa &quot;Tumia ubao wa kunakili wa mfumo&quot;<a class="anchor" href="#mpangilio-wa-tumia-ubao-wa-kunakili-wa-mfumo" aria-hidden="true">§</a></h2>
+<p><strong>Chaguo &gt; Usanidi &gt; Usanidi wa Mfumo &gt; Tumia ubao wa kunakili wa mfumo</strong></p>
+<ul>
+<li><strong>Umewashwa</strong> (chaguo-msingi): Nakili huweka maandishi kwenye ubao wa kunakili wa eneo-kazi lako, ili programu
+nyingine ziweze kuyabandika, na Bandika husoma ubao wa kunakili wa eneo-kazi.</li>
+<li><strong>Umezimwa</strong>: Navigator huweka ubao wake wa kunakili wa faragha, kama DOS Navigator ilivyofanya. Hakuna unachonakili
+kinachoondoka Navigator. Kubandika kwa terminal yako (Ctrl+Shift+V) bado huleta chochote ubao wa kunakili wa
+eneo-kazi unachoshikilia.</li>
+</ul>
+<p>Navigator daima huhifadhi nakala yake ya kitu cha mwisho ulichonakili, vyovyote mpangilio huu ulivyo.</p>
+<h2 id="maelezo-ya-terminal">Maelezo ya terminal<a class="anchor" href="#maelezo-ya-terminal" aria-hidden="true">§</a></h2>
+<p>Baadhi ya terminal huweka funguo kwa ajili yake kabla Navigator haijaziona, na hutofautiana katika kuruhusu
+programu kutumia ubao wa kunakili.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Inachukua kwa ajili yake</th>
+<th>Inaruhusu Navigator kutumia ubao wa kunakili</th>
+<th>Cha kufanya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kunakili: ndiyo. Kubandika: inakuuliza kwanza</td>
+<td>Ondoa funguo (hapa chini)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (haziwezi kubadilishwa)</td>
+<td>Hapana</td>
+<td>Sakinisha zana ya ubao wa kunakili; tumia Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm na terminal nyingine za JetBrains</strong></td>
+<td>–</td>
+<td>Hapana</td>
+<td>Sakinisha zana ya ubao wa kunakili</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Kwa chaguo-msingi Ghostty hutumia <strong>Ctrl+Ins</strong> kunakili uteuzi wake yenyewe na <strong>Shift+Ins</strong> kubandika uteuzi
+msingi, kwa hiyo funguo hizo hazifiki kamwe kwa Navigator. Pia hutumia Shift+PgUp, Shift+PgDn, Shift+Home na
+Shift+End kusogeza, ambazo kihariri kinazihitaji kuweka alama kwenye maandishi. Ongeza hili kwenye faili ya usanidi
+ya Ghostty na uanzishe Ghostty upya (funga kila dirisha; kichupo kipya hakitoshi):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Bado unaweza kunakili na kubandika ndani ya Ghostty yenyewe kwa Ctrl+Shift+C na Ctrl+Shift+V.</p>
+<p>Ghostty huomba ruhusa kabla programu iweze <em>kusoma</em> ubao wa kunakili. Ikiwa huna zana ya ubao wa kunakili
+iliyosakinishwa, Navigator haisubiri jibu lako na hubandika nakala yake ya mwisho badala yake. Ili kuiruhusu
+Navigator kusoma ubao wa kunakili bila kuuliza, ongeza:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ili kuona ni funguo zipi Ghostty inafunga, endesha <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Terminal hizi zote zimejengwa kwenye maktaba ileile (VTE), inayoshughulikia yenyewe <strong>Ctrl+Ins</strong> (kunakili) na
+<strong>Shift+Ins</strong> (kubandika uteuzi msingi). Hakuna mpangilio wa kurudisha funguo hizi, kwa hiyo tumia <strong>Ctrl+C / Ctrl+X
+/ Ctrl+V</strong> (au Ctrl+Alt+C / X / V) badala yake.</p>
+<p>Pia hupuuza maombi ya programu ya kutumia ubao wa kunakili, kwa hiyo <strong>zana ya ubao wa kunakili inahitajika</strong> ili
+kunakili kutoka Navigator.</p>
+<p>Katika <strong>xfce4-terminal</strong>, fungua pia <em>Edit &gt; Preferences &gt; Advanced</em> na uwashe <strong>Disable all menu access keys</strong> na
+<strong>Disable menu shortcut key</strong>. Vinginevyo terminal hufungua menyu zake yenyewe kwa Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H na F10, ambazo Navigator hutumia. Hili halihusiani na ubao wa kunakili, lakini ndilo jambo linalofuata
+ungekutana nalo.</p>
+<h3 id="pycharm-na-ide-nyingine-za-jetbrains">PyCharm na IDE nyingine za JetBrains<a class="anchor" href="#pycharm-na-ide-nyingine-za-jetbrains" aria-hidden="true">§</a></h3>
+<p>Terminal iliyojengewa ndani hupuuza maombi ya programu ya kutumia ubao wa kunakili, kwa hiyo sakinisha zana ya ubao
+wa kunakili. Ikiwa <em>Tumia ubao wa kunakili wa mfumo</em> imezimwa, kunakili na kubandika ndani ya Navigator hufanya kazi
+bila hiyo.</p>
+<h2 id="bila-zana-ya-ubao-wa-kunakili">Bila zana ya ubao wa kunakili<a class="anchor" href="#bila-zana-ya-ubao-wa-kunakili" aria-hidden="true">§</a></h2>
+<p>Navigator bado hufanya kazi bila zana ya ubao wa kunakili iliyosakinishwa:</p>
+<ul>
+<li>Kunakili na kubandika <strong>ndani ya Navigator</strong> hufanya kazi. Ubao wa kunakili wa eneo-kazi unaposhindwa kusomwa,
+Navigator hubandika nakala yake ya mwisho. Mara ya kwanza hili linapotokea, ujumbe hupendekeza kusakinisha zana ya
+ubao wa kunakili.</li>
+<li>Kunakili <strong>kutoka Navigator</strong> kwenda programu nyingine hufanya kazi tu ikiwa terminal yako inakubali ombi (Ghostty
+inakubali; xfce4-terminal, GNOME Terminal na PyCharm hazikubali).</li>
+<li>Kubandika <strong>ndani ya Navigator</strong> kutoka programu nyingine daima hufanya kazi kwa kitufe cha terminal yako cha
+kubandika (Ctrl+Shift+V).</li>
+</ul>
+<p>Kikwazo ni kwamba Bandika ya Navigator inaweza kisha kubandika <em>ulichonakili mara ya mwisho katika Navigator</em>, si
+ulichonakili katika programu nyingine tangu hapo.</p>
+<h2 id="kwenye-seva-ya-mbali-kupitia-ssh">Kwenye seva ya mbali kupitia ssh<a class="anchor" href="#kwenye-seva-ya-mbali-kupitia-ssh" aria-hidden="true">§</a></h2>
+<p>Unapoendesha Navigator kwenye mashine nyingine kupitia ssh, Navigator huendeshwa <em>huko</em>, lakini ubao wa kunakili
+unaoutaka uko kwenye kompyuta <em>yako</em>. Zana ya ubao wa kunakili kwenye seva haiwezi kusaidia peke yake: seva haina
+eneo-kazi, kwa hiyo <code>xclip</code> huko haina pa kuweka maandishi. Kuna njia tatu za kuziba pengo hilo, na unaweza kutumia
+zaidi ya moja.</p>
+<p><strong>Kunakili na kubandika ndani ya Navigator daima hufanya kazi</strong>, bila kujali unachosanidi. Ubao wa kunakili kwenye
+kompyuta yako unaposhindwa kufikiwa, Navigator hubandika nakala yake ya mwisho.</p>
+<h3 id="kubandika-ndani-kitufe-cha-terminal-yako-cha-kubandika">Kubandika ndani: kitufe cha terminal yako cha kubandika<a class="anchor" href="#kubandika-ndani-kitufe-cha-terminal-yako-cha-kubandika" aria-hidden="true">§</a></h3>
+<p>Kitufe cha terminal yako cha kubandika (kwa kawaida <strong>Ctrl+Shift+V</strong>, au menyu yake) huandika ubao wako wa kunakili
+wa ndani kwenye kikao cha ssh. Hakihitaji usanidi na ndiyo njia ya haraka zaidi ya kuleta maandishi kutoka kwenye
+kompyuta yako, kwa kuwa hakuna kinachopaswa kusafiri kurudi kuchukua. Funguo za Bandika za Navigator zinahitajika tu
+kwa maandishi uliyonakili ndani ya Navigator.</p>
+<h3 id="kunakili-nje-terminal-yako-osc-52">Kunakili nje: terminal yako (OSC 52)<a class="anchor" href="#kunakili-nje-terminal-yako-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator huiomba terminal yako ya ndani iweke maandishi yaliyonakiliwa kwenye ubao wako wa kunakili, kwa kutumia
+kipengele cha terminal kiitwacho OSC 52. Ombi husafiri chini ya muunganisho wa ssh kama pato lingine lolote, kwa
+hiyo halihitaji chochote kwenye seva. Kama linafanya kazi hutegemea terminal yako <strong>ya ndani</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Kunakili nje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Inafanya kazi</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Inafanya kazi (<code>clipboard_control</code> lazima iruhusu <code>write-clipboard</code>, kama inavyofanya kwa chaguo-msingi)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Inafanya kazi (<code>osc52</code> katika <code>[terminal]</code> lazima isiwe <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Haitumiki; tumia usambazaji wa X11 (hapa chini)</td>
+</tr>
+<tr>
+<td>PyCharm na terminal nyingine za JetBrains</td>
+<td>Haitumiki</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ili kujaribu terminal yako bila Navigator, endesha hii kwenye seva kisha ubandike kwenye kompyuta yako:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Ikiwa <code>hello</code> itafika, kunakili kutoka Navigator kunafanya kazi pia. Ikiwa haitafika, terminal yako hupuuza OSC 52.</p>
+<p>OSC 52 pia inaweza <em>kusoma</em> ubao wa kunakili, lakini terminal nyingi hukataa au kukuuliza kwanza, kwa hiyo kwa
+kubandika ndani, tumia kitufe cha terminal cha kubandika.</p>
+<h3 id="pande-zote-mbili-usambazaji-wa-x11">Pande zote mbili: usambazaji wa X11<a class="anchor" href="#pande-zote-mbili-usambazaji-wa-x11" aria-hidden="true">§</a></h3>
+<p>ssh inaweza kubeba miunganisho ya X11 kutoka kwenye seva kurudi kwenye kompyuta yako. Seva kisha hupata <code>DISPLAY</code>
+inayoongoza kwenye eneo-kazi lako, na zana ya ubao wa kunakili ya Navigator kwenye seva hufikia ubao wa kunakili
+<strong>wako</strong>, kwa kunakili na kubandika, bila kujali terminal yako inaunga mkono nini.</p>
+<p>Unahitaji:</p>
+<ul>
+<li><strong>Kwenye kompyuta yako</strong>: seva ya X. Kila eneo-kazi la X11 lina moja; kwenye Wayland, XWayland hufanya kazi hiyo na
+hushiriki ubao wa kunakili na programu za Wayland.</li>
+<li><strong>Kwenye seva</strong>: <code>xclip</code> (au <code>xsel</code>) na <code>xauth</code> (<code>sudo apt install xclip xauth</code>, au <code>sudo dnf install xclip xorg-x11-xauth</code>), na <code>X11Forwarding yes</code> katika <code>/etc/ssh/sshd_config</code>, ambayo usambazaji mwingi tayari
+huiweka. Angalia kwa <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Kisha unganisha kwa <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Mara ya kwanza, unaweza kuona <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Hilo halina madhara:
+<code>xauth</code> huunda faili na ujumbe hautarudi. Ili kuangalia kwamba inafanya kazi:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Anzisha Navigator kutoka kwenye kikao hichohicho, ukiwa na <em>Tumia ubao wa kunakili wa mfumo</em> imewashwa. Ili kusambaza
+X11 kila unapounganisha kwenye seva hiyo, ongeza hili kwenye <code>~/.ssh/config</code> kwenye kompyuta yako:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Mambo ya kujua:</p>
+<ul>
+<li><strong>Usalama.</strong> <code>-Y</code> huiamini seva na kikao chako cha X: programu juu yake, au mtu yeyote mwenye root huko, anaweza
+kusoma vibonyezo vyako, skrini yako na ubao wako wa kunakili ukiwa umeunganishwa. Itumie na seva unazoziamini tu.
+<code>-X</code> ya kawaida humzuia seva, lakini kizuizi hicho kinaweza pia kuzuia <code>xclip</code> isisome ubao wako wa kunakili, kwa
+hiyo kubandika kunaweza kutofanya kazi.</li>
+<li><strong>Kubandika kuna kuchelewa kidogo.</strong> Kila kubandika kwa Navigator huanzisha <code>xclip</code> kwenye seva, inayochukua ubao
+wako wa kunakili kupitia mtandao. Mamia machache ya milisekunde ni kawaida kwenye intaneti. Kitufe cha terminal
+yako cha kubandika huepuka safari hiyo. Ikiwa kuchukua kunachukua zaidi ya sekunde 2, Navigator hukata tamaa na
+kubandika nakala yake ya mwisho.</li>
+<li><strong>Nakala inaweza kutoweka unapokatisha muunganisho.</strong> <code>xclip</code> huendelea kutoa maandishi yaliyonakiliwa kutoka kwenye
+seva, kwa hiyo yabandike mahali fulani kwenye kompyuta yako kabla ya kutoka ikiwa unayahitaji baadaye.</li>
+</ul>
+<h3 id="katika-tmux-au-screen">Katika tmux au screen<a class="anchor" href="#katika-tmux-au-screen" aria-hidden="true">§</a></h3>
+<p>Ndani ya <strong>tmux</strong>, ruhusu tmux ipitishe maombi ya kunakili ya OSC 52 kwa terminal yako kwa kuongeza hili kwenye
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Usambazaji wa X11 hufanya kazi katika tmux mradi kikao cha tmux kilianzishwa kutoka kikao cha ssh chenye usambazaji.
+Kikao kilichoundwa mapema, au kilichounganishwa tena kutoka muunganisho mpya, hubaki na <code>DISPLAY</code> ya zamani. Endesha
+<code>export DISPLAY=...</code> na thamani mpya huko, au anzisha Navigator kwenye dirisha jipya la tmux.</p>
+<p>Ikiwa terminal huchapisha takataka unaponakili, unaweza kuzima njia ya terminal kwa kuanzisha Navigator kwa
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="utatuzi-wa-matatizo">Utatuzi wa matatizo<a class="anchor" href="#utatuzi-wa-matatizo" aria-hidden="true">§</a></h2>
+<p><strong>Kunakili hakufanyi chochote, au maandishi hayafiki kwenye programu nyingine.</strong>
+Hakuna zana ya ubao wa kunakili iliyosakinishwa, na terminal yako hupuuza ombi la Navigator. Sakinisha <code>xclip</code> au
+<code>wl-clipboard</code> (tazama <a href="#kuanza-haraka">Kuanza haraka</a>).</p>
+<p><strong>Kubandika hubandika maandishi ya zamani, si niliyonakili sasa hivi katika programu nyingine.</strong>
+Navigator haikuweza kusoma ubao wa kunakili wa eneo-kazi na ilitumia nakala yake ya mwisho. Sakinisha zana ya ubao wa
+kunakili. Katika Ghostty unaweza pia kuweka <code>clipboard-read = allow</code>. Hadi hapo, tumia kitufe cha terminal yako cha
+kubandika (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins hubandika kitu tofauti na Ctrl+V.</strong>
+Terminal yako ilinasa Shift+Ins na kubandika <em>uteuzi msingi</em> (maandishi ya mwisho uliyoyaangazia popote) badala ya
+ubao wa kunakili. Katika Ghostty, iondoe kama ilivyoonyeshwa hapo juu. Katika xfce4-terminal na GNOME Terminal,
+tumia Ctrl+V.</p>
+<p><strong>Kitufe hakifanyi chochote kabisa.</strong>
+Terminal au eneo-kazi lako huenda linaweka kitufe hicho. Kutoka kwenye nakala ya chanzo ya Navigator unaweza kuona
+kinachofika kwa kweli:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Bonyeza kitufe. Ikiwa hakuna kinachochapishwa, terminal ililiweka. Bonyeza <code>q</code> mara mbili ili kutoka. Tumia kitufe
+kingine kati ya zilizoorodheshwa hapo juu, au funga chako mwenyewe (sehemu inayofuata).</p>
+<p><strong>Kupitia ssh, maandishi yaliyonakiliwa hayafiki kwenye kompyuta yangu.</strong>
+Seva haina eneo-kazi, na terminal yako ya ndani hupuuza OSC 52. Tumia usambazaji wa X11 (<code>ssh -Y</code>), au terminal
+inayounga mkono OSC 52; tazama <a href="#kwenye-seva-ya-mbali-kupitia-ssh">Kwenye seva ya mbali kupitia ssh</a>.</p>
+<p><strong>Kupitia ssh, kubandika huchukua muda.</strong>
+Kwa usambazaji wa X11, kila kubandika huchukua ubao wako wa kunakili kupitia mtandao. Tumia kitufe cha terminal yako
+cha kubandika (Ctrl+Shift+V) kwa maandishi kutoka kwenye kompyuta yako; hakihitaji safari hiyo.</p>
+<p><strong>Inafanya kazi kwenye terminal moja na si nyingine.</strong>
+Hilo ni la kawaida. Angalia terminal hiyo katika <a href="#maelezo-ya-terminal">Maelezo ya terminal</a>.</p>
+<h2 id="kubadilisha-funguo">Kubadilisha funguo<a class="anchor" href="#kubadilisha-funguo" aria-hidden="true">§</a></h2>
+<p>Kila kitufe ni chako kubadilisha katika <strong>Chaguo &gt; Usanidi &gt; Njia za mkato</strong>, au katika
+<code>~/.config/navigator/keybindings.ini</code>. Amri inaweza kuwa na funguo kadhaa, zilizotenganishwa kwa koma:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Kitufe kinaweza kuwa cha amri moja tu mahali pamoja. Ili kumpa kitu kingine Ctrl+C kwenye kihariri, kiondoe kwanza
+kutoka <code>clipboard_copy</code>.</p>
+<p>Navigator huandika faili pamoja na chaguo-msingi zake zote inapoanza kwa mara ya kwanza, na hubaki na kile
+kilichoandikwa humo. Ikiwa faili yako ni ya zamani kuliko badiliko la chaguo-msingi, hubaki na funguo zako za zamani.
+Chagua amri katika kisanduku cha mazungumzo cha Njia za mkato na ubonyeze <strong>Chaguo-msingi</strong> ili kuchukua mpya.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Usaidizi</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Usakinishaji</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Iliyotangulia</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Inayofuata</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sw/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Msimbo chanzo</a>
+</footer>
+</body>
+</html>

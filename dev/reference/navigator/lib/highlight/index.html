@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.highlight - Navigator</title>
+<meta name="description" content="Source: navigator/lib/highlight/__init__.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/highlight/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.highlight</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html" aria-current="page">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="lexers.html">lexers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.highlight</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/highlight/__init__.py" rel="noopener" class="external"><code>navigator/lib/highlight/__init__.py</code></a></p>
+<p>Syntax highlighting: DOS Navigator's <code>DN.HGL</code> and <code>DoHighlite</code>, by Pygments.</p>
+<p>DN's editor coloured a text when <code>DN.HGL</code> had a <code>FILES</code> mask for it
+(<code>InitEditorHighLight</code> in <code>MACRO.PAS</code>), and <code>DoHighlite</code>
+(<code>MICROED.PAS</code>) found comments, quoted strings, symbols and numbers in each
+line on its own.  Here <strong>Pygments lexes, in token mode</strong>, and the widgets
+paint each token through the stylesheet part <code>::token</code>, whose classes are
+the pieces of the token's type (<a href="#classes_of"><code>classes_of()</code></a>): <code>Comment.Single</code> is
+<code>::token.comment.single</code>.  <code>navigator.nss</code> gives comments, strings,
+numbers and symbols DN's four slots, [164], [190], [191] and [189];
+everything else stays normal text, keywords included, as DN left them.</p>
+<p>Departures: Pygments' lexers stand for <code>DN.HGL</code>'s comment and keyword
+lists, so a construct running over several lines -- a C comment, a Python
+triple-quoted string -- is coloured whole, where DN saw one line at a time;
+and <code>highlight.ini</code> (<a href="../config/associations.html#highlight"><code>navigator.lib.config.associations.HIGHLIGHT</code></a>) stands for
+<code>DN.HGL</code> itself, a mask per section naming a Pygments lexer, plus the
+<code>[#!]</code> section for files known by their first line.  A section carries
+<code>DN.HGL</code>'s editor options too (<a href="#editor_keys"><code>EDITOR_KEYS</code></a>, <a href="#ruleseditor_defaults"><code>Rules.editor_defaults()</code></a>),
+under <code>navigator.ini</code>'s <code>[editor]</code> names.</p>
+<p>Nothing here touches anything reactive: the lexing runs on a thread, and
+<a href="#read_rules"><code>read_rules()</code></a> reads the file.  Pygments itself is imported only when a
+file is first lexed.</p>
+<h2 id="modules">Modules<a class="anchor" href="#modules" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="lexers.html"><code>lexers</code></a> -- Pygments lexers for Navigator's own two languages: <code>.nss</code> and <code>.nml</code>.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="rules"><code>Rules</code><a class="anchor" href="#rules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Rules</span>
+</code></pre>
+<p><code>highlight.ini</code> as read: what lexes which file.</p>
+<h4 id="rulesmasks"><code>Rules.masks</code><a class="anchor" href="#rulesmasks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">masks</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Each mask section's patterns and the lexer it names, in file order.</p>
+<h4 id="rulesshebangs"><code>Rules.shebangs</code><a class="anchor" href="#rulesshebangs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shebangs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p><code>[#!]</code>: an interpreter's name and its lexer.</p>
+<h4 id="rulesfallback"><code>Rules.fallback</code><a class="anchor" href="#rulesfallback" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">AUTO</span>
+</code></pre>
+<p><code>[*]</code>'s lexer, for a file nothing above names: <code>AUTO</code> or <code>NONE</code>.</p>
+<h4 id="ruleseditor"><code>Rules.editor</code><a class="anchor" href="#ruleseditor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">editor</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">...</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Each mask section's patterns and the editor keys it sets, in file order.</p>
+<h4 id="ruleseditor_fallback"><code>Rules.editor_fallback</code><a class="anchor" href="#ruleseditor_fallback" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">editor_fallback</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p><code>[*]</code>'s editor keys: DN.HGL's <code>DEFAULT</code>.</p>
+<h4 id="ruleseditor_defaults"><code>Rules.editor_defaults()</code><a class="anchor" href="#ruleseditor_defaults" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">editor_defaults</span><span class="p">(</span><span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The editor keys for <em>file_name</em>: each from the first section whose
+mask takes the name and that sets it, else <code>[*]</code>'s.</p>
+<p>A departure: DN took the first matching <code>FILES</code> section whole and
+stopped.  Here a key a section leaves out is looked for further down,
+as <code>lexer</code> is, so a user's <code>[*.txt;*.md]</code> below the template's
+<code>[*.txt]</code> (which names only a lexer) is reached.  Where every section sets every key, the two agree.</p>
+<h4 id="rulesby_mask"><code>Rules.by_mask()</code><a class="anchor" href="#rulesby_mask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">by_mask</span><span class="p">(</span><span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The lexer the first mask section matching <em>file_name</em> names (case ignored), or None.</p>
+<h4 id="rulesby_shebang"><code>Rules.by_shebang()</code><a class="anchor" href="#rulesby_shebang" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">by_shebang</span><span class="p">(</span><span class="n">first_line</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The lexer <code>[#!]</code> names for the interpreter on <em>first_line</em>'s shebang -- tried with its version number
+too, then without -- or None.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_editor_value"><code>_editor_value()</code><a class="anchor" href="#_editor_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_editor_value</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>text</em> as <em>key</em>'s value, or None when it does not read -- ignored, as
+DN's <code>MakeValue</code> left a value it could not read.</p>
+<h3 id="_editor_keys"><code>_editor_keys()</code><a class="anchor" href="#_editor_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_editor_keys</span><span class="p">(</span><span class="n">items</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>A section's editor keys that read; an unknown key or a bad value is left out.</p>
+<h3 id="parse_rules"><code>parse_rules()</code><a class="anchor" href="#parse_rules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_rules</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;string&gt;'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Rules</span>
+</code></pre>
+<p><em>text</em> as <a href="#rules"><code>Rules</code></a>, or <code>ValueError</code> saying where it is not an <code>.ini</code>.</p>
+<p>A section is a mask with a <code>lexer</code> line, <code>[#!]</code> whose keys are
+interpreters (<code>;</code>-separated, as masks are), or <code>[*]</code>.</p>
+<h3 id="editor_defaults_for"><code>editor_defaults_for()</code><a class="anchor" href="#editor_defaults_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">editor_defaults_for</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p><code>highlight.ini</code>'s editor keys for the file at <em>path</em>
+(<a href="#ruleseditor_defaults"><code>Rules.editor_defaults()</code></a>).  Reads the rules: run it on a thread.</p>
+<h3 id="default_rules"><code>default_rules()</code><a class="anchor" href="#default_rules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">default_rules</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Rules</span>
+</code></pre>
+<p>The template's own rules: what a missing <code>highlight.ini</code> means, so a
+file removed after the first start still colours as it did.  Parsed the
+first time a file is lexed, not at import: the template is long.</p>
+<h3 id="read_rules"><code>read_rules()</code><a class="anchor" href="#read_rules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_rules</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Rules</span>
+</code></pre>
+<p><code>highlight.ini</code> beside <code>navigator.ini</code>, read again only once it has
+changed; the template's rules when it is missing or will not parse (a
+broken file is not worth failing to open the text over).  Touches the
+file system: run it on a thread.</p>
+<h3 id="_layered"><code>_layered()</code><a class="anchor" href="#_layered" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_layered</span><span class="p">(</span><span class="n">rules</span><span class="p">:</span> <span class="n">Rules</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Rules</span>
+</code></pre>
+<p><em>rules</em> with the plugins' layers of <code>highlight.ini</code> after them: their
+sections are tried after every one of the file's, and <code>[*]</code> stays the file's.</p>
+<h3 id="shebang_interpreter"><code>shebang_interpreter()</code><a class="anchor" href="#shebang_interpreter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shebang_interpreter</span><span class="p">(</span><span class="n">first_line</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The interpreter a <code>#!</code> line runs, by its base name, or None.</p>
+<p><code>env</code> is looked through, its options and <code>NAME=value</code> assignments
+skipped: <code>#!/usr/bin/env -S python3.12 -u</code> is <code>python3.12</code>.</p>
+<h3 id="_lexer_named"><code>_lexer_named()</code><a class="anchor" href="#_lexer_named" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_lexer_named</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A lexer for the Pygments name or alias <em>name</em>, or None if there is none.</p>
+<p>Shared between threads: a lexer holds only its options, and every
+<code>get_tokens_unprocessed</code> call has its own generator.</p>
+<h3 id="_usable"><code>_usable()</code><a class="anchor" href="#_usable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_usable</span><span class="p">(</span><span class="n">lexer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>None for plain text, which has nothing to colour.</p>
+<h3 id="lexer_label"><code>lexer_label()</code><a class="anchor" href="#lexer_label" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lexer_label</span><span class="p">(</span><span class="n">lexer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A lexer's short name, its first alias: <code>python</code>, <code>nml</code>.</p>
+<h3 id="file_type_masks"><code>file_type_masks()</code><a class="anchor" href="#file_type_masks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">file_type_masks</span><span class="p">(</span><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The file names the lexer chosen as <em>file_type</em> claims (<code>*.py</code>), none
+for <code>NONE</code> or a name Pygments does not know.</p>
+<h3 id="_masks_by_alias"><code>_masks_by_alias()</code><a class="anchor" href="#_masks_by_alias" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_masks_by_alias</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre>
+<p>Every lexer's file names by each of its aliases, read from Pygments'
+table rather than the lexers, so that the <em>File type</em> menu's icons do not
+import fifty lexer modules.</p>
+<h3 id="file_type_label"><code>file_type_label()</code><a class="anchor" href="#file_type_label" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">file_type_label</span><span class="p">(</span><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lexer_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the option strip says the text is coloured as: the type chosen from
+<em>File type</em>, else the lexer the thread found (<em>lexer_name</em>, &quot;&quot; for none),
+else -- nothing lexed yet -- <code>auto</code>.</p>
+<h3 id="lexer_for"><code>lexer_for()</code><a class="anchor" href="#lexer_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lexer_for</span><span class="p">(</span><span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">first_line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">rules</span><span class="p">:</span> <span class="n">Rules</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The lexer for the file called <em>file_name</em> whose first line is
+<em>first_line</em>, or None when it is not to be coloured.</p>
+<p>A <em>file_type</em> chosen from the <em>File type</em> menu decides alone: a lexer
+name, or <code>NONE</code>.  Empty, the rules below do.</p>
+<p>The first <code>highlight.ini</code> mask that takes the name decides -- <code>auto</code>
+there being Pygments' own guess from the name and the first line; then
+<code>[#!]</code> by the interpreter on the first line; then, unless <code>[*]</code> says
+<code>none</code>, Pygments' guess.  A lexer name Pygments does
+not know counts as no answer at that step.  <em>rules</em> default to
+<a href="#read_rules"><code>read_rules()</code></a>' -- on a thread, then.</p>
+<h3 id="classes_of"><code>classes_of()</code><a class="anchor" href="#classes_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">classes_of</span><span class="p">(</span><span class="n">token_type</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The part classes a token of <em>token_type</em> is painted with: its type's
+pieces lower-cased, <code>Literal.String.Double</code> giving <code>literal</code>, <code>string</code>
+and <code>double</code>.  Text, whitespace, errors and the bare root give none --
+plain text, no span.</p>
+<h3 id="lex_lines"><code>lex_lines()</code><a class="anchor" href="#lex_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lex_lines</span><span class="p">(</span><span class="n">lexer</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">until_line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">stop</span><span class="p">:</span> <span class="n">threading</span><span class="o">.</span><span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Span</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The spans of each of <em>lines</em>, from the first through <em>until_line</em> (or
+the last, if fewer), lexed as one text joined with line breaks.</p>
+<p>Spans are string indices within their line; a token running over a break
+is cut at it.  Lines past <em>until_line</em> are not lexed at all, which is
+what keeps typing near the top of a long file cheap.  None if <em>stop</em> was
+set meanwhile.</p>
+<h3 id="lex_text"><code>lex_text()</code><a class="anchor" href="#lex_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lex_text</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Span</span><span class="p">]]</span>
+</code></pre>
+<p>Every one of <em>lines</em> lexed by the Pygments lexer <em>name</em>, at once and
+on the caller's thread -- for a few lines already in memory, such as a
+traceback; a file goes through <a href="#lex_lines"><code>lex_lines()</code></a> on a thread.  No spans at
+all (one empty list a line) when there is no such lexer or it fails.</p>
+<h3 id="lex_bytes"><code>lex_bytes()</code><a class="anchor" href="#lex_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lex_bytes</span><span class="p">(</span><span class="n">lexer</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">codec</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">,</span> <span class="n">stop</span><span class="p">:</span> <span class="n">threading</span><span class="o">.</span><span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Span</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The coloured spans of <em>data</em>, which starts at byte <em>base</em> of the file,
+in byte offsets; only those with classes, in order.  None if <em>stop</em> was
+set meanwhile.</p>
+<p><em>codec</em> is the viewer's encoding: UTF-8 with undecodable bytes kept as
+themselves, or a one-byte code page, where a character is a byte.</p>
+<h3 id="shift_spans"><code>shift_spans()</code><a class="anchor" href="#shift_spans" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shift_spans</span><span class="p">(</span><span class="n">spans</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Span</span><span class="p">]],</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Move per-line <em>spans</em> in place with an edit, so colours stay on their
+text until it is lexed again.</p>
+<p><em>kind</em>, <em>start</em> and <em>end</em> are <code>EditBuffer</code>'s report: <code>insert</code> put text
+from <em>start</em> to <em>end</em>, <code>delete</code> took out what lay between them.  Text
+typed inside a span widens it, so typing in a comment stays a comment.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="span"><code>Span</code><a class="anchor" href="#span" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Span</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre>
+<p>A coloured stretch of text: start, end (exclusive) and the token's classes.
+String indices in a line for the editor, byte offsets in the file for the
+viewer.</p>
+<h3 id="file_types"><code>FILE_TYPES</code><a class="anchor" href="#file_types" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FILE_TYPES</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'programming'</span><span class="p">,</span> <span class="p">((</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'C++'</span><span class="p">,</span> <span class="s1">'cpp'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'C#'</span><span class="p">,</span> <span class="s1">'csharp'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'D'</span><span class="p">,</span> <span class="s1">'d'</span><span class="p">),</span> <span class="p">(</span><span class="o">...</span>
+</code></pre>
+<p>The editor's and the viewer's <em>File type</em> menu: each group, by a name its
+caption is found under, and its languages, as a caption and the lexer name <a href="#lexer_for"><code>lexer_for()</code></a> is given for it.  A
+departure -- DN chose a <code>DN.HGL</code> section by mask alone -- and a short
+list rather than every lexer Pygments has, so each group's box fits a
+24-row screen; <code>highlight.ini</code> reaches the rest.  The captions are names
+and are not translated; the groups' are (<a href="../../widgets/editor/file_type_menu.html"><code>navigator.widgets.editor.file_type_menu</code></a>).</p>
+<h3 id="editor_keys"><code>EDITOR_KEYS</code><a class="anchor" href="#editor_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EDITOR_KEYS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">type</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'syntax_highlight'</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="s1">'auto_indent'</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="s1">'auto_brackets'</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="s1">'backs...</span>
+</code></pre>
+<p>The editor keys a <code>highlight.ini</code> section may carry, under <code>navigator.ini</code>'s
+<code>[editor]</code> names, and what each reads as: DN.HGL's <code>HIGHLIGHT</code>,
+<code>AUTOINDENT</code>, <code>AUTOBRACKETS</code>, <code>BACKUNINDENTS</code>, <code>H_LINE</code>/<code>H_ROW</code>,
+<code>H_COLUMN</code>, <code>AUTOWRAP</code>, <code>WRAPJUSTIFY</code>, <code>LEFTMARGIN</code>, <code>RIGHTMARGIN</code>,
+<code>PARAGRAPH</code> and <code>FORCECRLF</code>/<code>FORCECR</code>/<code>FORCELF</code> as one <code>line_ending</code>
+(<code>InitEditorHighLight</code>, <code>MACRO.PAS</code>).  A departure: DN's <code>AUTOWRAP</code>
+set <code>AutoJustify</code> and its <code>WRAPJUSTIFY</code> <code>AutoWrap</code>, the wrong way
+round; here each does what its name says.</p>
+<h3 id="line_endings"><code>LINE_ENDINGS</code><a class="anchor" href="#line_endings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LINE_ENDINGS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'crlf'</span><span class="p">,</span> <span class="s1">'cr'</span><span class="p">,</span> <span class="s1">'lf'</span><span class="p">)</span>
+</code></pre>
+<p>What <code>line_ending</code> may say: DN's <code>ForcedCRLF</code>, a key of <code>NEWLINES</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="../help/topics.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="lexers.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/highlight/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

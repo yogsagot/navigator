@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.terminal - Navigator</title>
+<meta name="description" content="Source: navkit/terminal.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/terminal.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.terminal</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html" aria-current="page">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.terminal</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/terminal.py" rel="noopener" class="external"><code>navkit/terminal.py</code></a></p>
+<p>ANSI terminal handling: raw mode, screen setup and input decoding.</p>
+<p><a href="#terminal"><code>Terminal</code></a> owns the tty -- putting it into raw mode on the way in and
+restoring it on the way out -- while <a href="#inputparser"><code>InputParser</code></a> turns the resulting
+byte stream into <a href="events.html"><code>navkit.events</code></a> objects.</p>
+<p>The parser is fed incrementally and keeps whatever it cannot yet decode, so a
+sequence split across two reads is decoded correctly once the rest arrives.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="inputparser"><code>InputParser</code><a class="anchor" href="#inputparser" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InputParser</span>
+</code></pre>
+<p>Incremental decoder turning terminal input bytes into events.</p>
+<h4 id="inputparser__init__"><code>InputParser.__init__()</code><a class="anchor" href="#inputparser__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="inputparsercharset"><code>InputParser.charset</code><a class="anchor" href="#inputparsercharset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What typed text and pastes arrive in (<a href="capabilities.html#terminalinfocharset"><code>TerminalInfo.charset</code></a>).
+Not UTF-8, each byte past ASCII goes through the charset's own
+decoder, which holds a multi-byte character's first bytes (EUC-JP,
+GBK) until the rest arrives, as UTF-8's wait does.</p>
+<h4 id="inputparser_decode"><code>InputParser._decode()</code><a class="anchor" href="#inputparser_decode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_decode</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>data</em>, whole, in the charset: a paste.</p>
+<h4 id="inputparserpending_escape"><code>InputParser.pending_escape</code><a class="anchor" href="#inputparserpending_escape" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">pending_escape</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if the buffer holds an escape sequence that may still grow.</p>
+<p>A lone <code>ESC</code> byte is indistinguishable from the start of a longer
+sequence, so the caller resolves the ambiguity with a short timeout and
+then calls <a href="#inputparserflush"><code>flush()</code></a>.</p>
+<h4 id="inputparserfeed"><code>InputParser.feed()</code><a class="anchor" href="#inputparserfeed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">feed</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span>
+</code></pre>
+<p>Decode <em>data</em>, returning every event it completes.</p>
+<h4 id="inputparserflush"><code>InputParser.flush()</code><a class="anchor" href="#inputparserflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span>
+</code></pre>
+<p>Resolve a pending lone <code>ESC</code> into an escape key press.</p>
+<h4 id="inputparser_parse_paste"><code>InputParser._parse_paste()</code><a class="anchor" href="#inputparser_parse_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_parse_paste</span><span class="p">(</span><span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Consume pasted text; return False if more input is needed.</p>
+<h4 id="inputparser_parse_escape"><code>InputParser._parse_escape()</code><a class="anchor" href="#inputparser_parse_escape" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_parse_escape</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Event</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>Decode the escape sequence at the head of the buffer.</p>
+<p>Returns the number of bytes consumed -- zero when the sequence is not
+yet complete -- and the event it produced, if any.</p>
+<h4 id="inputparser_clipboard_reply"><code>InputParser._clipboard_reply()</code><a class="anchor" href="#inputparser_clipboard_reply" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_clipboard_reply</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><code>ESC ] 52 ; &lt;selection&gt; ; &lt;base64&gt; BEL</code> -- the clipboard, as a paste.</p>
+<p>The text a terminal hands back for <a href="#clipboard_query"><code>clipboard_query()</code></a> arrives as a
+<a href="events.html#pasteevent"><code>PasteEvent</code></a>, so a paste asked for and a paste
+the terminal made on its own go the one way.  An empty answer -- the
+terminal declined, or the clipboard is empty -- is no event at all.</p>
+<h4 id="inputparser_csi"><code>InputParser._csi()</code><a class="anchor" href="#inputparser_csi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_csi</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">terminator</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span>
+</code></pre>
+<p>Decode a non-mouse <code>CSI</code> sequence, legacy or kitty.</p>
+<p>The kitty keyboard protocol is recognised by what legacy input never
+sends -- a <code>u</code> terminator, or an event type after a <code>:</code> -- and only
+that form may move <code>modifiers</code> -- and only once the terminal
+has shown it reports releases (<code>reports_releases</code>), since
+xterm's and tmux's extended keys share the <code>u</code> spelling and report
+none.  A kitty press carries the whole held set, so each one also
+corrects a release that went missing.  xterm's other extended form,
+<code>CSI 27 ; mod ; code ~</code>, is decoded as the same key.</p>
+<h4 id="inputparser_modifier_key"><code>InputParser._modifier_key()</code><a class="anchor" href="#inputparser_modifier_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_modifier_key</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">param</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span>
+</code></pre>
+<p>A bare modifier pressed or released: the held set, and only that.</p>
+<p>The report's own modifier field is taken as the rest of the state, and
+the key's own modifier is then forced to what the event says, because
+the protocol leaves open whether a modifier counts itself.</p>
+<h4 id="inputparser_hold"><code>InputParser._hold()</code><a class="anchor" href="#inputparser_hold" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_hold</span><span class="p">(</span><span class="n">held</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Event</span><span class="p">]</span>
+</code></pre>
+<p>Make <em>held</em> the held set, and say so if that changed it.</p>
+<h3 id="terminal"><code>Terminal</code><a class="anchor" href="#terminal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Terminal</span>
+</code></pre>
+<p>The tty the application draws on.</p>
+<p><a href="#terminalstart"><code>start()</code></a> switches to the alternate screen in raw mode; <a href="#terminalstop"><code>stop()</code></a>
+puts everything back.  Both are idempotent, so an application that dies
+mid-frame still leaves a usable terminal behind.</p>
+<h4 id="terminal__init__"><code>Terminal.__init__()</code><a class="anchor" href="#terminal__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">input_stream</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">output_stream</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mouse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">palette</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">reprogram_palette</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="terminalinput_fd"><code>Terminal.input_fd</code><a class="anchor" href="#terminalinput_fd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">input_fd</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The input's file descriptor.</p>
+<h4 id="terminalis_tty"><code>Terminal.is_tty</code><a class="anchor" href="#terminalis_tty" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_tty</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether both input and output are a terminal.</p>
+<h4 id="terminalsize"><code>Terminal.size</code><a class="anchor" href="#terminalsize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Current <code>(columns, lines)</code>, falling back to 80x24.</p>
+<h4 id="terminalstart"><code>Terminal.start()</code><a class="anchor" href="#terminalstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put a tty in raw mode and enter the application's modes (alternate screen, mouse, paste,
+keyboard protocol), once; on a UTF-8 tty also measure how the terminal lays out grapheme
+clusters.</p>
+<h4 id="terminal_measure_clusters"><code>Terminal._measure_clusters()</code><a class="anchor" href="#terminal_measure_clusters" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_measure_clusters</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask the terminal how wide <a href="graphemes.html#probe"><code>navkit.graphemes.PROBE</code></a> is, and
+lay text out its way from now on (<a href="graphemes.html"><code>navkit.graphemes</code></a>).</p>
+<p>Written in the corner of the blank alternate screen, measured with a
+cursor position report (<code>CSI 6 n</code>) and wiped at once; the first
+frame paints over the corner anyway.  Asked before the event loop
+reads anything, and waited for here, because every width a widget
+measures depends on it.  Whatever is typed meanwhile is kept for
+<a href="#terminalread"><code>read()</code></a>.  A terminal that does not answer within
+<a href="#cluster_answer_timeout"><code>CLUSTER_ANSWER_TIMEOUT</code></a> keeps the guess.</p>
+<h4 id="terminalheld_input"><code>Terminal.held_input</code><a class="anchor" href="#terminalheld_input" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">held_input</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether input arrived before the loop was reading it (<a href="#terminalread"><code>read()</code></a>).</p>
+<h4 id="terminalstop"><code>Terminal.stop()</code><a class="anchor" href="#terminalstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Undo <a href="#terminalstart"><code>start()</code></a>: leave the modes, restore the title and the saved tty attributes.</p>
+<h4 id="terminalsuspend"><code>Terminal.suspend()</code><a class="anchor" href="#terminalsuspend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">suspend</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Give the screen back -- the normal screen, the modes off -- but stay raw.</p>
+<p>For an application that relays another program on the real terminal,
+as Midnight Commander does its subshell: every byte typed still comes
+here unchanged, to be passed on or kept, and the tty's line discipline
+must neither echo nor cook it.  <a href="#terminalresume"><code>resume()</code></a> takes the screen again.</p>
+<h4 id="terminalresume"><code>Terminal.resume()</code><a class="anchor" href="#terminalresume" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resume</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take the screen back after <a href="#terminalsuspend"><code>suspend()</code></a>, blank: repaint all of it.</p>
+<h4 id="terminalset_clipboard"><code>Terminal.set_clipboard()</code><a class="anchor" href="#terminalset_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_clipboard</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put <em>text</em> on the terminal's clipboard, or its primary selection.</p>
+<h4 id="terminalnotify"><code>Terminal.notify()</code><a class="anchor" href="#terminalnotify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">notify</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask the terminal to put up a desktop notification, by <em>kind</em>
+(<code>&quot;osc9&quot;</code> or <code>&quot;osc777&quot;</code>), else as <a href="capabilities.html#terminalinfonotifications"><code>TerminalInfo.notifications</code></a>
+says.  Whether anything was sent: nothing while the screen is handed
+over, nor when neither names a sequence.</p>
+<h4 id="terminalquery_graphics"><code>Terminal.query_graphics()</code><a class="anchor" href="#terminalquery_graphics" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">query_graphics</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask which way of drawing a picture this terminal knows
+(<a href="#graphics_query"><code>GRAPHICS_QUERY</code></a>); the answers arrive as input, as
+<a href="events.html#terminalreplyevent"><code>TerminalReplyEvent</code></a>.</p>
+<h4 id="terminalcell_px"><code>Terminal.cell_px</code><a class="anchor" href="#terminalcell_px" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">cell_px</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>One cell's <code>(width, height)</code> in pixels, as the tty's window size
+says -- <code>TIOCGWINSZ</code>'s pixel fields, which a terminal may leave 0 --
+or None.</p>
+<h4 id="terminalquery_clipboard"><code>Terminal.query_clipboard()</code><a class="anchor" href="#terminalquery_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">query_clipboard</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask for the clipboard; the answer arrives as a paste, if at all.</p>
+<h4 id="terminalset_title"><code>Terminal.set_title()</code><a class="anchor" href="#terminalset_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_title</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Name the terminal's window or tab <em>title</em>, from the next <a href="#terminalflush"><code>flush()</code></a>.</p>
+<p>The first one of a run pushes whatever the title was (xterm's
+<code>CSI 22;0 t</code>, which VTE, kitty, Ghostty, foot and WezTerm keep too),
+so <a href="#terminalstop"><code>stop()</code></a> can give it back.  The title cannot be read instead:
+<code>CSI 21 t</code> is refused by nearly every terminal, being a way for
+anything printed to type into the shell.</p>
+<h4 id="terminalbell"><code>Terminal.bell()</code><a class="anchor" href="#terminalbell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bell</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Queue the terminal's bell, BEL, for the next <a href="#terminalflush"><code>flush()</code></a>.</p>
+<h4 id="terminalread"><code>Terminal.read()</code><a class="anchor" href="#terminalread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">65536</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Read available input.  Returns <code>b&quot;&quot;</code> at end of input.</p>
+<h4 id="terminalwrite"><code>Terminal.write()</code><a class="anchor" href="#terminalwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Queue <em>text</em> for output; nothing reaches the tty until <a href="#terminalflush"><code>flush()</code></a>.</p>
+<h4 id="terminalwrite_bytes"><code>Terminal.write_bytes()</code><a class="anchor" href="#terminalwrite_bytes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_bytes</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Write <em>data</em> as it is, now: a relayed program's own output.</p>
+<p>Bytes rather than text, because what a program prints need not be
+valid UTF-8 and is not this terminal's to re-encode.</p>
+<h4 id="terminalflush"><code>Terminal.flush()</code><a class="anchor" href="#terminalflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Write what is queued, in the terminal's charset
+(<a href="capabilities.html#terminalinfocharset"><code>TerminalInfo.charset</code></a>, <a href="#encode_for"><code>encode_for()</code></a>).  A lone surrogate -- a byte of a file name
+that is not UTF-8, kept by <code>surrogateescape</code> -- goes out as U+FFFD,
+one cell as it was measured: written as it is, <code>sys.stdout</code> under a
+UTF-8 locale raises <code>UnicodeEncodeError</code> (a <code>ValueError</code>) and the
+whole frame was lost while the screen buffer took it as painted, so
+later frames repainted only what changed over a stale screen; under
+C.UTF-8 the raw byte went to the terminal instead.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="place_cursor"><code>place_cursor()</code><a class="anchor" href="#place_cursor" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">place_cursor</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">shape</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'default'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Put the terminal's own cursor at <em>x</em>, <em>y</em> and show it.</p>
+<p>Zero-based, like everything else in navkit; the escape is one-based.  The
+shape is emitted first, because a terminal that does not know DECSCUSR
+ignores it and one that does should have applied it before the cursor
+appears.</p>
+<h3 id="cursor_color"><code>cursor_color()</code><a class="anchor" href="#cursor_color" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cursor_color</span><span class="p">(</span><span class="n">rgb</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>OSC 12 painting the terminal's cursor <em>rgb</em>, or OSC 112 for its own colour.</p>
+<p>A colour rather than a shape because DECSCUSR has no thickness: a thin
+bar is found by its colour.  The sequence takes a colour, never a palette
+index, so the caller resolves one first (<a href="capabilities.html#terminalinforgb"><code>TerminalInfo.rgb()</code></a>).</p>
+<h3 id="clipboard_osc"><code>clipboard_osc()</code><a class="anchor" href="#clipboard_osc" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clipboard_osc</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>OSC 52: set the clipboard (<code>c</code>) or the primary selection (<code>p</code>).</p>
+<h3 id="_notify_text"><code>_notify_text()</code><a class="anchor" href="#_notify_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_notify_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">separators</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> safe inside an OSC: no control character, none of <em>separators</em>,
+on one line, and no longer than <a href="#notify_max"><code>NOTIFY_MAX</code></a>.</p>
+<h3 id="notify_osc"><code>notify_osc()</code><a class="anchor" href="#notify_osc" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">notify_osc</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">multiplexer</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A desktop notification as the terminal is asked for it, or <code>&quot;&quot;</code>.</p>
+<p><em>kind</em> <code>&quot;osc9&quot;</code> is iTerm2's <code>OSC 9 ; text</code>, which carries one string,
+so the title leads it; <code>&quot;osc777&quot;</code> is urxvt's <code>OSC 777 ; notify ; title ; body`, whose title may not hold a `;</code>.  Inside tmux the
+sequence is wrapped in tmux's <code>DCS</code> passthrough, which reaches the
+terminal with <code>allow-passthrough on</code> and is dropped otherwise; inside
+screen, in screen's.</p>
+<h3 id="clipboard_query"><code>clipboard_query()</code><a class="anchor" href="#clipboard_query" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clipboard_query</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>OSC 52 with <code>?</code>: the terminal answers with the text, or not at all.</p>
+<h3 id="is_a_tty"><code>is_a_tty()</code><a class="anchor" href="#is_a_tty" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_a_tty</span><span class="p">(</span><span class="o">*</span><span class="n">streams</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True when every one of <em>streams</em> is a terminal.</p>
+<p>A free function rather than only a <a href="#terminal"><code>Terminal</code></a> property because the
+answer is wanted <em>before</em> a terminal exists: an application that states its
+own capabilities has to call <a href="capabilities.html#terminalinfodetect"><code>TerminalInfo.detect()</code></a> first, and that
+needs to know.</p>
+<h3 id="palette_sgr"><code>palette_sgr()</code><a class="anchor" href="#palette_sgr" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">palette_sgr</span><span class="p">(</span><span class="n">palette</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The OSC 4 sequences setting the terminal's colour registers to <em>palette</em>.</p>
+<h3 id="_utf8_length"><code>_utf8_length()</code><a class="anchor" href="#_utf8_length" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_utf8_length</span><span class="p">(</span><span class="n">lead</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Return the length of the UTF-8 sequence starting with byte <em>lead</em>.</p>
+<h3 id="_modifiers"><code>_modifiers()</code><a class="anchor" href="#_modifiers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_modifiers</span><span class="p">(</span><span class="n">param</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">bool</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>Decode an xterm modifier parameter into <code>(ctrl, alt, shift)</code>.</p>
+<p>Only the three bits every terminal sends are read; <a href="#_super"><code>_super()</code></a> reads
+the kitty protocol's Super, and its Hyper, Meta, Caps Lock and Num Lock
+bits are ignored.</p>
+<h3 id="_super"><code>_super()</code><a class="anchor" href="#_super" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_super</span><span class="p">(</span><span class="n">param</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether an xterm modifier parameter has the kitty protocol's Super bit.</p>
+<p>Read only from a key the terminal sent in the kitty form: legacy xterm
+spends the same bit on Meta, which navkit does not name.</p>
+<h3 id="_held"><code>_held()</code><a class="anchor" href="#_held" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_held</span><span class="p">(</span><span class="n">param</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>An xterm modifier parameter as the set <a href="events.html#modifiersevent"><code>ModifiersEvent</code></a> carries.</p>
+<h3 id="_numbers"><code>_numbers()</code><a class="anchor" href="#_numbers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_numbers</span><span class="p">(</span><span class="n">field</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A <code>:</code>-separated CSI parameter, an empty or non-numeric part as 0.</p>
+<h3 id="_with_base"><code>_with_base()</code><a class="anchor" href="#_with_base" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_with_base</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">KeyEvent</span>
+</code></pre>
+<p><em>event</em> with the Latin key it was pressed on, when that is a shortcut.</p>
+<p>kitty's base layout key (<em>base</em>, flag 4) where it sent one, else the
+position table.  Only under Ctrl, Alt or Super: a bare Hebrew letter is
+text, and must not reach a binding on the Latin key in its place.</p>
+<h3 id="_kitty_key"><code>_kitty_key()</code><a class="anchor" href="#_kitty_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_kitty_key</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">shifted</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">param</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">KeyEvent</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A kitty <code>CSI u</code> key, as the legacy decoder would have reported it.</p>
+<p>The same key must reach a key table under the same name whichever way the
+terminal sent it, so this mirrors <a href="#_control_key"><code>_control_key()</code></a> and the text path
+of <code>InputParser._parse()</code> rather than inventing a spelling: a capital
+is the lower-case key with <code>shift</code> and its <code>char</code>, Ctrl+letter has no
+<code>char</code>, Ctrl+Space is <code>space</code>.  xterm's and tmux's extended keys come
+here too, and may send a shifted letter's capital where kitty sends the
+key: Ctrl+Shift+A is still <code>a</code> with both modifiers.</p>
+<h3 id="_reply"><code>_reply()</code><a class="anchor" href="#_reply" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reply</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">terminator</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A terminal's answer that arrives as a <code>CSI</code> sequence, or None.</p>
+<p>Primary Device Attributes (<code>CSI ? 62 ; 4 ; ... c</code>) and the cell size
+(<code>CSI 6 ; height ; width t</code>): no key is ever sent either way.</p>
+<h3 id="_csi_key"><code>_csi_key()</code><a class="anchor" href="#_csi_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_csi_key</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">terminator</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Decode a legacy key <code>CSI</code> sequence (a kitty event type is tolerated).</p>
+<h3 id="_mouse_event"><code>_mouse_event()</code><a class="anchor" href="#_mouse_event" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mouse_event</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">terminator</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Event</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Decode an SGR (1006) mouse report.</p>
+<h3 id="_control_key"><code>_control_key()</code><a class="anchor" href="#_control_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_control_key</span><span class="p">(</span><span class="n">byte</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">alt</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">ctrl_h</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">KeyEvent</span>
+</code></pre>
+<p>Decode a C0 control byte into a key press.</p>
+<p>0x08 is Backspace unless <em>ctrl_h</em> says the terminal's Backspace is 0x7F,
+in which case 0x08 can only be Ctrl+H -- see <code>InputParser.ctrl_h</code>.</p>
+<h3 id="_with_modifiers"><code>_with_modifiers()</code><a class="anchor" href="#_with_modifiers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_with_modifiers</span><span class="p">(</span><span class="n">sequence</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">modifier</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>sequence</em> carrying xterm's modifier parameter, <code>1 + shift + 2*alt + 4*ctrl</code>.</p>
+<p><code>CSI A</code> becomes <code>CSI 1 ; m A</code>, <code>CSI 15 ~</code> becomes <code>CSI 15 ; m ~</code>,
+and <code>SS3 P</code> -- F1 to F4 -- becomes <code>CSI 1 ; m P</code>, which is what xterm
+sends and what every curses terminfo entry for it expects.</p>
+<h3 id="encode_key"><code>encode_key()</code><a class="anchor" href="#encode_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">application_cursor</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Turn a key press back into the bytes a terminal would have sent.</p>
+<p>The inverse of <a href="#inputparser"><code>InputParser</code></a>, and needed for the same reason
+<a href="console.html"><code>navkit.console</code></a> exists: a child program on a pty this application
+owns has to be typed at, and what it expects is bytes, not events.</p>
+<p><em>application_cursor</em> is the child's DECCKM, which a full-screen program
+turns on with its keypad (<code>smkx</code>): the arrows, Home and End then send
+<code>SS3</code> rather than <code>CSI</code>, and a curses program recognises only the
+spelling its terminfo entry names -- so an arrow sent the other way does
+nothing at all in <code>htop</code> or <code>mc</code>.</p>
+<p><em>charset</em> is what the child reads typed text in: the terminal's
+(<a href="capabilities.html#terminalinfocharset"><code>TerminalInfo.charset</code></a>), since it inherited the same locale.</p>
+<p>A special key held with Shift, Alt or Ctrl carries xterm's modifier
+parameter rather than losing the modifier.  Alt on anything else is the
+ESC prefix, which is how the parser recognises it coming the other way.
+A key with no encoding -- a bare modifier, or one of the parser's
+<code>\xNN</code> placeholders -- produces nothing rather than guessing.</p>
+<h3 id="encode_mouse"><code>encode_mouse()</code><a class="anchor" href="#encode_mouse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode_mouse</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tracking</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">sgr</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>Turn a mouse action back into the report a program on a pty asked for.</p>
+<p>The mouse half of <a href="#encode_key"><code>encode_key()</code></a>.  <em>tracking</em> is the mode the program
+turned on -- 9 reports presses only, 1000 presses and releases, 1002 a
+held button's moves as well, 1003 every move -- and an action the mode
+does not report encodes to nothing.  <em>sgr</em> is mode 1006: <code>CSI &lt; b;x;y M</code>
+for a press and <code>m</code> for a release, which carries any column; without it
+the legacy <code>CSI M</code> form, which cannot name a column past 222.
+Coordinates are <em>event</em>'s, zero-based, in whatever the program's screen
+is -- the caller shifts them.</p>
+<h3 id="bidi_switch"><code>bidi_switch()</code><a class="anchor" href="#bidi_switch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bidi_switch</span><span class="p">(</span><span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>What turns the terminal's own bidi off while Navigator owns the screen, and back on.</p>
+<p><code>CSI 8 l</code> for VTE (and whatever else honours ECMA-48), plus the
+terminal's own switch from <a href="#bidi_switches"><code>BIDI_SWITCHES</code></a>.  Inside screen each is
+wrapped in <code>DCS</code> to reach the terminal; inside tmux nothing gets
+through, wrapped or not (probed with <code>allow-passthrough on</code>), so the
+sequences go out as they are and tmux drops them.</p>
+<h3 id="_screen_passthrough"><code>_screen_passthrough()</code><a class="anchor" href="#_screen_passthrough" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_screen_passthrough</span><span class="p">(</span><span class="n">sequences</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Each escape sequence in <em>sequences</em> wrapped for GNU screen to pass on.</p>
+<h3 id="_cell_fallback"><code>_cell_fallback()</code><a class="anchor" href="#_cell_fallback" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cell_fallback</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">UnicodeError</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The <code>navkit-cell</code> error handler: a character the terminal's charset
+has not, written as what stands for it in ASCII
+(<a href="glyphs.html#ascii_twin"><code>navkit.glyphs.ascii_twin()</code></a>) -- as many cells as the character
+takes, so no column after it moves; a zero-width one as nothing.</p>
+<h3 id="encode_for"><code>encode_for()</code><a class="anchor" href="#encode_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode_for</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>text</em> as a terminal reading <em>charset</em> is sent it: UTF-8 as it is,
+any other charset with each character it has not falling back cell by
+cell (<code>navkit-cell</code>).</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="alt_screen_on"><code>ALT_SCREEN_ON</code><a class="anchor" href="#alt_screen_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ALT_SCREEN_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?1049h'</span>
+</code></pre>
+<h3 id="alt_screen_off"><code>ALT_SCREEN_OFF</code><a class="anchor" href="#alt_screen_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ALT_SCREEN_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?1049l'</span>
+</code></pre>
+<h3 id="hide_cursor"><code>HIDE_CURSOR</code><a class="anchor" href="#hide_cursor" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HIDE_CURSOR</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?25l'</span>
+</code></pre>
+<h3 id="show_cursor"><code>SHOW_CURSOR</code><a class="anchor" href="#show_cursor" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SHOW_CURSOR</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?25h'</span>
+</code></pre>
+<h3 id="cursor_shapes"><code>CURSOR_SHAPES</code><a class="anchor" href="#cursor_shapes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CURSOR_SHAPES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'default'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'blink-block'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'block'</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'blink-underline'</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'underline...</span>
+</code></pre>
+<p>Cursor shapes, as DECSCUSR (<code>CSI Ps SP q</code>) spells them.  <code>default</code> is
+the terminal's own configured shape, and is what navkit asks for unless a
+widget says otherwise -- a caret that ignored the user's setting for no
+reason would be the rudest thing in the library.</p>
+<h3 id="cursor_shape_reset"><code>CURSOR_SHAPE_RESET</code><a class="anchor" href="#cursor_shape_reset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CURSOR_SHAPE_RESET</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[0 q'</span>
+</code></pre>
+<h3 id="cursor_color_reset"><code>CURSOR_COLOR_RESET</code><a class="anchor" href="#cursor_color_reset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CURSOR_COLOR_RESET</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">]112</span><span class="se">\x1b\\</span><span class="s1">'</span>
+</code></pre>
+<p>The cursor's colour back to the terminal's own (OSC 112).</p>
+<h3 id="autowrap_off"><code>AUTOWRAP_OFF</code><a class="anchor" href="#autowrap_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">AUTOWRAP_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?7l'</span>
+</code></pre>
+<h3 id="autowrap_on"><code>AUTOWRAP_ON</code><a class="anchor" href="#autowrap_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">AUTOWRAP_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?7h'</span>
+</code></pre>
+<h3 id="title_push"><code>TITLE_PUSH</code><a class="anchor" href="#title_push" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TITLE_PUSH</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[22;0t'</span>
+</code></pre>
+<p>Save and restore the window title, icon name included (xterm's window ops).</p>
+<h3 id="title_pop"><code>TITLE_POP</code><a class="anchor" href="#title_pop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TITLE_POP</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[23;0t'</span>
+</code></pre>
+<h3 id="mouse_on"><code>MOUSE_ON</code><a class="anchor" href="#mouse_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUSE_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?1000h</span><span class="se">\x1b</span><span class="s1">[?1002h</span><span class="se">\x1b</span><span class="s1">[?1003h</span><span class="se">\x1b</span><span class="s1">[?1006h</span><span class="se">\x1b</span><span class="s1">[&gt;1s'</span>
+</code></pre>
+<h3 id="mouse_off"><code>MOUSE_OFF</code><a class="anchor" href="#mouse_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUSE_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[&gt;0s</span><span class="se">\x1b</span><span class="s1">[?1006l</span><span class="se">\x1b</span><span class="s1">[?1003l</span><span class="se">\x1b</span><span class="s1">[?1002l</span><span class="se">\x1b</span><span class="s1">[?1000l'</span>
+</code></pre>
+<h3 id="paste_on"><code>PASTE_ON</code><a class="anchor" href="#paste_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PASTE_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?2004h'</span>
+</code></pre>
+<h3 id="paste_off"><code>PASTE_OFF</code><a class="anchor" href="#paste_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PASTE_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?2004l'</span>
+</code></pre>
+<h3 id="keyboard_on"><code>KEYBOARD_ON</code><a class="anchor" href="#keyboard_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEYBOARD_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[&gt;31u'</span>
+</code></pre>
+<h3 id="keyboard_off"><code>KEYBOARD_OFF</code><a class="anchor" href="#keyboard_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEYBOARD_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[&lt;u'</span>
+</code></pre>
+<h3 id="modify_keys_on"><code>MODIFY_KEYS_ON</code><a class="anchor" href="#modify_keys_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODIFY_KEYS_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[&gt;4;1m'</span>
+</code></pre>
+<h3 id="modify_keys_off"><code>MODIFY_KEYS_OFF</code><a class="anchor" href="#modify_keys_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODIFY_KEYS_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[&gt;4m'</span>
+</code></pre>
+<h3 id="focus_on"><code>FOCUS_ON</code><a class="anchor" href="#focus_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FOCUS_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?1004h'</span>
+</code></pre>
+<h3 id="focus_off"><code>FOCUS_OFF</code><a class="anchor" href="#focus_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FOCUS_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[?1004l'</span>
+</code></pre>
+<h3 id="keypad_on"><code>KEYPAD_ON</code><a class="anchor" href="#keypad_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEYPAD_ON</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">='</span>
+</code></pre>
+<h3 id="keypad_off"><code>KEYPAD_OFF</code><a class="anchor" href="#keypad_off" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEYPAD_OFF</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">&gt;'</span>
+</code></pre>
+<h3 id="clear_screen"><code>CLEAR_SCREEN</code><a class="anchor" href="#clear_screen" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLEAR_SCREEN</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[H</span><span class="se">\x1b</span><span class="s1">[2J'</span>
+</code></pre>
+<h3 id="bidi_explicit"><code>BIDI_EXPLICIT</code><a class="anchor" href="#bidi_explicit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIDI_EXPLICIT</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[8l'</span>
+</code></pre>
+<h3 id="bidi_implicit"><code>BIDI_IMPLICIT</code><a class="anchor" href="#bidi_implicit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIDI_IMPLICIT</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[8h'</span>
+</code></pre>
+<h3 id="bidi_switches"><code>BIDI_SWITCHES</code><a class="anchor" href="#bidi_switches" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIDI_SWITCHES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'konsole'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">]50;BidiRenderingEnabled=false</span><span class="se">\x07</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">]50;BidiRendering...</span>
+</code></pre>
+<h3 id="palette_reset"><code>PALETTE_RESET</code><a class="anchor" href="#palette_reset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PALETTE_RESET</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">]104</span><span class="se">\x1b\\</span><span class="s1">'</span>
+</code></pre>
+<h3 id="paste_start"><code>PASTE_START</code><a class="anchor" href="#paste_start" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PASTE_START</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">[200~'</span>
+</code></pre>
+<h3 id="paste_end"><code>PASTE_END</code><a class="anchor" href="#paste_end" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PASTE_END</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">[201~'</span>
+</code></pre>
+<h3 id="cluster_answer_timeout"><code>CLUSTER_ANSWER_TIMEOUT</code><a class="anchor" href="#cluster_answer_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLUSTER_ANSWER_TIMEOUT</span> <span class="o">=</span> <span class="mf">0.5</span>
+</code></pre>
+<h3 id="graphics_query_id"><code>GRAPHICS_QUERY_ID</code><a class="anchor" href="#graphics_query_id" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GRAPHICS_QUERY_ID</span> <span class="o">=</span> <span class="mi">31</span>
+</code></pre>
+<h3 id="graphics_query"><code>GRAPHICS_QUERY</code><a class="anchor" href="#graphics_query" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GRAPHICS_QUERY</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">_Gi=</span><span class="si">{</span><span class="n">GRAPHICS_QUERY_ID</span><span class="si">}</span><span class="s1">,s=1,v=1,a=q,t=d,f=24;AAAA</span><span class="se">\x1b\\\x1b</span><span class="s1">[16t</span><span class="se">\x1b</span><span class="s1">[c'</span>
+</code></pre>
+<h3 id="notify_max"><code>NOTIFY_MAX</code><a class="anchor" href="#notify_max" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTIFY_MAX</span> <span class="o">=</span> <span class="mi">256</span>
+</code></pre>
+<p>The longest title and body a notification carries, in characters: enough
+for a sentence naming a file, short of what a terminal might refuse.</p>
+<h3 id="_tilde_keys"><code>_TILDE_KEYS</code><a class="anchor" href="#_tilde_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_TILDE_KEYS</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">:</span> <span class="s1">'home'</span><span class="p">,</span> <span class="mi">2</span><span class="p">:</span> <span class="s1">'insert'</span><span class="p">,</span> <span class="mi">3</span><span class="p">:</span> <span class="s1">'delete'</span><span class="p">,</span> <span class="mi">4</span><span class="p">:</span> <span class="s1">'end'</span><span class="p">,</span> <span class="mi">5</span><span class="p">:</span> <span class="s1">'pageup'</span><span class="p">,</span> <span class="mi">6</span><span class="p">:</span> <span class="s1">'pagedown'</span><span class="p">,</span> <span class="mf">7.</span><span class="o">..</span>
+</code></pre>
+<p><code>CSI &lt;n&gt; ~</code> keys.</p>
+<h3 id="_letter_keys"><code>_LETTER_KEYS</code><a class="anchor" href="#_letter_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LETTER_KEYS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'A'</span><span class="p">:</span> <span class="s1">'up'</span><span class="p">,</span> <span class="s1">'B'</span><span class="p">:</span> <span class="s1">'down'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">:</span> <span class="s1">'right'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">:</span> <span class="s1">'left'</span><span class="p">,</span> <span class="s1">'E'</span><span class="p">:</span> <span class="s1">'center'</span><span class="p">,</span> <span class="s1">'F'</span><span class="p">:</span> <span class="s1">'end'</span><span class="o">...</span>
+</code></pre>
+<p><code>CSI &lt;letter&gt;</code> and <code>SS3 &lt;letter&gt;</code> keys.</p>
+<h3 id="_kitty_keys"><code>_KITTY_KEYS</code><a class="anchor" href="#_kitty_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KITTY_KEYS</span> <span class="o">=</span> <span class="p">{</span><span class="mi">9</span><span class="p">:</span> <span class="s1">'tab'</span><span class="p">,</span> <span class="mi">13</span><span class="p">:</span> <span class="s1">'enter'</span><span class="p">,</span> <span class="mi">27</span><span class="p">:</span> <span class="s1">'escape'</span><span class="p">,</span> <span class="mi">127</span><span class="p">:</span> <span class="s1">'backspace'</span><span class="p">,</span> <span class="mi">57363</span><span class="p">:</span> <span class="s1">'menu'</span><span class="p">,</span> <span class="mi">57414</span><span class="p">:</span><span class="o">...</span>
+</code></pre>
+<p><code>CSI &lt;code&gt; u</code> keys that are not text.  The keypad is folded into the
+keys it duplicates, as a legacy terminal does before it reaches us.</p>
+<h3 id="_keypad_operators"><code>_KEYPAD_OPERATORS</code><a class="anchor" href="#_keypad_operators" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KEYPAD_OPERATORS</span> <span class="o">=</span> <span class="p">{</span><span class="mi">57410</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_divide'</span><span class="p">,</span> <span class="s1">'/'</span><span class="p">),</span> <span class="mi">57411</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_multiply'</span><span class="p">,</span> <span class="s1">'*'</span><span class="p">),</span> <span class="mi">57412</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_minus'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p>The keypad's four operators, which are <em>not</em> folded: DOS Navigator's Gray
+<code>+</code>, <code>-</code> and <code>*</code> are keys of their own, and a program binding one must
+be able to tell it from the <code>+</code> above the letters.  Each keeps its
+<code>char</code>, so wherever nothing binds it the key still types.</p>
+<h3 id="_ss3_keypad"><code>_SS3_KEYPAD</code><a class="anchor" href="#_ss3_keypad" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SS3_KEYPAD</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'j'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_multiply'</span><span class="p">,</span> <span class="s1">'*'</span><span class="p">),</span> <span class="s1">'k'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_plus'</span><span class="p">,</span> <span class="s1">'+'</span><span class="p">),</span> <span class="s1">'m'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kp_minus'</span><span class="p">,</span> <span class="s1">'-'</span><span class="p">),</span> <span class="s1">'o...</span>
+</code></pre>
+<p>What the keypad sends in application keypad mode (DECKPAM, <code>ESC =</code>) on a
+terminal without the kitty protocol: <code>SS3</code> and a letter.  The operators
+are named as above; everything else is folded into the key it duplicates,
+as the kitty path folds it.</p>
+<h3 id="_kitty_keypad"><code>_KITTY_KEYPAD</code><a class="anchor" href="#_kitty_keypad" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KITTY_KEYPAD</span> <span class="o">=</span> <span class="p">{</span><span class="o">**</span><span class="p">{</span><span class="mi">57399</span> <span class="o">+</span> <span class="n">digit</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">digit</span><span class="p">)</span> <span class="k">for</span> <span class="n">digit</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">)},</span> <span class="mi">57409</span><span class="p">:</span> <span class="s1">'.'</span><span class="p">,</span> <span class="mi">57410</span><span class="p">:</span> <span class="s1">'/'</span><span class="o">...</span>
+</code></pre>
+<p>What the keypad's text keys type.</p>
+<h3 id="_kitty_modifier_keys"><code>_KITTY_MODIFIER_KEYS</code><a class="anchor" href="#_kitty_modifier_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KITTY_MODIFIER_KEYS</span> <span class="o">=</span> <span class="p">{</span><span class="mi">57441</span><span class="p">:</span> <span class="s1">'shift'</span><span class="p">,</span> <span class="mi">57442</span><span class="p">:</span> <span class="s1">'ctrl'</span><span class="p">,</span> <span class="mi">57443</span><span class="p">:</span> <span class="s1">'alt'</span><span class="p">,</span> <span class="mi">57447</span><span class="p">:</span> <span class="s1">'shift'</span><span class="p">,</span> <span class="mi">57448</span><span class="p">:</span> <span class="s1">'ctrl'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p>The modifier keys themselves, and the modifier each one is -- <code>None</code> for
+Super, Hyper, Meta and the level shifts, which navkit does not name.</p>
+<h3 id="_ss3_params_max"><code>_SS3_PARAMS_MAX</code><a class="anchor" href="#_ss3_params_max" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SS3_PARAMS_MAX</span> <span class="o">=</span> <span class="mi">4</span>
+</code></pre>
+<p>How many parameter bytes an SS3 key may carry before the parser stops
+waiting for its final byte -- <code>1;5</code> is the longest any terminal sends.</p>
+<h3 id="_release"><code>_RELEASE</code><a class="anchor" href="#_release" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_RELEASE</span> <span class="o">=</span> <span class="mi">3</span>
+</code></pre>
+<p>A kitty event type: 1 press, 2 repeat, 3 release.</p>
+<h3 id="_key_sequences"><code>_KEY_SEQUENCES</code><a class="anchor" href="#_key_sequences" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KEY_SEQUENCES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'up'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[A'</span><span class="p">,</span> <span class="s1">'down'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[B'</span><span class="p">,</span> <span class="s1">'right'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[C'</span><span class="p">,</span> <span class="s1">'left'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\x1b</span><span class="s1">[D'</span><span class="p">,</span> <span class="s1">'home...</span>
+</code></pre>
+<p>What a named key is sent back out as -- the inverse of <code>_TILDE_KEYS</code> and
+<code>_LETTER_KEYS</code>, in the form a terminal in its normal (rather than
+application) cursor mode emits.  <code>enter</code> is a carriage return because that
+is what a tty in raw mode actually delivers, whatever the parser named it.</p>
+<h3 id="_cursor_keys"><code>_CURSOR_KEYS</code><a class="anchor" href="#_cursor_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CURSOR_KEYS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'up'</span><span class="p">,</span> <span class="s1">'down'</span><span class="p">,</span> <span class="s1">'right'</span><span class="p">,</span> <span class="s1">'left'</span><span class="p">,</span> <span class="s1">'home'</span><span class="p">,</span> <span class="s1">'end'</span><span class="p">})</span>
+</code></pre>
+<p>The keys DECCKM (application cursor mode) moves from <code>CSI</code> to <code>SS3</code>.</p>
+<h3 id="_mouse_codes"><code>_MOUSE_CODES</code><a class="anchor" href="#_mouse_codes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MOUSE_CODES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'left'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'middle'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'right'</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'wheel_up'</span><span class="p">:</span> <span class="mi">64</span><span class="p">,</span> <span class="s1">'wheel_down'</span><span class="p">:</span> <span class="mi">65</span><span class="p">,</span> <span class="s1">'wheel...</span>
+</code></pre>
+<p>The button number a mouse report carries, before modifiers and motion --
+<code>_MOUSE_BUTTONS</code> the other way round, and with the wheels folded in.</p>
+<h3 id="_surrogate"><code>_SURROGATE</code><a class="anchor" href="#_surrogate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SURROGATE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[</span><span class="se">\ud800</span><span class="s1">-</span><span class="se">\udfff</span><span class="s1">]'</span><span class="p">)</span>
+</code></pre>
+<p>A lone surrogate: what <code>surrogateescape</code> keeps of a byte that is not UTF-8.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="stylesheet.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="text.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/terminal.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

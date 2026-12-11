@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ne" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>रुटका रूपमा काम गर्ने - Navigator</title>
+<meta name="description" content="तपाईंको डिस्कमा कुनै चरण अनुमति नभएकाले अस्वीकार हुँदा, Navigator ले त्यो रुटका रूपमा फेरि गर्न सक्छ। यसले sudo मार्फत तपाईंको पासवर्ड सोध्छ, वा pkexec लाई सोध्न दिन्छ। पासवर्ड राखिँदैन, तर रुट...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ne/as-root.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/as-root.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/as-root.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/as-root.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/as-root.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/as-root.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/as-root.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/as-root.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/as-root.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/as-root.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/as-root.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/as-root.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/as-root.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/as-root.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/as-root.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/as-root.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/as-root.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/as-root.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/as-root.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/as-root.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/as-root.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/as-root.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/as-root.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/as-root.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/as-root.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/as-root.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/as-root.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/as-root.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/as-root.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/as-root.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/as-root.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/as-root.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/as-root.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/as-root.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/as-root.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/as-root.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/as-root.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/as-root.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/as-root.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/as-root.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/as-root.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/as-root.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/as-root.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/as-root.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/as-root.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/as-root.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/as-root.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/as-root.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/as-root.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/as-root.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/as-root.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/as-root.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/as-root.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/as-root.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/as-root.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/as-root.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/as-root.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/as-root.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/as-root.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/as-root.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/as-root.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/as-root.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/as-root.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/as-root.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">रुटका रूपमा काम गर्ने</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">स</span>ामग्री</a>
+    <a href="../install/index.html"><span class="hot">स</span>्थापना</a>
+    <a href="../dev/guides/ne/index.html"><span class="hot">ग</span>ाइड</a>
+    <a href="../dev/reference/index.html"><span class="hot">स</span>न्दर्भ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">भ</span>ाषा</summary>
+      <ul class="menubox">
+<li><a href="../en/as-root.html" lang="en">English</a></li>
+<li><a href="../lv/as-root.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/as-root.html" lang="ru">Русский</a></li>
+<li><a href="../he/as-root.html" lang="he">עברית</a></li>
+<li><a href="../ar/as-root.html" lang="ar">العربية</a></li>
+<li><a href="../ja/as-root.html" lang="ja">日本語</a></li>
+<li><a href="../zh/as-root.html" lang="zh">中文</a></li>
+<li><a href="../de/as-root.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/as-root.html" lang="fr">Français</a></li>
+<li><a href="../es/as-root.html" lang="es">Español</a></li>
+<li><a href="../pt/as-root.html" lang="pt">Português</a></li>
+<li><a href="../it/as-root.html" lang="it">Italiano</a></li>
+<li><a href="../ko/as-root.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/as-root.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/as-root.html" lang="uk">Українська</a></li>
+<li><a href="../pl/as-root.html" lang="pl">Polski</a></li>
+<li><a href="../tr/as-root.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/as-root.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/as-root.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/as-root.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/as-root.html" lang="th">ไทย</a></li>
+<li><a href="../hi/as-root.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/as-root.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/as-root.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/as-root.html" lang="ur">اردو</a></li>
+<li><a href="../cs/as-root.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/as-root.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/as-root.html" lang="ro">Română</a></li>
+<li><a href="../hu/as-root.html" lang="hu">Magyar</a></li>
+<li><a href="../el/as-root.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/as-root.html" lang="da">Dansk</a></li>
+<li><a href="../fi/as-root.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/as-root.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/as-root.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/as-root.html" lang="bg">Български</a></li>
+<li><a href="../hr/as-root.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/as-root.html" lang="sr">Српски</a></li>
+<li><a href="../sl/as-root.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/as-root.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/as-root.html" lang="et">Eesti</a></li>
+<li><a href="../ca/as-root.html" lang="ca">Català</a></li>
+<li><a href="../ms/as-root.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/as-root.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/as-root.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/as-root.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/as-root.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/as-root.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/as-root.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/as-root.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/as-root.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/as-root.html" lang="gl">Galego</a></li>
+<li><a href="../eu/as-root.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/as-root.html" lang="sq">Shqip</a></li>
+<li><a href="../is/as-root.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/as-root.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/as-root.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/as-root.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/as-root.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/as-root.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/as-root.html" lang="ku">Kurdî</a></li>
+<li><a href="as-root.html" lang="ne" aria-current="true">नेपाली</a></li>
+<li><a href="../fa_AF/as-root.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/as-root.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">फ</span>न्ट</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> प्रणालीको मोनोस्पेस फन्ट</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ सामग्री</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="सामग्री">
+    <div class="frame">
+      <p class="caption">सामग्री</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फाइल र फोल्डरहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">प्यानलहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">फाइल कार्य</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">संग्रह</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">तुलना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">फोल्डर रूख</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">डिस्कबाहेकका ठाउँ</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html" aria-current="page">रुटका रूपमा काम गर्ने</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#root-%E0%A4%95%E0%A5%8B-%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8">root को रूपमा प्रश्न</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%B0%E0%A5%81%E0%A4%9F-%E0%A4%AA%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%9A">रुट पहुँच</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99">सेटिङ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">जडानहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">बुकमार्क</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फाइल हेर्ने र बदल्ने</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">दर्शक</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">सम्पादक</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">म्याक्रो</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator सँग काम गर्ने</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">आदेश लाइन र कन्सोल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator सुरु गर्ने</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">विन्डोहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">संवाद बाकस</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">प्रतिलिपि र टाँस</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">सेटिङ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">कुञ्जी र रङ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">प्रयोगकर्ता मेनु र फाइल सम्बन्ध</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">प्लगइनहरू</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">उपकरणहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">क्याल्कुलेटर</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">उपकरणहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">खेल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">मद्दतबारे मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">प्लगइनहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API क्लाइन्ट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC क्लाइन्ट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">इन्क्रिप्सन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">परियोजनाहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">प्रक्रिया सूची</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">फोल्डर आकार</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">भाषा सर्भरहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">विभाजित पूर्वावलोकन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_services/index.html">सेवाहरू</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ne" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">रुटका रूपमा काम गर्ने</h1>
+<article>
+<p>तपाईंको डिस्कमा कुनै चरण अनुमति नभएकाले अस्वीकार हुँदा, Navigator ले त्यो रुटका रूपमा फेरि गर्न सक्छ। यसले <code>sudo</code> मार्फत तपाईंको पासवर्ड सोध्छ, वा <code>pkexec</code> लाई सोध्न दिन्छ। पासवर्ड राखिँदैन, तर रुट पहुँच यसको अन्तिम चरणपछि केही मिनेट खुला रहन्छ, र Navigator बन्द हुँदा बन्द हुन्छ।</p>
+<h2 id="root-को-रूपमा-प्रश्न">root को रूपमा प्रश्न<a class="anchor" href="#root-%E0%A4%95%E0%A5%8B-%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%AE%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8" aria-hidden="true">§</a></h2>
+<p>प्रतिलिपि, सार्ने, मेटाउने, नाम फेर्ने, फोल्डर वा लिङ्क बनाउने, विशेषता फेर्ने, सम्पादकमा सुरक्षित गर्ने वा फाइल पढ्ने कार्य अस्वीकार हुँदा, सन्देशले <em>root को रूपमा</em> प्रस्ताव गर्छ: प्रतिलिपि वा मेटाउँदा जस्तै जारी राख्न अरू फाइलहरू बाँकी हुँदा <em>छोड्नुहोस्</em> र <em>रद्द</em> को छेउमा, र अन्यथा <em>रद्द</em> मात्रको छेउमा। यसलाई छान्नुहोस्, पासवर्ड दिनुहोस्, र चरण रुटका रूपमा फेरि गरिन्छ -- र त्यही कार्यका हरेक पछिल्ला चरण पनि, फेरि नसोधी।</p>
+<p>तपाईंले पढ्न नमिल्ने फोल्डरमा जाँदा उही प्रश्न सोधिन्छ। उत्तर दिएपछि, प्यानलले फोल्डरलाई रुटका रूपमा सूचीबद्ध गर्छ: यसको बाटो <code>root:///path</code> का रूपमा देखिन्छ, र प्रतिलिपि, मेटाइ, हेर्ने, सम्पादन र बाँकी त्यहाँ अन्यत्र जस्तै चल्छन्। रुटको सट्टा तपाईंका रूपमा चल्ने आदेशहरू, जस्तै <em>आदेश प्यानलमा</em> र <em>हार्ड लिङ्क देखाउनुहोस्</em>, त्यहाँ खैरो हुन्छन्। तपाईंले पढ्न मिल्ने फोल्डरमा माथि जाँदा प्यानल डिस्कमा फर्कन्छ।</p>
+<h2 id="रुट-पहुँच">रुट पहुँच<a class="anchor" href="#%E0%A4%B0%E0%A5%81%E0%A4%9F-%E0%A4%AA%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%9A" aria-hidden="true">§</a></h2>
+<p><em>उपकरणहरू &gt; root पहुँच लिनुहोस्</em> ले एकपटक पासवर्ड सोध्छ र रुट पहुँच खुला राख्छ: यो बन्द नगरेसम्म, तपाईंले पढ्न नमिल्ने फोल्डर नसोधी रुटका रूपमा खुल्छ, र <a href="console.html">कन्सोल</a> ले प्यानललाई पछ्याउने रुट शेल चलाउँछ। यो खुला हुँदा, मेनु पट्टीमा घडीको छेउमा <em>ROOT</em> देखिन्छ, र मेनु पट्टी लुकेको वा कन्सोल देखिएको बेला कुञ्जी पट्टीमा।</p>
+<p><em>उपकरणहरू &gt; root पहुँच बन्द</em> -- उही प्रविष्टि, रुट पहुँच खुला हुँदा नाम फेरिएको -- वा <em>ROOT</em> मा क्लिकले यसलाई बन्द गर्छ: रुटका रूपमा हेरिरहेका प्यानलहरू डिस्कमा फर्कन्छन्, र कन्सोल तपाईंको आफ्नै शेलमा फर्कन्छ।</p>
+<p>रुट पहुँच केही समय प्रयोग नभएपछि आफैं पनि बन्द हुन्छ, र Navigator बन्द हुँदा सधैँ।</p>
+<h2 id="सेटिङ">सेटिङ<a class="anchor" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99" aria-hidden="true">§</a></h2>
+<p>सेटिङको <a href="settings.html#%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80">प्रणाली</a> पृष्ठमा:</p>
+<ul>
+<li><em>Root पहुँच</em> ले रुट कसरी बन्ने छान्छ: <em>स्वत</em> ले <code>sudo</code>, अन्यथा <code>pkexec</code> प्रयोग गर्छ; <em>sudo</em> र <em>pkexec</em> ले त्यही एउटा प्रयोग गर्छन्; <em>कहिल्यै नसोध्ने</em> ले यसलाई बन्द गर्छ। <em>कहिल्यै नसोध्ने</em> भएमा, वा दुवै प्रोग्राम स्थापना नभएमा, कुनै कुराले <em>root को रूपमा</em> प्रस्ताव गर्दैन।</li>
+<li><em>निष्क्रियमा पनि root खुला</em> ले रुट पहुँच यसको अन्तिम चरणपछि कति मिनेट खुला रहने भन्ने हो। <code>0</code> भए हरेक कार्य सकिनेबित्तिकै बन्द हुन्छ।</li>
+</ul>
+<p>Navigator पहिले नै रुटका रूपमा चलाउँदा केही प्रस्ताव गरिँदैन: हरेक चरण रुटकै हुन्छ।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>मद्दत</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>स्थापना</a>
+<a href="drives.html" data-key="F3" rel="previous"><span class="key">3</span>अघिल्लो</a>
+<a href="connections.html" data-key="F4" rel="next"><span class="key">4</span>अर्को</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ne/as-root.md" data-key="F8" rel="noopener"><span class="key">8</span>स्रोत कोड</a>
+</footer>
+</body>
+</html>

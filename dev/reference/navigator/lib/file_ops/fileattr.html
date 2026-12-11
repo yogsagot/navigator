@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.file_ops.fileattr - Navigator</title>
+<meta name="description" content="Source: navigator/lib/file_ops/fileattr.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/file_ops/fileattr.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.file_ops.fileattr</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="acl.html">acl</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="advfilter.html">advfilter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="checksum.html">checksum</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="clip.html">clip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dircompare.html">dircompare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirlength.html">dirlength</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirsync.html">dirsync</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="duplicates.html">duplicates</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileattr.html" aria-current="page">fileattr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filecopy.html">filecopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filediff.html">filediff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileerase.html">fileerase</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filefind.html">filefind</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filelink.html">filelink</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filereplace.html">filereplace</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fsflags.html">fsflags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hardlinks.html">hardlinks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="makelist.html">makelist</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="multirename.html">multirename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panelize.html">panelize</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="splitfile.html">splitfile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="textconv.html">textconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="uncopy.html">uncopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="undo.html">undo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="uucode.html">uucode</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.file_ops.fileattr</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/file_ops/fileattr.py" rel="noopener" class="external"><code>navigator/lib/file_ops/fileattr.py</code></a></p>
+<p>File attributes: the model half of Alt+E, with no widget in it.</p>
+<p>DOS Navigator's <code>cmSetFAttr</code> edited the four DOS bits -- Archive, Hidden,
+Read-Only, System -- and a date and time, and none of the four means anything
+on Linux.  This is that command's Linux reading, and a departure: the twelve
+mode bits, the owner and the group (Midnight Commander's <em>Advanced chown</em>),
+and the modification time, which is DN's own.</p>
+<p>What is DN's and what is not:</p>
+<ul>
+<li><strong>One dialog for every tagged file</strong>, as <code>dlgFilesAttr</code> was.  DN gave each
+bit a <em>Set</em> and a <em>Clear</em> box and left a bit ticked in neither alone; here
+that is one box with a third state, <code>[?]</code>, for a bit the files disagree
+on -- <a href="#survey-1"><code>survey()</code></a> finds them, and an <a href="#attrrequest"><code>AttrRequest</code></a> carries only
+the bits the user actually moved.</li>
+<li><strong>The owner and group are left alone unless named</strong>, and the time unless
+changed.  A <code>None</code> in the request is <em>leave it</em>.</li>
+<li><strong>The owner goes first</strong>, then the mode: <code>chown</code> clears set-user-ID and
+set-group-ID, and the mode written after it puts back what was asked for.</li>
+<li><strong>A tagged symbolic link is followed</strong>, as the panel shows its target's
+mode.  Under a directory being recursed into, a link is <strong>never</strong> followed
+and never changed -- what it points at may be anywhere.</li>
+<li><strong>Recursion picks what it touches</strong>: the files, the directories, or both,
+under every tagged directory.  The tagged entries themselves are always
+changed.  A directory is changed after its contents, unless it cannot be
+read into now -- then before, because the change is presumably what lets
+it be.</li>
+<li><strong>A failure asks whether to skip</strong>, as Copy's and erase's do.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="survey"><code>Survey</code><a class="anchor" href="#survey" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Survey</span>
+</code></pre>
+<p>What a selection has in common, which is what the dialog opens on.</p>
+<h4 id="surveymode"><code>Survey.mode</code><a class="anchor" href="#surveymode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>The bits set on every file.</p>
+<h4 id="surveymixed"><code>Survey.mixed</code><a class="anchor" href="#surveymixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mixed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>The bits set on some files and not on others.</p>
+<h4 id="surveyuid"><code>Survey.uid</code><a class="anchor" href="#surveyuid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The owner and group every file has, or <code>None</code> where they differ.</p>
+<h4 id="surveygid"><code>Survey.gid</code><a class="anchor" href="#surveygid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">gid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="surveymtime"><code>Survey.mtime</code><a class="anchor" href="#surveymtime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The modification time every file has, to the second, or <code>None</code>.</p>
+<h4 id="surveyfiles"><code>Survey.files</code><a class="anchor" href="#surveyfiles" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">files</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="surveydirs"><code>Survey.dirs</code><a class="anchor" href="#surveydirs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">dirs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="surveysingle"><code>Survey.single</code><a class="anchor" href="#surveysingle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">single</span><span class="p">:</span> <span class="n">os</span><span class="o">.</span><span class="n">stat_result</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A lone entry's own <code>stat</code>, for the info line.</p>
+<h4 id="surveylink_target"><code>Survey.link_target</code><a class="anchor" href="#surveylink_target" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">link_target</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A lone link's target, as <code>readlink</code> gives it.</p>
+<h4 id="surveyacl"><code>Survey.acl</code><a class="anchor" href="#surveyacl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">acl</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>The access and default ACLs' named entries and masks
+(<a href="acl.html#aclentries"><code>navigator.lib.file_ops.acl.Acl.entries()</code></a>) every file has,
+<code>None</code> for one some have and others lack or have otherwise.</p>
+<h4 id="surveydefault_acl"><code>Survey.default_acl</code><a class="anchor" href="#surveydefault_acl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default_acl</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="surveyxattrs"><code>Survey.xattrs</code><a class="anchor" href="#surveyxattrs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">xattrs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Extended attributes, the ACLs' two left out, as <a href="#surveyacl"><code>acl</code></a> is.</p>
+<h4 id="surveyxattrs_supported"><code>Survey.xattrs_supported</code><a class="anchor" href="#surveyxattrs_supported" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">xattrs_supported</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether any file's extended attributes could be read at all.</p>
+<h4 id="surveyflags"><code>Survey.flags</code><a class="anchor" href="#surveyflags" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>The inode flags every file has, and the ones they disagree on.</p>
+<h4 id="surveyflags_mixed"><code>Survey.flags_mixed</code><a class="anchor" href="#surveyflags_mixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags_mixed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="surveyflags_supported"><code>Survey.flags_supported</code><a class="anchor" href="#surveyflags_supported" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags_supported</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether any file's flags could be read at all.</p>
+<h3 id="_extended"><code>_Extended</code><a class="anchor" href="#_extended" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Extended</span>
+</code></pre>
+<p>One file's ACLs, extended attributes and flags, <code>None</code> where unreadable.</p>
+<h4 id="_extendedacl"><code>_Extended.acl</code><a class="anchor" href="#_extendedacl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">acl</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_extendeddefault_acl"><code>_Extended.default_acl</code><a class="anchor" href="#_extendeddefault_acl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default_acl</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_extendedxattrs"><code>_Extended.xattrs</code><a class="anchor" href="#_extendedxattrs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">xattrs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_extendedflags"><code>_Extended.flags</code><a class="anchor" href="#_extendedflags" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="mtimechange"><code>MtimeChange</code><a class="anchor" href="#mtimechange" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MtimeChange</span>
+</code></pre>
+<p>What the dialog's <em>Date</em> and <em>Time</em> say to set: either half, or both.
+Each file takes them on its own stamp, as DN's <code>CM_SetAttributes</code> did
+(<code>FLTOOLS.PAS:648-655</code>: <code>UnPackTime</code>, the halves given put in,
+<code>PackTime</code>) -- so a time alone keeps every file's own date, and a date
+alone its own time.</p>
+<h4 id="mtimechangedate"><code>MtimeChange.date</code><a class="anchor" href="#mtimechangedate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">date</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p><code>(year, month, day)</code>, or <code>None</code> to keep each file's.</p>
+<h4 id="mtimechangeclock"><code>MtimeChange.clock</code><a class="anchor" href="#mtimechangeclock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">clock</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p><code>(hour, minute, second)</code>, or <code>None</code> to keep each file's.</p>
+<h4 id="mtimechangestamp"><code>MtimeChange.stamp()</code><a class="anchor" href="#mtimechangestamp" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stamp</span><span class="p">(</span><span class="n">own</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p><em>own</em> with the halves given put in, as a stamp.</p>
+<h3 id="attrrequest"><code>AttrRequest</code><a class="anchor" href="#attrrequest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AttrRequest</span>
+</code></pre>
+<p>What the File Attributes dialog was accepted with.</p>
+<h4 id="attrrequestsources"><code>AttrRequest.sources</code><a class="anchor" href="#attrrequestsources" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sources</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<h4 id="attrrequestset_bits"><code>AttrRequest.set_bits</code><a class="anchor" href="#attrrequestset_bits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">set_bits</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>Mode bits to turn on, and to turn off; a bit in neither is left alone.</p>
+<h4 id="attrrequestclear_bits"><code>AttrRequest.clear_bits</code><a class="anchor" href="#attrrequestclear_bits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">clear_bits</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="attrrequestuid"><code>AttrRequest.uid</code><a class="anchor" href="#attrrequestuid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The new owner and group, or <code>None</code> to leave them.</p>
+<h4 id="attrrequestgid"><code>AttrRequest.gid</code><a class="anchor" href="#attrrequestgid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">gid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="attrrequestmtime"><code>AttrRequest.mtime</code><a class="anchor" href="#attrrequestmtime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The new modification time, or <code>None</code> to leave it.</p>
+<h4 id="attrrequestwhen"><code>AttrRequest.when</code><a class="anchor" href="#attrrequestwhen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">when</span><span class="p">:</span> <span class="n">MtimeChange</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Or the halves of it to set on each file's own (<a href="#mtimechange"><code>MtimeChange</code></a>).</p>
+<h4 id="attrrequestrecurse"><code>AttrRequest.recurse</code><a class="anchor" href="#attrrequestrecurse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">recurse</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">NONE</span>
+</code></pre>
+<p>What to change under a tagged directory: one of <a href="#recurse"><code>RECURSE</code></a>.</p>
+<h4 id="attrrequestacl_set"><code>AttrRequest.acl_set</code><a class="anchor" href="#attrrequestacl_set" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">acl_set</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Access-ACL entries to set and to remove, keyed as
+<a href="acl.html#aclentries"><code>entries()</code></a> keys them, the mask
+(<a href="acl.html#mask_key"><code>MASK_KEY</code></a>) among them.</p>
+<h4 id="attrrequestacl_remove"><code>AttrRequest.acl_remove</code><a class="anchor" href="#attrrequestacl_remove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">acl_remove</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">set</span><span class="p">)</span>
+</code></pre>
+<h4 id="attrrequestdefault_set"><code>AttrRequest.default_set</code><a class="anchor" href="#attrrequestdefault_set" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default_set</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>The same for a directory's default ACL; a file is never given one.</p>
+<h4 id="attrrequestdefault_remove"><code>AttrRequest.default_remove</code><a class="anchor" href="#attrrequestdefault_remove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default_remove</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">set</span><span class="p">)</span>
+</code></pre>
+<h4 id="attrrequestxattr_set"><code>AttrRequest.xattr_set</code><a class="anchor" href="#attrrequestxattr_set" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">xattr_set</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Extended attributes to set, by name, and to remove.</p>
+<h4 id="attrrequestxattr_remove"><code>AttrRequest.xattr_remove</code><a class="anchor" href="#attrrequestxattr_remove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">xattr_remove</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">set</span><span class="p">)</span>
+</code></pre>
+<h4 id="attrrequestflags_set"><code>AttrRequest.flags_set</code><a class="anchor" href="#attrrequestflags_set" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags_set</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>Inode flags to turn on, and off (<a href="fsflags.html"><code>fsflags</code></a>).</p>
+<h4 id="attrrequestflags_clear"><code>AttrRequest.flags_clear</code><a class="anchor" href="#attrrequestflags_clear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">flags_clear</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="attrrequestas_root"><code>AttrRequest.as_root</code><a class="anchor" href="#attrrequestas_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The dialog's <em>As root</em> pressed: every step the root helper's.</p>
+<h4 id="attrrequestchanges_acl"><code>AttrRequest.changes_acl</code><a class="anchor" href="#attrrequestchanges_acl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">changes_acl</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the request changes an access or default ACL.</p>
+<h4 id="attrrequestchanges_flags"><code>AttrRequest.changes_flags</code><a class="anchor" href="#attrrequestchanges_flags" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">changes_flags</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the request sets or clears a file system flag.</p>
+<h4 id="attrrequestchanges_nothing"><code>AttrRequest.changes_nothing</code><a class="anchor" href="#attrrequestchanges_nothing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">changes_nothing</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the request changes nothing at all.</p>
+<h3 id="attrjob"><code>AttrJob</code><a class="anchor" href="#attrjob" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AttrJob</span><span class="p">(</span><span class="n">Job</span><span class="p">)</span>
+</code></pre>
+<p>A running change of attributes, as the thread and the loop see it.</p>
+<h4 id="attrjob__init__"><code>AttrJob.__init__()</code><a class="anchor" href="#attrjob__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">asker</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="to_items"><code>to_items()</code><a class="anchor" href="#to_items" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_items</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>mode</em>'s bits as the grid's item mask.</p>
+<h3 id="from_items"><code>from_items()</code><a class="anchor" href="#from_items" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_items</span><span class="p">(</span><span class="n">mask</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The grid's item <em>mask</em> as mode bits.</p>
+<h3 id="octal"><code>octal()</code><a class="anchor" href="#octal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">octal</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mixed</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>0644</code>, with <code>?</code> for a digit any <em>mixed</em> bit falls in.</p>
+<h3 id="symbolic"><code>symbolic()</code><a class="anchor" href="#symbolic" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">symbolic</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mixed</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>rwxr-sr-t</code>, as <code>ls -l</code> spells it, with <code>?</code> for a <em>mixed</em> bit.</p>
+<h3 id="parse_octal"><code>parse_octal()</code><a class="anchor" href="#parse_octal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_octal</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>One to four octal digits as mode bits; <code>ValueError</code> otherwise.</p>
+<h3 id="_children"><code>_children()</code><a class="anchor" href="#_children" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_children</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p><code>(child, its lstat or the error)</code> for each entry of <em>path</em>.</p>
+<h3 id="_place"><code>_place()</code><a class="anchor" href="#_place" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_place</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The drive <em>path</em> is on and the location it names there.</p>
+<h3 id="read_xattrs"><code>read_xattrs()</code><a class="anchor" href="#read_xattrs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_xattrs</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p>Every extended attribute of <em>where</em> that can be read, by name.</p>
+<h3 id="read_acl"><code>read_acl()</code><a class="anchor" href="#read_acl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_acl</span><span class="p">(</span><span class="n">xattrs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">acls</span><span class="o">.</span><span class="n">Acl</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The ACL in <em>xattrs</em> under <em>name</em>, or <code>None</code> where there is none.</p>
+<h3 id="_common"><code>_common()</code><a class="anchor" href="#_common" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_common</span><span class="p">(</span><span class="n">values</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>What every one of <em>values</em> has the same, <code>None</code> for a key some lack or differ on.</p>
+<h3 id="survey-1"><code>survey()</code><a class="anchor" href="#survey-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">survey</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Path</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Survey</span>
+</code></pre>
+<p>What every one of <em>paths</em> has, and what they disagree on.</p>
+<p>A link is read through, as the panel reads it; one pointing nowhere is
+read as itself.  An entry that cannot be read at all counts for nothing.</p>
+<h3 id="users"><code>users()</code><a class="anchor" href="#users" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">users</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every user name the passwd database knows, sorted.</p>
+<h3 id="groups"><code>groups()</code><a class="anchor" href="#groups" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">groups</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every group name the group database knows, sorted.</p>
+<h3 id="can_chown_user"><code>can_chown_user()</code><a class="anchor" href="#can_chown_user" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_chown_user</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a file may be given to another user: root's alone on Linux --
+this process's, or the root helper's while root access is open (the
+menu bar's <code>ROOT</code>), which <code>_Changer</code> then hands the change to.</p>
+<h3 id="assignable_groups"><code>assignable_groups()</code><a class="anchor" href="#assignable_groups" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">assignable_groups</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The groups a file may be given to: all of them for root, else the user's own.</p>
+<h3 id="parse_user"><code>parse_user()</code><a class="anchor" href="#parse_user" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_user</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A user named or numbered; <code>None</code> for blank, <code>ValueError</code> for nobody.</p>
+<h3 id="parse_group"><code>parse_group()</code><a class="anchor" href="#parse_group" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_group</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A group named or numbered; <code>None</code> for blank, <code>ValueError</code> for none.</p>
+<h3 id="spell_value"><code>spell_value()</code><a class="anchor" href="#spell_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">spell_value</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>value</em> as <code>getfattr</code> would write it: text where it is printable
+UTF-8 -- quoted when it would otherwise read as hex, base64 or quoted --
+and <code>0x</code> and hex digits where it is not.</p>
+<h3 id="parse_value"><code>parse_value()</code><a class="anchor" href="#parse_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_value</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>What <a href="#spell_value"><code>spell_value()</code></a> writes, read back: <code>&quot;text&quot;</code>, <code>0x</code> hex,
+<code>0s</code> base64, or anything else as text.  <code>ValueError</code> for bad digits.</p>
+<h3 id="check_xattr_name"><code>check_xattr_name()</code><a class="anchor" href="#check_xattr_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_xattr_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>name</em>, stripped, if it is one a file may be given; <code>ValueError</code> if not.</p>
+<h3 id="date_text"><code>date_text()</code><a class="anchor" href="#date_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">date_text</span><span class="p">(</span><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DATE_FORMAT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>mtime</em> as <em>format</em> puts it in local time, or <code>&quot;&quot;</code> for None.</p>
+<h3 id="time_text"><code>time_text()</code><a class="anchor" href="#time_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">time_text</span><span class="p">(</span><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">TIME_FORMAT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>mtime</em>'s time in <em>format</em>, <code>%p</code> as <code>am</code>/<code>pm</code> (<code>spell_time</code>).</p>
+<h3 id="parse_when"><code>parse_when()</code><a class="anchor" href="#parse_when" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_when</span><span class="p">(</span><span class="n">date</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">clock</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">date_format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DATE_FORMAT</span><span class="p">,</span> <span class="n">time_format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">TIME_FORMAT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">MtimeChange</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What <em>date</em> and <em>clock</em> say to set (<a href="#mtimechange"><code>MtimeChange</code></a>), or <code>None</code>
+to leave every file's time.</p>
+<p><em>date</em> is read in <em>date_format</em>, numbers only (<code>%d</code>, <code>%m</code>, <code>%y</code>,
+<code>%Y</code> and literals): <em>Country support</em>'s order, as the dialog's mask
+spells it.  <em>clock</em> is <code>H:M[:S]</code>, or with <em>time_format</em> holding <code>%p</code>
+<code>h:M[:S]</code> and <code>am</code>/<code>pm</code> after it, the hour 1 to 12.</p>
+<p>Both blank is <em>leave it</em>; either alone is set on each file's own stamp.
+<em>base</em>, the time every file has now (None when they differ): a change
+that comes to it again is <em>leave it</em> too, so that opening the dialog and
+pressing OK does not round a nanosecond stamp to the second.
+<code>ValueError</code> for anything unreadable.</p>
+<h3 id="parse_mtime"><code>parse_mtime()</code><a class="anchor" href="#parse_mtime" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_mtime</span><span class="p">(</span><span class="n">date</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">clock</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">date_format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DATE_FORMAT</span><span class="p">,</span> <span class="n">time_format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">TIME_FORMAT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#parse_when"><code>parse_when()</code></a> as one stamp, the halves left blank taken from
+<em>base</em> (which a lone half then needs); <code>None</code> to leave it.</p>
+<h3 id="_date_numbers"><code>_date_numbers()</code><a class="anchor" href="#_date_numbers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_date_numbers</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">invalid</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Day, month and year from <em>text</em> in <em>format</em>: each directive a run of
+digits (a year's up to four, the others' up to two), blanks allowed
+round them, the literals between as the format has them.</p>
+<h3 id="apply_one"><code>apply_one()</code><a class="anchor" href="#apply_one" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply_one</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">AttrRequest</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Change <em>path</em> as <em>request</em> says.  <code>OSError</code> as the calls raise it.
+<em>as_root</em> makes the same calls through the root helper
+(<a href="../drives/root.html#root_drive"><code>ROOT_DRIVE</code></a>).</p>
+<p>In this order, each step passed over when it changes nothing: the
+locking flags (<code>i</code>, <code>a</code>) cleared, the owner, the ACLs, the mode, the
+extended attributes, the time, and the flags set -- <code>chattr +i</code> last, as
+it refuses everything after it, and <code>-i</code> first, for the same reason.</p>
+<h3 id="_apply_acls"><code>_apply_acls()</code><a class="anchor" href="#_apply_acls" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_apply_acls</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">AttrRequest</span><span class="p">,</span> <span class="n">st</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>request</em>'s ACL deltas on <em>where</em>; whether the access ACL was written.</p>
+<h3 id="_write_acl"><code>_write_acl()</code><a class="anchor" href="#_write_acl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_acl</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">acl</span><span class="p">:</span> <span class="n">acls</span><span class="o">.</span><span class="n">Acl</span><span class="p">,</span> <span class="n">present</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>acl</em> written under <em>name</em>, or removed when minimal (<code>setfacl -b</code>).</p>
+<p>A minimal access ACL is the mode's three triplets, which the mode already
+says; a minimal default ACL is no default at all.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">request</span><span class="p">:</span> <span class="n">AttrRequest</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">AttrJob</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Change what <em>request</em> says; answer the sources changed without a failure.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="bits"><code>BITS</code><a class="anchor" href="#bits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BITS</span> <span class="o">=</span> <span class="p">(</span><span class="n">stat</span><span class="o">.</span><span class="n">S_IRUSR</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S_IWUSR</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S_IXUSR</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S_IRGRP</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S_IWGRP</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S</span><span class="o">...</span>
+</code></pre>
+<p>The mode bits the dialog's grid shows, in its order: owner, group and
+others, each read/write/execute, then set-user-ID, set-group-ID, sticky.
+Item <em>i</em> of the grid is <code>BITS[i]</code>.</p>
+<h3 id="mode_mask"><code>MODE_MASK</code><a class="anchor" href="#mode_mask" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODE_MASK</span> <span class="o">=</span> <span class="mi">4095</span>
+</code></pre>
+<p>Every bit the dialog can change.</p>
+<h3 id="recurse"><code>RECURSE</code><a class="anchor" href="#recurse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RECURSE</span> <span class="o">=</span> <span class="p">(</span><span class="n">NONE</span><span class="p">,</span> <span class="n">FILES</span><span class="p">,</span> <span class="n">DIRS</span><span class="p">,</span> <span class="n">ALL</span><span class="p">)</span>
+</code></pre>
+<h3 id="changing"><code>CHANGING</code><a class="anchor" href="#changing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHANGING</span> <span class="o">=</span> <span class="s1">'Changing attributes of'</span>
+</code></pre>
+<p>The <em>Attributes</em> box's first line while it works.</p>
+<h3 id="date_format"><code>DATE_FORMAT</code><a class="anchor" href="#date_format" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DATE_FORMAT</span> <span class="o">=</span> <span class="s1">'</span><span class="si">%d</span><span class="s1">-%m-%Y'</span>
+</code></pre>
+<p>DN's <code>Date (D-M-Y)</code> and <code>Time (H:M:S)</code>, with a four-digit year.</p>
+<h3 id="xattr_namespaces"><code>XATTR_NAMESPACES</code><a class="anchor" href="#xattr_namespaces" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">XATTR_NAMESPACES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'user.'</span><span class="p">,</span> <span class="s1">'trusted.'</span><span class="p">,</span> <span class="s1">'security.'</span><span class="p">)</span>
+</code></pre>
+<p>The namespaces a name may be in; <code>system.*</code> is the kernel's (the ACLs).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="duplicates.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="filecopy.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/file_ops/fileattr.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="pl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Język .nml - Navigator</title>
+<meta name="description" content="Dokument .nml deklaruje jedną klasę widżetu: jej właściwości, jej dzieci i sposób ich rozmieszczenia oraz jednowierszowe reakcje na zdarzenia. Budowanie zamienia go na Pythona (zob. Komponenty)....">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/07-nml-syntax.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/07-nml-syntax.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/07-nml-syntax.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/07-nml-syntax.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/07-nml-syntax.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/07-nml-syntax.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/07-nml-syntax.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/07-nml-syntax.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/07-nml-syntax.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/07-nml-syntax.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/07-nml-syntax.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/07-nml-syntax.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/07-nml-syntax.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/07-nml-syntax.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/07-nml-syntax.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/07-nml-syntax.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/07-nml-syntax.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/07-nml-syntax.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/07-nml-syntax.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/07-nml-syntax.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/07-nml-syntax.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/07-nml-syntax.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/07-nml-syntax.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/07-nml-syntax.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/07-nml-syntax.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/07-nml-syntax.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/07-nml-syntax.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/07-nml-syntax.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/07-nml-syntax.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/07-nml-syntax.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/07-nml-syntax.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/07-nml-syntax.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/07-nml-syntax.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/07-nml-syntax.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/07-nml-syntax.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/07-nml-syntax.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/07-nml-syntax.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/07-nml-syntax.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/07-nml-syntax.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/07-nml-syntax.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/07-nml-syntax.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/07-nml-syntax.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/07-nml-syntax.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/07-nml-syntax.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/07-nml-syntax.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/07-nml-syntax.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/07-nml-syntax.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/07-nml-syntax.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/07-nml-syntax.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Język .nml</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../pl/index.html"><span class="hot">S</span>pis treści</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalacja</a>
+    <a href="index.html"><span class="hot">P</span>rzewodniki</a>
+    <a href="../../reference/index.html"><span class="hot">D</span>okumentacja</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ęzyk</summary>
+      <ul class="menubox">
+<li><a href="../en/07-nml-syntax.html" lang="en">English</a></li>
+<li><a href="../lv/07-nml-syntax.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/07-nml-syntax.html" lang="ru">Русский</a></li>
+<li><a href="../he/07-nml-syntax.html" lang="he">עברית</a></li>
+<li><a href="../ar/07-nml-syntax.html" lang="ar">العربية</a></li>
+<li><a href="../ja/07-nml-syntax.html" lang="ja">日本語</a></li>
+<li><a href="../zh/07-nml-syntax.html" lang="zh">中文</a></li>
+<li><a href="../de/07-nml-syntax.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/07-nml-syntax.html" lang="fr">Français</a></li>
+<li><a href="../es/07-nml-syntax.html" lang="es">Español</a></li>
+<li><a href="../pt/07-nml-syntax.html" lang="pt">Português</a></li>
+<li><a href="../it/07-nml-syntax.html" lang="it">Italiano</a></li>
+<li><a href="../ko/07-nml-syntax.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/07-nml-syntax.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/07-nml-syntax.html" lang="uk">Українська</a></li>
+<li><a href="07-nml-syntax.html" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="../tr/07-nml-syntax.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/07-nml-syntax.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/07-nml-syntax.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/07-nml-syntax.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/07-nml-syntax.html" lang="th">ไทย</a></li>
+<li><a href="../hi/07-nml-syntax.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/07-nml-syntax.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/07-nml-syntax.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/07-nml-syntax.html" lang="ur">اردو</a></li>
+<li><a href="../cs/07-nml-syntax.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/07-nml-syntax.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/07-nml-syntax.html" lang="ro">Română</a></li>
+<li><a href="../hu/07-nml-syntax.html" lang="hu">Magyar</a></li>
+<li><a href="../el/07-nml-syntax.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/07-nml-syntax.html" lang="da">Dansk</a></li>
+<li><a href="../fi/07-nml-syntax.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/07-nml-syntax.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/07-nml-syntax.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/07-nml-syntax.html" lang="bg">Български</a></li>
+<li><a href="../hr/07-nml-syntax.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/07-nml-syntax.html" lang="sr">Српски</a></li>
+<li><a href="../sl/07-nml-syntax.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/07-nml-syntax.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/07-nml-syntax.html" lang="et">Eesti</a></li>
+<li><a href="../ca/07-nml-syntax.html" lang="ca">Català</a></li>
+<li><a href="../ms/07-nml-syntax.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/07-nml-syntax.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/07-nml-syntax.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/07-nml-syntax.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/07-nml-syntax.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/07-nml-syntax.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/07-nml-syntax.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/07-nml-syntax.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/07-nml-syntax.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/07-nml-syntax.html" lang="gl">Galego</a></li>
+<li><a href="../eu/07-nml-syntax.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/07-nml-syntax.html" lang="sq">Shqip</a></li>
+<li><a href="../is/07-nml-syntax.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/07-nml-syntax.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/07-nml-syntax.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/07-nml-syntax.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/07-nml-syntax.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/07-nml-syntax.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/07-nml-syntax.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/07-nml-syntax.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/07-nml-syntax.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/07-nml-syntax.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">C</span>zcionka</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemowa o stałej szerokości</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Spis treści</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Spis treści">
+    <div class="frame">
+      <p class="caption">Spis treści</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Dla programistów</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Przewodniki programisty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Przegląd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Pętla zdarzeń</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widżety</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Wartości reaktywne</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Zdarzenia, polecenia i klawisze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Arkusze stylów</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html" aria-current="page">Język .nml</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ca%C5%82y-dokument">Cały dokument</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#regu%C5%82y-leksykalne">Reguły leksykalne</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#importy-i-blok-korzenia">Importy i blok korzenia</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#dzieci-i-id">Dzieci i id</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#wiersze-w%C5%82a%C5%9Bciwo%C5%9Bci">Wiersze właściwości</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ustawiane-raz-name--expression">Ustawiane raz: name = expression</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#deklaracje">Deklaracje</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#procedury-obs%C5%82ugi">Procedury obsługi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#forma-dziecka-w-jednym-wierszu">Forma dziecka w jednym wierszu</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#style">style:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#keys">keys:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#commands">commands:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#anchors">anchors:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bloki-when">Bloki when</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nazwy-zastrze%C5%BCone">Nazwy zastrzeżone</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#podpisy-s%C4%85-t%C5%82umaczone">Podpisy są tłumaczone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Okna dialogowe i kontrolki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Okna i menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widżety z poziomu Pythona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Baza danych</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Tłumaczenie i tekst od prawej do lewej</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator od środka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Pisanie wtyczki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testowanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Dokumentacja biblioteki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="pl" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Język .nml</h1>
+<article>
+<p>Dokument <code>.nml</code> deklaruje jedną klasę widżetu: jej właściwości, jej dzieci i sposób ich rozmieszczenia oraz
+jednowierszowe reakcje na zdarzenia. Budowanie zamienia go na Pythona (zob. <a href="08-components.html">Komponenty</a>). Składnia
+opiera się na wcięciach, jak w Kivy; model pochodzi z QML: drzewo widżetów, których wartości właściwości są
+wyrażeniami pozostającymi aktualnymi.</p>
+<h2 id="cały-dokument">Cały dokument<a class="anchor" href="#ca%C5%82y-dokument" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: Ask for a file's new name.</span>
+<span class="nc">RenameDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The name before the rename.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">old_name</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rename"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~N~ew name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~K~eep the extension"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span> <span class="ow">in</span> <span class="n">root</span><span class="o">.</span><span class="n">old_name</span>
+</code></pre>
+<p>Od góry do dołu: importy Pythona, komentarz dokumentacyjny <code>#:</code>, blok korzenia nazywający klasę i jej bazę, jedna
+zadeklarowana właściwość, trzy wiersze ustawiające właściwości deklarowane przez bazę, a potem troje dzieci, każde we
+własnym bloku.</p>
+<h2 id="reguły-leksykalne">Reguły leksykalne<a class="anchor" href="#regu%C5%82y-leksykalne" aria-hidden="true">§</a></h2>
+<ul>
+<li>Bloki tworzy się wcięciami, spacjami. Tabulator jest błędem.</li>
+<li>Wiersz kończący się na <code>:</code>, po którym nic nie ma, otwiera blok.</li>
+<li>Wiersz logiczny ciągnie się dalej tylko wtedy, gdy jest otwarty nawias, jak w Pythonie.</li>
+<li><code>#</code> zaczyna komentarz tylko wtedy, gdy następuje po nim spacja, koniec wiersza lub <code>:</code>, więc <code>#1e1e2e</code> w bloku
+<code>style:</code> jest kolorem.</li>
+<li>Wiersze <code>#:</code> bezpośrednio nad deklaracją, wierszem właściwości lub dzieckiem są ich dokumentacją. Generator kopiuje
+je do Pythona, który pisze.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Banner</span><span class="p">:</span>
+<span class="w">    </span><span class="c1"># An ordinary comment: dropped.</span>
+<span class="w">    </span><span class="cs">#: The text shown.  Kept: it documents the property.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">message</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">message</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e1e2e</span>
+</code></pre>
+<h2 id="importy-i-blok-korzenia">Importy i blok korzenia<a class="anchor" href="#importy-i-blok-korzenia" aria-hidden="true">§</a></h2>
+<p>Dokument nazywa swoje typy zwykłymi wierszami Pythona <code>from ... import ...</code>, kopiowanymi dosłownie do
+wygenerowanego modułu. <code>import *</code> i <code>from __future__</code> są odrzucane.</p>
+<p>Nagłówek bloku korzenia nazywa klasę. <code>Name(Base):</code> dziedziczy po zaimportowanej klasie; samo <code>Name:</code> dziedziczy po
+<a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A window on the desktop.</span>
+<span class="nc">NotesWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Notes"</span>
+</code></pre>
+<ul>
+<li>Blok korzenia nie przyjmuje <code>id</code>: w każdym wyrażeniu jest to <code>root</code>.</li>
+<li>Należy pisać samo <code>Banner:</code>, nigdy <code>Banner(Widget):</code>; nazwana baza musi być zaimportowana.</li>
+<li>Typ dziecka musi dać się skonstruować bez argumentów: blok dziecka kompiluje się do <code>Type(parent=self)</code>.</li>
+</ul>
+<h2 id="dzieci-i-id">Dzieci i id<a class="anchor" href="#dzieci-i-id" aria-hidden="true">§</a></h2>
+<p>Nagłówek wielką literą wewnątrz bloku to widżet-dziecko. <code>id</code> czyni go atrybutem korzenia, dostępnym z każdego
+wyrażenia w dokumencie i z połowy w Pythonie.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="nc">Prompt</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~Q~uery"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">query</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">query</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">9</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>Id jest unikalne w dokumencie i nie może przesłaniać właściwości korzenia (<code>name</code> to <code>Widget.name</code>, więc jest
+odrzucane).</li>
+<li>W Pythonie dziecko to <code>prompt.query</code>.</li>
+</ul>
+<h2 id="wiersze-właściwości">Wiersze właściwości<a class="anchor" href="#wiersze-w%C5%82a%C5%9Bciwo%C5%9Bci" aria-hidden="true">§</a></h2>
+<p><code>name: expression</code> ustawia właściwość. Wyrażenie, które czyta cokolwiek reaktywnego, staje się <strong>wiązaniem</strong>: jest
+obliczane ponownie za każdym razem, gdy zmieni się to, co przeczytało.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Status</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">count</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">line</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Nothing"</span> <span class="k">if</span> <span class="n">root</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="o">.</span><span class="n">count</span><span class="p">)</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">height</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</code></pre>
+<p>Nazwy w wyrażeniu są rozwiązywane w tej kolejności:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nazwa</th>
+<th>Znaczenie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>self</code></td>
+<td>widżet, na którym jest wiersz</td>
+</tr>
+<tr>
+<td><code>parent</code></td>
+<td>rodzic tego widżetu</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>komponent, który deklaruje dokument</td>
+</tr>
+<tr>
+<td>właściwość samego widżetu (<code>width</code>, <code>text</code>)</td>
+<td>ta właściwość</td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>to dziecko korzenia</td>
+</tr>
+<tr>
+<td>wszystko inne</td>
+<td>nazwa globalna: wbudowana lub zaimportowana</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Gołą nazwę rozumie się najpierw jako właściwość samego widżetu: pod <code>Label</code> <code>text</code> to podpis etykiety, nawet jeśli
+istnieje <code>id: text</code>. Aby sięgnąć do dziecka, należy napisać <code>root.text</code>.</p>
+<p>Wiersz, który nie czyta niczego reaktywnego, jest zwykłym przypisaniem (<code>width: 11</code>). Wiersz czytający zaimportowany
+moduł lub obiekt (<code>SETTINGS.interface.clock</code>) jest wiązany, bo to może się zmienić.</p>
+<h2 id="ustawiane-raz-name--expression">Ustawiane raz: <code>name = expression</code><a class="anchor" href="#ustawiane-raz-name--expression" aria-hidden="true">§</a></h2>
+<p><code>=</code> zamiast <code>:</code> oblicza wyrażenie raz, podczas budowania widżetu, i przypisuje wynik. Służy do właściwości, którą
+widżet sam później zmienia (ścieżka panelu, prostokąt okna), czego wiązanie by zabraniało.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: Opens at a fixed place; the user moves it afterwards.</span>
+<span class="nc">ToolWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools"</span>
+</code></pre>
+<p>Przypisanie wartości ponad żywym wiązaniem zgłasza wyjątek, więc niczego, co nawiguje po właściwości, nie wolno
+wiązać.</p>
+<h2 id="deklaracje">Deklaracje<a class="anchor" href="#deklaracje" aria-hidden="true">§</a></h2>
+<p>Pięć wierszy dyrektyw deklaruje elementy klasy korzenia. Wszystkie są wierszami bloku korzenia.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+
+<span class="nc">Search</span><span class="p">:</span>
+<span class="w">    </span><span class="cs">#: A new reactive property, with its default.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">case_sensitive</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+
+<span class="w">    </span><span class="cs">#: A property a stylesheet sets: its default, then the other values allowed.</span>
+<span class="w">    </span><span class="kd">style_property</span><span class="w"> </span><span class="nv">icons</span><span class="p">:</span><span class="w"> </span><span class="no">auto</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="no">none</span>
+
+<span class="w">    </span><span class="cs">#: Another name for a child's property, read and written through.</span>
+<span class="w">    </span><span class="kd">alias</span><span class="w"> </span><span class="nv">query</span><span class="p">:</span><span class="w"> </span><span class="n">entry</span><span class="o">.</span><span class="n">value</span>
+
+<span class="w">    </span><span class="cs">#: Override a plain class attribute the base already has.</span>
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">default_height</span><span class="p">:</span> <span class="mi">1</span>
+
+<span class="w">    </span><span class="cs">#: An event class this component emits, created in the generated module.</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Submitted</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+</code></pre>
+<ul>
+<li>Wartości <code>property</code> są wyrażeniami; typ jest wnioskowany z wartości domyślnej.</li>
+<li>Wartości <code>style_property</code> są wartościami arkusza stylów, a nie Pythonem: <code>auto | none</code>, <code>0</code>, <code>true</code>.</li>
+<li>Cele <code>alias</code> mają postać <code>id.attribute</code>, na jeden poziom w głąb. Wiązanie przypisane przez alias jest obliczane
+względem widżetu, który definiuje alias.</li>
+<li><code>class</code> musi nazywać atrybut, który baza już ma, a jego wartość może używać tylko importów.</li>
+<li><code>event Submitted</code> daje klasie wpis w <code>emits</code> i nazwę procedury obsługi, <code>on_submitted</code>. Zdarzenie wysyłane przez
+połowę w Pythonie deklaruje się w Pythonie, nigdy w obu miejscach.</li>
+</ul>
+<h2 id="procedury-obsługi">Procedury obsługi<a class="anchor" href="#procedury-obs%C5%82ugi" aria-hidden="true">§</a></h2>
+<p><code>on_&lt;event&gt;: statement</code> na widżecie to jednowierszowa procedura obsługi. Jej jedynym argumentem jest <code>event</code>; zawsze
+konsumuje zdarzenie. <code>await</code> jest dozwolone.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">AskDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Picked</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">pick</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~P~ick"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="k">await</span> <span class="n">root</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">Picked</span><span class="p">())</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">later</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~L~ater"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"later"</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>Wiersz może obsługiwać tylko zdarzenie, które wysyła klasa widżetu (<code>Button</code> wysyła <code>ClickEvent</code>, więc
+<code>on_click</code>).</li>
+<li>Wszystko dłuższe niż jedna instrukcja jest metodą w połowie w Pythonie, którą wiersz wywołuje.</li>
+<li>Aby uruchomić okno dialogowe z procedury obsługi, należy przekazać je do <code>spawn</code>:
+<code>on_click: root.spawn(root.edit_link())</code>. Nigdy nie należy czekać (<code>await</code>) na okno dialogowe wewnątrz procedury
+obsługi.</li>
+</ul>
+<p>Każde dziecko z <code>id</code> dostaje też metodę <code>on_&lt;id&gt;_&lt;event&gt;</code> dla każdego zdarzenia, które wysyła jego klasa. Wygenerowana
+nic nie robi; przesłania się ją w połowie w Pythonie:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">PathDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># path_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PathDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_browse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">browse</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">browse</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<p>Jawny wiersz <code>on_click:</code> na tym dziecku zastępuje ścieżkę <code>on_browse_click</code>.</p>
+<h2 id="forma-dziecka-w-jednym-wierszu">Forma dziecka w jednym wierszu<a class="anchor" href="#forma-dziecka-w-jednym-wierszu" aria-hidden="true">§</a></h2>
+<p>Nagłówek dziecka może nieść jego właściwości jako argumenty nazwane. Każdy staje się wierszem właściwości, który
+zastępuje, więc wynik jest taki sam jak w formie blokowej. Po nagłówku może nadal następować blok.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">ViewerWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~V~iew'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">view_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"What the viewer shows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-Z'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close this window"</span>
+</code></pre>
+<p>W nagłówku nie wolno używać: <code>id=</code>, <code>on_*=</code> ani bloków (<code>style</code>, <code>keys</code>, <code>anchors</code>, <code>when</code>). Blok korzenia nie ma
+formy w jednym wierszu.</p>
+<h2 id="style"><code>style:</code><a class="anchor" href="#style" aria-hidden="true">§</a></h2>
+<p>Blok <code>style:</code> na dowolnym widżecie to zestaw deklaracji arkusza stylów tylko dla tego widżetu. Jest sprawdzany przy
+budowaniu; <code>$variables</code> są rozwiązywane podczas działania programu. Zob. <a href="06-stylesheets.html">Arkusze stylów</a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Footer</span><span class="p">:</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$dialog-bg</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ready"</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span>
+<span class="w">            </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</code></pre>
+<h2 id="keys"><code>keys:</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h2>
+<p>Tylko w korzeniu: tablica klawiszy komponentu, specyfikacja klawisza na polecenie.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">LogWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+<span class="w">        </span><span class="ss">f5</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="ss">ctrl+k z</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+</code></pre>
+<p><code>ctrl+k z</code> to akord: dwa klawisze po kolei. Zob. <a href="05-events-commands-keys.html">Zdarzenia, polecenia i klawisze</a>.</p>
+<h2 id="commands"><code>commands:</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h2>
+<p>Tylko w korzeniu: polecenia, które ten komponent obsługuje, po jednej instrukcji na każde. Wiersze <code>enabled:</code> i
+<code>checked:</code> pod poleceniem mówią, kiedy może się wykonać i czy menu zaznacza je znacznikiem wyboru.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Clear</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">EditorWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">commands</span><span class="p">:</span>
+<span class="w">        </span><span class="na">ZoomWindow</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">toggle_zoom</span><span class="p">()</span>
+<span class="w">            </span><span class="na">checked</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">zoomed</span>
+<span class="w">        </span><span class="na">Clear</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">            </span><span class="na">enabled</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">!=</span> <span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>Każdy wiersz kompiluje się do metody, do której jest dostarczane polecenie (<code>on_zoom_window</code>, <code>on_clear</code>). Procedura
+obsługi, która potrzebuje więcej niż jednej instrukcji lub musi odmówić polecenia, zostaje w Pythonie.</p>
+<h2 id="anchors"><code>anchors:</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h2>
+<p>Gdzie stoi widżet, wyrażone krawędziami. Budowanie zamienia je na wiązania <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Picker</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">heading</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">top</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick one"</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">below</span><span class="p">:</span><span class="w"> </span><span class="n">heading</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">ok</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">center</span><span class="p">:</span><span class="w"> </span><span class="n">horizontal</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"O~K~"</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Klucz</th>
+<th>Znaczenie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>left</code>, <code>top</code></td>
+<td>odstęp od krawędzi początkowej rodzica</td>
+</tr>
+<tr>
+<td><code>right</code>, <code>bottom</code></td>
+<td>odstęp od krawędzi końcowej rodzica; samodzielnie widżet zachowuje swój rozmiar</td>
+</tr>
+<tr>
+<td><code>after: id + gap</code>, <code>below: id + gap</code></td>
+<td>tyle za krawędzią końcową rodzeństwa</td>
+</tr>
+<tr>
+<td><code>before: id + gap</code>, <code>above: id + gap</code></td>
+<td>tyle przed krawędzią początkową rodzeństwa</td>
+</tr>
+<tr>
+<td>początek i koniec na jednej osi</td>
+<td>rozciągnięcie między nimi</td>
+</tr>
+<tr>
+<td><code>fill: N</code></td>
+<td>wszystkie cztery odstępy</td>
+</tr>
+<tr>
+<td><code>center: horizontal</code>, <code>vertical</code>, <code>both</code></td>
+<td>wyśrodkowanie w rodzicu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Zakotwiczonej strony nie można też zapisać jako wiersza właściwości. Dzieci układu rozmieszcza układ i nie przyjmują
+one kotwic.</p>
+<h2 id="bloki-when">Bloki <code>when</code><a class="anchor" href="#bloki-when" aria-hidden="true">§</a></h2>
+<p><code>when CONDITION:</code> zawiera wiersze właściwości (i co najwyżej jeden blok <code>anchors:</code>), które zastępują własne wiersze
+widżetu, dopóki warunek jest spełniony. Każdy wiersz, który zastępuje, musi być też zapisany poza nim.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="nc">Choice</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ode"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">mode</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mode</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">            </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span>
+<span class="w">            </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~F~ast"</span><span class="p">,</span> <span class="s2">"~S~afe"</span><span class="p">]</span>
+</code></pre>
+<p>Kilka bloków <code>when</code>: wygrywa pierwszy, którego warunek jest spełniony.</p>
+<h2 id="nazwy-zastrzeżone">Nazwy zastrzeżone<a class="anchor" href="#nazwy-zastrze%C5%BCone" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>self</code>, <code>root</code>, <code>parent</code> i <code>event</code> coś znaczą w każdym wyrażeniu; nie może ich przyjąć żadne id, właściwość ani
+import.</li>
+<li><code>when</code> jest słowem kluczowym; żadna właściwość ani id nie może się tak nazywać.</li>
+<li>Wszystko, co generator pisze dla siebie, zaczyna się od <code>_</code>, więc każda inna nazwa jest wolna.</li>
+</ul>
+<h2 id="podpisy-są-tłumaczone">Podpisy są tłumaczone<a class="anchor" href="#podpisy-s%C4%85-t%C5%82umaczone" aria-hidden="true">§</a></h2>
+<p>Literał napisowy podany do <code>text</code>, <code>title</code>, <code>label_text</code>, <code>items</code> lub <code>prompt</code> jest tłumaczony automatycznie i
+nadąża za zmianą języka. Napisy innych właściwości (<code>key:</code>, <code>history_id:</code>) są nazwami i zostają tak, jak je zapisano.
+Zob. <a href="13-i18n.html">Tłumaczenie i tekst od prawej do lewej</a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../pl/index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalacja</a>
+<a href="06-stylesheets.html" data-key="F3" rel="previous"><span class="key">3</span>Poprzednia</a>
+<a href="08-components.html" data-key="F4" rel="next"><span class="key">4</span>Następna</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/pl/07-nml-syntax.md" data-key="F8" rel="noopener"><span class="key">8</span>Kod źródłowy</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>উইন্ডো ও মেনু - Navigator</title>
+<meta name="description" content="উইন্ডোগুলো একটি Desktop-এ একটির উপর আরেকটি থাকে, প্রতিটি একটি Window, যা ব্যবহারকারী টেনে সরাতে, আকার বদলাতে, জুম করতে ও বন্ধ করতে পারেন। মেনু হলো অদৃশ্য এন্ট্রি উইজেটের ট্রি, যা একটি MenuBar বা...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/bn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/10-windows-and-menus.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/10-windows-and-menus.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/10-windows-and-menus.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/10-windows-and-menus.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/10-windows-and-menus.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/10-windows-and-menus.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/10-windows-and-menus.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/10-windows-and-menus.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/10-windows-and-menus.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/10-windows-and-menus.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/10-windows-and-menus.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">উইন্ডো ও মেনু</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../bn/index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../en/10-windows-and-menus.html" lang="en">English</a></li>
+<li><a href="../lv/10-windows-and-menus.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/10-windows-and-menus.html" lang="ru">Русский</a></li>
+<li><a href="../he/10-windows-and-menus.html" lang="he">עברית</a></li>
+<li><a href="../ar/10-windows-and-menus.html" lang="ar">العربية</a></li>
+<li><a href="../ja/10-windows-and-menus.html" lang="ja">日本語</a></li>
+<li><a href="../zh/10-windows-and-menus.html" lang="zh">中文</a></li>
+<li><a href="../de/10-windows-and-menus.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/10-windows-and-menus.html" lang="fr">Français</a></li>
+<li><a href="../es/10-windows-and-menus.html" lang="es">Español</a></li>
+<li><a href="../pt/10-windows-and-menus.html" lang="pt">Português</a></li>
+<li><a href="../it/10-windows-and-menus.html" lang="it">Italiano</a></li>
+<li><a href="../ko/10-windows-and-menus.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/10-windows-and-menus.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/10-windows-and-menus.html" lang="uk">Українська</a></li>
+<li><a href="../pl/10-windows-and-menus.html" lang="pl">Polski</a></li>
+<li><a href="../tr/10-windows-and-menus.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/10-windows-and-menus.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/10-windows-and-menus.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/10-windows-and-menus.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/10-windows-and-menus.html" lang="th">ไทย</a></li>
+<li><a href="../hi/10-windows-and-menus.html" lang="hi">हिन्दी</a></li>
+<li><a href="10-windows-and-menus.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../fa/10-windows-and-menus.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/10-windows-and-menus.html" lang="ur">اردو</a></li>
+<li><a href="../cs/10-windows-and-menus.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/10-windows-and-menus.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/10-windows-and-menus.html" lang="ro">Română</a></li>
+<li><a href="../hu/10-windows-and-menus.html" lang="hu">Magyar</a></li>
+<li><a href="../el/10-windows-and-menus.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/10-windows-and-menus.html" lang="da">Dansk</a></li>
+<li><a href="../fi/10-windows-and-menus.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/10-windows-and-menus.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/10-windows-and-menus.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/10-windows-and-menus.html" lang="bg">Български</a></li>
+<li><a href="../hr/10-windows-and-menus.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/10-windows-and-menus.html" lang="sr">Српски</a></li>
+<li><a href="../sl/10-windows-and-menus.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/10-windows-and-menus.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/10-windows-and-menus.html" lang="et">Eesti</a></li>
+<li><a href="../ca/10-windows-and-menus.html" lang="ca">Català</a></li>
+<li><a href="../ms/10-windows-and-menus.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/10-windows-and-menus.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/10-windows-and-menus.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/10-windows-and-menus.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/10-windows-and-menus.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/10-windows-and-menus.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/10-windows-and-menus.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/10-windows-and-menus.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/10-windows-and-menus.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/10-windows-and-menus.html" lang="gl">Galego</a></li>
+<li><a href="../eu/10-windows-and-menus.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/10-windows-and-menus.html" lang="sq">Shqip</a></li>
+<li><a href="../is/10-windows-and-menus.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/10-windows-and-menus.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/10-windows-and-menus.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/10-windows-and-menus.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/10-windows-and-menus.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/10-windows-and-menus.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/10-windows-and-menus.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/10-windows-and-menus.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/10-windows-and-menus.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/10-windows-and-menus.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">ডেভেলপারদের জন্য</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">প্রোগ্রামিং গাইড</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">সংক্ষিপ্ত পরিচিতি</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">ইভেন্ট লুপ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">রিঅ্যাক্টিভ মান</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">ইভেন্ট, কমান্ড ও কী</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">স্টাইলশিট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml ভাষা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">কম্পোনেন্ট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">ডায়ালগ ও কন্ট্রোল</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html" aria-current="page">উইন্ডো ও মেনু</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B">মার্কআপে একটি উইন্ডো</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE">খোলা, সামনে আনা ও বন্ধ করা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%B8%E0%A6%BE">বন্ধ করার আগে জিজ্ঞাসা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%B0">মার্কআপে মেনু বার</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81">একটি উইন্ডোর নিজস্ব মেনু</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#python-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81">Python থেকে মেনু</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AA%E0%A6%AA%E0%A6%86%E0%A6%AA-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81">পপআপ মেনু</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%95%E0%A6%A8%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81">কনটেক্সট মেনু</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%9F">কমান্ড প্যালেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python থেকে উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">ডেটাবেস</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">অনুবাদ ও ডান থেকে বাঁয়ে লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator-এর ভেতরে</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">প্লাগইন লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">টেস্টিং</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">লাইব্রেরি রেফারেন্স</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">উইন্ডো ও মেনু</h1>
+<article>
+<p>উইন্ডোগুলো একটি <a href="../../reference/navml/widgets/desktop/desktop.html#desktop"><code>Desktop</code></a>-এ একটির উপর আরেকটি থাকে, প্রতিটি একটি <a href="../../reference/navml/widgets/window/window.html#window"><code>Window</code></a>, যা ব্যবহারকারী টেনে সরাতে, আকার বদলাতে, জুম করতে ও বন্ধ করতে পারেন। মেনু হলো অদৃশ্য এন্ট্রি উইজেটের ট্রি, যা একটি <a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubar"><code>MenuBar</code></a> বা একটি <a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a> দেখায়।</p>
+<h2 id="মার্কআপে-একটি-উইন্ডো">মার্কআপে একটি উইন্ডো<a class="anchor" href="#%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A list of bookmarks, in a window of its own.</span>
+<span class="nc">BookmarkWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bookmarks"</span>
+<span class="w">    </span><span class="na">help_topic</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookmarks.md"</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="w">    </span><span class="na">min_width</span><span class="p">:</span><span class="w"> </span><span class="mi">24</span>
+<span class="w">    </span><span class="na">first_focus</span><span class="p">:</span><span class="w"> </span><span class="nb">list</span>
+
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="na">framed</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">fill</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+</code></pre>
+<ul>
+<li><strong>আয়তক্ষেত্রটি অবস্থা (state)।</strong> টেনে সরানো, আকার বদলানো ও জুম <code>x</code>, <code>y</code>, <code>width</code> ও <code>height</code>-এ মান বসায়, তাই এদের শুরুর মান <code>=</code> দিয়ে দিন, কখনো বাইন্ডিং দিয়ে নয়।</li>
+<li><code>first_focus</code> সেই কন্ট্রোলের নাম দেয়, উইন্ডোটি যখনই সক্রিয় হয় কীবোর্ড যেখানে যায়।</li>
+<li><code>zoomable</code>, <code>resizable</code>, <code>closable</code> ও <code>tileable</code> (সবগুলো ডিফল্টভাবে চালু) উইন্ডোর ফ্রেমের অংশগুলো বন্ধ করে।</li>
+<li><code>zoomed = True</code> দিলে এটি পুরো ডেস্কটপ জুড়ে খোলে।</li>
+</ul>
+<h2 id="খোলা-সামনে-আনা-ও-বন্ধ-করা">খোলা, সামনে আনা ও বন্ধ করা<a class="anchor" href="#%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%A8%E0%A6%BE-%E0%A6%93-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Window</span>
+
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">()</span>
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Notes"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">log</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Log"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span>          <span class="c1"># log: the last opened is on top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>        <span class="c1"># bring notes forward with its keyboard</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()</span>              <span class="c1"># bottom to top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">window_numbered</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>     <span class="c1"># notes: Win+1 / Alt+Shift+F1</span>
+<span class="n">notes</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                  <span class="c1"># off the desktop; the next one is activated</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কল</th>
+<th>কী করে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopopen"><code>Desktop.open(window)</code></a></td>
+<td>সবার উপরে যোগ করে, নম্বর দেয়, কীবোর্ড দেয়</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopactivate"><code>Desktop.activate(window)</code></a></td>
+<td>সামনে আনে এবং কীবোর্ড যে কন্ট্রোলে ছিল সেটি ফিরিয়ে দেয়</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowmove_to"><code>Window.move_to(x, y)</code></a>, <a href="../../reference/navml/widgets/window/window.html#windowresize_to"><code>resize_to(w, h)</code></a>, <a href="../../reference/navml/widgets/window/window.html#windowlocate"><code>locate(x, y, w, h)</code></a></td>
+<td>বসায়, ডেস্কটপের ভেতরে ও ন্যূনতম আকারের উপরে রেখে</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowtoggle_zoom"><code>Window.toggle_zoom()</code></a></td>
+<td>ডেস্কটপ ভরে দেয়, বা আগের অবস্থায় ফেরে</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowbegin_move"><code>Window.begin_move()</code></a></td>
+<td>Ctrl+F5: তীর কী সরায়, Shift+তীর কী আকার বদলায়, Enter রাখে, Esc ফিরিয়ে আনে</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktoptile"><code>Desktop.tile()</code></a>, <a href="../../reference/navml/widgets/desktop/desktop.html#desktopcascade"><code>cascade()</code></a>, <a href="../../reference/navml/widgets/desktop/desktop.html#desktopclose_all"><code>close_all()</code></a></td>
+<td><em>উইন্ডো &gt; টাইল</em>, <em>ক্যাসকেড</em>, <em>সব বন্ধ</em></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowrequest_close"><code>Window.request_close()</code></a></td>
+<td>ব্যবহারকারী যেভাবে চেয়েছেন সেভাবে বন্ধ করে: উইন্ডোর প্রয়োজন হলে আগে জিজ্ঞাসা করে</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowclose"><code>Window.close()</code></a></td>
+<td>এখনই বন্ধ করে, কোনো প্রশ্ন ছাড়া</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Desktop.open_windows</code> হলো উইন্ডোগুলোর একটি রিঅ্যাক্টিভ টাপল, কোনো উইন্ডো খুললে বা বন্ধ হলে যা বদলে দেওয়া হয়; সবগুলো দেখাতে এতে বাইন্ড করুন। <em>উইন্ডো &gt; তালিকা</em> (Alt+0) হলো <code>WindowManager</code> কমান্ড, যা ডেস্কটপ চালায়; এটি প্রতিটি উইন্ডোকে <a href="../../reference/navml/widgets/window/window.html#windowlist_name"><code>list_name()</code></a> দিয়ে তালিকাভুক্ত করে, যা একটি উইন্ডো ওভাররাইড করতে পারে।</p>
+<p>ডেস্কটপের নিজস্ব কী: Ctrl+F5 আকার/সরানো, Alt+Z জুম, F9/Shift+F9 পরের/আগের, Ctrl+F4 বন্ধ, Alt+0 তালিকা।</p>
+<h2 id="বন্ধ-করার-আগে-জিজ্ঞাসা">বন্ধ করার আগে জিজ্ঞাসা<a class="anchor" href="#%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%B8%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>যে উইন্ডোর কিছু হারানোর আছে, সেটি তা জানায় <a href="../../reference/navml/widgets/window/window.html#windowmust_ask"><code>must_ask()</code></a>-এ, যা সিঙ্ক্রোনাস, এবং জিজ্ঞাসা করে <a href="../../reference/navml/widgets/window/window.html#windowask_to_close"><code>ask_to_close()</code></a>-এ, যা একটি ডায়ালগ দেখাতে পারে। বন্ধ করার আইকন, Ctrl+F4, <em>সব বন্ধ</em> ও প্রোগ্রাম থেকে বেরোনো সবই এদের মধ্য দিয়ে যায়।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Window</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Notes</span><span class="p">(</span><span class="n">Window</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">changed</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">changed</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span>
+            <span class="n">title</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">title</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Discard the changes?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">))</span>
+
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Notes</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"One"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">other</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Two"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">w</span><span class="o">.</span><span class="n">number</span> <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">tile</span><span class="p">()</span>                       <span class="c1"># one above the other</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">notes</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">other</span><span class="o">.</span><span class="n">y</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"f4"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>   <span class="c1"># Ctrl+F4: close the active window</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"enter"</span><span class="p">),</span>           <span class="c1"># Yes</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">notes</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span> <span class="ow">is</span> <span class="n">other</span> <span class="ow">and</span> <span class="n">other</span><span class="o">.</span><span class="n">number</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<h2 id="মার্কআপে-মেনু-বার">মার্কআপে মেনু বার<a class="anchor" href="#%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%B0" aria-hidden="true">§</a></h2>
+<p>মেনু একটি ট্রি হিসেবে লেখা হয়। <code>SubMenu</code> একটি বক্স খোলে, <code>MenuItem</code> একটি কমান্ড চায়, <code>MenuLine</code> একটি বিভাজক। ইনলাইন রূপে প্রতিটি এন্ট্রি এক লাইনে থাকে:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CascadeWindows</span><span class="p">,</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">NextWindow</span><span class="p">,</span> <span class="n">TileWindows</span><span class="p">,</span> <span class="n">WindowManager</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_bar</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+
+<span class="cs">#: The application's menu.</span>
+<span class="nc">MainMenu</span><span class="p">(</span><span class="nc">MenuBar</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~W~indow'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Arrange and switch windows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~N~ext'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">NextWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~T~ile'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">TileWindows</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'C~a~scade'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CascadeWindows</span>
+<span class="w">        </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~M~ore'</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window_more</span>
+<span class="w">            </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~L~ist...'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">WindowManager</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-0'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close the active window"</span>
+</code></pre>
+<ul>
+<li>যে আইটেমের কমান্ড এই মুহূর্তে কিছুই চালাতে পারে না, সেটি ধূসর হয়; <code>command</code> ছাড়া একটি আইটেম সবসময় ধূসর।</li>
+<li><code>key</code> কেবল তখনই দেখানো হয় যখন কোনো কী টেবিল কমান্ডটি বাইন্ড করে না; বাইন্ড করা কী বাইন্ডিং থেকে পড়া হয়।</li>
+<li><code>tooltip</code> খোলা মেনুর উপরে দেখা যায়; এন্ট্রিটি হাইলাইট থাকার সময় F1 যা দেখায় তা হলো <code>help_topic</code>।</li>
+<li>একটি আইটেমের পাশে ✓ হলো কমান্ডের <code>checks()</code> (একটি <code>commands:</code> ব্লকে একটি <code>checked:</code> লাইন); <code>ticked: True</code> যাই হোক তাতে টিক দেয়।</li>
+<li>প্রতিটি সাবমেনুকে একটি <code>id</code> দিন: Python এভাবেই সেটি খুঁজে পায় (<code>main_menu.window</code>)।</li>
+</ul>
+<h2 id="একটি-উইন্ডোর-নিজস্ব-মেনু">একটি উইন্ডোর নিজস্ব মেনু<a class="anchor" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81" aria-hidden="true">§</a></h2>
+<p>একটি উইন্ডোর চাইল্ড <code>SubMenu</code> ওই উইন্ডো সক্রিয় থাকার সময় বারে যোগ হয়, <code>after</code>/<code>before</code> (বারের একটি ইংরেজি ক্যাপশন) অনুযায়ী বসানো। <code>local_menu</code> একই মেনুকে তার রাইট-ক্লিক ও Shift+F10 মেনু বানায়:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">GameWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Game"</span>
+<span class="w">    </span><span class="na">local_menu</span><span class="p">:</span><span class="w"> </span><span class="n">game_menu</span>
+
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~G~ame'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">game_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"This window's commands"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+</code></pre>
+<p>বারটি এমন মেনু দেখায় যখন তার <a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubarcontext"><code>context</code></a> উইন্ডোটি হয়; Navigator এটিকে ডেস্কটপের সক্রিয় উইন্ডোর সাথে বাইন্ড করে।</p>
+<h2 id="python-থেকে-মেনু">Python থেকে মেনু<a class="anchor" href="#python-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81" aria-hidden="true">§</a></h2>
+<p><code>MenuBar</code> ও <code>SubMenu</code> <a href="../../reference/navml/widgets/menu/sub_menu/sub_menu.html#menucontainer"><code>MenuContainer</code></a>-এর মেথডগুলো ভাগ করে নেয়। একটি অ্যাঙ্কর (<code>before=</code>, <code>after=</code>, <code>remove_entry</code>) হলো একটি এন্ট্রি, টিল্ডা ছাড়া তার ইংরেজি ক্যাপশন, বা একটি কমান্ড।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Greet</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Greet"</span>
+
+
+<span class="n">bar</span> <span class="o">=</span> <span class="n">MenuBar</span><span class="p">()</span>
+<span class="n">file</span> <span class="o">=</span> <span class="n">bar</span><span class="o">.</span><span class="n">add_submenu</span><span class="p">(</span><span class="s2">"~F~ile"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">"F3"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_line</span><span class="p">()</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~Q~uit"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~G~reet"</span><span class="p">,</span> <span class="n">Greet</span><span class="p">,</span> <span class="n">before</span><span class="o">=</span><span class="s2">"Quit"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="p">[</span><span class="nb">getattr</span><span class="p">(</span><span class="n">e</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">file</span><span class="o">.</span><span class="n">entries</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">,</span> <span class="s2">"~Q~uit"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">bar</span><span class="o">.</span><span class="n">item_for</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~G~reet"</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">e</span><span class="o">.</span><span class="n">text</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">bar</span><span class="o">.</span><span class="n">path_to</span><span class="p">(</span><span class="n">Greet</span><span class="p">)]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~F~ile"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">]</span>
+
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Open"</span><span class="p">)</span><span class="o">.</span><span class="n">disabled</span> <span class="o">=</span> <span class="kc">True</span>    <span class="c1"># greyed whatever its command says</span>
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Quit"</span><span class="p">)</span><span class="o">.</span><span class="n">hidden</span> <span class="o">=</span> <span class="kc">True</span>      <span class="c1"># left out of the box</span>
+<span class="n">file</span><span class="o">.</span><span class="n">move_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s2">"Open"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">remove_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span>
+</code></pre>
+<h2 id="পপআপ-মেনু">পপআপ মেনু<a class="anchor" href="#%E0%A6%AA%E0%A6%AA%E0%A6%86%E0%A6%AA-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81" aria-hidden="true">§</a></h2>
+<p>একটি <a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a> একটি <code>SubMenu</code> যেকোনো জায়গায় দেখায় এবং বেছে নেওয়া <code>MenuItem</code>, বা <code>None</code>, উত্তর দেয়। একটি ডায়ালগের মতোই, এটি <code>spawn</code> দিয়ে শুরু করা হয় এবং সেখানে await করা হয়।</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">PopupMenu</span><span class="p">,</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">sort</span> <span class="o">=</span> <span class="n">SubMenu</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">caption</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"By ~n~ame"</span><span class="p">,</span> <span class="s2">"By ~s~ize"</span><span class="p">,</span> <span class="s2">"By ~d~ate"</span><span class="p">):</span>
+    <span class="n">sort</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="n">caption</span><span class="p">)</span>       <span class="c1"># no command: a choice, never greyed</span>
+
+<span class="n">chosen</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">pick</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">item</span> <span class="o">=</span> <span class="k">await</span> <span class="n">PopupMenu</span><span class="p">(</span><span class="n">sort</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s2">"Sort"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
+    <span class="n">chosen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">item</span><span class="o">.</span><span class="n">text</span> <span class="k">if</span> <span class="n">item</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">Widget</span><span class="p">(),</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="mi">16</span><span class="p">))</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="n">pick</span><span class="p">(</span><span class="n">app</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"s"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">chosen</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">chosen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"By ~s~ize"</span><span class="p">]</span>
+</code></pre>
+<h2 id="কনটেক্সট-মেনু">কনটেক্সট মেনু<a class="anchor" href="#%E0%A6%95%E0%A6%A8%E0%A6%9F%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%9F-%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%81" aria-hidden="true">§</a></h2>
+<p>রাইট ক্লিক, Menu কী বা Shift+F10 একটি উইজেটের কনটেক্সট মেনু খোলে। একটি উইন্ডো <code>local_menu</code> থেকে এটি পায়। অন্য যেকোনো উইজেট <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhost"><code>ContextMenuHost</code></a> মিক্সিন যোগ করে এবং একটি <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenu"><code>ContextMenu</code></a> চাইল্ড রাখে, যা কখনো বারে যোগ হয় না:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">ContextMenu</span><span class="p">,</span> <span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ClipboardCopy</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FileList</span><span class="p">(</span><span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="n">menu</span> <span class="o">=</span> <span class="n">ContextMenu</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">)</span>
+        <span class="n">menu</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~C~opy"</span><span class="p">,</span> <span class="n">ClipboardCopy</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">index</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">index_at</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>          <span class="c1"># move to the row clicked first</span>
+        <span class="k">if</span> <span class="n">index</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">index</span>
+</code></pre>
+<p>বেছে নেওয়া কমান্ড হোস্ট থেকে চলে, কীবোর্ড যার কাছে ছিল তার থেকে নয়। পয়েন্টারের নিচে কী আছে তার উপর নির্ভর করে এমন মেনু তৈরি করতে <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhostcontext_menu"><code>context_menu()</code></a> ওভাররাইড করুন।</p>
+<h2 id="কমান্ড-প্যালেট">কমান্ড প্যালেট<a class="anchor" href="#%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%9F" aria-hidden="true">§</a></h2>
+<p>Alt+Shift+P Navigator-এর কমান্ড প্যালেট খোলে: কীবোর্ড যেখানে ছিল সেখান থেকে কমান্ডযুক্ত প্রতিটি <code>MenuItem</code>, সক্রিয় হোক বা ধূসর, এবং সেখানে একটি কী টেবিল যে শিরোনামযুক্ত কমান্ডগুলো বাইন্ড করে তার সবগুলো। একটি নতুন কমান্ড সেখানে আসতে বাড়তি কিছু লাগে না: <code>title</code> থাকা একটি মেনু আইটেম বা একটি কী বাইন্ডিংই যথেষ্ট।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../bn/index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="09-dialogs-and-controls.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="11-widgets-from-python.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/bn/10-windows-and-menus.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

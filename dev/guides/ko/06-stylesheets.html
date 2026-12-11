@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스타일시트 - Navigator</title>
+<meta name="description" content="색은 코드에 절대 쓰지 않습니다. 위젯은 self.style이나 self.part_style(...)로 그리고, 그것이 무엇인지는 .nss 스타일시트가 정합니다. 이 언어는 모양이 CSS와 같습니다. 선택자, 중괄호, 명시도에 따른 캐스케이드가 있습니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ko/06-stylesheets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/06-stylesheets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/06-stylesheets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/06-stylesheets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/06-stylesheets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/06-stylesheets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/06-stylesheets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/06-stylesheets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/06-stylesheets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/06-stylesheets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/06-stylesheets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/06-stylesheets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/06-stylesheets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/06-stylesheets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/06-stylesheets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/06-stylesheets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/06-stylesheets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/06-stylesheets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/06-stylesheets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/06-stylesheets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/06-stylesheets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/06-stylesheets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/06-stylesheets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/06-stylesheets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/06-stylesheets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/06-stylesheets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/06-stylesheets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/06-stylesheets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/06-stylesheets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/06-stylesheets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/06-stylesheets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/06-stylesheets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/06-stylesheets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/06-stylesheets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/06-stylesheets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/06-stylesheets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/06-stylesheets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/06-stylesheets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/06-stylesheets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/06-stylesheets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/06-stylesheets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/06-stylesheets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/06-stylesheets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/06-stylesheets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/06-stylesheets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/06-stylesheets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/06-stylesheets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/06-stylesheets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/06-stylesheets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/06-stylesheets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/06-stylesheets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/06-stylesheets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/06-stylesheets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/06-stylesheets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/06-stylesheets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/06-stylesheets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/06-stylesheets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/06-stylesheets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/06-stylesheets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/06-stylesheets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/06-stylesheets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/06-stylesheets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/06-stylesheets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/06-stylesheets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">스타일시트</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ko/index.html"><span class="hot">목</span>차</a>
+    <a href="../../../install/index.html"><span class="hot">설</span>치</a>
+    <a href="index.html"><span class="hot">가</span>이드</a>
+    <a href="../../reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/06-stylesheets.html" lang="en">English</a></li>
+<li><a href="../lv/06-stylesheets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/06-stylesheets.html" lang="ru">Русский</a></li>
+<li><a href="../he/06-stylesheets.html" lang="he">עברית</a></li>
+<li><a href="../ar/06-stylesheets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/06-stylesheets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/06-stylesheets.html" lang="zh">中文</a></li>
+<li><a href="../de/06-stylesheets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/06-stylesheets.html" lang="fr">Français</a></li>
+<li><a href="../es/06-stylesheets.html" lang="es">Español</a></li>
+<li><a href="../pt/06-stylesheets.html" lang="pt">Português</a></li>
+<li><a href="../it/06-stylesheets.html" lang="it">Italiano</a></li>
+<li><a href="06-stylesheets.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/06-stylesheets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/06-stylesheets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/06-stylesheets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/06-stylesheets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/06-stylesheets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/06-stylesheets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/06-stylesheets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/06-stylesheets.html" lang="th">ไทย</a></li>
+<li><a href="../hi/06-stylesheets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/06-stylesheets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/06-stylesheets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/06-stylesheets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/06-stylesheets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/06-stylesheets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/06-stylesheets.html" lang="ro">Română</a></li>
+<li><a href="../hu/06-stylesheets.html" lang="hu">Magyar</a></li>
+<li><a href="../el/06-stylesheets.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/06-stylesheets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/06-stylesheets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/06-stylesheets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/06-stylesheets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/06-stylesheets.html" lang="bg">Български</a></li>
+<li><a href="../hr/06-stylesheets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/06-stylesheets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/06-stylesheets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/06-stylesheets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/06-stylesheets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/06-stylesheets.html" lang="ca">Català</a></li>
+<li><a href="../ms/06-stylesheets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/06-stylesheets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/06-stylesheets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/06-stylesheets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/06-stylesheets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/06-stylesheets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/06-stylesheets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/06-stylesheets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/06-stylesheets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/06-stylesheets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/06-stylesheets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/06-stylesheets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/06-stylesheets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/06-stylesheets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/06-stylesheets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/06-stylesheets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/06-stylesheets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/06-stylesheets.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/06-stylesheets.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/06-stylesheets.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/06-stylesheets.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/06-stylesheets.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">개발자용</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">프로그래밍 가이드</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">개요</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">이벤트 루프</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">위젯</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">반응형 값</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">이벤트, 명령, 키</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html" aria-current="page">스타일시트</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%8B%9C%ED%8A%B8-%ED%95%98%EB%82%98">시트 하나</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%84%A0%ED%83%9D%EC%9E%90">선택자</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%BA%90%EC%8A%A4%EC%BC%80%EC%9D%B4%EB%93%9C">캐스케이드</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%8C%8C%ED%8A%B8">파트</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%8A%A4%ED%83%80%EC%9D%BC-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0">스타일 프로퍼티</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%A7%88%ED%81%AC%EC%97%85%EC%97%90%EC%84%9C">마크업에서</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%EC%8B%9C%ED%8A%B8%EC%99%80-%ED%85%8C%EB%A7%88-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0">시트와 테마 로드하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 언어</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">컴포넌트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">대화 상자와 컨트롤</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">창과 메뉴</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python에서 위젯 다루기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">데이터베이스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">번역과 오른쪽에서 왼쪽으로 쓰는 텍스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator의 내부</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">플러그인 작성하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">테스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">라이브러리 레퍼런스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">스타일시트</h1>
+<article>
+<p>색은 코드에 절대 쓰지 않습니다. 위젯은 <code>self.style</code>이나 <code>self.part_style(...)</code>로 그리고, 그것이 무엇인지는 <code>.nss</code> 스타일시트가 정합니다. 이 언어는 모양이 CSS와 같습니다. 선택자, 중괄호, 명시도에 따른 캐스케이드가 있습니다.</p>
+<h2 id="시트-하나">시트 하나<a class="anchor" href="#%EC%8B%9C%ED%8A%B8-%ED%95%98%EB%82%98" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="cm">/* Variables first; a theme redefines them. */</span>
+<span class="nv">$surface</span><span class="p">:</span><span class="w"> </span><span class="nb">blue</span><span class="p">;</span>
+<span class="nv">$accent</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="p">;</span>
+
+<span class="nt">Panel</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$surface</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:focused</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:active::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Dialog</span><span class="w"> </span><span class="nt">Button</span><span class="nc">.default</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">white</span><span class="w"> </span><span class="p">}</span>
+<span class="nl">#clock</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">MenuBar</span><span class="o">,</span><span class="w"> </span><span class="nt">KeyBar</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+</code></pre>
+<p>선언은 <a href="../../reference/navkit/style.html#style"><code>Style</code></a>의 필드(<code>fg</code>, <code>bg</code>, <code>bold</code>, <code>dim</code>, <code>italic</code>, <code>underline</code>, <code>reverse</code>, <code>strike</code>)이거나 위젯이 선언하는 프로퍼티(아래 참조)입니다. 값은 리터럴입니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>종류</th>
+<th>표기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>이름 있는 색</td>
+<td><code>black</code> ... <code>light_gray</code>, <code>dark_gray</code> ... <code>white</code> (VGA의 열여섯 가지 이름)</td>
+</tr>
+<tr>
+<td>팔레트 인덱스</td>
+<td><code>0</code>부터 <code>255</code>까지</td>
+</tr>
+<tr>
+<td>트루 컬러</td>
+<td><code>#0088ff</code>, <code>rgb(0, 136, 255)</code></td>
+</tr>
+<tr>
+<td>터미널 자체의 색</td>
+<td><code>default</code> (<code>fg</code>와 <code>bg</code>에서)</td>
+</tr>
+<tr>
+<td>플래그</td>
+<td><code>true</code>, <code>false</code></td>
+</tr>
+<tr>
+<td>변수</td>
+<td><code>$name</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>알 수 없는 프로퍼티, 읽을 수 없는 값, 정의되지 않은 변수는 해당 줄을 알려 주는 오류가 됩니다.</p>
+<h2 id="선택자">선택자<a class="anchor" href="#%EC%84%A0%ED%83%9D%EC%9E%90" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>선택자</th>
+<th>일치하는 대상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Panel</code></td>
+<td>클래스나 기반 클래스의 이름이 <code>Panel</code>인 위젯</td>
+</tr>
+<tr>
+<td><code>.default</code></td>
+<td><code>classes</code>에 그 클래스가 있는 위젯</td>
+</tr>
+<tr>
+<td><code>:focused</code></td>
+<td>그 이름의 속성이 참인 위젯 (<code>focused</code>, <code>focus_within</code>, <code>hovered</code>, <code>inert</code>, 또는 직접 정의한 아무 반응형 속성)</td>
+</tr>
+<tr>
+<td><code>:not(.hidden)</code></td>
+<td>복합 선택자의 부정</td>
+</tr>
+<tr>
+<td><code>#clock</code></td>
+<td><code>name</code>이 <code>clock</code>인 위젯</td>
+</tr>
+<tr>
+<td><code>Panel::row</code></td>
+<td>위젯이 그리는 <em>파트</em>이며, 위젯이 아님</td>
+</tr>
+<tr>
+<td><code>Dialog Button</code>, <code>Dialog &gt; Button</code></td>
+<td>자손, 자식</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>명시도는 CSS와 같습니다. 이름, 그다음 클래스와 상태, 그다음 타입 순입니다. 동점이면 나중에 로드된 규칙이 이깁니다. <code>!important</code>는 없습니다.</p>
+<p><code>#name</code>은 마크업의 <code>id</code>가 아니라 반응형 <a href="../../reference/navkit/widget.html#widgetname"><code>Widget.name</code></a>과 일치합니다. 규칙이 지목하는 위젯은 마크업에 <code>name: &quot;clock&quot;</code>이 있어야 합니다.</p>
+<h2 id="캐스케이드">캐스케이드<a class="anchor" href="#%EC%BA%90%EC%8A%A4%EC%BC%80%EC%9D%B4%EB%93%9C" aria-hidden="true">§</a></h2>
+<p>위젯의 <a href="../../reference/navkit/widget.html#widgetstyle"><code>style</code></a>은 계산된 값이며, 다음 순서로 계산됩니다.</p>
+<ol>
+<li>부모의 스타일(모든 <code>Style</code> 필드가 상속됩니다),</li>
+<li>일치하는 규칙들,</li>
+<li>위젯 자신의 <a href="../../reference/navkit/widget.html#widgetinline_style"><code>inline_style</code></a>.</li>
+</ol>
+<p>시트가 아무 말도 하지 않는 위젯은 컨테이너와 같은 모습입니다. <code>style</code>에는 대입할 수 없습니다. 위젯 하나의 스타일을 바꾸려면 인라인 스타일을 쓰거나 클래스를 붙입니다.</p>
+<pre class="code" dir="ltr"><code><span class="n">widget</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"bg: red"</span><span class="p">)</span>        <span class="c1"># overlays one property, keeps the rest</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">inline_style</span> <span class="o">=</span> <span class="s2">"fg: white; bold: true"</span>  <span class="c1"># replaces the inline style</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">add_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>          <span class="c1"># matches .warning rules</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">remove_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>
+</code></pre>
+<p>반응형 속성만 스타일을 다시 적용합니다. 일반 속성을 읽는 <code>:state</code>는 한 번 일치하고 다시는 일치하지 않습니다.</p>
+<h2 id="파트">파트<a class="anchor" href="#%ED%8C%8C%ED%8A%B8" aria-hidden="true">§</a></h2>
+<p>위젯이 그리지만 그 자체로 위젯은 아닌 것(목록의 행, 테두리의 제목)이 파트입니다. 위젯은 자신의 파트를 선언하고, 그릴 때 그 상태를 넘겨줍니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.style</span><span class="w"> </span><span class="kn">import</span> <span class="n">BLUE</span><span class="p">,</span> <span class="n">CYAN</span><span class="p">,</span> <span class="n">WHITE</span><span class="p">,</span> <span class="n">YELLOW</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Names</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"row"</span><span class="p">,)</span>
+    <span class="n">items</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+    <span class="n">cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">items</span><span class="p">[:</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">]):</span>
+            <span class="n">style</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="n">y</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="n">name</span><span class="o">.</span><span class="n">rsplit</span><span class="p">(</span><span class="s2">"."</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="o">-</span><span class="mi">1</span><span class="p">]])</span>
+            <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span><span class="o">.</span><span class="n">ljust</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">),</span> <span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+
+<span class="n">sheet</span> <span class="o">=</span> <span class="n">parse</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">Names { fg: white; bg: blue }</span>
+<span class="s2">Names::row.py { fg: yellow }</span>
+<span class="s2">Names::row:selected { bg: cyan }</span>
+<span class="s2">"""</span><span class="p">)</span>
+<span class="n">names</span> <span class="o">=</span> <span class="n">Names</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">sheet</span><span class="p">)</span>  <span class="c1"># attaching it to an application gives it the sheet</span>
+<span class="n">names</span><span class="o">.</span><span class="n">items</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"setup.py"</span><span class="p">,</span> <span class="s2">"README.md"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">WHITE</span> <span class="ow">and</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">BLUE</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">CYAN</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">YELLOW</span>
+</code></pre>
+<ul>
+<li><code>part_style(part, *, classes=(), **states)</code>는 파트의 클래스와 상태를 받습니다. 참인 상태만 셈에 들어갑니다.</li>
+<li>파트는 위젯 자신의 스타일을 상속합니다. 위젯 자신의 상태나 클래스로 파트를 좁힐 수 있습니다: <code>Panel:active::row</code>, <code>EditWindow.modified::title</code>.</li>
+<li>위젯이 <code>parts</code>에 나열하지 않은 파트 이름은 처음 그릴 때 예외를 발생시킵니다.</li>
+<li>파트는 셀마다가 아니라 행이나 프레임마다 한 번 결정하십시오.</li>
+</ul>
+<h2 id="스타일-프로퍼티">스타일 프로퍼티<a class="anchor" href="#%EC%8A%A4%ED%83%80%EC%9D%BC-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0" aria-hidden="true">§</a></h2>
+<p>색이 아닌 설정(테두리, 문자 집합)은 그것을 읽는 위젯에 선언된 <a href="../../reference/navkit/stylesheet.html#styleproperty"><code>StyleProperty</code></a>입니다. 기본값이 타입을 정하고, <code>values</code>는 키워드를 정해진 어휘로 제한합니다. 이것들은 상속되지 않습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">StyleProperty</span><span class="p">,</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Meter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">meter_marks</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="s2">"hashes"</span><span class="p">))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">mark</span> <span class="o">=</span> <span class="s2">"#"</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span> <span class="k">else</span> <span class="s2">"█"</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">mark</span> <span class="o">*</span> <span class="mi">5</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="n">meter</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"cpu"</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">meter</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">parse</span><span class="p">(</span><span class="s2">"#cpu { meter_marks: hashes }"</span><span class="p">))</span>
+<span class="k">assert</span> <span class="n">meter</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span>
+
+<span class="n">other</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">()</span>
+<span class="n">other</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"meter_marks: blocks"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">other</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"blocks"</span>
+</code></pre>
+<p>스타일 프로퍼티를 읽으면 캐스케이드의 답이 나오고, 대입하면 예외가 발생합니다. 임포트된 어떤 위젯도 선언하지 않은 프로퍼티를 지목하는 시트는 거부되므로, <strong>시트는 그것이 스타일을 지정하는 위젯들을 임포트한 뒤에 파싱합니다</strong>. <code>Widget.border</code>(<code>single</code>, <code>double</code>, ...)와 <code>Widget.caret</code>(커서의 모양)은 모든 위젯에 선언되어 있습니다.</p>
+<h2 id="마크업에서">마크업에서<a class="anchor" href="#%EB%A7%88%ED%81%AC%EC%97%85%EC%97%90%EC%84%9C" aria-hidden="true">§</a></h2>
+<p>컴포넌트의 <code>style:</code> 블록은 그 컴포넌트의 인라인 스타일이며, 변수를 포함해 시트와 같은 값 문법을 씁니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="nc">StatusLine</span><span class="p">(</span><span class="nc">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="na">name</span><span class="p">:</span><span class="w"> </span><span class="s2">"status"</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span>
+</code></pre>
+<h2 id="시트와-테마-로드하기">시트와 테마 로드하기<a class="anchor" href="#%EC%8B%9C%ED%8A%B8%EC%99%80-%ED%85%8C%EB%A7%88-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/stylesheet.html#parse"><code>parse(text)</code></a>는 시트 하나를 읽고, <a href="../../reference/navkit/stylesheet.html#read"><code>read(*paths)</code></a>와 <a href="../../reference/navkit/stylesheet.html#load"><code>load(pairs)</code></a>는 여러 시트를 순서대로 병합합니다. 모든 시트의 변수가 먼저 병합되며 나중 것이 이기므로, 테마는 규칙 다음에 로드되는 변수 정의의 시트입니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">read</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="s2">"app.nss"</span><span class="p">,</span> <span class="s2">"themes/dark.nss"</span><span class="p">)</span>  <span class="c1"># reactive: the next frame repaints in the new colours</span>
+</code></pre>
+<p>위젯은 <a href="../../reference/navkit/widget.html#widgetstylesheet"><code>stylesheet</code></a>에 자신의 시트를 가져올 수 있으며, 그러면 애플리케이션의 시트 대신 그 시트가 위젯과 그 하위 트리를 다스립니다.</p>
+<p>Navigator의 규칙은 <code>navigator/styles/navigator.nss</code>(그리고 <code>attributes.nss</code>)에 있고, <code>navigator/styles/themes/</code>의 각 테마가 변수를 정의합니다. <code>navigator/lib/appearance/scheme.py</code>의 <code>load_scheme(theme)</code>가 위젯들을 임포트하고 시트들을 순서대로 읽습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.appearance.scheme</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_scheme</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">load_scheme</span><span class="p">(</span><span class="s2">"nord"</span><span class="p">)</span>
+</code></pre>
+<p><code>--theme NAME</code>은 시작할 때 테마 하나를 고르고, <code>--list-themes</code>는 테마 이름들을 보여 줍니다. 사용자가 <em>옵션 &gt; 색</em>에서 만든 팔레트와 저장한 테마는 <code>navigator.ini</code> 옆에 있습니다.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ko/index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="05-events-commands-keys.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="07-nml-syntax.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ko/06-stylesheets.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

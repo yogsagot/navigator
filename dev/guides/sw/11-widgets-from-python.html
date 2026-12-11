@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="sw" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wijeti kutoka Python - Navigator</title>
+<meta name="description" content="Kila kitu ambacho markup hufanya kinaweza kufanywa kwa Python: markup huzalisha Python tu. Ukurasa huu hujenga, hubadilisha, hufunga, hutafuta, huelekeza lengo na huondoa wijeti kwa msimbo, na...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/sw/11-widgets-from-python.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/11-widgets-from-python.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/11-widgets-from-python.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/11-widgets-from-python.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/11-widgets-from-python.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/11-widgets-from-python.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/11-widgets-from-python.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/11-widgets-from-python.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/11-widgets-from-python.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/11-widgets-from-python.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/11-widgets-from-python.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/11-widgets-from-python.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Wijeti kutoka Python</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../sw/index.html"><span class="hot">Y</span>aliyomo</a>
+    <a href="../../../install/index.html"><span class="hot">U</span>sakinishaji</a>
+    <a href="index.html"><span class="hot">M</span>iongozo</a>
+    <a href="../../reference/index.html"><span class="hot">M</span>arejeo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>ugha</summary>
+      <ul class="menubox">
+<li><a href="../en/11-widgets-from-python.html" lang="en">English</a></li>
+<li><a href="../lv/11-widgets-from-python.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/11-widgets-from-python.html" lang="ru">Русский</a></li>
+<li><a href="../he/11-widgets-from-python.html" lang="he">עברית</a></li>
+<li><a href="../ar/11-widgets-from-python.html" lang="ar">العربية</a></li>
+<li><a href="../ja/11-widgets-from-python.html" lang="ja">日本語</a></li>
+<li><a href="../zh/11-widgets-from-python.html" lang="zh">中文</a></li>
+<li><a href="../de/11-widgets-from-python.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/11-widgets-from-python.html" lang="fr">Français</a></li>
+<li><a href="../es/11-widgets-from-python.html" lang="es">Español</a></li>
+<li><a href="../pt/11-widgets-from-python.html" lang="pt">Português</a></li>
+<li><a href="../it/11-widgets-from-python.html" lang="it">Italiano</a></li>
+<li><a href="../ko/11-widgets-from-python.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/11-widgets-from-python.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/11-widgets-from-python.html" lang="uk">Українська</a></li>
+<li><a href="../pl/11-widgets-from-python.html" lang="pl">Polski</a></li>
+<li><a href="../tr/11-widgets-from-python.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/11-widgets-from-python.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/11-widgets-from-python.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/11-widgets-from-python.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/11-widgets-from-python.html" lang="th">ไทย</a></li>
+<li><a href="../hi/11-widgets-from-python.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/11-widgets-from-python.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/11-widgets-from-python.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/11-widgets-from-python.html" lang="ur">اردو</a></li>
+<li><a href="../cs/11-widgets-from-python.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/11-widgets-from-python.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/11-widgets-from-python.html" lang="ro">Română</a></li>
+<li><a href="../hu/11-widgets-from-python.html" lang="hu">Magyar</a></li>
+<li><a href="../el/11-widgets-from-python.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/11-widgets-from-python.html" lang="da">Dansk</a></li>
+<li><a href="../fi/11-widgets-from-python.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/11-widgets-from-python.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/11-widgets-from-python.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/11-widgets-from-python.html" lang="bg">Български</a></li>
+<li><a href="../hr/11-widgets-from-python.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/11-widgets-from-python.html" lang="sr">Српски</a></li>
+<li><a href="../sl/11-widgets-from-python.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/11-widgets-from-python.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/11-widgets-from-python.html" lang="et">Eesti</a></li>
+<li><a href="../ca/11-widgets-from-python.html" lang="ca">Català</a></li>
+<li><a href="../ms/11-widgets-from-python.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/11-widgets-from-python.html" lang="fil">Filipino</a></li>
+<li><a href="11-widgets-from-python.html" lang="sw" aria-current="true">Kiswahili</a></li>
+<li><a href="../az/11-widgets-from-python.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/11-widgets-from-python.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/11-widgets-from-python.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/11-widgets-from-python.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/11-widgets-from-python.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/11-widgets-from-python.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/11-widgets-from-python.html" lang="gl">Galego</a></li>
+<li><a href="../eu/11-widgets-from-python.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/11-widgets-from-python.html" lang="sq">Shqip</a></li>
+<li><a href="../is/11-widgets-from-python.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/11-widgets-from-python.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/11-widgets-from-python.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/11-widgets-from-python.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/11-widgets-from-python.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/11-widgets-from-python.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/11-widgets-from-python.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/11-widgets-from-python.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/11-widgets-from-python.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/11-widgets-from-python.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onti</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fonti ya mfumo yenye upana usiobadilika</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Yaliyomo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Yaliyomo">
+    <div class="frame">
+      <p class="caption">Yaliyomo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Kwa wasanidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Miongozo ya upangaji programu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Muhtasari</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Kitanzi cha matukio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Wijeti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Thamani tendaji</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Matukio, amri na vitufe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Laha za mitindo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Lugha ya .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Vijenzi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Visanduku vya mazungumzo na vidhibiti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Madirisha na menyu</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html" aria-current="page">Wijeti kutoka Python</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kujenga">Kujenga</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kuongeza-na-kuweka-mahali">Kuongeza na kuweka mahali</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#wijeti-yako-mwenyewe-ikiendeshwa-bila-skrini">Wijeti yako mwenyewe, ikiendeshwa bila skrini</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kubadilisha-sifa">Kubadilisha sifa</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#athari-ziko-katika-mounted">Athari ziko katika mounted()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kutafuta-wijeti">Kutafuta wijeti</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lengo">Lengo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kuondoa">Kuondoa</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kufunga-madirisha-na-visanduku-vya-mazungumzo">Kufunga madirisha na visanduku vya mazungumzo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#kuanzisha-visanduku-vya-mazungumzo-kutoka-kwa-vishughulikiaji">Kuanzisha visanduku vya mazungumzo kutoka kwa vishughulikiaji</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Hifadhidata</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Tafsiri na maandishi ya kulia kwenda kushoto</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Ndani ya Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Kuandika programu-jalizi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Majaribio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Marejeo ya maktaba</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sw" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Wijeti kutoka Python</h1>
+<article>
+<p>Kila kitu ambacho markup hufanya kinaweza kufanywa kwa Python: markup huzalisha Python tu. Ukurasa huu hujenga, hubadilisha, hufunga, hutafuta, huelekeza lengo na huondoa wijeti kwa msimbo, na humalizia kwa kanuni zinazosababisha makosa mara nyingi.</p>
+<h2 id="kujenga">Kujenga<a class="anchor" href="#kujenga" aria-hidden="true">§</a></h2>
+<p>Kila <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> hupokea jiometri yake na <code>parent</code> kama hoja za maneno muhimu (keywords). Kijenzi pia hupokea kila sifa (property) kinachotangaza:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Label</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">panel</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>   <span class="c1"># added to root</span>
+<span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Connect"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok-cancel"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">host</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">46</span><span class="p">,</span> <span class="n">label_text</span><span class="o">=</span><span class="s2">"~H~ost"</span><span class="p">,</span> <span class="n">label_width</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">ok</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="s2">"~G~o"</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Kila mtoto ambaye markup ya kijenzi hujenga tayari yupo baada ya kiunda (constructor): <code>dialog.ok</code>, <code>dialog.cancel</code>, <code>host.entry</code>.</p>
+<h2 id="kuongeza-na-kuweka-mahali">Kuongeza na kuweka mahali<a class="anchor" href="#kuongeza-na-kuweka-mahali" aria-hidden="true">§</a></h2>
+<p><code>parent.add(child)</code> (au <code>parent=</code> katika kiunda) huambatisha wijeti. Ikiongezwa kwenye wijeti ambayo tayari iko kwenye skrini, hupangwa na kupachikwa (mount) mara moja.</p>
+<p>Mzazi wa <code>Widget</code> ya kawaida hupanga watoto wake ndani ya ukubwa wake mwenyewe isipokuwa upande mmoja <strong>umefungwa</strong> (bound). Ili kumweka mtoto mahali wewe mwenyewe, mfunge:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>                 <span class="c1"># this rectangle, kept</span>
+<span class="n">backdrop</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">backdrop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                        <span class="c1"># the parent's whole area, following it</span>
+<span class="n">sidebar</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>    <span class="c1"># insets, as markup's anchors:</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>Watoto wa kijenzi cha markup (<code>Dialog</code>, <code>Window</code>) hubaki na kile walichopewa: kijenzi hakipangi watoto wake kamwe.</p>
+<h2 id="wijeti-yako-mwenyewe-ikiendeshwa-bila-skrini">Wijeti yako mwenyewe, ikiendeshwa bila skrini<a class="anchor" href="#wijeti-yako-mwenyewe-ikiendeshwa-bila-skrini" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Count: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">count</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"+"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span>          <span class="c1"># a reactive write: the widget repaints</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>                 <span class="c1"># not ours: let it go on</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">counter</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">counter</span><span class="o">.</span><span class="n">focus</span><span class="p">(),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="s2">"Count: 0"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</code></pre>
+<ul>
+<li>Kila kishughulikiaji cha <code>on_*</code> ni <code>async def</code>; cha kisawazishi (synchronous) hukataliwa darasa linapoundwa.</li>
+<li>Kishughulikiaji hurudisha True kinapokuwa kimelitumia tukio.</li>
+<li>Atribuuti tendaji (reactive) iliyoandikwa mahali popote huchora upya chochote kilichoisoma.</li>
+</ul>
+<h2 id="kubadilisha-sifa">Kubadilisha sifa<a class="anchor" href="#kubadilisha-sifa" aria-hidden="true">§</a></h2>
+<p>Weka thamani kwenye atribuuti tendaji na kila kinachoisoma hufuata. Mambo mawili hukataliwa au hukosekana:</p>
+<ul>
+<li><strong>Kuweka thamani juu ya ufungaji ulio hai hutupa hitilafu.</strong> Kwanza ifungue kwa <code>unbind()</code>.</li>
+<li><strong>Mkusanyiko lazima ubadilishwe kwa mpya, si kurekebishwa ndani</strong>, ili uhesabiwe kuwa umebadilika: <code>w.items = [*w.items, &quot;new&quot;]</code>, kamwe si <code>w.items.append(&quot;new&quot;)</code>.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">ReactiveError</span><span class="p">,</span> <span class="n">bind</span><span class="p">,</span> <span class="n">is_bound</span><span class="p">,</span> <span class="n">unbind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">side</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>     <span class="c1"># what markup's `width: parent.width // 2` is</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">40</span>
+<span class="n">root</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">50</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">except</span> <span class="n">ReactiveError</span><span class="p">:</span>
+    <span class="k">pass</span>                                             <span class="c1"># bound: refused</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">"assigning over a binding should raise"</span><span class="p">)</span>
+
+<span class="n">unbind</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>                           <span class="c1"># keep 50, follow nothing</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">10</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">is_bound</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<p><code>unbind()</code> hutaja atribuuti kwa tangazo lake (<code>Widget.width</code>, <code>Label.text</code>), si kwa mfuatano wa herufi.</p>
+<p>Ufungaji <strong>unaokubali kubadilishwa</strong> (yielding) ni chaguo-msingi ambalo uwekaji wa kawaida hulibadilisha badala ya kukataliwa. Maelezo yaliyotafsiriwa ya markup hufungwa kwa njia hiyo, ndiyo sababu <code>dialog.ok.text = &quot;~S~ave&quot;</code> hufanya kazi juu ya <code>text: &quot;O~K~&quot;</code>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">caption</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>   <span class="c1"># follows the language</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="s2">"~T~itle"</span>                                    <span class="c1"># allowed: replaces it</span>
+</code></pre>
+<p>Mwonekano wa wijeti huandikwa kwa <code>inline_style</code> au <code>merge_style()</code>; <code>style</code> yake ni thamani iliyokokotolewa (computed) na haiwezi kuwekewa thamani.</p>
+<h2 id="athari-ziko-katika-mounted">Athari ziko katika <code>mounted()</code><a class="anchor" href="#athari-ziko-katika-mounted" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/reactive.html#effect"><code>effect</code></a> huendesha kitendakazi sasa na tena kila kile ilichosoma kinapobadilika. Kuondoa wijeti huondoa athari zake, kwa hiyo wijeti inayoweza kuondolewa na kurudishwa (kila kisanduku cha mazungumzo, kila dirisha) huzitangaza katika <a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a>, inayoendeshwa kila inapoambatishwa. Achilia chochote kilicho nje ya grafu tendaji (kipima muda, mchakato) katika <a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">ticks</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">mounted</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">effect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">w</span><span class="o">.</span><span class="n">ticks</span><span class="p">))</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">watcher</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>        <span class="c1"># mounted: the effect runs once</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">settle</span><span class="p">()</span>                              <span class="c1"># what the loop does between events</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">watcher</span><span class="p">)</span>                  <span class="c1"># its effects are disposed</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">watcher</span><span class="o">.</span><span class="n">is_mounted</span>
+</code></pre>
+<p>Nje ya kitanzi kinachoendeshwa, ita <code>settle()</code> kutoka <code>navigator.testing</code> kati ya badiliko na kusoma kile athari ilichofanya.</p>
+<h2 id="kutafuta-wijeti">Kutafuta wijeti<a class="anchor" href="#kutafuta-wijeti" aria-hidden="true">§</a></h2>
+<p>Hakuna lugha ya maswali (query); mti ni atribuuti za kawaida.</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_all</span><span class="p">(</span><span class="n">widget</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Every widget of class *kind* under *widget*."""</span>
+    <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="n">widget</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+            <span class="k">yield</span> <span class="n">child</span>
+        <span class="k">yield from</span> <span class="n">find_all</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">)</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kufikia</th>
+<th>Tumia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mtoto wa markup</td>
+<td><code>id</code> yake kama atribuuti: <code>dialog.ok</code>, <code>field.entry</code></td>
+</tr>
+<tr>
+<td>mti</td>
+<td><code>widget.children</code>, <code>widget.parent</code></td>
+</tr>
+<tr>
+<td>programu</td>
+<td><code>widget.application</code> (None hadi iambatishwe)</td>
+</tr>
+<tr>
+<td>kilicho na kibodi</td>
+<td><code>app.focused</code></td>
+</tr>
+<tr>
+<td>kisanduku cha mazungumzo au menyu iliyo juu</td>
+<td><code>app.modal</code></td>
+</tr>
+<tr>
+<td>madirisha</td>
+<td><code>desktop.windows()</code>, <code>desktop.active_window</code></td>
+</tr>
+<tr>
+<td>vidhibiti vya kisanduku cha mazungumzo</td>
+<td><code>dialog.controls()</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Widget.name</code> ndicho kiteuzi cha <code>#name</code> katika laha ya mitindo hulinganisha; si kitambulisho (id).</p>
+<h2 id="lengo">Lengo<a class="anchor" href="#lengo" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> huipa wijeti kibodi na hujibu kama iliweza: lazima iwe na <code>can_focus</code>, ionekane, isiwe imezimwa, iwe imeambatishwa, na iwe ndani ya kisanduku cha mazungumzo kilicho juu ikiwa kipo. <code>app.focus_next()</code> na <code>app.focus_next(reverse=True)</code> ni Tab na Shift+Tab.</p>
+<p><strong>Hamisha lengo katika mwito uleule unaobadilisha kinachoonyeshwa</strong>, kamwe si kutoka kwenye athari, ambayo huendeshwa tu baada ya kundi zima la matukio:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pages</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_page</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">page</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">first</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+            <span class="n">child</span><span class="o">.</span><span class="n">visible</span> <span class="o">=</span> <span class="n">child</span> <span class="ow">is</span> <span class="n">page</span>
+        <span class="n">first</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>            <span class="c1"># here, in this call</span>
+</code></pre>
+<p>Kisanduku cha mazungumzo au dirisha husema ni kidhibiti kipi hupata kibodi kwanza kwa <code>first_focus</code>, katika markup au kama hoja ya neno muhimu.</p>
+<h2 id="kuondoa">Kuondoa<a class="anchor" href="#kuondoa" aria-hidden="true">§</a></h2>
+<p><code>parent.remove(child)</code> humwondoa (unmount) mtoto na kila kitu chini yake, huendesha <code>unmounting()</code> zao, huondoa athari zao na huacha lengo ikiwa lilikuwa ndani. Wijeti inaweza kuongezwa tena baadaye.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">note</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">note</span><span class="o">.</span><span class="n">parent</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="n">root</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>                    <span class="c1"># back again; mounted() runs again</span>
+</code></pre>
+<h2 id="kufunga-madirisha-na-visanduku-vya-mazungumzo">Kufunga madirisha na visanduku vya mazungumzo<a class="anchor" href="#kufunga-madirisha-na-visanduku-vya-mazungumzo" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">dialog</span><span class="p">,</span> <span class="n">window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"done"</span><span class="p">)</span>          <span class="c1"># execute() answers "done"</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># ... or None, a cancel</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">request_close</span><span class="p">()</span>        <span class="c1"># as the close icon: asks first if must_ask()</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># at once</span>
+</code></pre>
+<p>Kamwe usiondoe kisanduku cha mazungumzo au dirisha kutoka kwa mzazi wake kwa mkono: <code>close()</code> pia hujibu yeyote anayeisubiri na huamilisha dirisha linalofuata.</p>
+<h2 id="kuanzisha-visanduku-vya-mazungumzo-kutoka-kwa-vishughulikiaji">Kuanzisha visanduku vya mazungumzo kutoka kwa vishughulikiaji<a class="anchor" href="#kuanzisha-visanduku-vya-mazungumzo-kutoka-kwa-vishughulikiaji" aria-hidden="true">§</a></h2>
+<p>Kishughulikiaji kinachosubiri (await) kisanduku cha mazungumzo hugandisha programu: kinashikilia kitanzi ambacho kingechora kisanduku na kupeleka vitufe vyake. Anzisha kazi kwa <code>spawn</code> na urudi:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"f8"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">erase</span><span class="p">())</span>    <span class="c1"># started; the handler returns at once</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">erase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Erase"</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Erase it?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="o">...</span>
+</code></pre>
+<p><code>spawn</code> huhitaji programu inayoendeshwa; hutupa hitilafu kwenye wijeti ambayo haijaambatishwa kwenye programu.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../sw/index.html" data-key="F1"><span class="key">1</span>Usaidizi</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Usakinishaji</a>
+<a href="10-windows-and-menus.html" data-key="F3" rel="previous"><span class="key">3</span>Iliyotangulia</a>
+<a href="12-database.html" data-key="F4" rel="next"><span class="key">4</span>Inayofuata</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/sw/11-widgets-from-python.md" data-key="F8" rel="noopener"><span class="key">8</span>Msimbo chanzo</a>
+</footer>
+</body>
+</html>

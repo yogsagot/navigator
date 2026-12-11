@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.menu.menu_box.menu_box - Navigator</title>
+<meta name="description" content="Source: navml/widgets/menu/menu_box/menu_box.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/menu/menu_box/menu_box.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.menu.menu_box.menu_box</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../context_menu/index.html">context_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_bar/index.html">menu_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">menu_box</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="menu_box.html" aria-current="page">menu_box</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_item/index.html">menu_item</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_line/index.html">menu_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../popup_menu/index.html">popup_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../sub_menu/index.html">sub_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.menu.menu_box.menu_box</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/menu/menu_box/menu_box.py" rel="noopener" class="external"><code>navml/widgets/menu/menu_box/menu_box.py</code></a></p>
+<p>One open submenu, painted the way Turbo Vision's <code>TMenuBox.Draw</code> does.</p>
+<p>Every measurement here is <code>MENUS.PAS</code>'s:</p>
+<ul>
+<li><strong>A box is framed one column in</strong>: a space, the frame, the entries, the
+frame, a space -- <code>&#x27; ┌─┐ &#x27;</code>, <code>&#x27; │ │ &#x27;</code> and <code>&#x27; └─┘ &#x27;</code> are its three
+line shapes, and a <a href="../menu_line/menu_line.html#menuline"><code>MenuLine</code></a> is <code>&#x27; ├─┤ &#x27;</code>.</li>
+<li><strong>An entry's colour fills the whole row inside the frame</strong>, so the
+selection bar runs from frame to frame; its caption starts at column 3, and
+its key is right-aligned three columns in from the far edge.  A submenu gets
+<code>►</code> where the key would go, and its <code>key_command</code>'s key, if it has one,
+just before the arrow (a departure: Turbo Vision's submenus had no key).</li>
+<li><strong>A toggle that is on is ticked</strong> in the column between the frame and the
+caption -- <code>√</code>, or <code>+</code> with no Unicode -- which Turbo Vision left blank,
+so a tick costs no width.  Whether it is on is the command's to say, through
+<a href="../../../../navkit/widget.html#widgetchecks"><code>navkit.widget.Widget.checks()</code></a> -- or the item's own <code>ticked</code>, for a
+popup's choice that has no command.</li>
+<li><strong>Width is the widest entry plus six</strong>, plus the key and two spaces, or plus
+three for a submenu's arrow; never under ten.  Height is one row per entry
+and two for the frame.</li>
+<li><strong>A box can carry a title</strong> centred in its top frame, <code>Bookmarks</code>, as a
+dialog's is -- a departure: Turbo Vision's boxes had none, but a popup
+standing alone (the bookmarks' box) has no bar entry to say what it is.
+The box is widened to hold it.  A <strong>footer</strong> sits in the bottom frame the
+same way (a drop menu's destination), widening the box too.</li>
+</ul>
+<p><strong>A box opened shorter than that scrolls</strong> -- a departure: Turbo Vision's
+boxes never had more entries than the screen had rows, but a popup listing
+the user's own entries (the bookmarks) can.  The rows inside the frame show a
+window of the entries that always holds the selection, and the frame carries
+the scroll bar's <code>▲</code> or <code>▼</code> where entries are hidden above or below.  A
+box at its measured height never scrolls, so every menu of the bar is
+painted exactly as before.</p>
+<p>The frame uses the widget's <code>border</code> like any other frame, so a terminal
+with no box-drawing characters gets <code>+-+</code> rather than replacement boxes.</p>
+<p><strong>An entry's tooltip is its own</strong> <code>tooltip</code> (markup <code>tooltip:</code>), shown
+while the mouse rests on its row -- a departure: Turbo Vision's boxes had
+none, and DN's menus no hint line.  Most entries leave it empty, their
+caption saying enough.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="menubox"><code>MenuBox</code><a class="anchor" href="#menubox" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MenuBox</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>A framed column of entries, one of them selected.</p>
+<h4 id="menuboxparts"><code>MenuBox.parts</code><a class="anchor" href="#menuboxparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'item'</span><span class="p">,</span> <span class="s1">'hotkey'</span><span class="p">)</span>
+</code></pre>
+<p>An entry's row and its marked letter.  Both take <code>:selected</code> and
+<code>:disabled</code>, which are the four combinations the Colors dialog's
+<em>Menus</em> group has a slot for.</p>
+<h4 id="menuboxshadow"><code>MenuBox.shadow</code><a class="anchor" href="#menuboxshadow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">shadow</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>A dropped box casts Turbo Vision's shadow, as every menu box did.</p>
+<h4 id="menuboxcheck"><code>MenuBox.CHECK</code><a class="anchor" href="#menuboxcheck" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CHECK</span> <span class="o">=</span> <span class="s1">'√'</span>
+</code></pre>
+<p>What ticks a toggle that is on, and its ASCII stand-in -- the same two
+characters Navigator's panel tags a file with.</p>
+<h4 id="menuboxcheck_ascii"><code>MenuBox.CHECK_ASCII</code><a class="anchor" href="#menuboxcheck_ascii" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CHECK_ASCII</span> <span class="o">=</span> <span class="s1">'+'</span>
+</code></pre>
+<h4 id="menuboxcurrent"><code>MenuBox.current</code><a class="anchor" href="#menuboxcurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+</code></pre>
+<p>Which entry is selected, as an index into <a href="#menuboxentries"><code>entries()</code></a>; -1 for none.</p>
+<h4 id="menubox__init__"><code>MenuBox.__init__()</code><a class="anchor" href="#menubox__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">SubMenu</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">footer</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="menuboxlayout"><code>MenuBox.layout()</code><a class="anchor" href="#menuboxlayout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">layout</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Keep the size it was opened with.</p>
+<p>A box is measured from its entries and placed by whoever opens it;
+<code>Widget.add</code> would otherwise lay it out into its parent's size the
+moment it joined, and a menu layer covers the whole screen.</p>
+<h4 id="menuboxentries"><code>MenuBox.entries()</code><a class="anchor" href="#menuboxentries" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entries</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">MenuNode</span><span class="p">]</span>
+</code></pre>
+<p>The entries of the menu shown, or none without one.</p>
+<h4 id="menuboxmeasure"><code>MenuBox.measure()</code><a class="anchor" href="#menuboxmeasure" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">measure</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">SubMenu</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">Application</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">behind</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">footer</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The <code>(width, height)</code> a box for <em>menu</em> takes, as <code>TMenuBox.Init</code>,
+widened to hold <em>title</em> and <em>footer</em> between the frame's corners.</p>
+<h4 id="menuboxenabled"><code>MenuBox.enabled()</code><a class="anchor" href="#menuboxenabled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enabled</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">MenuNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether choosing <em>entry</em> would do anything.</p>
+<p>Not if it is <code>disabled</code>; otherwise a submenu always opens, and an
+item runs when its command would.</p>
+<h4 id="menuboxchecked"><code>MenuBox.checked()</code><a class="anchor" href="#menuboxchecked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checked</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">MenuNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>entry</em> is a toggle that is on now, or ticked by hand.</p>
+<h4 id="menuboxselectable"><code>MenuBox.selectable()</code><a class="anchor" href="#menuboxselectable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">selectable</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Every entry but a line can hold the selection, a disabled one too.</p>
+<h4 id="menuboxstep"><code>MenuBox.step()</code><a class="anchor" href="#menuboxstep" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Move the selection by one, skipping lines and wrapping round.</p>
+<h4 id="menuboxhead"><code>MenuBox.head()</code><a class="anchor" href="#menuboxhead" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">head</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Rows inside the top frame that are not entries: none here; a
+popup's filter line (<code>PopupBox</code>).</p>
+<h4 id="menuboxrows"><code>MenuBox.rows()</code><a class="anchor" href="#menuboxrows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many entries fit inside the frame.</p>
+<h4 id="menuboxscroll"><code>MenuBox.scroll()</code><a class="anchor" href="#menuboxscroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Move <code>top</code> the least that shows the selection; the new top.</p>
+<p>Clamped too, so a box that has room for every entry shows them from
+the first, and one that loses entries does not leave rows empty.</p>
+<h4 id="menuboxpage"><code>MenuBox.page()</code><a class="anchor" href="#menuboxpage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">page</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>PgUp/PgDn: the selection a box's height up (-1) or down (1).</p>
+<h4 id="menuboxmove"><code>MenuBox.move()</code><a class="anchor" href="#menuboxmove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">move</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The selection <em>delta</em> entries on, not wrapping round as <a href="#menuboxstep"><code>step()</code></a> does.</p>
+<p>It stops at the first or last entry that can hold it, skipping lines
+towards where it was going and back if there is none that way.</p>
+<h4 id="menuboxtooltip_at"><code>MenuBox.tooltip_at()</code><a class="anchor" href="#menuboxtooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The tooltip of the entry on row <em>y</em>, inside the frame; else the box's.</p>
+<h4 id="menuboxhint"><code>MenuBox.hint()</code><a class="anchor" href="#menuboxhint" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hint</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">MenuNode</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <em>entry</em> says of itself: its tooltip, and, while it is greyed,
+why -- the command's <code>refusal</code> (<a href="../../../../navkit/commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>).</p>
+<h4 id="menuboxentry_at"><code>MenuBox.entry_at()</code><a class="anchor" href="#menuboxentry_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entry_at</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The entry on <em>row</em> of this box, or -1 for the frame.</p>
+<h4 id="menuboxrender"><code>MenuBox.render()</code><a class="anchor" href="#menuboxrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="key_caption"><code>key_caption()</code><a class="anchor" href="#key_caption" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_caption</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">MenuItem</span> <span class="o">|</span> <span class="n">SubMenu</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">Application</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">behind</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The key shown beside <em>item</em>: its live binding, else DOS Navigator's.</p>
+<p>A bound key is read off the key tables, so a menu can never claim a key
+that does something else; an entry nobody has bound yet shows the key the
+original gave it, which is also the key it will get.  A submenu's is its
+<code>key_command</code>'s.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../menu_item/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/menu/menu_box/menu_box.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

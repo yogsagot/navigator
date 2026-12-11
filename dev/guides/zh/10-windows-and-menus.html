@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窗口和菜单 - Navigator</title>
+<meta name="description" content="窗口位于 Desktop 上，可以相互重叠，每个都是一个 Window，用户可以拖动、调整大小、缩放和关闭它。菜单是由不可见的菜单项控件组成的树，由 MenuBar 或 PopupMenu 显示出来。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh/10-windows-and-menus.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/10-windows-and-menus.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/10-windows-and-menus.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/10-windows-and-menus.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/10-windows-and-menus.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/10-windows-and-menus.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/10-windows-and-menus.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/10-windows-and-menus.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/10-windows-and-menus.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/10-windows-and-menus.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/10-windows-and-menus.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/10-windows-and-menus.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">窗口和菜单</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh/index.html"><span class="hot">目</span>录</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/10-windows-and-menus.html" lang="en">English</a></li>
+<li><a href="../lv/10-windows-and-menus.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/10-windows-and-menus.html" lang="ru">Русский</a></li>
+<li><a href="../he/10-windows-and-menus.html" lang="he">עברית</a></li>
+<li><a href="../ar/10-windows-and-menus.html" lang="ar">العربية</a></li>
+<li><a href="../ja/10-windows-and-menus.html" lang="ja">日本語</a></li>
+<li><a href="10-windows-and-menus.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../de/10-windows-and-menus.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/10-windows-and-menus.html" lang="fr">Français</a></li>
+<li><a href="../es/10-windows-and-menus.html" lang="es">Español</a></li>
+<li><a href="../pt/10-windows-and-menus.html" lang="pt">Português</a></li>
+<li><a href="../it/10-windows-and-menus.html" lang="it">Italiano</a></li>
+<li><a href="../ko/10-windows-and-menus.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/10-windows-and-menus.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/10-windows-and-menus.html" lang="uk">Українська</a></li>
+<li><a href="../pl/10-windows-and-menus.html" lang="pl">Polski</a></li>
+<li><a href="../tr/10-windows-and-menus.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/10-windows-and-menus.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/10-windows-and-menus.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/10-windows-and-menus.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/10-windows-and-menus.html" lang="th">ไทย</a></li>
+<li><a href="../hi/10-windows-and-menus.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/10-windows-and-menus.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/10-windows-and-menus.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/10-windows-and-menus.html" lang="ur">اردو</a></li>
+<li><a href="../cs/10-windows-and-menus.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/10-windows-and-menus.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/10-windows-and-menus.html" lang="ro">Română</a></li>
+<li><a href="../hu/10-windows-and-menus.html" lang="hu">Magyar</a></li>
+<li><a href="../el/10-windows-and-menus.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/10-windows-and-menus.html" lang="da">Dansk</a></li>
+<li><a href="../fi/10-windows-and-menus.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/10-windows-and-menus.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/10-windows-and-menus.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/10-windows-and-menus.html" lang="bg">Български</a></li>
+<li><a href="../hr/10-windows-and-menus.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/10-windows-and-menus.html" lang="sr">Српски</a></li>
+<li><a href="../sl/10-windows-and-menus.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/10-windows-and-menus.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/10-windows-and-menus.html" lang="et">Eesti</a></li>
+<li><a href="../ca/10-windows-and-menus.html" lang="ca">Català</a></li>
+<li><a href="../ms/10-windows-and-menus.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/10-windows-and-menus.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/10-windows-and-menus.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/10-windows-and-menus.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/10-windows-and-menus.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/10-windows-and-menus.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/10-windows-and-menus.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/10-windows-and-menus.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/10-windows-and-menus.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/10-windows-and-menus.html" lang="gl">Galego</a></li>
+<li><a href="../eu/10-windows-and-menus.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/10-windows-and-menus.html" lang="sq">Shqip</a></li>
+<li><a href="../is/10-windows-and-menus.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/10-windows-and-menus.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/10-windows-and-menus.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/10-windows-and-menus.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/10-windows-and-menus.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/10-windows-and-menus.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/10-windows-and-menus.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/10-windows-and-menus.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/10-windows-and-menus.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/10-windows-and-menus.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">开发者</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">编程指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概述</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件循环</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">响应式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令和按键</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">样式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 语言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">组件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">对话框和控件</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html" aria-current="page">窗口和菜单</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%94%A8%E6%A0%87%E8%AE%B0%E7%BC%96%E5%86%99%E7%AA%97%E5%8F%A3">用标记编写窗口</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%89%93%E5%BC%80%E5%89%8D%E7%BD%AE%E5%92%8C%E5%85%B3%E9%97%AD">打开、前置和关闭</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%85%B3%E9%97%AD%E5%89%8D%E8%AF%A2%E9%97%AE">关闭前询问</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%94%A8%E6%A0%87%E8%AE%B0%E7%BC%96%E5%86%99%E8%8F%9C%E5%8D%95%E6%A0%8F">用标记编写菜单栏</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%AA%97%E5%8F%A3%E8%87%AA%E5%B7%B1%E7%9A%84%E8%8F%9C%E5%8D%95">窗口自己的菜单</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BB%8E-python-%E6%93%8D%E4%BD%9C%E8%8F%9C%E5%8D%95">从 Python 操作菜单</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%BC%B9%E5%87%BA%E8%8F%9C%E5%8D%95">弹出菜单</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%B8%8A%E4%B8%8B%E6%96%87%E8%8F%9C%E5%8D%95">上下文菜单</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E5%91%BD%E4%BB%A4%E9%9D%A2%E6%9D%BF">命令面板</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">从 Python 使用控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">数据库</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻译与从右到左的文本</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的内部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">编写插件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">测试</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">库参考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">窗口和菜单</h1>
+<article>
+<p>窗口位于 <a href="../../reference/navml/widgets/desktop/desktop.html#desktop"><code>Desktop</code></a> 上，可以相互重叠，每个都是一个 <a href="../../reference/navml/widgets/window/window.html#window"><code>Window</code></a>，用户可以拖动、调整大小、缩放和关闭它。菜单是由不可见的菜单项控件组成的树，由 <a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubar"><code>MenuBar</code></a> 或 <a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a> 显示出来。</p>
+<h2 id="用标记编写窗口">用标记编写窗口<a class="anchor" href="#%E7%94%A8%E6%A0%87%E8%AE%B0%E7%BC%96%E5%86%99%E7%AA%97%E5%8F%A3" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A list of bookmarks, in a window of its own.</span>
+<span class="nc">BookmarkWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bookmarks"</span>
+<span class="w">    </span><span class="na">help_topic</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookmarks.md"</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="w">    </span><span class="na">min_width</span><span class="p">:</span><span class="w"> </span><span class="mi">24</span>
+<span class="w">    </span><span class="na">first_focus</span><span class="p">:</span><span class="w"> </span><span class="nb">list</span>
+
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="na">framed</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">fill</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+</code></pre>
+<ul>
+<li><strong>矩形是状态。</strong> 拖动、调整大小和缩放都会给 <code>x</code>、<code>y</code>、<code>width</code> 和 <code>height</code> 赋值，所以要用 <code>=</code> 给它们起始值，绝不使用绑定。</li>
+<li><code>first_focus</code> 指定窗口每次成为活动窗口时获得键盘的控件。</li>
+<li><code>zoomable</code>、<code>resizable</code>、<code>closable</code> 和 <code>tileable</code>（默认全部打开）用于关闭窗口边框上的相应部分。</li>
+<li><code>zoomed = True</code> 使窗口打开时铺满桌面。</li>
+</ul>
+<h2 id="打开前置和关闭">打开、前置和关闭<a class="anchor" href="#%E6%89%93%E5%BC%80%E5%89%8D%E7%BD%AE%E5%92%8C%E5%85%B3%E9%97%AD" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Window</span>
+
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">()</span>
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Notes"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">log</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Log"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span>          <span class="c1"># log: the last opened is on top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>        <span class="c1"># bring notes forward with its keyboard</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()</span>              <span class="c1"># bottom to top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">window_numbered</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>     <span class="c1"># notes: Win+1 / Alt+Shift+F1</span>
+<span class="n">notes</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                  <span class="c1"># off the desktop; the next one is activated</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>调用</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopopen"><code>Desktop.open(window)</code></a></td>
+<td>放到最上面，给它编号，把键盘交给它</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopactivate"><code>Desktop.activate(window)</code></a></td>
+<td>把它前置，并把键盘还给之前拥有键盘的控件</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowmove_to"><code>Window.move_to(x, y)</code></a>、<a href="../../reference/navml/widgets/window/window.html#windowresize_to"><code>resize_to(w, h)</code></a>、<a href="../../reference/navml/widgets/window/window.html#windowlocate"><code>locate(x, y, w, h)</code></a></td>
+<td>放置它，保持在桌面内且不小于最小尺寸</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowtoggle_zoom"><code>Window.toggle_zoom()</code></a></td>
+<td>铺满桌面，或还原</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowbegin_move"><code>Window.begin_move()</code></a></td>
+<td>Ctrl+F5：方向键移动，Shift+方向键调整大小，Enter 保留，Esc 撤消</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktoptile"><code>Desktop.tile()</code></a>、<a href="../../reference/navml/widgets/desktop/desktop.html#desktopcascade"><code>cascade()</code></a>、<a href="../../reference/navml/widgets/desktop/desktop.html#desktopclose_all"><code>close_all()</code></a></td>
+<td><em>窗口 &gt; 平铺</em>、<em>层叠</em>、<em>全部关闭</em></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowrequest_close"><code>Window.request_close()</code></a></td>
+<td>按用户的要求关闭：窗口需要询问时先询问</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowclose"><code>Window.close()</code></a></td>
+<td>立即关闭，不询问</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Desktop.open_windows</code> 是窗口组成的响应式元组，每当有窗口打开或关闭时被替换；绑定到它即可显示所有窗口。<em>窗口 &gt; 列表</em>（Alt+0）是 <code>WindowManager</code> 命令，由桌面运行；它用 <a href="../../reference/navml/widgets/window/window.html#windowlist_name"><code>list_name()</code></a> 列出每个窗口，窗口可以重写该方法。</p>
+<p>桌面自己的按键：Ctrl+F5 调整大小/移动，Alt+Z 缩放，F9/Shift+F9 下一个/上一个，Ctrl+F4 关闭，Alt+0 窗口列表。</p>
+<h2 id="关闭前询问">关闭前询问<a class="anchor" href="#%E5%85%B3%E9%97%AD%E5%89%8D%E8%AF%A2%E9%97%AE" aria-hidden="true">§</a></h2>
+<p>有内容可能丢失的窗口在 <a href="../../reference/navml/widgets/window/window.html#windowmust_ask"><code>must_ask()</code></a> 中说明这一点，该方法是同步的；并在 <a href="../../reference/navml/widgets/window/window.html#windowask_to_close"><code>ask_to_close()</code></a> 中询问，该方法可以显示对话框。关闭图标、Ctrl+F4、<em>全部关闭</em> 和退出程序都会经过它们。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Window</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Notes</span><span class="p">(</span><span class="n">Window</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">changed</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">changed</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span>
+            <span class="n">title</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">title</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Discard the changes?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">))</span>
+
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Notes</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"One"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">other</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Two"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">w</span><span class="o">.</span><span class="n">number</span> <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">tile</span><span class="p">()</span>                       <span class="c1"># one above the other</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">notes</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">other</span><span class="o">.</span><span class="n">y</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"f4"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>   <span class="c1"># Ctrl+F4: close the active window</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"enter"</span><span class="p">),</span>           <span class="c1"># Yes</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">notes</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span> <span class="ow">is</span> <span class="n">other</span> <span class="ow">and</span> <span class="n">other</span><span class="o">.</span><span class="n">number</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<h2 id="用标记编写菜单栏">用标记编写菜单栏<a class="anchor" href="#%E7%94%A8%E6%A0%87%E8%AE%B0%E7%BC%96%E5%86%99%E8%8F%9C%E5%8D%95%E6%A0%8F" aria-hidden="true">§</a></h2>
+<p>菜单写成一棵树。<code>SubMenu</code> 打开一个框，<code>MenuItem</code> 请求一个命令，<code>MenuLine</code> 是分隔线。内联形式让每一项占一行：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CascadeWindows</span><span class="p">,</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">NextWindow</span><span class="p">,</span> <span class="n">TileWindows</span><span class="p">,</span> <span class="n">WindowManager</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_bar</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+
+<span class="cs">#: The application's menu.</span>
+<span class="nc">MainMenu</span><span class="p">(</span><span class="nc">MenuBar</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~W~indow'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Arrange and switch windows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~N~ext'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">NextWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~T~ile'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">TileWindows</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'C~a~scade'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CascadeWindows</span>
+<span class="w">        </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~M~ore'</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window_more</span>
+<span class="w">            </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~L~ist...'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">WindowManager</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-0'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close the active window"</span>
+</code></pre>
+<ul>
+<li>当前没有任何对象能运行其命令的菜单项显示为灰色；没有 <code>command</code> 的菜单项始终是灰色。</li>
+<li><code>key</code> 只在没有按键表绑定该命令时显示；已绑定的按键从绑定中读取。</li>
+<li><code>tooltip</code> 显示在打开的菜单上方；<code>help_topic</code> 是该项高亮时 F1 显示的内容。</li>
+<li>菜单项旁的 ✓ 来自命令的 <code>checks()</code>（<code>commands:</code> 块中的 <code>checked:</code> 行）；<code>ticked: True</code> 则无论如何都打勾。</li>
+<li>给每个子菜单一个 <code>id</code>：Python 靠它找到子菜单（<code>main_menu.window</code>）。</li>
+</ul>
+<h2 id="窗口自己的菜单">窗口自己的菜单<a class="anchor" href="#%E7%AA%97%E5%8F%A3%E8%87%AA%E5%B7%B1%E7%9A%84%E8%8F%9C%E5%8D%95" aria-hidden="true">§</a></h2>
+<p>作为窗口子项的 <code>SubMenu</code> 在该窗口活动时加入菜单栏，位置由 <code>after</code>/<code>before</code>（菜单栏上的英文标题）决定。<code>local_menu</code> 让同一个菜单成为该窗口的右键菜单和 Shift+F10 菜单：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">GameWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Game"</span>
+<span class="w">    </span><span class="na">local_menu</span><span class="p">:</span><span class="w"> </span><span class="n">game_menu</span>
+
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~G~ame'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">game_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"This window's commands"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+</code></pre>
+<p>当菜单栏的 <a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubarcontext"><code>context</code></a> 是该窗口时，菜单栏显示这类菜单；Navigator 把它绑定到桌面的活动窗口。</p>
+<h2 id="从-python-操作菜单">从 Python 操作菜单<a class="anchor" href="#%E4%BB%8E-python-%E6%93%8D%E4%BD%9C%E8%8F%9C%E5%8D%95" aria-hidden="true">§</a></h2>
+<p><code>MenuBar</code> 和 <code>SubMenu</code> 共享 <a href="../../reference/navml/widgets/menu/sub_menu/sub_menu.html#menucontainer"><code>MenuContainer</code></a> 的方法。锚点（<code>before=</code>、<code>after=</code>、<code>remove_entry</code>）可以是一个菜单项、去掉波浪号的英文标题，或一个命令。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Greet</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Greet"</span>
+
+
+<span class="n">bar</span> <span class="o">=</span> <span class="n">MenuBar</span><span class="p">()</span>
+<span class="n">file</span> <span class="o">=</span> <span class="n">bar</span><span class="o">.</span><span class="n">add_submenu</span><span class="p">(</span><span class="s2">"~F~ile"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">"F3"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_line</span><span class="p">()</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~Q~uit"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~G~reet"</span><span class="p">,</span> <span class="n">Greet</span><span class="p">,</span> <span class="n">before</span><span class="o">=</span><span class="s2">"Quit"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="p">[</span><span class="nb">getattr</span><span class="p">(</span><span class="n">e</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">file</span><span class="o">.</span><span class="n">entries</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">,</span> <span class="s2">"~Q~uit"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">bar</span><span class="o">.</span><span class="n">item_for</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~G~reet"</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">e</span><span class="o">.</span><span class="n">text</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">bar</span><span class="o">.</span><span class="n">path_to</span><span class="p">(</span><span class="n">Greet</span><span class="p">)]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~F~ile"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">]</span>
+
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Open"</span><span class="p">)</span><span class="o">.</span><span class="n">disabled</span> <span class="o">=</span> <span class="kc">True</span>    <span class="c1"># greyed whatever its command says</span>
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Quit"</span><span class="p">)</span><span class="o">.</span><span class="n">hidden</span> <span class="o">=</span> <span class="kc">True</span>      <span class="c1"># left out of the box</span>
+<span class="n">file</span><span class="o">.</span><span class="n">move_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s2">"Open"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">remove_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span>
+</code></pre>
+<h2 id="弹出菜单">弹出菜单<a class="anchor" href="#%E5%BC%B9%E5%87%BA%E8%8F%9C%E5%8D%95" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a> 在任意位置显示一个 <code>SubMenu</code>，返回所选的 <code>MenuItem</code>，或 <code>None</code>。与对话框一样，它用 <code>spawn</code> 启动，并在那里被 await。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">PopupMenu</span><span class="p">,</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">sort</span> <span class="o">=</span> <span class="n">SubMenu</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">caption</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"By ~n~ame"</span><span class="p">,</span> <span class="s2">"By ~s~ize"</span><span class="p">,</span> <span class="s2">"By ~d~ate"</span><span class="p">):</span>
+    <span class="n">sort</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="n">caption</span><span class="p">)</span>       <span class="c1"># no command: a choice, never greyed</span>
+
+<span class="n">chosen</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">pick</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">item</span> <span class="o">=</span> <span class="k">await</span> <span class="n">PopupMenu</span><span class="p">(</span><span class="n">sort</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s2">"Sort"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
+    <span class="n">chosen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">item</span><span class="o">.</span><span class="n">text</span> <span class="k">if</span> <span class="n">item</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">Widget</span><span class="p">(),</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="mi">16</span><span class="p">))</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="n">pick</span><span class="p">(</span><span class="n">app</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"s"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">chosen</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">chosen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"By ~s~ize"</span><span class="p">]</span>
+</code></pre>
+<h2 id="上下文菜单">上下文菜单<a class="anchor" href="#%E4%B8%8A%E4%B8%8B%E6%96%87%E8%8F%9C%E5%8D%95" aria-hidden="true">§</a></h2>
+<p>右键单击、Menu 键或 Shift+F10 打开控件的上下文菜单。窗口从 <code>local_menu</code> 获得上下文菜单。其他控件则混入 <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhost"><code>ContextMenuHost</code></a>，并持有一个 <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenu"><code>ContextMenu</code></a> 子控件，它从不加入菜单栏：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">ContextMenu</span><span class="p">,</span> <span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ClipboardCopy</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FileList</span><span class="p">(</span><span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="n">menu</span> <span class="o">=</span> <span class="n">ContextMenu</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">)</span>
+        <span class="n">menu</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~C~opy"</span><span class="p">,</span> <span class="n">ClipboardCopy</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">index</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">index_at</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>          <span class="c1"># move to the row clicked first</span>
+        <span class="k">if</span> <span class="n">index</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">index</span>
+</code></pre>
+<p>所选命令从宿主控件运行，而不是从当时拥有键盘的控件运行。重写 <a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhostcontext_menu"><code>context_menu()</code></a> 可以构建随指针下的内容而变化的菜单。</p>
+<h2 id="命令面板">命令面板<a class="anchor" href="#%E5%91%BD%E4%BB%A4%E9%9D%A2%E6%9D%BF" aria-hidden="true">§</a></h2>
+<p>Alt+Shift+P 打开 Navigator 的命令面板：其中有从键盘所在位置可达的每个带命令的 <code>MenuItem</code>（无论可用还是灰色），以及在那里由按键表绑定的每个带标题的命令。新命令无需额外工作就会出现在其中：一个菜单项，或一个带 <code>title</code> 的按键绑定就足够了。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh/index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="09-dialogs-and-controls.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="11-widgets-from-python.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh/10-windows-and-menus.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

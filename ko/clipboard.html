@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator에서 복사와 붙여넣기 - Navigator</title>
+<meta name="description" content="터미널 프로그램 안에서 복사하고 붙여넣는 일은 보기보다 간단하지 않습니다. Navigator는 자기 창을 가지고 있지 않으므로, 그래픽 편집기처럼 데스크톱의 클립보드와 직접 주고받을 수 없습니다. 클립보드에 닿는 방법은 두 가지입니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator에서 복사와 붙여넣기</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">목</span>차</a>
+    <a href="../install/index.html"><span class="hot">설</span>치</a>
+    <a href="../dev/guides/ko/index.html"><span class="hot">가</span>이드</a>
+    <a href="../dev/reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="clipboard.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator 도움말</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">파일과 디렉터리</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">패널</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">파일 작업</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">압축 파일</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">비교</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">디렉터리 트리</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">디스크 밖의 장소</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root로 작업하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">연결</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">책갈피</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">파일 보기와 고치기</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">뷰어</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">편집기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">매크로</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator로 작업하기</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">명령줄과 콘솔</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator 시작하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">창</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">대화 상자</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">복사와 붙여 넣기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%B9%A0%EB%A5%B8-%EC%8B%9C%EC%9E%91">빠른 시작</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%82%A4">키</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%A7%88%EC%9A%B0%EC%8A%A4%EC%99%80-%EA%B8%B0%EB%B3%B8-%EC%84%A0%ED%83%9D">마우스와 기본 선택</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%84%B0%EB%AF%B8%EB%84%90-%EC%9E%90%EC%B2%B4%EC%9D%98-%EB%B6%99%EC%97%AC%EB%84%A3%EA%B8%B0">터미널 자체의 붙여넣기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%81%B4%EB%A6%BD%EB%B3%B4%EB%93%9C-%EC%82%AC%EC%9A%A9-%EC%84%A4%EC%A0%95">&quot;시스템 클립보드 사용&quot; 설정</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%84%B0%EB%AF%B8%EB%84%90%EB%B3%84-%EC%B0%B8%EA%B3%A0-%EC%82%AC%ED%95%AD">터미널별 참고 사항</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%81%B4%EB%A6%BD%EB%B3%B4%EB%93%9C-%EB%8F%84%EA%B5%AC-%EC%97%86%EC%9D%B4">클립보드 도구 없이</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ssh%EB%A1%9C-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C">ssh로 원격 서버에서</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0">문제 해결</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%ED%82%A4-%EB%B0%94%EA%BE%B8%EA%B8%B0">키 바꾸기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">설정</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">키와 색</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">사용자 메뉴와 파일 연결</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">플러그인</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">도구</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">계산기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">도구</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">게임</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">도움말 사용법</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">플러그인</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API 클라이언트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC 클라이언트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">디렉터리 크기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">분할 미리 보기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">서비스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">암호화</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">언어 서버</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">프로세스 목록</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_projects/index.html">프로젝트</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator에서 복사와 붙여넣기</h1>
+<article>
+<p>터미널 프로그램 안에서 복사하고 붙여넣는 일은 보기보다 간단하지 않습니다. Navigator는 자기 창을 가지고 있지 않으므로,
+그래픽 편집기처럼 데스크톱의 클립보드와 직접 주고받을 수 없습니다. 클립보드에 닿는 방법은 두 가지입니다.</p>
+<ul>
+<li>컴퓨터에 설치된 <strong>작은 클립보드 도구</strong>(X11에서는 <code>xclip</code> 또는 <code>xsel</code>, Wayland에서는 <code>wl-clipboard</code>).
+Navigator가 텍스트를 도구에 넘기면, 도구가 그것을 클립보드에 넣습니다. 이것이 확실한 방법입니다.</li>
+<li><strong>터미널.</strong> Navigator는 터미널에 텍스트를 클립보드에 넣거나 클립보드에서 읽어 달라고 요청할 수 있습니다. 이를 해 주는
+터미널도 있고, 먼저 사용자에게 묻는 터미널도 있으며, 요청을 아예 무시하는 터미널도 있습니다.</li>
+</ul>
+<p>게다가 터미널은 일부 키를 자기 용도로 가져가므로, 어떤 터미널에서 복사하는 키가 다른 터미널에서는 Navigator에 전혀 닿지 않을
+수 있습니다. 이 안내서는 어디에서 무엇이 되는지, 그리고 모든 것이 그냥 동작하도록 설정하는 방법을 설명합니다.</p>
+<h2 id="빠른-시작">빠른 시작<a class="anchor" href="#%EB%B9%A0%EB%A5%B8-%EC%8B%9C%EC%9E%91" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>클립보드 도구를 설치하십시오.</strong> 먼저 어떤 종류의 데스크톱 세션을 쓰고 있는지 확인하십시오.</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>그런 다음 그에 맞는 도구를 설치하십시오.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>세션</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code>도 <code>xclip</code>과 똑같이 동작하며, 둘 중 하나만 있으면 됩니다.</p>
+</li>
+<li>
+<p><strong>편집기에서는 Ctrl+C, Ctrl+X, Ctrl+V를 쓰십시오.</strong> 지금까지 시험한 모든 터미널에서 동작합니다.</p>
+</li>
+<li>
+<p><strong>Ghostty를 쓴다면</strong> <code>~/.config/ghostty/config</code>(또는 <code>config.ghostty</code>)에 다음 줄을 추가하고 Ghostty를 다시
+시작하십시오.</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>대부분의 사용자에게는 이것으로 충분합니다. 이 안내서의 나머지 부분은 그 뒤에 있는 세부 사항입니다. ssh로 서버에서
+Navigator를 실행합니까? <a href="#ssh%EB%A1%9C-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C">ssh로 원격 서버에서</a>를 보십시오.</p>
+<h2 id="키">키<a class="anchor" href="#%ED%82%A4" aria-hidden="true">§</a></h2>
+<p>키는 Navigator의 어디에 있느냐에 따라 다릅니다.</p>
+<h3 id="편집기에서-f4">편집기에서 (F4)<a class="anchor" href="#%ED%8E%B8%EC%A7%91%EA%B8%B0%EC%97%90%EC%84%9C-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>동작</th>
+<th>누를 키</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>복사</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins 또는 Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>잘라내기</td>
+<td><strong>Ctrl+X</strong>, Shift+Del 또는 Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>붙여넣기</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins 또는 Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>표시한 블록을 복사하지 않고 삭제</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>네 가지 모두 <strong>편집기</strong> 메뉴(편집기가 활성일 때 메뉴 막대에 있음)의 맨 위에도 있습니다.</p>
+<p>복사와 잘라내기는 표시한 블록에 대해 동작합니다. 블록을 표시하려면 Shift를 누른 채 커서를 움직이거나, 마우스로
+끄십시오.</p>
+<p>키가 세 벌인 것은 어디에서나 동작하는 한 벌이 없기 때문입니다.</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong>는 원래 DOS Navigator의 키입니다. 일부 터미널은 Ctrl+Ins와 Shift+Ins를 자기
+용도로 가져갑니다(<a href="#%ED%84%B0%EB%AF%B8%EB%84%90%EB%B3%84-%EC%B0%B8%EA%B3%A0-%EC%82%AC%ED%95%AD">터미널별 참고 사항</a> 참조).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong>는 다른 모든 프로그램이 쓰는 키입니다.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong>는 터미널이나 데스크톱이 다른 두 벌을 가져갈 경우를 위한 예비 키입니다.</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator를 쓰던 분이라면:</strong> DN의 편집기는 Ctrl+C, Ctrl+X, Ctrl+V를 Page Down, 커서 아래로, 삽입/겹쳐쓰기
+전환에 썼습니다(WordStar 키). Navigator는 대신 이 키들을 클립보드에 씁니다. 그 일들은 여전히 PgDn, Down, Ins가
+합니다. 나머지 WordStar 키(Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S 등)도 기본으로는 바인딩되어 있지 않습니다.
+옵션 &gt; 구성 &gt; 키 바인딩 &gt; 읽기에서 <code>keybindings_wordstar.ini</code>를 읽으면 되돌릴 수 있고, DN의 Ctrl+C/X/V까지
+원하면 <code>keybindings_dn151.ini</code>를 읽으십시오.</p>
+</blockquote>
+<h3 id="대화-상자-입력줄과-명령줄에서">대화 상자 입력줄과 명령줄에서<a class="anchor" href="#%EB%8C%80%ED%99%94-%EC%83%81%EC%9E%90-%EC%9E%85%EB%A0%A5%EC%A4%84%EA%B3%BC-%EB%AA%85%EB%A0%B9%EC%A4%84%EC%97%90%EC%84%9C" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>동작</th>
+<th>누를 키</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>복사</td>
+<td>Ctrl+Ins: 선택한 부분을 복사하고, 선택한 것이 없으면 줄 전체를 복사합니다. Ctrl+C는 선택한 부분을 복사합니다.</td>
+</tr>
+<tr>
+<td>잘라내기</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>붙여넣기</td>
+<td>Shift+Ins 또는 Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>줄 안의 텍스트를 선택하려면 Shift를 누른 채 커서를 움직이거나, 마우스로 끄십시오.</p>
+<p>패널 아래의 명령줄에서는 <strong>Ctrl+E와 Ctrl+X가 명령 기록을 뒤로, 앞으로 넘기므로</strong>, 그곳에서 Ctrl+X는 잘라내기를 하지
+않습니다.</p>
+<h3 id="콘솔에서-ctrlo">콘솔에서 (Ctrl+O)<a class="anchor" href="#%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-ctrlo" aria-hidden="true">§</a></h3>
+<p>마우스로 끌어서 텍스트를 선택하거나, 단어를 두 번 클릭하십시오. 그런 다음:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>동작</th>
+<th>누를 키</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>복사</td>
+<td>Ctrl+Ins, 또는 실행 중인 프로그램이 없을 때는 Ctrl+C</td>
+</tr>
+<tr>
+<td>붙여넣기</td>
+<td>터미널 자체의 붙여넣기 키(보통 Ctrl+Shift+V) 또는 가운데 클릭</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>콘솔에서 프로그램이 실행 중이면, 예상하는 대로 Ctrl+C는 그 프로그램에 전달됩니다(보통 프로그램을 멈춥니다). 붙여넣는
+텍스트도 실행 중인 프로그램에 전달됩니다.</p>
+<h3 id="그-밖의-복사-방법">그 밖의 복사 방법<a class="anchor" href="#%EA%B7%B8-%EB%B0%96%EC%9D%98-%EB%B3%B5%EC%82%AC-%EB%B0%A9%EB%B2%95" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>계산기</strong>: <em>복사</em> 단추(클래식)와 <em>계산기 &gt; 복사</em>(모든 모양)가 결과를 클립보드에 넣습니다.</li>
+<li><strong>화면 캡처</strong>(Alt+Shift+Ins): 화살표와 Shift+화살표로 영역을 옮기고 크기를 정한 뒤 Enter를 누르면 화면의 그 부분이
+텍스트로 복사됩니다. 마우스로 영역을 끌어 잡아도 되며, 버튼을 놓을 때 복사됩니다. Esc나 오른쪽 클릭은 복사하지 않고
+끝냅니다.</li>
+<li><strong>열 합계</strong>(편집기에서 세로 블록을 켠 상태로 Alt+Ins): 표시한 열의 숫자를 더해 합계를 클립보드에 넣습니다.</li>
+</ul>
+<h2 id="마우스와-기본-선택">마우스와 기본 선택<a class="anchor" href="#%EB%A7%88%EC%9A%B0%EC%8A%A4%EC%99%80-%EA%B8%B0%EB%B3%B8-%EC%84%A0%ED%83%9D" aria-hidden="true">§</a></h2>
+<p>Linux에는 실제로 클립보드가 두 개 있습니다.</p>
+<ul>
+<li><strong>클립보드</strong>: 복사로 채워지고 붙여넣기로 읽힙니다.</li>
+<li><strong>기본 선택</strong>(primary selection): 텍스트를 선택하기만 해도 채워지고, 마우스 가운데 단추로 붙여넣습니다.</li>
+</ul>
+<p>Navigator도 같은 관례를 따릅니다. 편집기, 콘솔 또는 입력줄에서 텍스트를 끌어 선택하면 그것이 기본 선택이 되고,
+<strong>가운데 클릭</strong>은 기본 선택을 붙여넣습니다. <strong>두 번 클릭</strong>하면 단어가 선택됩니다.</p>
+<p>Navigator가 마우스를 직접 쓰므로, Navigator가 실행되는 동안에는 터미널 자체의 마우스 선택을 쓸 수 없습니다. 그래도
+쓰려면(터미널 방식으로 텍스트를 선택하거나 터미널의 오른쪽 클릭 메뉴를 열려면) 끌거나 클릭하는 동안 <strong>Shift를 누르고
+계십시오</strong>. 대부분의 터미널에서 동작합니다.</p>
+<h2 id="터미널-자체의-붙여넣기">터미널 자체의 붙여넣기<a class="anchor" href="#%ED%84%B0%EB%AF%B8%EB%84%90-%EC%9E%90%EC%B2%B4%EC%9D%98-%EB%B6%99%EC%97%AC%EB%84%A3%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>터미널에는 자체 붙여넣기 키(보통 <strong>Ctrl+Shift+V</strong>)와 메뉴의 Paste 항목이 있습니다. 이 붙여넣기는 터미널이 합니다.
+데스크톱 클립보드의 내용을 사용자가 직접 입력한 것처럼 Navigator에 입력해 줍니다. Navigator의 설정이 어떻든, 클립보드
+도구가 설치되어 있든 아니든 동작합니다.</p>
+<p>그래서 다른 프로그램에서 복사한 텍스트를 붙여넣는 것은 잘 되는데 Navigator <em>에서 밖으로</em> 복사하는 것은 안 될 수
+있습니다. 앞의 방향은 터미널의 일이고, 뒤의 방향은 Navigator의 일이기 때문입니다.</p>
+<h2 id="시스템-클립보드-사용-설정">&quot;시스템 클립보드 사용&quot; 설정<a class="anchor" href="#%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%81%B4%EB%A6%BD%EB%B3%B4%EB%93%9C-%EC%82%AC%EC%9A%A9-%EC%84%A4%EC%A0%95" aria-hidden="true">§</a></h2>
+<p><strong>옵션 &gt; 구성 &gt; 시스템 설정 &gt; 시스템 클립보드 사용</strong></p>
+<ul>
+<li><strong>켬</strong>(기본값): 복사하면 텍스트가 데스크톱 클립보드에 들어가 다른 프로그램에서 붙여넣을 수 있고, 붙여넣기는
+데스크톱 클립보드를 읽습니다.</li>
+<li><strong>끔</strong>: Navigator는 DOS Navigator처럼 자기만의 클립보드를 따로 둡니다. 복사한 것은 Navigator 밖으로 나가지
+않습니다. 터미널 자체의 붙여넣기(Ctrl+Shift+V)로는 여전히 데스크톱 클립보드에 있는 것을 가져올 수 있습니다.</li>
+</ul>
+<p>이 설정이 어떻든 Navigator는 마지막으로 복사한 것의 사본을 항상 따로 가지고 있습니다.</p>
+<h2 id="터미널별-참고-사항">터미널별 참고 사항<a class="anchor" href="#%ED%84%B0%EB%AF%B8%EB%84%90%EB%B3%84-%EC%B0%B8%EA%B3%A0-%EC%82%AC%ED%95%AD" aria-hidden="true">§</a></h2>
+<p>어떤 터미널은 Navigator가 받기 전에 키를 자기 용도로 가져가며, 프로그램이 클립보드를 쓰도록 허락하는지도 터미널마다
+다릅니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>터미널</th>
+<th>자기 용도로 가져가는 키</th>
+<th>Navigator의 클립보드 사용 허용</th>
+<th>해결 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>복사: 예. 붙여넣기: 먼저 물어봄</td>
+<td>키 바인딩 해제(아래 참조)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins(바꿀 수 없음)</td>
+<td>아니요</td>
+<td>클립보드 도구 설치, Ctrl+C/X/V 사용</td>
+</tr>
+<tr>
+<td><strong>PyCharm 및 기타 JetBrains 터미널</strong></td>
+<td>–</td>
+<td>아니요</td>
+<td>클립보드 도구 설치</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty는 기본적으로 <strong>Ctrl+Ins</strong>를 자기 선택 영역 복사에, <strong>Shift+Ins</strong>를 기본 선택 붙여넣기에 쓰므로, 이 키들은
+Navigator에 닿지 않습니다. 또 Shift+PgUp, Shift+PgDn, Shift+Home, Shift+End를 스크롤에 쓰는데, 편집기는 텍스트를
+표시하는 데 이 키들이 필요합니다. Ghostty 설정 파일에 다음을 추가하고 Ghostty를 다시 시작하십시오(창을 모두 닫아야
+하며, 새 탭으로는 부족합니다).</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty 자체에서는 여전히 Ctrl+Shift+C와 Ctrl+Shift+V로 복사하고 붙여넣을 수 있습니다.</p>
+<p>Ghostty는 프로그램이 클립보드를 <em>읽기</em> 전에 허락을 구합니다. 클립보드 도구가 설치되어 있지 않으면 Navigator는 사용자의
+답을 기다리지 않고 자기가 마지막으로 복사한 것을 대신 붙여넣습니다. Navigator가 묻지 않고 클립보드를 읽게 하려면 다음을
+추가하십시오.</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty가 어떤 키를 바인딩하는지 보려면 <code>ghostty +list-keybinds --default</code>를 실행하십시오.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>이 터미널들은 모두 같은 라이브러리(VTE)로 만들어졌고, 이 라이브러리가 <strong>Ctrl+Ins</strong>(복사)와 <strong>Shift+Ins</strong>(기본 선택
+붙여넣기)를 직접 처리합니다. 이 키들을 되돌려 받는 설정은 없으므로, 대신 <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong>(또는
+Ctrl+Alt+C / X / V)를 쓰십시오.</p>
+<p>또한 이 터미널들은 프로그램의 클립보드 사용 요청을 무시하므로, Navigator 밖으로 복사하려면 <strong>클립보드 도구가 꼭
+필요합니다</strong>.</p>
+<p><strong>xfce4-terminal</strong>에서는 <em>Edit &gt; Preferences &gt; Advanced</em>도 열어 <strong>Disable all menu access keys</strong>와 <strong>Disable menu
+shortcut key</strong>를 켜십시오. 그러지 않으면 터미널이 Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H, F10에서 자기 메뉴를 여는데,
+이 키들은 Navigator가 씁니다. 클립보드와는 관계없지만, 다음으로 부딪히게 될 문제입니다.</p>
+<h3 id="pycharm-및-기타-jetbrains-ide">PyCharm 및 기타 JetBrains IDE<a class="anchor" href="#pycharm-%EB%B0%8F-%EA%B8%B0%ED%83%80-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>내장 터미널은 프로그램의 클립보드 사용 요청을 무시하므로 클립보드 도구를 설치하십시오. <em>시스템 클립보드 사용</em>을 끄면
+Navigator 안에서의 복사와 붙여넣기는 도구 없이도 동작합니다.</p>
+<h2 id="클립보드-도구-없이">클립보드 도구 없이<a class="anchor" href="#%ED%81%B4%EB%A6%BD%EB%B3%B4%EB%93%9C-%EB%8F%84%EA%B5%AC-%EC%97%86%EC%9D%B4" aria-hidden="true">§</a></h2>
+<p>클립보드 도구가 설치되어 있지 않아도 Navigator는 동작합니다.</p>
+<ul>
+<li><strong>Navigator 안에서의</strong> 복사와 붙여넣기는 동작합니다. 데스크톱 클립보드를 읽을 수 없으면 Navigator는 자기가
+마지막으로 복사한 것을 붙여넣습니다. 처음 이런 일이 생기면 클립보드 도구를 설치하라는 메시지가 나옵니다.</li>
+<li><strong>Navigator에서 다른 프로그램으로</strong> 복사하는 것은 터미널이 요청을 받아들일 때만 동작합니다(Ghostty는 받아들이고,
+xfce4-terminal, GNOME Terminal, PyCharm은 받아들이지 않습니다).</li>
+<li>다른 프로그램에서 <strong>Navigator로</strong> 붙여넣는 것은 터미널 자체의 붙여넣기 키(Ctrl+Shift+V)로 언제나 동작합니다.</li>
+</ul>
+<p>다만 이때 Navigator의 붙여넣기는 그 뒤에 다른 프로그램에서 복사한 것이 아니라 <em>Navigator에서 마지막으로 복사한 것</em>을
+붙여넣을 수 있다는 점에 주의하십시오.</p>
+<h2 id="ssh로-원격-서버에서">ssh로 원격 서버에서<a class="anchor" href="#ssh%EB%A1%9C-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C" aria-hidden="true">§</a></h2>
+<p>ssh로 다른 컴퓨터에서 Navigator를 실행하면 Navigator는 <em>그곳</em>에서 실행되지만, 원하는 클립보드는 <em>사용자의</em> 컴퓨터에
+있습니다. 서버의 클립보드 도구만으로는 도움이 되지 않습니다. 서버에는 데스크톱이 없으므로 그곳의 <code>xclip</code>은 텍스트를 넣을
+곳이 없습니다. 이 간격을 잇는 방법은 세 가지이며, 둘 이상을 함께 쓸 수도 있습니다.</p>
+<p>무엇을 설정하든 <strong>Navigator 안에서의 복사와 붙여넣기는 언제나 동작합니다</strong>. 사용자 컴퓨터의 클립보드에 닿을 수 없으면
+Navigator는 자기가 마지막으로 복사한 것을 붙여넣습니다.</p>
+<h3 id="안으로-붙여넣기-터미널의-붙여넣기-키">안으로 붙여넣기: 터미널의 붙여넣기 키<a class="anchor" href="#%EC%95%88%EC%9C%BC%EB%A1%9C-%EB%B6%99%EC%97%AC%EB%84%A3%EA%B8%B0-%ED%84%B0%EB%AF%B8%EB%84%90%EC%9D%98-%EB%B6%99%EC%97%AC%EB%84%A3%EA%B8%B0-%ED%82%A4" aria-hidden="true">§</a></h3>
+<p>터미널 자체의 붙여넣기(보통 <strong>Ctrl+Shift+V</strong> 또는 터미널 메뉴)는 로컬 클립보드의 내용을 ssh 세션에 입력해 줍니다.
+설정이 필요 없고, 가져오려고 무엇도 되돌아갈 필요가 없으므로 컴퓨터에서 텍스트를 가져오는 가장 빠른 방법입니다.
+Navigator 자체의 붙여넣기 키는 Navigator 안에서 복사한 텍스트에만 필요합니다.</p>
+<h3 id="밖으로-복사하기-터미널-osc-52">밖으로 복사하기: 터미널 (OSC 52)<a class="anchor" href="#%EB%B0%96%EC%9C%BC%EB%A1%9C-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0-%ED%84%B0%EB%AF%B8%EB%84%90-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator는 OSC 52라는 터미널 기능을 써서, 복사한 텍스트를 사용자의 클립보드에 넣어 달라고 로컬 터미널에 요청합니다.
+이 요청은 다른 출력과 마찬가지로 ssh 연결을 따라 내려가므로 서버에는 아무것도 필요 없습니다. 동작 여부는 <strong>로컬</strong>
+터미널에 달려 있습니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>터미널</th>
+<th>밖으로 복사</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>동작함</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>동작함(<code>clipboard_control</code>이 <code>write-clipboard</code>를 허용해야 하며, 기본값이 그렇습니다)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>동작함(<code>[terminal]</code>의 <code>osc52</code>가 <code>Disabled</code>가 아니어야 합니다)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>지원 안 됨. X11 포워딩을 쓰십시오(아래 참조)</td>
+</tr>
+<tr>
+<td>PyCharm 및 기타 JetBrains 터미널</td>
+<td>지원 안 됨</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Navigator 없이 터미널을 시험하려면 서버에서 다음을 실행한 뒤 사용자 컴퓨터에서 붙여넣어 보십시오.</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p><code>hello</code>가 붙여넣어지면 Navigator에서 밖으로 복사하는 것도 동작합니다. 그렇지 않으면 터미널이 OSC 52를 무시하는 것입니다.</p>
+<p>OSC 52로 클립보드를 <em>읽을</em> 수도 있지만, 대부분의 터미널은 거부하거나 먼저 묻습니다. 그러니 안으로 붙여넣을 때는 터미널의
+붙여넣기 키를 쓰십시오.</p>
+<h3 id="양방향-x11-포워딩">양방향: X11 포워딩<a class="anchor" href="#%EC%96%91%EB%B0%A9%ED%96%A5-x11-%ED%8F%AC%EC%9B%8C%EB%94%A9" aria-hidden="true">§</a></h3>
+<p>ssh는 서버에서 사용자 컴퓨터로 X11 연결을 실어 나를 수 있습니다. 그러면 서버에 사용자의 데스크톱으로 이어지는
+<code>DISPLAY</code>가 생기고, 서버에 있는 Navigator의 클립보드 도구가 터미널이 무엇을 지원하든 상관없이 복사에도 붙여넣기에도
+<strong>사용자의</strong> 클립보드에 닿습니다.</p>
+<p>필요한 것:</p>
+<ul>
+<li><strong>사용자 컴퓨터에</strong>: X 서버. X11 데스크톱에는 모두 있고, Wayland에서는 XWayland가 그 일을 하며 클립보드를 Wayland
+프로그램과 공유합니다.</li>
+<li><strong>서버에</strong>: <code>xclip</code>(또는 <code>xsel</code>)과 <code>xauth</code>(<code>sudo apt install xclip xauth</code> 또는 <code>sudo dnf install xclip xorg-x11-xauth</code>), 그리고 <code>/etc/ssh/sshd_config</code>의 <code>X11Forwarding yes</code>. 대부분의 배포판은 이미 이렇게 설정되어
+있습니다. <code>sudo sshd -T | grep -i x11forwarding</code>으로 확인하십시오.</li>
+</ul>
+<p>그런 다음 <strong><code>-Y</code> 옵션</strong>으로 접속하십시오.</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>처음에는 <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>가 보일 수 있습니다. 해롭지 않습니다. <code>xauth</code>가
+파일을 만들고, 메시지는 다시 나오지 않습니다. 동작하는지 확인하려면:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>같은 세션에서 <em>시스템 클립보드 사용</em>을 켠 상태로 Navigator를 시작하십시오. 그 서버에 접속할 때마다 X11을 포워딩하려면,
+사용자 컴퓨터의 <code>~/.ssh/config</code>에 다음을 추가하십시오.</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>알아 둘 점:</p>
+<ul>
+<li><strong>보안.</strong> <code>-Y</code>는 사용자의 X 세션을 서버에 믿고 맡깁니다. 접속해 있는 동안 서버의 프로그램이나 그곳의 root 권한을 가진
+누구든 사용자의 키 입력, 화면, 클립보드를 읽을 수 있습니다. 믿을 수 있는 서버에서만 쓰십시오. 일반 <code>-X</code>는 서버를
+제한하지만, 그 제한 때문에 <code>xclip</code>이 클립보드를 읽지 못해 붙여넣기가 동작하지 않을 수도 있습니다.</li>
+<li><strong>붙여넣기에 약간의 지연이 있습니다.</strong> Navigator에서 붙여넣을 때마다 서버에서 <code>xclip</code>이 시작되어 네트워크를 거쳐
+클립보드를 가져옵니다. 인터넷을 통하면 수백 밀리초가 보통입니다. 터미널의 붙여넣기 키는 이 왕복이 없습니다. 가져오는 데
+2초보다 오래 걸리면 Navigator는 포기하고 자기가 마지막으로 복사한 것을 붙여넣습니다.</li>
+<li><strong>연결을 끊으면 복사한 것이 사라질 수 있습니다.</strong> 복사한 텍스트는 서버의 <code>xclip</code>이 계속 제공하므로, 나중에 필요하면
+로그아웃하기 전에 사용자 컴퓨터의 어딘가에 붙여넣어 두십시오.</li>
+</ul>
+<h3 id="tmux나-screen-안에서">tmux나 screen 안에서<a class="anchor" href="#tmux%EB%82%98-screen-%EC%95%88%EC%97%90%EC%84%9C" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> 안에서는 <code>~/.tmux.conf</code>에 다음을 추가해 tmux가 OSC 52 복사 요청을 터미널에 넘기게 하십시오.</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 포워딩은 tmux 세션이 포워딩이 켜진 ssh 세션에서 시작된 경우에 tmux 안에서도 동작합니다. 그 전에 만든 세션이나 새
+연결에서 다시 붙인 세션은 예전 <code>DISPLAY</code>를 그대로 가지고 있습니다. 그곳에서 새 값으로 <code>export DISPLAY=...</code>를 실행하거나,
+새 tmux 창에서 Navigator를 시작하십시오.</p>
+<p>복사할 때 터미널에 이상한 문자가 찍히면, <code>NAVKIT_CLIPBOARD=off nav</code>로 Navigator를 시작해 터미널 경로를 끌 수 있습니다.</p>
+<h2 id="문제-해결">문제 해결<a class="anchor" href="#%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0" aria-hidden="true">§</a></h2>
+<p><strong>복사가 아무것도 하지 않거나, 텍스트가 다른 프로그램에 도착하지 않습니다.</strong>
+클립보드 도구가 설치되어 있지 않고, 터미널이 Navigator의 요청을 무시하는 경우입니다. <code>xclip</code>이나 <code>wl-clipboard</code>를
+설치하십시오(<a href="#%EB%B9%A0%EB%A5%B8-%EC%8B%9C%EC%9E%91">빠른 시작</a> 참조).</p>
+<p><strong>붙여넣기가 방금 다른 프로그램에서 복사한 것이 아니라 예전 텍스트를 붙여넣습니다.</strong>
+Navigator가 데스크톱 클립보드를 읽지 못해 자기가 마지막으로 복사한 것을 썼습니다. 클립보드 도구를 설치하십시오.
+Ghostty에서는 <code>clipboard-read = allow</code>를 설정해도 됩니다. 그때까지는 터미널의 붙여넣기 키(Ctrl+Shift+V)를 쓰십시오.</p>
+<p><strong>Shift+Ins가 Ctrl+V와 다른 것을 붙여넣습니다.</strong>
+터미널이 Shift+Ins를 가로채 클립보드 대신 <em>기본 선택</em>(어디서든 마지막으로 강조 표시한 텍스트)을 붙여넣었습니다.
+Ghostty에서는 위와 같이 바인딩을 해제하십시오. xfce4-terminal과 GNOME Terminal에서는 Ctrl+V를 쓰십시오.</p>
+<p><strong>어떤 키가 아무 일도 하지 않습니다.</strong>
+아마 터미널이나 데스크톱이 그 키를 가져가는 것입니다. Navigator 소스를 체크아웃해 두었다면 실제로 무엇이 도착하는지 볼 수
+있습니다.</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>키를 누르십시오. 아무것도 출력되지 않으면 터미널이 가져간 것입니다. 끝내려면 <code>q</code>를 두 번 누르십시오. 위에 나온 다른 키를
+쓰거나, 직접 키를 바인딩하십시오(다음 절).</p>
+<p><strong>ssh로 접속했을 때 복사한 텍스트가 내 컴퓨터에 도착하지 않습니다.</strong>
+서버에는 데스크톱이 없고, 로컬 터미널은 OSC 52를 무시합니다. X11 포워딩(<code>ssh -Y</code>)을 쓰거나 OSC 52를 지원하는 터미널을
+쓰십시오. <a href="#ssh%EB%A1%9C-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C">ssh로 원격 서버에서</a>를 보십시오.</p>
+<p><strong>ssh로 접속했을 때 붙여넣기에 시간이 걸립니다.</strong>
+X11 포워딩을 쓰면 붙여넣을 때마다 네트워크를 거쳐 클립보드를 가져옵니다. 사용자 컴퓨터의 텍스트는 터미널의 붙여넣기
+키(Ctrl+Shift+V)로 붙여넣으십시오. 왕복이 필요 없습니다.</p>
+<p><strong>한 터미널에서는 되는데 다른 터미널에서는 안 됩니다.</strong>
+예상된 일입니다. <a href="#%ED%84%B0%EB%AF%B8%EB%84%90%EB%B3%84-%EC%B0%B8%EA%B3%A0-%EC%82%AC%ED%95%AD">터미널별 참고 사항</a>에서 그 터미널을 확인하십시오.</p>
+<h2 id="키-바꾸기">키 바꾸기<a class="anchor" href="#%ED%82%A4-%EB%B0%94%EA%BE%B8%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>모든 키는 <strong>옵션 &gt; 구성 &gt; 키 바인딩</strong>이나 <code>~/.config/navigator/keybindings.ini</code>에서 원하는 대로 바꿀 수 있습니다.
+한 명령에 여러 키를 쉼표로 구분해 줄 수 있습니다.</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>같은 곳에서 한 키는 한 명령에만 속할 수 있습니다. 편집기에서 Ctrl+C를 다른 명령에 주려면 먼저 <code>clipboard_copy</code>에서
+빼십시오.</p>
+<p>Navigator는 처음 시작할 때 모든 기본값을 담아 파일을 쓰고, 그 뒤로는 파일에 쓰인 것을 따릅니다. 파일이 기본값이 바뀌기
+전에 만들어졌다면 예전 키가 그대로 남습니다. 키 바인딩 대화 상자에서 명령을 고르고 <strong>기본값</strong>을 누르면 새 키를 받습니다.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ko/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

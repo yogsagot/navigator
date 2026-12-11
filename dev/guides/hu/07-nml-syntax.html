@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="hu" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A .nml nyelv - Navigator</title>
+<meta name="description" content="Egy .nml dokumentum egyetlen widgetosztályt deklarál: a tulajdonságait, a gyermekeit és azok elhelyezését, valamint az eseményekre adott egysoros válaszokat. A build Pythonná alakítja (lásd...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/07-nml-syntax.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/07-nml-syntax.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/07-nml-syntax.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/07-nml-syntax.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/07-nml-syntax.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/07-nml-syntax.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/07-nml-syntax.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/07-nml-syntax.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/07-nml-syntax.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/07-nml-syntax.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/07-nml-syntax.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/07-nml-syntax.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/07-nml-syntax.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/07-nml-syntax.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/07-nml-syntax.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/07-nml-syntax.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/07-nml-syntax.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/07-nml-syntax.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/07-nml-syntax.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/07-nml-syntax.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/07-nml-syntax.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/07-nml-syntax.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/07-nml-syntax.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/07-nml-syntax.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/07-nml-syntax.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/07-nml-syntax.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/07-nml-syntax.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/07-nml-syntax.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/07-nml-syntax.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/07-nml-syntax.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/07-nml-syntax.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/07-nml-syntax.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/07-nml-syntax.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/07-nml-syntax.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/07-nml-syntax.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/07-nml-syntax.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/07-nml-syntax.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/07-nml-syntax.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/07-nml-syntax.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/07-nml-syntax.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/07-nml-syntax.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/07-nml-syntax.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/07-nml-syntax.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/07-nml-syntax.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/07-nml-syntax.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/07-nml-syntax.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/07-nml-syntax.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/07-nml-syntax.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/07-nml-syntax.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">A .nml nyelv</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../hu/index.html"><span class="hot">T</span>artalom</a>
+    <a href="../../../install/index.html"><span class="hot">T</span>elepítés</a>
+    <a href="index.html"><span class="hot">Ú</span>tmutatók</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>yelv</summary>
+      <ul class="menubox">
+<li><a href="../en/07-nml-syntax.html" lang="en">English</a></li>
+<li><a href="../lv/07-nml-syntax.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/07-nml-syntax.html" lang="ru">Русский</a></li>
+<li><a href="../he/07-nml-syntax.html" lang="he">עברית</a></li>
+<li><a href="../ar/07-nml-syntax.html" lang="ar">العربية</a></li>
+<li><a href="../ja/07-nml-syntax.html" lang="ja">日本語</a></li>
+<li><a href="../zh/07-nml-syntax.html" lang="zh">中文</a></li>
+<li><a href="../de/07-nml-syntax.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/07-nml-syntax.html" lang="fr">Français</a></li>
+<li><a href="../es/07-nml-syntax.html" lang="es">Español</a></li>
+<li><a href="../pt/07-nml-syntax.html" lang="pt">Português</a></li>
+<li><a href="../it/07-nml-syntax.html" lang="it">Italiano</a></li>
+<li><a href="../ko/07-nml-syntax.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/07-nml-syntax.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/07-nml-syntax.html" lang="uk">Українська</a></li>
+<li><a href="../pl/07-nml-syntax.html" lang="pl">Polski</a></li>
+<li><a href="../tr/07-nml-syntax.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/07-nml-syntax.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/07-nml-syntax.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/07-nml-syntax.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/07-nml-syntax.html" lang="th">ไทย</a></li>
+<li><a href="../hi/07-nml-syntax.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/07-nml-syntax.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/07-nml-syntax.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/07-nml-syntax.html" lang="ur">اردو</a></li>
+<li><a href="../cs/07-nml-syntax.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/07-nml-syntax.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/07-nml-syntax.html" lang="ro">Română</a></li>
+<li><a href="07-nml-syntax.html" lang="hu" aria-current="true">Magyar</a></li>
+<li><a href="../el/07-nml-syntax.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/07-nml-syntax.html" lang="da">Dansk</a></li>
+<li><a href="../fi/07-nml-syntax.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/07-nml-syntax.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/07-nml-syntax.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/07-nml-syntax.html" lang="bg">Български</a></li>
+<li><a href="../hr/07-nml-syntax.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/07-nml-syntax.html" lang="sr">Српски</a></li>
+<li><a href="../sl/07-nml-syntax.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/07-nml-syntax.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/07-nml-syntax.html" lang="et">Eesti</a></li>
+<li><a href="../ca/07-nml-syntax.html" lang="ca">Català</a></li>
+<li><a href="../ms/07-nml-syntax.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/07-nml-syntax.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/07-nml-syntax.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/07-nml-syntax.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/07-nml-syntax.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/07-nml-syntax.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/07-nml-syntax.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/07-nml-syntax.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/07-nml-syntax.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/07-nml-syntax.html" lang="gl">Galego</a></li>
+<li><a href="../eu/07-nml-syntax.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/07-nml-syntax.html" lang="sq">Shqip</a></li>
+<li><a href="../is/07-nml-syntax.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/07-nml-syntax.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/07-nml-syntax.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/07-nml-syntax.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/07-nml-syntax.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/07-nml-syntax.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/07-nml-syntax.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/07-nml-syntax.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/07-nml-syntax.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/07-nml-syntax.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">B</span>etűtípus</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> A rendszer rögzített szélességű betűtípusa</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Tartalom</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Tartalom">
+    <div class="frame">
+      <p class="caption">Tartalom</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Fejlesztőknek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programozási útmutatók</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Áttekintés</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Az eseményhurok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgetek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktív értékek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Események, parancsok és billentyűk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stíluslapok</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html" aria-current="page">A .nml nyelv</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#egy-teljes-dokumentum">Egy teljes dokumentum</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lexikai-szab%C3%A1lyok">Lexikai szabályok</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#importok-%C3%A9s-a-gy%C3%B6k%C3%A9rblokk">Importok és a gyökérblokk</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#gyermekek-%C3%A9s-azonos%C3%ADt%C3%B3k">Gyermekek és azonosítók</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tulajdons%C3%A1gsorok">Tulajdonságsorok</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#egyszeri-be%C3%A1ll%C3%ADt%C3%A1s-name--expression">Egyszeri beállítás: name = expression</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#deklar%C3%A1ci%C3%B3k">Deklarációk</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kezel%C5%91k">Kezelők</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#a-gyermek-be%C3%A1gyazott-alakja">A gyermek beágyazott alakja</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#style">style:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#keys">keys:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#commands">commands:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#anchors">anchors:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#when-blokkok">when blokkok</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#fenntartott-nevek">Fenntartott nevek</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#a-feliratok-le-vannak-ford%C3%ADtva">A feliratok le vannak fordítva</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponensek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Párbeszédablakok és vezérlőelemek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Ablakok és menük</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgetek Pythonból</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Az adatbázis</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Fordítás és jobbról balra írt szöveg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">A Navigator belülről</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Bővítmény írása</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Tesztelés</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Könyvtári referencia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hu" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">A .nml nyelv</h1>
+<article>
+<p>Egy <code>.nml</code> dokumentum egyetlen widgetosztályt deklarál: a tulajdonságait, a gyermekeit és azok elhelyezését, valamint
+az eseményekre adott egysoros válaszokat. A build Pythonná alakítja (lásd <a href="08-components.html">Komponensek</a>). A
+szintaxis behúzásalapú, mint a Kivyé; a modell a QML-é: widgetek fája, amelyek tulajdonságértékei naprakészen maradó
+kifejezések.</p>
+<h2 id="egy-teljes-dokumentum">Egy teljes dokumentum<a class="anchor" href="#egy-teljes-dokumentum" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: Ask for a file's new name.</span>
+<span class="nc">RenameDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The name before the rename.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">old_name</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rename"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~N~ew name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~K~eep the extension"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span> <span class="ow">in</span> <span class="n">root</span><span class="o">.</span><span class="n">old_name</span>
+</code></pre>
+<p>Fentről lefelé: Python-importok, egy <code>#:</code> dokumentációs megjegyzés, a gyökérblokk, amely megnevezi az osztályt és az
+alaposztályát, egy deklarált tulajdonság, három sor, amely az alaposztály által deklarált tulajdonságokat állítja,
+majd három gyermek, mindegyik saját blokkban.</p>
+<h2 id="lexikai-szabályok">Lexikai szabályok<a class="anchor" href="#lexikai-szab%C3%A1lyok" aria-hidden="true">§</a></h2>
+<ul>
+<li>A blokkokat behúzás hozza létre, szóközökkel. A tabulátor hiba.</li>
+<li>Az a sor, amely <code>:</code> jellel végződik, és utána nincs semmi, blokkot nyit.</li>
+<li>Egy logikai sor csak addig folytatódik, amíg egy zárójel nyitva van, ahogy Pythonban.</li>
+<li>A <code>#</code> csak akkor kezd megjegyzést, ha szóköz, a sor vége vagy <code>:</code> követi, így a <code>style:</code> blokkban a <code>#1e1e2e</code>
+szín.</li>
+<li>A közvetlenül egy deklaráció, egy tulajdonságsor vagy egy gyermek fölötti <code>#:</code> sorok annak dokumentációját adják. A
+generátor bemásolja őket az általa írt Python-kódba.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Banner</span><span class="p">:</span>
+<span class="w">    </span><span class="c1"># An ordinary comment: dropped.</span>
+<span class="w">    </span><span class="cs">#: The text shown.  Kept: it documents the property.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">message</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">message</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e1e2e</span>
+</code></pre>
+<h2 id="importok-és-a-gyökérblokk">Importok és a gyökérblokk<a class="anchor" href="#importok-%C3%A9s-a-gy%C3%B6k%C3%A9rblokk" aria-hidden="true">§</a></h2>
+<p>A dokumentum hagyományos Python <code>from ... import ...</code> sorokkal nevezi meg a típusait, amelyek szó szerint kerülnek át
+a generált modulba. Az <code>import *</code> és a <code>from __future__</code> elutasításra kerül.</p>
+<p>A gyökérblokk feje nevezi meg az osztályt. A <code>Name(Base):</code> egy importált osztályból származik; a puszta <code>Name:</code> a
+<a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> osztályból.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A window on the desktop.</span>
+<span class="nc">NotesWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Notes"</span>
+</code></pre>
+<ul>
+<li>A gyökérblokk nem kap <code>id</code> értéket: minden kifejezésben <code>root</code> a neve.</li>
+<li>Írja puszta <code>Banner:</code> alakban, soha ne <code>Banner(Widget):</code> alakban; a megnevezett alaposztályt importálni kell.</li>
+<li>Egy gyermek típusának argumentumok nélkül is példányosíthatónak kell lennie: a gyermekblokk <code>Type(parent=self)</code>
+hívássá fordul.</li>
+</ul>
+<h2 id="gyermekek-és-azonosítók">Gyermekek és azonosítók<a class="anchor" href="#gyermekek-%C3%A9s-azonos%C3%ADt%C3%B3k" aria-hidden="true">§</a></h2>
+<p>Egy blokkon belüli, nagybetűvel kezdődő fej gyermekwidget. Az <code>id</code> a gyökér attribútumává teszi, amely a dokumentum
+minden kifejezéséből és a Python-félből is elérhető.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="nc">Prompt</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~Q~uery"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">query</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">query</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">9</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>Az azonosító a dokumentumon belül egyedi, és nem takarhatja el a gyökér egy tulajdonságát (a <code>name</code> a
+<code>Widget.name</code>, ezért elutasításra kerül).</li>
+<li>Pythonban a gyermek <code>prompt.query</code>.</li>
+</ul>
+<h2 id="tulajdonságsorok">Tulajdonságsorok<a class="anchor" href="#tulajdons%C3%A1gsorok" aria-hidden="true">§</a></h2>
+<p>A <code>name: expression</code> egy tulajdonságot állít be. Az a kifejezés, amely bármi reaktívat olvas, <strong>kötéssé</strong> válik:
+újra kiértékelődik, valahányszor megváltozik, amit olvasott.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Status</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">count</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">line</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Nothing"</span> <span class="k">if</span> <span class="n">root</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="o">.</span><span class="n">count</span><span class="p">)</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">height</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</code></pre>
+<p>A kifejezésben szereplő nevek ebben a sorrendben oldódnak fel:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Név</th>
+<th>Jelentése</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>self</code></td>
+<td>az a widget, amelyen a sor áll</td>
+</tr>
+<tr>
+<td><code>parent</code></td>
+<td>a widget szülője</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>a dokumentum által deklarált komponens</td>
+</tr>
+<tr>
+<td>magának a widgetnek egy tulajdonsága (<code>width</code>, <code>text</code>)</td>
+<td>az a tulajdonság</td>
+</tr>
+<tr>
+<td>egy <code>id</code></td>
+<td>a gyökérnek az a gyermeke</td>
+</tr>
+<tr>
+<td>bármi más</td>
+<td>globális név: egy beépített név vagy egy import</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A puszta név elsősorban a widget saját tulajdonságát jelenti: egy <code>Label</code> alatt a <code>text</code> a címke felirata, még akkor
+is, ha van <code>id: text</code>. A gyermek eléréséhez írja <code>root.text</code> alakban.</p>
+<p>Az a sor, amely semmi reaktívat nem olvas, egyszerű értékadás (<code>width: 11</code>). Az a sor, amely egy importált modult
+vagy objektumot olvas (<code>SETTINGS.interface.clock</code>), kötés lesz, mert az megváltozhat.</p>
+<h2 id="egyszeri-beállítás-name--expression">Egyszeri beállítás: <code>name = expression</code><a class="anchor" href="#egyszeri-be%C3%A1ll%C3%ADt%C3%A1s-name--expression" aria-hidden="true">§</a></h2>
+<p>A <code>:</code> helyett írt <code>=</code> egyszer értékeli ki a kifejezést, a widget felépítésekor, és az eredményt adja értékül. Olyan
+tulajdonsághoz használja, amelyet később maga a widget változtat meg (egy panel útvonala, egy ablak téglalapja), amit
+egy kötés megtiltana.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: Opens at a fixed place; the user moves it afterwards.</span>
+<span class="nc">ToolWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools"</span>
+</code></pre>
+<p>Egy élő kötésre való értékadás kivételt dob, ezért azt a tulajdonságot, amelyet a navigálás változtat, nem szabad
+kötni.</p>
+<h2 id="deklarációk">Deklarációk<a class="anchor" href="#deklar%C3%A1ci%C3%B3k" aria-hidden="true">§</a></h2>
+<p>Öt direktívasor deklarál valamit a gyökér osztályán. Mind a gyökérblokk sorai.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+
+<span class="nc">Search</span><span class="p">:</span>
+<span class="w">    </span><span class="cs">#: A new reactive property, with its default.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">case_sensitive</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+
+<span class="w">    </span><span class="cs">#: A property a stylesheet sets: its default, then the other values allowed.</span>
+<span class="w">    </span><span class="kd">style_property</span><span class="w"> </span><span class="nv">icons</span><span class="p">:</span><span class="w"> </span><span class="no">auto</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="no">none</span>
+
+<span class="w">    </span><span class="cs">#: Another name for a child's property, read and written through.</span>
+<span class="w">    </span><span class="kd">alias</span><span class="w"> </span><span class="nv">query</span><span class="p">:</span><span class="w"> </span><span class="n">entry</span><span class="o">.</span><span class="n">value</span>
+
+<span class="w">    </span><span class="cs">#: Override a plain class attribute the base already has.</span>
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">default_height</span><span class="p">:</span> <span class="mi">1</span>
+
+<span class="w">    </span><span class="cs">#: An event class this component emits, created in the generated module.</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Submitted</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+</code></pre>
+<ul>
+<li>A <code>property</code> értékei kifejezések; a típus az alapértékből következik.</li>
+<li>A <code>style_property</code> értékei stíluslap-értékek, nem Python: <code>auto | none</code>, <code>0</code>, <code>true</code>.</li>
+<li>Az <code>alias</code> célja <code>id.attribute</code>, egyetlen szint mélységben. Az álnéven keresztül hozzárendelt kötés az álnevet
+definiáló widgethez képest értékelődik ki.</li>
+<li>A <code>class</code> csak olyan attribútumot nevezhet meg, amely az alaposztályban már megvan, és értéke csak az importokat
+használhatja.</li>
+<li>Az <code>event Submitted</code> egy <code>emits</code> bejegyzést és egy kezelőnevet ad az osztálynak: <code>on_submitted</code>. Azt az
+eseményt, amelyet a Python-fél bocsát ki, Pythonban kell deklarálni, soha nem mindkét helyen.</li>
+</ul>
+<h2 id="kezelők">Kezelők<a class="anchor" href="#kezel%C5%91k" aria-hidden="true">§</a></h2>
+<p>Egy widgeten az <code>on_&lt;event&gt;: statement</code> egysoros kezelő. Egyetlen argumentuma az <code>event</code>; mindig elfogyasztja az
+eseményt. Az <code>await</code> megengedett.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">AskDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Picked</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">pick</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~P~ick"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="k">await</span> <span class="n">root</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">Picked</span><span class="p">())</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">later</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~L~ater"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"later"</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>Egy sor csak olyan eseményt kezelhet, amelyet a widget osztálya kibocsát (a <code>Button</code> <code>ClickEvent</code> eseményt
+bocsát ki, ezért <code>on_click</code>).</li>
+<li>Ami egy utasításnál hosszabb, az a Python-fél metódusa, amelyet a sor meghív.</li>
+<li>Ha egy kezelőből párbeszédablakot indít, adja át a <code>spawn</code> hívásnak: <code>on_click: root.spawn(root.edit_link())</code>.
+Kezelőn belül soha ne várjon (<code>await</code>) egy párbeszédablakra.</li>
+</ul>
+<p>Minden <code>id</code> értékkel rendelkező gyermek kap egy <code>on_&lt;id&gt;_&lt;event&gt;</code> metódust is minden eseményhez, amelyet az osztálya
+kibocsát. A generált változat nem csinál semmit; írja felül a Python-félben:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">PathDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># path_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PathDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_browse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">browse</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">browse</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<p>Az adott gyermeken egy kifejezett <code>on_click:</code> sor felváltja az <code>on_browse_click</code> útvonalat.</p>
+<h2 id="a-gyermek-beágyazott-alakja">A gyermek beágyazott alakja<a class="anchor" href="#a-gyermek-be%C3%A1gyazott-alakja" aria-hidden="true">§</a></h2>
+<p>Egy gyermek feje kulcsszavas argumentumként is hordozhatja a tulajdonságait. Mindegyik azzá a tulajdonságsorrá válik,
+amelyet képvisel, így az eredmény ugyanaz, mint a blokkos alaké. Utána még következhet törzs.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">ViewerWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~V~iew'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">view_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"What the viewer shows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-Z'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close this window"</span>
+</code></pre>
+<p>A fejben nem megengedett: <code>id=</code>, <code>on_*=</code> és a blokkok (<code>style</code>, <code>keys</code>, <code>anchors</code>, <code>when</code>). A gyökérblokknak nincs
+beágyazott alakja.</p>
+<h2 id="style"><code>style:</code><a class="anchor" href="#style" aria-hidden="true">§</a></h2>
+<p>Bármely widgeten a <code>style:</code> blokk egy stíluslap-deklarációkészlet, amely csak arra a widgetre vonatkozik. Build
+időben ellenőrzésre kerül; a <code>$variables</code> a program futásakor oldódnak fel. Lásd <a href="06-stylesheets.html">Stíluslapok</a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Footer</span><span class="p">:</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$dialog-bg</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ready"</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span>
+<span class="w">            </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</code></pre>
+<h2 id="keys"><code>keys:</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h2>
+<p>Csak a gyökéren: a komponens billentyűtáblája, billentyűleírásból parancsba.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">LogWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+<span class="w">        </span><span class="ss">f5</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="ss">ctrl+k z</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+</code></pre>
+<p>A <code>ctrl+k z</code> akkord: két egymás utáni billentyű. Lásd <a href="05-events-commands-keys.html">Események, parancsok és billentyűk</a>.</p>
+<h2 id="commands"><code>commands:</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h2>
+<p>Csak a gyökéren: a komponens által kezelt parancsok, mindegyik egy utasítással. Egy parancs alatti <code>enabled:</code> és
+<code>checked:</code> sor megmondja, mikor futhat, és hogy a menü kipipálja-e.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Clear</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">EditorWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">commands</span><span class="p">:</span>
+<span class="w">        </span><span class="na">ZoomWindow</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">toggle_zoom</span><span class="p">()</span>
+<span class="w">            </span><span class="na">checked</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">zoomed</span>
+<span class="w">        </span><span class="na">Clear</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">            </span><span class="na">enabled</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">!=</span> <span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>Minden sor arra a metódusra fordul, amelyhez a parancs megérkezik (<code>on_zoom_window</code>, <code>on_clear</code>). Az a kezelő,
+amelynek egynél több utasítás kell, vagy el kell utasítania a parancsot, Pythonban marad.</p>
+<h2 id="anchors"><code>anchors:</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h2>
+<p>Hol helyezkedik el egy widget, élekkel kifejezve. A build <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code> kötésekké alakítja őket.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Picker</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">heading</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">top</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick one"</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">below</span><span class="p">:</span><span class="w"> </span><span class="n">heading</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">ok</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">center</span><span class="p">:</span><span class="w"> </span><span class="n">horizontal</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"O~K~"</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kulcs</th>
+<th>Jelentése</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>left</code>, <code>top</code></td>
+<td>távolság a szülő kezdő élétől</td>
+</tr>
+<tr>
+<td><code>right</code>, <code>bottom</code></td>
+<td>távolság a szülő záró élétől; önmagában a widget megtartja a méretét</td>
+</tr>
+<tr>
+<td><code>after: id + gap</code>, <code>below: id + gap</code></td>
+<td>ennyivel egy testvér záró éle után</td>
+</tr>
+<tr>
+<td><code>before: id + gap</code>, <code>above: id + gap</code></td>
+<td>ennyivel egy testvér kezdő éle előtt</td>
+</tr>
+<tr>
+<td>egy kezdő és egy záró él ugyanazon a tengelyen</td>
+<td>kifeszítés a kettő között</td>
+</tr>
+<tr>
+<td><code>fill: N</code></td>
+<td>mind a négy távolság</td>
+</tr>
+<tr>
+<td><code>center: horizontal</code>, <code>vertical</code>, <code>both</code></td>
+<td>középre igazítva a szülőben</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Egy horgonyzott oldalt nem lehet tulajdonságsorként is megadni. Egy elrendezés gyermekeit az elrendezés helyezi el, és
+nem kapnak horgonyokat.</p>
+<h2 id="when-blokkok"><code>when</code> blokkok<a class="anchor" href="#when-blokkok" aria-hidden="true">§</a></h2>
+<p>A <code>when CONDITION:</code> olyan tulajdonságsorokat (és legfeljebb egy <code>anchors:</code> blokkot) tartalmaz, amelyek a widget saját
+sorait helyettesítik, amíg a feltétel teljesül. Minden sort, amelyet helyettesít, rajta kívül is meg kell adni.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="nc">Choice</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ode"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">mode</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mode</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">            </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span>
+<span class="w">            </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~F~ast"</span><span class="p">,</span> <span class="s2">"~S~afe"</span><span class="p">]</span>
+</code></pre>
+<p>Több <code>when</code> blokk esetén az első nyer, amelynek feltétele teljesül.</p>
+<h2 id="fenntartott-nevek">Fenntartott nevek<a class="anchor" href="#fenntartott-nevek" aria-hidden="true">§</a></h2>
+<ul>
+<li>A <code>self</code>, <code>root</code>, <code>parent</code> és <code>event</code> minden kifejezésben jelent valamit; egyetlen azonosító, tulajdonság vagy
+import sem viselheti ezeket a neveket.</li>
+<li>A <code>when</code> kulcsszó; egyetlen tulajdonság vagy azonosító sem nevezhető így.</li>
+<li>Minden, amit a generátor saját magának ír, <code>_</code> jellel kezdődik, így minden más név szabad.</li>
+</ul>
+<h2 id="a-feliratok-le-vannak-fordítva">A feliratok le vannak fordítva<a class="anchor" href="#a-feliratok-le-vannak-ford%C3%ADtva" aria-hidden="true">§</a></h2>
+<p>A <code>text</code>, <code>title</code>, <code>label_text</code>, <code>items</code> vagy <code>prompt</code> tulajdonságnak adott sztringliterál automatikusan
+lefordításra kerül, és követi a nyelv váltását. Más tulajdonságok sztringjei (<code>key:</code>, <code>history_id:</code>) nevek, és úgy
+maradnak, ahogy írták őket. Lásd <a href="13-i18n.html">Fordítás és jobbról balra írt szöveg</a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../hu/index.html" data-key="F1"><span class="key">1</span>Súgó</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Telepítés</a>
+<a href="06-stylesheets.html" data-key="F3" rel="previous"><span class="key">3</span>Előző</a>
+<a href="08-components.html" data-key="F4" rel="next"><span class="key">4</span>Következő</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/hu/07-nml-syntax.md" data-key="F8" rel="noopener"><span class="key">8</span>Forráskód</a>
+</footer>
+</body>
+</html>

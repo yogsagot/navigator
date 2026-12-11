@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="sv" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiera och klistra in i Navigator - Navigator</title>
+<meta name="description" content="Att kopiera och klistra in i ett terminalprogram är inte så enkelt som det verkar. Navigator har inget eget fönster och kan därför inte tala direkt med skrivbordets urklipp, som en grafisk...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiera och klistra in i Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">I</span>nnehåll</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstallation</a>
+    <a href="../dev/guides/sv/index.html"><span class="hot">G</span>uider</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferens</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>pråk</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="clipboard.html" lang="sv" aria-current="true">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">T</span>ypsnitt</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets typsnitt med fast bredd</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Innehåll</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Innehåll">
+    <div class="frame">
+      <p class="caption">Innehåll</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Hjälp för Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Filer och kataloger</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Filåtgärder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkiv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Jämföra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Katalogträd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Andra platser än disken</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Arbeta som root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Anslutningar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Bokmärken</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Titta på filer och ändra dem</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Visaren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redigeraren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makron</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Arbeta med Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Kommandoraden och konsolen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Starta Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Fönster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialogrutor</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopiera och klistra in</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#snabbstart">Snabbstart</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tangenter">Tangenter</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#musen-och-den-prim%C3%A4ra-markeringen">Musen och den primära markeringen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminalens-egen-inklistring">Terminalens egen inklistring</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#inst%C3%A4llningen-anv%C3%A4nd-systemets-urklipp">Inställningen ”Använd systemets urklipp”</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#om-olika-terminaler">Om olika terminaler</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#utan-urklippsverktyg">Utan urklippsverktyg</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#p%C3%A5-en-fj%C3%A4rrserver-%C3%B6ver-ssh">På en fjärrserver över ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#fels%C3%B6kning">Felsökning</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%C3%A4ndra-tangenterna">Ändra tangenterna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Inställningar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tangenter och färger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Användarmenyn och filassociationer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Tillägg</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Verktyg</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkylatorn</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Verktyg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Spelet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Hjälp om hjälpen</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Tillägg</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Förhandsvisning bredvid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Katalogstorlekar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Kryptering</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Processlista</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekt</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Språkservrar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Tjänster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sv" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiera och klistra in i Navigator</h1>
+<article>
+<p>Att kopiera och klistra in i ett terminalprogram är inte så enkelt som det verkar. Navigator har inget eget fönster
+och kan därför inte tala direkt med skrivbordets urklipp, som en grafisk redigerare kan. Det finns två vägar dit:</p>
+<ul>
+<li><strong>Ett litet urklippsverktyg</strong> installerat på datorn (<code>xclip</code> eller <code>xsel</code> under X11, <code>wl-clipboard</code> under Wayland).
+Navigator lämnar texten till verktyget, och verktyget lägger den i urklipp. Det här är det pålitliga sättet.</li>
+<li><strong>Terminalen.</strong> Navigator kan be terminalen att lägga text i urklipp eller att läsa tillbaka den. Vissa terminaler
+gör det, vissa frågar dig först och vissa struntar helt i begäran.</li>
+</ul>
+<p>Dessutom behåller terminaler vissa tangenter för egen del, så en tangent som kopierar i en terminal kanske aldrig når
+Navigator i en annan. Den här guiden förklarar vad som fungerar var, och hur du ställer in allt så att det bara
+fungerar.</p>
+<h2 id="snabbstart">Snabbstart<a class="anchor" href="#snabbstart" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Installera ett urklippsverktyg.</strong> Ta reda på vilken sorts skrivbordssession du kör:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Installera sedan verktyget för den:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> fungerar lika bra som <code>xclip</code>; du behöver bara ett av dem.</p>
+</li>
+<li>
+<p><strong>Använd Ctrl+C, Ctrl+X och Ctrl+V i redigeraren.</strong> De fungerar i alla terminaler som har provats hittills.</p>
+</li>
+<li>
+<p><strong>Om du använder Ghostty</strong>, lägg till de här raderna i <code>~/.config/ghostty/config</code> (eller <code>config.ghostty</code>) och
+starta om Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Det är allt de flesta behöver. Resten av guiden är detaljerna bakom. Kör du Navigator på en server över ssh? Se
+<a href="#p%C3%A5-en-fj%C3%A4rrserver-%C3%B6ver-ssh">På en fjärrserver över ssh</a>.</p>
+<h2 id="tangenter">Tangenter<a class="anchor" href="#tangenter" aria-hidden="true">§</a></h2>
+<p>Tangenterna beror på var i Navigator du befinner dig.</p>
+<h3 id="i-redigeraren-f4">I redigeraren (F4)<a class="anchor" href="#i-redigeraren-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>För att</th>
+<th>Tryck på</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiera</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins eller Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Klippa ut</td>
+<td><strong>Ctrl+X</strong>, Shift+Del eller Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Klistra in</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins eller Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Ta bort det markerade blocket utan att kopiera det</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Alla fyra finns också överst i menyn <strong>Editor</strong> (på menyraden medan en redigerare är aktiv).</p>
+<p>Kopiera och Klipp ut verkar på det markerade blocket. Markera ett block genom att hålla ned Shift medan du flyttar
+markören, eller genom att dra med musen.</p>
+<p>Det finns tre uppsättningar tangenter eftersom ingen enskild uppsättning fungerar överallt:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> är de ursprungliga tangenterna från DOS Navigator. Vissa terminaler behåller
+Ctrl+Ins och Shift+Ins för egen del (se <a href="#om-olika-terminaler">Om olika terminaler</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> är de tangenter som alla andra program använder.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> är en reservuppsättning, ifall terminalen eller skrivbordet tar de två
+andra.</li>
+</ul>
+<blockquote>
+<p><strong>Kommer du från DOS Navigator?</strong> Dess redigerare använde Ctrl+C, Ctrl+X och Ctrl+V för Page Down, markören nedåt
+och växling mellan infogning och överskrivning (WordStar-tangenter). Navigator använder dem för urklipp i stället.
+PgDn, Down och Ins gör fortfarande de sakerna. De andra WordStar-tangenterna (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S och
+så vidare) är inte heller bundna som standard; läs in <code>keybindings_wordstar.ini</code> från <em>Alternativ &gt; Konfiguration &gt;
+Tangentbindningar &gt; Läs in</em> för att få tillbaka dem, eller <code>keybindings_dn151.ini</code> för att också få DN:s Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="i-dialogrutornas-inmatningsrader-och-på-kommandoraden">I dialogrutornas inmatningsrader och på kommandoraden<a class="anchor" href="#i-dialogrutornas-inmatningsrader-och-p%C3%A5-kommandoraden" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>För att</th>
+<th>Tryck på</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiera</td>
+<td>Ctrl+Ins: kopierar markeringen, eller hela raden om inget är markerat. Ctrl+C kopierar en markering.</td>
+</tr>
+<tr>
+<td>Klippa ut</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Klistra in</td>
+<td>Shift+Ins eller Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Markera text på en rad genom att hålla ned Shift och flytta markören, eller genom att dra med musen.</p>
+<p>På kommandoraden under panelerna <strong>går Ctrl+E och Ctrl+X bakåt och framåt i kommandohistoriken</strong>, så Ctrl+X klipper
+inte ut där.</p>
+<h3 id="i-konsolen-ctrlo">I konsolen (Ctrl+O)<a class="anchor" href="#i-konsolen-ctrlo" aria-hidden="true">§</a></h3>
+<p>Markera text genom att dra med musen, eller dubbelklicka på ett ord. Sedan:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>För att</th>
+<th>Tryck på</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiera</td>
+<td>Ctrl+Ins, eller Ctrl+C när inget program körs</td>
+</tr>
+<tr>
+<td>Klistra in</td>
+<td>Terminalens egen tangent för att klistra in (oftast Ctrl+Shift+V), eller ett mittenklick</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>När ett program körs i konsolen går Ctrl+C till det programmet (oftast för att stoppa det), som man kan vänta sig.
+Text som du klistrar in går också till programmet som körs.</p>
+<h3 id="andra-sätt-att-kopiera">Andra sätt att kopiera<a class="anchor" href="#andra-s%C3%A4tt-att-kopiera" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkylator</strong>: knappen <em>Kopiera</em> (Classic) och <em>Kalkylator &gt; Kopiera</em> (alla varianter) lägger resultatet i
+urklipp.</li>
+<li><strong>Skärmklipp</strong> (Alt+Shift+Ins): flytta området och ändra dess storlek med pilarna och Shift+pilarna, och tryck
+sedan på Enter för att kopiera den delen av skärmen som text -- eller dra ut området med musen, så kopieras det när
+du släpper. Esc eller ett högerklick avslutar utan att kopiera.</li>
+<li><strong>Kolumnsumma</strong> (Alt+Ins i redigeraren, med vertikala block påslagna): summerar talen i den markerade kolumnen och
+lägger summan i urklipp.</li>
+</ul>
+<h2 id="musen-och-den-primära-markeringen">Musen och den primära markeringen<a class="anchor" href="#musen-och-den-prim%C3%A4ra-markeringen" aria-hidden="true">§</a></h2>
+<p>I Linux finns det egentligen två urklipp:</p>
+<ul>
+<li><strong>urklipp</strong>, som fylls av Kopiera och läses av Klistra in;</li>
+<li>den <strong>primära markeringen</strong>, som fylls bara genom att text markeras och klistras in med musens mittenknapp.</li>
+</ul>
+<p>Navigator följer samma konvention. När du drar över text i redigeraren, konsolen eller en inmatningsrad blir den
+den primära markeringen, och ett <strong>mittenklick</strong> klistrar in den primära markeringen. Ett <strong>dubbelklick</strong> markerar
+ett ord.</p>
+<p>Eftersom Navigator själv använder musen kan du inte nå terminalens egen musmarkering medan Navigator körs. Vill du
+ändå använda den (för att markera text på terminalens sätt, eller nå dess högerklicksmeny), <strong>håll ned Shift</strong>
+medan du drar eller klickar. Det fungerar i de flesta terminaler.</p>
+<h2 id="terminalens-egen-inklistring">Terminalens egen inklistring<a class="anchor" href="#terminalens-egen-inklistring" aria-hidden="true">§</a></h2>
+<p>Terminalen har en egen tangent för att klistra in, oftast <strong>Ctrl+Shift+V</strong>, och ett alternativ för att klistra in i
+sin meny. Den inklistringen görs av terminalen: den skriver in skrivbordets urklipp i Navigator som om du hade skrivit
+det själv. Den fungerar oavsett Navigators inställningar och oavsett om ett urklippsverktyg är installerat.</p>
+<p>Det är därför det kan gå bra att klistra in text som kopierats i ett annat program, medan det inte går att kopiera
+<em>ut ur</em> Navigator: den första riktningen är terminalens uppgift, den andra är Navigators.</p>
+<h2 id="inställningen-använd-systemets-urklipp">Inställningen ”Använd systemets urklipp”<a class="anchor" href="#inst%C3%A4llningen-anv%C3%A4nd-systemets-urklipp" aria-hidden="true">§</a></h2>
+<p><strong>Alternativ &gt; Konfiguration &gt; Systeminställningar &gt; Använd systemets urklipp</strong></p>
+<ul>
+<li><strong>På</strong> (standard): Kopiera lägger text i skrivbordets urklipp, så att andra program kan klistra in den, och
+Klistra in läser skrivbordets urklipp.</li>
+<li><strong>Av</strong>: Navigator har ett eget privat urklipp, som DOS Navigator hade. Inget du kopierar lämnar Navigator.
+Terminalens egen inklistring (Ctrl+Shift+V) hämtar fortfarande in det som finns i skrivbordets urklipp.</li>
+</ul>
+<p>Navigator behåller alltid en egen kopia av det senaste du kopierade, hur detta än är inställt.</p>
+<h2 id="om-olika-terminaler">Om olika terminaler<a class="anchor" href="#om-olika-terminaler" aria-hidden="true">§</a></h2>
+<p>Vissa terminaler behåller tangenter för egen del innan Navigator ens ser dem, och de skiljer sig åt i om de låter ett
+program använda urklipp.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Tar för egen del</th>
+<th>Låter Navigator använda urklipp</th>
+<th>Vad du gör</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiera: ja. Klistra in: frågar dig först</td>
+<td>Ta bort bindningarna (nedan)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (kan inte ändras)</td>
+<td>Nej</td>
+<td>Installera ett urklippsverktyg; använd Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm och andra JetBrains-terminaler</strong></td>
+<td>–</td>
+<td>Nej</td>
+<td>Installera ett urklippsverktyg</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Som standard använder Ghostty <strong>Ctrl+Ins</strong> för att kopiera sin egen markering och <strong>Shift+Ins</strong> för att klistra in
+den primära markeringen, så de tangenterna når aldrig Navigator. Ghostty använder också Shift+PgUp, Shift+PgDn,
+Shift+Home och Shift+End för att rulla, vilket redigeraren behöver för att markera text. Lägg till detta i Ghosttys
+konfigurationsfil och starta om Ghostty (stäng alla fönster; en ny flik räcker inte):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Du kan fortfarande kopiera och klistra in i själva Ghostty med Ctrl+Shift+C och Ctrl+Shift+V.</p>
+<p>Ghostty ber om lov innan ett program får <em>läsa</em> urklipp. Om du inte har något urklippsverktyg installerat väntar
+Navigator inte på ditt svar utan klistrar in sin egen senaste kopia i stället. För att låta Navigator läsa urklipp
+utan att fråga, lägg till:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Kör <code>ghostty +list-keybinds --default</code> för att se vilka tangenter Ghostty binder.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>De här terminalerna bygger alla på samma bibliotek (VTE), som själv hanterar <strong>Ctrl+Ins</strong> (kopiera) och
+<strong>Shift+Ins</strong> (klistra in den primära markeringen). Det finns ingen inställning som ger tillbaka de tangenterna, så
+använd <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (eller Ctrl+Alt+C / X / V) i stället.</p>
+<p>De struntar också i ett programs begäran om att använda urklipp, så <strong>ett urklippsverktyg krävs</strong> för att kopiera ut
+ur Navigator.</p>
+<p>I <strong>xfce4-terminal</strong> ska du också öppna <em>Edit &gt; Preferences &gt; Advanced</em> och slå på <strong>Disable all menu access keys</strong>
+och <strong>Disable menu shortcut key</strong>. Annars öppnar terminalen sina egna menyer på Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H och F10, som Navigator använder. Det har inget med urklipp att göra, men det är nästa sak du skulle stöta på.</p>
+<h3 id="pycharm-och-andra-jetbrains-ideer">PyCharm och andra JetBrains-IDE:er<a class="anchor" href="#pycharm-och-andra-jetbrains-ideer" aria-hidden="true">§</a></h3>
+<p>Den inbyggda terminalen struntar i ett programs begäran om att använda urklipp, så installera ett urklippsverktyg.
+Med <em>Använd systemets urklipp</em> avslaget fungerar kopiering och inklistring inuti Navigator utan något.</p>
+<h2 id="utan-urklippsverktyg">Utan urklippsverktyg<a class="anchor" href="#utan-urklippsverktyg" aria-hidden="true">§</a></h2>
+<p>Navigator fungerar även utan ett installerat urklippsverktyg:</p>
+<ul>
+<li>Kopiera och klistra in <strong>inuti Navigator</strong> fungerar. När skrivbordets urklipp inte kan läsas klistrar Navigator in
+sin egen senaste kopia. Första gången det händer föreslår ett meddelande att du installerar ett urklippsverktyg.</li>
+<li>Att kopiera <strong>ut ur Navigator</strong> till andra program fungerar bara om terminalen godtar begäran (Ghostty gör det;
+xfce4-terminal, GNOME Terminal och PyCharm gör det inte).</li>
+<li>Att klistra in <strong>i Navigator</strong> från andra program fungerar alltid med terminalens egen tangent för att klistra in
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Haken är att Navigators Klistra in då kan klistra in det <em>du senast kopierade i Navigator</em>, inte det du sedan dess har
+kopierat i ett annat program.</p>
+<h2 id="på-en-fjärrserver-över-ssh">På en fjärrserver över ssh<a class="anchor" href="#p%C3%A5-en-fj%C3%A4rrserver-%C3%B6ver-ssh" aria-hidden="true">§</a></h2>
+<p>När du kör Navigator på en annan dator över ssh körs Navigator <em>där</em>, men det urklipp du vill nå finns på <em>din</em>
+dator. Ett urklippsverktyg på servern kan inte hjälpa på egen hand: servern har inget skrivbord, så <code>xclip</code> där har
+ingenstans att lägga texten. Det finns tre sätt att överbrygga klyftan, och du kan använda flera av dem.</p>
+<p><strong>Att kopiera och klistra in inuti Navigator fungerar alltid</strong>, vad du än ställer in. När urklipp på din dator inte
+kan nås klistrar Navigator in sin egen senaste kopia.</p>
+<h3 id="klistra-in-terminalens-tangent-för-att-klistra-in">Klistra in: terminalens tangent för att klistra in<a class="anchor" href="#klistra-in-terminalens-tangent-f%C3%B6r-att-klistra-in" aria-hidden="true">§</a></h3>
+<p>Terminalens egen inklistring (oftast <strong>Ctrl+Shift+V</strong>, eller dess meny) skriver in ditt lokala urklipp i
+ssh-sessionen. Den kräver ingen inställning och är det snabbaste sättet att hämta in text från din dator, eftersom
+inget behöver gå tillbaka för att hämta den. Navigators egna tangenter för att klistra in behövs bara för text som
+du kopierat inuti Navigator.</p>
+<h3 id="kopiera-ut-terminalen-osc-52">Kopiera ut: terminalen (OSC 52)<a class="anchor" href="#kopiera-ut-terminalen-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator ber din lokala terminal att lägga kopierad text i urklipp, med en terminalfunktion som kallas OSC 52.
+Begäran går ned genom ssh-anslutningen som all annan utdata, så den kräver inget på servern. Om det fungerar beror på
+din <strong>lokala</strong> terminal:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Kopiera ut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Fungerar</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Fungerar (<code>clipboard_control</code> måste tillåta <code>write-clipboard</code>, vilket det gör som standard)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Fungerar (<code>osc52</code> i <code>[terminal]</code> får inte vara <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Stöds inte; använd X11-vidarebefordran (nedan)</td>
+</tr>
+<tr>
+<td>PyCharm och andra JetBrains-terminaler</td>
+<td>Stöds inte</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>För att prova terminalen utan Navigator, kör detta på servern och klistra sedan in på din dator:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Om <code>hello</code> kommer fram fungerar kopiering ut ur Navigator också. Om inte, struntar terminalen i OSC 52.</p>
+<p>OSC 52 kan också <em>läsa</em> urklipp, men de flesta terminaler vägrar eller frågar dig först, så använd terminalens
+tangent för att klistra in när du hämtar in text.</p>
+<h3 id="åt-båda-hållen-x11-vidarebefordran">Åt båda hållen: X11-vidarebefordran<a class="anchor" href="#%C3%A5t-b%C3%A5da-h%C3%A5llen-x11-vidarebefordran" aria-hidden="true">§</a></h3>
+<p>ssh kan föra X11-anslutningar från servern tillbaka till din dator. Servern får då en <code>DISPLAY</code> som leder till ditt
+skrivbord, och Navigators urklippsverktyg på servern når <strong>ditt</strong> urklipp, både för att kopiera och för att klistra
+in, oavsett vad terminalen stöder.</p>
+<p>Du behöver:</p>
+<ul>
+<li><strong>På din dator</strong>: en X-server. Varje X11-skrivbord har en; under Wayland gör XWayland jobbet och delar urklipp med
+Wayland-program.</li>
+<li><strong>På servern</strong>: <code>xclip</code> (eller <code>xsel</code>) och <code>xauth</code> (<code>sudo apt install xclip xauth</code>, eller <code>sudo dnf install xclip xorg-x11-xauth</code>), och <code>X11Forwarding yes</code> i <code>/etc/ssh/sshd_config</code>, vilket de flesta distributioner redan har
+ställt in. Kontrollera med <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Anslut sedan med <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Första gången kan du se <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Det är ofarligt: <code>xauth</code>
+skapar filen och meddelandet kommer inte tillbaka. För att kontrollera att det fungerar:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Starta Navigator från samma session, med <em>Använd systemets urklipp</em> påslaget. För att vidarebefordra X11 varje gång
+du ansluter till den servern, lägg till detta i <code>~/.ssh/config</code> på din dator:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Bra att veta:</p>
+<ul>
+<li><strong>Säkerhet.</strong> <code>-Y</code> anförtror servern din X-session: ett program på den, eller vem som helst med root där, kan läsa
+dina tangenttryckningar, din skärm och ditt urklipp medan du är ansluten. Använd det bara med servrar du litar på.
+Vanliga <code>-X</code> begränsar servern, men begränsningen kan också hindra <code>xclip</code> från att läsa ditt urklipp, så
+inklistring kanske inte fungerar.</li>
+<li><strong>Inklistring tar en kort stund.</strong> Varje inklistring i Navigator startar <code>xclip</code> på servern, som hämtar ditt
+urklipp över nätverket. Några hundra millisekunder är normalt över internet. Terminalens tangent för att klistra in
+slipper resan fram och tillbaka. Om hämtningen tar längre tid än 2 sekunder ger Navigator upp och klistrar in sin
+egen senaste kopia.</li>
+<li><strong>En kopia kan försvinna när du kopplar från.</strong> <code>xclip</code> fortsätter att leverera kopierad text från servern, så
+klistra in den någonstans på din dator innan du loggar ut om du behöver den efteråt.</li>
+</ul>
+<h3 id="i-tmux-eller-screen">I tmux eller screen<a class="anchor" href="#i-tmux-eller-screen" aria-hidden="true">§</a></h3>
+<p>I <strong>tmux</strong> låter du tmux skicka vidare OSC 52-begäranden om kopiering till terminalen genom att lägga till detta i
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11-vidarebefordran fungerar i tmux så länge tmux-sessionen startades från en ssh-session med vidarebefordran. En
+session som skapades tidigare, eller som återansluts från en ny anslutning, behåller den gamla <code>DISPLAY</code>. Kör
+<code>export DISPLAY=...</code> med det nya värdet där, eller starta Navigator i ett nytt tmux-fönster.</p>
+<p>Om en terminal skriver ut skräp när du kopierar kan du stänga av vägen genom terminalen genom att starta Navigator
+med <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="felsökning">Felsökning<a class="anchor" href="#fels%C3%B6kning" aria-hidden="true">§</a></h2>
+<p><strong>Kopiera gör ingenting, eller texten kommer inte fram i andra program.</strong>
+Inget urklippsverktyg är installerat, och terminalen struntar i Navigators begäran. Installera <code>xclip</code> eller
+<code>wl-clipboard</code> (se <a href="#snabbstart">Snabbstart</a>).</p>
+<p><strong>Klistra in klistrar in gammal text, inte det jag just kopierade i ett annat program.</strong>
+Navigator kunde inte läsa skrivbordets urklipp och använde sin egen senaste kopia. Installera ett urklippsverktyg. I
+Ghostty kan du också ställa in <code>clipboard-read = allow</code>. Till dess kan du använda terminalens tangent för att klistra
+in (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins klistrar in något annat än Ctrl+V.</strong>
+Terminalen fångade Shift+Ins och klistrade in den <em>primära markeringen</em> (den text du senast markerade någonstans) i
+stället för urklipp. I Ghostty tar du bort bindningen som visas ovan. I xfce4-terminal och GNOME Terminal använder du
+Ctrl+V.</p>
+<p><strong>En tangent gör ingenting alls.</strong>
+Terminalen eller skrivbordet behåller troligen den tangenten. Från en utcheckning av Navigators källkod kan du se vad
+som faktiskt kommer fram:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Tryck på tangenten. Om inget skrivs ut behöll terminalen den. Tryck på <code>q</code> två gånger för att avsluta. Använd en
+annan av tangenterna ovan, eller bind en egen (nästa avsnitt).</p>
+<p><strong>Över ssh når kopierad text aldrig min dator.</strong>
+Servern har inget skrivbord, och din lokala terminal struntar i OSC 52. Använd X11-vidarebefordran (<code>ssh -Y</code>), eller
+en terminal som stöder OSC 52; se <a href="#p%C3%A5-en-fj%C3%A4rrserver-%C3%B6ver-ssh">På en fjärrserver över ssh</a>.</p>
+<p><strong>Över ssh tar inklistring en stund.</strong>
+Med X11-vidarebefordran hämtar varje inklistring ditt urklipp över nätverket. Använd terminalens tangent för att
+klistra in (Ctrl+Shift+V) för text från din dator; den behöver inte resan fram och tillbaka.</p>
+<p><strong>Det fungerar i en terminal men inte i en annan.</strong>
+Det är väntat. Slå upp den terminalen i <a href="#om-olika-terminaler">Om olika terminaler</a>.</p>
+<h2 id="ändra-tangenterna">Ändra tangenterna<a class="anchor" href="#%C3%A4ndra-tangenterna" aria-hidden="true">§</a></h2>
+<p>Varje tangent kan du ändra i <strong>Alternativ &gt; Konfiguration &gt; Tangentbindningar</strong>, eller i
+<code>~/.config/navigator/keybindings.ini</code>. Ett kommando kan ha flera tangenter, åtskilda med kommatecken:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>En tangent kan bara höra till ett kommando på samma ställe. För att ge Ctrl+C till något annat i redigeraren måste du
+först ta bort den från <code>clipboard_copy</code>.</p>
+<p>Navigator skriver filen med alla sina standardvärden när det startar första gången, och behåller det som står där. Om
+din fil är äldre än en ändring av standardvärdena behåller den dina gamla tangenter. Välj kommandot i dialogrutan
+<em>Tangentbindningar</em> och tryck på <strong>Standard</strong> för att ta de nya.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Hjälp</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Installation</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Föregående</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Nästa</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sv/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Källkod</a>
+</footer>
+</body>
+</html>

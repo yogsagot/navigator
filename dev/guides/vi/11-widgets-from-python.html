@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="vi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widget từ Python - Navigator</title>
+<meta name="description" content="Mọi thứ đánh dấu làm được đều có thể làm bằng Python: đánh dấu chỉ sinh ra mã Python. Trang này dựng, thay đổi, ràng buộc, tìm, đưa tiêu điểm tới và gỡ bỏ widget trong mã, và tổng kết những quy...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/vi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/11-widgets-from-python.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/11-widgets-from-python.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/11-widgets-from-python.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/11-widgets-from-python.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/11-widgets-from-python.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/11-widgets-from-python.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/11-widgets-from-python.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/11-widgets-from-python.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/11-widgets-from-python.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/11-widgets-from-python.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/11-widgets-from-python.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Widget từ Python</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../vi/index.html"><span class="hot">M</span>ục lục</a>
+    <a href="../../../install/index.html"><span class="hot">C</span>ài đặt</a>
+    <a href="index.html"><span class="hot">H</span>ướng dẫn</a>
+    <a href="../../reference/index.html"><span class="hot">T</span>ham khảo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>gôn ngữ</summary>
+      <ul class="menubox">
+<li><a href="../en/11-widgets-from-python.html" lang="en">English</a></li>
+<li><a href="../lv/11-widgets-from-python.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/11-widgets-from-python.html" lang="ru">Русский</a></li>
+<li><a href="../he/11-widgets-from-python.html" lang="he">עברית</a></li>
+<li><a href="../ar/11-widgets-from-python.html" lang="ar">العربية</a></li>
+<li><a href="../ja/11-widgets-from-python.html" lang="ja">日本語</a></li>
+<li><a href="../zh/11-widgets-from-python.html" lang="zh">中文</a></li>
+<li><a href="../de/11-widgets-from-python.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/11-widgets-from-python.html" lang="fr">Français</a></li>
+<li><a href="../es/11-widgets-from-python.html" lang="es">Español</a></li>
+<li><a href="../pt/11-widgets-from-python.html" lang="pt">Português</a></li>
+<li><a href="../it/11-widgets-from-python.html" lang="it">Italiano</a></li>
+<li><a href="../ko/11-widgets-from-python.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/11-widgets-from-python.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/11-widgets-from-python.html" lang="uk">Українська</a></li>
+<li><a href="../pl/11-widgets-from-python.html" lang="pl">Polski</a></li>
+<li><a href="../tr/11-widgets-from-python.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/11-widgets-from-python.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/11-widgets-from-python.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="11-widgets-from-python.html" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="../th/11-widgets-from-python.html" lang="th">ไทย</a></li>
+<li><a href="../hi/11-widgets-from-python.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/11-widgets-from-python.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/11-widgets-from-python.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/11-widgets-from-python.html" lang="ur">اردو</a></li>
+<li><a href="../cs/11-widgets-from-python.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/11-widgets-from-python.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/11-widgets-from-python.html" lang="ro">Română</a></li>
+<li><a href="../hu/11-widgets-from-python.html" lang="hu">Magyar</a></li>
+<li><a href="../el/11-widgets-from-python.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/11-widgets-from-python.html" lang="da">Dansk</a></li>
+<li><a href="../fi/11-widgets-from-python.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/11-widgets-from-python.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/11-widgets-from-python.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/11-widgets-from-python.html" lang="bg">Български</a></li>
+<li><a href="../hr/11-widgets-from-python.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/11-widgets-from-python.html" lang="sr">Српски</a></li>
+<li><a href="../sl/11-widgets-from-python.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/11-widgets-from-python.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/11-widgets-from-python.html" lang="et">Eesti</a></li>
+<li><a href="../ca/11-widgets-from-python.html" lang="ca">Català</a></li>
+<li><a href="../ms/11-widgets-from-python.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/11-widgets-from-python.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/11-widgets-from-python.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/11-widgets-from-python.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/11-widgets-from-python.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/11-widgets-from-python.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/11-widgets-from-python.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/11-widgets-from-python.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/11-widgets-from-python.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/11-widgets-from-python.html" lang="gl">Galego</a></li>
+<li><a href="../eu/11-widgets-from-python.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/11-widgets-from-python.html" lang="sq">Shqip</a></li>
+<li><a href="../is/11-widgets-from-python.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/11-widgets-from-python.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/11-widgets-from-python.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/11-widgets-from-python.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/11-widgets-from-python.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/11-widgets-from-python.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/11-widgets-from-python.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/11-widgets-from-python.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/11-widgets-from-python.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/11-widgets-from-python.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>hông chữ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Phông chữ đơn cách của hệ thống</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mục lục</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mục lục">
+    <div class="frame">
+      <p class="caption">Mục lục</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Dành cho nhà phát triển</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Hướng dẫn lập trình</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Tổng quan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Vòng lặp sự kiện</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Giá trị phản ứng</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Sự kiện, lệnh và phím</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Bảng định kiểu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Ngôn ngữ .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Thành phần</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Hộp thoại và điều khiển</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Cửa sổ và menu</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html" aria-current="page">Widget từ Python</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kh%E1%BB%9Fi-t%E1%BA%A1o">Khởi tạo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#th%C3%AAm-v%C3%A0-%C4%91%E1%BA%B7t-v%E1%BB%8B-tr%C3%AD">Thêm và đặt vị trí</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#widget-c%E1%BB%A7a-ri%C3%AAng-b%E1%BA%A1n-ch%E1%BA%A1y-kh%C3%B4ng-m%C3%A0n-h%C3%ACnh">Widget của riêng bạn, chạy không màn hình</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#thay-%C4%91%E1%BB%95i-thu%E1%BB%99c-t%C3%ADnh">Thay đổi thuộc tính</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hi%E1%BB%87u-%E1%BB%A9ng-thu%E1%BB%99c-v%E1%BB%81-mounted">Hiệu ứng thuộc về mounted()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#t%C3%ACm-widget">Tìm widget</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ti%C3%AAu-%C4%91i%E1%BB%83m">Tiêu điểm</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#g%E1%BB%A1-b%E1%BB%8F">Gỡ bỏ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C4%91%C3%B3ng-c%E1%BB%ADa-s%E1%BB%95-v%C3%A0-h%E1%BB%99p-tho%E1%BA%A1i">Đóng cửa sổ và hộp thoại</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#kh%E1%BB%9Fi-%C4%91%E1%BB%99ng-h%E1%BB%99p-tho%E1%BA%A1i-t%E1%BB%AB-tr%C3%ACnh-x%E1%BB%AD-l%C3%BD">Khởi động hộp thoại từ trình xử lý</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Cơ sở dữ liệu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Bản dịch và văn bản từ phải sang trái</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Bên trong Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Viết plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Kiểm thử</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Tài liệu tham khảo thư viện</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="vi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Widget từ Python</h1>
+<article>
+<p>Mọi thứ đánh dấu làm được đều có thể làm bằng Python: đánh dấu chỉ sinh ra mã Python. Trang này dựng, thay đổi, ràng
+buộc, tìm, đưa tiêu điểm tới và gỡ bỏ widget trong mã, và tổng kết những quy tắc dễ gây lỗi.</p>
+<h2 id="khởi-tạo">Khởi tạo<a class="anchor" href="#kh%E1%BB%9Fi-t%E1%BA%A1o" aria-hidden="true">§</a></h2>
+<p>Mọi <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> nhận hình học và <code>parent</code> của nó dưới dạng đối số từ khóa. Một
+thành phần (component) còn nhận mỗi thuộc tính (property) mà nó khai báo:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Label</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">panel</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>   <span class="c1"># added to root</span>
+<span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Connect"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok-cancel"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">host</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">46</span><span class="p">,</span> <span class="n">label_text</span><span class="o">=</span><span class="s2">"~H~ost"</span><span class="p">,</span> <span class="n">label_width</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">ok</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="s2">"~G~o"</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Mọi con mà đánh dấu của một thành phần dựng ra đều đã có sẵn sau hàm khởi tạo: <code>dialog.ok</code>, <code>dialog.cancel</code>,
+<code>host.entry</code>.</p>
+<h2 id="thêm-và-đặt-vị-trí">Thêm và đặt vị trí<a class="anchor" href="#th%C3%AAm-v%C3%A0-%C4%91%E1%BA%B7t-v%E1%BB%8B-tr%C3%AD" aria-hidden="true">§</a></h2>
+<p><code>parent.add(child)</code> (hoặc <code>parent=</code> trong hàm khởi tạo) gắn một widget. Khi được thêm vào một widget đã có trên màn
+hình, nó được bố trí và gắn (mount) ngay lập tức.</p>
+<p>Một cha là <code>Widget</code> thông thường bố trí các con vào đúng kích thước của chính nó, trừ khi một cạnh được <strong>ràng buộc</strong>.
+Để tự đặt vị trí một con, hãy ràng buộc nó:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>                 <span class="c1"># this rectangle, kept</span>
+<span class="n">backdrop</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">backdrop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                        <span class="c1"># the parent's whole area, following it</span>
+<span class="n">sidebar</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>    <span class="c1"># insets, as markup's anchors:</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>Con của một thành phần đánh dấu (một <code>Dialog</code>, một <code>Window</code>) giữ nguyên những gì được trao: thành phần không bao giờ
+tự bố trí các con của nó.</p>
+<h2 id="widget-của-riêng-bạn-chạy-không-màn-hình">Widget của riêng bạn, chạy không màn hình<a class="anchor" href="#widget-c%E1%BB%A7a-ri%C3%AAng-b%E1%BA%A1n-ch%E1%BA%A1y-kh%C3%B4ng-m%C3%A0n-h%C3%ACnh" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Count: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">count</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"+"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span>          <span class="c1"># a reactive write: the widget repaints</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>                 <span class="c1"># not ours: let it go on</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">counter</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">counter</span><span class="o">.</span><span class="n">focus</span><span class="p">(),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="s2">"Count: 0"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</code></pre>
+<ul>
+<li>Mọi trình xử lý <code>on_*</code> đều là <code>async def</code>; trình xử lý đồng bộ bị từ chối ngay khi lớp được tạo.</li>
+<li>Trình xử lý trả về True khi nó đã tiêu thụ sự kiện.</li>
+<li>Một thuộc tính phản ứng (reactive) được ghi ở bất kỳ đâu sẽ vẽ lại mọi thứ đã đọc nó.</li>
+</ul>
+<h2 id="thay-đổi-thuộc-tính">Thay đổi thuộc tính<a class="anchor" href="#thay-%C4%91%E1%BB%95i-thu%E1%BB%99c-t%C3%ADnh" aria-hidden="true">§</a></h2>
+<p>Gán một thuộc tính phản ứng và mọi thứ đọc nó sẽ đi theo. Có hai điều bị từ chối hoặc bị bỏ sót:</p>
+<ul>
+<li><strong>Gán đè lên một ràng buộc đang hoạt động sẽ ném ngoại lệ.</strong> Hãy <code>unbind()</code> nó trước.</li>
+<li><strong>Một tập hợp phải được thay thế, không phải sửa đổi tại chỗ</strong>, thì mới được tính là đã thay đổi:
+<code>w.items = [*w.items, &quot;new&quot;]</code>, không bao giờ <code>w.items.append(&quot;new&quot;)</code>.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">ReactiveError</span><span class="p">,</span> <span class="n">bind</span><span class="p">,</span> <span class="n">is_bound</span><span class="p">,</span> <span class="n">unbind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">side</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>     <span class="c1"># what markup's `width: parent.width // 2` is</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">40</span>
+<span class="n">root</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">50</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">except</span> <span class="n">ReactiveError</span><span class="p">:</span>
+    <span class="k">pass</span>                                             <span class="c1"># bound: refused</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">"assigning over a binding should raise"</span><span class="p">)</span>
+
+<span class="n">unbind</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>                           <span class="c1"># keep 50, follow nothing</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">10</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">is_bound</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<p><code>unbind()</code> chỉ định thuộc tính bằng khai báo của nó (<code>Widget.width</code>, <code>Label.text</code>), không phải bằng một chuỗi.</p>
+<p>Ràng buộc <strong>nhường</strong> (yielding) là một giá trị mặc định mà phép gán thông thường thay thế thay vì từ chối. Các nhãn đã
+dịch của đánh dấu được ràng buộc theo cách đó, vì thế <code>dialog.ok.text = &quot;~S~ave&quot;</code> hoạt động được trên <code>text: &quot;O~K~&quot;</code>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">caption</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>   <span class="c1"># follows the language</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="s2">"~T~itle"</span>                                    <span class="c1"># allowed: replaces it</span>
+</code></pre>
+<p>Diện mạo của một widget được tạo bằng <code>inline_style</code> hoặc <code>merge_style()</code>; <code>style</code> của nó là giá trị tính toán
+(computed) và không thể gán.</p>
+<h2 id="hiệu-ứng-thuộc-về-mounted">Hiệu ứng thuộc về <code>mounted()</code><a class="anchor" href="#hi%E1%BB%87u-%E1%BB%A9ng-thu%E1%BB%99c-v%E1%BB%81-mounted" aria-hidden="true">§</a></h2>
+<p>Một <a href="../../reference/navkit/reactive.html#effect"><code>effect</code></a> chạy một hàm ngay bây giờ và chạy lại mỗi khi những gì nó đã
+đọc thay đổi. Gỡ một widget sẽ hủy các hiệu ứng của nó, vì vậy widget có thể bị gỡ rồi đặt lại (mọi hộp thoại, mọi cửa
+sổ) khai báo chúng trong <a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a>, phương thức chạy mỗi lần gắn.
+Hãy giải phóng mọi thứ nằm ngoài đồ thị phản ứng (một bộ hẹn giờ, một tiến trình) trong
+<a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">ticks</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">mounted</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">effect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">w</span><span class="o">.</span><span class="n">ticks</span><span class="p">))</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">watcher</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>        <span class="c1"># mounted: the effect runs once</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">settle</span><span class="p">()</span>                              <span class="c1"># what the loop does between events</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">watcher</span><span class="p">)</span>                  <span class="c1"># its effects are disposed</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">watcher</span><span class="o">.</span><span class="n">is_mounted</span>
+</code></pre>
+<p>Bên ngoài một vòng lặp sự kiện đang chạy, hãy gọi <code>settle()</code> từ <code>navigator.testing</code> giữa một thay đổi và việc đọc kết
+quả của hiệu ứng.</p>
+<h2 id="tìm-widget">Tìm widget<a class="anchor" href="#t%C3%ACm-widget" aria-hidden="true">§</a></h2>
+<p>Không có ngôn ngữ truy vấn; cây chỉ là các thuộc tính thông thường.</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_all</span><span class="p">(</span><span class="n">widget</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Every widget of class *kind* under *widget*."""</span>
+    <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="n">widget</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+            <span class="k">yield</span> <span class="n">child</span>
+        <span class="k">yield from</span> <span class="n">find_all</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">)</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Để tới</th>
+<th>Dùng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>một con trong đánh dấu</td>
+<td><code>id</code> của nó dưới dạng thuộc tính: <code>dialog.ok</code>, <code>field.entry</code></td>
+</tr>
+<tr>
+<td>cây</td>
+<td><code>widget.children</code>, <code>widget.parent</code></td>
+</tr>
+<tr>
+<td>ứng dụng</td>
+<td><code>widget.application</code> (None cho tới khi được gắn)</td>
+</tr>
+<tr>
+<td>thứ đang giữ bàn phím</td>
+<td><code>app.focused</code></td>
+</tr>
+<tr>
+<td>hộp thoại hoặc menu trên cùng</td>
+<td><code>app.modal</code></td>
+</tr>
+<tr>
+<td>các cửa sổ</td>
+<td><code>desktop.windows()</code>, <code>desktop.active_window</code></td>
+</tr>
+<tr>
+<td>các điều khiển của hộp thoại</td>
+<td><code>dialog.controls()</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Widget.name</code> là thứ mà bộ chọn (selector) <code>#name</code> trong bảng định kiểu khớp với; nó không phải là id.</p>
+<h2 id="tiêu-điểm">Tiêu điểm<a class="anchor" href="#ti%C3%AAu-%C4%91i%E1%BB%83m" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> trao bàn phím cho một widget và trả lời liệu có làm được hay
+không: widget phải có <code>can_focus</code>, đang hiển thị, không bị vô hiệu hóa, đã được gắn, và nằm bên trong hộp thoại trên
+cùng nếu có. <code>app.focus_next()</code> và <code>app.focus_next(reverse=True)</code> là Tab và Shift+Tab.</p>
+<p><strong>Di chuyển tiêu điểm trong cùng lời gọi thay đổi thứ được hiển thị</strong>, không bao giờ từ một hiệu ứng, vốn chỉ chạy sau
+khi cả lô sự kiện đã xong:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pages</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_page</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">page</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">first</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+            <span class="n">child</span><span class="o">.</span><span class="n">visible</span> <span class="o">=</span> <span class="n">child</span> <span class="ow">is</span> <span class="n">page</span>
+        <span class="n">first</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>            <span class="c1"># here, in this call</span>
+</code></pre>
+<p>Hộp thoại hoặc cửa sổ cho biết điều khiển nào nhận bàn phím đầu tiên bằng <code>first_focus</code>, trong đánh dấu hoặc dưới dạng
+đối số từ khóa.</p>
+<h2 id="gỡ-bỏ">Gỡ bỏ<a class="anchor" href="#g%E1%BB%A1-b%E1%BB%8F" aria-hidden="true">§</a></h2>
+<p><code>parent.remove(child)</code> gỡ (unmount) con và mọi thứ bên dưới nó, chạy <code>unmounting()</code> của chúng, hủy các hiệu ứng của
+chúng và bỏ tiêu điểm nếu tiêu điểm nằm bên trong. Widget có thể được thêm lại sau.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">note</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">note</span><span class="o">.</span><span class="n">parent</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="n">root</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>                    <span class="c1"># back again; mounted() runs again</span>
+</code></pre>
+<h2 id="đóng-cửa-sổ-và-hộp-thoại">Đóng cửa sổ và hộp thoại<a class="anchor" href="#%C4%91%C3%B3ng-c%E1%BB%ADa-s%E1%BB%95-v%C3%A0-h%E1%BB%99p-tho%E1%BA%A1i" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">dialog</span><span class="p">,</span> <span class="n">window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"done"</span><span class="p">)</span>          <span class="c1"># execute() answers "done"</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># ... or None, a cancel</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">request_close</span><span class="p">()</span>        <span class="c1"># as the close icon: asks first if must_ask()</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># at once</span>
+</code></pre>
+<p>Đừng bao giờ tự tay gỡ một hộp thoại hay cửa sổ khỏi cha của nó: <code>close()</code> còn trả lời cho bất kỳ ai đang await nó và
+kích hoạt cửa sổ kế tiếp.</p>
+<h2 id="khởi-động-hộp-thoại-từ-trình-xử-lý">Khởi động hộp thoại từ trình xử lý<a class="anchor" href="#kh%E1%BB%9Fi-%C4%91%E1%BB%99ng-h%E1%BB%99p-tho%E1%BA%A1i-t%E1%BB%AB-tr%C3%ACnh-x%E1%BB%AD-l%C3%BD" aria-hidden="true">§</a></h2>
+<p>Trình xử lý await một hộp thoại sẽ làm treo chương trình: nó giữ vòng lặp sự kiện vốn phải vẽ hộp thoại và chuyển phím
+tới hộp thoại. Hãy khởi động công việc bằng <code>spawn</code> rồi trả về:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"f8"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">erase</span><span class="p">())</span>    <span class="c1"># started; the handler returns at once</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">erase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Erase"</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Erase it?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="o">...</span>
+</code></pre>
+<p><code>spawn</code> cần một ứng dụng đang chạy; nó ném ngoại lệ trên widget chưa được gắn vào ứng dụng nào.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../vi/index.html" data-key="F1"><span class="key">1</span>Trợ giúp</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Cài đặt</a>
+<a href="10-windows-and-menus.html" data-key="F3" rel="previous"><span class="key">3</span>Trước</a>
+<a href="12-database.html" data-key="F4" rel="next"><span class="key">4</span>Tiếp</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/vi/11-widgets-from-python.md" data-key="F8" rel="noopener"><span class="key">8</span>Mã nguồn</a>
+</footer>
+</body>
+</html>

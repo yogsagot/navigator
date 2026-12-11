@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator_plugin_git.repo - Navigator</title>
+<meta name="description" content="Source: plugins/git/navigator_plugin_git/repo.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator_plugin_git/repo.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator_plugin_git.repo</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="api.html">api</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="branch_tree/index.html">branch_tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="branches.html">branches</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commit_list/index.html">commit_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commit_window/index.html">commit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="file_list/index.html">file_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="git_diff.html">git_diff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graph.html">graph</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="log_window/index.html">log_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="panel_status.html">panel_status</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="repo.html" aria-current="page">repo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="settings_page/index.html">settings_page</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="status.html">status</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator_plugin_git.repo</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/repo.py" rel="noopener" class="external"><code>plugins/git/navigator_plugin_git/repo.py</code></a></p>
+<p>The git command, and what it says, read into data: no widgets here.</p>
+<p>Every call is <code>git -C ROOT ...</code> with <code>LC_ALL=C</code> (git's words in one
+language, for the parsers) and <code>GIT_OPTIONAL_LOCKS=0</code> (a read never takes
+<code>index.lock</code> from under the user's own command), as the panels' status runs it
+(<a href="status.html"><code>navigator_plugin_git.status</code></a>).  Output that names files is asked for
+NUL-separated (<code>-z</code>), so a name with a blank or a newline in it comes through
+whole.  <strong>Every call blocks</strong>: run them on a thread (<code>Background</code>,
+<code>run_with_progress</code>, <code>asyncio.to_thread</code>), never on the loop.</p>
+<p>A refusal is <a href="#giterror"><code>GitError</code></a>, carrying git's own words for the user.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="giterror"><code>GitError</code><a class="anchor" href="#giterror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GitError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>git refused: its message, as it wrote it (<code>stderr</code>, else <code>stdout</code>).</p>
+<h3 id="commit"><code>Commit</code><a class="anchor" href="#commit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Commit</span>
+</code></pre>
+<p>One commit as the log lists it.</p>
+<h4 id="commitsha"><code>Commit.sha</code><a class="anchor" href="#commitsha" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sha</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commitparents"><code>Commit.parents</code><a class="anchor" href="#commitparents" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parents</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="commitauthor"><code>Commit.author</code><a class="anchor" href="#commitauthor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">author</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commitemail"><code>Commit.email</code><a class="anchor" href="#commitemail" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">email</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="committime"><code>Commit.time</code><a class="anchor" href="#committime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">time</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Seconds since the epoch.</p>
+<h4 id="commitrefs"><code>Commit.refs</code><a class="anchor" href="#commitrefs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">refs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The refs at it: <code>HEAD -&gt; main</code>, <code>origin/main</code>, <code>tag: v1.0</code>.</p>
+<h4 id="commitsubject"><code>Commit.subject</code><a class="anchor" href="#commitsubject" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">subject</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commitshort"><code>Commit.short</code><a class="anchor" href="#commitshort" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">short</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The hash's first eight characters.</p>
+<h3 id="branch"><code>Branch</code><a class="anchor" href="#branch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Branch</span>
+</code></pre>
+<p>A local or remote branch, or a tag.</p>
+<h4 id="branchname"><code>Branch.name</code><a class="anchor" href="#branchname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>main</code>, <code>origin/main</code>, <code>v1.0</code>.</p>
+<h4 id="branchkind"><code>Branch.kind</code><a class="anchor" href="#branchkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>local</code>, <code>remote</code> or <code>tag</code>.</p>
+<h4 id="branchsha"><code>Branch.sha</code><a class="anchor" href="#branchsha" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sha</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="branchcurrent"><code>Branch.current</code><a class="anchor" href="#branchcurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The checked-out one.</p>
+<h4 id="branchupstream"><code>Branch.upstream</code><a class="anchor" href="#branchupstream" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">upstream</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>A local branch's upstream (<code>origin/main</code>), and how far it is ahead and behind.</p>
+<h4 id="branchtrack"><code>Branch.track</code><a class="anchor" href="#branchtrack" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">track</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="branchref"><code>Branch.ref</code><a class="anchor" href="#branchref" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ref</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What git calls it whatever its kind: <code>refs/heads/main</code>, <code>refs/remotes/origin/main</code>, <code>refs/tags/v1</code>.</p>
+<h3 id="commitfile"><code>CommitFile</code><a class="anchor" href="#commitfile" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommitFile</span>
+</code></pre>
+<p>One file a commit changed.</p>
+<h4 id="commitfilestatus"><code>CommitFile.status</code><a class="anchor" href="#commitfilestatus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">status</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>M</code>, <code>A</code>, <code>D</code>, <code>R</code>, <code>C</code>, <code>T</code>.</p>
+<h4 id="commitfilepath"><code>CommitFile.path</code><a class="anchor" href="#commitfilepath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commitfileold_path"><code>CommitFile.old_path</code><a class="anchor" href="#commitfileold_path" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">old_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>A rename's or copy's old path.</p>
+<h3 id="change"><code>Change</code><a class="anchor" href="#change" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Change</span>
+</code></pre>
+<p>One file in the work tree's state, as the Commit window lists it.</p>
+<h4 id="changepath"><code>Change.path</code><a class="anchor" href="#changepath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="changegroup"><code>Change.group</code><a class="anchor" href="#changegroup" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">group</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>staged</code>, <code>changes</code> (not staged), <code>untracked</code>, <code>conflict</code>.</p>
+<h4 id="changestatus"><code>Change.status</code><a class="anchor" href="#changestatus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">status</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The panel's letter: <code>M</code>, <code>A</code>, <code>D</code>, <code>R</code>, <code>?</code>, <code>U</code>.</p>
+<h4 id="changeold_path"><code>Change.old_path</code><a class="anchor" href="#changeold_path" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">old_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="status"><code>Status</code><a class="anchor" href="#status" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Status</span>
+</code></pre>
+<p>The work tree's state: the branch, how far it is from its upstream, and every change.</p>
+<h4 id="statusbranch"><code>Status.branch</code><a class="anchor" href="#statusbranch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">branch</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="statusdetached"><code>Status.detached</code><a class="anchor" href="#statusdetached" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">detached</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="statusupstream"><code>Status.upstream</code><a class="anchor" href="#statusupstream" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">upstream</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="statusahead"><code>Status.ahead</code><a class="anchor" href="#statusahead" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ahead</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="statusbehind"><code>Status.behind</code><a class="anchor" href="#statusbehind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">behind</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="statuschanges"><code>Status.changes</code><a class="anchor" href="#statuschanges" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">changes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Change</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="statusof"><code>Status.of()</code><a class="anchor" href="#statusof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">group</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Change</span><span class="p">]</span>
+</code></pre>
+<p>The changes in <em>group</em>.</p>
+<h3 id="repository"><code>Repository</code><a class="anchor" href="#repository" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Repository</span>
+</code></pre>
+<p>One work tree: <em>root</em> its top directory, <em>git_dir</em> its <code>.git</code>.</p>
+<h4 id="repositoryroot"><code>Repository.root</code><a class="anchor" href="#repositoryroot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">root</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="repositorygit_dir"><code>Repository.git_dir</code><a class="anchor" href="#repositorygit_dir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">git_dir</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="repositorytrace"><code>Repository.trace</code><a class="anchor" href="#repositorytrace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">trace</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Commands run, for the tests: <code>[(args, ...)]</code>.</p>
+<h4 id="repositoryfind"><code>Repository.find()</code><a class="anchor" href="#repositoryfind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Repository</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The work tree <em>path</em> is in, or None (not one, git missing or failing).</p>
+<h4 id="repositoryrun"><code>Repository.run()</code><a class="anchor" href="#repositoryrun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">TIMEOUT</span><span class="p">,</span> <span class="nb">input</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><code>git -C ROOT ARGS</code>'s output; <a href="#giterror"><code>GitError</code></a> when it fails.</p>
+<h4 id="repositorystaged_diff"><code>Repository.staged_diff()</code><a class="anchor" href="#repositorystaged_diff" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">staged_diff</span><span class="p">(</span><span class="n">limit</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">256</span> <span class="o">*</span> <span class="mi">1024</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>What is staged, as <code>git diff --cached</code> shows it (no colour, no
+external diff program), and whether it was cut at <em>limit</em> bytes.</p>
+<h4 id="repositorycurrent_branch"><code>Repository.current_branch()</code><a class="anchor" href="#repositorycurrent_branch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">current_branch</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The branch checked out, or &quot;&quot; with HEAD detached.</p>
+<h4 id="repositoryhead_name"><code>Repository.head_name()</code><a class="anchor" href="#repositoryhead_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">head_name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What HEAD is, for a title: the branch, a short sha when detached, &quot;&quot; before the first commit.</p>
+<h4 id="repositorybranches"><code>Repository.branches()</code><a class="anchor" href="#repositorybranches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">branches</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Branch</span><span class="p">]</span>
+</code></pre>
+<p>Every local branch, remote branch and tag, the current one marked.</p>
+<h4 id="repositorylog"><code>Repository.log()</code><a class="anchor" href="#repositorylog" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">log</span><span class="p">(</span><span class="n">refs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(</span><span class="s1">'HEAD'</span><span class="p">,),</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">skip</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">grep</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">author</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Commit</span><span class="p">]</span>
+</code></pre>
+<p>Commits reachable from <em>refs</em> (<code>(&quot;--all&quot;,)</code> for every branch), newest
+first, parents before children kept in graph order (<code>--topo-order</code>).</p>
+<h4 id="repositorymessage"><code>Repository.message()</code><a class="anchor" href="#repositorymessage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">message</span><span class="p">(</span><span class="n">sha</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A commit's whole message, as written.</p>
+<h4 id="repositorycommit_files"><code>Repository.commit_files()</code><a class="anchor" href="#repositorycommit_files" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">commit_files</span><span class="p">(</span><span class="n">commit</span><span class="p">:</span> <span class="n">Commit</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">CommitFile</span><span class="p">]</span>
+</code></pre>
+<p>What <em>commit</em> changed against its first parent (the empty tree for a root commit).</p>
+<h4 id="repositoryshow"><code>Repository.show()</code><a class="anchor" href="#repositoryshow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">show</span><span class="p">(</span><span class="n">revision</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>path</em> as it is in <em>revision</em> (<code>HEAD</code>, a sha, <code>:</code> for the index) --
+empty when it is not there.</p>
+<h4 id="repositorystatus"><code>Repository.status()</code><a class="anchor" href="#repositorystatus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">status</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Status</span>
+</code></pre>
+<p>The work tree's <a href="#status"><code>Status</code></a>, untracked files listed one by one.</p>
+<h4 id="repositorystage"><code>Repository.stage()</code><a class="anchor" href="#repositorystage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stage</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>git add --all</code> <em>paths</em>: stage them, deletions included; nothing for none.</p>
+<h4 id="repositoryunstage"><code>Repository.unstage()</code><a class="anchor" href="#repositoryunstage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unstage</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take <em>paths</em> out of the index back to HEAD's version, or out of it altogether before the
+first commit.</p>
+<h4 id="repositoryrollback"><code>Repository.rollback()</code><a class="anchor" href="#repositoryrollback" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rollback</span><span class="p">(</span><span class="n">changes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Change</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The changes taken back: a tracked file as HEAD has it, staged or not; an
+untracked file is left alone (PyCharm's Rollback does not delete files).</p>
+<h4 id="repositorycommit"><code>Repository.commit()</code><a class="anchor" href="#repositorycommit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">commit</span><span class="p">(</span><span class="n">message</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">amend</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A commit of what is staged with <em>message</em>; its sha.</p>
+<h4 id="repositorycheckout"><code>Repository.checkout()</code><a class="anchor" href="#repositorycheckout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checkout</span><span class="p">(</span><span class="n">ref</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A local branch checked out; a tag, remote branch or sha detached.</p>
+<h4 id="repositorycheckout_remote"><code>Repository.checkout_remote()</code><a class="anchor" href="#repositorycheckout_remote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checkout_remote</span><span class="p">(</span><span class="n">remote_branch</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">local_name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A local branch tracking <em>remote_branch</em> (<code>origin/feature</code>), checked out; its name.</p>
+<h4 id="repositorycreate_branch"><code>Repository.create_branch()</code><a class="anchor" href="#repositorycreate_branch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">create_branch</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'HEAD'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">checkout</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Create branch <em>name</em> at <em>start</em>, switching to it when <em>checkout</em>.</p>
+<h4 id="repositoryrename_branch"><code>Repository.rename_branch()</code><a class="anchor" href="#repositoryrename_branch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rename_branch</span><span class="p">(</span><span class="n">old</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">new</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Rename branch <em>old</em> to <em>new</em>.</p>
+<h4 id="repositorydelete_branch"><code>Repository.delete_branch()</code><a class="anchor" href="#repositorydelete_branch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">delete_branch</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">force</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>name</em> deleted; git refuses one not merged unless <em>force</em>.</p>
+<h4 id="repositorymerge"><code>Repository.merge()</code><a class="anchor" href="#repositorymerge" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">merge</span><span class="p">(</span><span class="n">ref</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>ref</em> merged into the branch checked out: True when it is done, False
+when it stopped on conflicts (the work tree then has them to resolve).</p>
+<h4 id="repositorycheck_branch_name"><code>Repository.check_branch_name()</code><a class="anchor" href="#repositorycheck_branch_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_branch_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether git accepts <em>name</em> as a branch name.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="available"><code>available()</code><a class="anchor" href="#available" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">available</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where <code>git</code> is, or None when it is not installed.</p>
+<h3 id="parse_log"><code>parse_log()</code><a class="anchor" href="#parse_log" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_log</span><span class="p">(</span><span class="n">output</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Commit</span><span class="p">]</span>
+</code></pre>
+<p><code>git log -z --format=LOG_FORMAT</code> (each field ended by a NUL, each
+record by one more) as commits.</p>
+<h3 id="parse_refs"><code>parse_refs()</code><a class="anchor" href="#parse_refs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_refs</span><span class="p">(</span><span class="n">output</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">current</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Branch</span><span class="p">]</span>
+</code></pre>
+<p><code>git for-each-ref --format=%(refname)%00%(objectname)%00%(upstream:short)%00%(upstream:track)</code>,
+a line each.  <code>refs/remotes/*/HEAD</code> is left out: it names a branch listed already.</p>
+<h3 id="parse_name_status"><code>parse_name_status()</code><a class="anchor" href="#parse_name_status" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_name_status</span><span class="p">(</span><span class="n">output</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">CommitFile</span><span class="p">]</span>
+</code></pre>
+<p><code>git diff-tree -r -z --name-status</code> (and <code>diff --name-status -z</code>):
+a status, then one path -- two for a rename or a copy, old first.</p>
+<h3 id="parse_status"><code>parse_status()</code><a class="anchor" href="#parse_status" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_status</span><span class="p">(</span><span class="n">output</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Status</span>
+</code></pre>
+<p><code>git status --porcelain=v2 -z --branch --untracked-files=all</code>.</p>
+<p>A file changed both in the index and in the work tree is listed twice, staged
+and changed, as PyCharm lists it; a conflicted one once, under <code>conflict</code>.</p>
+<h3 id="_is_revision"><code>_is_revision()</code><a class="anchor" href="#_is_revision" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_revision</span><span class="p">(</span><span class="n">ref</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A tag, a remote branch or a sha: checked out detached, as PyCharm's <em>Checkout Tag or Revision</em>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="timeout"><code>TIMEOUT</code><a class="anchor" href="#timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TIMEOUT</span> <span class="o">=</span> <span class="mf">30.0</span>
+</code></pre>
+<p>Seconds a read may take; a write (commit, merge, checkout) gets <code>WRITE_TIMEOUT</code>.</p>
+<h3 id="empty_tree"><code>EMPTY_TREE</code><a class="anchor" href="#empty_tree" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EMPTY_TREE</span> <span class="o">=</span> <span class="s1">'4b825dc642cb6eb9a060e54bf8d69288fbee4904'</span>
+</code></pre>
+<p>Git's empty tree, the parent a root commit is compared with.</p>
+<h3 id="log_format"><code>LOG_FORMAT</code><a class="anchor" href="#log_format" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LOG_FORMAT</span> <span class="o">=</span> <span class="s1">'%H</span><span class="si">%x</span><span class="s1">00%P</span><span class="si">%x</span><span class="s1">00</span><span class="si">%a</span><span class="s1">n</span><span class="si">%x</span><span class="s1">00</span><span class="si">%a</span><span class="s1">e</span><span class="si">%x</span><span class="s1">00</span><span class="si">%a</span><span class="s1">t</span><span class="si">%x</span><span class="s1">00%D</span><span class="si">%x</span><span class="s1">00</span><span class="si">%s%x</span><span class="s1">00'</span>
+</code></pre>
+<p>The fields <code>log</code> asks for, each ended by a NUL; a record ends with a NUL more.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="panel_status.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator_plugin_git/repo.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

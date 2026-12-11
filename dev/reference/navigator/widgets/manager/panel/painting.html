@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.manager.panel.painting - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/manager/panel/painting.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/manager/panel/painting.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.manager.panel.painting</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../advanced_search_dialog/index.html">advanced_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../bookmark_label_dialog/index.html">bookmark_label_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../columns_dialog/index.html">columns_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_dialog/index.html">compare_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_progress/index.html">compare_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../delete_bookmark_dialog/index.html">delete_bookmark_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../dir_history_dialog/index.html">dir_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../duplicates_dialog/index.html">duplicates_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../fast_rename.html">fast_rename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../filter_dialog/index.html">filter_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_file_dialog/index.html">find_file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_progress/index.html">find_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../info_panel/index.html">info_panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../make_list_dialog/index.html">make_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../miller/index.html">miller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="drag.html">drag</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="info_lines.html">info_lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="modes.html">modes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="mouse.html">mouse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="option_items.html">option_items</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="painting.html" aria-current="page">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="panel.html">panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="places.html">places</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="tagging.html">tagging</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panel_setup_dialog/index.html">panel_setup_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panelize_dialog/index.html">panelize_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../remember_directory_dialog/index.html">remember_directory_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../select_dialog/index.html">select_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_list/index.html">sync_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_options_dialog/index.html">sync_options_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../sync_window/index.html">sync_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.manager.panel.painting</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/panel/painting.py" rel="noopener" class="external"><code>navigator/widgets/manager/panel/painting.py</code></a></p>
+<p>Painting: the columns, scrolling the names, the gutter and its marks, the title and footer,
+the rows and the header.</p>
+<p>A mixin of <a href="panel.html#panel"><code>Panel</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and the listing are in <code>panel.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="painting"><code>Painting</code><a class="anchor" href="#painting" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Painting</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Painting: the columns, scrolling the names, the gutter and its marks, the title and footer,</p>
+<h4 id="paintingdetail_columns"><code>Painting.DETAIL_COLUMNS</code><a class="anchor" href="#paintingdetail_columns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">DETAIL_COLUMNS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'size'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'Size'</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="s1">'display_size'</span><span class="p">),</span> <span class="s1">'packed'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'Packed'</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="s1">'display_packed...</span>
+</code></pre>
+<p>The detailed mode's columns after the name: heading, width, and the
+<code>DirEntry</code> property that fills it.  Dropped in <a href="#paintingdrop_order"><code>DROP_ORDER</code></a>
+when the name would get too narrow.  A width of <code>None</code> is measured
+off the listing (<a href="#painting_owner_width"><code>_owner_width()</code></a>), or off <em>Country support</em>'s
+format for the date (<code>country.stamp_width</code>).</p>
+<h4 id="paintingdetail_order"><code>Painting.DETAIL_ORDER</code><a class="anchor" href="#paintingdetail_order" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">DETAIL_ORDER</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'size'</span><span class="p">,</span> <span class="s1">'packed'</span><span class="p">,</span> <span class="s1">'ratio'</span><span class="p">,</span> <span class="s1">'attributes'</span><span class="p">,</span> <span class="s1">'links'</span><span class="p">,</span> <span class="s1">'owner'</span><span class="p">,</span> <span class="s1">'date'</span><span class="p">)</span>
+</code></pre>
+<h4 id="paintingdrop_order"><code>Painting.DROP_ORDER</code><a class="anchor" href="#paintingdrop_order" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">DROP_ORDER</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'links'</span><span class="p">,</span> <span class="s1">'owner'</span><span class="p">,</span> <span class="s1">'attributes'</span><span class="p">,</span> <span class="s1">'ratio'</span><span class="p">,</span> <span class="s1">'packed'</span><span class="p">,</span> <span class="s1">'date'</span><span class="p">)</span>
+</code></pre>
+<h4 id="paintingarchive_only"><code>Painting.ARCHIVE_ONLY</code><a class="anchor" href="#paintingarchive_only" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ARCHIVE_ONLY</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">((</span><span class="s1">'packed'</span><span class="p">,</span> <span class="s1">'ratio'</span><span class="p">))</span>
+</code></pre>
+<p>The columns only an archive's entries fill.</p>
+<h4 id="paintingmax_owner_width"><code>Painting.MAX_OWNER_WIDTH</code><a class="anchor" href="#paintingmax_owner_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MAX_OWNER_WIDTH</span> <span class="o">=</span> <span class="mi">17</span>
+</code></pre>
+<p>The widest the owner column grows; a longer <code>user:group</code> ends in
+<code>...</code>.</p>
+<h4 id="paintingmin_name_width"><code>Painting.MIN_NAME_WIDTH</code><a class="anchor" href="#paintingmin_name_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MIN_NAME_WIDTH</span> <span class="o">=</span> <span class="mi">12</span>
+</code></pre>
+<p>The narrowest the detailed mode lets the name column get before it
+gives up a column to widen it.</p>
+<h4 id="paintingtag_char"><code>Painting.TAG_CHAR</code><a class="anchor" href="#paintingtag_char" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">TAG_CHAR</span> <span class="o">=</span> <span class="s1">'√'</span>
+</code></pre>
+<p>What stands in the gutter of a tagged entry where File Manager Setup's
+<em>Tag sign</em> is empty: DN's default <code>FMSetup.TagChar</code>, CP437's
+<code>$FB</code>.  A plain <code>+</code> where the terminal draws ASCII only and the
+sign is not ASCII.</p>
+<h4 id="paintingtag_char_ascii"><code>Painting.TAG_CHAR_ASCII</code><a class="anchor" href="#paintingtag_char_ascii" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">TAG_CHAR_ASCII</span> <span class="o">=</span> <span class="s1">'+'</span>
+</code></pre>
+<h4 id="paintingbookmark_mark"><code>Painting.BOOKMARK_MARK</code><a class="anchor" href="#paintingbookmark_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">BOOKMARK_MARK</span> <span class="o">=</span> <span class="s1">'♦'</span>
+</code></pre>
+<p>The type mark of a bookmarked directory, in place of <code>/</code>: CP437's
+<code>$04</code>, a character DN could have drawn.  The ASCII tier keeps <code>/</code>.</p>
+<h4 id="paintingclip_marks"><code>Painting.CLIP_MARKS</code><a class="anchor" href="#paintingclip_marks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CLIP_MARKS</span> <span class="o">=</span> <span class="p">{</span><span class="n">glyphs_module</span><span class="o">.</span><span class="n">GLYPHS_ASCII</span><span class="p">:</span> <span class="p">(</span><span class="s1">'c'</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">),</span> <span class="n">glyphs_module</span><span class="o">.</span><span class="n">GLYPHS_UNICODE</span><span class="p">:</span> <span class="p">(</span><span class="s1">'❐'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p>What stands in the gutter of an entry Ctrl+C or Ctrl+X has clipped, a
+tag's sign winning over it: <code>(copy, cut)</code> per glyph tier.</p>
+<h4 id="painting_owner_width"><code>Painting._owner_width()</code><a class="anchor" href="#painting_owner_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_owner_width</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The owner column's width: its longest <code>user:group</code>, never
+narrower than its heading nor wider than <a href="#paintingmax_owner_width"><code>MAX_OWNER_WIDTH</code></a>.</p>
+<h4 id="painting_follow_cursor"><code>Painting._follow_cursor()</code><a class="anchor" href="#painting_follow_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_cursor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>In the list mode, scroll a whole column at a time.</p>
+<p><code>scroll</code> stays a multiple of <code>rows</code>, so a column's contents -- and
+so its width -- do not change as the cursor moves through it.</p>
+<h4 id="paintingpage"><code>Painting.page()</code><a class="anchor" href="#paintingpage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">page</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>PgUp/PgDn: the whole view, every row of every column -- DN's scroll
+bar page (<code>Size.Y * (Size.X+1) div LineLength</code>), where navml's list
+keeps a row back.  Every mode, not the list mode alone.</p>
+<h4 id="paintingtooltip_anchor"><code>Painting.tooltip_anchor()</code><a class="anchor" href="#paintingtooltip_anchor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_anchor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The cursor's name: in the list mode, in the column it is in.</p>
+<h4 id="paintingindex_at"><code>Painting.index_at()</code><a class="anchor" href="#paintingindex_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The index of the entry at <em>x</em>, <em>y</em>, or None for no entry -- in the list mode, by its columns.</p>
+<h4 id="paintingcan_scroll_names"><code>Painting.can_scroll_names()</code><a class="anchor" href="#paintingcan_scroll_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_scroll_names</span><span class="p">(</span><span class="n">step</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the names can scroll <em>step</em> cells along: left while scrolled, right while one is cut short.</p>
+<h4 id="paintingscroll_names"><code>Painting.scroll_names()</code><a class="anchor" href="#paintingscroll_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_names</span><span class="p">(</span><span class="n">step</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Left and Right in the simple and detailed modes: every name a cell along.</p>
+<h4 id="paintingon_hbar_scroll"><code>Painting.on_hbar_scroll()</code><a class="anchor" href="#paintingon_hbar_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_hbar_scroll</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The bottom bar was worked (a departure, as the editor's): the names
+scrolled to its value.</p>
+<h4 id="paintingshow_icons"><code>Painting.show_icons</code><a class="anchor" href="#paintingshow_icons" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">show_icons</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether to reserve the icon gutter.</p>
+<p>Both halves have to agree, the way a terminal's mouse support and the
+caller's wish for it do: the sheet says whether icons are wanted and
+the terminal says whether its font could draw one.</p>
+<h4 id="paintinggutter"><code>Painting.gutter</code><a class="anchor" href="#paintinggutter" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">gutter</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Columns held back at the left of a row, for the icon or the type mark.</p>
+<p>Two with an icon, not one.  A Nerd Font <em>Mono</em> build patches its icons
+to a single cell but the plain build does not, and the difference is
+invisible until a name starts one column late on somebody else's
+terminal.  Without one it is a single cell holding
+<a href="../../../lib/drives/listing.html#direntrytype_mark"><code>DirEntry.type_mark</code></a> -- and always kept, because a tagged
+entry's <a href="#paintingtag_char-1"><code>tag_char</code></a> is drawn there too.</p>
+<h4 id="paintingdecoration_cells"><code>Painting.decoration_cells</code><a class="anchor" href="#paintingdecoration_cells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">decoration_cells</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The cells plugins' decorations take at the end of a name: one each,
+while its <code>when</code> says this panel has it
+(<a href="../../../lib/appearance/panel_extras.html"><code>navigator.lib.appearance.panel_extras</code></a>; the git plugin's status
+letter among them), and a blank after them keeping them off the column
+divider.</p>
+<h4 id="paintingmark_cells"><code>Painting.mark_cells</code><a class="anchor" href="#paintingmark_cells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mark_cells</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The cells at the end of a name that are not the name's: the plugins'
+decorations (<a href="#paintingdecoration_cells"><code>decoration_cells</code></a>).</p>
+<h4 id="paintingcolumn_text"><code>Painting.column_text()</code><a class="anchor" href="#paintingcolumn_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">column_text</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What detailed column <em>key</em> shows for <em>item</em>: a <code>DirEntry</code> property
+of Navigator's, or a plugin's column's text.</p>
+<h4 id="paintingread_only_mark"><code>Painting.read_only_mark()</code><a class="anchor" href="#paintingread_only_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_only_mark</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the title says a read-only file system with: a lock at the
+Nerd tier, else <code>[R/O]</code>.  Not DN's, whose DOS drives were written
+or failed with a box; a disk image is read-only before anything is
+tried, and the title says it before the refusal does.</p>
+<h4 id="paintingremembered_mark"><code>Painting.remembered_mark()</code><a class="anchor" href="#paintingremembered_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remembered_mark</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the title starts with in a remembered directory: <code>◆</code> for
+its own record, <code>◇</code> for one above's (<code>*</code> and <code>+</code> in ASCII, a
+pin and a bookmark at the Nerd tier); <code>&quot;&quot;</code> elsewhere.  Without it
+a sort or a mask coming back with a directory would look like a
+fault.</p>
+<h4 id="paintingtitle_location"><code>Painting.title_location</code><a class="anchor" href="#paintingtitle_location" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">title_location</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the title names the directory by: its path on the disk, and
+elsewhere what the drive calls it (<code>GetDir</code>).</p>
+<h4 id="paintingtitle_text"><code>Painting.title_text()</code><a class="anchor" href="#paintingtitle_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">title_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The path across the top frame, clipped to fit -- or, for a <em>Find:</em>
+listing, what it was found by (DN's drive name, <code>Find: *.c</code>).</p>
+<p><strong>A file mask other than <code>*</code> follows in brackets</strong>, <code>/src [*.c;*.h]</code>
+-- Alt+Del's <em>Filter</em> or Alt+S's <em>File mask</em>.  Not DN's: its panel said
+nothing of a mask, and a panel that hides files without saying so
+reads as a directory that lacks them.  The path gives way first; the
+mask is cut only when the bracket alone would not fit.</p>
+<p><strong>On a file system mounted read-only, a mark goes before it</strong>
+(<a href="#paintingread_only_mark"><code>read_only_mark()</code></a>), <code>/media/me/UBUNTU [R/O]</code>: a disk image
+Enter mounted is never written, and the title says so first.</p>
+<p><strong>In a remembered directory a mark goes first</strong>
+(<a href="#paintingremembered_mark"><code>remembered_mark()</code></a>), <code>◆ /src</code>, not DN's either.</p>
+<p><strong>What plugins add follows</strong> (<code>Host.register_panel_title</code>: the git
+plugin's branch), not DN's either: dropped before the path would be cut
+under <a href="#paintingmin_name_width"><code>MIN_NAME_WIDTH</code></a> cells to keep it.</p>
+<h4 id="paintingfooter_text"><code>Painting.footer_text()</code><a class="anchor" href="#paintingfooter_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">footer_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a search has typed, while it is searching; else nothing --
+the current file and the selection are info lines, as DN's were.</p>
+<h4 id="paintingkey_hints"><code>Painting.key_hints()</code><a class="anchor" href="#paintingkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>While searching, Ctrl+S again finds the next -- for the key bar.</p>
+<h4 id="paintingtype_classes"><code>Painting.type_classes()</code><a class="anchor" href="#paintingtype_classes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">type_classes</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><em>item</em>'s file-type classes on <code>Panel::row</code>: <code>.directory</code> and its
+category.  <em>Files highlight</em> off, none -- directories as plain as
+files, as DN's <code>HLC[1..8] := C1</code> made <code>ttDirectory</code> too.</p>
+<h4 id="paintingrow_style"><code>Painting.row_style()</code><a class="anchor" href="#paintingrow_style" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">row_style</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Style</span>
+</code></pre>
+<p>Row <em>index</em>'s <code>Panel::row</code> style: its file type, tag, clipboard and own classes, and the cursor
+bar.</p>
+<h4 id="paintingrow_classes"><code>Painting.row_classes()</code><a class="anchor" href="#paintingrow_classes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">row_classes</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>More classes for row <em>index</em>'s <code>Panel::row</code>: none here; a Miller
+column marks the entry its next column shows (<code>.trail</code>).</p>
+<h4 id="paintingdivider_glyph"><code>Painting.divider_glyph</code><a class="anchor" href="#paintingdivider_glyph" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">divider_glyph</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>│</code> between columns -- always single, whatever the frame, as DN's were.</p>
+<h4 id="paintingtag_char-1"><code>Painting.tag_char</code><a class="anchor" href="#paintingtag_char-1" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">tag_char</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The tag sign, or <code>&quot;&quot;</code> with <em>Tag character</em> off: the colour alone.</p>
+<h4 id="paintingclip_mark"><code>Painting.clip_mark()</code><a class="anchor" href="#paintingclip_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clip_mark</span><span class="p">(</span><span class="n">move</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The gutter's mark of an entry clipped to copy, or with <em>move</em> to move, in this glyph tier.</p>
+<h4 id="paintingis_bookmarked"><code>Painting.is_bookmarked()</code><a class="anchor" href="#paintingis_bookmarked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_bookmarked</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>item</em> is a directory on the Alt+F1/Alt+F2 list.</p>
+<h4 id="paintingellipsis"><code>Painting.ellipsis</code><a class="anchor" href="#paintingellipsis" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ellipsis</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What marks a name or path cut short: <code>…</code>, or <code>...</code> in ASCII.</p>
+<h4 id="paintingshown_name"><code>Painting.shown_name()</code><a class="anchor" href="#paintingshown_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_name</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>item</em>'s name as the panel shows it: a direction override, an
+isolate or a control in it as a visible <code>⁇</code> (<code>?</code> in ASCII) that
+reorders nothing, so <code>photo</code> + U+202E + <code>gpj.exe</code> cannot pass for
+a picture.  A departure: DOS names had no such characters.</p>
+<h4 id="painting_cut_title"><code>Painting._cut_title()</code><a class="anchor" href="#painting_cut_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cut_title</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The title's path in <em>room</em> characters, cut in its middle: the drive
+part kept, then the ellipsis, then as much of the end as fits.</p>
+<p>DN's <code>TTopView.Draw</code> wrote <code>C:\...\tail</code>, deleting after the
+first colon and the character beyond it.  The drive part here is the
+path up to its first <code>/</code> (<a href="modes.html#modestitle_part_at"><code>title_part_at()</code></a>'s): a local path's
+root, or a drive's <code>ZIP:a.zip:/</code>.  Where even that would not fit,
+the start is cut as <a href="#painting_cut_start"><code>_cut_start()</code></a> cuts it.</p>
+<h4 id="painting_cut_start"><code>Painting._cut_start()</code><a class="anchor" href="#painting_cut_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cut_start</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> in <em>room</em> characters, its start cut and marked if it must be.</p>
+<h4 id="painting_draw_name"><code>Painting._draw_name()</code><a class="anchor" href="#painting_draw_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_draw_name</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">selected</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The tag, the icon or the type mark, the name, and the plugins'
+decorations (the git plugin's status letter), in <em>width</em> cells.</p>
+<p>A tag takes the gutter over whichever of the other two it would hold:
+the colour says <em>tagged</em> too, but not on a monochrome terminal.  The
+decorations stand before a blank at the end, each in its class's colour
+(<code>Panel::mark</code>) except under the cursor bar, whose colours keep them
+readable.</p>
+<h4 id="paintingrender_row"><code>Painting.render_row()</code><a class="anchor" href="#paintingrender_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_row</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">item</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Paint <em>item</em>, row <em>index</em>, on line <em>y</em>: the name and the size, or the detailed mode's columns.</p>
+<h4 id="paintingrender"><code>Painting.render()</code><a class="anchor" href="#paintingrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The list, then the footer's info lines under it.</p>
+<h4 id="paintingrender_items"><code>Painting.render_items()</code><a class="anchor" href="#paintingrender_items" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_items</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The rows: <em>Reading directory...</em> while scanning, and in the list mode the entries column by column.</p>
+<h4 id="paintingheading"><code>Painting.heading()</code><a class="anchor" href="#paintingheading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">heading</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The column <em>key</em>'s heading in the current language: <code>name</code> or
+one of <a href="#paintingdetail_columns"><code>DETAIL_COLUMNS</code></a>, whose headings are these in English.</p>
+<h4 id="painting_column_spans"><code>Painting._column_spans()</code><a class="anchor" href="#painting_column_spans" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_column_spans</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p><code>(heading, x, width)</code> for the columns of the current mode.</p>
+<h4 id="paintingrender_header"><code>Painting.render_header()</code><a class="anchor" href="#paintingrender_header" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_header</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The column titles, and the dividers from them down to the last row.</p>
+<p>Drawn before the rows, so the cursor bar covers a divider it crosses
+-- DN's did.  Nothing in the simple mode, and nothing over an error;
+the dividers alone with <em>Column titles</em> off.
+A divider meets the frame in a tee at each end, <code>┬</code>/<code>┴</code> or
+<code>╤</code>/<code>╧</code> as the frame is single or double, except where the title
+or the footer already stands on that cell.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="option_items.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="panel.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/manager/panel/painting.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

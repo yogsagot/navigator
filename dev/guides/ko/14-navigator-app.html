@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator의 내부 - Navigator</title>
+<meta name="description" content="파일 관리자는 루트 위젯이 navml 컴포넌트인 navkit 애플리케이션입니다. 이 페이지는 무엇이 어디에 있는지 보여 주고, 가장 자주 하는 변경인 명령, 설정, 파일 작업을 차례로 살펴봅니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ko/14-navigator-app.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/14-navigator-app.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/14-navigator-app.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/14-navigator-app.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/14-navigator-app.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/14-navigator-app.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/14-navigator-app.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/14-navigator-app.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/14-navigator-app.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/14-navigator-app.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/14-navigator-app.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/14-navigator-app.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/14-navigator-app.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/14-navigator-app.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/14-navigator-app.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/14-navigator-app.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/14-navigator-app.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/14-navigator-app.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/14-navigator-app.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/14-navigator-app.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/14-navigator-app.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/14-navigator-app.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/14-navigator-app.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/14-navigator-app.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/14-navigator-app.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/14-navigator-app.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/14-navigator-app.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/14-navigator-app.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/14-navigator-app.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/14-navigator-app.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/14-navigator-app.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/14-navigator-app.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/14-navigator-app.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/14-navigator-app.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/14-navigator-app.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/14-navigator-app.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/14-navigator-app.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/14-navigator-app.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/14-navigator-app.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/14-navigator-app.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/14-navigator-app.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/14-navigator-app.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/14-navigator-app.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/14-navigator-app.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/14-navigator-app.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/14-navigator-app.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/14-navigator-app.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/14-navigator-app.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/14-navigator-app.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/14-navigator-app.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/14-navigator-app.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/14-navigator-app.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/14-navigator-app.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/14-navigator-app.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/14-navigator-app.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/14-navigator-app.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/14-navigator-app.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/14-navigator-app.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/14-navigator-app.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/14-navigator-app.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/14-navigator-app.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/14-navigator-app.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/14-navigator-app.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/14-navigator-app.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator의 내부</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ko/index.html"><span class="hot">목</span>차</a>
+    <a href="../../../install/index.html"><span class="hot">설</span>치</a>
+    <a href="index.html"><span class="hot">가</span>이드</a>
+    <a href="../../reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/14-navigator-app.html" lang="en">English</a></li>
+<li><a href="../lv/14-navigator-app.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/14-navigator-app.html" lang="ru">Русский</a></li>
+<li><a href="../he/14-navigator-app.html" lang="he">עברית</a></li>
+<li><a href="../ar/14-navigator-app.html" lang="ar">العربية</a></li>
+<li><a href="../ja/14-navigator-app.html" lang="ja">日本語</a></li>
+<li><a href="../zh/14-navigator-app.html" lang="zh">中文</a></li>
+<li><a href="../de/14-navigator-app.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/14-navigator-app.html" lang="fr">Français</a></li>
+<li><a href="../es/14-navigator-app.html" lang="es">Español</a></li>
+<li><a href="../pt/14-navigator-app.html" lang="pt">Português</a></li>
+<li><a href="../it/14-navigator-app.html" lang="it">Italiano</a></li>
+<li><a href="14-navigator-app.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/14-navigator-app.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/14-navigator-app.html" lang="uk">Українська</a></li>
+<li><a href="../pl/14-navigator-app.html" lang="pl">Polski</a></li>
+<li><a href="../tr/14-navigator-app.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/14-navigator-app.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/14-navigator-app.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/14-navigator-app.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/14-navigator-app.html" lang="th">ไทย</a></li>
+<li><a href="../hi/14-navigator-app.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/14-navigator-app.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/14-navigator-app.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/14-navigator-app.html" lang="ur">اردو</a></li>
+<li><a href="../cs/14-navigator-app.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/14-navigator-app.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/14-navigator-app.html" lang="ro">Română</a></li>
+<li><a href="../hu/14-navigator-app.html" lang="hu">Magyar</a></li>
+<li><a href="../el/14-navigator-app.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/14-navigator-app.html" lang="da">Dansk</a></li>
+<li><a href="../fi/14-navigator-app.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/14-navigator-app.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/14-navigator-app.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/14-navigator-app.html" lang="bg">Български</a></li>
+<li><a href="../hr/14-navigator-app.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/14-navigator-app.html" lang="sr">Српски</a></li>
+<li><a href="../sl/14-navigator-app.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/14-navigator-app.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/14-navigator-app.html" lang="et">Eesti</a></li>
+<li><a href="../ca/14-navigator-app.html" lang="ca">Català</a></li>
+<li><a href="../ms/14-navigator-app.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/14-navigator-app.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/14-navigator-app.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/14-navigator-app.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/14-navigator-app.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/14-navigator-app.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/14-navigator-app.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/14-navigator-app.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/14-navigator-app.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/14-navigator-app.html" lang="gl">Galego</a></li>
+<li><a href="../eu/14-navigator-app.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/14-navigator-app.html" lang="sq">Shqip</a></li>
+<li><a href="../is/14-navigator-app.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/14-navigator-app.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/14-navigator-app.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/14-navigator-app.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/14-navigator-app.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/14-navigator-app.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/14-navigator-app.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/14-navigator-app.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/14-navigator-app.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/14-navigator-app.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">개발자용</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">프로그래밍 가이드</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">개요</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">이벤트 루프</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">위젯</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">반응형 값</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">이벤트, 명령, 키</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">스타일시트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 언어</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">컴포넌트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">대화 상자와 컨트롤</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">창과 메뉴</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python에서 위젯 다루기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">데이터베이스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">번역과 오른쪽에서 왼쪽으로 쓰는 텍스트</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html" aria-current="page">Navigator의 내부</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%96%B4%EB%94%94%EC%97%90-%EC%9E%88%EB%8A%94%EA%B0%80">무엇이 어디에 있는가</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%8B%9C%EC%9E%91">시작</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%8C%A8%EB%84%90">패널</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%AA%85%EB%A0%B9">명령</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%AA%85%EB%A0%B9-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0-%EC%B2%98%EC%9D%8C%EB%B6%80%ED%84%B0-%EB%81%9D%EA%B9%8C%EC%A7%80">명령 추가하기: 처음부터 끝까지</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%84%A4%EC%A0%95">설정</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%EC%99%80-location">드라이브와 Location</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%8C%8C%EC%9D%BC-%EC%9E%91%EC%97%85-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0">파일 작업 수행하기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%EB%AA%A8%EB%8D%B8%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4">모델과 데이터베이스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">플러그인 작성하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">테스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">라이브러리 레퍼런스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator의 내부</h1>
+<article>
+<p>파일 관리자는 루트 위젯이 navml 컴포넌트인 navkit 애플리케이션입니다. 이 페이지는 무엇이 어디에 있는지 보여 주고, 가장 자주 하는 변경인 명령, 설정, 파일 작업을 차례로 살펴봅니다.</p>
+<h2 id="무엇이-어디에-있는가">무엇이 어디에 있는가<a class="anchor" href="#%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%96%B4%EB%94%94%EC%97%90-%EC%9E%88%EB%8A%94%EA%B0%80" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>경로</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>navigator/__main__.py</code></td>
+<td><code>main()</code>, 명령줄 처리, 애플리케이션인 <a href="../../reference/navigator/__main__.html#navigator"><code>Navigator</code></a></td>
+</tr>
+<tr>
+<td><code>navigator/widgets/shell/shell/</code></td>
+<td>루트 위젯 <a href="../../reference/navigator/widgets/shell/shell/shell.html#shell"><code>Shell</code></a>: 콘솔, 데스크톱, 메뉴 막대, 명령줄, 키 막대</td>
+</tr>
+<tr>
+<td><code>navigator/widgets/manager/manager/</code></td>
+<td>2패널 창 <a href="../../reference/navigator/widgets/manager/manager/manager.html#manager"><code>Manager</code></a>. 기능별로 믹스인으로 나뉘어 있습니다</td>
+</tr>
+<tr>
+<td><code>navigator/widgets/manager/panel/</code></td>
+<td>파일 목록 하나인 <a href="../../reference/navigator/widgets/manager/panel/panel.html#panel"><code>Panel</code></a></td>
+</tr>
+<tr>
+<td><code>navigator/commands.py</code>, <code>navigator/widgets/*/commands.py</code></td>
+<td>명령. 그것을 처리하는 위젯과 함께 묶여 있습니다</td>
+</tr>
+<tr>
+<td><code>navigator/settings.py</code></td>
+<td><code>navigator.ini</code>의 모든 섹션인 <a href="../../reference/navigator/settings.html"><code>SETTINGS</code></a></td>
+</tr>
+<tr>
+<td><code>navigator/lib/</code></td>
+<td>모델: 드라이브, 파일 작업, 뷰어, 편집기, 구성</td>
+</tr>
+<tr>
+<td><code>navigator/models/</code></td>
+<td>데이터베이스 테이블. 테이블마다 모델 문서가 하나씩 있습니다</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>위젯을 <code>navigator.__main__</code>에서 임포트하지 마십시오.</strong> 그 모듈은 이미 <code>__main__</code>으로 로드되어 있어서, 이름으로 임포트하면 모든 클래스의 두 번째 사본이 만들어집니다. 각 위젯은 자신의 모듈에서 임포트하십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager</span><span class="w"> </span><span class="kn">import</span> <span class="n">Manager</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.panel.panel</span><span class="w"> </span><span class="kn">import</span> <span class="n">Panel</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.shell.shell</span><span class="w"> </span><span class="kn">import</span> <span class="n">Shell</span>
+</code></pre>
+<h2 id="시작">시작<a class="anchor" href="#%EC%8B%9C%EC%9E%91" aria-hidden="true">§</a></h2>
+<p><code>main()</code>은 디스크에 닿는 모든 일을 이 순서로 한 뒤, 애플리케이션을 만들어 실행합니다.</p>
+<pre class="code" dir="ltr"><code><span class="n">load_settings</span><span class="p">(</span><span class="n">args</span><span class="o">.</span><span class="n">config</span><span class="p">)</span>              <span class="c1"># navigator.ini, written with defaults when missing</span>
+<span class="n">errorlog</span><span class="o">.</span><span class="n">open_log</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>                  <span class="c1"># errors.log beside the database</span>
+<span class="n">seed_associations</span><span class="p">()</span>                     <span class="c1"># extensions.ini, viewers.ini, menu.ini...</span>
+<span class="n">load_keybindings</span><span class="p">()</span>                      <span class="c1"># keybindings.ini over the code's key tables</span>
+<span class="n">open_database</span><span class="p">(</span><span class="n">args</span><span class="o">.</span><span class="n">database</span><span class="p">)</span>            <span class="c1"># navigator.db</span>
+<span class="n">language</span><span class="o">.</span><span class="n">install</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>                   <span class="c1"># the catalogues</span>
+<span class="n">plugins</span> <span class="o">=</span> <span class="n">load_plugins</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>             <span class="c1"># found and registered, not started yet</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="n">scheme</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+<span class="n">app</span><span class="o">.</span><span class="n">plugins</span> <span class="o">=</span> <span class="n">plugins</span>
+<span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</code></pre>
+<p><code>Navigator.__init__</code>은 디스크에 닿지 않으며, 그래서 테스트가 직접 만들 수 있습니다. 이것이 <code>Shell</code>을 만들고, <code>Shell</code>이 메뉴 막대, 데스크톱, 첫 번째 <code>Manager</code>를 만듭니다. 그다음 <a href="../../reference/navigator/__main__.html#navigatoron_start"><code>Navigator.on_start()</code></a>가 저장된 데스크톱을 복원하고, 타이머를 시작하고, 마지막으로 플러그인을 기다리지 않고 시작합니다.</p>
+<p>애플리케이션에서 주요 객체는 속성 하나만 거치면 닿습니다.</p>
+<pre class="code" dir="ltr"><code><span class="n">app</span><span class="o">.</span><span class="n">shell</span>                  <span class="c1"># the Shell (also app.root)</span>
+<span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">desktop</span>          <span class="c1"># the windows</span>
+<span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">menu</span><span class="o">.</span><span class="n">file</span>        <span class="c1"># a menu of the bar, by its id</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span>                <span class="c1"># the first file manager</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">active_panel</span>   <span class="c1"># and .passive_panel, .left, .right</span>
+</code></pre>
+<h2 id="패널">패널<a class="anchor" href="#%ED%8C%A8%EB%84%90" aria-hidden="true">§</a></h2>
+<p>패널은 디렉터리 하나를 보여 줍니다. 패널의 위치는 <code>Location</code>인 <a href="../../reference/navigator/widgets/manager/panel/panel.html#panellocation"><code>Panel.location</code></a>이며, 어떤 드라이브에서든 쓸 수 있습니다. <code>Panel.path</code>는 같은 위치를 로컬 <code>Path</code>로 준 것이며, 다른 드라이브에서는 예외를 발생시킵니다.</p>
+<pre class="code" dir="ltr"><code><span class="n">panel</span> <span class="o">=</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">active_panel</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">location</span>             <span class="c1"># Location: where the listing is</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">items</span>                <span class="c1"># list of DirEntry, ".." first</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">selected</span>             <span class="c1"># the DirEntry under the cursor</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">marked</span>               <span class="c1"># frozenset of tagged names</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">marked_entries</span>       <span class="c1"># the tagged DirEntry objects</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span>   <span class="c1"># tagged entries, else the one at the cursor</span>
+
+<span class="n">panel</span><span class="o">.</span><span class="n">path</span> <span class="o">=</span> <span class="n">some_directory</span>    <span class="c1"># go there (a navigation, not a binding)</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">reload</span><span class="p">()</span>                 <span class="c1"># read the directory again, keeping the cursor</span>
+</code></pre>
+<p>목록은 스레드에서 읽힙니다. 패널을 옮긴 뒤 <code>items</code>를 읽는 코드는 읽기가 끝나기를 기다려야 합니다(테스트에서는 <a href="16-testing.html#%EC%8A%A4%EB%A0%88%EB%93%9C%EC%97%90%EC%84%9C-%ED%95%98%EB%8A%94-%EC%9E%91%EC%97%85-%EA%B8%B0%EB%8B%A4%EB%A6%AC%EA%B8%B0"><code>LISTED</code></a>).</p>
+<h2 id="명령">명령<a class="anchor" href="#%EB%AA%85%EB%A0%B9" aria-hidden="true">§</a></h2>
+<p>명령은 작은 클래스, 즉 <code>Event</code>의 하위 클래스이며, DN에 <code>cm*</code> 명령이 있었다면 그 이름을 따릅니다. 명령에는 코드가 없고, 핸들러는 명령에 응답하는 위젯에 있는, 명령 이름을 스네이크 케이스로 쓴 <code>on_*</code> 메서드입니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MakeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>           <span class="c1"># handled by on_make_directory</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"MkDir"</span>                     <span class="c1"># its caption on the key bar</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Delete</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>                  <span class="c1"># fields make variants: Delete(by_key=True)</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Del"</span>
+    <span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>키, 메뉴 항목, 키 막대, 명령 팔레트는 모두 포커스를 가진 위젯에서 명령을 내보내고, 핸들러가 있는 가장 가까운 위젯이 그것을 실행합니다. 아무도 처리하지 않는 명령은 회색으로 표시됩니다. 그 구조는 <a href="05-events-commands-keys.html">이벤트, 명령, 키</a>를 참고하십시오.</p>
+<h2 id="명령-추가하기-처음부터-끝까지">명령 추가하기: 처음부터 끝까지<a class="anchor" href="#%EB%AA%85%EB%A0%B9-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0-%EC%B2%98%EC%9D%8C%EB%B6%80%ED%84%B0-%EB%81%9D%EA%B9%8C%EC%A7%80" aria-hidden="true">§</a></h2>
+<p>이 예제는 파일 관리자에 Alt+Z로 여는 <em>패널 &gt; 선택 크기</em>를 추가합니다.</p>
+<p><strong>1. 명령.</strong> <code>navigator/widgets/manager/commands.py</code>(와 그 <code>__all__</code>)에 둡니다.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowSelectionSize</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Panel &gt; Selection size: how many bytes the selection holds."""</span>
+
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Size"</span>
+</code></pre>
+<p><strong>2. 핸들러.</strong> 믹스인 메서드가 작업을 시작하고 곧바로 돌아옵니다. 핸들러는 절대 대화 상자를 await하지 않습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Totals</span><span class="p">(</span><span class="n">_Base</span><span class="p">):</span>                    <span class="c1"># a Manager mixin, beside manager.py</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">ShowSelectionSize</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">active_panel</span><span class="p">))</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">entries</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span>
+        <span class="n">size</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">size</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">entry</span><span class="o">.</span><span class="n">is_dir</span><span class="p">)</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file, </span><span class="si">{size}</span><span class="s2"> bytes"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files, </span><span class="si">{size}</span><span class="s2"> bytes"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">entries</span><span class="p">),</span> <span class="n">size</span><span class="o">=</span><span class="n">size</span><span class="p">)</span>
+        <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Selection"</span><span class="p">),</span> <span class="n">prompt</span><span class="o">=</span><span class="n">text</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+</code></pre>
+<p>한 줄짜리라면 <code>manager.nml</code>의 명령 대부분이 그렇듯 마크업의 <code>commands:</code> 섹션에 넣을 수도 있습니다. <code>ShowSelectionSize: root.spawn(root.show_selection_size(root.active_panel))</code>.</p>
+<p><strong>3. 실행할 수 있는 때.</strong> <code>refusal()</code>은 실행할 수 없는 이유를, 또는 <code>&quot;&quot;</code>를 돌려주며, 메뉴 항목은 그 이유를 툴팁으로 보여 줍니다.</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">panel</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">active_panel</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">command</span><span class="p">,</span> <span class="n">ShowSelectionSize</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"No file is tagged or at the cursor"</span><span class="p">)</span>
+    <span class="o">...</span>
+</code></pre>
+<p><strong>4. 키와 메뉴 항목.</strong> <code>manager.nml</code>에서 <code>keys:</code>에 한 줄을, 패널 메뉴에 항목 하나를 추가합니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ShowSelectionSize</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">Manager</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">alt+z</span><span class="p">:</span><span class="w"> </span><span class="n">ShowSelectionSize</span>
+
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~P~anel'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'Utilities'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">panel_menu</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'Selection si~z~e'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ShowSelectionSize</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"How many bytes the tagged files hold"</span>
+</code></pre>
+<p>항목은 키 테이블이 바인딩한 키를 보여 줍니다. <code>key=&#x27;Alt-Z&#x27;</code>는 어떤 테이블도 바인딩하지 않는 명령에만 씁니다. 애플리케이션 전체를 위한 명령은 대신 <code>Navigator.keys</code>와 <code>main_menu.nml</code>에 넣습니다.</p>
+<p><strong>5. 다시 생성하고 확인하기:</strong></p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w">   </span><span class="c1"># the generated halves of manager.nml</span>
+./venv/bin/python<span class="w"> </span>tools/keymap_default.py<span class="w">                  </span><span class="c1"># keybindings_default.ini gains show_selection_size</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>extract<span class="w"> </span>lv<span class="w">                 </span><span class="c1"># new captions into a catalogue (each language)</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_keybindings.py<span class="w"> </span>tests/test_nml_build.py
+</code></pre>
+<p><code>keybindings.ini</code>에서 명령의 줄은 클래스 이름을 스네이크 케이스로 쓴 것이므로, 클래스 이름을 바꾸면 사용자의 바인딩 이름도 바뀝니다.</p>
+<h2 id="설정">설정<a class="anchor" href="#%EC%84%A4%EC%A0%95" aria-hidden="true">§</a></h2>
+<p>모든 설정은 공유 객체 <code>SETTINGS</code>에 있는 <a href="../../reference/navigator/settings.html#section"><code>Section</code></a>의 필드입니다. 값은 반응형이므로, 이펙트나 바인딩 안에서 값을 읽는 코드는 변경을 따라갑니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.settings</span><span class="w"> </span><span class="kn">import</span> <span class="n">SETTINGS</span>
+
+<span class="k">if</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">file_manager</span><span class="o">.</span><span class="n">beep_after_copy</span><span class="p">:</span>
+    <span class="n">app</span><span class="o">.</span><span class="n">bell</span><span class="p">()</span>
+</code></pre>
+<p>마크업에서는 여기에 바인딩합니다. <code>visible: SETTINGS.editor.show_options</code>.</p>
+<p><strong>설정을 추가하려면</strong> 섹션에 <a href="../../reference/navigator/settings.html#setting"><code>Setting</code></a>을 하나 두고 그것을 읽는 코드를 씁니다. 기본값의 타입이 파일 텍스트를 해석하는 방법을 정하며, <code>doc</code>은 파일 안의 주석이자 설정 페이지의 툴팁입니다.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FMSetupData</span><span class="p">(</span><span class="n">Section</span><span class="p">):</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"file_manager"</span>
+    <span class="o">...</span>
+    <span class="n">confirm_symlinks</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"F5 asks before copying a symbolic link"</span><span class="p">)</span>
+    <span class="n">sort_folders</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="s2">"first"</span><span class="p">,</span> <span class="n">choices</span><span class="o">=</span><span class="p">(</span><span class="s2">"first"</span><span class="p">,</span> <span class="s2">"mixed"</span><span class="p">),</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"Where directories are listed"</span><span class="p">)</span>
+</code></pre>
+<p>그러면 확인란에는 페이지의 그룹 튜플(<code>BEHAVIOR</code>, <code>DISPLAY</code>) 끝에 그 이름이, 설정 페이지 <code>.nml</code>에 있는 그 <code>CheckBoxes</code>의 <code>items</code> 끝에 캡션이 필요합니다. 새 섹션은 <code>SECTIONS</code>에도 추가하고 <code>Settings</code>에 타입 주석을 답니다.</p>
+<p>설정 대화 상자의 확인이 하는 것처럼 값을 바꾸고 저장하기:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.settings</span><span class="w"> </span><span class="kn">import</span> <span class="n">SETTINGS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The effect's owner: it lives as long as this object does."""</span>
+
+
+<span class="n">fm</span> <span class="o">=</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">file_manager</span>
+<span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">owner</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">()</span>
+<span class="n">follow</span> <span class="o">=</span> <span class="n">effect</span><span class="p">(</span><span class="n">owner</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">_</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fm</span><span class="o">.</span><span class="n">beep_after_copy</span><span class="p">))</span>
+
+<span class="n">fm</span><span class="o">.</span><span class="n">beep_after_copy</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">settle</span><span class="p">()</span>                                   <span class="c1"># effects run between batches</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]</span>
+
+<span class="n">saved</span> <span class="o">=</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"navigator.ini"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">(),</span> <span class="n">section</span><span class="o">=</span><span class="s2">"file_manager"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="s2">"beep_after_copy = yes"</span> <span class="ow">in</span> <span class="n">saved</span><span class="o">.</span><span class="n">read_text</span><span class="p">()</span>
+
+<span class="n">follow</span><span class="o">.</span><span class="n">dispose</span><span class="p">()</span>
+<span class="n">SETTINGS</span><span class="o">.</span><span class="n">reset</span><span class="p">()</span>
+</code></pre>
+<p><code>save(section=...)</code>은 파일을 다시 읽어 그 섹션만 바꾸므로, 다른 곳을 손으로 고친 내용은 그대로 남습니다. 자주 저장하는 창에서는 실패를 한 번만 알려 주는 <code>navigator.settings.save_or_say(section, app)</code>를 쓰십시오.</p>
+<h2 id="드라이브와-location">드라이브와 <code>Location</code><a class="anchor" href="#%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%EC%99%80-location" aria-hidden="true">§</a></h2>
+<p>파일은 디스크에, 서버에, 압축 파일 안에, 또는 메모리에 있을 수 있습니다. <a href="../../reference/navigator/lib/drives/location.html#location"><code>Location</code></a>이 위치를 말하고, <code>drive_of()</code>가 그 위치에 대해 찾아 주는 <a href="../../reference/navigator/lib/drives/base.html#drive">드라이브</a>가 그곳을 읽고 씁니다. 어떤 드라이브에서든 동작해야 하는 코드는 <code>Location</code>을 받으며, 그것에 대해 <code>open()</code>이나 <code>os.*</code>를 절대 호출하지 않습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">Location</span><span class="p">,</span> <span class="n">RemoteLocation</span><span class="p">,</span> <span class="n">drive_of</span><span class="p">,</span> <span class="n">mount</span><span class="p">,</span> <span class="n">unmount</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives.memory</span><span class="w"> </span><span class="kn">import</span> <span class="n">MemoryDrive</span>
+
+<span class="n">drive</span> <span class="o">=</span> <span class="n">mount</span><span class="p">(</span><span class="n">MemoryDrive</span><span class="p">(</span><span class="s2">"demo"</span><span class="p">))</span>         <span class="c1"># the in-memory drive the tests use</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">readme</span> <span class="o">=</span> <span class="n">drive</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">"/docs/readme.txt"</span><span class="p">,</span> <span class="s2">"hello"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="nb">str</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"mem://demo/docs/readme.txt"</span>
+    <span class="k">assert</span> <span class="n">Location</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">readme</span><span class="p">))</span> <span class="o">==</span> <span class="n">readme</span>
+    <span class="k">assert</span> <span class="ow">not</span> <span class="n">readme</span><span class="o">.</span><span class="n">is_local</span>
+
+    <span class="n">folder</span> <span class="o">=</span> <span class="n">readme</span><span class="o">.</span><span class="n">parent</span>
+    <span class="k">assert</span> <span class="n">drive_of</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span><span class="o">.</span><span class="n">names</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"readme.txt"</span><span class="p">]</span>
+    <span class="k">with</span> <span class="n">drive_of</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span><span class="o">.</span><span class="n">open_read</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span> <span class="k">as</span> <span class="n">file</span><span class="p">:</span>
+        <span class="k">assert</span> <span class="n">file</span><span class="o">.</span><span class="n">read</span><span class="p">()</span> <span class="o">==</span> <span class="sa">b</span><span class="s2">"hello"</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">readme</span><span class="o">.</span><span class="n">local</span>                      <span class="c1"># a local Path only on the disk</span>
+    <span class="k">except</span> <span class="n">RemoteLocation</span><span class="p">:</span>
+        <span class="k">pass</span>
+
+    <span class="n">here</span> <span class="o">=</span> <span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"/tmp"</span><span class="p">))</span>
+    <span class="k">assert</span> <span class="n">here</span><span class="o">.</span><span class="n">is_local</span> <span class="ow">and</span> <span class="n">here</span><span class="o">.</span><span class="n">local</span> <span class="o">==</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"/tmp"</span><span class="p">)</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">unmount</span><span class="p">(</span><span class="n">drive</span><span class="o">.</span><span class="n">site</span><span class="p">)</span>
+</code></pre>
+<p>드라이브는 자신이 할 수 있는 일을 선언합니다. 명령을 제공하기 전에 물어보십시오.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">DriveGone</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">why_not_writable</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">panel</span><span class="o">.</span><span class="n">drive</span><span class="o">.</span><span class="n">can</span><span class="p">(</span><span class="s2">"write"</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"The drive is read-only"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="n">DriveGone</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"The connection is closed"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="s2">""</span>
+</code></pre>
+<h2 id="파일-작업-수행하기">파일 작업 수행하기<a class="anchor" href="#%ED%8C%8C%EC%9D%BC-%EC%9E%91%EC%97%85-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>파일을 바꾸는 모든 작업에는 두 가지 규칙이 적용됩니다.</p>
+<ul>
+<li><strong>루프 밖에서.</strong> 작업은 <a href="../../reference/navigator/lib/system/progress.html#run_with_progress"><code>run_with_progress()</code></a>를 통해 스레드에서 실행되며, 이것은 오래 걸릴 때만 진행 상자를 보여 줍니다. 스레드와 루프는 <a href="../../reference/navigator/lib/system/job.html#job"><code>Job</code></a>을 공유합니다. 일반 필드와 중지 플래그일 뿐, 위젯이나 반응형 상태는 절대 공유하지 않습니다.</li>
+<li><strong><code>file.*</code> 훅을 거쳐서.</strong> <code>before</code>에 묻고(플러그인이 거부할 수 있습니다) <code>after</code>에 알리십시오. 그렇지 않으면 보호 플러그인을 우회하게 됩니다. 훅은 <code>navigator/lib/plugins/hooks.py</code>에 선언되어 있습니다.</li>
+</ul>
+<p>핸들러가 spawn하는 Manager 메서드로, 선택한 파일들의 길이를 0으로 자르는 예입니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">HOOKS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.plugins.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">ask_writes</span><span class="p">,</span> <span class="n">told_writes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.job</span><span class="w"> </span><span class="kn">import</span> <span class="n">Job</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.progress</span><span class="w"> </span><span class="kn">import</span> <span class="n">run_with_progress</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.editor.loading</span><span class="w"> </span><span class="kn">import</span> <span class="n">progress_box</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">truncate_files</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">paths</span> <span class="o">=</span> <span class="p">[</span><span class="n">panel</span><span class="o">.</span><span class="n">entry_location</span><span class="p">(</span><span class="n">entry</span><span class="p">)</span><span class="o">.</span><span class="n">local</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)]</span>
+    <span class="n">refused</span> <span class="o">=</span> <span class="k">await</span> <span class="n">ask_writes</span><span class="p">([(</span><span class="n">path</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span> <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">],</span> <span class="s2">"truncate"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">refused</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">root</span><span class="o">.</span><span class="n">toast</span><span class="p">(</span><span class="n">refused</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Truncate"</span><span class="p">))</span>
+        <span class="k">return</span>
+
+    <span class="n">job</span> <span class="o">=</span> <span class="n">Job</span><span class="p">()</span>
+    <span class="n">job</span><span class="o">.</span><span class="n">position</span><span class="p">,</span> <span class="n">job</span><span class="o">.</span><span class="n">total</span><span class="p">,</span> <span class="n">job</span><span class="o">.</span><span class="n">cancellable</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">paths</span><span class="p">),</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">work</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">:</span>                    <span class="c1"># on a thread: no widgets here</span>
+        <span class="n">done</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">job</span><span class="o">.</span><span class="n">stopped</span><span class="p">:</span>
+                <span class="k">break</span>
+            <span class="n">os</span><span class="o">.</span><span class="n">truncate</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+            <span class="n">done</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">path</span><span class="p">)</span>
+            <span class="n">job</span><span class="o">.</span><span class="n">position</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="n">done</span>
+
+    <span class="n">done</span> <span class="o">=</span> <span class="k">await</span> <span class="n">run_with_progress</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">,</span> <span class="n">work</span><span class="p">,</span> <span class="n">job</span><span class="p">,</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">progress_box</span><span class="p">(</span><span class="n">job</span><span class="p">,</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Truncating"</span><span class="p">)))</span>
+    <span class="n">told_writes</span><span class="p">(</span><span class="n">done</span><span class="p">,</span> <span class="s2">"truncate"</span><span class="p">)</span>
+    <span class="n">panel</span><span class="o">.</span><span class="n">reload</span><span class="p">()</span>
+</code></pre>
+<p>자체 훅이 있는 작업(복사, 삭제, mkdir, 이름 바꾸기...)은 F7이 하듯 <code>HOOKS.before(name, **payload)</code>와 <code>HOOKS.fire(name, **payload)</code>를 직접 씁니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">HOOKS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">Location</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.file_ops.make_directory</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_directory_in</span>
+
+<span class="n">base</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"."</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">told</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">no_tmp</span><span class="p">(</span><span class="n">call</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">call</span><span class="p">[</span><span class="s2">"name"</span><span class="p">]</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"tmp"</span><span class="p">):</span>
+        <span class="n">call</span><span class="o">.</span><span class="n">veto</span><span class="p">(</span><span class="s2">"No tmp directories here"</span><span class="p">)</span>
+
+
+<span class="n">guard</span> <span class="o">=</span> <span class="n">HOOKS</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"file.mkdir"</span><span class="p">,</span> <span class="n">no_tmp</span><span class="p">,</span> <span class="n">phase</span><span class="o">=</span><span class="s2">"before"</span><span class="p">)</span>
+<span class="n">watch</span> <span class="o">=</span> <span class="n">HOOKS</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"file.mkdir"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">call</span><span class="p">:</span> <span class="n">told</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">call</span><span class="p">[</span><span class="s2">"made"</span><span class="p">]))</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">make_directory_in</span><span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s2">"tmp1"</span><span class="p">))</span> <span class="ow">is</span> <span class="kc">None</span>    <span class="c1"># refused</span>
+    <span class="n">made</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">make_directory_in</span><span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s2">"docs/2026"</span><span class="p">))</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">guard</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+    <span class="n">watch</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+<span class="k">assert</span> <span class="ow">not</span> <span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"tmp1"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">made</span><span class="o">.</span><span class="n">made</span> <span class="o">==</span> <span class="p">[</span><span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"docs"</span><span class="p">),</span> <span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"docs"</span> <span class="o">/</span> <span class="s2">"2026"</span><span class="p">)]</span>
+<span class="k">assert</span> <span class="n">told</span> <span class="o">==</span> <span class="p">[</span><span class="n">made</span><span class="o">.</span><span class="n">made</span><span class="p">]</span>
+</code></pre>
+<p>스레드에서 무언가를 물어야 하는 워커는 <code>navigator.lib.plugins.hooks.asker(job, origin)</code>를 쓰며, 이것은 job을 통해 질문을 루프에 전달합니다. 오래 실행되는 복사와 삭제 작업이 더 완전한 예입니다. <code>navigator/lib/file_ops/filecopy.py</code>와 <code>fileerase.py</code>.</p>
+<h2 id="모델과-데이터베이스">모델과 데이터베이스<a class="anchor" href="#%EB%AA%A8%EB%8D%B8%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4" aria-hidden="true">§</a></h2>
+<p>Navigator의 테이블은 <code>navigator/models/</code> 아래의 모델 문서이며, 하나마다 디렉터리 하나이고 다른 컴포넌트처럼 빌드됩니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+
+<span class="cs">#: Something Navigator has done once in this database and must not do again.</span>
+<span class="nc">Marker</span><span class="p">(</span><span class="nc">Model</span><span class="p">):</span>
+<span class="w">    </span><span class="na">table</span><span class="p">:</span><span class="w"> </span><span class="s2">"markers"</span>
+<span class="w">    </span><span class="cs">#: What was done, in words.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">name</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span>
+<span class="w">    </span><span class="kd">unique</span><span class="w"> </span><span class="nv">by_name</span><span class="p">:</span><span class="w"> </span><span class="n">name</span>
+</code></pre>
+<p>클래스를 통해 사용하십시오. 데이터베이스는 <code>main()</code>에서 열리며, 각 테스트는 빈 <code>:memory:</code> 데이터베이스를 받습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.models.marker</span><span class="w"> </span><span class="kn">import</span> <span class="n">Marker</span>
+
+<span class="k">if</span> <span class="ow">not</span> <span class="n">Marker</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+    <span class="n">seed</span><span class="p">()</span>
+    <span class="n">Marker</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span>
+</code></pre>
+<p>쿼리는 빠르지만 그래도 디스크 접근입니다. 핸들러에서는 쿼리를 적게 하고, 대량 작업은 스레드에서 하십시오. 모델, 쿼리, 마이그레이션은 <a href="12-database.html">데이터베이스</a>에서 다룹니다.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ko/index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="13-i18n.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="15-plugins.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ko/14-navigator-app.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

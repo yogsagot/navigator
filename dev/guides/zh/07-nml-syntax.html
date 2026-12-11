@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.nml 语言 - Navigator</title>
+<meta name="description" content="一个 .nml 文档声明一个控件（widget）类：它的属性、它的子控件及其位置，以及对事件的单行响应。构建会把它变成 Python（参见组件）。语法基于缩进，与 Kivy 的相似；模型则是 QML 的：一棵控件树，其属性值是始终保持最新的表达式。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/07-nml-syntax.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/07-nml-syntax.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/07-nml-syntax.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/07-nml-syntax.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/07-nml-syntax.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/07-nml-syntax.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/07-nml-syntax.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/07-nml-syntax.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/07-nml-syntax.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/07-nml-syntax.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/07-nml-syntax.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/07-nml-syntax.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/07-nml-syntax.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/07-nml-syntax.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/07-nml-syntax.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/07-nml-syntax.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/07-nml-syntax.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/07-nml-syntax.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/07-nml-syntax.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/07-nml-syntax.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/07-nml-syntax.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/07-nml-syntax.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/07-nml-syntax.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/07-nml-syntax.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/07-nml-syntax.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/07-nml-syntax.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/07-nml-syntax.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/07-nml-syntax.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/07-nml-syntax.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/07-nml-syntax.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/07-nml-syntax.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/07-nml-syntax.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/07-nml-syntax.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/07-nml-syntax.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/07-nml-syntax.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/07-nml-syntax.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/07-nml-syntax.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/07-nml-syntax.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/07-nml-syntax.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/07-nml-syntax.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/07-nml-syntax.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/07-nml-syntax.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/07-nml-syntax.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/07-nml-syntax.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/07-nml-syntax.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/07-nml-syntax.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/07-nml-syntax.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/07-nml-syntax.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/07-nml-syntax.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">.nml 语言</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh/index.html"><span class="hot">目</span>录</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/07-nml-syntax.html" lang="en">English</a></li>
+<li><a href="../lv/07-nml-syntax.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/07-nml-syntax.html" lang="ru">Русский</a></li>
+<li><a href="../he/07-nml-syntax.html" lang="he">עברית</a></li>
+<li><a href="../ar/07-nml-syntax.html" lang="ar">العربية</a></li>
+<li><a href="../ja/07-nml-syntax.html" lang="ja">日本語</a></li>
+<li><a href="07-nml-syntax.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../de/07-nml-syntax.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/07-nml-syntax.html" lang="fr">Français</a></li>
+<li><a href="../es/07-nml-syntax.html" lang="es">Español</a></li>
+<li><a href="../pt/07-nml-syntax.html" lang="pt">Português</a></li>
+<li><a href="../it/07-nml-syntax.html" lang="it">Italiano</a></li>
+<li><a href="../ko/07-nml-syntax.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/07-nml-syntax.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/07-nml-syntax.html" lang="uk">Українська</a></li>
+<li><a href="../pl/07-nml-syntax.html" lang="pl">Polski</a></li>
+<li><a href="../tr/07-nml-syntax.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/07-nml-syntax.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/07-nml-syntax.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/07-nml-syntax.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/07-nml-syntax.html" lang="th">ไทย</a></li>
+<li><a href="../hi/07-nml-syntax.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/07-nml-syntax.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/07-nml-syntax.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/07-nml-syntax.html" lang="ur">اردو</a></li>
+<li><a href="../cs/07-nml-syntax.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/07-nml-syntax.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/07-nml-syntax.html" lang="ro">Română</a></li>
+<li><a href="../hu/07-nml-syntax.html" lang="hu">Magyar</a></li>
+<li><a href="../el/07-nml-syntax.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/07-nml-syntax.html" lang="da">Dansk</a></li>
+<li><a href="../fi/07-nml-syntax.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/07-nml-syntax.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/07-nml-syntax.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/07-nml-syntax.html" lang="bg">Български</a></li>
+<li><a href="../hr/07-nml-syntax.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/07-nml-syntax.html" lang="sr">Српски</a></li>
+<li><a href="../sl/07-nml-syntax.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/07-nml-syntax.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/07-nml-syntax.html" lang="et">Eesti</a></li>
+<li><a href="../ca/07-nml-syntax.html" lang="ca">Català</a></li>
+<li><a href="../ms/07-nml-syntax.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/07-nml-syntax.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/07-nml-syntax.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/07-nml-syntax.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/07-nml-syntax.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/07-nml-syntax.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/07-nml-syntax.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/07-nml-syntax.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/07-nml-syntax.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/07-nml-syntax.html" lang="gl">Galego</a></li>
+<li><a href="../eu/07-nml-syntax.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/07-nml-syntax.html" lang="sq">Shqip</a></li>
+<li><a href="../is/07-nml-syntax.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/07-nml-syntax.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/07-nml-syntax.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/07-nml-syntax.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/07-nml-syntax.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/07-nml-syntax.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/07-nml-syntax.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/07-nml-syntax.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/07-nml-syntax.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/07-nml-syntax.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">开发者</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">编程指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概述</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件循环</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">响应式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令和按键</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">样式表</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html" aria-current="page">.nml 语言</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%B8%80%E4%B8%AA%E5%AE%8C%E6%95%B4%E7%9A%84%E6%96%87%E6%A1%A3">一个完整的文档</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%AF%8D%E6%B3%95%E8%A7%84%E5%88%99">词法规则</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%AF%BC%E5%85%A5%E5%92%8C%E6%A0%B9%E5%9D%97">导入和根块</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%AD%90%E6%8E%A7%E4%BB%B6%E5%92%8C-id">子控件和 id</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%B1%9E%E6%80%A7%E8%A1%8C">属性行</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%8F%AA%E8%AE%BE%E7%BD%AE%E4%B8%80%E6%AC%A1name--expression">只设置一次：name = expression</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%A3%B0%E6%98%8E">声明</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0">处理函数</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%86%85%E8%81%94%E5%AD%90%E6%8E%A7%E4%BB%B6%E5%BD%A2%E5%BC%8F">内联子控件形式</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#style">style:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#keys">keys:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#commands">commands:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#anchors">anchors:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#when-%E5%9D%97">when 块</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BF%9D%E7%95%99%E5%90%8D%E7%A7%B0">保留名称</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E6%A0%87%E9%A2%98%E4%BC%9A%E8%A2%AB%E7%BF%BB%E8%AF%91">标题会被翻译</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">组件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">对话框和控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">窗口和菜单</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">从 Python 使用控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">数据库</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻译与从右到左的文本</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的内部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">编写插件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">测试</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">库参考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">.nml 语言</h1>
+<article>
+<p>一个 <code>.nml</code> 文档声明一个控件（widget）类：它的属性、它的子控件及其位置，以及对事件的单行响应。构建会把它变成 Python（参见<a href="08-components.html">组件</a>）。语法基于缩进，与 Kivy 的相似；模型则是 QML 的：一棵控件树，其属性值是始终保持最新的表达式。</p>
+<h2 id="一个完整的文档">一个完整的文档<a class="anchor" href="#%E4%B8%80%E4%B8%AA%E5%AE%8C%E6%95%B4%E7%9A%84%E6%96%87%E6%A1%A3" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: Ask for a file's new name.</span>
+<span class="nc">RenameDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The name before the rename.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">old_name</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rename"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~N~ew name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~K~eep the extension"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span> <span class="ow">in</span> <span class="n">root</span><span class="o">.</span><span class="n">old_name</span>
+</code></pre>
+<p>从上到下依次是：Python 导入、一条 <code>#:</code> 文档注释、给出类名及其基类的根块、一个声明的属性、三行设置基类所声明属性的语句，然后是三个子控件，各自成块。</p>
+<h2 id="词法规则">词法规则<a class="anchor" href="#%E8%AF%8D%E6%B3%95%E8%A7%84%E5%88%99" aria-hidden="true">§</a></h2>
+<ul>
+<li>块由缩进构成，使用空格。制表符是错误。</li>
+<li>以 <code>:</code> 结尾且后面没有任何内容的行开启一个块。</li>
+<li>与 Python 一样，只有在括号未闭合时，逻辑行才会延续。</li>
+<li><code>#</code> 只有在其后跟着空格、行尾或 <code>:</code> 时才开始注释，所以 <code>style:</code> 块中的 <code>#1e1e2e</code> 是一种颜色。</li>
+<li>紧挨在声明、属性行或子控件上方的 <code>#:</code> 行是它的文档。生成器会把它们复制到所写的 Python 代码中。</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Banner</span><span class="p">:</span>
+<span class="w">    </span><span class="c1"># An ordinary comment: dropped.</span>
+<span class="w">    </span><span class="cs">#: The text shown.  Kept: it documents the property.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">message</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">message</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e1e2e</span>
+</code></pre>
+<h2 id="导入和根块">导入和根块<a class="anchor" href="#%E5%AF%BC%E5%85%A5%E5%92%8C%E6%A0%B9%E5%9D%97" aria-hidden="true">§</a></h2>
+<p>文档用普通的 Python <code>from ... import ...</code> 行来指明它的类型，这些行会原样复制到生成的模块中。<code>import *</code> 和 <code>from __future__</code> 会被拒绝。</p>
+<p>根块的头部给出类名。<code>Name(Base):</code> 从一个导入的类派生；单独的 <code>Name:</code> 从 <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> 派生。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A window on the desktop.</span>
+<span class="nc">NotesWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Notes"</span>
+</code></pre>
+<ul>
+<li>根块不接受 <code>id</code>：在每个表达式中它都是 <code>root</code>。</li>
+<li>写单独的 <code>Banner:</code>，绝不要写 <code>Banner(Widget):</code>；具名的基类必须导入。</li>
+<li>子控件的类型必须能不带参数构造：子控件块会编译成 <code>Type(parent=self)</code>。</li>
+</ul>
+<h2 id="子控件和-id">子控件和 id<a class="anchor" href="#%E5%AD%90%E6%8E%A7%E4%BB%B6%E5%92%8C-id" aria-hidden="true">§</a></h2>
+<p>块内以大写字母开头的头部是一个子控件。<code>id</code> 使它成为根的特性，文档中的每个表达式和 Python 那一半都能访问它。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="nc">Prompt</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~Q~uery"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">query</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">query</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">9</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>id 在文档中是唯一的，并且不得遮蔽根的属性（<code>name</code> 是 <code>Widget.name</code>，所以会被拒绝）。</li>
+<li>在 Python 中这个子控件是 <code>prompt.query</code>。</li>
+</ul>
+<h2 id="属性行">属性行<a class="anchor" href="#%E5%B1%9E%E6%80%A7%E8%A1%8C" aria-hidden="true">§</a></h2>
+<p><code>name: expression</code> 设置一个属性。读取了任何响应式内容的表达式会成为<strong>绑定</strong>：只要它读取的内容发生变化，就会重新求值。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Status</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">count</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">line</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Nothing"</span> <span class="k">if</span> <span class="n">root</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="o">.</span><span class="n">count</span><span class="p">)</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">height</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</code></pre>
+<p>表达式中的名称按以下顺序解析：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>self</code></td>
+<td>该行所在的控件</td>
+</tr>
+<tr>
+<td><code>parent</code></td>
+<td>该控件的父控件</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>文档声明的组件</td>
+</tr>
+<tr>
+<td>控件自身的属性（<code>width</code>、<code>text</code>）</td>
+<td>该属性</td>
+</tr>
+<tr>
+<td>一个 <code>id</code></td>
+<td>根的那个子控件</td>
+</tr>
+<tr>
+<td>其他任何名称</td>
+<td>全局名称：内置名称或导入的名称</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>单独的名称首先指控件自己的属性：在 <code>Label</code> 下，即使存在 <code>id: text</code>，<code>text</code> 也是标签的标题。要访问那个子控件，写 <code>root.text</code>。</p>
+<p>不读取任何响应式内容的行是普通赋值（<code>width: 11</code>）。读取导入的模块或对象的行（<code>SETTINGS.interface.clock</code>）会被绑定，因为它可能变化。</p>
+<h2 id="只设置一次name--expression">只设置一次：<code>name = expression</code><a class="anchor" href="#%E5%8F%AA%E8%AE%BE%E7%BD%AE%E4%B8%80%E6%AC%A1name--expression" aria-hidden="true">§</a></h2>
+<p>用 <code>=</code> 代替 <code>:</code> 时，表达式只在构建控件时求值一次，并把结果赋给属性。适用于控件自己以后会改变的属性（面板的路径、窗口的矩形），绑定会禁止这种改变。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: Opens at a fixed place; the user moves it afterwards.</span>
+<span class="nc">ToolWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools"</span>
+</code></pre>
+<p>在活动的绑定上赋值会抛出异常，所以控件在导航时自己改变的属性绝不能绑定。</p>
+<h2 id="声明">声明<a class="anchor" href="#%E5%A3%B0%E6%98%8E" aria-hidden="true">§</a></h2>
+<p>五种指令行在根的类上声明内容。它们都是根块中的行。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+
+<span class="nc">Search</span><span class="p">:</span>
+<span class="w">    </span><span class="cs">#: A new reactive property, with its default.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">case_sensitive</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+
+<span class="w">    </span><span class="cs">#: A property a stylesheet sets: its default, then the other values allowed.</span>
+<span class="w">    </span><span class="kd">style_property</span><span class="w"> </span><span class="nv">icons</span><span class="p">:</span><span class="w"> </span><span class="no">auto</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="no">none</span>
+
+<span class="w">    </span><span class="cs">#: Another name for a child's property, read and written through.</span>
+<span class="w">    </span><span class="kd">alias</span><span class="w"> </span><span class="nv">query</span><span class="p">:</span><span class="w"> </span><span class="n">entry</span><span class="o">.</span><span class="n">value</span>
+
+<span class="w">    </span><span class="cs">#: Override a plain class attribute the base already has.</span>
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">default_height</span><span class="p">:</span> <span class="mi">1</span>
+
+<span class="w">    </span><span class="cs">#: An event class this component emits, created in the generated module.</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Submitted</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+</code></pre>
+<ul>
+<li><code>property</code> 的值是表达式；类型从默认值推断。</li>
+<li><code>style_property</code> 的值是样式表的值，不是 Python：<code>auto | none</code>、<code>0</code>、<code>true</code>。</li>
+<li><code>alias</code> 的目标是 <code>id.attribute</code>，只有一层。通过别名赋予的绑定，以设置别名的控件为上下文求值。</li>
+<li><code>class</code> 必须指名基类已有的特性，它的值只能使用导入的名称。</li>
+<li><code>event Submitted</code> 给类添加一个 <code>emits</code> 条目和一个处理函数名 <code>on_submitted</code>。Python 那一半发出的事件则在 Python 中声明，绝不在两处都声明。</li>
+</ul>
+<h2 id="处理函数">处理函数<a class="anchor" href="#%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0" aria-hidden="true">§</a></h2>
+<p>控件上的 <code>on_&lt;event&gt;: statement</code> 是单行处理函数。它唯一的参数是 <code>event</code>；它总是会消费掉事件。允许使用 <code>await</code>。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">AskDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Picked</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">pick</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~P~ick"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="k">await</span> <span class="n">root</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">Picked</span><span class="p">())</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">later</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~L~ater"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"later"</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>一行只能处理该控件的类所发出的事件（<code>Button</code> 发出 <code>ClickEvent</code>，所以是 <code>on_click</code>）。</li>
+<li>超过一条语句的内容放到 Python 那一半的方法中，由这一行来调用。</li>
+<li>要从处理函数中启动对话框，把它交给 <code>spawn</code>：<code>on_click: root.spawn(root.edit_link())</code>。绝不要在处理函数中等待对话框。</li>
+</ul>
+<p>每个带有 <code>id</code> 的子控件还会为其类发出的每个事件得到一个 <code>on_&lt;id&gt;_&lt;event&gt;</code> 方法。生成的方法什么也不做；在 Python 那一半中重写它：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">PathDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># path_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PathDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_browse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">browse</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">browse</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<p>该子控件上显式的 <code>on_click:</code> 行会取代 <code>on_browse_click</code> 这条路径。</p>
+<h2 id="内联子控件形式">内联子控件形式<a class="anchor" href="#%E5%86%85%E8%81%94%E5%AD%90%E6%8E%A7%E4%BB%B6%E5%BD%A2%E5%BC%8F" aria-hidden="true">§</a></h2>
+<p>子控件的头部可以把它的属性写成关键字参数。每个参数都相当于它所代表的属性行，所以结果与块形式相同。后面仍然可以跟一个块体。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">ViewerWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~V~iew'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">view_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"What the viewer shows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-Z'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close this window"</span>
+</code></pre>
+<p>头部不允许写：<code>id=</code>、<code>on_*=</code>，以及各种块（<code>style</code>、<code>keys</code>、<code>anchors</code>、<code>when</code>）。根块没有内联形式。</p>
+<h2 id="style"><code>style:</code><a class="anchor" href="#style" aria-hidden="true">§</a></h2>
+<p>任何控件上的 <code>style:</code> 块都是只作用于该控件的一组样式表声明。它在构建时检查；<code>$variables</code> 在程序运行时解析。参见<a href="06-stylesheets.html">样式表</a>。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Footer</span><span class="p">:</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$dialog-bg</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ready"</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span>
+<span class="w">            </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</code></pre>
+<h2 id="keys"><code>keys:</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h2>
+<p>仅用于根：组件的按键表，从按键描述到命令。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">LogWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+<span class="w">        </span><span class="ss">f5</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="ss">ctrl+k z</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+</code></pre>
+<p><code>ctrl+k z</code> 是组合序列（chord）：依次按下的两个键。参见<a href="05-events-commands-keys.html">事件、命令和按键</a>。</p>
+<h2 id="commands"><code>commands:</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h2>
+<p>仅用于根：该组件处理的命令，每个一条语句。命令下面的 <code>enabled:</code> 和 <code>checked:</code> 行说明它何时可以执行，以及菜单是否给它打勾。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Clear</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">EditorWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">commands</span><span class="p">:</span>
+<span class="w">        </span><span class="na">ZoomWindow</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">toggle_zoom</span><span class="p">()</span>
+<span class="w">            </span><span class="na">checked</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">zoomed</span>
+<span class="w">        </span><span class="na">Clear</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">            </span><span class="na">enabled</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">!=</span> <span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>每一行都编译成命令被投递到的方法（<code>on_zoom_window</code>、<code>on_clear</code>）。需要多条语句或必须拒绝命令的处理函数留在 Python 中。</p>
+<h2 id="anchors"><code>anchors:</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h2>
+<p>控件所在的位置，用边来表述。构建会把它们变成 <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code> 绑定。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Picker</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">heading</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">top</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick one"</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">below</span><span class="p">:</span><span class="w"> </span><span class="n">heading</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">ok</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">center</span><span class="p">:</span><span class="w"> </span><span class="n">horizontal</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"O~K~"</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>键</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>left</code>、<code>top</code></td>
+<td>距父控件起始边的内缩距离</td>
+</tr>
+<tr>
+<td><code>right</code>、<code>bottom</code></td>
+<td>距父控件结束边的内缩距离；单独使用时，控件保持自己的大小</td>
+</tr>
+<tr>
+<td><code>after: id + gap</code>、<code>below: id + gap</code></td>
+<td>超出某个兄弟控件结束边这么远</td>
+</tr>
+<tr>
+<td><code>before: id + gap</code>、<code>above: id + gap</code></td>
+<td>距某个兄弟控件起始边还差这么远</td>
+</tr>
+<tr>
+<td>同一轴上的一个起始和一个结束</td>
+<td>在两者之间拉伸</td>
+</tr>
+<tr>
+<td><code>fill: N</code></td>
+<td>四个内缩距离全部</td>
+</tr>
+<tr>
+<td><code>center: horizontal</code>、<code>vertical</code>、<code>both</code></td>
+<td>在父控件中居中</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>锚定的一边不能再写成属性行。布局的子控件由布局放置，不接受锚点。</p>
+<h2 id="when-块"><code>when</code> 块<a class="anchor" href="#when-%E5%9D%97" aria-hidden="true">§</a></h2>
+<p><code>when CONDITION:</code> 包含若干属性行（以及最多一个 <code>anchors:</code> 块），在条件成立期间取代控件自己的对应行。它取代的每一行也必须写在它的外面。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="nc">Choice</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ode"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">mode</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mode</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">            </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span>
+<span class="w">            </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~F~ast"</span><span class="p">,</span> <span class="s2">"~S~afe"</span><span class="p">]</span>
+</code></pre>
+<p>有多个 <code>when</code> 块时：第一个条件成立的块胜出。</p>
+<h2 id="保留名称">保留名称<a class="anchor" href="#%E4%BF%9D%E7%95%99%E5%90%8D%E7%A7%B0" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>self</code>、<code>root</code>、<code>parent</code> 和 <code>event</code> 在每个表达式中都有特定含义；任何 id、属性或导入都不能使用这些名称。</li>
+<li><code>when</code> 是关键字；任何属性或 id 都不能叫这个名字。</li>
+<li>生成器为自己写的所有内容都以 <code>_</code> 开头，所以其他任何名称都可以自由使用。</li>
+</ul>
+<h2 id="标题会被翻译">标题会被翻译<a class="anchor" href="#%E6%A0%87%E9%A2%98%E4%BC%9A%E8%A2%AB%E7%BF%BB%E8%AF%91" aria-hidden="true">§</a></h2>
+<p>传给 <code>text</code>、<code>title</code>、<code>label_text</code>、<code>items</code> 或 <code>prompt</code> 的字符串字面量会被自动翻译，并随语言切换而更新。其他属性的字符串（<code>key:</code>、<code>history_id:</code>）是名称，保持原样。参见<a href="13-i18n.html">翻译与从右到左的文本</a>。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh/index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="06-stylesheets.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="08-components.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh/07-nml-syntax.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.menu.context_menu.context_menu - Navigator</title>
+<meta name="description" content="Source: navml/widgets/menu/context_menu/context_menu.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/menu/context_menu/context_menu.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.menu.context_menu.context_menu</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">context_menu</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="context_menu.html" aria-current="page">context_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_bar/index.html">menu_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_box/index.html">menu_box</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_item/index.html">menu_item</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_line/index.html">menu_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../popup_menu/index.html">popup_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../sub_menu/index.html">sub_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.menu.context_menu.context_menu</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/menu/context_menu/context_menu.py" rel="noopener" class="external"><code>navml/widgets/menu/context_menu/context_menu.py</code></a></p>
+<p>A widget's own menu, opened where the user points at it.</p>
+<p><strong>A departure: DOS Navigator had no context menu.</strong>  Its right button meant
+something different in each place: a panel selected with it, and a dialog
+pressed its default button.  Turbo Vision had no local menu either.  This is
+the modern convention, added as a framework feature: a right click, the Menu
+key, or Shift+F10 opens a box of the most common things the widget under the
+pointer, or holding the keyboard, can do.</p>
+<p>Two pieces:</p>
+<ul>
+<li>
+<p><a href="#contextmenu"><code>ContextMenu</code></a> is a <a href="../sub_menu/sub_menu.html#submenu"><code>SubMenu</code></a> declared as a child of the widget
+it belongs to, its entries written as any menu's are:</p>
+<pre class="code" dir="ltr"><code>FileEditor:
+    ContextMenu:
+        MenuItem:
+            text: &quot;Cu~t~&quot;
+            command: ClipboardCut
+</code></pre>
+<p>It never joins the menu bar, even when it is a child of the window the bar
+takes its contributed menus from (<code>MenuBar.entries</code> skips it).</p>
+</li>
+<li>
+<p><a href="#contextmenuhost"><code>ContextMenuHost</code></a> is the mixin that opens it.  It answers navkit's
+<a href="../../../../navkit/events.html#contextmenuevent"><code>ContextMenuEvent</code></a>, the second delivery of a right
+press, and the <a href="../commands.html#showcontextmenu"><code>ShowContextMenu</code></a> command, the keyboard's way in.
+<a href="#contextmenuhostcontext_menu"><code>context_menu()</code></a> is the hook: by default the first
+visible <code>ContextMenu</code> child, overridden by a host whose entries depend on
+what it shows (a file panel's, on what is under the cursor).</p>
+</li>
+</ul>
+<p><strong>The chosen command runs from the host</strong>, not from whatever has the
+keyboard: <code>app.run_command(item.command, start=host)</code>.  It is greyed from
+the same point of view, because the box is opened with <code>behind=host</code>.  A
+right click in a panel that is not the active one therefore copies <em>that</em>
+panel's files.</p>
+<p>The box is run with <code>spawn</code>, as every dialog is.  A handler starts it and
+returns; the choice is acted on once it closes.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="contextmenu"><code>ContextMenu</code><a class="anchor" href="#contextmenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ContextMenu</span><span class="p">(</span><span class="n">SubMenu</span><span class="p">)</span>
+</code></pre>
+<p>The entries a host's context menu shows; never a part of the menu bar.</p>
+<h3 id="contextmenuhost"><code>ContextMenuHost</code><a class="anchor" href="#contextmenuhost" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ContextMenuHost</span>
+</code></pre>
+<p>Mix into a <a href="../../../../navkit/widget.html#widget"><code>Widget</code></a> that offers a context menu.</p>
+<p>A host may override:</p>
+<ul>
+<li><a href="#contextmenuhostcontext_menu"><code>context_menu()</code></a>, which returns the menu to show now, or None;</li>
+<li><a href="#contextmenuhostprepare_context"><code>prepare_context()</code></a>, which moves the host's own cursor to the click
+before the box opens;</li>
+<li><a href="#contextmenuhostcontext_point"><code>context_point()</code></a>, which is where the keyboard opens the box.</li>
+</ul>
+<p>A host that gives the right button another meaning (a setting chose it)
+declines by returning None from <a href="#contextmenuhostcontext_menu"><code>context_menu()</code></a> for a click, or by
+claiming the press itself.  It must not claim this event.</p>
+<h4 id="contextmenuhostcontext_focus"><code>ContextMenuHost.context_focus</code><a class="anchor" href="#contextmenuhostcontext_focus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">context_focus</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether opening the menu gives this widget the keyboard.  The console
+says no: it shows what the command line runs, and the keys stay there.</p>
+<h4 id="contextmenuhostcontext_menu"><code>ContextMenuHost.context_menu()</code><a class="anchor" href="#contextmenuhostcontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">SubMenu</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The menu to show now: the first visible <a href="#contextmenu"><code>ContextMenu</code></a> child.</p>
+<h4 id="contextmenuhostprepare_context"><code>ContextMenuHost.prepare_context()</code><a class="anchor" href="#contextmenuhostprepare_context" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Get ready for a menu asked for at <em>x</em>, <em>y</em>, in this widget's coordinates.</p>
+<p>Called only for a click, before <a href="#contextmenuhostcontext_menu"><code>context_menu()</code></a>.  A list moves
+its cursor to the row clicked, and an editor its caret.  Does nothing
+by default.</p>
+<h4 id="contextmenuhostcontext_point"><code>ContextMenuHost.context_point()</code><a class="anchor" href="#contextmenuhostcontext_point" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_point</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Where the keyboard opens the box, in this widget's coordinates.</p>
+<p>One row under the caret if the widget shows one, so the box does not
+cover what it acts on.  Otherwise just inside the top-left corner.</p>
+<h4 id="contextmenuhoston_context_menu"><code>ContextMenuHost.on_context_menu()</code><a class="anchor" href="#contextmenuhoston_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_context_menu</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ContextMenuEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A right click: move to it, then open the menu at the pointer.</p>
+<h4 id="contextmenuhoston_show_context_menu"><code>ContextMenuHost.on_show_context_menu()</code><a class="anchor" href="#contextmenuhoston_show_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_show_context_menu</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ShowContextMenu</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The Menu key or Shift+F10: open the menu at <a href="#contextmenuhostcontext_point"><code>context_point()</code></a>.</p>
+<h3 id="contribution"><code>Contribution</code><a class="anchor" href="#contribution" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Contribution</span>
+</code></pre>
+<p>Entries added to the context menu of every host that is a <em>host</em>:
+<code>add(host, menu)</code> calls <code>menu.add_item(...)</code> and its kin each time a
+box opens -- after the host built its own, so it may anchor on one of
+them (<code>after=Copy</code>) -- and what it added is taken out again once the box
+closes, since a host's menu may be a child it keeps.</p>
+<h4 id="contributionhost"><code>Contribution.host</code><a class="anchor" href="#contributionhost" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">host</span><span class="p">:</span> <span class="nb">type</span>
+</code></pre>
+<h4 id="contributionadd"><code>Contribution.add</code><a class="anchor" href="#contributionadd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">add</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">SubMenu</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<h4 id="contributionowner"><code>Contribution.owner</code><a class="anchor" href="#contributionowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="open_on_click"><code>open_on_click()</code><a class="anchor" href="#open_on_click" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_on_click</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">ContextMenuEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>What <code>on_context_menu</code> does: prepare, then open at the pointer.</p>
+<p>False, so the event goes on outward, when <em>host</em> has no menu to show.</p>
+<h3 id="open_on_key"><code>open_on_key()</code><a class="anchor" href="#open_on_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_on_key</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>What <code>on_show_context_menu</code> does: open at the host's context point.</p>
+<h3 id="default_point"><code>default_point()</code><a class="anchor" href="#default_point" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">default_point</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><a href="#contextmenuhostcontext_point"><code>ContextMenuHost.context_point()</code></a>'s answer, for any widget.</p>
+<h3 id="contribute"><code>contribute()</code><a class="anchor" href="#contribute" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">contribute</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">add</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">SubMenu</span><span class="p">],</span> <span class="kc">None</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Contribution</span>
+</code></pre>
+<p>Add to the context menu of every <em>host</em> (a class); see <a href="#contribution"><code>Contribution</code></a>.
+Taken back by <a href="#withdraw"><code>withdraw()</code></a>.</p>
+<h3 id="withdraw"><code>withdraw()</code><a class="anchor" href="#withdraw" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">withdraw</span><span class="p">(</span><span class="n">contribution</span><span class="p">:</span> <span class="n">Contribution</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take back a <a href="#contribute"><code>contribute()</code></a>; nothing if it is gone already.</p>
+<h3 id="_contribute"><code>_contribute()</code><a class="anchor" href="#_contribute" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_contribute</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">menu</span><span class="p">:</span> <span class="n">SubMenu</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Each contribution for <em>host</em> run on <em>menu</em>; the entries they added.
+One that raises is reported (<code>navkit.hooks</code>) and what it added so far
+taken out again; the rest still run.</p>
+<h3 id="open_context"><code>open_context()</code><a class="anchor" href="#open_context" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_context</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">menu</span><span class="p">:</span> <span class="n">SubMenu</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Give <em>host</em> the keyboard, then start <em>menu</em>'s box at its local <em>x</em>, <em>y</em>,
+with what other code contributes to it (<a href="#contribute"><code>contribute()</code></a>).</p>
+<p>Started, not awaited: the caller is an event handler.</p>
+<h3 id="_run"><code>_run()</code><a class="anchor" href="#_run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_run</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">menu</span><span class="p">:</span> <span class="n">SubMenu</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">added</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show the box, then run the command chosen from <em>host</em>; what was
+contributed to it is taken out again once it closes.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="contributions"><code>CONTRIBUTIONS</code><a class="anchor" href="#contributions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CONTRIBUTIONS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Contribution</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>The contributions, in the order made.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../menu_bar/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/menu/context_menu/context_menu.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

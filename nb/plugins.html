@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="nb" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programtillegg - Navigator</title>
+<meta name="description" content="Et programtillegg er kode som noen andre enn Navigators forfattere har skrevet, og som Navigator laster inn når det starter. Et programtillegg kan legge til kommandoer, menyoppføringer, vinduer,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Programtillegg</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">I</span>nnhold</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstallasjon</a>
+    <a href="../dev/guides/nb/index.html"><span class="hot">V</span>eiledninger</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferanse</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>pråk</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="plugins.html" lang="nb" aria-current="true">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>krifttype</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets skrifttype med fast bredde</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Innhold</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Innhold">
+    <div class="frame">
+      <p class="caption">Innhold</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Hjelp for Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Filer og mapper</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Filoperasjoner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkiver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Sammenligning</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Mappetrær</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Andre steder enn disken</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Å arbeide som root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Tilkoblinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Bokmerker</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Å se på filer og endre dem</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Visningen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redigereren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makroer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Å arbeide med Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Kommandolinjen og konsollen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Å starte Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Vinduer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialogbokser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopiering og liming</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Innstillinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Taster og farger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Brukermenyen og filtilknytninger</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Programtillegg</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#hvor-programtillegg-legger-til-i-menyene">Hvor programtillegg legger til i menyene</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigators-egne-programtillegg">Navigators egne programtillegg</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#boksen-utvidelser">Boksen Utvidelser</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#n%C3%A5r-et-programtillegg-mislykkes">Når et programtillegg mislykkes</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#katalogen">Katalogen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#installere-fra-en-fil">Installere fra en fil</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#fra-kommandolinjen">Fra kommandolinjen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#hvor-programtillegg-oppbevares">Hvor programtillegg oppbevares</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Verktøy</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulatoren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Verktøy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Spillet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Hjelp om hjelpen</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Programtillegg</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Delt forhåndsvisning</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Kryptering</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Mappestørrelser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Prosessliste</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Prosjekter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Språkservere</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Tjenester</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="nb" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Programtillegg</h1>
+<article>
+<p>Et programtillegg er kode som noen andre enn Navigators forfattere har skrevet, og som Navigator laster inn når det
+starter. Et programtillegg kan legge til kommandoer, menyoppføringer, vinduer, innstillinger, panelkolonner,
+tilkoblinger og arkivformater, eller nekte en handling (et programtillegg kan for eksempel hindre at bestemte filer
+slettes). Programtillegg er ikke en del av DOS Navigator, som ikke hadde noen.</p>
+<p><strong>Et programtillegg kjører med dine rettigheter</strong>: det kan lese og endre alt du kan. Installer programtillegg fra
+katalogen, der noen har lest programtilleggene, eller fra folk du stoler på.</p>
+<p>Hver endring av programtilleggene trer i kraft neste gang Navigator starter. Navigator laster aldri inn eller ut et
+programtillegg mens det kjører.</p>
+<h2 id="hvor-programtillegg-legger-til-i-menyene">Hvor programtillegg legger til i menyene<a class="anchor" href="#hvor-programtillegg-legger-til-i-menyene" aria-hidden="true">§</a></h2>
+<p>Programtillegg gjør ikke Navigators menyer lengre. Et spill ligger i <code>≡ &gt; Spill</code>, som tar plassen til <em>Spill</em> så snart
+et spilltillegg er installert, med Navigators eget spill først. Det et programtillegg legger til i en annen meny,
+ligger i den menyens undermeny <em>Utvidelser</em> (<code>Verktøy &gt; Utvidelser</code>, <code>Disk &gt; Utvidelser</code>), slik det det legger til i
+en høyreklikkmeny, ligger i den menyens undermeny <em>Utvidelser</em>. Hver av dem vises bare når et programtillegg har lagt
+noe i den.</p>
+<p>En funksjon som var en del av Navigator før den ble et av <a href="#navigators-egne-programtillegg">Navigators egne programtillegg</a>, beholder sin gamle
+plass: <em>Fil &gt; Prosjekter</em>, <em>Fil &gt; Koding &gt; Kryptering</em>, <em>Editor &gt; Innstillinger &gt; Delt forhåndsvisning</em>, <em>Editor &gt; Språkserver</em>, <em>Disk &gt; Mappestørrelser</em>, og oppføringene i <em>Verktøy &gt;
+Kobling</em> og <em>Verktøy &gt; Eksternt skall</em>.</p>
+<h2 id="navigators-egne-programtillegg">Navigators egne programtillegg<a class="anchor" href="#navigators-egne-programtillegg" aria-hidden="true">§</a></h2>
+<p>Navigators forfattere skriver også disse programtilleggene, men de er ikke en del av Navigators pakker: installer et
+fra <a href="#katalogen">katalogen</a> eller med <code>nav plugin install ID</code>. Når det er installert, står håndboken under
+<em>Utvidelser</em> på slutten av hjelpens innholdsfortegnelse.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Programtillegg</th>
+<th>Hva det legger til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP- og FTPS-servere, Windows- og Samba-delinger, Amazon S3 og kompatibel lagring, og hvert fjernlager rclone har</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Docker- og Podman-containere, Android-enheter over adb, Kubernetes-poder</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument og andre vist som en side av <kbd>F3</kbd></td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Fil &gt; Koding &gt; Kryptering</em>, med GnuPG eller age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Disk &gt; Mappestørrelser</em>: hva som tar plassen under en mappe</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Editor &gt; Innstillinger &gt; Delt forhåndsvisning</em>: Vis en Markdown- eller HTML-tekst gjengitt ved siden av seg selv</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Editor &gt; Språkserver</em>: Åpne teksten på språkserveren lsp.ini angir for den</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Verktøy &gt; Utvidelser &gt; API-klient</em>: HTTP-forespørsler sendt og lagret slik Bruno lagrer dem, med miljøer og historikk; import fra Postman, OpenAPI og cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Verktøy &gt; Utvidelser &gt; IRC-klient</em>: IRC slik mIRC snakker det, en fane for hver kanal og privat samtale, med logger og filoverføringer via DCC</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Fil &gt; Prosjekter</em>: treet til en mappe ved siden av redigereren, filene i faner</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>Prosesslisten og systemovervåkeren; systemets tjenester</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>gits logg, innsjekkinger og grener; statusbokstaver for git, Mercurial, Subversion og Jujutsu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Katalogen viser resten: sikkerhetskopier, øyeblikksbilder, hvelv, etiketter, bilder, musikk, PDF-verktøy, en
+musikkspiller, cron-jobber, en nettdeling, en assistent og spill.</p>
+<h2 id="boksen-utvidelser">Boksen Utvidelser<a class="anchor" href="#boksen-utvidelser" aria-hidden="true">§</a></h2>
+<p><code>Alternativer &gt; Utvidelser</code> viser hvert programtillegg med versjon og tilstand:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tilstand</th>
+<th>Hva den betyr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kjører</td>
+<td>Lastet inn og i drift</td>
+</tr>
+<tr>
+<td>Av</td>
+<td>Deaktivert; Navigator laster det ikke inn</td>
+</tr>
+<tr>
+<td>Mislyktes</td>
+<td>Det utløste en feil under innlasting eller oppstart og ble utelatt. Linjene under listen sier først hvorfor; <a href="#n%C3%A5r-et-programtillegg-mislykkes"><code>Hvorfor</code></a> viser hele rapporten</td>
+</tr>
+<tr>
+<td>For en annen Navigator</td>
+<td>Det ble skrevet for en annen versjon av Navigator, eller av grensesnittet for programtillegg, og lastes ikke inn</td>
+</tr>
+<tr>
+<td>På etter omstart, Av etter omstart, Fjernes etter omstart, <em>versjon</em> etter omstart</td>
+<td>En endring som venter på at Navigator starter igjen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Linjene under listen gjelder programtillegget under markøren: hvorfor det mislyktes eller er utelatt, hvis det er det,
+så beskrivelsen, kategorien og etikettene, og så hvor det kommer fra: installert av Navigator, installert med pip,
+eller en mappe i <code>plugins/</code> ved siden av <code>navigator.ini</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Knapp</th>
+<th>Hva den gjør</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aktiver, Deaktiver</td>
+<td>Slår programtillegget på eller av fra neste oppstart. Det skrives i <code>navigator.ini</code>, under <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Fjern</td>
+<td>Fjerner et programtillegg Navigator har installert, og spør om innstillingene, tabellene i databasen og filene også skal fjernes. Et programtillegg installert med pip fjernes med pip; et i <code>plugins/</code> ved å slette mappen</td>
+</tr>
+<tr>
+<td>Installer</td>
+<td>Installerer et programtillegg fra en fil eller en adresse (se nedenfor)</td>
+</tr>
+<tr>
+<td>Katalog</td>
+<td>Åpner <a href="#katalogen">katalogen</a></td>
+</tr>
+<tr>
+<td>Oppsett</td>
+<td>Åpner programtilleggets side i <code>Alternativer &gt; Innstillinger</code>, for et kjørende programtillegg som har en</td>
+</tr>
+<tr>
+<td>Hvorfor</td>
+<td>For et programtillegg som mislyktes eller er utelatt: <a href="#n%C3%A5r-et-programtillegg-mislykkes">hvorfor</a>, i sin helhet</td>
+</tr>
+<tr>
+<td>Start på nytt</td>
+<td>Starter Navigator igjen og beholder vinduene på skrivebordet, slik at endringene trer i kraft. Det spør om ulagrede tekster og arbeid i bakgrunnen slik som ved avslutning</td>
+</tr>
+<tr>
+<td>Lukk</td>
+<td>Lukker boksen. Det knappene gjorde, beholdes</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="når-et-programtillegg-mislykkes">Når et programtillegg mislykkes<a class="anchor" href="#n%C3%A5r-et-programtillegg-mislykkes" aria-hidden="true">§</a></h2>
+<p><code>Hvorfor</code> åpner en boks med grunnen til at programtillegget mislyktes og, under den, rapporten Navigator skrev i
+<code>errors.log</code> (ved siden av databasen sin) da programtillegget utløste en feil mens det ble importert, registrert eller
+startet: feilen og kodelinjene den kom fra, der den siste linjen er selve feilen. <code>Kopier</code> legger grunnen og rapporten
+på utklippstavlen, så de kan sendes til den som vedlikeholder programtillegget. Et programtillegg som ble utelatt før
+noe av koden kjørte (<code>plugin.toml</code> kunne ikke leses, eller det er for en annen Navigator), har ingen rapport: grunnen
+er alt som finnes.</p>
+<p>Vanlige grunner:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Grunn</th>
+<th>Hva du gjør</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>Programtillegget trenger et bibliotek som ikke er installert. Installer det på nytt fra katalogen, som installerer det det trenger, eller installer biblioteket</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Et inngangspunkt navngir en pakke Python ikke finner: et programtillegg fjernet med pip, men ikke helt. Installer det på nytt eller fjern det med pip</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>To programtillegg har samme id; det som blir funnet først, lastes inn, og det andre utelates</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="katalogen">Katalogen<a class="anchor" href="#katalogen" aria-hidden="true">§</a></h2>
+<p><code>Katalog</code> leser programtilleggsindeksen, listen over programtillegg som Navigators vedlikeholdere har lest, og viser
+dem i et rutenett så stort som skjermen tillater. Skriv i <code>Søk</code> (eller bare skriv i rutenettet) for å beholde de
+programtilleggene som har hvert skrevne ord i navnet, beskrivelsen eller etikettene. <code>Kategori</code> beholder dem av ett
+slag: filer og stasjoner, visere og dokumenter, utvikling, system, multimedia, produktivitet, KI, spill, eller alle.
+Hver rad viser:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kolonne</th>
+<th>Hva den viser</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Status</td>
+<td><em>Installert</em>, <em>Oppdatering</em> (en nyere utgave enn din er ute), <em>Ikke tilgjengelig</em> (ingen utgave passer for denne Navigator, Python eller datamaskin), eller ingenting: ikke installert</td>
+</tr>
+<tr>
+<td>Programtillegg, Navn</td>
+<td>Programtilleggets id og navn</td>
+</tr>
+<tr>
+<td>Kategori</td>
+<td>Hva slags programtillegg det er (på en skjerm som er bred nok; ellers vises det under rutenettet)</td>
+</tr>
+<tr>
+<td>Nyeste</td>
+<td>Den nyeste utgaven som passer for denne Navigator, Python og datamaskin</td>
+</tr>
+<tr>
+<td>Installert</td>
+<td>Versjonen du har, om noen</td>
+</tr>
+<tr>
+<td>Beskrivelse</td>
+<td>Hva det gjør (på en skjerm som er bred nok; ellers vises det under rutenettet)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Installerte programtillegg tegnes i listens uthevingsfarge, oppdateringer i fet skrift og utilgjengelige svakt. Klikk
+på en kolonnes tittel for å sortere etter den, og igjen for å snu rekkefølgen. Linjen over rutenettet teller de viste
+programtilleggene, hvor mange som er installert og hvor mange som har en oppdatering. Under rutenettet står
+beskrivelsen av programtillegget ved markøren, kategorien og etikettene, og hva som er installert av det.</p>
+<p>Knappen ved siden av sier hva den vil gjøre: <code>Installer</code> installerer den nyeste passende utgaven, <code>Oppdater</code> erstatter
+versjonen din med den, og den viser <code>Installert</code> (og gjør ingenting) når du har den nyeste. Å dobbeltklikke på en rad,
+eller Enter på den, gjør det samme. Katalogen forblir åpen, og raden blir <em>Installert</em>, slik at du kan gå videre til
+neste programtillegg. <code>Oppdater alle</code>, øverst, oppdaterer hvert programtillegg som har en oppdatering, det ene etter
+det andre under en fremdriftslinje; <code>Avbryt</code> stopper når programtillegget som installeres, er ferdig, og et
+programtillegg som mislykkes, nevnes til slutt mens resten likevel oppdateres. Det som er installert, kjører fra
+Navigators neste oppstart: når du lukker katalogen, kommer du tilbake til boksen Utvidelser, der <code>Start på nytt</code> gjør
+det.</p>
+<p>Hvert programtillegg og hvert bibliotek det trenger, lastes ned og kontrolleres mot kontrollsummen indeksen oppgir; en
+fil som avviker, avvises. Indeksen er signert, og Navigator kontrollerer signaturen når <code>gpg</code> er installert. Når linjen
+nederst i katalogen sier at indeksen ikke er verifisert, kunne ikke Navigator kontrollere den, og stoler på den sikre
+tilkoblingen og kontrollsummene.</p>
+<h2 id="installere-fra-en-fil">Installere fra en fil<a class="anchor" href="#installere-fra-en-fil" aria-hidden="true">§</a></h2>
+<p><code>Installer</code> ber om et programtilleggs wheel (en <code>.whl</code>-fil), en <code>.zip</code> av pakken eller en <code>https://</code>-adresse til en av
+dem. Ingen har gjennomgått et programtillegg installert på denne måten, så Navigator spør før det installeres.</p>
+<h2 id="fra-kommandolinjen">Fra kommandolinjen<a class="anchor" href="#fra-kommandolinjen" aria-hidden="true">§</a></h2>
+<p>Kommandoen <code>nav plugin</code> gjør det samme uten å åpne Navigator:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    hvert programtillegg og tilstanden
+nav plugin search WORDS            katalogens programtillegg med de ordene (--category ID: av ett slag)
+nav plugin install NAME            et programtillegg fra katalogen (NAME==VERSION for én bestemt utgave)
+nav plugin install FILE.whl        et programtillegg fra en fil eller en https://-adresse, etter å ha spurt
+nav plugin update                  nyere utgaver av det katalogen installerte
+nav plugin disable NAME            og enable
+nav plugin remove NAME             --purge fjerner også innstillingene, tabellene og filene
+nav plugin info NAME               hva programtillegget sier om seg selv, og hvor det ligger
+</code></pre>
+<p><code>nav --no-plugins</code> starter Navigator uten noe programtillegg, noe som hjelper når et programtillegg hindrer Navigator
+i å virke.</p>
+<h2 id="hvor-programtillegg-oppbevares">Hvor programtillegg oppbevares<a class="anchor" href="#hvor-programtillegg-oppbevares" aria-hidden="true">§</a></h2>
+<p>Navigator oppbevarer programtilleggene det installerer, i <code>~/.local/share/navigator/plugins/</code> (under <code>$XDG_DATA_HOME</code>
+når den er satt), og et programtilleggs egne filer i <code>~/.local/share/navigator/plugin-data/</code>. Navigator laster ikke
+inn noe programtillegg fra en mappe som en annen bruker kan endre. Hjelpesidene til et programtillegg står på
+innholdssiden i denne hjelpen, under <em>Utvidelser</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Hjelp</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Installasjon</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Forrige</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Neste</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/nb/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Kildekode</a>
+</footer>
+</body>
+</html>

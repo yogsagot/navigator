@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外掛 - Navigator</title>
+<meta name="description" content="外掛是 Navigator 作者以外的人所撰寫的程式碼，Navigator 會在啟動時載入它。外掛可以新增命令、選單項目、視窗、設定、 面板欄、連線和封存格式，也可以拒絕某項操作（例如，外掛可以防止某些檔案被刪除）。外掛不屬於 DOS Navigator，它沒有外掛。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">外掛</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">目</span>錄</a>
+    <a href="../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../dev/guides/zh_TW/index.html"><span class="hot">指</span>南</a>
+    <a href="../dev/reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="plugins.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檔案與目錄</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">面板</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">檔案操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">壓縮檔</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">目錄樹</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">磁碟以外的位置</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">以 root 身分工作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">連線</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檢視與修改檔案</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">檢視器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">編輯器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">使用 Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">命令列與主控台</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">啟動 Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">視窗</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">對話方塊</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">複製與貼上</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">按鍵與顏色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">外掛</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E5%A4%96%E6%8E%9B%E5%9C%A8%E9%81%B8%E5%96%AE%E4%B8%AD%E5%8A%A0%E5%85%A5%E7%9A%84%E4%BD%8D%E7%BD%AE">外掛在選單中加入的位置</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigator-%E8%87%AA%E5%B7%B1%E7%9A%84%E5%A4%96%E6%8E%9B">Navigator 自己的外掛</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E5%A4%96%E6%8E%9B%E7%A8%8B%E5%BC%8F%E5%B0%8D%E8%A9%B1%E6%96%B9%E5%A1%8A">外掛程式對話方塊</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E5%A4%96%E6%8E%9B%E5%A4%B1%E6%95%97%E6%99%82">外掛失敗時</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E7%9B%AE%E9%8C%84">目錄</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E5%BE%9E%E6%AA%94%E6%A1%88%E5%AE%89%E8%A3%9D">從檔案安裝</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E5%BE%9E%E5%91%BD%E4%BB%A4%E5%88%97">從命令列</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#%E5%A4%96%E6%8E%9B%E7%9A%84%E5%AD%98%E6%94%BE%E4%BD%8D%E7%BD%AE">外掛的存放位置</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">工具</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">計算機</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">公用程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">遊戲</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">說明的說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">外掛</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API 用戶端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC 用戶端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">分割預覽</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">加密</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">專案</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">服務</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">目錄大小</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">行程清單</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_lsp/index.html">語言伺服器</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">外掛</h1>
+<article>
+<p>外掛是 Navigator 作者以外的人所撰寫的程式碼，Navigator 會在啟動時載入它。外掛可以新增命令、選單項目、視窗、設定、
+面板欄、連線和封存格式，也可以拒絕某項操作（例如，外掛可以防止某些檔案被刪除）。外掛不屬於 DOS Navigator，它沒有外掛。</p>
+<p><strong>外掛以您的權限執行</strong>：凡是您能讀取和變更的，它都能讀取和變更。請從目錄安裝外掛（目錄中的外掛有人審閱過），或從您
+信任的人那裡安裝。</p>
+<p>對外掛的每項變更都會在 Navigator 下次啟動時生效。Navigator 執行時從不載入或卸載外掛。</p>
+<h2 id="外掛在選單中加入的位置">外掛在選單中加入的位置<a class="anchor" href="#%E5%A4%96%E6%8E%9B%E5%9C%A8%E9%81%B8%E5%96%AE%E4%B8%AD%E5%8A%A0%E5%85%A5%E7%9A%84%E4%BD%8D%E7%BD%AE" aria-hidden="true">§</a></h2>
+<p>外掛不會讓 Navigator 的選單變長。遊戲位於 <code>≡ &gt; 遊戲</code>，安裝遊戲外掛後它會取代 <em>遊戲</em>，Navigator 自己的遊戲排在第一個。
+外掛加入其他選單的內容位於該選單的 <em>外掛程式</em> 子選單中（<code>工具 &gt; 外掛程式</code>、<code>磁碟 &gt; 外掛程式</code>），加入右鍵選單的內容
+同樣位於該選單的 <em>外掛程式</em> 子選單中。只有當某個外掛在其中放了東西時，這些子選單才會出現。</p>
+<p>原本屬於 Navigator、後來成為 <a href="#navigator-%E8%87%AA%E5%B7%B1%E7%9A%84%E5%A4%96%E6%8E%9B">Navigator 自己的外掛</a> 的功能保留原來的位置：<em>檔案 &gt; 專案</em>、
+<em>檔案 &gt; 編碼與加密 &gt; 加密</em>、<em>編輯器 &gt; 選項 &gt; 分割預覽</em>、<em>編輯器 &gt; 語言伺服器</em>、<em>磁碟 &gt; 目錄大小</em>，以及 <em>工具 &gt; 連結</em> 和 <em>工具 &gt; 遠端 Shell</em> 中的項目。</p>
+<h2 id="navigator-自己的外掛">Navigator 自己的外掛<a class="anchor" href="#navigator-%E8%87%AA%E5%B7%B1%E7%9A%84%E5%A4%96%E6%8E%9B" aria-hidden="true">§</a></h2>
+<p>這些外掛同樣由 Navigator 的作者撰寫，但不包含在 Navigator 的套件中：請從<a href="#%E7%9B%AE%E9%8C%84">目錄</a>或以 <code>nav plugin install ID</code>
+安裝。安裝後，它的手冊會列在說明目錄末尾的 <em>外掛程式</em> 之下。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>外掛</th>
+<th>新增的內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP 和 FTPS 伺服器、Windows 和 Samba 共用、Amazon S3 及相容儲存空間，以及 rclone 支援的所有遠端</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Docker 和 Podman 容器、透過 adb 連線的 Android 裝置、Kubernetes Pod</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>以 <kbd>F3</kbd> 將 reStructuredText、PDF、EPUB、Word、OpenDocument 等顯示為頁面</td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>檔案 &gt; 編碼與加密 &gt; 加密</em>，使用 GnuPG 或 age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>磁碟 &gt; 目錄大小</em>：目錄下是什麼佔用了空間</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>編輯器 &gt; 選項 &gt; 分割預覽</em>: 在 Markdown 或 HTML 文字旁顯示其渲染結果</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>編輯器 &gt; 語言伺服器</em>: 在 lsp.ini 為其指定的語言伺服器上開啟文字</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>工具 &gt; 外掛程式 &gt; API 用戶端</em>：以 Bruno 的方式傳送與保存 HTTP 請求，附環境與歷史；可匯入 Postman、OpenAPI 和 cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>工具 &gt; 外掛程式 &gt; IRC 用戶端</em>：像 mIRC 那樣使用 IRC，每個頻道和私訊一個標籤頁，附日誌與 DCC 檔案傳輸</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>檔案 &gt; 專案</em>：編輯器旁的資料夾樹，其檔案以分頁開啟</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>處理程序清單和系統監視器；系統的服務</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>git 的記錄、提交和分支；git、Mercurial、Subversion 和 Jujutsu 的狀態字母</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>其餘的列在目錄中：備份、快照、保險庫、標籤、相片、音樂、PDF 工具、音樂播放器、cron 工作、網頁分享、助理和遊戲。</p>
+<h2 id="外掛程式對話方塊">外掛程式對話方塊<a class="anchor" href="#%E5%A4%96%E6%8E%9B%E7%A8%8B%E5%BC%8F%E5%B0%8D%E8%A9%B1%E6%96%B9%E5%A1%8A" aria-hidden="true">§</a></h2>
+<p><code>選項 &gt; 外掛程式</code> 列出每個外掛及其版本和狀態：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>狀態</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>執行中</td>
+<td>已載入並在運作</td>
+</tr>
+<tr>
+<td>關閉</td>
+<td>已停用；Navigator 不載入它</td>
+</tr>
+<tr>
+<td>失敗</td>
+<td>它在載入或啟動時發生錯誤，被略過。清單下方的幾行會先說明原因；<a href="#%E5%A4%96%E6%8E%9B%E5%A4%B1%E6%95%97%E6%99%82"><code>原因</code></a> 會顯示完整的報告</td>
+</tr>
+<tr>
+<td>不適用於此 Navigator</td>
+<td>它是為另一版本的 Navigator 或其外掛介面撰寫的，不會被載入</td>
+</tr>
+<tr>
+<td>重新啟動後啟用、重新啟動後關閉、重新啟動後刪除、重新啟動後為 <em>版本</em></td>
+<td>等待 Navigator 再次啟動的變更</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>清單下方的幾行說明游標所在的外掛：如果它失敗或被略過，先說明原因，然後是它的描述、分類和標籤，接著是它的來源：由
+Navigator 安裝、以 pip 安裝，或是 <code>navigator.ini</code> 旁邊 <code>plugins/</code> 中的一個目錄。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>按鈕</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>啟用、停用</td>
+<td>從下次啟動起開啟或關閉該外掛。寫入 <code>navigator.ini</code> 的 <code>[plugins]</code> 中</td>
+</tr>
+<tr>
+<td>刪除</td>
+<td>刪除由 Navigator 安裝的外掛，並詢問是否也刪除其設定、它在資料庫中的資料表和它的檔案。以 pip 安裝的外掛以 pip 刪除；<code>plugins/</code> 中的外掛則藉由刪除其目錄來刪除</td>
+</tr>
+<tr>
+<td>安裝</td>
+<td>從檔案或位址安裝外掛（見下文）</td>
+</tr>
+<tr>
+<td>目錄</td>
+<td>開啟<a href="#%E7%9B%AE%E9%8C%84">目錄</a></td>
+</tr>
+<tr>
+<td>設定</td>
+<td>對於有 <code>選項 &gt; 設定</code> 頁面的執行中外掛，開啟該頁面</td>
+</tr>
+<tr>
+<td>原因</td>
+<td>對於失敗或被略過的外掛：完整的<a href="#%E5%A4%96%E6%8E%9B%E5%A4%B1%E6%95%97%E6%99%82">原因</a></td>
+</tr>
+<tr>
+<td>重新啟動</td>
+<td>重新啟動 Navigator 並保留桌面上的視窗，使變更生效。它會像結束時一樣詢問未儲存的文字和背景工作</td>
+</tr>
+<tr>
+<td>關閉</td>
+<td>關閉對話方塊。按鈕所做的操作會保留</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="外掛失敗時">外掛失敗時<a class="anchor" href="#%E5%A4%96%E6%8E%9B%E5%A4%B1%E6%95%97%E6%99%82" aria-hidden="true">§</a></h2>
+<p><code>原因</code> 會開啟一個對話方塊，顯示外掛失敗的原因，其下方是外掛在匯入、註冊或啟動時發生錯誤時 Navigator 寫入 <code>errors.log</code>
+（位於其資料庫旁邊）的報告：錯誤以及出錯的程式碼行，最後一行是錯誤本身。<code>複製</code> 會將原因和報告放到剪貼簿，以便傳送給
+外掛的維護者。在外掛的任何程式碼執行之前就被略過的外掛（它的 <code>plugin.toml</code> 無法讀取，或它是為另一個 Navigator 撰寫的）
+沒有報告：原因就是全部。</p>
+<p>常見原因：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>原因</th>
+<th>該怎麼做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>外掛需要一個未安裝的程式庫。從目錄重新安裝它（目錄會安裝所需的一切），或安裝該程式庫</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>某個進入點指向 Python 找不到的套件：一個以 pip 刪除但未刪乾淨的外掛。以 pip 重新安裝或刪除它</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>兩個外掛的 id 相同；先找到的會被載入，另一個被略過</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="目錄">目錄<a class="anchor" href="#%E7%9B%AE%E9%8C%84" aria-hidden="true">§</a></h2>
+<p><code>目錄</code> 會讀取外掛索引，也就是 Navigator 維護者審閱過的外掛清單，並以螢幕所能容納的最大格線顯示它們。在 <code>尋找</code> 中輸入
+（或直接在格線中輸入），只保留名稱、描述或標籤中包含所輸入每個字詞的外掛。<code>分類</code> 只保留某一類：檔案與磁碟機、檢視器與
+文件、開發、系統、多媒體、生產力、AI、遊戲，或全部。每一列顯示：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>欄</th>
+<th>顯示的內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>狀態</td>
+<td><em>已安裝</em>、<em>更新</em>（有比您的版本更新的版本）、<em>無法使用</em>（沒有適合此 Navigator、Python 或電腦的版本），或空白：未安裝</td>
+</tr>
+<tr>
+<td>外掛、名稱</td>
+<td>外掛的 id 和名稱</td>
+</tr>
+<tr>
+<td>分類</td>
+<td>外掛的類別（在夠寬的螢幕上；否則顯示在格線下方）</td>
+</tr>
+<tr>
+<td>最新</td>
+<td>適合此 Navigator、Python 和電腦的最新版本</td>
+</tr>
+<tr>
+<td>已安裝</td>
+<td>您擁有的版本（如果有）</td>
+</tr>
+<tr>
+<td>描述</td>
+<td>它的作用（在夠寬的螢幕上；否則顯示在格線下方）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>已安裝的外掛以清單的醒目色彩繪製，有更新的以粗體繪製，無法使用的則顯得暗淡。按一下某欄的標題會依該欄排序，再按一次則
+反向排序。格線上方的一行統計列出的外掛數、其中已安裝的數量和有更新的數量。格線下方是游標所在外掛的描述、分類和標籤，
+以及它已安裝的內容。</p>
+<p>旁邊的按鈕說明它將做什麼：<code>安裝</code> 會安裝最新的合適版本，<code>更新</code> 會以它取代您的版本，當您已有最新版本時它顯示為 <code>已安裝</code>
+（且不做任何事）。按兩下一列，或在其上按 Enter，效果相同。目錄會保持開啟，該列變為 <em>已安裝</em>，您可以繼續處理下一個外掛。
+頂端的 <code>全部更新</code> 會在進度列下逐一更新所有有更新的外掛；<code>取消</code> 會在正在安裝的外掛完成後停止，失敗的外掛會在最後說明，
+其餘的仍會更新。安裝的內容從 Navigator 下次啟動時開始執行：關閉目錄會回到外掛程式對話方塊，在那裡以 <code>重新啟動</code> 完成。</p>
+<p>每個外掛及其所需的每個程式庫在下載後都會與索引提供的校驗和核對；不一致的檔案會被拒絕。索引經過簽章，安裝了 <code>gpg</code>
+時 Navigator 會檢查簽章。當目錄底部的一行說索引未經驗證時，表示 Navigator 無法檢查它，只能依靠安全連線和校驗和。</p>
+<h2 id="從檔案安裝">從檔案安裝<a class="anchor" href="#%E5%BE%9E%E6%AA%94%E6%A1%88%E5%AE%89%E8%A3%9D" aria-hidden="true">§</a></h2>
+<p><code>安裝</code> 會要求提供外掛的 wheel（<code>.whl</code> 檔案）、其套件的 <code>.zip</code>，或兩者之一的 <code>https://</code> 位址。以這種方式安裝的外掛沒有人
+審查過，因此 Navigator 會在安裝前詢問。</p>
+<h2 id="從命令列">從命令列<a class="anchor" href="#%E5%BE%9E%E5%91%BD%E4%BB%A4%E5%88%97" aria-hidden="true">§</a></h2>
+<p><code>nav plugin</code> 命令不需開啟 Navigator 就能做到同樣的事：</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    每個外掛及其狀態
+nav plugin search WORDS            目錄中含有這些字詞的外掛（--category ID：某一類）
+nav plugin install NAME            目錄中的外掛（NAME==VERSION 指定某個版本）
+nav plugin install FILE.whl        來自檔案或 https:// 位址的外掛，詢問之後
+nav plugin update                  目錄所安裝外掛的新版本
+nav plugin disable NAME            以及 enable
+nav plugin remove NAME             --purge 也會刪除其設定、資料表和檔案
+nav plugin info NAME               外掛對自身的說明，以及它的位置
+</code></pre>
+<p><code>nav --no-plugins</code> 會在不載入任何外掛的情況下啟動 Navigator，當某個外掛使 Navigator 無法運作時很有用。</p>
+<h2 id="外掛的存放位置">外掛的存放位置<a class="anchor" href="#%E5%A4%96%E6%8E%9B%E7%9A%84%E5%AD%98%E6%94%BE%E4%BD%8D%E7%BD%AE" aria-hidden="true">§</a></h2>
+<p>Navigator 將它安裝的外掛存放在 <code>~/.local/share/navigator/plugins/</code>（設定了 <code>$XDG_DATA_HOME</code> 時位於其下），外掛自己的
+檔案存放在 <code>~/.local/share/navigator/plugin-data/</code>。Navigator 不會從其他使用者可以變更的目錄載入外掛。外掛的說明頁面
+列在本說明的目錄頁上，<em>外掛程式</em> 之下。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/zh_TW/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

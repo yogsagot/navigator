@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.viewer.file_viewer.file_viewer - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/viewer/file_viewer/file_viewer.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/viewer/file_viewer/file_viewer.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.viewer.file_viewer.file_viewer</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_list_dialog/index.html">db_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_search_dialog/index.html">db_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_window/index.html">db_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../diff_view/index.html">diff_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../diff_window/index.html">diff_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="index.html">file_viewer</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="file_viewer.html" aria-current="page">file_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="key_handling.html">key_handling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="lines.html">lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="markup_view.html">markup_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ ├─</span><a class="label" href="moving.html">moving</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     │ └─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../file_window/index.html">file_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../filter_lines_dialog/index.html">filter_lines_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../goto_dialog/index.html">goto_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../layout_view/index.html">layout_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../memo_dialog/index.html">memo_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../query_dialog/index.html">query_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../quick_viewer/index.html">quick_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../search_progress/index.html">search_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../struct_window/index.html">struct_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../table_format_dialog/index.html">table_format_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../viewer_find_dialog/index.html">viewer_find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     └─</span><a class="label" href="../viewer_host.html">viewer_host</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.viewer.file_viewer.file_viewer</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/file_viewer/file_viewer.py" rel="noopener" class="external"><code>navigator/widgets/viewer/file_viewer/file_viewer.py</code></a></p>
+<p>F3's view: DOS Navigator's <code>TFileViewer</code>, painting what <code>navigator.lib.viewer</code> reads.</p>
+<p><strong>Written in Python alone</strong>, because everything it shows is painted -- rows of
+a file, in one of three modes -- and it declares nothing a document would place.
+The window around it, <code>FileWindow</code>, is the one with a markup half.</p>
+<p><strong>Its state is a handful of numbers.</strong>  <code>top</code> is the byte offset of the first
+row shown, <code>x_delta</code> how far the text is scrolled sideways, <code>cursor</code> the
+byte the hex cursor is on; <code>mode</code>, <code>wrap</code> and <code>filter</code> are the three
+switches the key bar flips.  Every one is reactive, so a key handler assigns
+one and the frame follows -- nothing here paints on demand.  The rows are not
+state: they are read from the source on every render, which costs one
+<code>line()</code> per visible row and is what lets <code>top</code> be a plain offset.</p>
+<p>The keys are <code>FVIEWER.PAS</code>'s <code>HandleEvent</code>, and they differ between text and
+the two hex modes the way they did there: in text the arrows move the <em>view</em>,
+in hex they move a <em>cursor</em> and the view follows it.</p>
+<p>The methods are split by feature into mixins (<code>navkit.widget.Mixin</code>), one
+module each beside this one -- <code>moving</code>, <code>markup_view</code>, <code>lines</code>,
+<code>key_handling</code>, <code>painting</code> -- with the module-level helpers in
+<code>helpers</code>, re-exported here.  What stays here is the state, the file and the
+info line.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="fileviewer"><code>FileViewer</code><a class="anchor" href="#fileviewer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileViewer</span><span class="p">(</span><span class="n">Moving</span><span class="p">,</span> <span class="n">MarkupView</span><span class="p">,</span> <span class="n">Lines</span><span class="p">,</span> <span class="n">KeyHandling</span><span class="p">,</span> <span class="n">Painting</span><span class="p">,</span> <span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>The inside of a viewer window: a file's rows, and the keys that move them.</p>
+<p><strong>Methods from its mixins</strong> (each documented on the mixin's page):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Mixin</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="moving.html#movingwrap_width"><code>wrap_width</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>The width rows are wrapped at, or <code>None</code> when they are not.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingrow_bytes"><code>row_bytes()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>How many bytes one hex or dump row shows.</td>
+</tr>
+<tr>
+<td><a href="moving.html#moving_text_rows"><code>_text_rows()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>The first <em>count</em> text rows from <code>top</code>, fewer at the end of the file.</td>
+</tr>
+<tr>
+<td><a href="moving.html#moving_last_top"><code>_last_top()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>The furthest <code>top</code> may go: the last row on the last screen row.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingseek"><code>seek()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Show the row holding <em>offset</em> at the top, as far as the end allows.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingscroll_rows"><code>scroll_rows()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Move the view <em>count</em> rows, down for positive; the ends stop it.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingto_start"><code>to_start()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>The view and the cursor back to the file's start, following the end stopped.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingto_end"><code>to_end()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>DN's <code>SeekEOF</code>: the last screenful.</td>
+</tr>
+<tr>
+<td><a href="moving.html#moving_keep_cursor"><code>_keep_cursor()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Pull the hex cursor back into the rows that show.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingmove_cursor"><code>move_cursor()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Move the hex cursor <em>delta</em> bytes, and the view after it.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingfollow_cursor"><code>follow_cursor()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Scroll whole rows until the hex cursor is on screen.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingcycle_mode"><code>cycle_mode()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>F4: text, hex, dump.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingset_mode"><code>set_mode()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Show the file in <em>mode</em>.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingtoggle_wrap"><code>toggle_wrap()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>F2.</td>
+</tr>
+<tr>
+<td><a href="moving.html#moving_snap_top"><code>_snap_top()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td><code>top</code> back on the start of the row holding it, in the widths in force -- and, <em>clamp</em>, no further than the last screenful.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingcycle_filter"><code>cycle_filter()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>F6: no filter, <code>{ASCII}</code>, <code>{Printable}</code>.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingset_encoding"><code>set_encoding()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>Read the file in <em>codec</em> from now on: <code>SetXlatFile</code>.</td>
+</tr>
+<tr>
+<td><a href="moving.html#movingset_filter"><code>set_filter()</code></a></td>
+<td><a href="moving.html#moving"><code>Moving</code></a></td>
+<td>The filter F6 cycles set to <em>filter</em>, an index into <code>FILTER_TAGS</code>; <code>ValueError</code> on any other.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewformat_by_name"><code>format_by_name()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>The format <em>path</em> is rendered in when it opens, or &quot;&quot; for none (<code>navigator.lib.viewer.markup.format_for</code>).</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewformat_label"><code>format_label()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>What the mark calls the format: <em>Image</em>, <em>HTML</em>, <em>Markdown</em>, or a plugin format's label.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewcan_render"><code>can_render</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether this file can be rendered at all: no bigger than <code>RENDER_LIMIT</code> (a plugin's format, its own <code>limit</code> when it set one), since it is read and parsed whole.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewrender_refusal"><code>render_refusal()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Why <em>Markup view</em> is greyed for this file, or &quot;&quot; when it is not.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewgraphics"><code>graphics</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>How the terminal draws a picture -- <code>kitty</code>, <code>sixel</code> -- or &quot;&quot;.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewshowing_picture"><code>showing_picture</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether the file is painted as a picture: text mode, <em>Markup view</em> on for a picture, and the picture in.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewpicture_pending"><code>picture_pending</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether a picture is on its way, and nothing to show meanwhile.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewrendering"><code>rendering</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether the rows painted are the rendering's: text mode, <em>Markup view</em> on, and the layout in.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewtoggle_rendered"><code>toggle_rendered()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>View &gt; <em>Markup view</em>.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_render_go"><code>_render_go()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>The rendered row <em>row</em> on top, as far as the ends allow, and <code>top</code> at its line.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_want_layout"><code>_want_layout()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Ask the thread for a layout at the width and glyphs in force, unless one is in or on its way.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_want_picture"><code>_want_picture()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Ask the thread for the picture at the size, protocol and cell size in force, unless it is in or on its way; the one there is painted until it lands.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_paint_picture"><code>_paint_picture()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>The picture in the middle, and under it what it is.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_whole"><code>_whole()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td><em>row</em>'s cells, all of them when right-to-left text in it was cut at <em>limit</em>: what is painted at the left of a reordered line can come from its far end, which the screen-sized decoding stopped short of.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_ordered"><code>_ordered()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td><em>row</em>'s cells in reading order, every column kept (<a href="../../../../navkit/bidi.html#order_columns"><code>navkit.bidi.order_columns()</code></a>), or None; <em>paragraphs</em> caches each wrapped line's direction by its start.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupview_line_rtl"><code>_line_rtl()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether the line starting at <em>start</em> reads right to left: its first strong letter's direction, read row by row up to <em>row</em> at most.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewhit_showing"><code>hit_showing()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Whether the last hit is on screen, which is when a search goes on from it rather than from the view.</td>
+</tr>
+<tr>
+<td><a href="markup_view.html#markupviewshow_hit"><code>show_hit()</code></a></td>
+<td><a href="markup_view.html#markupview"><code>MarkupView</code></a></td>
+<td>Put a search hit on screen and mark it.</td>
+</tr>
+<tr>
+<td><a href="lines.html#linesresized"><code>resized()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>The source found to have grown or shrunk (<code>ViewSource.refresh</code>): the size taken again, and -- following -- the end shown.</td>
+</tr>
+<tr>
+<td><a href="lines.html#linesfiltering"><code>filtering</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>Whether the rows shown are <em>Filter lines</em>': text mode, a scan in.</td>
+</tr>
+<tr>
+<td><a href="lines.html#linesshow_lines"><code>show_lines()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td><em>scan</em>'s lines shown instead of the file, the cursor on the line the view's top is in -- or on the last one, following.</td>
+</tr>
+<tr>
+<td><a href="lines.html#lineslines_grew"><code>lines_grew()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>The scan read on (<em>Follow end</em>): painted again, the last line in view.</td>
+</tr>
+<tr>
+<td><a href="lines.html#linesleave_lines"><code>leave_lines()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>Back to the whole file -- at the cursor's line with <em>to_line</em> (Enter), else where it was.</td>
+</tr>
+<tr>
+<td><a href="lines.html#lines_lines_index"><code>_lines_index()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>The shown row whose line holds <em>offset</em>; <em>after</em>, else the first row past it (the last when none is).</td>
+</tr>
+<tr>
+<td><a href="lines.html#lines_lines_to"><code>_lines_to()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>The cursor on row <em>index</em>, and the rows scrolled to show it.</td>
+</tr>
+<tr>
+<td><a href="lines.html#lines_lines_key"><code>_lines_key()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td>The filtered rows' keys: a cursor up and down them, Enter to the line in the whole file, Esc back to it where it was.</td>
+</tr>
+<tr>
+<td><a href="lines.html#lines_paint_lines"><code>_paint_lines()</code></a></td>
+<td><a href="lines.html#lines"><code>Lines</code></a></td>
+<td><em>Filter lines</em>' rows: each line's number in a gutter, then its text scrolled by <code>x_delta</code>, what matched in it marked.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandlingon_key"><code>on_key()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>The movement keys, by what is shown: the filtered lines, a rendered page, text, the dump, or hex (where an editable view takes typed bytes first); Ctrl+PgUp and Ctrl+PgDn go to either end in all.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_rendered_key"><code>_rendered_key()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>The rendering's keys: rows up and down; nothing is off its side.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_to_longest_end"><code>_to_longest_end()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>CM_END: far enough to show the end of the longest row showing.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_dump_key"><code>_dump_key()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Dump, DN's <code>ViewMode = 2</code>: no cursor, so the arrows scroll as in text, Ctrl+Home/Ctrl+End go to the file's ends (<code>Goto 1/2</code>) and Ctrl+Left/Right shift the rows a byte as in hex.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_shift_rows"><code>_shift_rows()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Ctrl+Left/Right in hex and dump: the rows' start a byte back or on, as DN's <code>Dec(BufPos)</code>/<code>Inc(BufPos)</code>.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandlingeditable"><code>editable</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Whether a key typed here types over a byte: the F3 window's hex view of a file that has a size to write back to.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_step_nibble"><code>_step_nibble()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Right in the pairs: the low nibble, or the next byte's high one.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_type"><code>_type()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td><em>char</em> typed over the byte at the cursor: a hex digit into its nibble in the pairs, the character's byte in the characters.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandling_byte_of"><code>_byte_of()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>The one byte <em>char</em> is in the code page the file is read in (File &gt; Encoding), or in ASCII under UTF-8; None if there is none.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandlingundo_edit"><code>undo_edit()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Ctrl+Z: the last byte typed taken back, the cursor on it.</td>
+</tr>
+<tr>
+<td><a href="key_handling.html#keyhandlingedits_stored"><code>edits_stored()</code></a></td>
+<td><a href="key_handling.html#keyhandling"><code>KeyHandling</code></a></td>
+<td>Shift+F2 done: the file holds the bytes <em>written</em> now; highlighting and a rendering are made again from it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingon_mouse_click"><code>on_mouse_click()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The wheel scrolls; a left press, held, sends the key of the quarter the pointer is in, as DN's viewer did -- or, in an editable hex view, puts the cursor on the byte clicked.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_quarter"><code>_quarter()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The key DN's press at <em>x</em>, <em>y</em> sent: Left or Right in the outer quarters, Up above the middle and Down below it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_click_byte"><code>_click_byte()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>A press on a pair or a character puts the cursor there, in that column and on that nibble: a departure -- DN's quarters had no byte to point at, and typing over one needs it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingcontext_menu"><code>context_menu()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The View menu's most used entries.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingrehighlight"><code>rehighlight()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Forget the tokens: another file, another encoding, or <code>highlight.ini</code> saved.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_tokens"><code>_tokens()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The spans to paint <code>[top, bottom)</code> with, or None for plain text; a window around <em>top</em> is asked for when they do not cover it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingcursor_position"><code>cursor_position()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The hardware cursor on the hex pair under <code>cursor</code>, as DN put it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingbyte_at"><code>byte_at()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The offset of the byte painted at <em>x</em>, <em>y</em> in the hex and dump modes -- its pair or its character -- else None.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingtooltip_at"><code>tooltip_at()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>In the hex and dump modes, the byte under the pointer: where it is, and its value every way the row does not show it.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintinginfo_tooltip"><code>info_tooltip()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>What the info line leaves out: the whole name and the exact size.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingrender"><code>render()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Paints what is shown -- the filtered lines, a picture, a rendered page, text, or hex -- and says so when the file's bytes are still on the way or cannot be read.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_paint_rendered"><code>_paint_rendered()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The rows of the rendering from <code>render_row</code>.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_render_marks"><code>_render_marks()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The <code>(row, column)</code> cells of the rendering the search hit is in: its text looked for, blanks run together and case aside, in the rows of the block holding its offset.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_hidden_row"><code>_hidden_row()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td><em>Hidden characters</em> on one text row: the mark of the ending that closes it, a cell past its text, painted here; returned, the bytes behind the cells that show, which the caller marks the blanks and tabs among.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="fileviewermirrors"><code>FileViewer.mirrors</code><a class="anchor" href="#fileviewermirrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mirrors</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Kept left to right on a right-to-left screen (<code>Widget.mirrors</code>):
+the file's own text, laid out left to right line by line.</p>
+<h4 id="fileviewerparts"><code>FileViewer.parts</code><a class="anchor" href="#fileviewerparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'selected'</span><span class="p">,</span> <span class="s1">'token'</span><span class="p">,</span> <span class="s1">'md'</span><span class="p">,</span> <span class="s1">'changed'</span><span class="p">,</span> <span class="s1">'lines'</span><span class="p">)</span>
+</code></pre>
+<p>A search hit, drawn in <em>Selected text</em> [118]; a syntax token
+(<a href="../../../lib/highlight/index.html"><code>navigator.lib.highlight</code></a>), by its classes.
+A Markdown or HTML file's rendering, by what its cells are (<code>heading</code>,
+<code>code</code>, <code>link</code> and the rest: <a href="../../../lib/viewer/layout.html"><code>navigator.lib.viewer.layout</code></a>).
+A byte typed over in hex and not stored yet, by <code>changed</code> (a
+departure: DN marked none).
+View &gt; <em>Filter lines</em>' rows, by <code>number</code> (the gutter), <code>cursor</code>
+(the row Enter goes to) and <code>match</code> (what matched in a line).</p>
+<h4 id="fileviewerpath"><code>FileViewer.path</code><a class="anchor" href="#fileviewerpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The file, once <a href="#filevieweropen"><code>open()</code></a> has read it.  Reactive so that the window's
+title can follow it; assigned only by <a href="#filevieweropen"><code>open()</code></a>.</p>
+<h4 id="fileviewersize"><code>FileViewer.size</code><a class="anchor" href="#fileviewersize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>How many bytes the file had when it was opened.</p>
+<h4 id="fileviewermode"><code>FileViewer.mode</code><a class="anchor" href="#fileviewermode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">'text'</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileviewerwrap"><code>FileViewer.wrap</code><a class="anchor" href="#fileviewerwrap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">wrap</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileviewerfilter"><code>FileViewer.filter</code><a class="anchor" href="#fileviewerfilter" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">filter</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileviewerencoding"><code>FileViewer.encoding</code><a class="anchor" href="#fileviewerencoding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">'utf-8'</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Encoding: the code page the bytes are read in, one of
+<code>viewer.ENCODINGS</code>'s; <code>utf-8</code> is DN's viewer with no <code>XLT</code> loaded.</p>
+<h4 id="fileviewertop"><code>FileViewer.top</code><a class="anchor" href="#fileviewertop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">top</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The offset of the first row shown.</p>
+<h4 id="fileviewerx_delta"><code>FileViewer.x_delta</code><a class="anchor" href="#fileviewerx_delta" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">x_delta</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Columns the text is scrolled to the left, in text mode.</p>
+<h4 id="fileviewercursor"><code>FileViewer.cursor</code><a class="anchor" href="#fileviewercursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The byte the hex cursor is on, in hex mode.</p>
+<h4 id="fileviewernibble"><code>FileViewer.nibble</code><a class="anchor" href="#fileviewernibble" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">nibble</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Hex editing (DN's <code>HexEdit</code>): which half of the byte's pair the
+cursor is on, 0 the high one; and whether it is in the characters to
+the right instead of the pairs -- DN's <code>not HexEdit</code>, Tab's switch.</p>
+<h4 id="fileviewerin_chars"><code>FileViewer.in_chars</code><a class="anchor" href="#fileviewerin_chars" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">in_chars</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="filevieweredited"><code>FileViewer.edited</code><a class="anchor" href="#filevieweredited" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">edited</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Whether bytes typed over differ from the file's (<code>ViewSource.edited</code>),
+kept here so that Shift+F2 greys and the info line follow it.</p>
+<h4 id="fileviewerhit"><code>FileViewer.hit</code><a class="anchor" href="#fileviewerhit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hit</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The last search's hit, as <code>(offset, length)</code>, drawn until the next.</p>
+<h4 id="fileviewersyntax_highlight"><code>FileViewer.syntax_highlight</code><a class="anchor" href="#fileviewersyntax_highlight" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">syntax_highlight</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Text coloured by syntax, as <code>highlight.ini</code> says: a departure, DN's
+viewer had none.  Seeded from the setting, switched by View.</p>
+<h4 id="fileviewerfile_type"><code>FileViewer.file_type</code><a class="anchor" href="#fileviewerfile_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<p>View &gt; <em>File type</em>: the lexer chosen, <code>none</code>, or empty for
+<code>highlight.ini</code>'s choice (<a href="../../../lib/highlight/index.html#lexer_for"><code>navigator.lib.highlight.lexer_for()</code></a>).</p>
+<h4 id="fileviewershow_hidden"><code>FileViewer.show_hidden</code><a class="anchor" href="#fileviewershow_hidden" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Spaces, tabs and each line's ending drawn faintly in text mode: a
+departure, as the editor's.  Seeded from <code>[viewer] show_hidden</code>.</p>
+<h4 id="fileviewerlexer_name"><code>FileViewer.lexer_name</code><a class="anchor" href="#fileviewerlexer_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lexer_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The name of the lexer colouring the text, &quot;&quot; for none, None until the
+lexing thread has said: what the option strip shows as the file type.</p>
+<h4 id="fileviewerrendered"><code>FileViewer.rendered</code><a class="anchor" href="#fileviewerrendered" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rendered</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>View &gt; <em>Markup view</em>: a Markdown or HTML file -- or a plugin's format -- rendered rather than its
+source, in text mode -- a departure.  Seeded by <a href="#filevieweropen"><code>open()</code></a> from
+<code>[viewer]</code>'s <code>render_markdown</code>/<code>markdown_masks</code> and
+<code>render_html</code>/<code>html_masks</code>.</p>
+<h4 id="fileviewerrender_row"><code>FileViewer.render_row</code><a class="anchor" href="#fileviewerrender_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">render_row</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The rendered row on top, while rendering; <code>top</code> follows it, at the
+offset of the source line that row's block starts on.</p>
+<h4 id="fileviewerrender_layout"><code>FileViewer.render_layout</code><a class="anchor" href="#fileviewerrender_layout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">render_layout</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The file laid out, for the width it was asked at; None until the
+thread has done it.</p>
+<h4 id="fileviewerpicture"><code>FileViewer.picture</code><a class="anchor" href="#fileviewerpicture" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">picture</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The file as a picture (<a href="../../../lib/viewer/image.html#shown"><code>navigator.lib.viewer.image.Shown</code></a>),
+for the size it was asked at, while the terminal draws pictures; None
+until the thread has made it.</p>
+<h4 id="fileviewerfollow"><code>FileViewer.follow</code><a class="anchor" href="#fileviewerfollow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>View &gt; <em>Follow end</em> (Ctrl+T): the end kept in view as the file grows,
+<code>tail -f</code> -- a departure.  The window looks at the size; scrolling
+back up lets go.  Never kept in the view history.</p>
+<h4 id="fileviewerlines"><code>FileViewer.lines</code><a class="anchor" href="#fileviewerlines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>View &gt; <em>Filter lines</em> (Ctrl+G): the scan whose lines are shown instead
+of the file's (<a href="../../../lib/viewer/lines.html#linescan"><code>navigator.lib.viewer.lines.LineScan</code></a>), or None.</p>
+<h4 id="fileviewerlines_row"><code>FileViewer.lines_row</code><a class="anchor" href="#fileviewerlines_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines_row</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The filtered row on top, and the row the cursor is on.</p>
+<h4 id="fileviewerlines_cursor"><code>FileViewer.lines_cursor</code><a class="anchor" href="#fileviewerlines_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines_cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileviewerlines_revision"><code>FileViewer.lines_revision</code><a class="anchor" href="#fileviewerlines_revision" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines_revision</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Bumped when the scan's lists grow: the scan itself is not reactive.</p>
+<h4 id="fileviewer__init__"><code>FileViewer.__init__()</code><a class="anchor" href="#fileviewer__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+</code></pre>
+<h4 id="filevieweropen"><code>FileViewer.open()</code><a class="anchor" href="#filevieweropen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="n">ViewSource</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show <em>path</em> from its start.  Raises <code>OSError</code> if it cannot be read.</p>
+<p>Given the <em>source</em>, opened already on a thread, nothing is read here.
+A <code>ChunkedSource</code> -- a file on another drive -- says when a chunk
+lands, and the viewer paints again and does what it had to leave.</p>
+<h4 id="fileviewerclose_file"><code>FileViewer.close_file()</code><a class="anchor" href="#fileviewerclose_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_file</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show nothing: what a quick view shows for a directory.</p>
+<h4 id="fileviewer_chunk_arrived"><code>FileViewer._chunk_arrived()</code><a class="anchor" href="#fileviewer_chunk_arrived" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_chunk_arrived</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>On the fetching thread: tell the loop.</p>
+<h4 id="fileviewerremote"><code>FileViewer.remote</code><a class="anchor" href="#fileviewerremote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">remote</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the file is read across a network, a chunk at a time.</p>
+<h4 id="fileviewerunmounting"><code>FileViewer.unmounting()</code><a class="anchor" href="#fileviewerunmounting" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetunmounting"><code>Widget.unmounting</code></a>:</em></p>
+<p>Called before this widget leaves a live tree.</p>
+<p>Still parented, still sized, still reachable when this runs.  Anything
+outside the reactive graph -- a subprocess, an open file, a timer --
+is released here; the effects are navkit's to dispose.  Synchronous
+and eventless, for the reasons <a href="../../../../navkit/widget.html#widgetmounted"><code>mounted()</code></a> gives.</p>
+<h4 id="fileviewerinfo_text"><code>FileViewer.info_text</code><a class="anchor" href="#fileviewerinfo_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">info_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>DN's <code>TViewInfo</code>: <code>[&lt;=&gt;][42% of 12,345 Bytes]{ASCII}</code>.</p>
+<p>In hex mode the percentage gives way to the cursor's offset and a
+ruler of the row's columns, as <code>TViewInfo.Draw</code> wrote it.</p>
+<h4 id="fileviewerrender_mark"><code>FileViewer.render_mark</code><a class="anchor" href="#fileviewerrender_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">render_mark</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>{Markdown}</code> or <code>{HTML}</code> after the info line, which a click
+switches: while <em>Markup view</em> is on, and -- struck through by the
+window -- while it is off for a file the masks name.  Empty where it
+cannot render.</p>
+<h4 id="fileviewerrow_span"><code>FileViewer.row_span</code><a class="anchor" href="#fileviewerrow_span" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">row_span</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many columns the widest row on screen takes: how far the bottom
+frame's scroll bar reaches (a departure, as the editor's -- DN's viewer
+had the right one alone).  Nothing counts the whole file's lines, so
+the rows showing are the measure, as End's <code>CM_END</code> measures them.
+0 where nothing goes sideways: wrapped, rendered, hex and dump.</p>
+<h4 id="filevieweroverflows"><code>FileViewer.overflows</code><a class="anchor" href="#filevieweroverflows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there is more than the view holds, up or down: what shows
+the right frame's scroll bar (a departure, asked for, as the bottom
+one: DN's <code>TViewScroll</code> was always there).  A file that fits whole
+has none; nothing counts its lines, so in text the view's top is at
+the start and its last row on screen is the file's last.</p>
+<h4 id="fileviewerpercent"><code>FileViewer.percent()</code><a class="anchor" href="#fileviewerpercent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">percent</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How far into the file the view is: 100 once the end is showing.</p>
+<h4 id="fileviewerrender_format"><code>FileViewer.render_format</code><a class="anchor" href="#fileviewerrender_format" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">render_format</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the file is rendered as: the format its name says, else
+Markdown -- switched on for any other text, it is read as Markdown.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="helpers.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/viewer/file_viewer/file_viewer.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.commands - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/commands.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/commands.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.commands</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="calendar_window/index.html">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="command_line/index.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="command_palette/index.html">command_palette</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="commands.html" aria-current="page">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="console/index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.commands</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/commands.py" rel="noopener" class="external"><code>navigator/widgets/shell/commands.py</code></a></p>
+<p>The shell's commands: what <code>Shell</code> handles.</p>
+<p>The command line's own -- run, complete, Home and End, the name typed onto it
+-- and the screen-wide ones: About, a new file manager, the tree window, and
+Space's tag, which is the command line's rule.  See <code>navigator/commands.py</code>
+for where the rest live.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="about"><code>About</code><a class="anchor" href="#about" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">About</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>≡ &gt; About: DOS Navigator's <code>cmAbout</code>, the name, version and author.</p>
+<h4 id="abouttitle"><code>About.title</code><a class="anchor" href="#abouttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'About'</span>
+</code></pre>
+<h3 id="executecommandline"><code>ExecuteCommandLine</code><a class="anchor" href="#executecommandline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExecuteCommandLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Enter with something on the command line: run it.</p>
+<p>DOS Navigator's <code>cmExecCommandLine</code>, which the panel's own Enter sent
+first and fell back from when the line was blank (<code>FLPANELX.PAS</code>).
+Here that is a key table's rule rather than the panel's: bound on the
+application, so it is asked before the panel sees Enter, and disabled
+while the line is empty, so the key falls through to the panel.</p>
+<h3 id="executecommandlineinwindow"><code>ExecuteCommandLineInWindow</code><a class="anchor" href="#executecommandlineinwindow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExecuteCommandLineInWindow</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Enter with something on the command line: run it in a window of
+its own, as <code>&amp;</code> before it does (<code>TerminalWindow</code>).</p>
+<p>Not DOS Navigator's.  Only a terminal speaking the kitty keyboard protocol
+tells Shift+Enter from Enter; elsewhere <code>&amp;command</code> is the way.</p>
+<h3 id="completecommandline"><code>CompleteCommandLine</code><a class="anchor" href="#completecommandline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CompleteCommandLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Tab with something on the command line: complete the word at the caret.</p>
+<p>Not DOS Navigator's -- <code>TCommandLine</code> completed nothing, and Tab only
+ever switched panels.  Bound the way Enter is, so the rule is Enter's:
+with the line empty the command is disabled and Tab falls through to the
+panels, and with text on it the shell is asked what the word could be.</p>
+<h3 id="insertname"><code>InsertName</code><a class="anchor" href="#insertname" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertName</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Enter: the name under the panel's cursor, typed onto the command line.</p>
+<p>DOS Navigator's <code>_CtrlEnter</code> (<code>FLPANELX.PAS</code>) sending <code>cmInsertName</code>.
+On <code>..</code> it is the panel's own directory, whole.  Alt+Enter is bound to
+it as well, Midnight Commander's key for the same thing, because a
+terminal that does not speak the kitty keyboard protocol sends Ctrl+Enter
+as a plain Enter.</p>
+<h3 id="insertpath"><code>InsertPath</code><a class="anchor" href="#insertpath" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertPath</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Shift+Enter: as <a href="#insertname"><code>InsertName</code></a>, but the whole path.</p>
+<p><code>_CtrlEnter</code> with Shift held, which prefixed the panel's directory.</p>
+<h3 id="previouscommand"><code>PreviousCommand</code><a class="anchor" href="#previouscommand" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PreviousCommand</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Up from the panels: the previous (older) command onto the line,
+as Ctrl+E.</p>
+<p>DN's panel handed <code>kbUp</code>/<code>kbDown</code> held with Shift to the command
+line (<code>FLPANEL.PAS</code>), whose <code>kbUp</code>/<code>kbDown</code> walked its history.
+Untitled, as no status line captioned them.</p>
+<h3 id="nextcommand"><code>NextCommand</code><a class="anchor" href="#nextcommand" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NextCommand</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Down from the panels: the next (newer) command, as Ctrl+X; past
+the newest, an empty line.  See <a href="#previouscommand"><code>PreviousCommand</code></a>.</p>
+<h3 id="copycommandline"><code>CopyCommandLine</code><a class="anchor" href="#copycommandline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CopyCommandLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Shift+Ins from the panels: the whole command line onto the
+clipboard -- DN's <code>kbCtrlIns</code> handed to the line with Shift held, its
+<code>cmPutInClipboard</code>.  Untitled.</p>
+<h3 id="insertsidedirectory"><code>InsertSideDirectory</code><a class="anchor" href="#insertsidedirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertSideDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+[ and Ctrl+]: the left (or right) side's directory, ending in
+<code>/</code>, typed onto the command line.</p>
+<p>DN's <code>TDoubleWindow</code> keys <code>$1A1B</code> and <code>$1B1D</code>: <code>cmGetName</code> asked
+of <code>LeftView</code>/<code>RightView</code> -- the side, not the active or passive panel
+-- then <code>cmInsertName</code>.  Untitled, as no status line captioned them.</p>
+<h4 id="insertsidedirectoryside"><code>InsertSideDirectory.side</code><a class="anchor" href="#insertsidedirectoryside" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">side</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'left'</span>
+</code></pre>
+<h3 id="commandlinehome"><code>CommandLineHome</code><a class="anchor" href="#commandlinehome" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandLineHome</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Home with something on the command line: to its start, not the list's top.</p>
+<h3 id="commandlineend"><code>CommandLineEnd</code><a class="anchor" href="#commandlineend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandLineEnd</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>End with something on the command line: to its end, not the list's bottom.</p>
+<h3 id="newmanager"><code>NewManager</code><a class="anchor" href="#newmanager" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NewManager</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F3: another file manager window, the size of the desktop.</p>
+<p>DOS Navigator's <code>cmCreatePanel</code>, Manager &gt; New.</p>
+<h4 id="newmanagertitle"><code>NewManager.title</code><a class="anchor" href="#newmanagertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'New Manager'</span>
+</code></pre>
+<h3 id="viewhistory"><code>ViewHistory</code><a class="anchor" href="#viewhistory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewHistory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+PgDn: <em>File View History</em>, DOS Navigator's <code>cmViewHistory</code>.</p>
+<p>The files viewed, newest first; <em>Open</em> views one again as it was left.</p>
+<h4 id="viewhistorytitle"><code>ViewHistory.title</code><a class="anchor" href="#viewhistorytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'View History'</span>
+</code></pre>
+<h3 id="edithistory"><code>EditHistory</code><a class="anchor" href="#edithistory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditHistory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+PgUp: <em>File Edit History</em>, DOS Navigator's <code>cmEditHistory</code>.</p>
+<h4 id="edithistorytitle"><code>EditHistory.title</code><a class="anchor" href="#edithistorytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Edit History'</span>
+</code></pre>
+<h3 id="openview"><code>OpenView</code><a class="anchor" href="#openview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenView</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; View &gt; <em>Open...</em>: a file chosen in a file box, viewed.</p>
+<p>Not DN's, whose viewer was reached from a panel or the history; here a
+file anywhere can be viewed with no file manager open.</p>
+<h4 id="openviewtitle"><code>OpenView.title</code><a class="anchor" href="#openviewtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Open to view'</span>
+</code></pre>
+<h3 id="openedit"><code>OpenEdit</code><a class="anchor" href="#openedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Edit &gt; <em>Open...</em>: a file chosen in a file box, edited.</p>
+<p>Not DN's, as <a href="#openview"><code>OpenView</code></a>; unlike Shift+F4's <em>Edit new file</em>, the
+box lists the directory and only a file that is there is opened.</p>
+<h4 id="openedittitle"><code>OpenEdit.title</code><a class="anchor" href="#openedittitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Open to edit'</span>
+</code></pre>
+<h3 id="opentreewindow"><code>OpenTreeWindow</code><a class="anchor" href="#opentreewindow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenTreeWindow</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Disk &gt; Directory tree: a <em>Directory Tree</em> window on the desktop.</p>
+<p>DOS Navigator's <code>cmCreateTree</code> -- here opening the <code>TTreeWindow</code> that
+1.51 defined and never used.</p>
+<h4 id="opentreewindowtitle"><code>OpenTreeWindow.title</code><a class="anchor" href="#opentreewindowtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Tree'</span>
+</code></pre>
+<h3 id="mountvolume"><code>MountVolume</code><a class="anchor" href="#mountvolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MountVolume</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Volumes &gt; <em>Mount</em>: the volume under the cursor mounted through the
+desktop's <code>gio</code> or KDE's Solid, else <code>udisksctl</code> -- udisks, no root
+asked.  Not DN's.</p>
+<h4 id="mountvolumetitle"><code>MountVolume.title</code><a class="anchor" href="#mountvolumetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Mount'</span>
+</code></pre>
+<h3 id="unmountvolume"><code>UnmountVolume</code><a class="anchor" href="#unmountvolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnmountVolume</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Volumes &gt; <em>Unmount</em>: the volume under the cursor unmounted through <code>gio</code>, Solid or udisks.</p>
+<h4 id="unmountvolumetitle"><code>UnmountVolume.title</code><a class="anchor" href="#unmountvolumetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Unmount'</span>
+</code></pre>
+<h3 id="ejectvolume"><code>EjectVolume</code><a class="anchor" href="#ejectvolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EjectVolume</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Volumes &gt; <em>Eject</em>: the volume under the cursor unmounted and its
+medium ejected -- or its drive made safe to remove -- through <code>gio</code>, Solid or udisks.</p>
+<h4 id="ejectvolumetitle"><code>EjectVolume.title</code><a class="anchor" href="#ejectvolumetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Eject'</span>
+</code></pre>
+<h3 id="openvolumeswindow"><code>OpenVolumesWindow</code><a class="anchor" href="#openvolumeswindow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenVolumesWindow</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Disk &gt; Volumes: every mounted volume, its type, mount point and free space.</p>
+<p>Not DOS Navigator's -- a departure, recorded in <code>volumes_window.nml</code>.
+It takes the place and the letter of DN's <code>cmSetVolumeLabel</code>, <em>Volume
+label</em>, which has no POSIX meaning.</p>
+<h4 id="openvolumeswindowtitle"><code>OpenVolumesWindow.title</code><a class="anchor" href="#openvolumeswindowtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Volumes'</span>
+</code></pre>
+<h3 id="togglemarkbyspace"><code>ToggleMarkBySpace</code><a class="anchor" href="#togglemarkbyspace" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleMarkBySpace</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Space with the command line empty: <a href="../manager/commands.html#togglemark"><code>ToggleMark</code></a>.</p>
+<p>DN's <code>fmoSpaceToggle</code>, on by default: <code>kbSpace</code> shared <code>kbIns</code>'s
+branch but gave up whenever <code>CmdLine.Str</code> was not empty, so that a blank
+typed into a command still reached it.  A command of its own because that
+condition is the command line's, and <code>Shell</code> -- which owns the line --
+is what handles it.</p>
+<h3 id="savedesktop"><code>SaveDesktop</code><a class="anchor" href="#savedesktop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaveDesktop</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Save desktop: the windows kept, to be had back.</p>
+<p>DOS Navigator's <code>cmSaveDesk</code> (<code>SaveRealDsk</code>).</p>
+<h3 id="loaddesktop"><code>LoadDesktop</code><a class="anchor" href="#loaddesktop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LoadDesktop</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Load desktop: the windows last kept, in place of these.</p>
+<p>DOS Navigator's <code>cmLoadDesk</code> (<code>RetrieveDesktop</code>).</p>
+<h3 id="changecolors"><code>ChangeColors</code><a class="anchor" href="#changecolors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeColors</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Colors: every entry's colours and attributes, edited.</p>
+<p>DOS Navigator's <code>cmChangeColors</code> (<code>ChangeColors</code>, COLORS.PAS).</p>
+<h3 id="storecolors"><code>StoreColors</code><a class="anchor" href="#storecolors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StoreColors</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Store palette: the palette written to a file of one's own.</p>
+<p>DOS Navigator's <code>cmStoreColors</code> (<code>StoreColors</code>, DNUTIL.PAS).</p>
+<h3 id="loadcolors"><code>LoadColors</code><a class="anchor" href="#loadcolors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LoadColors</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Load palette: a palette read from a file, in place of this one.</p>
+<p>DOS Navigator's <code>cmLoadColors</code> (<code>LoadColors</code>, DNUTIL.PAS).</p>
+<h3 id="executeoscommand"><code>ExecuteOsCommand</code><a class="anchor" href="#executeoscommand" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExecuteOsCommand</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Execute OS command: a command line asked in a box, and run.</p>
+<p>DOS Navigator's <code>cmExecuteDOSCmd</code> (<code>ExecDOSCmd</code>).  <em>Os</em>, not <em>OS</em>,
+so its handler is <code>on_execute_os_command</code> -- the reason
+<a href="#filemanagersetup"><code>FileManagerSetup</code></a> is spelled out.</p>
+<h3 id="systeminfo"><code>SystemInfo</code><a class="anchor" href="#systeminfo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SystemInfo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; System Information: the machine, its disks, memory and system.</p>
+<p>DOS Navigator's <code>cmSystemInfo</code> (<code>SystemInfo</code>).</p>
+<h3 id="opencalendar"><code>OpenCalendar</code><a class="anchor" href="#opencalendar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenCalendar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; Calendar: a month on the desktop, today marked.</p>
+<p>Not DOS Navigator 1.51's, which had no calendar -- a departure, asked for:
+Turbo Vision's <code>TCalendarWindow</code> from Borland's TVDEMO, the calendar a
+Turbo Vision desktop of the time offered beside its calculator.
+<em>under_clock</em> is a click on the clock, which puts it in the top right
+corner just under the clock rather than in the middle, or closes it when
+it is open (also asked for).</p>
+<h4 id="opencalendartitle"><code>OpenCalendar.title</code><a class="anchor" href="#opencalendartitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Calendar'</span>
+</code></pre>
+<h4 id="opencalendarunder_clock"><code>OpenCalendar.under_clock</code><a class="anchor" href="#opencalendarunder_clock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">under_clock</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="envedit"><code>EnvEdit</code><a class="anchor" href="#envedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EnvEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; Edit environment: the environment variables, in an editor.</p>
+<p>DOS Navigator's <code>cmEnvEdit</code> (<code>EditDOSEvironment</code>).</p>
+<h3 id="historylist"><code>HistoryList</code><a class="anchor" href="#historylist" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HistoryList</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F8, Utilities &gt; Commands History: the commands typed, in a box.</p>
+<p>DOS Navigator's <code>cmHistoryList</code> (<code>CmdHistory</code>).</p>
+<h3 id="fuzzyhistory"><code>FuzzyHistory</code><a class="anchor" href="#fuzzyhistory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FuzzyHistory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Shift+F8, Utilities &gt; Search history (fzf): the commands typed, here
+and in the shell, searched by fzf on the console; the one chosen goes on
+the line.  Not DOS Navigator's (a departure, asked for).</p>
+<h3 id="opencommandpalette"><code>OpenCommandPalette</code><a class="anchor" href="#opencommandpalette" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenCommandPalette</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Shift+P, ≡ &gt; Command palette: every command that applies where the
+keyboard is -- the menus' items and the keys bound there -- found by a few
+of its letters and run (<code>CommandPalette</code>).  Not DOS Navigator's (a
+departure, asked for).</p>
+<h4 id="opencommandpalettetitle"><code>OpenCommandPalette.title</code><a class="anchor" href="#opencommandpalettetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Commands'</span>
+</code></pre>
+<h3 id="menufileedit"><code>MenuFileEdit</code><a class="anchor" href="#menufileedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MenuFileEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Global menu definition: the global <code>menu.ini</code> in an editor.</p>
+<p>DOS Navigator's <code>cmMenuFileEdit</code>; F4 in the global user menu too.</p>
+<h3 id="localmenufileedit"><code>LocalMenuFileEdit</code><a class="anchor" href="#localmenufileedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LocalMenuFileEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Local menu definition: the active panel's <code>.navigator-menu.ini</code> in an editor.</p>
+<p>DOS Navigator's <code>cmLocalMenuFileEdit</code>; F4 in a local user menu too.</p>
+<h3 id="game"><code>Game</code><a class="anchor" href="#game" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Game</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>≡ &gt; Game, Alt+F9: DOS Navigator's <code>cmGame</code> -- <em>Navigator's game</em>,
+Tetris.  No title: DN's status line gave Alt+F9 no caption.</p>
+<h3 id="toggletrashcan"><code>ToggleTrashCan</code><a class="anchor" href="#toggletrashcan" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleTrashCan</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>≡ &gt; Trashcan on/off: DOS Navigator's <code>cmHideShowTools</code> -- the trash
+can files are dropped on to erase them, shown or hidden.</p>
+<h4 id="toggletrashcantitle"><code>ToggleTrashCan.title</code><a class="anchor" href="#toggletrashcantitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Trashcan'</span>
+</code></pre>
+<h3 id="opentrash"><code>OpenTrash</code><a class="anchor" href="#opentrash" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenTrash</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Disk &gt; Trash, and a double click on the trash can: the active panel
+on the Trash (<code>trash:///</code>).</p>
+<p>Not DOS Navigator's: the double click ran its <em>Reanimator</em>, an undelete,
+which the freedesktop Trash is on a POSIX system
+(<a href="../../lib/drives/trash.html"><code>navigator.lib.drives.trash</code></a>).</p>
+<h4 id="opentrashtitle"><code>OpenTrash.title</code><a class="anchor" href="#opentrashtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Trash'</span>
+</code></pre>
+<h3 id="emptytrash"><code>EmptyTrash</code><a class="anchor" href="#emptytrash" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EmptyTrash</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Disk &gt; Empty Trash: everything in the Trash erased for good, once asked.</p>
+<h4 id="emptytrashtitle"><code>EmptyTrash.title</code><a class="anchor" href="#emptytrashtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Empty Trash'</span>
+</code></pre>
+<h3 id="saverssetup"><code>SaversSetup</code><a class="anchor" href="#saverssetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaversSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Screen savers: DOS Navigator's <code>cmSaversSetup</code>.</p>
+<h4 id="saverssetuptitle"><code>SaversSetup.title</code><a class="anchor" href="#saverssetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Screen Savers'</span>
+</code></pre>
+<h3 id="countrysetup"><code>CountrySetup</code><a class="anchor" href="#countrysetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CountrySetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Country support: DOS Navigator's
+<code>cmCountrySetup</code> -- how a file's date and time are written.</p>
+<h4 id="countrysetuptitle"><code>CountrySetup.title</code><a class="anchor" href="#countrysetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Country'</span>
+</code></pre>
+<h3 id="screenrest"><code>ScreenRest</code><a class="anchor" href="#screenrest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScreenRest</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>≡ &gt; Screen rest: DOS Navigator's <code>cmScreenRest</code> -- a screen saver now
+(<code>InsertIdler</code>).</p>
+<h4 id="screenresttitle"><code>ScreenRest.title</code><a class="anchor" href="#screenresttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Screen Rest'</span>
+</code></pre>
+<h3 id="settings"><code>Settings</code><a class="anchor" href="#settings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Settings</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Settings: every setup page behind one row of tabs.</p>
+<p>Not DN's, which had a dialog to each; it opens on the first page.</p>
+<h4 id="settingstitle"><code>Settings.title</code><a class="anchor" href="#settingstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Settings'</span>
+</code></pre>
+<h3 id="systemsetup"><code>SystemSetup</code><a class="anchor" href="#systemsetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SystemSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; System Setup: DOS Navigator's <code>cmSystemSetup</code>.</p>
+<h4 id="systemsetuptitle"><code>SystemSetup.title</code><a class="anchor" href="#systemsetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'System Setup'</span>
+</code></pre>
+<h3 id="startupsetup"><code>StartupSetup</code><a class="anchor" href="#startupsetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StartupSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Startup: DOS Navigator's <code>cmStartup</code>.</p>
+<h4 id="startupsetuptitle"><code>StartupSetup.title</code><a class="anchor" href="#startupsetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Startup'</span>
+</code></pre>
+<h3 id="interfacesetup"><code>InterfaceSetup</code><a class="anchor" href="#interfacesetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InterfaceSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Interface: DOS Navigator's <code>cmInterfaceSetup</code>.</p>
+<h4 id="interfacesetuptitle"><code>InterfaceSetup.title</code><a class="anchor" href="#interfacesetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Interface'</span>
+</code></pre>
+<h3 id="pluginmanager"><code>PluginManager</code><a class="anchor" href="#pluginmanager" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PluginManager</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Plugins: every plugin, enabled, disabled, installed and
+removed -- each change taking effect when Navigator restarts, which
+<em>Restart now</em> does.  Not DN's, which had no plugins (<code>navigator.lib.plugins</code>).</p>
+<h4 id="pluginmanagertitle"><code>PluginManager.title</code><a class="anchor" href="#pluginmanagertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Plugins'</span>
+</code></pre>
+<h3 id="keybindingssetup"><code>KeyBindingsSetup</code><a class="anchor" href="#keybindingssetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyBindingsSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Key bindings: every key table's keys, and
+<code>keybindings.ini</code> written with them.  Not DOS Navigator's, which had no
+key editor -- a departure, by request (<a href="../../lib/config/keybindings.html"><code>navigator.lib.config.keybindings</code></a>).</p>
+<h4 id="keybindingssetuptitle"><code>KeyBindingsSetup.title</code><a class="anchor" href="#keybindingssetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Keys'</span>
+</code></pre>
+<h3 id="setupconfirmation"><code>SetupConfirmation</code><a class="anchor" href="#setupconfirmation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetupConfirmation</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Confirmations: DOS Navigator's <code>cmSetupConfirmation</code>.</p>
+<h4 id="setupconfirmationtitle"><code>SetupConfirmation.title</code><a class="anchor" href="#setupconfirmationtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Confirmations'</span>
+</code></pre>
+<h3 id="editordefaults"><code>EditorDefaults</code><a class="anchor" href="#editordefaults" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditorDefaults</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; Editor/Viewer: DOS Navigator's <code>cmEditorDefaults</code>.</p>
+<h4 id="editordefaultstitle"><code>EditorDefaults.title</code><a class="anchor" href="#editordefaultstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Editor/Viewer'</span>
+</code></pre>
+<h3 id="filemanagersetup"><code>FileManagerSetup</code><a class="anchor" href="#filemanagersetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileManagerSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; File Manager &gt; Setup: DOS Navigator's <code>cmFMSetup</code>.</p>
+<p>Spelled out because <code>FMSetup</code> would be handled by <code>on_f_m_setup</code>.</p>
+<h4 id="filemanagersetuptitle"><code>FileManagerSetup.title</code><a class="anchor" href="#filemanagersetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'File Manager Setup'</span>
+</code></pre>
+<h3 id="driveinfosetup"><code>DriveInfoSetup</code><a class="anchor" href="#driveinfosetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DriveInfoSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; File Manager &gt; Information panel: DOS Navigator's <code>cmDriveInfoSetup</code>.</p>
+<h4 id="driveinfosetuptitle"><code>DriveInfoSetup.title</code><a class="anchor" href="#driveinfosetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Information Panel'</span>
+</code></pre>
+<h3 id="columndefaults"><code>ColumnDefaults</code><a class="anchor" href="#columndefaults" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ColumnDefaults</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; File Manager &gt; Column defaults: DOS Navigator's <code>cmColumnDefaults</code>.</p>
+<h4 id="columndefaultstitle"><code>ColumnDefaults.title</code><a class="anchor" href="#columndefaultstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Column Defaults'</span>
+</code></pre>
+<h3 id="highlightgroups"><code>HighlightGroups</code><a class="anchor" href="#highlightgroups" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HighlightGroups</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; File Manager &gt; Highlight groups: DOS Navigator's <code>cmHighlightGroups</code>.</p>
+<h4 id="highlightgroupstitle"><code>HighlightGroups.title</code><a class="anchor" href="#highlightgroupstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Highlight Groups'</span>
+</code></pre>
+<h3 id="editquickrun"><code>EditQuickRun</code><a class="anchor" href="#editquickrun" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditQuickRun</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Quick run file edit: DOS Navigator's <code>cmEditQuickRun</code>, <code>quickrun.ini</code> (DN's <code>DN.XRN</code>).</p>
+<h4 id="editquickruntitle"><code>EditQuickRun.title</code><a class="anchor" href="#editquickruntitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Quick Run File'</span>
+</code></pre>
+<h3 id="extfileedit"><code>ExtFileEdit</code><a class="anchor" href="#extfileedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExtFileEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Extension file edit: DOS Navigator's <code>cmExtFileEdit</code>, <code>extensions.ini</code> (DN's <code>DN.EXT</code>).</p>
+<h4 id="extfileedittitle"><code>ExtFileEdit.title</code><a class="anchor" href="#extfileedittitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Extension File'</span>
+</code></pre>
+<h3 id="edithgl"><code>EditHGL</code><a class="anchor" href="#edithgl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditHGL</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Highlight file edit: DOS Navigator's <code>cmEditHGL</code>, <code>highlight.ini</code> (DN's <code>DN.HGL</code>).</p>
+<h4 id="edithgltitle"><code>EditHGL.title</code><a class="anchor" href="#edithgltitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Highlight File'</span>
+</code></pre>
+<h3 id="editmacros"><code>EditMacros</code><a class="anchor" href="#editmacros" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditMacros</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Macro file edit: <code>macros.ini</code>, the editor's macros -- DN
+kept them in <code>DN.HGL</code>, edited by Highlight file edit; a file of their
+own here, beside it (<code>navigator.lib.config.macros</code>).</p>
+<h4 id="editmacrostitle"><code>EditMacros.title</code><a class="anchor" href="#editmacrostitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Macro File'</span>
+</code></pre>
+<h3 id="externalviewers"><code>ExternalViewers</code><a class="anchor" href="#externalviewers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExternalViewers</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Viewers: DOS Navigator's <code>cmExternalViewers</code>, <code>viewers.ini</code> (DN's <code>DN.VWR</code>).</p>
+<h4 id="externalviewerstitle"><code>ExternalViewers.title</code><a class="anchor" href="#externalviewerstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Viewers'</span>
+</code></pre>
+<h3 id="externaleditors"><code>ExternalEditors</code><a class="anchor" href="#externaleditors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExternalEditors</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Editors: DOS Navigator's <code>cmExternalEditors</code>, <code>editors.ini</code> (DN's <code>DN.EDT</code>).</p>
+<h4 id="externaleditorstitle"><code>ExternalEditors.title</code><a class="anchor" href="#externaleditorstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Editors'</span>
+</code></pre>
+<h3 id="quickrun"><code>QuickRun</code><a class="anchor" href="#quickrun" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">QuickRun</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Shift+F1 .. F10: DOS Navigator's <code>QuickExecExternal</code>, <em>number</em>'s
+section of <code>quickrun.ini</code>.  DN's own help said Ctrl+Alt; its code read
+Shift, which is also what a Linux console leaves alone.</p>
+<h4 id="quickrunnumber"><code>QuickRun.number</code><a class="anchor" href="#quickrunnumber" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">number</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="filemanagerdefaults"><code>FileManagerDefaults</code><a class="anchor" href="#filemanagerdefaults" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileManagerDefaults</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; File Manager &gt; New Manager defaults: DOS Navigator's <code>cmFMDefaults</code>.</p>
+<p>Spelled out for the reason <a href="#filemanagersetup"><code>FileManagerSetup</code></a> is.</p>
+<h4 id="filemanagerdefaultstitle"><code>FileManagerDefaults.title</code><a class="anchor" href="#filemanagerdefaultstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Panel Defaults'</span>
+</code></pre>
+<h3 id="navylink"><code>NavyLink</code><a class="anchor" href="#navylink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NavyLink</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>SSH link (SFTP)</em>, Alt+F11: where DOS Navigator had
+<code>cmNavyLink</code>, <em>Navigator Link</em>, which linked two PCs over a cable --
+here an SSH connection to a server, its files over SFTP, and the active
+panel sent there (<a href="../../lib/drives/index.html"><code>navigator.lib.drives</code></a>).  Named for its protocol,
+a departure: <em>Navigator Link</em> would not say what is on the wire.</p>
+<h4 id="navylinktitle"><code>NavyLink.title</code><a class="anchor" href="#navylinktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'SSH'</span>
+</code></pre>
+<h3 id="terminal"><code>Terminal</code><a class="anchor" href="#terminal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Terminal</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Remote shell</em> &gt; <em>SSH</em>: where DOS Navigator had
+<code>cmTerminal</code>, the modem's terminal window (<code>DNUTIL.PAS</code>
+<code>OpenTerminal</code>) -- here a login shell on a server chosen in SSH's link
+manager, <code>ssh -t</code> in a command window (<code>TerminalWindow</code>).  One still
+running for that server is brought forward instead, as DN's
+<code>Term^.Select</code> brought back its one terminal.  A departure in what is at
+the other end: a server's shell, not a modem.</p>
+<h4 id="terminaltitle"><code>Terminal.title</code><a class="anchor" href="#terminaltitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Term'</span>
+</code></pre>
+<h4 id="terminalscheme"><code>Terminal.scheme</code><a class="anchor" href="#terminalscheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">scheme</span> <span class="o">=</span> <span class="s1">'sftp'</span>
+</code></pre>
+<h3 id="pluginlink"><code>PluginLink</code><a class="anchor" href="#pluginlink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PluginLink</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Link</em> &gt; a plugin's protocol (<code>sessions.register_scheme</code>
+with a caption): its connect box, or its link manager.  Listed by a
+filler as the menu opens (<code>fill_link_menu</code>), not in the markup.</p>
+<h4 id="pluginlinkscheme"><code>PluginLink.scheme</code><a class="anchor" href="#pluginlinkscheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="pluginshell"><code>PluginShell</code><a class="anchor" href="#pluginshell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PluginShell</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Remote shell</em> &gt; a plugin's protocol that gives a shell
+(<code>LinkEntry.shell</code>): the place picked in its link manager, the
+plugin's command run there in a command window.</p>
+<h4 id="pluginshellscheme"><code>PluginShell.scheme</code><a class="anchor" href="#pluginshellscheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="hangup"><code>HangUp</code><a class="anchor" href="#hangup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HangUp</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Disconnect</em>, Alt+H: DN's <code>cmHangUp</code>.  Closes a connection
+-- the one, or one chosen of several -- and its panels go back to the disk,
+as <code>cmCloseLinked</code> sent them.</p>
+<h4 id="hanguptitle"><code>HangUp.title</code><a class="anchor" href="#hanguptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Discon'</span>
+</code></pre>
+<h3 id="closerootaccess"><code>CloseRootAccess</code><a class="anchor" href="#closerootaccess" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CloseRootAccess</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Close root access</em>: the root helper closed now, rather
+than <code>[system] root_timeout</code> minutes after its last step; the panels
+browsing <code>root:</code> go back to the disk.  Not DN's: DOS refused no one
+(<code>navigator.lib.system.elevate</code>).</p>
+<h4 id="closerootaccesstitle"><code>CloseRootAccess.title</code><a class="anchor" href="#closerootaccesstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Unroot'</span>
+</code></pre>
+<h3 id="togglerootaccess"><code>ToggleRootAccess</code><a class="anchor" href="#togglerootaccess" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleRootAccess</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Elevate root access</em> / <em>Close root access</em>: one entry,
+captioned by whether root access is open -- the root helper started
+(asking for the password), or closed as <a href="#closerootaccess"><code>CloseRootAccess</code></a> closes
+it.  Not DN's (<code>navigator.lib.system.elevate</code>).</p>
+<h4 id="togglerootaccesstitle"><code>ToggleRootAccess.title</code><a class="anchor" href="#togglerootaccesstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Root'</span>
+</code></pre>
+<h3 id="editlinks"><code>EditLinks</code><a class="anchor" href="#editlinks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditLinks</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>Saved links</em>: the connection profiles in one box -- edited,
+added, deleted, reordered, kept on OK -- and one connected to.</p>
+<p>Ours: DN's link was one cable, with no list of places to keep.</p>
+<h3 id="setuplink"><code>SetupLink</code><a class="anchor" href="#setuplink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetupLink</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Options &gt; Configuration &gt; <em>Communications</em>: where DN had <code>cmSetupModem</code>
+-- the <code>[remote]</code> settings.</p>
+<h4 id="setuplinktitle"><code>SetupLink.title</code><a class="anchor" href="#setuplinktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Comms'</span>
+</code></pre>
+<h3 id="gvfslink"><code>GvfsLink</code><a class="anchor" href="#gvfslink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GvfsLink</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>GVfs/KIO link</em>: a place the desktop's GVfs -- or KDE's
+KIO -- reaches -- a phone over MTP, a WebDAV, AFP or NFS share, Google
+Drive -- named by its URI, mounted with <code>gio mount</code>
+(<a href="../../lib/drives/gvfs.html"><code>navigator.lib.drives.gvfs</code></a>) or through kio-fuse
+(<a href="../../lib/drives/kio.html"><code>navigator.lib.drives.kio</code></a>), and the active panel sent there.
+Not DN's.</p>
+<h4 id="gvfslinktitle"><code>GvfsLink.title</code><a class="anchor" href="#gvfslinktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'GVfs'</span>
+</code></pre>
+<h4 id="gvfslinkscheme"><code>GvfsLink.scheme</code><a class="anchor" href="#gvfslinkscheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">scheme</span> <span class="o">=</span> <span class="s1">'gvfs'</span>
+</code></pre>
+<h3 id="showbackground"><code>ShowBackground</code><a class="anchor" href="#showbackground" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowBackground</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Window &gt; <em>Background operation</em>: the progress box of a copy or an
+erase sent to the background put back up -- the one there is, or, with
+more, the one chosen from a list of them (<code>Shell.choose_background</code>;
+<code>navigator.lib.system.background</code>).  Not DN's, whose boxes held the
+screen.</p>
+<h4 id="showbackgroundtitle"><code>ShowBackground.title</code><a class="anchor" href="#showbackgroundtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Backgr'</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="command_palette/command_palette.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="completion_list/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/commands.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

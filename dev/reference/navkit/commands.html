@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.commands - Navigator</title>
+<meta name="description" content="Source: navkit/commands.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/commands.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.commands</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html" aria-current="page">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.commands</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/commands.py" rel="noopener" class="external"><code>navkit/commands.py</code></a></p>
+<p>Commands, and the key tables that bind keys to them.</p>
+<p>A <strong>command</strong> is something the user can ask for -- <em>make a directory</em>, <em>close
+this window</em>, <em>quit</em> -- named apart from any key that asks for it, so that a
+key, a key bar button and a menu item can all ask for the same thing, and grey
+out together when it cannot be done.  Turbo Vision's <code>cmXXX</code> constants are
+the model; what is not taken from it is the global command <em>set</em>, because
+whether a command can run here is a question the widget that would run it can
+answer, and a set somebody has to keep in step cannot.</p>
+<p><strong>A command is an event.</strong>  <code>class MakeDirectory(Command)</code> is delivered to
+<code>on_make_directory</code> by the rule every event already follows, travels by
+<a href="widget.html#widgetemit"><code>navkit.widget.Widget.emit()</code></a>, and is held to <code>async def</code> by the check
+every handler already gets.  It starts where the keyboard is -- the focused
+widget -- and walks up to the application, which is Turbo Vision's
+<code>evCommand</code> routing: the command goes to whoever holds the state it acts on,
+wherever the key that asked for it was bound.</p>
+<p><strong>A key may be a chord</strong>, two or more keys pressed one after another and
+written with a space between them: <code>&quot;ctrl+k b&quot;</code>, WordStar's way of having
+more commands than keys.  The application holds the keys that begin a chord
+some table on the current path binds (<a href="application.html#applicationchord"><code>Application.chord()</code></a>), and the key
+that completes it is looked up as the whole chord.</p>
+<p><strong>A key table is a class attribute</strong>, <code>keys = {&quot;f7&quot;: MakeDirectory}</code>, merged
+down the MRO the way <code>emits</code> is -- except that two tables naming one key are
+two answers to one question, so the subclass's wins.  A value is a command
+class, instantiated with no arguments, or an instance, which is how one command
+carries a field: <code>&quot;alt+x&quot;: Quit(desktop=True)</code>.</p>
+<p><strong>A command is enabled</strong> if some widget on the way from the focus to the
+application has its handler, and the nearest such widget does not veto it
+through <a href="widget.html#widgetenables"><code>enables()</code></a>.  A disabled command's key is not
+consumed: it carries on to the next table and to <code>on_key</code>, the way a key
+nobody bound would.  The check reads reactive state, so a key bar asking it
+while it paints repaints when the answer changes.</p>
+<p><code>navkit/DESIGN.md</code>, <em>Commands and key tables</em>, records why each part went the
+way it did.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="command"><code>Command</code><a class="anchor" href="#command" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Command</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>Something the user can ask for, whatever asked.</p>
+<p>Subclass it once per command.  A command with no fields need not be a
+dataclass; one that carries a field -- which panel, which drive -- has to
+be, as every event with fields is.</p>
+<h4 id="commandtitle"><code>Command.title</code><a class="anchor" href="#commandtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>What a key bar or a menu shows for this command.  Empty for a command
+nothing displays.</p>
+<h4 id="commandkey_title"><code>Command.key_title</code><a class="anchor" href="#commandkey_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key_title</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>What a key bar shows in place of <a href="#commandtitle"><code>title</code></a>, where that is too long
+for a row of ten F-keys (DN's status lines had their own short words:
+the editor's F5 was <em>Block</em>); empty for the title itself.</p>
+<h3 id="keytableerror"><code>KeyTableError</code><a class="anchor" href="#keytableerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyTableError</span><span class="p">(</span><span class="ne">TypeError</span><span class="p">)</span>
+</code></pre>
+<p>A key table that cannot mean anything, refused when its class is made.</p>
+<h3 id="extension"><code>Extension</code><a class="anchor" href="#extension" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Extension</span>
+</code></pre>
+<p>A command somebody outside the widget tree runs -- a plugin's -- with
+the three answers a widget gives for one: whether it can run now
+(<em>enables</em>, and <em>refusal</em> for the reason), and whether it is a toggle that
+is on (<em>checks</em>).  Each is called with <code>(app, command)</code>; <em>handler</em> is an
+<code>async def</code> that does the work and returns whether it did.</p>
+<h4 id="extensioncommand"><code>Extension.command</code><a class="anchor" href="#extensioncommand" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">]</span>
+</code></pre>
+<h4 id="extensionhandler"><code>Extension.handler</code><a class="anchor" href="#extensionhandler" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<h4 id="extensionenables"><code>Extension.enables</code><a class="anchor" href="#extensionenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="extensionrefusal"><code>Extension.refusal</code><a class="anchor" href="#extensionrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="extensionchecks"><code>Extension.checks</code><a class="anchor" href="#extensionchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="extensionowner"><code>Extension.owner</code><a class="anchor" href="#extensionowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="classextension"><code>ClassExtension</code><a class="anchor" href="#classextension" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClassExtension</span>
+</code></pre>
+<p>A command a widget class runs, given to it from outside -- a plugin's
+command for every editor.  As <a href="#extension"><code>Extension</code></a>, but each of the three
+answers and <em>handler</em> are called with <code>(widget, command)</code>: the widget on
+the way from the focus that runs it, so an answer is about <em>that</em> editor,
+and a menu greys and ticks per window as for a command of the class's own.</p>
+<h4 id="classextensioncls"><code>ClassExtension.cls</code><a class="anchor" href="#classextensioncls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span>
+</code></pre>
+<h4 id="classextensioncommand"><code>ClassExtension.command</code><a class="anchor" href="#classextensioncommand" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">]</span>
+</code></pre>
+<h4 id="classextensionhandler"><code>ClassExtension.handler</code><a class="anchor" href="#classextensionhandler" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<h4 id="classextensionenables"><code>ClassExtension.enables</code><a class="anchor" href="#classextensionenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classextensionrefusal"><code>ClassExtension.refusal</code><a class="anchor" href="#classextensionrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classextensionchecks"><code>ClassExtension.checks</code><a class="anchor" href="#classextensionchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classextensionowner"><code>ClassExtension.owner</code><a class="anchor" href="#classextensionowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="classrunner"><code>ClassRunner</code><a class="anchor" href="#classrunner" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClassRunner</span>
+</code></pre>
+<p>What <a href="#target"><code>target()</code></a> answers with for a widget running a command through
+a <a href="#classextension"><code>ClassExtension</code></a>: the extension's answers, asked about the
+widget.  What they raise is reported and means <em>no</em>, as <a href="#_runner"><code>_Runner</code></a>'s.</p>
+<h4 id="classrunner__init__"><code>ClassRunner.__init__()</code><a class="anchor" href="#classrunner__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">extension</span><span class="p">:</span> <span class="n">ClassExtension</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classrunnerrefusal"><code>ClassRunner.refusal()</code><a class="anchor" href="#classrunnerrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The extension's reason not to run <em>command</em> here, translated; &quot;&quot; when it will.</p>
+<h4 id="classrunnerenables"><code>ClassRunner.enables()</code><a class="anchor" href="#classrunnerenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the widget runs <em>command</em> now: no refusal, and <em>enables</em> says so.</p>
+<h4 id="classrunnerchecks"><code>ClassRunner.checks()</code><a class="anchor" href="#classrunnerchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether <em>command</em> is a toggle that is on here, off, or neither (None).</p>
+<h3 id="_runner"><code>_Runner</code><a class="anchor" href="#_runner" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Runner</span>
+</code></pre>
+<p>What <a href="#target"><code>target()</code></a> answers with for an <a href="#extension"><code>Extension</code></a>: the same
+three questions a widget answers, and the work.  What the extension's
+functions raise is reported and means <em>no</em>, <em>nothing</em> or <em>done</em>, never a
+failure of the paint that asked.</p>
+<h4 id="_runner__init__"><code>_Runner.__init__()</code><a class="anchor" href="#_runner__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">extension</span><span class="p">:</span> <span class="n">Extension</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_runner_ask"><code>_Runner._ask()</code><a class="anchor" href="#_runner_ask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ask</span><span class="p">(</span><span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">,</span> <span class="n">default</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">failed</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>function</em>'s answer, <em>default</em> without one, <em>failed</em> when it raises.</p>
+<h4 id="_runnerrefusal"><code>_Runner.refusal()</code><a class="anchor" href="#_runnerrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_runnerenables"><code>_Runner.enables()</code><a class="anchor" href="#_runnerenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_runnerchecks"><code>_Runner.checks()</code><a class="anchor" href="#_runnerchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_runnerrun"><code>_Runner.run()</code><a class="anchor" href="#_runnerrun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_normal_spec"><code>_normal_spec()</code><a class="anchor" href="#_normal_spec" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_normal_spec</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><a href="events.html#_normalize"><code>_normalize()</code></a>, each key of a chord on its own.</p>
+<h3 id="parse_key"><code>parse_key()</code><a class="anchor" href="#parse_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_key</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>spec</em> in its canonical spelling, or <code>ValueError</code> saying why not.</p>
+<p>A chord -- keys separated by blanks, <code>&quot;ctrl+k b&quot;</code> -- is each of its keys
+so checked and spelled.</p>
+<p><code>&quot;Ctrl+Shift+F6&quot;</code> is <code>&quot;ctrl+shift+f6&quot;</code>, which is what
+<a href="events.html#keyeventname"><code>KeyEvent.name</code></a> reports, so a table keyed by this is looked up
+directly.  Refused: an empty spec, a space inside one, and a modifier
+navkit does not know -- <code>&quot;cmd+s&quot;</code> would never match a key and would
+otherwise say so only by never working -- and a modifier with no key after
+it, <code>&quot;ctrl+&quot;</code>, which would otherwise be read as a key called <code>ctrl</code>.</p>
+<h3 id="layer_key"><code>layer_key()</code><a class="anchor" href="#layer_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">layer_key</span><span class="p">(</span><span class="n">modifiers</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>key</em> with <em>modifiers</em> held, in the canonical spelling.</p>
+<p><code>layer_key({&quot;shift&quot;, &quot;ctrl&quot;}, &quot;f6&quot;)</code> is <code>&quot;ctrl+shift+f6&quot;</code> -- what a
+key table is keyed by, so a key bar showing the row for the modifiers held
+looks its keys up with this rather than spelling one by hand.</p>
+<h3 id="command_of"><code>command_of()</code><a class="anchor" href="#command_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_of</span><span class="p">(</span><span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Command</span>
+</code></pre>
+<p>The command <em>binding</em> stands for, as an instance.</p>
+<h3 id="check_keys"><code>check_keys()</code><a class="anchor" href="#check_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Refuse a <code>keys</code> table that is not key specs mapped to commands.</p>
+<p>Called when the class is created, which is the earliest a typo can be
+reported and the only time it can be reported without the key being
+pressed: a table is read only when its key arrives.</p>
+<h3 id="check_table"><code>check_table()</code><a class="anchor" href="#check_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_table</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]</span>
+</code></pre>
+<p><em>table</em> under its keys' canonical spellings, or <a href="#keytableerror"><code>KeyTableError</code></a>.</p>
+<p><em>owner</em> names the table in the message.  A spec is refused when it is not
+a key, when it names a key twice under two spellings -- <code>&quot;Ctrl+R&quot;</code> and
+<code>&quot;ctrl+r&quot;</code> -- because one of the two would be lost without a word, and
+when a key is bound both alone and as the start of a chord, which the
+chord would never let through.</p>
+<h3 id="table_keys"><code>table_keys()</code><a class="anchor" href="#table_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">table_keys</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>table</em>'s keys in their canonical spelling, chords whole.</p>
+<h3 id="override_keys_later"><code>override_keys_later()</code><a class="anchor" href="#override_keys_later" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">override_keys_later</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">make</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">type</span><span class="p">],</span> <span class="kc">None</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Have <em>make</em> lay <em>where</em>'s override (<code>&quot;package.module:Class&quot;</code>) once
+that module has been imported -- <a href="#override_keys"><code>override_keys()</code></a> for a class not
+imported yet, which is left so.  Already imported, <em>make</em> runs now.</p>
+<h3 id="_settle"><code>_settle()</code><a class="anchor" href="#_settle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_settle</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run the pending overrides whose module is imported now.</p>
+<h3 id="override_keys"><code>override_keys()</code><a class="anchor" href="#override_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">override_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">],</span> <span class="n">base</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make <em>cls</em>'s keys <em>base</em>'s keys and <em>table</em>, whatever its classes say.</p>
+<p>Everything the classes from <em>base</em> (exclusive) to <em>cls</em> bind is replaced,
+so a key can be taken away as well as given: both halves of a component,
+the markup's table and the hand-written one, are one table here.  A
+subclass of <em>cls</em> with no override of its own still adds its own keys
+over this, and <em>base</em>'s own override, if it has one, shows through.
+Checked as a class's table is, and read at the next key.</p>
+<h3 id="restore_keys"><code>restore_keys()</code><a class="anchor" href="#restore_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restore_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Drop <em>cls</em>'s override, or every override, pending ones included,
+with no argument.</p>
+<h3 id="default_keys"><code>default_keys()</code><a class="anchor" href="#default_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">default_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]</span>
+</code></pre>
+<p>What <em>cls</em>'s own tables bind over <em>base</em>'s, overrides ignored: the
+classes from <em>base</em> (exclusive) to <em>cls</em>, a subclass winning.</p>
+<h3 id="own_keys"><code>own_keys()</code><a class="anchor" href="#own_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">own_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]</span>
+</code></pre>
+<p>What <em>cls</em> binds over <em>base</em> now: its override, else <a href="#default_keys"><code>default_keys()</code></a>.</p>
+<h3 id="add_keys"><code>add_keys()</code><a class="anchor" href="#add_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Bind <em>table</em>'s keys on <em>cls</em> as well, for <em>owner</em>: the canonical keys added.</p>
+<p>For code that is not the class's -- a plugin giving a file panel a key.
+Refused with <a href="#keytableerror"><code>KeyTableError</code></a>, and nothing added, for a key <em>cls</em>
+binds already (its own, an ancestor's or a rebinding's: the first holder
+keeps it) or a table <a href="#check_table"><code>check_table()</code></a> refuses; the user's keys always
+win, since an addition only fills what is free.  Taken back with
+<a href="#remove_keys"><code>remove_keys()</code></a>.  Not listed in Options &gt; Key bindings, which shows
+what a class declares.</p>
+<h3 id="remove_keys"><code>remove_keys()</code><a class="anchor" href="#remove_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_keys</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Every key <em>owner</em> added (<a href="#add_keys"><code>add_keys()</code></a>), to <em>cls</em> alone if given, gone; how many.</p>
+<h3 id="key_table"><code>key_table()</code><a class="anchor" href="#key_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_table</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]</span>
+</code></pre>
+<p>Every key <em>cls</em> binds, with a subclass's binding winning over its base's.</p>
+<p>Keyed by the canonical spelling, so a lookup by <a href="events.html#keyeventname"><code>KeyEvent.name</code></a>
+finds a key however the table spelled it.  A class with an override
+(<a href="#override_keys"><code>override_keys()</code></a>) is its base's keys and the override, in place of
+what the classes between them say.</p>
+<h3 id="chord_prefixes"><code>chord_prefixes()</code><a class="anchor" href="#chord_prefixes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chord_prefixes</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every key sequence that begins one of <em>table</em>'s chords without ending it.</p>
+<h3 id="origin"><code>origin()</code><a class="anchor" href="#origin" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">origin</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The widget a command starts from: the one holding the keyboard.</p>
+<p>Asked the way <a href="widget.html#widgetdispatch_key"><code>dispatch_key()</code></a> asks it -- the
+focus path inside the modal, or inside the root -- so a command never
+starts somewhere a key could not have reached.  With nothing holding the
+keyboard it starts at the modal or the root itself.</p>
+<p><em>start</em> overrides all of that with a widget of the caller's choosing.  A
+menu is the case it is for: while one is open it holds the input, so the
+question it asks -- <em>could Mkdir run?</em> -- is about the focus behind it.</p>
+<h3 id="chain"><code>chain()</code><a class="anchor" href="#chain" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chain</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The origin, its ancestors, then the application: where a command goes.</p>
+<h3 id="extend"><code>extend()</code><a class="anchor" href="#extend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">extend</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">],</span> <span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]],</span> <span class="o">*</span><span class="p">,</span> <span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Application</span><span class="p">,</span> <span class="n">Command</span><span class="p">],</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Extension</span>
+</code></pre>
+<p>Have <em>handler</em> run <em>command</em>, wherever it is asked for.</p>
+<p>For a command no widget handles: a menu item, a key (<a href="#add_keys"><code>add_keys()</code></a>) or
+the command palette asks for it like any other, and it is greyed out like
+any other.  <strong>A widget on the way from the focus that has the command's own
+handler is asked first and decides</strong> (see <a href="#target"><code>target()</code></a>), so this cannot
+take over a command Navigator runs.  <em>handler</em> is held to <code>async def</code>,
+as every handler is; one that raises is reported (<code>navkit.hooks</code>) and
+counts as run.  Undone by <a href="#unextend"><code>unextend()</code></a>.</p>
+<h3 id="unextend"><code>unextend()</code><a class="anchor" href="#unextend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unextend</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">],</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>command</em> no longer run from outside (only if <em>owner</em> is the one that
+extended it, when given); whether it was.</p>
+<h3 id="remove_extensions"><code>remove_extensions()</code><a class="anchor" href="#remove_extensions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_extensions</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Every command <em>owner</em> extended, taken back; how many.</p>
+<h3 id="extend_class"><code>extend_class()</code><a class="anchor" href="#extend_class" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">extend_class</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">],</span> <span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]],</span> <span class="o">*</span><span class="p">,</span> <span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ClassExtension</span>
+</code></pre>
+<p>Have every <em>cls</em> (subclasses too) run <em>command</em> through <em>handler</em>.</p>
+<p>The handler is put on the class under the command's <code>on_*</code> name, so a
+key, a menu item and <a href="widget.html#widgetemit"><code>emit()</code></a> find it as they
+find one the class defines; <a href="#target"><code>target()</code></a> asks the extension's
+<em>enables</em>/<em>refusal</em>/<em>checks</em>, not the class's own.  A class that already
+has a handler of that name -- its own or another extension's -- is
+refused.  <em>handler</em> is <code>async def</code>; it returns whether it handled the
+command (None counts as yes), and what it raises is reported and counts as
+handled.  Undone by <a href="#unextend_class"><code>unextend_class()</code></a>.</p>
+<h3 id="unextend_class"><code>unextend_class()</code><a class="anchor" href="#unextend_class" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unextend_class</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">],</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>command</em> no longer run by <em>cls</em> from outside (only if <em>owner</em> gave
+it, when given); whether it was.</p>
+<h3 id="remove_class_extensions"><code>remove_class_extensions()</code><a class="anchor" href="#remove_class_extensions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_class_extensions</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Every command <em>owner</em> gave a class, taken back; how many.</p>
+<h3 id="class_extension"><code>class_extension()</code><a class="anchor" href="#class_extension" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">class_extension</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ClassExtension</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The <a href="#classextension"><code>ClassExtension</code></a> through which <em>widget</em> runs <em>command</em>, if it
+runs it that way.</p>
+<h3 id="_asked"><code>_asked()</code><a class="anchor" href="#_asked" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_asked</span><span class="p">(</span><span class="n">candidate</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Who answers for <em>candidate</em> about <em>command</em>: it, or the class
+extension it runs the command through.</p>
+<h3 id="target"><code>target()</code><a class="anchor" href="#target" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">target</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Whoever would run <em>command</em> now, or None if it is disabled.</p>
+<p>The nearest object on <a href="#chain"><code>chain()</code></a> with a handler decides: it runs the
+command unless its <code>enables</code> says no, and a no from it is final.  Asking
+further out would let a distant handler answer for a command the nearer
+one has just declared impossible here.  A command no one on the chain
+handles falls to <a href="#extend"><code>extend()</code></a>'s, when it has one.</p>
+<h3 id="enabled"><code>enabled()</code><a class="anchor" href="#enabled" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enabled</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>binding</em>'s command would run if it were asked for now.</p>
+<h3 id="disabled_reason"><code>disabled_reason()</code><a class="anchor" href="#disabled_reason" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">disabled_reason</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why <em>binding</em>'s command would not run if asked for now: the
+<code>refusal</code> of the object <a href="#target"><code>target()</code></a> asks, translated, or <code>&quot;&quot;</code> --
+when it would run, when nobody has its handler, or when the one that
+vetoes it only overrides <code>enables</code> and gives no reason.</p>
+<h3 id="checked"><code>checked()</code><a class="anchor" href="#checked" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checked</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether <em>binding</em>'s command is a toggle that is on now, off now, or
+neither (None) -- asked of the object that would run it, through its
+<code>checks</code>.  A disabled command is neither.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask for <em>binding</em>'s command.  False if disabled or nobody claimed it.</p>
+<p>Emitted from <a href="#origin"><code>origin()</code></a>, so it walks the same chain <a href="#target"><code>target()</code></a>
+looked along; a handler returning False passes it outward as with any
+event.</p>
+<h3 id="bindings"><code>bindings()</code><a class="anchor" href="#bindings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bindings</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Command</span><span class="p">]</span>
+</code></pre>
+<p>Every key that asks for a command right now, and the command it asks for.</p>
+<p>What a key bar shows.  The tables along <a href="#chain"><code>chain()</code></a> from the outside in,
+so the nearest binding of a key wins -- and the application's own table
+last of all, since it is consulted before any widget's and so wins every
+tie.  <strong>Ordered nearest first</strong>, each table in its own declaration order
+and the application's after them all, which is the order a key bar shows
+a row of letters in -- the focused window's own before the desktop's.
+While a modal is up the application's table is not consulted, and
+is not shown -- unless <em>start</em> names the widget to ask from and it lies
+outside the modal, which is a caller asking about the focus behind the
+modal.  A <em>start</em> inside it (a dialog's button asking for its Enter) is
+asking about the modal, where the application's table stands aside.</p>
+<h3 id="key_label"><code>key_label()</code><a class="anchor" href="#key_label" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_label</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A key as a menu or a status line shows it: <code>&quot;ctrl+f5&quot;</code> is <code>Ctrl-F5</code>.</p>
+<p>Turbo Vision's spelling, which DOS Navigator's menus use throughout --
+modifiers capitalised and joined with a hyphen, function keys and letters
+upper case.</p>
+<h3 id="key_for"><code>key_for()</code><a class="anchor" href="#key_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_for</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The key that asks for <em>binding</em>'s command right now, or None.</p>
+<p>What a menu item shows beside its caption: read off the same tables a key
+press is, so the caption cannot claim a key that does something else.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="binding"><code>Binding</code><a class="anchor" href="#binding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Binding</span> <span class="o">=</span> <span class="nb">type</span><span class="p">[</span><span class="n">Command</span><span class="p">]</span> <span class="o">|</span> <span class="n">Command</span>
+</code></pre>
+<p>What a key table maps a key to: a command class, or an instance of one.</p>
+<h3 id="modifiers"><code>MODIFIERS</code><a class="anchor" href="#modifiers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODIFIERS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'ctrl'</span><span class="p">,</span> <span class="s1">'alt'</span><span class="p">,</span> <span class="s1">'shift'</span><span class="p">,</span> <span class="s1">'super'</span><span class="p">)</span>
+</code></pre>
+<p>The modifiers a key spec may carry, in the order a canonical spec writes them.</p>
+<h3 id="_overrides"><code>_OVERRIDES</code><a class="anchor" href="#_overrides" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_OVERRIDES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>The tables put in place of a class's own at run time -- a user's rebinding
+-- each with the base it is laid over: <code>{cls: (base, table)}</code>.</p>
+<h3 id="_pending"><code>_PENDING</code><a class="anchor" href="#_pending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PENDING</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">type</span><span class="p">],</span> <span class="kc">None</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Overrides waiting for their class's module to be imported, by
+<code>&quot;module:Class&quot;</code>: <code>make</code> is called with the class the first time a
+key table is looked up once the module is there.  A rebinding of a window
+nobody has opened yet so costs nothing at the start.</p>
+<h3 id="_added"><code>_ADDED</code><a class="anchor" href="#_added" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ADDED</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Binding</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Keys added to a class from outside -- a plugin's -- as <code>{cls: {key: (binding, owner)}}</code>.  They fill keys the class leaves free and <strong>never take
+one</strong>: what the class binds, or the user rebinds (<a href="#override_keys"><code>override_keys()</code></a>), wins.</p>
+<h3 id="extensions"><code>EXTENSIONS</code><a class="anchor" href="#extensions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EXTENSIONS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="n">Extension</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>The commands run from outside, by class.</p>
+<h3 id="class_extensions"><code>CLASS_EXTENSIONS</code><a class="anchor" href="#class_extensions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLASS_EXTENSIONS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="nb">type</span><span class="p">],</span> <span class="n">ClassExtension</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>The commands given to classes from outside, by (class, command class).</p>
+<h3 id="_key_labels"><code>_KEY_LABELS</code><a class="anchor" href="#_key_labels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_KEY_LABELS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'pageup'</span><span class="p">:</span> <span class="s1">'PgUp'</span><span class="p">,</span> <span class="s1">'pagedown'</span><span class="p">:</span> <span class="s1">'PgDn'</span><span class="p">,</span> <span class="s1">'delete'</span><span class="p">:</span> <span class="s1">'Del'</span><span class="p">,</span> <span class="s1">'insert'</span><span class="p">:</span> <span class="s1">'Ins'</span><span class="p">,</span> <span class="s1">'bac...</span>
+</code></pre>
+<p>How <a href="#key_label"><code>key_label()</code></a> spells the keys whose names are not their caption.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="clipboard.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="console.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/commands.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

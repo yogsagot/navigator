@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>語言伺服器 - Navigator</title>
+<meta name="description" content="語言伺服器是一個理解某種語言（Python、C、Rust、Go、TypeScript 等）的程式，會在文字撰寫的同時指出其中有什麼錯誤。 開啟 編輯器 &gt; 選項 &gt; 語言伺服器 時，編輯器會在對應該檔案類型的伺服器上開啟文字，把您輸入的內容傳送給它，並在伺服器 回報的地方加上底線。開啟 行號 時，行號旁的記號會標示該行：錯誤、警告或提示。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh_TW/plugin_lsp/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_lsp/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_lsp/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_lsp/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_lsp/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_lsp/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_lsp/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_lsp/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_lsp/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_lsp/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_lsp/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_lsp/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_lsp/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_lsp/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_lsp/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_lsp/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_lsp/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_lsp/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_lsp/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_lsp/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_lsp/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_lsp/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_lsp/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_lsp/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_lsp/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_lsp/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_lsp/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_lsp/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_lsp/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_lsp/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_lsp/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_lsp/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_lsp/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_lsp/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_lsp/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_lsp/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_lsp/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_lsp/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_lsp/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_lsp/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_lsp/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_lsp/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_lsp/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_lsp/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_lsp/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_lsp/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_lsp/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_lsp/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_lsp/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_lsp/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_lsp/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_lsp/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_lsp/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_lsp/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_lsp/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_lsp/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_lsp/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_lsp/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_lsp/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_lsp/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_lsp/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_lsp/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_lsp/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_lsp/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">語言伺服器</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>錄</a>
+    <a href="../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../../dev/guides/zh_TW/index.html"><span class="hot">指</span>南</a>
+    <a href="../../dev/reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_lsp/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_lsp/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_lsp/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_lsp/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_lsp/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_lsp/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_lsp/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_lsp/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_lsp/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_lsp/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_lsp/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_lsp/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_lsp/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../../uk/plugin_lsp/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_lsp/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_lsp/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_lsp/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_lsp/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_lsp/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_lsp/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_lsp/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_lsp/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_lsp/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_lsp/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_lsp/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_lsp/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_lsp/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_lsp/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_lsp/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_lsp/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_lsp/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_lsp/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_lsp/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_lsp/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_lsp/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_lsp/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_lsp/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_lsp/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_lsp/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_lsp/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_lsp/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_lsp/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_lsp/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_lsp/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_lsp/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_lsp/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_lsp/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_lsp/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_lsp/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_lsp/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_lsp/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_lsp/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_lsp/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_lsp/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_lsp/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_lsp/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_lsp/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_lsp/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_lsp/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_lsp/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_lsp/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_lsp/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檔案與目錄</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">面板</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">檔案操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">壓縮檔</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">目錄樹</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">磁碟以外的位置</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">以 root 身分工作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">連線</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檢視與修改檔案</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">檢視器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">編輯器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">使用 Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">命令列與主控台</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">啟動 Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">視窗</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">對話方塊</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">複製與貼上</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">按鍵與顏色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">外掛</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">工具</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">計算機</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">公用程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">遊戲</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">說明的說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">外掛</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API 用戶端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC 用戶端</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">分割預覽</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">加密</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">專案</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">服務</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">目錄大小</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">行程清單</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="index.html" aria-current="page">語言伺服器</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">語言伺服器</h1>
+<article>
+<p>語言伺服器是一個理解某種語言（Python、C、Rust、Go、TypeScript 等）的程式，會在文字撰寫的同時指出其中有什麼錯誤。
+開啟 <em>編輯器 &gt; 選項 &gt; 語言伺服器</em> 時，編輯器會在對應該檔案類型的伺服器上開啟文字，把您輸入的內容傳送給它，並在伺服器
+回報的地方加上底線。開啟 <em>行號</em> 時，行號旁的記號會標示該行：錯誤、警告或提示。</p>
+<p>伺服器也認得文字中的名稱：每個名稱在哪裡定義、在哪裡使用，以及它是什麼。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>按鍵</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Alt+Down</kbd></td>
+<td>跳到下一個問題，到最後一個後繞回第一個；其訊息會短暫顯示</td>
+</tr>
+<tr>
+<td><kbd>Alt+Up</kbd></td>
+<td>跳到前一個問題</td>
+</tr>
+<tr>
+<td><kbd>F12</kbd></td>
+<td>跳到游標所在名稱的定義處；若在另一個檔案中，則開啟該檔案——在專案中（<em>projects</em> 外掛），則開在專案視窗的分頁中；有多個位置時，會在對話方塊中供您選擇</td>
+</tr>
+<tr>
+<td><kbd>Shift+F12</kbd></td>
+<td>在對話方塊中列出游標所在名稱被使用的每個地方；選擇其中一個即可跳過去</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+Left</kbd></td>
+<td>回到上一次 <kbd>F12</kbd> 或參照跳轉的出發處；再按一次則回到更前一個</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Shift+I</kbd></td>
+<td>在游標所在名稱旁顯示伺服器對它的說明——它的型別、它的文件——直到按下一個鍵為止</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Space</kbd></td>
+<td>在游標下方的對話方塊中列出可放在游標處的名稱；輸入可縮小清單範圍，<kbd>Enter</kbd> 會以選擇的名稱取代已開始輸入的名稱。只有一個時會立即放入</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Shift+Space</kbd></td>
+<td>游標所在的呼叫：其參數，正在輸入的那一個會特別標示</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Alt+L</kbd></td>
+<td>依伺服器的方式排版文字：縮排、空白、換行。標記了區塊時，若伺服器能做到，則只處理區塊中的各行</td>
+</tr>
+<tr>
+<td><kbd>Shift+F6</kbd></td>
+<td>重新命名游標所在的名稱：先詢問新名稱，然後在使用它的每個地方加以變更</td>
+</tr>
+<tr>
+<td><kbd>Alt+Enter</kbd></td>
+<td>在對話方塊中列出伺服器在此處提供的動作——修正游標所在的問題、整理匯入——選擇其中一個即可執行</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>這些功能所做的變更都在編輯器中進行，絕不會直接寫入磁碟：變更涉及但尚未開啟的檔案，會在它自己的視窗中開啟，文字已變更
+但未儲存，讓您可以檢查並儲存——或在那裡復原，每個檔案一個步驟。需要匯入的自動完成也會一併帶入該匯入，屬於同一個復原步驟。</p>
+<p>有些功能會在您輸入時自動出現：輸入 <code>.</code> 之後會開啟名稱對話方塊；輸入 <code>(</code> 之後，呼叫的參數會顯示在游標旁，並在您輸入
+逗號時從一個參數跟到下一個——哪些字元會觸發這些功能，由伺服器決定。</p>
+<p>這些功能全都在 <em>編輯器 &gt; 語言伺服器</em> 中，在文字中按一下右鍵時，也在 <em>語言伺服器工具</em> 中，另外還有 <em>問題清單...</em>
+（<kbd>Ctrl+Alt+P</kbd>），它會在對話方塊中列出每個問題供您選擇。將滑鼠停在加了底線的字上，也會顯示其訊息。<kbd>Ctrl+Shift+I</kbd> 和
+<kbd>Ctrl+Shift+Space</kbd> 只有在支援 kitty 鍵盤協定的終端機中才會送達 Navigator；在其他終端機中請使用選單。</p>
+<p>新編輯器預設關閉此選項；<em>選項 &gt; 設定 &gt; 語言伺服器</em> 中的 <em>語言伺服器</em> 會為每個編輯器開啟它。哪個伺服器用於哪個檔案，
+由 <code>navigator.ini</code> 旁邊的 <code>lsp.ini</code> 決定，可用 <em>選項 &gt; 編輯語言伺服器檔案</em> 開啟：</p>
+<pre class="code" dir="ltr"><code><span class="k">[*.py;*.pyi]</span>
+<span class="na">command</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">pylsp</span>
+<span class="na">language</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">python</span>
+<span class="na">roots</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">pyproject.toml</span><span class="c1">;setup.py;.git</span>
+</code></pre>
+<ul>
+<li>每個區段是一個<a href="../panels.html#%E6%AA%94%E6%A1%88%E9%81%AE%E7%BD%A9">檔案遮罩</a>；第一個符合該檔案的區段決定伺服器。</li>
+<li><code>command</code> 是伺服器的命令列。空白或 <code>none</code> 表示這些檔案不使用伺服器。</li>
+<li><code>language</code> 是伺服器所認得的語言名稱。</li>
+<li><code>roots</code> 指定標示專案最上層資料夾的檔案或資料夾，會從該檔案所在的資料夾往上尋找。每個專案只啟動一次伺服器，由專案中
+的每個檔案共用，並在最後一個檔案關閉一分鐘後停止。</li>
+</ul>
+<p>該檔案列出了常用的伺服器：<code>pylsp</code>、<code>clangd</code>、<code>rust-analyzer</code>、<code>gopls</code>、<code>typescript-language-server</code>、
+<code>bash-language-server</code>、<code>lua-language-server</code> 和 <code>jdtls</code>。它們不屬於 Navigator：請安裝您需要的伺服器。未安裝的伺服器
+會在檔案第一次需要它時告知一次。只有磁碟上的檔案會在伺服器上開啟；遠端磁碟機上或壓縮檔中的檔案，照舊編輯。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="../plugin_processes/index.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/lsp/navigator_plugin_lsp/docs/zh_TW/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

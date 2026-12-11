@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.file_ops.undo - Navigator</title>
+<meta name="description" content="Source: navigator/lib/file_ops/undo.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/file_ops/undo.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.file_ops.undo</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="acl.html">acl</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="advfilter.html">advfilter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="checksum.html">checksum</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="clip.html">clip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dircompare.html">dircompare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirlength.html">dirlength</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirsync.html">dirsync</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="duplicates.html">duplicates</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileattr.html">fileattr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filecopy.html">filecopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filediff.html">filediff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileerase.html">fileerase</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filefind.html">filefind</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filelink.html">filelink</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filereplace.html">filereplace</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fsflags.html">fsflags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hardlinks.html">hardlinks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="makelist.html">makelist</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="multirename.html">multirename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panelize.html">panelize</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="splitfile.html">splitfile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="textconv.html">textconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="uncopy.html">uncopy</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="undo.html" aria-current="page">undo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="uucode.html">uucode</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.file_ops.undo</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/file_ops/undo.py" rel="noopener" class="external"><code>navigator/lib/file_ops/undo.py</code></a></p>
+<p>File &gt; Undo (Ctrl+Z): the session's file operations, taken back newest first.</p>
+<p>Not DOS Navigator's, which had no undo outside its editors; a departure,
+asked for.  What can be taken back: a copy (F5, a paste, a dropped <em>Copy
+here</em>), a move (F6, a cut and paste, a dropped <em>Move here</em>), a rename
+(Alt+F6, Shift+F6, Alt+A's batch), a delete to the Trash and F7's new
+directory.  An erase for good, attributes and links are not.</p>
+<p>The entries are plain records of what was done; the Manager does the
+undoing, through the same workers that did the work (its questions, <em>As
+root</em> and progress boxes with them).  Nothing here touches a disk.</p>
+<ul>
+<li><a href="#moved"><code>Moved</code></a> holds the largest piece of each source that went whole
+(<code>CopyJob.moved</code>): a directory renamed or made anew is one pair, the
+children of one merged into a directory already there one pair each.
+A file it replaced is gone for good; <code>replaced</code> counts them so the
+question can say so.</li>
+<li><a href="#copied"><code>Copied</code></a> holds what a copy made, each with its fingerprint
+(<a href="uncopy.html"><code>navigator.lib.file_ops.uncopy</code></a>): only what is still as the copy
+left it is removed -- to the Trash on the disk, for good elsewhere.  A
+file it overwrote is gone for good; <code>overwritten</code> counts them.</li>
+<li><a href="#trashed"><code>Trashed</code></a> holds the <code>trash.Item</code>\ s <code>trash.move</code> made; what the
+desktop's <code>gio trash</code>/<code>kioclient</code> took (a file system with no trash of
+its own) names nothing back and is not in it.</li>
+<li><a href="#madedirectory"><code>MadeDirectory</code></a> is taken back only while the directory is empty:
+Undo never erases anything.</li>
+</ul>
+<p>The history is the session's (<a href="#undo"><code>UNDO</code></a>), shared by every file manager
+window as the operations span them, at most <a href="#limit"><code>LIMIT</code></a> deep.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="renamed"><code>Renamed</code><a class="anchor" href="#renamed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Renamed</span>
+</code></pre>
+<p>Names changed in place -- Alt+F6, Shift+F6, or Alt+A's whole batch:
+<code>(place, old, new)</code>, in the order they went.</p>
+<h4 id="renamedpairs"><code>Renamed.pairs</code><a class="anchor" href="#renamedpairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pairs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="renamedundo_pairs"><code>Renamed.undo_pairs()</code><a class="anchor" href="#renamedundo_pairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undo_pairs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>What puts the names back: each new name to its old, the last first.</p>
+<h4 id="renamedquestion"><code>Renamed.question()</code><a class="anchor" href="#renamedquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What File &gt; Undo asks before renaming back.</p>
+<h4 id="renamedundone"><code>Renamed.undone()</code><a class="anchor" href="#renamedundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the toast says once the names are back.</p>
+<h3 id="moved"><code>Moved</code><a class="anchor" href="#moved" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Moved</span>
+</code></pre>
+<p>Entries moved: <code>(source, dest)</code> locations, in the order they went.</p>
+<h4 id="movedpairs"><code>Moved.pairs</code><a class="anchor" href="#movedpairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pairs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="movedreplaced"><code>Moved.replaced</code><a class="anchor" href="#movedreplaced" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">replaced</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>Files the move replaced, which cannot come back.</p>
+<h4 id="movedundo_pairs"><code>Moved.undo_pairs()</code><a class="anchor" href="#movedundo_pairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undo_pairs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>Each destination back to its source, the last first.</p>
+<h4 id="movedquestion"><code>Moved.question()</code><a class="anchor" href="#movedquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What File &gt; Undo asks before moving back, and what cannot come back with it.</p>
+<h4 id="movedundone"><code>Moved.undone()</code><a class="anchor" href="#movedundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the toast says once the entries are back.</p>
+<h3 id="copied"><code>Copied</code><a class="anchor" href="#copied" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Copied</span>
+</code></pre>
+<p>What a copy made: <code>(dest, fingerprint)</code>, in the order it went.</p>
+<h4 id="copiedpairs"><code>Copied.pairs</code><a class="anchor" href="#copiedpairs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pairs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="copiedoverwritten"><code>Copied.overwritten</code><a class="anchor" href="#copiedoverwritten" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">overwritten</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>Files the copy overwrote, which cannot come back.</p>
+<h4 id="copiedlocations"><code>Copied.locations</code><a class="anchor" href="#copiedlocations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">locations</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Every entry the copy made.</p>
+<h4 id="copiedto_trash"><code>Copied.to_trash</code><a class="anchor" href="#copiedto_trash" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">to_trash</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether taking it back moves to the Trash (the disk) or erases.</p>
+<h4 id="copiedquestion"><code>Copied.question()</code><a class="anchor" href="#copiedquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What File &gt; Undo asks before removing the copies, and where they go.</p>
+<h4 id="copiedundone"><code>Copied.undone()</code><a class="anchor" href="#copiedundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the toast says once the copies are gone.</p>
+<h3 id="trashed"><code>Trashed</code><a class="anchor" href="#trashed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Trashed</span>
+</code></pre>
+<p>Entries moved to the Trash: the <code>trash.Item</code> each became.</p>
+<h4 id="trasheditems"><code>Trashed.items</code><a class="anchor" href="#trasheditems" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">items</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="trashedquestion"><code>Trashed.question()</code><a class="anchor" href="#trashedquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What File &gt; Undo asks before restoring from the Trash.</p>
+<h4 id="trashedundone"><code>Trashed.undone()</code><a class="anchor" href="#trashedundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the toast says once the entries are restored.</p>
+<h3 id="madedirectory"><code>MadeDirectory</code><a class="anchor" href="#madedirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MadeDirectory</span>
+</code></pre>
+<p>F7's new directory -- and <em>above</em>, the new ones F7 made on the way to
+it (DN's <code>CreateDirInheritance</code>), deepest first, removed after it.</p>
+<h4 id="madedirectorylocation"><code>MadeDirectory.location</code><a class="anchor" href="#madedirectorylocation" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">location</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<h4 id="madedirectoryabove"><code>MadeDirectory.above</code><a class="anchor" href="#madedirectoryabove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">above</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="madedirectoryquestion"><code>MadeDirectory.question()</code><a class="anchor" href="#madedirectoryquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What File &gt; Undo asks before removing the new directory (the topmost one F7 made).</p>
+<h4 id="madedirectoryundone"><code>MadeDirectory.undone()</code><a class="anchor" href="#madedirectoryundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the toast says once the directory is removed.</p>
+<h3 id="pluginentry"><code>PluginEntry</code><a class="anchor" href="#pluginentry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PluginEntry</span>
+</code></pre>
+<p>What a plugin did and can take back (<code>Host.push_undo</code>): File &gt; Undo
+asks <a href="#pluginentryquestion"><code>question()</code></a>, then awaits <a href="#pluginentryundo"><code>undo()</code></a>.</p>
+<p>A plugin subclasses it (a frozen dataclass of its own fields) and writes
+<a href="#pluginentryundo"><code>undo()</code></a>; <em>description</em> is the question, in the user's language -- the
+plugin's to translate.  <em>done</em> is said in a toast once all of it was taken
+back; empty, nothing is.  Its records go when the plugin does
+(<a href="#historydrop_owner"><code>History.drop_owner()</code></a>): their code is gone with it.</p>
+<h4 id="pluginentryowner"><code>PluginEntry.owner</code><a class="anchor" href="#pluginentryowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="pluginentrydescription"><code>PluginEntry.description</code><a class="anchor" href="#pluginentrydescription" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">description</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="pluginentrydone"><code>PluginEntry.done</code><a class="anchor" href="#pluginentrydone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">done</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="pluginentryquestion"><code>PluginEntry.question()</code><a class="anchor" href="#pluginentryquestion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">question</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The plugin's <em>description</em>: what File &gt; Undo asks.</p>
+<h4 id="pluginentryundone"><code>PluginEntry.undone()</code><a class="anchor" href="#pluginentryundone" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">undone</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The plugin's <em>done</em>: what the toast says, or <code>&quot;&quot;</code> for none.</p>
+<h4 id="pluginentryundo"><code>PluginEntry.undo()</code><a class="anchor" href="#pluginentryundo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">undo</span><span class="p">(</span><span class="n">manager</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">'PluginEntry | None'</span>
+</code></pre>
+<p>Take it back -- on the loop, starting dialogs and threads as any
+handler does.  What could not be, as a record to push back for
+another Ctrl+Z, or None.  <code>manager.undo_landing</code> (a <code>Location</code>)
+puts the panels' cursor on it.</p>
+<h3 id="history"><code>History</code><a class="anchor" href="#history" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">History</span>
+</code></pre>
+<p>What can be undone, newest last.</p>
+<h4 id="history__init__"><code>History.__init__()</code><a class="anchor" href="#history__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">limit</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">LIMIT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="historypush"><code>History.push()</code><a class="anchor" href="#historypush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">push</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Entry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Add <em>entry</em> as the newest, dropping the oldest beyond <code>limit</code>.</p>
+<h4 id="historypeek"><code>History.peek()</code><a class="anchor" href="#historypeek" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">peek</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Entry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The newest entry, left in place, or None.</p>
+<h4 id="historypop"><code>History.pop()</code><a class="anchor" href="#historypop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Entry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The newest entry, taken out, or None.</p>
+<h4 id="historyclear"><code>History.clear()</code><a class="anchor" href="#historyclear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Forget every entry.</p>
+<h4 id="historydrop_owner"><code>History.drop_owner()</code><a class="anchor" href="#historydrop_owner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">drop_owner</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Every record <em>owner</em> (a plugin) pushed, gone; how many.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="limit"><code>LIMIT</code><a class="anchor" href="#limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LIMIT</span> <span class="o">=</span> <span class="mi">50</span>
+</code></pre>
+<p>How many operations the history keeps; the oldest goes first.</p>
+<h3 id="entry"><code>Entry</code><a class="anchor" href="#entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Entry</span> <span class="o">=</span> <span class="n">Renamed</span> <span class="o">|</span> <span class="n">Copied</span> <span class="o">|</span> <span class="n">Moved</span> <span class="o">|</span> <span class="n">Trashed</span> <span class="o">|</span> <span class="n">MadeDirectory</span> <span class="o">|</span> <span class="n">PluginEntry</span>
+</code></pre>
+<h3 id="undo"><code>UNDO</code><a class="anchor" href="#undo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UNDO</span> <span class="o">=</span> <span class="n">History</span><span class="p">()</span>
+</code></pre>
+<p>The session's history.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="uncopy.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="uucode.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/file_ops/undo.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

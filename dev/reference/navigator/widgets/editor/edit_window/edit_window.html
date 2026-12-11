@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.edit_window.edit_window - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/edit_window/edit_window.py, edit_window.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/edit_window/edit_window.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.edit_window.edit_window</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">edit_window</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="edit_window.html" aria-current="page">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_editor/index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.edit_window.edit_window</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/edit_window/edit_window.py" rel="noopener" class="external"><code>navigator/widgets/editor/edit_window/edit_window.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/edit_window/edit_window.nml" rel="noopener" class="external"><code>edit_window.nml</code></a></p>
+<p>The handlers behind <code>edit_window.nml</code>: saving, and closing with a question.</p>
+<p>The keys that <em>edit</em> are <code>FileEditor</code>'s own and reach it first along the
+focus path; what is here is what concerns the file as a whole.</p>
+<p><strong>Closing asks about a changed text</strong>, as <code>TFileEditor.Valid</code> did on
+<code>cmClose</code>: <em>File %s was modified. Save?</em> with Yes, No and Cancel -- the file
+named by its path cut to 30 characters, <code>Cut(EditName, 30)</code> (<a href="../../../lib/cut.html#cut_path"><code>cut_path()</code></a>),
+as the overwrite and read-only questions name it too.  The
+question is asked from <code>ask_to_close()</code>, which the window's close runs as a
+task -- a handler that waited on the dialog would hold the loop the dialog's
+keys arrive on -- so Esc, Alt+F3, the close icon, Window &gt; Close all and
+Alt+X all ask it the same way.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="filesaved"><code>FileSaved</code><a class="anchor" href="#filesaved" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileSaved</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A file was written: the panels showing its directory re-read it.</p>
+<p>DN's <code>FileChanged</code>, which broadcast <code>cmRereadDir</code> for the directory.
+<em>land</em>: the re-read puts the cursor on it, as F7's on a directory --
+for a file the write made (Shift+F4's new file, saved the first time) or
+an operation's result (Checksums' lists).</p>
+<h4 id="filesavedpath"><code>FileSaved.path</code><a class="anchor" href="#filesavedpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="filesavedland"><code>FileSaved.land</code><a class="anchor" href="#filesavedland" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">land</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="editwindow"><code>EditWindow</code><a class="anchor" href="#editwindow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditWindow</span><span class="p">(</span><span class="n">Window</span><span class="p">)</span>
+</code></pre>
+<p>A file in an editor window: F4, and File &gt; Edit.</p>
+<p>Raises <code>OSError</code> from the constructor if <em>path</em> cannot be read, so the
+caller can say so before a window that shows nothing is opened.  With
+<em>new</em>, a file that does not exist yet is an empty text that saving creates.
+Given the <em>document</em>, already read from <em>path</em> on a thread
+(<code>navigator.widgets.editor.loading</code>), the window reads nothing itself.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/edit_window/edit_window.nml" rel="noopener" class="external"><code>edit_window.nml</code></a></p>
+<h4 id="editwindowarea_left"><code>EditWindow.area_left</code><a class="anchor" href="#editwindowarea_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">area_left</span><span class="p">:</span> <span class="mi">1</span>
+</code></pre>
+<p>Where the edit area (the gutter, then the text) starts inside the
+frame: the frame's own column and row here, further in for a window
+that puts something beside or above it (the projects plugin's <code>ProjectWindow</code>: its tree and
+tab strip).</p>
+<h4 id="editwindowarea_top"><code>EditWindow.area_top</code><a class="anchor" href="#editwindowarea_top" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">area_top</span><span class="p">:</span> <span class="mi">1</span>
+</code></pre>
+<p>The row where the edit area starts, as <a href="#editwindowarea_left"><code>area_left</code></a> is its column.</p>
+<h4 id="editwindowshows_text"><code>EditWindow.shows_text</code><a class="anchor" href="#editwindowshows_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">shows_text</span><span class="p">:</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether there is a text to show: a project's window with no tab open
+shows none, and hides the editor and everything that reports on it.</p>
+<h4 id="editwindowpane"><code>EditWindow.pane</code><a class="anchor" href="#editwindowpane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">pane</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>The pane shown right of the text, a divider between (not DN's;
+<code>navigator.widgets.editor.panes</code> -- the split preview's): its name,
+&quot;&quot; for none.</p>
+<h4 id="editwindowpane_width"><code>EditWindow.pane_width</code><a class="anchor" href="#editwindowpane_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">pane_width</span><span class="p">:</span> <span class="mi">0</span>
+</code></pre>
+<p>The pane's width in columns; 0 for half the area (<code>EditWindow.pane_columns</code>).</p>
+<h4 id="editwindowemits"><code>EditWindow.emits</code><a class="anchor" href="#editwindowemits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">FileSaved</span><span class="p">,)</span>
+</code></pre>
+<h4 id="editwindowkeyless_commands"><code>EditWindow.keyless_commands</code><a class="anchor" href="#editwindowkeyless_commands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keyless_commands</span> <span class="o">=</span> <span class="p">(</span><span class="n">ChooseLineEnding</span><span class="p">(),</span> <span class="n">ChooseEncoding</span><span class="p">())</span>
+</code></pre>
+<p>The bottom frame's two markers' boxes, a departure: no key by default,
+but listed so Key bindings can give them one.</p>
+<h4 id="editwindowunsent"><code>EditWindow.unsent</code><a class="anchor" href="#editwindowunsent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">unsent</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>A copy from another drive written here whose upload failed or was
+declined: the text is saved, but not where it came from.  It counts as
+unsaved -- the title stays marked, and closing asks before the copy is
+deleted (<a href="../../drives/use_file.html#offer_upload"><code>offer_upload()</code></a>).</p>
+<h4 id="editwindowfollows_file_place"><code>EditWindow.follows_file_place</code><a class="anchor" href="#editwindowfollows_file_place" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">follows_file_place</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether this window takes the rectangle a file's record keeps, and
+is where <em>Store editor position</em> opens the next editor: a window of
+one file does; a project's, which shows many, keeps its own.</p>
+<h4 id="editwindowdesktop_modes"><code>EditWindow.DESKTOP_MODES</code><a class="anchor" href="#editwindowdesktop_modes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">DESKTOP_MODES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'syntax_highlight'</span><span class="p">,</span> <span class="s1">'highlight_line'</span><span class="p">,</span> <span class="s1">'highlight_column'</span><span class="p">,</span> <span class="s1">'auto_indent'</span><span class="p">,</span> <span class="s1">'ve...</span>
+</code></pre>
+<p>What a saved desktop keeps of an editor beside its place, markers and
+margins: <code>TFileEditor.Store</code>'s modes, then Navigator's own switches.
+Insert mode is not, <code>LoadFile</code> setting it again; nor the block.</p>
+<h4 id="editwindowmin_pane"><code>EditWindow.MIN_PANE</code><a class="anchor" href="#editwindowmin_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MIN_PANE</span> <span class="o">=</span> <span class="mi">12</span>
+</code></pre>
+<p>The narrowest the text and the pane may be made by their divider.</p>
+<h4 id="editwindow_replace_all"><code>EditWindow._replace_all</code><a class="anchor" href="#editwindow_replace_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_replace_all</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p><code>ReplaceAll</code>: whether the last Replace was <em>Change all</em>, which Shift+F7 keeps.</p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>gutter</code>: <code>LineGutter</code> -- <em>Line numbers</em> (a departure: DN numbered no lines), left of the text and as wide as the line count's digits and a blank; the editor is narrowed by it, so its own columns never change. Off, it is nothing.</li>
+<li><code>editor</code>: <code>FileEditor</code></li>
+<li><code>find_bar</code>: <code>FindBar</code> -- Ctrl+F's Find bar and Ctrl+R's Replace bar (a departure): over the edit area's top-right corner, a cell short of the scroll bar, and hidden where the area is too narrow for it. Shown by <code>open</code>, never bound.</li>
+<li><code>vbar</code>: <code>ScrollBar</code> -- Its value is the cursor's line, as <code>VScroll</code> was <code>Delta.Y</code>. Shown only while there are more lines than the area holds (a departure, asked for, as the viewer's: DN's was always there).</li>
+<li><code>hbar</code>: <code>ScrollBar</code> -- From column 24 (counted from the edit area's start) to the corner, as <code>ChangeBounds</code> sized it -- or from after the line-ending and encoding markers, when they reach further (a departure, with them). With the option strip showing it ends a cell short of the strip instead, and narrower than its two arrows, thumb and a cell of track it is not shown at all. Shown only while a line on screen is wider than the area, or it is scrolled sideways, and its range is the widest of them (<code>FileEditor.row_span</code>) -- a departure, asked for, as the viewer's: DN's was always there and ran 0 to 255.</li>
+<li><code>info</code>: <code>InfoLine</code> -- <code>TInfoLine</code>: over the bottom frame, two columns in, as wide as it says.</li>
+<li><code>marks</code>: <code>FormatMarks</code> -- A departure, asked for: the line ending and the encoding, <code>[LF]═[UTF-8]</code>, a cell after the info line, each a click away from its box (<code>FormatMarks</code>, <code>format_menu</code>). Second to the info line when the frame is short, before the option strip and the scroll bar.</li>
+<li><code>options</code>: <code>OptionStrip</code> -- A departure: DN had no such strip. The editor's options on the bottom frame, right-aligned before the corner, each lit while on and switched by a click (<code>option_items.editor_items</code>) -- DN showed them only in the menu, and a mode kept per file went unnoticed. The info line comes first when the frame is short, then the strip, then the scroll bar.</li>
+<li><code>edit_menu</code>: <code>SubMenu</code> -- DOS Navigator's <code>dlgEditorMenu</code> (<code>DN.DNR</code>): its entries in the original's order and with its captions, the keys what the key table binds now, and Navigator's additions (the clipboard four at the top, <em>Delete</em>, <em>Redo</em>, <em>Find bar</em>/<em>Replace bar</em>, <em>Line endings</em>/<em>Encoding</em>, <em>File type</em>... -- the <code>navigator-editor</code> skill lists them) -- but as one <em>Editor</em> entry on the main bar, after <em>File</em>, while this window is the active one, rather than as a bar of its own inside the window (<code>TEditWindow.Init</code>). Its seven menus would not fit beside the main bar's, and <em>File</em>, <em>Options</em> and four of its letters are the main bar's already, so they are submenus here -- all but <em>Edit</em>, whose entries are the menu's own (below). F10 and ^K^Q drop this menu (<code>EditWindow.f10_menu</code>), as <code>cmMenu</code> reached DN's in-window bar first, and <em>File &gt; Main menu</em> (<code>cmMainMenu</code>) goes to the bar's start.</li>
+<li><code>edit_menu_delete</code>: <code>SubMenu</code> -- The deletes on a submenu of their own: on the menu itself the box would outgrow 25 rows. Delete line was not on DN's menu, where ^Y was the only way; Ctrl+Backspace had no entry either; ^T and ^Q Y were keys alone, and with the default keys modern the menu is how they are reached (WordStar's sets bind them) -- departures, asked for.</li>
+<li><code>edit_menu_file</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_line_endings</code>: <code>SubMenu</code> -- A departure, asked for, as the bottom frame's markers are: filled by <code>format_menu</code>.</li>
+<li><code>edit_menu_encoding</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_search</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_place_marker</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_goto_marker</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_paragraph</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_line_format</code>: <code>SubMenu</code> -- <code>cmLJustify</code>, <code>cmLRight</code>, <code>cmLLeft</code> and <code>cmLCenter</code>: the cursor's line alone. DN gave them no key and no entry, only its macros' names -- a departure: with the default keys modern, the menu is how they are reached.</li>
+<li><code>edit_menu_block</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_misc</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_misc_uppercase</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_misc_lowercase</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_misc_capitalize</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_options</code>: <code>SubMenu</code></li>
+<li><code>edit_menu_file_type</code>: <code>SubMenu</code> -- Filled from <code>highlight.FILE_TYPES</code> by <code>file_type_menu</code>. On the <em>Editor</em> menu itself rather than under <em>Options</em>, so it is one step away, as the viewer's is on <em>View</em>; <code>Y</code> because <em>File</em> has <code>F</code> and <em>Cut</em> <code>T</code>.</li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>escape</code></td>
+<td><code>CloseWindow</code></td>
+</tr>
+<tr>
+<td><code>alt+f3</code></td>
+<td><code>CloseWindow</code></td>
+</tr>
+<tr>
+<td><code>f2</code></td>
+<td><code>SaveText</code></td>
+</tr>
+<tr>
+<td><code>ctrl+s</code></td>
+<td><code>SaveText</code></td>
+</tr>
+<tr>
+<td><code>f3</code></td>
+<td><code>LoadText</code></td>
+</tr>
+<tr>
+<td><code>shift+f2</code></td>
+<td><code>SaveTextAs</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f2</code></td>
+<td><code>SaveAll</code></td>
+</tr>
+<tr>
+<td><code>f7</code></td>
+<td><code>StartSearch</code></td>
+</tr>
+<tr>
+<td><code>alt+f7</code></td>
+<td><code>ReverseSearch</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f7</code></td>
+<td><code>Replace</code></td>
+</tr>
+<tr>
+<td><code>shift+f7</code></td>
+<td><code>ContSearch</code></td>
+</tr>
+<tr>
+<td><code>ctrl+l</code></td>
+<td><code>ContSearch</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f6</code></td>
+<td><code>Calculator</code></td>
+</tr>
+<tr>
+<td><code>shift+f4</code></td>
+<td><code>EditNamed</code></td>
+</tr>
+<tr>
+<td><code>ctrl+shift+h</code></td>
+<td><code>ChooseFileType</code></td>
+</tr>
+<tr>
+<td><code>ctrl+shift+8</code></td>
+<td><code>SwitchHiddenChars</code></td>
+</tr>
+<tr>
+<td><code>f8</code></td>
+<td><code>PrintFile</code></td>
+</tr>
+<tr>
+<td><code>shift+f8</code></td>
+<td><code>PrintBlock</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SaveText</code></td>
+<td><code>root.spawn(root._confirm_save())</code></td>
+</tr>
+<tr>
+<td><code>ChooseFileType</code></td>
+<td><code>root.spawn(root._choose_file_type())</code></td>
+</tr>
+<tr>
+<td><code>ChooseLineEnding</code></td>
+<td><code>root.spawn(root._choose_format(choose_line_ending, root.editor.ending_indicat...</code></td>
+</tr>
+<tr>
+<td><code>ChooseEncoding</code></td>
+<td><code>root.spawn(root._choose_format(choose_encoding, root.editor.encoding_indicato...</code></td>
+</tr>
+<tr>
+<td><code>BlockWrite</code></td>
+<td><code>root.spawn(root.write_block())</code></td>
+</tr>
+<tr>
+<td><code>BlockRead</code></td>
+<td><code>root.spawn(root.read_block())</code></td>
+</tr>
+<tr>
+<td><code>ShowFindBar</code></td>
+<td><code>root.find_bar.open(replace=False)</code></td>
+</tr>
+<tr>
+<td><code>ShowReplaceBar</code></td>
+<td><code>root.find_bar.open(replace=True)</code></td>
+</tr>
+<tr>
+<td><code>CloseFindBar</code></td>
+<td><code>root.find_bar.close()</code></td>
+</tr>
+<tr>
+<td><code>StartSearch</code></td>
+<td><code>root.spawn(root.start_search(replace=False))</code></td>
+</tr>
+<tr>
+<td><code>Replace</code></td>
+<td><code>root.spawn(root.start_search(replace=True))</code></td>
+</tr>
+<tr>
+<td><code>ContSearch</code></td>
+<td><code>root.spawn(root.search())</code></td>
+</tr>
+<tr>
+<td><code>ReverseSearch</code></td>
+<td><code>root.spawn(root.search(reverse=True))</code></td>
+</tr>
+<tr>
+<td><code>SetMargins</code></td>
+<td><code>root.spawn(root.set_margins())</code></td>
+</tr>
+<tr>
+<td><code>GotoLineNumber</code></td>
+<td><code>root.spawn(root.goto_line())</code></td>
+</tr>
+<tr>
+<td><code>AsciiTable</code></td>
+<td><code>root.spawn(root.ascii_table())</code></td>
+</tr>
+<tr>
+<td><code>PrintBlock</code></td>
+<td><code>root.spawn(root.print_block())</code></td>
+</tr>
+<tr>
+<td><code>PrintFile</code></td>
+<td><code>root.spawn(root.print_file())</code></td>
+</tr>
+<tr>
+<td><code>SaveAll</code></td>
+<td><code>root.spawn(root.save_all())</code></td>
+</tr>
+<tr>
+<td><code>LoadText</code></td>
+<td><code>root.spawn(root.load_text())</code></td>
+</tr>
+<tr>
+<td><code>SaveTextAs</code></td>
+<td><code>root.spawn(root.save_as())</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="editwindow__init__"><code>EditWindow.__init__()</code><a class="anchor" href="#editwindow__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">document</span><span class="p">:</span> <span class="n">Document</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">new</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">smartpad</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">share</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="editwindowmounted"><code>EditWindow.mounted()</code><a class="anchor" href="#editwindowmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="editwindow_follow_bounds"><code>EditWindow._follow_bounds()</code><a class="anchor" href="#editwindow_follow_bounds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_bounds</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>TEditWindow.ChangeBounds</code>: unless SmartPad or modal, this rectangle is
+where <em>Store editor position</em> opens the next new editor (<code>TempBounds</code>).</p>
+<h4 id="editwindow_follow_modified"><code>EditWindow._follow_modified()</code><a class="anchor" href="#editwindow_follow_modified" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_modified</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>.modified</code> while the text is changed, which <code>EditWindow.modified::title</code> turns yellow.</p>
+<p>A departure, asked for: DN marked a changed text on the info line alone.</p>
+<h4 id="editwindow_title"><code>EditWindow._title()</code><a class="anchor" href="#editwindow_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_title</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>dlEditTitle</code> -- <code>Edit - </code> and the whole name -- or SmartPad's own.</p>
+<p>A changed text puts the info line's mark in front (a departure, asked
+for, with the yellow title: DN's title never changed).</p>
+<h4 id="editwindowlist_name"><code>EditWindow.list_name()</code><a class="anchor" href="#editwindowlist_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">list_name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Window &gt; List's line: the title, which already says <code>Edit - </code>.</p>
+<h4 id="editwindowshort_name"><code>EditWindow.short_name()</code><a class="anchor" href="#editwindowshort_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">short_name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The window strip's: the file's name alone, marked while changed.</p>
+<h4 id="editwindowremember_history"><code>EditWindow.remember_history()</code><a class="anchor" href="#editwindowremember_history" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remember_history</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>StoreEditInfo</code>: this file's record, as the editor is now -- never
+SmartPad's (<code>not SmartPad and ... StoreEditInfo</code>).</p>
+<h4 id="editwindowrecall_history"><code>EditWindow.recall_history()</code><a class="anchor" href="#editwindowrecall_history" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">recall_history</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>EditFile</code>: put the window and the editor back as the record says.</p>
+<p>Called once the window is on its desktop.  A file with no record gets
+one now.  The rectangle, scroll and cursor come back with the rest
+whenever <em>Track editing</em> is on, as <code>EditFile</code> put them back
+(<code>DNUTIL.PAS:1337</code>); <em>Store editor position</em> is where a <em>new</em> editor
+opens (<code>file_history.place_last_edit</code>).  A cursor past the end of a text that has
+since got shorter lands on its last line, which <code>ScrollTo</code> and
+<code>Pos</code> clamped too.</p>
+<h4 id="editwindow_put_place"><code>EditWindow._put_place()</code><a class="anchor" href="#editwindow_put_place" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_put_place</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">col</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">top</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The scroll and cursor put back, a line past a shorter text's end on
+its last, as <code>ScrollTo</code> and <code>Pos</code> clamped them.</p>
+<p>The cursor first, then the view: the cursor's move scrolls to it, and
+a view left scrolled away from the cursor -- the wheel moves no cursor
+-- came back at the cursor instead of as it was left.</p>
+<h4 id="editwindowdesktop_state"><code>EditWindow.desktop_state()</code><a class="anchor" href="#editwindowdesktop_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">desktop_state</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p><code>TFileEditor.Store</code> (<code>MICROED.PAS:540</code>): what a saved desktop keeps of
+this editor, whatever <em>Track editing</em> says.</p>
+<h4 id="editwindowrestore_desktop_state"><code>EditWindow.restore_desktop_state()</code><a class="anchor" href="#editwindowrestore_desktop_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restore_desktop_state</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>TFileEditor.Awaken</code>: <em>state</em> back, after the file's own record --
+each key that is there and of the right type, the rest left as they are.</p>
+<h4 id="editwindowclose"><code>EditWindow.close()</code><a class="anchor" href="#editwindowclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowclose"><code>Window.close</code></a>:</em></p>
+<p>Take this window off its desktop, which activates the next one.</p>
+<h4 id="editwindow_confirm_save"><code>EditWindow._confirm_save()</code><a class="anchor" href="#editwindow_confirm_save" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_confirm_save</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Confirm file save</em> first, under Confirmations' <em>Editor file save</em>.</p>
+<p>A departure, asked for: DN's F2 wrote at once.  Only F2 (and Ctrl+S)
+asks -- Save all, and the Yes of closing's <em>Save?</em>, have been asked
+already.</p>
+<h4 id="editwindowsave"><code>EditWindow.save()</code><a class="anchor" href="#editwindowsave" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">save</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Write the file; say why not if it cannot be.  True when written.</p>
+<p><code>SaveFile</code>: a file marked read-only asks <code>dlED_ModifyRO</code> first
+(<a href="#editwindow_modify_read_only"><code>_modify_read_only()</code></a>), and Cancel leaves the text unsaved -- a
+close that asked <em>Save?</em> stays open.  Its mode is put back after.  A
+write refused permission offers <em>As root</em> (<a href="#editwindow_write_or_root"><code>_write_or_root()</code></a>).</p>
+<h4 id="editwindow_write_or_root"><code>EditWindow._write_or_root()</code><a class="anchor" href="#editwindow_write_or_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_write_or_root</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">backup</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#editwindow_write"><code>_write()</code></a>, saying why not if it cannot be: True written, False
+cancelled, None failed (and said).</p>
+<p>A write refused permission offers <em>As root</em> (a departure;
+<a href="../../../lib/system/elevate.html"><code>navigator.lib.system.elevate</code></a>) and is tried again through the
+root helper, as the editor writes a file there.</p>
+<h4 id="editwindow_write"><code>EditWindow._write()</code><a class="anchor" href="#editwindow_write" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_write</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">backup</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The text to <em>path</em>, on a thread: DN's <code>SaveFile</code> behind <code>WriteMsg</code>.</p>
+<p>The text is taken as it is when the write starts; what is typed while
+it runs is not in the file, and leaves the text changed.  <em>Writing
+file</em> comes up if it takes a while, and <em>Cancel</em> there leaves the file
+as it was.  True once written, False if cancelled; raises <code>OSError</code>.
+<em>backup</em> keeps the old file as <code>NAME.bak</code>: only F2 asks for one, as
+only <code>SaveFile</code> made one (<code>CheckForOver</code>'s, behind Save as and
+^K W, ran when the file did not exist, and so never had one to make).
+<em>as_root</em> writes it through the root helper, which is let go of after.</p>
+<h4 id="editwindowon_set_file_type"><code>EditWindow.on_set_file_type()</code><a class="anchor" href="#editwindowon_set_file_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_set_file_type</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SetFileType</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Editor &gt; <em>File type</em>.</p>
+<h4 id="editwindow_choose_format"><code>EditWindow._choose_format()</code><a class="anchor" href="#editwindow_choose_format" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_choose_format</span><span class="p">(</span><span class="n">choose</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">zone</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The box over the marker clicked -- centred on the window while the
+markers are not shown -- and the command chosen given to the editor.</p>
+<h4 id="editwindowset_file_type"><code>EditWindow.set_file_type()</code><a class="anchor" href="#editwindowset_file_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_file_type</span><span class="p">(</span><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The text coloured as <em>file_type</em>, highlighting switched on for a
+language, and the choice kept in the edit history straight away.</p>
+<h4 id="editwindowchecks"><code>EditWindow.checks()</code><a class="anchor" href="#editwindowchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetchecks"><code>Widget.checks</code></a>:</em></p>
+<p>Whether <em>command</em> is a toggle that is on (True) or off (False) here,
+or None for a command that toggles nothing.  Asked of the same widget
+<a href="#editwindowenables"><code>enables()</code></a> is -- see <a href="../../../../navkit/commands.html#checked"><code>navkit.commands.checked()</code></a> -- and a menu
+ticks the entry that is on.  Read it from reactive state, as
+<a href="#editwindowenables"><code>enables()</code></a> is read.  A command given to the class from outside
+answers with its own (<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>).</p>
+<h4 id="editwindowrefusal"><code>EditWindow.refusal()</code><a class="anchor" href="#editwindowrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrefusal"><code>Widget.refusal</code></a>:</em></p>
+<p>Why this widget will not run <em>command</em> now, translated -- <code>&quot;&quot;</code>
+when it will.  <a href="#editwindowenables"><code>enables()</code></a> is <code>not refusal(...)</code>, so a widget
+overriding this rather than <a href="#editwindowenables"><code>enables()</code></a> cannot grey a command out
+without saying why: a greyed menu item, key bar button or option shows
+the reason as its tooltip (<a href="../../../../navkit/commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>).</p>
+<p>A command given to the class from outside
+(<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>) answers with its own refusal
+here, for an override that ends in <code>super().refusal(command)</code>.</p>
+<h4 id="editwindowpane_refusal"><code>EditWindow.pane_refusal()</code><a class="anchor" href="#editwindowpane_refusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_refusal</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why pane <em>name</em> cannot be shown beside this text now, or &quot;&quot; when it
+can (<code>navigator.widgets.editor.panes</code>).  A window with no text (a
+project's with no tab open) shows none whatever this says.</p>
+<h4 id="editwindowcan_show_pane"><code>EditWindow.can_show_pane()</code><a class="anchor" href="#editwindowcan_show_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_show_pane</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether pane <em>name</em> can be shown beside this text now.</p>
+<h4 id="editwindowtoggle_pane"><code>EditWindow.toggle_pane()</code><a class="anchor" href="#editwindowtoggle_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">toggle_pane</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Pane <em>name</em> shown beside the text in place of any other, or put away when it is the one shown.</p>
+<h4 id="editwindowshow_pane"><code>EditWindow.show_pane()</code><a class="anchor" href="#editwindowshow_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">show_pane</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Pane <em>name</em> -- or the one that replaces that name -- shown, made the
+first time; &quot;&quot; or a pane that is not there puts any away.</p>
+<h4 id="editwindowrestore_pane"><code>EditWindow.restore_pane()</code><a class="anchor" href="#editwindowrestore_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restore_pane</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A kept pane back -- when it can still be shown beside this text.</p>
+<h4 id="editwindowpane_widget"><code>EditWindow.pane_widget()</code><a class="anchor" href="#editwindowpane_widget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_widget</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Pane <em>name</em>'s widget in this window, made and put right of the
+divider the first time; None for a pane not registered.</p>
+<h4 id="editwindowpane_columns"><code>EditWindow.pane_columns()</code><a class="anchor" href="#editwindowpane_columns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_columns</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The pane's width: none while none is shown, else <a href="#editwindowpane_width"><code>pane_width</code></a>
+-- half the area while that is 0 -- kept so the text and the pane
+each have <a href="#editwindowmin_pane"><code>MIN_PANE</code></a> columns, when there is room for both.</p>
+<h4 id="editwindowpane_room"><code>EditWindow.pane_room()</code><a class="anchor" href="#editwindowpane_room" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_room</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The columns the pane and its divider take from the text.</p>
+<h4 id="editwindowpane_column"><code>EditWindow.pane_column()</code><a class="anchor" href="#editwindowpane_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_column</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The divider's column, in the window: just left of the pane.</p>
+<h4 id="editwindowpane_hit"><code>EditWindow.pane_hit()</code><a class="anchor" href="#editwindowpane_hit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pane_hit</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether window cell (<em>x</em>, <em>y</em>) is on the pane's divider.</p>
+<h4 id="editwindowtooltip_at"><code>EditWindow.tooltip_at()</code><a class="anchor" href="#editwindowtooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowtooltip_at"><code>Window.tooltip_at</code></a>:</em></p>
+<p>What a chrome icon does, and the key that does it too; elsewhere,
+the window's own tooltip.  Read off <a href="../../../../navml/widgets/window/window.html#windowchrome_hit"><code>chrome_hit()</code></a>, so it names
+what a press there would do.</p>
+<h4 id="editwindowdispatch_mouse"><code>EditWindow.dispatch_mouse()</code><a class="anchor" href="#editwindowdispatch_mouse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">dispatch_mouse</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The pane's divider before the text or the pane under it.</p>
+<h4 id="editwindowon_mouse_click"><code>EditWindow.on_mouse_click()</code><a class="anchor" href="#editwindowon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowon_mouse_click"><code>Window.on_mouse_click</code></a>:</em></p>
+<p>A drag in progress -- delivered here by the capture, not by position.</p>
+<h4 id="editwindowon_double_click"><code>EditWindow.on_double_click()</code><a class="anchor" href="#editwindowon_double_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_double_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowon_double_click"><code>Window.on_double_click</code></a>:</em></p>
+<p>A double click on the title zooms, as in Turbo Vision.</p>
+<h4 id="editwindowrender_after"><code>EditWindow.render_after()</code><a class="anchor" href="#editwindowrender_after" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_after</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The pane's divider: a single line from the edit area's top to
+the bottom frame, joining the frame -- and a line above it, a project
+window's rule under its tabs, where they meet.  After the frame's
+own, which would paint over the joins.</p>
+<h4 id="editwindowon_new_view"><code>EditWindow.on_new_view()</code><a class="anchor" href="#editwindowon_new_view" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_new_view</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">NewView</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Another window on this text: one undo history and one save, its own
+cursor, scroll and block, opened a step down and right of this one.</p>
+<h4 id="editwindowopen_view"><code>EditWindow.open_view()</code><a class="anchor" href="#editwindowopen_view" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_view</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">EditWindow</span>
+</code></pre>
+<p>The new view itself, on this window's desktop, in front.</p>
+<h4 id="editwindow_ask_file"><code>EditWindow._ask_file()</code><a class="anchor" href="#editwindow_ask_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_ask_file</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">history_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">ok_text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>GetFileNameDialog</code>: DN's file dialog, with OK (or <em>ok_text</em>) and Help.</p>
+<p>It lists the active panel's directory first, which was DN's current
+one (<a href="#editwindow_start_directory"><code>_start_directory()</code></a>).</p>
+<h4 id="editwindow_start_directory"><code>EditWindow._start_directory()</code><a class="anchor" href="#editwindow_start_directory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_start_directory</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where the file box opens: the active panel's directory, which was
+DN's current one -- the box browses the disk alone, so a panel off it
+(another drive, an archive) gives way to the other panel's, then the
+edited file's (not a copy fetched from elsewhere, whose directory is a
+private one), then home.  A <code>root:</code> panel's is its own directory.</p>
+<h4 id="editwindow_block_file"><code>EditWindow._block_file()</code><a class="anchor" href="#editwindow_block_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_block_file</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>^K R and ^K W's name, in the history they shared, <code>hsEditPasteFrom</code>.</p>
+<h4 id="editwindow_check_for_over"><code>EditWindow._check_for_over()</code><a class="anchor" href="#editwindow_check_for_over" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_check_for_over</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>CheckForOver</code>: whether <em>path</em> may be written, and how.</p>
+<p>Nothing to ask for a file that is not there.  One that is, is <em>OK to
+overwrite it?</em> -- with <em>Append</em> beside Yes where <em>append</em> allows it --
+and a read-only one <em>Modify it anyway?</em> as well
+(<a href="#editwindow_modify_read_only"><code>_modify_read_only()</code></a>, F2's too), its mode lifted for the write
+and handed back to be put back after.  Answers <code>(append, mode)</code>, or
+None for Cancel.</p>
+<h4 id="editwindow_modify_read_only"><code>EditWindow._modify_read_only()</code><a class="anchor" href="#editwindow_modify_read_only" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_modify_read_only</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">|</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>dlED_ModifyRO</code> (<code>mfConfirmation</code>): a file marked read-only
+(<a href="../../../lib/editor/save.html#marked_read_only"><code>marked_read_only()</code></a>) asks <em>Modify it
+anyway?</em>, and OK lifts its owner's write bit, as <code>SaveFile</code> lifted
+the attribute.  Answers the mode to put back after the write, None
+for nothing to put back (not marked, or left to <em>As root</em>), or False
+for Cancel or a mode that could not be lifted (said).</p>
+<h4 id="editwindowwrite_block"><code>EditWindow.write_block()</code><a class="anchor" href="#editwindowwrite_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">write_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>^K W, <code>BlockWrite</code>: the block to a file.</p>
+<p>An existing file is <code>CheckForOver</code>'s question -- <em>Yes</em> replaces it,
+<em>Append</em> adds to its end, <em>Cancel</em> writes nothing -- and a read-only
+one is asked about again before it is changed.  The directory written
+to is re-read in every panel showing it (<code>cmRereadDir</code>).</p>
+<h4 id="editwindowread_block"><code>EditWindow.read_block()</code><a class="anchor" href="#editwindowread_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">read_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>^K R, <code>BlockRead</code>: a file's text at the cursor, which the editor marks.</p>
+<h4 id="editwindowenables"><code>EditWindow.enables()</code><a class="anchor" href="#editwindowenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowenables"><code>Window.enables</code></a>:</em></p>
+<p>Shift+F10 only where there is a menu to open, as before a window
+answered it at all; everything else as the base says.</p>
+<h4 id="editwindowstart_search"><code>EditWindow.start_search()</code><a class="anchor" href="#editwindowstart_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">start_search</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">replace</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>StartSearch</code>: <em>Find</em> or <em>Replace</em>, then the search from where <em>Origin</em> says.</p>
+<p><em>Entire scope</em> starts from the text's start, or its end searching
+backward, and the cursor goes back where it was if nothing is found.</p>
+<p>A departure, asked for: a block marked within one line is the text to
+find, where DN always took the word at the cursor.  A block over
+several lines cannot be found line by line, so it leaves the word.</p>
+<h4 id="editwindowsearch"><code>EditWindow.search()</code><a class="anchor" href="#editwindowsearch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">search</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">reverse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">at</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>TFileEditor.Search</code>: from <em>at</em> (else the cursor), with <a href="../../../lib/editor/search.html#search"><code>SEARCH</code></a>.</p>
+<p>A plain search stops at the first match.  A replacement asks each time
+while <em>Prompt on replace</em> is ticked -- <em>All</em> stops the asking -- and
+goes on only for <em>Change all</em>.  Nothing found says so.  <em>N replaces
+made</em> comes only when the loop runs out of matches -- <em>Change all</em>, or
+after <em>All</em> -- and counts the matches found without asking, as DN's
+<code>Inc(NumRep)</code> did: not the one <em>All</em> was pressed on.  One replacement,
+or Cancel, says nothing (DN's <code>goto LExit</code>).  True when something was found.</p>
+<h4 id="editwindowset_margins"><code>EditWindow.set_margins()</code><a class="anchor" href="#editwindowset_margins" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">set_margins</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SetFormat</code>: <em>Format Margins</em> for this editor's margins and indent.</p>
+<h4 id="editwindowgoto_line"><code>EditWindow.goto_line()</code><a class="anchor" href="#editwindowgoto_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">goto_line</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>GotoLine</code>: <em>Goto Line</em>, then the cursor to the line given, if one was.</p>
+<h4 id="editwindowascii_table"><code>EditWindow.ascii_table()</code><a class="anchor" href="#editwindowascii_table" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ascii_table</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ASCIITable</code>, then <code>InputChar</code>: the character picked typed at the cursor.</p>
+<p><em>ASCII Chart</em> in the ASCII glyph tier, typed as it shows it -- the
+VGA's glyph, <code>│</code> for 179 and <code>☺</code> for 1 -- the text being Unicode
+where DN's was bytes; 0, whose glyph is a blank, is a NUL.  The
+<em>Character Table</em> in any other tier, any character at all.</p>
+<h4 id="editwindowprint_block"><code>EditWindow.print_block()</code><a class="anchor" href="#editwindowprint_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">print_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Print(On)</code> (<code>EDITOR.PAS</code>): the block, as <code>GetSelection</code> gave it.</p>
+<h4 id="editwindowprint_file"><code>EditWindow.print_file()</code><a class="anchor" href="#editwindowprint_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">print_file</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Print(Off)</code>, F8: the whole text as it stands, saved or not -- what the
+editor holds, <code>FileLines</code>, not what is on disk.  A text ending in a line
+break has no empty line after it to print: that line is the reader's,
+not the text's, and DN's <code>FileLines</code> had none.</p>
+<h4 id="editwindowprint_lines"><code>EditWindow.print_lines()</code><a class="anchor" href="#editwindowprint_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">print_lines</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Print</code>: <em>Print N lines?</em> (<code>dlED_PrintQuery</code>, <code>mfYesNoConfirm</code>:
+<em>Confirm</em>), then <em>lines</em> to the printer.</p>
+<p>The spooler stands for DN's <code>.PRN</code> file and print manager
+(<a href="../../../lib/system/printing.html"><code>navigator.lib.system.printing</code></a>), given the text as UTF-8 -- it is
+Unicode already, whatever the file's encoding.  Departures, for the
+spooler: a line ends in LF, not DN's CR LF, which it would print as a
+stray character; no form feed at the end (DN's <code>#12</code>), as it ejects
+the page itself; and no <em>Printing</em> box with a gauge and Cancel, as one
+<code>lp</code> takes the whole text at once and there is nothing to count or
+stop part way.  A spooler that refuses -- no printer, no default
+destination -- says why.</p>
+<h4 id="editwindowsave_all"><code>EditWindow.save_all()</code><a class="anchor" href="#editwindowsave_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">save_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>cmSaveAll</code>: <code>GlobalMessage(evCommand, cmSaveText)</code>, every editor saving.</p>
+<p>Every editor window on the desktop, this one first and the rest front
+to back, each saving as F2 does and saying why if it cannot -- the
+others go on.  A departure: only a text that has changed is written,
+where DN's <code>SaveFile</code> rewrote every one, unchanged or not, and moved
+each file's time for nothing.</p>
+<h4 id="editwindowsave_unsaved"><code>EditWindow.save_unsaved()</code><a class="anchor" href="#editwindowsave_unsaved" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">save_unsaved</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What Ctrl+F2 asks of each editor window: its text written (a
+project's window writes each of its tabs').</p>
+<h4 id="editwindowload_text"><code>EditWindow.load_text()</code><a class="anchor" href="#editwindowload_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">load_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>cmLoadText</code>: another file into this window, DN's <code>OpenFile</code>.</p>
+<p>A changed text is offered a save first (<code>AskSave</code>: Cancel keeps
+everything as it is).  Then <em>Open a File</em>, with <em>Open</em> for its OK, in
+the <code>hsEditOpen</code> history.  The text is taken in afresh, insert mode and
+no line drawing (<code>LoadFile</code>, <a href="../file_editor/file_editor.html#fileeditoruse_document"><code>FileEditor.use_document()</code></a>).</p>
+<p>Departures: the file being left has its record kept, and the one
+opened comes back as it was last left -- DN's <code>OpenFile</code> did neither
+(<code>MICROED.PAS:1262</code>), so a file came back only from F4; here the
+history is the same whichever way it is opened.  And a file that will
+not open is said and the window keeps its text, where DN closed the
+window.</p>
+<p>In SmartPad the pad is left as closing leaves it, saved unasked, and
+the window is an ordinary editor from then on (<a href="#editwindow_leave_smartpad"><code>_leave_smartpad()</code></a>).</p>
+<h4 id="editwindowsave_as"><code>EditWindow.save_as()</code><a class="anchor" href="#editwindowsave_as" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">save_as</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SaveFileAs</code>: the text under a name asked in <em>Save File As</em>, <code>hsEditSave</code>.</p>
+<p>An existing file is asked about first (<code>CheckForOver</code>) -- without the
+<em>Append</em> DN offered, a departure: appending the whole text to another
+file and then editing that file under its name left an editor showing
+less than was on disk, for the next F2 to throw away.  The window takes
+the new name and its title, and the text counts as saved.</p>
+<h4 id="editwindow_leave_smartpad"><code>EditWindow._leave_smartpad()</code><a class="anchor" href="#editwindow_leave_smartpad" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leave_smartpad</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>SmartPad's window, about to hold <em>path</em>: an ordinary editor from now on.</p>
+<p>Its title, edit history, the question on closing and <code>FileSaved</code> are
+an editor's again, and the next Alt+Q opens the pad afresh -- which
+finds its window by this flag, and would otherwise bring up <em>path</em> and
+stamp it.  The pad's file keeps what it had on disk.  The pad's own
+file chosen again changes nothing.</p>
+<p>A departure: DN's window stayed SmartPad after Open or Save as -- the
+other file then took the pad's place, saved unasked on closing and
+stamped by the next Alt+Q -- and its F3 asked <code>AskSave</code> first, where
+here the pad is saved unasked, as closing it is.</p>
+<h4 id="editwindowunsaved"><code>EditWindow.unsaved()</code><a class="anchor" href="#editwindowunsaved" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unsaved</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The text changed, or saved here and not yet on its own drive.</p>
+<h4 id="editwindowmust_ask"><code>EditWindow.must_ask()</code><a class="anchor" href="#editwindowmust_ask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether closing would lose a change.  With other windows on the text
+(Window &gt; <em>New view</em>) one of them is asked for all -- the first opened
+-- so Alt+X and <em>Close all</em>, which ask every window before closing
+any, ask once (and a No there closes the rest, <a href="#editwindowask_to_close"><code>ask_to_close()</code></a>).</p>
+<h4 id="editwindowrequest_close"><code>EditWindow.request_close()</code><a class="anchor" href="#editwindowrequest_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">request_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>One window closed, as Esc and Ctrl+F4 ask: with another on the text
+it goes quietly, the text staying there; the last one asks.</p>
+<h4 id="editwindowf10_menu"><code>EditWindow.f10_menu</code><a class="anchor" href="#editwindowf10_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">f10_menu</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>What F10 (and ^K^Q) drops while this window is active: the <em>Editor</em>
+menu.  DN's <code>TEditWindow</code> had <code>dlgEditorMenu</code> as a bar of its own
+inside its frame, which <code>cmMenu</code> reached before the main one
+(<code>Shell.on_open_menu</code>).</p>
+<h4 id="editwindowviews_of_text"><code>EditWindow.views_of_text()</code><a class="anchor" href="#editwindowviews_of_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">views_of_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">EditWindow</span><span class="p">]</span>
+</code></pre>
+<p>The other windows showing this window's text (Window &gt; <em>New view</em>).</p>
+<h4 id="editwindowask_save"><code>EditWindow.ask_save()</code><a class="anchor" href="#editwindowask_save" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_save</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>dlQueryModified</code>'s question alone: True save, False don't, None cancel.</p>
+<p>The path cut to 30 (<code>Cut(EditName, 30)</code>) -- <code>AskSave</code>, F3's, cut it
+and then passed the whole name, a slip not kept: both are cut here.</p>
+<h4 id="editwindowask_to_close"><code>EditWindow.ask_to_close()</code><a class="anchor" href="#editwindowask_to_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>dlQueryModified</code>: save, lose, or stay open -- SmartPad saves unasked.</p>
+<p>A text saved into its copy whose upload failed asks to upload it
+instead (<a href="../../drives/use_file.html#offer_upload"><code>offer_upload()</code></a>).</p>
+<h4 id="editwindowon_vbar_scroll"><code>EditWindow.on_vbar_scroll()</code><a class="anchor" href="#editwindowon_vbar_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_vbar_scroll</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ScrollEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The vertical bar was worked: its value is the cursor's line.</p>
+<h4 id="editwindowon_hbar_scroll"><code>EditWindow.on_hbar_scroll()</code><a class="anchor" href="#editwindowon_hbar_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_hbar_scroll</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ScrollEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The horizontal scroll bar moved: the cursor to the column it names, on its line.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="unencodable"><code>unencodable()</code><a class="anchor" href="#unencodable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unencodable</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">where</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="ne">OSError</span>
+</code></pre>
+<p>Why a text cannot be written in <em>encoding</em>: the first character it has
+not, at <em>where</em> in <em>lines</em> -- as an <code>OSError</code>, so it is said as a write
+that failed is, and nothing was written.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../external.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/edit_window/edit_window.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

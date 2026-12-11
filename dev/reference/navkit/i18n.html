@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.i18n - Navigator</title>
+<meta name="description" content="Source: navkit/i18n.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/i18n.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.i18n</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html" aria-current="page">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.i18n</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/i18n.py" rel="noopener" class="external"><code>navkit/i18n.py</code></a></p>
+<p>Translated text: English is the key, one TOML catalogue per language.</p>
+<p>DOS Navigator fetched every caption through <code>GetString(dlTopName)</code> from one
+resource set per language (<code>RESOURCE/ENGLISH</code>, <code>RESOURCE/RUSSIAN</code>).  This
+keeps the one-file-per-language shape and drops the numbered ids: the English
+text is the key, so a caption is written once, where it is used, and a
+language that lacks it shows the English instead:</p>
+<pre class="code" dir="ltr"><code>tr(&quot;Make directory&quot;)
+tr_n(&quot;{n} file&quot;, &quot;{n} files&quot;, count)
+</code></pre>
+<p>A catalogue is <code>&lt;code&gt;.toml</code> in any directory registered here -- a layer's
+<code>locales</code> package, then the user's own -- and later registrations win, entry
+by entry:</p>
+<pre class="code" dir="ltr"><code>[meta]
+name = &quot;Latviešu&quot;
+flag = &quot;LV&quot;
+direction = &quot;ltr&quot;   # or &quot;rtl&quot;: the screen is mirrored (see is_rtl)
+
+[strings]
+&quot;Make directory&quot; = &quot;Izveidot direktoriju&quot;
+&quot;~N~ame&quot; = &quot;~V~ārds&quot;
+&quot;{n} file&quot; = [&quot;{n} fails&quot;, &quot;{n} faili&quot;, &quot;{n} failu&quot;]
+</code></pre>
+<p><strong>The hotkey belongs to the translator.</strong>  A caption's <code>~X~</code> is part of the
+string, so each language marks its own letter.</p>
+<p><strong>Switching is live.</strong>  <a href="#tr"><code>tr()</code></a> reads <a href="#locale-1"><code>LOCALE</code></a>'s reactive <code>code</code>, so
+a binding or computed that calls it re-runs when the language changes -- which
+is how a markup caption, emitted as <code>_bind(lambda _o: _tr(&#x27;...&#x27;))</code>, follows
+Options without reopening anything.  Text formatted once and kept (a message
+box, a status line built in a handler) is in the language of the moment it was
+built.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="locale"><code>Locale</code><a class="anchor" href="#locale" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Locale</span>
+</code></pre>
+<p>The one holder of the current language, so <a href="#tr"><code>tr()</code></a> can be followed.</p>
+<h4 id="localecode"><code>Locale.code</code><a class="anchor" href="#localecode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="n">SOURCE</span><span class="p">)</span>
+</code></pre>
+<p>A catalogue's file stem: <code>&quot;lv&quot;</code>, <code>&quot;ru&quot;</code>, <code>&quot;en&quot;</code>.</p>
+<h4 id="localecurrent"><code>Locale.current</code><a class="anchor" href="#localecurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">SOURCE</span>
+</code></pre>
+<p>The same, as a plain attribute: what a worker thread reads, since the
+reactive graph's reader stack is the loop's alone.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register_package"><code>register_package()</code><a class="anchor" href="#register_package" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_package</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">below</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Look for catalogues in <em>package</em> (a <code>locales</code> package) as well.</p>
+<p>With <em>below</em>, under every place registered: its catalogues add what the
+others leave untranslated, and change nothing they translate -- an
+add-on's catalogue that says a shared caption (<code>Re-read</code>) its own way
+must not reword the application's menus, nor overrule the user's own
+catalogue.</p>
+<h3 id="register_directory"><code>register_directory()</code><a class="anchor" href="#register_directory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_directory</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Look for catalogues in <em>path</em> as well, ahead of every package.</p>
+<h3 id="_read"><code>_read()</code><a class="anchor" href="#_read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read</span><span class="p">(</span><span class="n">candidate</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>One catalogue, or nothing when it does not parse: English stands in.</p>
+<h3 id="_meta"><code>_meta()</code><a class="anchor" href="#_meta" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_meta</span><span class="p">(</span><span class="n">candidate</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>A catalogue's <code>[meta]</code> table, parsing only the text before the next
+table -- a catalogue is hundreds of kilobytes of strings, and listing the
+languages (or asking which way one reads) needs none of them.  A head
+that does not parse alone falls back to reading the whole file.</p>
+<h3 id="has_catalogue"><code>has_catalogue()</code><a class="anchor" href="#has_catalogue" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">has_catalogue</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a catalogue for <em>code</em> exists anywhere registered (English always does).</p>
+<h3 id="catalogue"><code>catalogue()</code><a class="anchor" href="#catalogue" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">catalogue</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Every translation for <em>code</em>, merged across the registered places.</p>
+<h3 id="_unfinished"><code>_unfinished()</code><a class="anchor" href="#_unfinished" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unfinished</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>An entry <code>tools/i18n.py extract</code> left to be filled: <code>&quot;&quot;</code>, or forms all blank.</p>
+<p>A plural is extracted as <code>[&quot;&quot;, &quot;&quot;, &quot;&quot;]</code>, one blank per form, and kept
+it would translate every count to nothing rather than to English.</p>
+<h3 id="languages"><code>languages()</code><a class="anchor" href="#languages" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">languages</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>{code: name}</code> for every language a catalogue exists for, English first.</p>
+<h3 id="flags"><code>flags()</code><a class="anchor" href="#flags" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flags</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>{code: region}</code> for every catalogue whose <code>[meta]</code> names a flag.</p>
+<p>A language is not a country, so the catalogue says which flag stands for
+it; English, built in, takes Great Britain's.</p>
+<h3 id="is_rtl"><code>is_rtl()</code><a class="anchor" href="#is_rtl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_rtl</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>code</em> (the current language when None) reads right to left.</p>
+<p>Its catalogue says so, <code>direction = &quot;rtl&quot;</code> in <code>[meta]</code>, the last
+registered place that says anything winning.  Read on every frame, so
+remembered per language until a place is registered.</p>
+<h3 id="flag_emoji"><code>flag_emoji()</code><a class="anchor" href="#flag_emoji" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flag_emoji</span><span class="p">(</span><span class="n">region</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The flag for a two-letter <em>region</em> (<code>&quot;LV&quot;</code> → <code>🇱🇻</code>), or <code>&quot;&quot;</code>.</p>
+<h3 id="_code"><code>_code()</code><a class="anchor" href="#_code" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_code</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The current language, followed on the loop and merely read off it.</p>
+<h3 id="isolated"><code>isolated()</code><a class="anchor" href="#isolated" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">isolated</span><span class="p">(</span><span class="n">template</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>template</em> with each placeholder between FSI and PDI when <em>code</em> (the
+current language) reads right to left; else <em>template</em> itself.</p>
+<p>What is put into a sentence -- a path, a file name, a number -- then
+takes its own direction from its first strong letter, as Unicode advises
+for text inserted into text (UAX #9, <em>Isolates</em>), and cannot pull the
+words and punctuation round it into its own: <code>/home/user/a.txt</code> in a
+Hebrew sentence was shown <code>home/user/a.txt/</code>, its leading slash taken
+for the sentence's.  Both marks are format characters, no cell wide
+(<a href="bidi.html#display_width"><code>navkit.bidi.display_width()</code></a>), and a caller that takes a template
+apart at <code>{path}</code> still finds it.</p>
+<h3 id="tr"><code>tr()</code><a class="anchor" href="#tr" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tr</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">context</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> in the current language, or <em>text</em> itself when none is known.</p>
+<p><em>context</em> tells apart one English caption meaning two things -- the
+colour's <em>Background</em> and the button sending a job to the background --
+as gettext's <code>msgctxt</code> does: the catalogue's key is then
+<code>&quot;context|text&quot;</code>, and English shows <em>text</em>.  A literal, like <em>text</em>,
+for <code>tools/i18n.py</code> to see.</p>
+<p>A right-to-left language's placeholders come back isolated (<a href="#isolated"><code>isolated()</code></a>).
+Safe on a worker thread too, where it is simply not followed.</p>
+<h3 id="tr_n"><code>tr_n()</code><a class="anchor" href="#tr_n" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tr_n</span><span class="p">(</span><span class="n">singular</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">plural</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The form for <em>n</em>, formatted with <code>n</code> and <em>values</em>.</p>
+<p>The catalogue's entry is keyed by <em>singular</em> and holds the language's
+forms in the order its rule numbers them; a single string serves for all.</p>
+<h3 id="tr_plain"><code>tr_plain()</code><a class="anchor" href="#tr_plain" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tr_plain</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em>'s translation looked up and returned without hotkey marks.</p>
+<p>What finds a menu entry by its caption: an anchor is written in English
+with no tildes (<code>&quot;Make directory&quot;</code>) while the key carries them.  Where
+a catalogue has both -- <code>&quot;~F~ile&quot;</code> the menu's and <code>&quot;File&quot;</code> another's
+-- the hotkeyed one is the menu's, so it wins: Japanese writes the first
+<code>ファイル(~F~)</code> and the second <code>ファイル</code>, and only the first is the
+caption an anchor looks for.</p>
+<h3 id="verbatim"><code>verbatim()</code><a class="anchor" href="#verbatim" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">verbatim</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> unchanged, and never a key: a caption that is a symbol rather
+than a word (<code>&quot;X&quot;</code>, <code>&quot;Aa&quot;</code>).  Markup translates a caption literal of
+<code>text</code>/<code>title</code>/...; a call is not a literal, so
+<code>text: verbatim(&quot;X&quot;)</code> is shown as written in every language.</p>
+<h3 id="tr_noop"><code>tr_noop()</code><a class="anchor" href="#tr_noop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tr_noop</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> unchanged, marked for <code>tools/i18n.py</code> as a key.</p>
+<p>For a table of captions kept in English and translated where it is shown
+(<code>tr(entry.title)</code>): the extractor sees only literal arguments, and this
+is how a table's literals become them.</p>
+<h3 id="plural_form"><code>plural_form()</code><a class="anchor" href="#plural_form" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plural_form</span><span class="p">(</span><span class="n">code</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Which of <em>code</em>'s forms <em>n</em> takes.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="source"><code>SOURCE</code><a class="anchor" href="#source" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SOURCE</span> <span class="o">=</span> <span class="s1">'en'</span>
+</code></pre>
+<p>The language English text is written in; it needs no catalogue.</p>
+<h3 id="locale-1"><code>LOCALE</code><a class="anchor" href="#locale-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LOCALE</span> <span class="o">=</span> <span class="n">Locale</span><span class="p">()</span>
+</code></pre>
+<p>The current language.  Assign <code>LOCALE.code</code> to switch.</p>
+<h3 id="_sources"><code>_SOURCES</code><a class="anchor" href="#_sources" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SOURCES</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span> <span class="o">|</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>Where catalogues are looked for, in increasing precedence.</p>
+<h3 id="_cache"><code>_CACHE</code><a class="anchor" href="#_cache" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CACHE</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Merged <code>{text: translation}</code> per language, built on first use.</p>
+<h3 id="_plain"><code>_PLAIN</code><a class="anchor" href="#_plain" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PLAIN</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>The same, keyed and valued without hotkey marks -- see <a href="#tr_plain"><code>tr_plain()</code></a>.</p>
+<h3 id="_rtl"><code>_RTL</code><a class="anchor" href="#_rtl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_RTL</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Whether each language reads right to left, as its <code>[meta]</code> says.</p>
+<h3 id="_isolated"><code>_ISOLATED</code><a class="anchor" href="#_isolated" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ISOLATED</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>A right-to-left language's templates with each placeholder isolated -- see
+<a href="#isolated"><code>isolated()</code></a> -- by language and template.</p>
+<h3 id="_placeholder"><code>_PLACEHOLDER</code><a class="anchor" href="#_placeholder" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PLACEHOLDER</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'(?&lt;!</span><span class="se">\\</span><span class="s1">{)</span><span class="se">\\</span><span class="s1">{[^</span><span class="si">{}</span><span class="s1">]*</span><span class="se">\\</span><span class="s1">}(?!</span><span class="se">\\</span><span class="s1">})'</span><span class="p">)</span>
+</code></pre>
+<p>A <code>str.format</code> placeholder, <code>{path}</code> or <code>{n:,}</code> or <code>{}</code>; not an
+escaped <code>{{</code> or <code>}}</code>.</p>
+<h3 id="_meta-1"><code>_META</code><a class="anchor" href="#_meta-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_META</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Each catalogue file's <code>[meta]</code> table, by path: what listing the
+languages needs, read without parsing the strings after it.</p>
+<h3 id="_body"><code>_BODY</code><a class="anchor" href="#_body" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BODY</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'^</span><span class="se">\\</span><span class="s1">[(?!meta</span><span class="se">\\</span><span class="s1">])'</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">MULTILINE</span><span class="p">)</span>
+</code></pre>
+<p>The first table header after <code>[meta]</code>: where a catalogue's head ends.</p>
+<h3 id="context_separator"><code>CONTEXT_SEPARATOR</code><a class="anchor" href="#context_separator" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CONTEXT_SEPARATOR</span> <span class="o">=</span> <span class="s1">'|'</span>
+</code></pre>
+<p>Between a context and its text in a catalogue key: <code>&quot;job|~B~ackground&quot;</code>.</p>
+<h3 id="plural_rules"><code>PLURAL_RULES</code><a class="anchor" href="#plural_rules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLURAL_RULES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'en'</span><span class="p">:</span> <span class="n">_english</span><span class="p">,</span> <span class="s1">'lv'</span><span class="p">:</span> <span class="n">_latvian</span><span class="p">,</span> <span class="s1">'ltg'</span><span class="p">:</span> <span class="n">_latvian</span><span class="p">,</span> <span class="s1">'ru'</span><span class="p">:</span> <span class="n">_slavic</span><span class="p">,</span> <span class="s1">'uk'</span><span class="p">:</span> <span class="n">_slavi</span><span class="o">...</span>
+</code></pre>
+<p>The index into a catalogue's list of forms, per language.  A language not
+named here counts like English.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="hooks.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="keyboard.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/i18n.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

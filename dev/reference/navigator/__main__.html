@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.__main__ - Navigator</title>
+<meta name="description" content="Source: navigator/__main__.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/__main__.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.__main__</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navigator</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html" aria-current="page">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.__main__</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/__main__.py" rel="noopener" class="external"><code>navigator/__main__.py</code></a></p>
+<p>Navigator -- a recreation of DOS Navigator for POSIX terminals.</p>
+<p>The application entry point: <code>python -m navigator</code>.  What is left here is the
+command line, the terminal it hands to navkit, and the application hooks that
+hold the keys meaning the same thing wherever the focus is.</p>
+<p>Everything it paints lives in <a href="widgets/index.html"><code>navigator.widgets</code></a>, one module per screen,
+and the sheet those screens resolve against in <a href="lib/appearance/scheme.html"><code>navigator.lib.appearance.scheme</code></a>.  The
+split is not tidiness: this module is what the command runs, so it is already
+in <code>sys.modules</code> as <code>__main__</code> and importing a widget <em>from</em> it would build
+a second copy of everything in it.  A widget a document names has to be
+importable by its own name, which is what <code>manager.nml</code> will need.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="navigator"><code>Navigator</code><a class="anchor" href="#navigator" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Navigator</span><span class="p">(</span><span class="n">Application</span><span class="p">)</span>
+</code></pre>
+<p>The file manager application.</p>
+<h4 id="navigatoridle_exit_after"><code>Navigator.idle_exit_after</code><a class="anchor" href="#navigatoridle_exit_after" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">idle_exit_after</span> <span class="o">=</span> <span class="mf">3600.0</span>
+</code></pre>
+<p>Startup's <em>Inactivity hour exit</em>: how long nothing may be typed or
+clicked -- DN's <code>ElapsedTimeInSecs(IdleSecs) &gt; 3600</code> in <code>GetEvent</code>.</p>
+<h4 id="navigatoridle_check_every"><code>Navigator.idle_check_every</code><a class="anchor" href="#navigatoridle_check_every" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">idle_check_every</span> <span class="o">=</span> <span class="mf">60.0</span>
+</code></pre>
+<p>How often that is looked at.</p>
+<h4 id="navigatorsaver_check_every"><code>Navigator.saver_check_every</code><a class="anchor" href="#navigatorsaver_check_every" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">saver_check_every</span> <span class="o">=</span> <span class="mf">1.0</span>
+</code></pre>
+<p>How often the screen savers' <em>Time</em> and corners are looked at.</p>
+<h4 id="navigatorkeys"><code>Navigator.keys</code><a class="anchor" href="#navigatorkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ctrl+o'</span><span class="p">:</span> <span class="n">ToggleConsole</span><span class="p">,</span> <span class="s1">'alt+/'</span><span class="p">:</span> <span class="n">ToggleTimerLine</span><span class="p">,</span> <span class="s1">'alt+f5'</span><span class="p">:</span> <span class="n">ShowUserScreen</span><span class="p">,</span><span class="o">...</span>
+</code></pre>
+<p>Only the keys that mean the same thing wherever the focus is.</p>
+<p>The application's table is consulted before any widget's, which is
+what makes it the right place for exactly these and the wrong place for
+anything else: whatever is bound here is kept from the console, from
+the panels and from every dialog not yet written.  Ctrl+O is the way in
+and out of the console, and F10 is DOS Navigator's <code>cmMenu</code>.
+<strong>While a program holds the keyboard every one of them is disabled</strong>
+(<code>Shell.program_has_keys</code>), so each falls through to it -- F10 is how
+<code>htop</code> and <code>mc</code> are left, and Ctrl+O is <code>mc</code>'s own panel toggle
+and <code>nano</code>'s Write Out.  DOS Navigator was not running at all while a
+program was, so nothing was kept back then either; the way out of a
+program is the program's own, or Ctrl+C.  F1
+is here because Help is not a panel's (<code>on_help</code>); refused with the
+rest while a program has the keys, so the console's child gets F1
+while Ctrl+O is showing it.  Ctrl+Q is not
+here: it is DOS Navigator's Quick view, and quitting is Alt+X.  Ctrl+F3
+(Manager &gt; New) is, because it has to work with no file manager open --
+from the console, after the last one was closed.  Ctrl+F1 and Ctrl+F2
+(show/hide a side) are, because DOS Navigator's user screen took them
+too: from the console they bring the file manager back with that side
+alone.  <code>Manager</code> handles them first while it holds the keyboard.</p>
+<p><strong>Alt+X is here because a window can be closed.</strong>  It lived on
+<code>Manager</code> once, and closing the file manager took the key with it.  It is still a desktop key rather than a global
+one, which is what <code>Quit(desktop=True)</code> and <a href="../navkit/application.html#applicationenables"><code>enables()</code></a> say: while
+a running program is over the windows it is Meta+X for the child.</p>
+<p><strong>Enter, Home and End are the command line's while it has text on it</strong>,
+and the panel's otherwise -- <code>FLPANELX.PAS</code> sent <code>cmExecCommandLine</code>
+from the panel's own Enter and fell back when the line was blank.  They
+are here because this table is asked before the panel is, and the
+command is disabled while the line is empty, which lets the key fall
+through to the list.</p>
+<p><strong>Tab completes while the command line has text</strong>, by the same rule,
+and switches panels otherwise -- which is all it did in DOS Navigator.</p>
+<p><strong>Nothing here reaches past a modal</strong>, and nothing here has to say so:
+navkit stands the application's table aside while one is up -- all but
+Shift+F11's <code>ShowTooltip</code>, which navkit looks up there itself.</p>
+<h4 id="navigator__init__"><code>Navigator.__init__()</code><a class="anchor" href="#navigator__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">left</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">right</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">scheme</span><span class="p">:</span> <span class="n">Stylesheet</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">given</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DEFAULT_THEME</span><span class="p">,</span> <span class="n">on_error</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">edit</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Path</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+</code></pre>
+<p><em>given</em>: <em>left</em> and <em>right</em> came from the command line, so a desktop
+restored at the start puts its first file manager there.  <em>theme</em>
+names the theme <em>scheme</em> was loaded from, which Options &gt; Colors
+loads again under the palette it edits.  <em>on_error</em> is
+<code>--on-error</code>'s word, winning over System Setup's for the session.
+<em>edit</em> are <code>--edit</code>'s files, opened once the desktop is up.</p>
+<h4 id="navigatormanager"><code>Navigator.manager</code><a class="anchor" href="#navigatormanager" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">manager</span><span class="p">:</span> <span class="n">Manager</span>
+</code></pre>
+<p>The file manager window, whether or not it is still open.</p>
+<h4 id="navigatoruse_color_depth"><code>Navigator.use_color_depth()</code><a class="anchor" href="#navigatoruse_color_depth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">use_color_depth</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Send the terminal <em>name</em>'s colour depth from the next frame, which
+is painted whole -- Interface Setup's <em>Colours</em>, changed.  Weighed as
+at the start, so <code>NAVKIT_COLORS</code> still wins and a plain terminal
+stays monochrome; <code>auto</code> is detection's answer again.</p>
+<h4 id="navigatoruse_glyphs"><code>Navigator.use_glyphs()</code><a class="anchor" href="#navigatoruse_glyphs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">use_glyphs</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Draw with <em>name</em>'s characters from the next frame on, which is
+painted whole: Interface Setup's <em>Glyphs</em>, changed.  Decided the same
+way as at start, so <code>NAVKIT_GLYPHS</code> still wins and <code>auto</code> gives
+back what was detected.  Frames, marks, arrows and the panel's icon
+gutter are drawn at paint time, and a caption bound to the tier
+follows <code>info_revision</code>.</p>
+<h4 id="navigatoron_start"><code>Navigator.on_start()</code><a class="anchor" href="#navigatoron_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../navkit/application.html#applicationon_start"><code>Application.on_start</code></a>:</em></p>
+<p>Called once the terminal is ready, before the first frame.</p>
+<p><code>async def</code> like every other <code>on_*</code>, and it costs nothing here:
+this runs inside <a href="../navkit/application.html#applicationrun_async"><code>run_async()</code></a>, which can await it.  That is the
+whole of the rule -- a hook that <em>cannot</em> be awaited where it is
+called does not get an <code>on_*</code> name, which is why the widget
+lifecycle is <a href="../navkit/widget.html#widgetmounted"><code>Widget.mounted()</code></a> rather than <code>on_mount</code>.</p>
+<h4 id="navigator_start_plugins"><code>Navigator._start_plugins()</code><a class="anchor" href="#navigator_start_plugins" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_start_plugins</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every registered plugin's <code>start(app)</code>; what failed is said in a
+toast (and is in <code>errors.log</code>): the screen is up, so the terminal
+is no place for it.</p>
+<h4 id="navigator_say_tmux_bidi"><code>Navigator._say_tmux_bidi()</code><a class="anchor" href="#navigator_say_tmux_bidi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_say_tmux_bidi</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Inside tmux, a right-to-left screen: say once that the terminal's own
+bidi is the user's to switch off.  Navigator switches it off itself
+everywhere else (<code>CSI 8 l</code>, Konsole's and mlterm's own sequences;
+<code>terminal.bidi_switch</code>), but tmux passes none of them on, even with
+<code>allow-passthrough</code> -- so a terminal that reorders lines (VTE,
+Konsole, mlterm) turns Navigator's laid-out Hebrew and Arabic round
+again, with nothing on screen to say why.</p>
+<h4 id="navigator_edit_files"><code>Navigator._edit_files()</code><a class="anchor" href="#navigator_edit_files" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_edit_files</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>--edit</code>: DN's files named on its command line, each <code>EditFile(On, ...)` once its desktop was up (`DNUTIL.PAS:733</code>) -- an editor window
+each, in order, so the last named is on top; a new name is an empty
+text saving creates.  With <em>Internal editor</em> off, one <code>$EDITOR</code> on
+the console with them all, a departure: <code>editors.ini</code> is not asked
+for a handful of files at once.</p>
+<h4 id="navigator_follow_stall_report"><code>Navigator._follow_stall_report()</code><a class="anchor" href="#navigator_follow_stall_report" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_stall_report</span><span class="p">(</span><span class="n">_shell</span><span class="p">:</span> <span class="n">Shell</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>System Setup's <em>Report a stall after</em> in force at once: the
+watchdog's thread reads a plain number, never the setting.</p>
+<h4 id="navigator_follow_tooltip_delay"><code>Navigator._follow_tooltip_delay()</code><a class="anchor" href="#navigator_follow_tooltip_delay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_tooltip_delay</span><span class="p">(</span><span class="n">_shell</span><span class="p">:</span> <span class="n">Shell</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Interface Setup's <em>Tooltip delay</em> in force at once.</p>
+<h4 id="navigator_restore_desktop"><code>Navigator._restore_desktop()</code><a class="anchor" href="#navigator_restore_desktop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_restore_desktop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Startup's <em>Autosave desktop</em>: the desktop saved on the way out last
+time, in place of the file manager this one opened with -- DN read
+<code>DN.DSK</code> at every start; here only while the box is ticked.</p>
+<h4 id="navigator_check_saver"><code>Navigator._check_saver()</code><a class="anchor" href="#navigator_check_saver" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_check_saver</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>InsertIdler</code>'s callers: <em>Time</em> minutes with no key or click
+(<code>GetEvent</code>), or with <em>Use mouse</em> the pointer coming into the top
+right corner (<code>EventError</code>) -- and none while it rests in the
+bottom right.  Not while a command runs on the console, which DN
+was not running to notice.</p>
+<h4 id="navigatoron_event"><code>Navigator.on_event()</code><a class="anchor" href="#navigatoron_event" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_event</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../navkit/app/input.html#inputon_event"><code>Input.on_event</code></a>:</em></p>
+<p>Handle any event.  Return True to stop it reaching the widgets.</p>
+<h4 id="navigator_check_idle"><code>Navigator._check_idle()</code><a class="anchor" href="#navigator_check_idle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_check_idle</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ExecExit</code> after an idle hour, or <code>$DNIDLE</code> run in its place.</p>
+<p>Not while a command runs on the console -- DN was not running then,
+so its hour started when the program ended -- and, a departure, not
+while an editor holds a changed text: <code>ExecExit</code> went through
+<code>Done</code> without asking, and the text would be lost.</p>
+<h4 id="navigatoron_error"><code>Navigator.on_error</code><a class="anchor" href="#navigatoron_error" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">on_error</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>dialog</code> or <code>crash</code>: the flag's, else System Setup's.</p>
+<h4 id="navigatorlog_error"><code>Navigator.log_error()</code><a class="anchor" href="#navigatorlog_error" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">log_error</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../navkit/application.html#applicationlog_error"><code>Application.log_error</code></a>:</em></p>
+<p>Record <em>error</em> somewhere that outlives the screen.  Nothing by default.</p>
+<p>Called for every failure <a href="../navkit/application.html#applicationfail"><code>fail()</code></a> sees, whether it is then shown,
+stopped on, or dropped as an echo.  Must not raise and must not wait.</p>
+<h4 id="navigatorreport_error"><code>Navigator.report_error()</code><a class="anchor" href="#navigatorreport_error" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">report_error</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The error box, unless <em>On error</em> says quit -- or the box is
+already up, when a second failure means the first left things broken.</p>
+<h4 id="navigatoron_stop"><code>Navigator.on_stop()</code><a class="anchor" href="#navigatoron_stop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every way out: each step in turn, <strong>whatever one before it did</strong> --
+a step that raises is logged (<code>errors.log</code>), counted in
+<code>shutdown_failures</code>, and the next still runs, so a failed
+autosave does not leave the shell, a connection or root's helper
+running.</p>
+<h4 id="navigatorrefusal"><code>Navigator.refusal()</code><a class="anchor" href="#navigatorrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../navkit/application.html#applicationrefusal"><code>Application.refusal</code></a>:</em></p>
+<p>Why the application will not run <em>command</em> now, <code>&quot;&quot;</code> when it
+will.  See <a href="../navkit/widget.html#widgetrefusal"><code>Widget.refusal()</code></a>.</p>
+<h4 id="navigatormacros"><code>Navigator.macros</code><a class="anchor" href="#navigatormacros" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">macros</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>The one <a href="lib/config/macros.html#recorder"><code>Recorder</code></a>.</p>
+<h4 id="navigatoron_record_macro"><code>Navigator.on_record_macro()</code><a class="anchor" href="#navigatoron_record_macro" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_record_macro</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">RecordMacro</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+J R N: recording into slot N starts -- or, while one runs,
+ends, the chord that ended it left out of it.</p>
+<h4 id="navigatoron_play_macro"><code>Navigator.on_play_macro()</code><a class="anchor" href="#navigatoron_play_macro" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_play_macro</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PlayMacro</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+J N: slot N's keys typed again.  While recording, what is
+played is recorded, not the chord that played it, as DN recorded
+the keys its feed gave.</p>
+<h4 id="navigatoron_toggle_console"><code>Navigator.on_toggle_console()</code><a class="anchor" href="#navigatoron_toggle_console" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_toggle_console</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ToggleConsole</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+O: put the windows away to show the console, or bring them back.</p>
+<h4 id="navigatoron_help"><code>Navigator.on_help()</code><a class="anchor" href="#navigatoron_help" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_help</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Help</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>F1: DN's <code>cmHelp</code> -- the help window (<code>THelpWindow</code>, run
+modally) on the topic the focus names.  Started, not awaited.</p>
+<h4 id="navigatorhelp_topic"><code>Navigator.help_topic()</code><a class="anchor" href="#navigatorhelp_topic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">help_topic</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The topic F1 opens: DN's <code>GetHelpCtx</code> -- the <code>help_topic</code> of
+the widget with the keyboard, else of the nearest one around it that
+names one, else the contents page.</p>
+<h4 id="navigatoron_toggle_timer_line"><code>Navigator.on_toggle_timer_line()</code><a class="anchor" href="#navigatoron_toggle_timer_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_toggle_timer_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ToggleTimerLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Alt+/: the command line's Timer type on or off (DN's <code>LineType</code>).</p>
+<h4 id="navigatoron_refresh"><code>Navigator.on_refresh()</code><a class="anchor" href="#navigatoron_refresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_refresh</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Refresh</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>≡ &gt; Refresh display: <code>cmRefresh</code>, every cell sent again.</p>
+<h4 id="navigatoron_quit"><code>Navigator.on_quit()</code><a class="anchor" href="#navigatoron_quit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_quit</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Quit</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Leave -- once asked, and once every editor with a changed text has been.</p>
+<p><code>cmQuit</code> asked <code>dlQueryExit</code> first while <em>Exit confirmation</em> was
+ticked in Confirmations (<code>cfExitConfirm</code>), then went through every
+window's <code>Valid</code> as <code>cmClose</code> did, so one No or Cancel keeps
+Navigator running.  Asked from a task, for the reason every dialog is.</p>
+<h4 id="navigatorrestart"><code>Navigator.restart()</code><a class="anchor" href="#navigatorrestart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">restart</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Options &gt; Plugins' <em>Restart now</em>: Navigator started again, as it was
+started, with the desktop it has -- the plugins installed, removed,
+enabled or disabled since taking effect.  Quitting asks what it
+always asks (unsaved texts, work in the background) but not <em>Exit
+confirmation</em>: the user asked for this.  A No there keeps Navigator
+running, not restarted.  <a href="#main"><code>main()</code></a> does the <code>exec</code> once the
+terminal is put back.</p>
+<h4 id="navigator_quit_asking"><code>Navigator._quit_asking()</code><a class="anchor" href="#navigator_quit_asking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_quit_asking</span><span class="p">(</span><span class="n">confirm</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Every question quitting asks, then quit; whether it did.</p>
+<h4 id="navigator_console_over_windows"><code>Navigator._console_over_windows()</code><a class="anchor" href="#navigator_console_over_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_console_over_windows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a program on the console has the keys, over the windows.</p>
+<p>Only while a command runs: an idle console is showing output, and
+what is typed at it goes to the command line, as it would over the
+panels.</p>
+<h4 id="navigatoron_completions_ready"><code>Navigator.on_completions_ready()</code><a class="anchor" href="#navigatoron_completions_ready" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_completions_ready</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CompletionsReady</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The shell's answer to Tab: posted from the pty's reader.</p>
+<h4 id="navigatoron_history_ready"><code>Navigator.on_history_ready()</code><a class="anchor" href="#navigatoron_history_ready" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_history_ready</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">HistoryReady</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The shell's history, for Up on the console: posted from the pty's reader.</p>
+<h4 id="navigatoron_history_chosen"><code>Navigator.on_history_chosen()</code><a class="anchor" href="#navigatoron_history_chosen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_history_chosen</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">HistoryChosen</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>What atuin's search chose: posted from the pty's reader.</p>
+<h4 id="navigatoron_pick_chosen"><code>Navigator.on_pick_chosen()</code><a class="anchor" href="#navigatoron_pick_chosen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_pick_chosen</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PickChosen</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>What fzf chose on the console: posted from the pty's reader.</p>
+<h4 id="navigatoron_command_finished"><code>Navigator.on_command_finished()</code><a class="anchor" href="#navigatoron_command_finished" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_command_finished</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CommandFinished</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The command line's command is done: posted from the pty's reader.</p>
+<h4 id="navigatorcopy_to_clipboard"><code>Navigator.copy_to_clipboard()</code><a class="anchor" href="#navigatorcopy_to_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_to_clipboard</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Any copy but the panels' own Ctrl+C/Ctrl+X forgets the files they
+left to paste, so the next Ctrl+V pastes the text that was copied.</p>
+<h4 id="navigatorclipboard_unavailable"><code>Navigator.clipboard_unavailable()</code><a class="anchor" href="#navigatorclipboard_unavailable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clipboard_unavailable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Say, once, that a paste had to use Navigator's own copy.</p>
+<h4 id="navigatoron_paste"><code>Navigator.on_paste()</code><a class="anchor" href="#navigatoron_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_paste</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PasteEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A paste goes where typing would: the running program, or the command line.</p>
+<p>Under a dialog it is the dialog's, and goes to its focused line; with
+an editor holding the keyboard it is the editor's.  Onto the command
+line it goes as pasted, line breaks joined by blanks -- a departure:
+DN's Shift+Ins went through <code>cmInsertName</code> (a blank after, and one
+before after a word, <code>CMDLINE.PAS:378-383</code>); a paste is often part
+of a word, a quoted string or a path, and here every paste comes this
+way, the terminal's own included.</p>
+<h4 id="navigatoron_mouse_click"><code>Navigator.on_mouse_click()</code><a class="anchor" href="#navigatoron_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The console's scrollback, and nothing else.</p>
+<p>This used to hold the panels' mouse too -- hit-testing both of them,
+switching the active one, moving the cursor to the clicked row and
+scrolling on the wheel.  All four went away with the widget library
+rather than being moved: <code>Control.on_mouse_click</code> takes the keyboard
+on a press, which <em>is</em> switching now that the active panel is the
+focused one, and <code>ListViewer</code> owns the row click and the wheel.
+Routing by position is what puts them in the right panel.</p>
+<p>What is left genuinely needs the desktop: a wheel over the console
+scrolls its history, and the console is not a list.</p>
+<h3 id="printversion"><code>PrintVersion</code><a class="anchor" href="#printversion" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PrintVersion</span><span class="p">(</span><span class="n">argparse</span><span class="o">.</span><span class="n">Action</span><span class="p">)</span>
+</code></pre>
+<p><code>--version</code>, printed verbatim.</p>
+<p>argparse's own <code>version</code> action runs the string through the help
+formatter, which word-wraps it to the terminal -- and the banner is mostly
+one long path, so on a narrow window it comes back broken across lines and
+cannot be copied out of a bug report.  Printing it directly is the whole
+of the difference.</p>
+<h4 id="printversion__init__"><code>PrintVersion.__init__()</code><a class="anchor" href="#printversion__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">option_strings</span><span class="p">,</span> <span class="n">dest</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="version_banner"><code>version_banner()</code><a class="anchor" href="#version_banner" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">version_banner</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <code>--version</code> prints: the version, and <em>which copy</em> is running.</p>
+<p>The second half is the useful half.  Navigator can be installed three ways
+at once -- a system package under <code>/usr/lib</code>, a pipx or <code>pip --user</code>
+copy under <code>~/.local</code>, and a checkout -- and <code>~/.local/bin</code> comes
+before <code>/usr/bin</code> on nearly every PATH, so the one that runs is often not
+the one that was just installed.  Printing the path turns that from a
+mystery into a glance, which is why <code>pip --version</code> has done it for
+years and why the format here follows it.</p>
+<p>The version itself prefers the distribution metadata over <code>__version__</code>:
+they differ exactly when a checkout has been edited since it was
+installed, and metadata is absent precisely in the case where the source
+tree is the honest answer.</p>
+<h3 id="load_keybindings"><code>load_keybindings()</code><a class="anchor" href="#load_keybindings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load_keybindings</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>keybindings.ini</code> beside <code>navigator.ini</code>: written with every
+default when missing, then read over the key tables.  A line that will
+not do is a warning before the screen is taken, and keeps its default.</p>
+<h3 id="load_settings"><code>load_settings()</code><a class="anchor" href="#load_settings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load_settings</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Read the settings file into <a href="settings.html#settings-1"><code>SETTINGS</code></a>, writing the defaults first if it is missing.</p>
+<p>Here rather than in <a href="#navigator"><code>Navigator</code></a>, so an application built by a test
+never touches the disk.  Every complaint goes to stderr before the screen
+is taken, and none of them stops Navigator starting: a setting it cannot
+read keeps its default, and a file it cannot write is simply not written.</p>
+<h3 id="clear_histories"><code>clear_histories()</code><a class="anchor" href="#clear_histories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear_histories</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ClearHistories</code>: every unpinned entry gone -- each input line's
+list, the commands, the directories, the files viewed and edited --
+and a plugin's own lists (<code>history.cleared</code>: the projects plugin's
+projects opened).  What is pinned stays, as DN kept an entry flagged <code>&#x27;+&#x27;</code>.</p>
+<h3 id="load_plugins"><code>load_plugins()</code><a class="anchor" href="#load_plugins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load_plugins</span><span class="p">(</span><span class="n">disabled</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">dev_folders</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The plugins found and registered (<code>navigator.lib.plugins</code>): none
+with <em>disabled</em> (<code>--no-plugins</code>) or <code>[plugins] enabled</code> off;
+<em>dev_folders</em> (<code>--plugin-dev</code>) searched after <code>plugins/</code>.  What
+went wrong is said on the terminal -- the screen is not up yet -- and
+written to <code>errors.log</code>; Navigator starts either way.</p>
+<h3 id="apply_plugin_removals"><code>apply_plugin_removals()</code><a class="anchor" href="#apply_plugin_removals" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply_plugin_removals</span><span class="p">(</span><span class="n">database</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>nav plugin remove</code> (or Options &gt; Plugins) since the last start:
+done now, before any plugin is imported (<code>store.apply_pending</code>).</p>
+<h3 id="open_database"><code>open_database()</code><a class="anchor" href="#open_database" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_database</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Open the database every model uses, or carry on in memory.</p>
+<p>Beside <a href="#load_settings"><code>load_settings()</code></a> and for its reason: an application a test
+builds never opens a file.  A file that cannot be opened -- unwritable,
+locked, not a database -- costs this session its histories, not its start.</p>
+<h3 id="main"><code>main()</code><a class="anchor" href="#main" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The <code>nav</code> command on <em>argv</em> (<code>sys.argv</code>'s by default): <code>nav plugin VERB</code>, or Navigator itself.
+Returns the exit status.</p>
+<h3 id="restart_process"><code>restart_process()</code><a class="anchor" href="#restart_process" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restart_process</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Navigator again in this process, started as it was: the interpreter's
+own arguments too (<code>/usr/bin/nav</code>'s <code>-sP</code>), and <a href="#restarted"><code>RESTARTED</code></a> in
+the environment, so the new one takes back the desktop this one left
+(<code>Navigator._restore_desktop</code>).  Called once the terminal is put back.</p>
+<h3 id="_start_directory"><code>_start_directory()</code><a class="anchor" href="#_start_directory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_start_directory</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A directory given on the command line: a path made absolute, or a
+URL on another drive (<code>sftp://host/dir</code>), taken as it is.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="restart_desktop"><code>RESTART_DESKTOP</code><a class="anchor" href="#restart_desktop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RESTART_DESKTOP</span> <span class="o">=</span> <span class="s1">'restart'</span>
+</code></pre>
+<p>The saved desktop <em>Restart now</em> leaves for the Navigator it starts.</p>
+<h3 id="restarted"><code>RESTARTED</code><a class="anchor" href="#restarted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RESTARTED</span> <span class="o">=</span> <span class="s1">'NAVIGATOR_RESTARTED'</span>
+</code></pre>
+<p>In the environment of a Navigator <em>Restart now</em> started: take that desktop back.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="commands.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/__main__.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

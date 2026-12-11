@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.file_editor.block - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/file_editor/block.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/file_editor/block.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.file_editor.block</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">file_editor</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="block.html" aria-current="page">block</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="cursor.html">cursor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="drawing.html">drawing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="edits.html">edits</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="extending.html">extending</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="file_editor.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="line_format.html">line_format</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="mouse.html">mouse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="search.html">search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="switches.html">switches</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.file_editor.block</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/file_editor/block.py" rel="noopener" class="external"><code>navigator/widgets/editor/file_editor/block.py</code></a></p>
+<p>The block: marking it, its ends, and the ^K block commands -- copy, move, indent, sort,
+calculate, change case -- and the word's or the line's case.</p>
+<p>A mixin of <a href="file_editor.html#fileeditor"><code>FileEditor</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and <code>checks</code> are in <code>file_editor.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="block"><code>Block</code><a class="anchor" href="#block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Block</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>The block: marking it, its ends, and the ^K block commands -- copy, move, indent, sort,</p>
+<h4 id="block_mark_pos"><code>Block._mark_pos()</code><a class="anchor" href="#block_mark_pos" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mark_pos</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Pos</span>
+</code></pre>
+<p>The cursor as a place a block can end at: past a line's end, its end.</p>
+<h4 id="block_here"><code>Block._here()</code><a class="anchor" href="#block_here" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_here</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The cursor as an end of the kind of block in force.  A column block's
+corner takes the column Up/Down aim for, so Shift+Down across a short
+line keeps the rectangle's width rather than losing it there.</p>
+<h4 id="blockmarked"><code>Block.marked</code><a class="anchor" href="#blockmarked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">marked</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a block is marked, shown or hidden.</p>
+<h4 id="blockhas_block"><code>Block.has_block</code><a class="anchor" href="#blockhas_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">has_block</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>DN's <code>BlockVisible and ValidBlock</code>: a block marked and shown, to act on.</p>
+<h4 id="block_set_block"><code>Block._set_block()</code><a class="anchor" href="#block_set_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_set_block</span><span class="p">(</span><span class="n">anchor</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">here</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Mark from <em>anchor</em> to <em>here</em>; nothing, if the two enclose nothing.</p>
+<h4 id="blockrectangle"><code>Block.rectangle</code><a class="anchor" href="#blockrectangle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">rectangle</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The column block as <code>(top, left, bottom, right)</code>: lines inclusive, columns end-exclusive.</p>
+<h4 id="block_follow_edit"><code>Block._follow_edit()</code><a class="anchor" href="#block_follow_edit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_edit</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Pos</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>An edit made: the block's ends move with the text around them.</p>
+<p>A column block keeps its columns and moves only by whole lines, when
+an edit adds or takes out line breaks above it.</p>
+<h4 id="block_rect_spans"><code>Block._rect_spans()</code><a class="anchor" href="#block_rect_spans" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rect_spans</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">right</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>What of line <em>number</em> is painted in columns <em>left</em> to <em>right</em> (end
+exclusive): the stretches of its text, in order, and how many columns
+of it there are.</p>
+<p>A column block's columns are where things are painted, so on a line
+Hebrew or Arabic reorders they hold characters scattered in the text.
+Elsewhere the one stretch <a href="../../../lib/editor/columns.html#span"><code>columns.span()</code></a> gives, as ever.</p>
+<h4 id="block_line_spans"><code>Block._line_spans()</code><a class="anchor" href="#block_line_spans" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_line_spans</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The stretches of line <em>number</em> the block holds, as string indices,
+whatever its kind; None for a line outside it.</p>
+<h4 id="block_painted_column"><code>Block._painted_column()</code><a class="anchor" href="#block_painted_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_painted_column</span><span class="p">(</span><span class="n">pos</span><span class="p">:</span> <span class="n">Pos</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where the character at <em>pos</em> is painted: a column block's corners are.</p>
+<h4 id="block_column_pieces"><code>Block._column_pieces()</code><a class="anchor" href="#block_column_pieces" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_column_pieces</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Each line's part of the column block, padded out to its width.</p>
+<h4 id="block_block_runs"><code>Block._block_runs()</code><a class="anchor" href="#block_block_runs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_block_runs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]]</span>
+</code></pre>
+<p>The stream block as the stretches of the text it holds, in order.</p>
+<p>One, the block itself, unless the cursor marked it (<a href="file_editor.html#fileeditor_painted_block"><code>_painted_block</code></a>)
+across a line Hebrew or Arabic reorders.  Then that line holds what is
+painted between the ends: between the two on the block's one line; on
+its first line, from the start's cell to the end the line reads towards
+(the left of a right-to-left one), on its last, from where the line
+begins to the end's cell; the lines between whole, line breaks with them.</p>
+<h4 id="block_block_raw"><code>Block._block_raw()</code><a class="anchor" href="#block_block_raw" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_block_raw</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The stream block's text, in the file's own line breaks.</p>
+<h4 id="blockblock_text"><code>Block.block_text</code><a class="anchor" href="#blockblock_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">block_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the block holds, its line breaks plain <code>\n</code>: what a copy hands out.</p>
+<p>A column block's lines lose the blanks that only padded them out.</p>
+<h4 id="block_take_block"><code>Block._take_block()</code><a class="anchor" href="#block_take_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_take_block</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Delete the block inside an open group; the cursor to where it began.</p>
+<h4 id="block_copy_block"><code>Block._copy_block()</code><a class="anchor" href="#block_copy_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_copy_block</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Hand the block to the clipboard; a column block is remembered as one.</p>
+<p>So pasting it back puts it in as a rectangle, as DN's clipboard knew
+a vertical block from a stream one.</p>
+<h4 id="block_ordered_ends"><code>Block._ordered_ends()</code><a class="anchor" href="#block_ordered_ends" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ordered_ends</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The block's start and end in the kind in force: places, or corner cells.</p>
+<h4 id="block_mark_end"><code>Block._mark_end()</code><a class="anchor" href="#block_mark_end" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mark_end</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">first</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>^K B (<em>first</em>) or ^K K: one end of the block at the cursor.</p>
+<p>With a block marked, that end moves.  With none, the end waits for
+the other one, and the two make the block once both are set.</p>
+<h4 id="blockon_block_start"><code>Block.on_block_start()</code><a class="anchor" href="#blockon_block_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_block_start</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">BlockStart</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmBlockStart</code> (^K^B): the block's start at the cursor (<a href="#block_mark_end"><code>_mark_end()</code></a>).</p>
+<h4 id="blockon_block_end"><code>Block.on_block_end()</code><a class="anchor" href="#blockon_block_end" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_block_end</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">BlockEnd</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmBlockEnd</code> (^K^K): the block's end at the cursor (<a href="#block_mark_end"><code>_mark_end()</code></a>).</p>
+<h4 id="blockon_hide_block"><code>Block.on_hide_block()</code><a class="anchor" href="#blockon_hide_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_hide_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">HideBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmHideBlock</code>: <code>BlockVisible := not BlockVisible</code>.</p>
+<h4 id="blockon_mark_word"><code>Block.on_mark_word()</code><a class="anchor" href="#blockon_mark_word" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mark_word</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MarkWord</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmMarkWord</code>: the word at the cursor marked as the block, whatever was marked before dropped.</p>
+<h4 id="blockon_mark_line"><code>Block.on_mark_line()</code><a class="anchor" href="#blockon_mark_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mark_line</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MarkLine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The cursor's line, its break included; as a column block, its width.</p>
+<h4 id="blockon_move_block_start"><code>Block.on_move_block_start()</code><a class="anchor" href="#blockon_move_block_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_move_block_start</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MoveBlockStart</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmMoveBlockStart</code>: the cursor to the block's start (its corner, for a column block).</p>
+<h4 id="blockon_move_block_end"><code>Block.on_move_block_end()</code><a class="anchor" href="#blockon_move_block_end" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_move_block_end</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MoveBlockEnd</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmMoveBlockEnd</code>: the cursor to the block's end (its corner, for a column block).</p>
+<h4 id="blockon_copy_block"><code>Block.on_copy_block()</code><a class="anchor" href="#blockon_copy_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_copy_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CopyBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>^K C: the block's text again at the cursor, and the copy marked.</p>
+<h4 id="blockon_move_block"><code>Block.on_move_block()</code><a class="anchor" href="#blockon_move_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_move_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MoveBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>^K V: the block taken out and put in at the cursor, still marked.</p>
+<p>Nothing happens with the cursor inside the block, where it would be
+put into itself.</p>
+<h4 id="block_block_lines"><code>Block._block_lines()</code><a class="anchor" href="#block_block_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_block_lines</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">range</span>
+</code></pre>
+<p>The lines the block touches; a stream block ending at a line's start
+does not touch that line.</p>
+<h4 id="blockon_indent_block"><code>Block.on_indent_block()</code><a class="anchor" href="#blockon_indent_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_indent_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">IndentBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>^K I (<code>IndentBlock</code>, <code>EDITOR.PAS:299</code>): a blank at column 0 of every line
+of the block, an empty one too, whatever kind of block it is; a column
+block's corners stay where they were, as DN put <code>Mark</code> back.</p>
+<p>Tab's (<em>stop</em>, a departure) puts a tab stop's width of blanks at a column
+block's left column instead, and leaves empty lines alone.</p>
+<h4 id="block_painted_insert"><code>Block._painted_insert()</code><a class="anchor" href="#block_painted_insert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_painted_insert</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">blanks</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where in line <em>number</em> <em>blanks</em> go so that they are painted at column
+<em>left</em>, what was painted there pushed along to the right; None on a
+line that reads as written (the column is the text's, as ever) or past
+its painted end.</p>
+<p>A column block's left edge is a painted column.  On a line Hebrew or
+Arabic reorders the character painted there may be read either way,
+so the blanks are tried before it and after it in the text, the line
+laid out each time, and the place that paints them nearest the edge
+wins -- on it, or else the closer; even, before a left-to-right
+character, after a right-to-left one, which is where they would go
+between letters of its own kind.</p>
+<p>On a right-to-left line, right-aligned (<a href="helpers.html#_laid_line"><code>_laid_line()</code></a>), the
+blanks go in just left of the edge instead: what is painted from the
+edge on stays where it is, and the rest of the line grows to the left.</p>
+<h4 id="block_blank_at"><code>Block._blank_at()</code><a class="anchor" href="#block_blank_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blank_at</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether line <em>number</em> has a blank at column <em>left</em> that an unindent can take.</p>
+<h4 id="block_text_column"><code>Block._text_column()</code><a class="anchor" href="#block_text_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_text_column</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">painted</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The text's column of what line <em>number</em> paints at column <em>painted</em>:
+a column block's left edge, for an unindent -- the cell left of it on
+a right-to-left line, where an indent put its blank (_painted_insert).</p>
+<h4 id="blockon_unindent_block"><code>Block.on_unindent_block()</code><a class="anchor" href="#blockon_unindent_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_unindent_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">UnindentBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>^K U (<code>UnIndentBlock</code>, <code>EDITOR.PAS:280</code>): column 0 out of every line of
+the block, whatever kind of block it is -- or nothing at all unless every
+line with text starts with a blank.  A leading tab gives way to one
+column fewer of spaces.</p>
+<p>Shift+Tab's (<em>stop</em>) takes out up to a tab stop's width of columns,
+one at a time the same way, so a line with fewer blanks loses those it has.
+With the cursor outside the block, or no block, it unindents the
+cursor's line instead, the cursor moving left with its text.</p>
+<h4 id="block_word_span"><code>Block._word_span()</code><a class="anchor" href="#block_word_span" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_word_span</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">i</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">j</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><code>ChangeBlockCase</code>'s widening (<code>EDITOR.PAS:741-752</code>): <em>i</em> back to its
+word's start when it stands in a word, <em>j</em> on to its word's end unless
+it is a line's start.  DN's start stopped on the break before the word;
+here on the word, which changes nothing a case change can see and keeps
+a block from starting on a blank.</p>
+<h4 id="block_recase"><code>Block._recase()</code><a class="anchor" href="#block_recase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_recase</span><span class="p">(</span><span class="n">change</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The block's text through <em>change</em>, widened to whole words as
+<code>ChangeBlockCase</code> did: a stream block keeps the widened extent, a column
+block its corners (<code>ChangeVertBlockCase</code> put <code>Mark</code> back).</p>
+<h4 id="blockon_sort_block"><code>Block.on_sort_block()</code><a class="anchor" href="#blockon_sort_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_sort_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SortBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>SortBlock</code> (<code>EDITOR.PAS</code>): the lines the column block spans, ordered by
+what stands in its columns.</p>
+<p>Only a column block says which columns; a stream block is told so, as
+<code>ErrMsg(dlED_VertNeed)</code> told it.  The keys compare as strings, case
+and all, as Pascal's <code>&lt;</code> compared them.  Each line keeps the ending of
+the place it lands in.  Two departures: a stable sort, where DN's
+quicksort could swap lines whose keys are equal, and an undo, where DN
+threw its undo record away.</p>
+<h4 id="blockon_calc_block"><code>Block.on_calc_block()</code><a class="anchor" href="#blockon_calc_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_calc_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CalcBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>CalcBlock</code> (<code>EDITOR.PAS</code>): the numbers in the column block's columns,
+added up and put on the clipboard (<code>cmPutInClipboard</code>), the text
+untouched -- the sum is pasted where it is wanted.  A stream block gets
+<code>dlED_VertNeed</code>, as for Sort.</p>
+<h4 id="blockon_upcase_block"><code>Block.on_upcase_block()</code><a class="anchor" href="#blockon_upcase_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_upcase_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">UpcaseBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmUpcaseBlock</code>: the block's text in upper case (<a href="#block_recase"><code>_recase()</code></a>).</p>
+<h4 id="blockon_lowcase_block"><code>Block.on_lowcase_block()</code><a class="anchor" href="#blockon_lowcase_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_lowcase_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LowcaseBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLowcaseBlock</code>: the block's text in lower case (<a href="#block_recase"><code>_recase()</code></a>).</p>
+<h4 id="blockon_capitalize_block"><code>Block.on_capitalize_block()</code><a class="anchor" href="#blockon_capitalize_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_capitalize_block</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CapitalizeBlock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmCapitalizeBlock</code>: each word of the block capitalised (<a href="#block_recase"><code>_recase()</code></a>).</p>
+<h4 id="block_recase_here"><code>Block._recase_here()</code><a class="anchor" href="#block_recase_here" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_recase_here</span><span class="p">(</span><span class="n">change</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The case of the word at the cursor, or of the whole <em>line</em>: DN's
+<code>cmUpWord</code> .. <code>cmCapString</code>.</p>
+<p>Nothing on a blank line.  The line loses its trailing blanks either way.
+The word runs back from the cursor to a <code>BREAK_CHARS</code> character and on
+to the next, so one just behind the cursor counts.  The cursor stays;
+one undo step.</p>
+<h4 id="blockon_up_word"><code>Block.on_up_word()</code><a class="anchor" href="#blockon_up_word" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_up_word</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">UpWord</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmUpWord</code>: the word at the cursor in upper case (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockon_low_word"><code>Block.on_low_word()</code><a class="anchor" href="#blockon_low_word" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_low_word</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LowWord</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLowWord</code>: the word at the cursor in lower case (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockon_cap_word"><code>Block.on_cap_word()</code><a class="anchor" href="#blockon_cap_word" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_cap_word</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CapWord</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmCapWord</code>: the word at the cursor capitalised (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockon_up_string"><code>Block.on_up_string()</code><a class="anchor" href="#blockon_up_string" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_up_string</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">UpString</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmUpString</code>: the cursor's line in upper case (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockon_low_string"><code>Block.on_low_string()</code><a class="anchor" href="#blockon_low_string" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_low_string</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">LowString</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmLowString</code>: the cursor's line in lower case (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockon_cap_string"><code>Block.on_cap_string()</code><a class="anchor" href="#blockon_cap_string" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_cap_string</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CapString</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmCapString</code>: each word of the cursor's line capitalised (<a href="#block_recase_here"><code>_recase_here()</code></a>).</p>
+<h4 id="blockblock_indicator"><code>Block.block_indicator()</code><a class="anchor" href="#blockblock_indicator" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">block_indicator</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Where <code>(↔)</code>/<code>(↕)</code> stands in <code>info_text</code>, end exclusive: what a
+click switches -- <code>TInfoLine</code>'s <code>Length(S)+7 .. Length(S)+9</code>, worked out
+from the text itself because the code before it may be longer than three.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="cursor.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/file_editor/block.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

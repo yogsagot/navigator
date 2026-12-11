@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="sk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopírovanie a vkladanie v Navigatore - Navigator</title>
+<meta name="description" content="Kopírovanie a vkladanie v terminálovom programe nie je také jednoduché, ako sa zdá. Navigator nemá vlastné okno, a preto nemôže komunikovať so schránkou vašej pracovnej plochy priamo tak, ako to...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopírovanie a vkladanie v Navigatore</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">O</span>bsah</a>
+    <a href="../install/index.html"><span class="hot">I</span>nštalácia</a>
+    <a href="../dev/guides/sk/index.html"><span class="hot">P</span>ríručky</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="clipboard.html" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové písmo s pevnou šírkou</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Pomocník Navigatora</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Súbory a adresáre</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panely</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operácie so súbormi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archívy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Porovnávanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Stromy adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Iné miesta než disk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Práca ako root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Pripojenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Prezeranie a úprava súborov</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Prehliadač</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrá</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Práca s Navigatorom</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Príkazový riadok a konzola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Spustenie Navigatora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okná</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialógové okná</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopírovanie a vkladanie</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#r%C3%BDchly-%C5%A1tart">Rýchly štart</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kl%C3%A1vesy">Klávesy</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#my%C5%A1-a-prim%C3%A1rny-v%C3%BDber">Myš a primárny výber</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#vlastn%C3%A9-vkladanie-termin%C3%A1lu">Vlastné vkladanie terminálu</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nastavenie-pou%C5%BE%C3%ADva%C5%A5-syst%C3%A9mov%C3%BA-schr%C3%A1nku">Nastavenie „Používať systémovú schránku“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pozn%C3%A1mky-k-termin%C3%A1lom">Poznámky k terminálom</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bez-n%C3%A1stroja-pre-schr%C3%A1nku">Bez nástroja pre schránku</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#na-vzdialenom-serveri-cez-ssh">Na vzdialenom serveri cez ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#rie%C5%A1enie-probl%C3%A9mov">Riešenie problémov</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#zmena-kl%C3%A1vesov">Zmena klávesov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Nastavenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klávesy a farby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Používateľská ponuka a asociácie súborov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Zásuvné moduly</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Nástroje</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulačka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Nástroje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Hra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Pomoc k pomoci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Zásuvné moduly</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Jazykové servery</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Klient API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Klient IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Náhľad vedľa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Služby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Veľkosti adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Zoznam procesov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Šifrovanie</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopírovanie a vkladanie v Navigatore</h1>
+<article>
+<p>Kopírovanie a vkladanie v terminálovom programe nie je také jednoduché, ako sa zdá. Navigator nemá vlastné okno,
+a preto nemôže komunikovať so schránkou vašej pracovnej plochy priamo tak, ako to robí grafický editor. K schránke
+sa dostane dvoma spôsobmi:</p>
+<ul>
+<li><strong>Malý nástroj pre schránku</strong> nainštalovaný vo vašom počítači (<code>xclip</code> alebo <code>xsel</code> na X11, <code>wl-clipboard</code> na
+Waylande). Navigator odovzdá text nástroju a ten ho vloží do schránky. Je to spoľahlivý spôsob.</li>
+<li><strong>Váš terminál.</strong> Navigator môže požiadať terminál, aby text vložil do schránky alebo ho z nej prečítal. Niektoré
+terminály to robia, niektoré sa vás najprv opýtajú a niektoré žiadosť úplne ignorujú.</li>
+</ul>
+<p>Okrem toho si terminály ponechávajú niektoré klávesy pre seba, takže kláves, ktorý v jednom terminále kopíruje,
+nemusí v inom nikdy dorazí k Navigatoru. Táto príručka vysvetľuje, čo funguje kde a ako všetko nastaviť, aby to
+jednoducho fungovalo.</p>
+<h2 id="rýchly-štart">Rýchly štart<a class="anchor" href="#r%C3%BDchly-%C5%A1tart" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Nainštalujte nástroj pre schránku.</strong> Zistite, aký druh relácie pracovnej plochy používate:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Potom nainštalujte príslušný nástroj:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Relácia</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> funguje rovnako dobre ako <code>xclip</code>; stačí vám jeden z nich.</p>
+</li>
+<li>
+<p><strong>V editore používajte Ctrl+C, Ctrl+X a Ctrl+V.</strong> Fungujú vo všetkých doteraz vyskúšaných termináloch.</p>
+</li>
+<li>
+<p><strong>Ak používate Ghostty</strong>, pridajte tieto riadky do <code>~/.config/ghostty/config</code> (alebo <code>config.ghostty</code>) a
+Ghostty znova spustite:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>To je všetko, čo väčšina ľudí potrebuje. Zvyšok príručky sú podrobnosti. Spúšťate Navigator na serveri cez ssh?
+Pozrite si <a href="#na-vzdialenom-serveri-cez-ssh">Na vzdialenom serveri cez ssh</a>.</p>
+<h2 id="klávesy">Klávesy<a class="anchor" href="#kl%C3%A1vesy" aria-hidden="true">§</a></h2>
+<p>Klávesy závisia od toho, kde v Navigatore práve ste.</p>
+<h3 id="v-editore-f4">V editore (F4)<a class="anchor" href="#v-editore-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Akcia</th>
+<th>Kláves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopírovať</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins alebo Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Vystrihnúť</td>
+<td><strong>Ctrl+X</strong>, Shift+Del alebo Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Vložiť</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins alebo Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Odstrániť označený blok bez kopírovania</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Všetky štyri sú aj na začiatku ponuky <strong>Editor</strong> (na lište ponúk, kým je aktívny editor).</p>
+<p>Kopírovanie a vystrihnutie pôsobia na označený blok. Blok označíte tak, že pri pohybe kurzora držíte Shift, alebo
+ho myšou vyberiete ťahaním.</p>
+<p>Sady klávesov sú tri, pretože žiadna jediná nefunguje všade:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> sú pôvodné klávesy DOS Navigatora. Niektoré terminály si Ctrl+Ins a
+Shift+Ins ponechávajú pre seba (pozrite <a href="#pozn%C3%A1mky-k-termin%C3%A1lom">Poznámky k terminálom</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> sú klávesy, aké používa každý iný program.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> sú záložná sada pre prípad, že váš terminál alebo pracovná plocha
+zaberá obe ostatné.</li>
+</ul>
+<blockquote>
+<p><strong>Prichádzate z DOS Navigatora?</strong> Jeho editor používal Ctrl+C, Ctrl+X a Ctrl+V na Page Down, kurzor nadol a
+prepínanie vkladania/prepisovania (klávesy WordStar). Navigator ich namiesto toho používa pre schránku. PgDn, Down
+a Ins tieto úlohy plnia naďalej. Ani ostatné klávesy WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S a tak ďalej) nie
+sú predvolene priradené; načítajte <code>keybindings_wordstar.ini</code> cez Možnosti &gt; Konfigurácia &gt; Klávesové skratky &gt;
+Načítať, aby ste ich dostali späť, alebo <code>keybindings_dn151.ini</code>, aby ste dostali aj Ctrl+C/X/V z DN.</p>
+</blockquote>
+<h3 id="vo-vstupných-riadkoch-dialógov-a-na-príkazovom-riadku">Vo vstupných riadkoch dialógov a na príkazovom riadku<a class="anchor" href="#vo-vstupn%C3%BDch-riadkoch-dial%C3%B3gov-a-na-pr%C3%ADkazovom-riadku" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Akcia</th>
+<th>Kláves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopírovať</td>
+<td>Ctrl+Ins: skopíruje výber, alebo celý riadok, ak nie je nič vybrané. Ctrl+C skopíruje výber.</td>
+</tr>
+<tr>
+<td>Vystrihnúť</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Vložiť</td>
+<td>Shift+Ins alebo Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Text v riadku vyberiete tak, že pri pohybe kurzora držíte Shift, alebo ťaháte myšou.</p>
+<p>Na príkazovom riadku pod panelmi <strong>Ctrl+E a Ctrl+X prechádzajú históriou príkazov späť a dopredu</strong>, takže Ctrl+X tam
+nevystrihuje.</p>
+<h3 id="v-konzole-ctrlo">V konzole (Ctrl+O)<a class="anchor" href="#v-konzole-ctrlo" aria-hidden="true">§</a></h3>
+<p>Text vyberiete ťahaním myšou, alebo dvojitým kliknutím na slovo. Potom:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Akcia</th>
+<th>Kláves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopírovať</td>
+<td>Ctrl+Ins, alebo Ctrl+C, keď nebeží žiadny program</td>
+</tr>
+<tr>
+<td>Vložiť</td>
+<td>Vlastný kláves terminálu na vkladanie (zvyčajne Ctrl+Shift+V), alebo kliknutie stredným tlačidlom</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Keď v konzole beží program, Ctrl+C ide tomuto programu (zvyčajne ho zastaví), ako by ste čakali. Text, ktorý
+vložíte, ide takisto bežiacemu programu.</p>
+<h3 id="ďalšie-spôsoby-kopírovania">Ďalšie spôsoby kopírovania<a class="anchor" href="#%C4%8Fal%C5%A1ie-sp%C3%B4soby-kop%C3%ADrovania" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulačka</strong>: tlačidlo <em>Kopírovať</em> (Classic) a <em>Kalkulačka &gt; Kopírovať</em> (každá podoba) vložia výsledok do
+schránky.</li>
+<li><strong>Snímač obrazovky</strong> (Alt+Shift+Ins): oblasť presúvajte a meňte jej veľkosť šípkami a Shift+šípkami, potom
+stlačte Enter, čím sa táto časť obrazovky skopíruje ako text -- alebo oblasť vytiahnite myšou a skopíruje sa po
+uvoľnení tlačidla. Esc alebo kliknutie pravým tlačidlom skončí bez kopírovania.</li>
+<li><strong>Súčet stĺpca</strong> (Alt+Ins v editore so zapnutými zvislými blokmi): sčíta čísla v označenom stĺpci a súčet vloží
+do schránky.</li>
+</ul>
+<h2 id="myš-a-primárny-výber">Myš a primárny výber<a class="anchor" href="#my%C5%A1-a-prim%C3%A1rny-v%C3%BDber" aria-hidden="true">§</a></h2>
+<p>V Linuxe sú v skutočnosti dve schránky:</p>
+<ul>
+<li><strong>schránka</strong>, ktorú napĺňa Kopírovať a číta Vložiť;</li>
+<li><strong>primárny výber</strong>, ktorý sa naplní samotným výberom textu a vkladá sa stredným tlačidlom myši.</li>
+</ul>
+<p>Navigator sa riadi rovnakou konvenciou. Keď ťaháte myšou cez text v editore, v konzole alebo vo vstupnom riadku,
+stane sa primárnym výberom a <strong>kliknutie stredným tlačidlom</strong> vloží primárny výber. <strong>Dvojité kliknutie</strong> vyberie
+slovo.</p>
+<p>Keďže Navigator používa myš sám, vlastný výber myšou v termináli je mimo dosahu, kým Navigator beží. Ak ho
+chcete aj tak použiť (na výber textu spôsobom terminálu alebo na jeho ponuku pravého tlačidla), pri ťahaní alebo
+kliknutí <strong>držte Shift</strong>. Vo väčšine terminálov to funguje.</p>
+<h2 id="vlastné-vkladanie-terminálu">Vlastné vkladanie terminálu<a class="anchor" href="#vlastn%C3%A9-vkladanie-termin%C3%A1lu" aria-hidden="true">§</a></h2>
+<p>Váš terminál má vlastný kláves na vkladanie, zvyčajne <strong>Ctrl+Shift+V</strong>, a položku Paste vo svojej ponuke. Toto
+vkladanie robí terminál: napíše obsah schránky pracovnej plochy do Navigatora, akoby ste ho napísali vy. Funguje
+bez ohľadu na nastavenia Navigatora a bez ohľadu na to, či je nainštalovaný nástroj pre schránku.</p>
+<p>Preto môže vkladanie textu skopírovaného v inom programe fungovať bezchybne, zatiaľ čo kopírovanie <em>z</em> Navigatora
+nie: prvý smer je vecou terminálu, druhý Navigatora.</p>
+<h2 id="nastavenie-používať-systémovú-schránku">Nastavenie „Používať systémovú schránku“<a class="anchor" href="#nastavenie-pou%C5%BE%C3%ADva%C5%A5-syst%C3%A9mov%C3%BA-schr%C3%A1nku" aria-hidden="true">§</a></h2>
+<p><strong>Možnosti &gt; Konfigurácia &gt; Nastavenie systému &gt; Používať systémovú schránku</strong></p>
+<ul>
+<li><strong>Zapnuté</strong> (predvolené): Kopírovať vloží text do schránky vašej pracovnej plochy, aby ho mohli vložiť iné
+programy, a Vložiť číta schránku pracovnej plochy.</li>
+<li><strong>Vypnuté</strong>: Navigator si vedie vlastnú súkromnú schránku, ako to robil DOS Navigator. Nič, čo skopírujete,
+Navigator neopustí. Vlastné vkladanie terminálu (Ctrl+Shift+V) naďalej prináša to, čo je v schránke pracovnej
+plochy.</li>
+</ul>
+<p>Navigator si vždy ponecháva vlastnú kópiu toho, čo ste naposledy skopírovali, nech je toto nastavené akokoľvek.</p>
+<h2 id="poznámky-k-terminálom">Poznámky k terminálom<a class="anchor" href="#pozn%C3%A1mky-k-termin%C3%A1lom" aria-hidden="true">§</a></h2>
+<p>Niektoré terminály si ponechávajú klávesy pre seba skôr, než ich Navigator vôbec uvidí, a líšia sa tým, či
+programu dovolia používať schránku.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminál</th>
+<th>Berie pre seba</th>
+<th>Dovolí Navigatoru schránku</th>
+<th>Čo robiť</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopírovanie: áno. Vkladanie: najprv sa opýta</td>
+<td>Zrušte priradenie klávesov (nižšie)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nedá sa zmeniť)</td>
+<td>Nie</td>
+<td>Nainštalujte nástroj pre schránku; používajte Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm a ďalšie terminály JetBrains</strong></td>
+<td>–</td>
+<td>Nie</td>
+<td>Nainštalujte nástroj pre schránku</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty predvolene používa <strong>Ctrl+Ins</strong> na kopírovanie vlastného výberu a <strong>Shift+Ins</strong> na vloženie primárneho
+výberu, takže tieto klávesy k Navigatoru nikdy nedorazia. Na posúvanie používa aj Shift+PgUp, Shift+PgDn,
+Shift+Home a Shift+End, ktoré editor potrebuje na označovanie textu. Pridajte toto do konfiguračného súboru
+Ghostty a Ghostty znova spustite (zatvorte každé okno; nová karta nestačí):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>V samotnom Ghostty môžete kopírovať a vkladať naďalej pomocou Ctrl+Shift+C a Ctrl+Shift+V.</p>
+<p>Ghostty žiada o povolenie, kým program smie schránku <em>čítať</em>. Ak nemáte nainštalovaný nástroj pre schránku,
+Navigator na vašu odpoveď nečaká a vloží svoju poslednú kópiu. Ak chcete, aby Navigator mohol schránku čítať bez
+pýtania, pridajte:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ak chcete vidieť, ktoré klávesy Ghostty viaže, spustite <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Všetky tieto terminály sú postavené na rovnakej knižnici (VTE), ktorá si <strong>Ctrl+Ins</strong> (kopírovať) a <strong>Shift+Ins</strong>
+(vložiť primárny výber) obsluhuje sama. Nastavenie, ktoré by tieto klávesy vrátilo, neexistuje, preto namiesto nich
+používajte <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (alebo Ctrl+Alt+C / X / V).</p>
+<p>Ignorujú aj žiadosti programu o použitie schránky, takže na kopírovanie z Navigatora je <strong>nástroj pre schránku
+nevyhnutný</strong>.</p>
+<p>V <strong>xfce4-terminal</strong> navyše otvorte <em>Edit &gt; Preferences &gt; Advanced</em> a zapnite <strong>Disable all menu access keys</strong> a
+<strong>Disable menu shortcut key</strong>. Inak terminál otvára vlastné ponuky na Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H a
+F10, ktoré používa Navigator. S schránkou to nesúvisí, no je to ďalšia vec, na ktorú by ste narazili.</p>
+<h3 id="pycharm-a-ďalšie-ide-od-jetbrains">PyCharm a ďalšie IDE od JetBrains<a class="anchor" href="#pycharm-a-%C4%8Fal%C5%A1ie-ide-od-jetbrains" aria-hidden="true">§</a></h3>
+<p>Vstavaný terminál ignoruje žiadosti programu o použitie schránky, preto nainštalujte nástroj pre schránku. Pri
+vypnutej voľbe <em>Používať systémovú schránku</em> funguje kopírovanie a vkladanie vnútri Navigatora aj bez neho.</p>
+<h2 id="bez-nástroja-pre-schránku">Bez nástroja pre schránku<a class="anchor" href="#bez-n%C3%A1stroja-pre-schr%C3%A1nku" aria-hidden="true">§</a></h2>
+<p>Navigator funguje aj bez nainštalovaného nástroja pre schránku:</p>
+<ul>
+<li>Kopírovanie a vkladanie <strong>vnútri Navigatora</strong> funguje. Keď sa schránka pracovnej plochy nedá prečítať, Navigator
+vloží svoju poslednú kópiu. Prvýkrát, keď sa to stane, správa navrhne nainštalovať nástroj pre schránku.</li>
+<li>Kopírovanie <strong>z Navigatora</strong> do iných programov funguje, len ak terminál žiadosť prijme (Ghostty áno;
+xfce4-terminal, GNOME Terminal a PyCharm nie).</li>
+<li>Vkladanie <strong>do Navigatora</strong> z iných programov funguje vždy pomocou vlastného klávesu terminálu na vkladanie
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Háčik je v tom, že Vložiť v Navigatore potom môže vložiť to, čo <em>ste naposledy skopírovali v Navigatore</em>, nie to, čo
+ste odvtedy skopírovali v inom programe.</p>
+<h2 id="na-vzdialenom-serveri-cez-ssh">Na vzdialenom serveri cez ssh<a class="anchor" href="#na-vzdialenom-serveri-cez-ssh" aria-hidden="true">§</a></h2>
+<p>Keď spúšťate Navigator na inom počítači cez ssh, Navigator beží <em>tam</em>, ale schránka, ktorú chcete, je na <em>vašom</em>
+počítači. Nástroj pre schránku na serveri sám nepomôže: server nemá pracovnú plochu, takže <code>xclip</code> tam nemá kam
+text vložiť. Priepasť možno preklenúť tromi spôsobmi a môžete použiť aj viac než jeden.</p>
+<p><strong>Kopírovanie a vkladanie vnútri Navigatora funguje vždy</strong>, nech nastavíte čokoľvek. Keď schránka na vašom počítači
+nie je dostupná, Navigator vloží svoju poslednú kópiu.</p>
+<h3 id="vkladanie-dovnútra-kláves-terminálu-na-vkladanie">Vkladanie dovnútra: kláves terminálu na vkladanie<a class="anchor" href="#vkladanie-dovn%C3%BAtra-kl%C3%A1ves-termin%C3%A1lu-na-vkladanie" aria-hidden="true">§</a></h3>
+<p>Vlastné vkladanie vášho terminálu (zvyčajne <strong>Ctrl+Shift+V</strong>, alebo jeho ponuka) napíše obsah vašej lokálnej
+schránky do relácie ssh. Nepotrebuje žiadne nastavenie a je to najrýchlejší spôsob, ako priniesť text z vášho
+počítača, keďže nič nemusí cestovať späť po schránku. Vlastné klávesy Navigatora na vkladanie sú potrebné len pre
+text, ktorý ste skopírovali vnútri Navigatora.</p>
+<h3 id="kopírovanie-von-váš-terminál-osc-52">Kopírovanie von: váš terminál (OSC 52)<a class="anchor" href="#kop%C3%ADrovanie-von-v%C3%A1%C5%A1-termin%C3%A1l-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator žiada váš lokálny terminál, aby skopírovaný text vložil do vašej schránky, pomocou vlastnosti terminálu
+nazývanej OSC 52. Žiadosť putuje spojením ssh ako každý iný výstup, takže na serveri nepotrebuje nič. Či
+funguje, závisí od vášho <strong>lokálneho</strong> terminálu:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminál</th>
+<th>Kopírovanie von</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Funguje</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Funguje (<code>clipboard_control</code> musí povoľovať <code>write-clipboard</code>, ako predvolene povoľuje)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Funguje (<code>osc52</code> v <code>[terminal]</code> nesmie byť <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nepodporované; použite preposielanie X11 (nižšie)</td>
+</tr>
+<tr>
+<td>PyCharm a ďalšie terminály JetBrains</td>
+<td>Nepodporované</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ak chcete svoj terminál vyskúšať bez Navigatora, spustite toto na serveri a potom vložte na svojom počítači:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Ak <code>hello</code> dorazí, funguje aj kopírovanie z Navigatora. Ak nie, váš terminál ignoruje OSC 52.</p>
+<p>OSC 52 môže schránku aj <em>čítať</em>, ale väčšina terminálov to odmieta alebo sa najprv opýta, preto na vkladanie
+dovnútra používajte kláves terminálu na vkladanie.</p>
+<h3 id="oba-smery-preposielanie-x11">Oba smery: preposielanie X11<a class="anchor" href="#oba-smery-preposielanie-x11" aria-hidden="true">§</a></h3>
+<p>ssh dokáže prenášať spojenia X11 zo servera späť na váš počítač. Server potom dostane <code>DISPLAY</code>, ktorý vedie na
+vašu pracovnú plochu, a nástroj Navigatora pre schránku na serveri sa dostane k <strong>vašej</strong> schránke, na kopírovanie
+aj vkladanie, bez ohľadu na to, čo váš terminál podporuje.</p>
+<p>Potrebujete:</p>
+<ul>
+<li><strong>Na svojom počítači</strong>: server X. Má ho každá pracovná plocha X11; na Waylande túto úlohu plní XWayland a
+schránku zdieľa s programami Waylandu.</li>
+<li><strong>Na serveri</strong>: <code>xclip</code> (alebo <code>xsel</code>) a <code>xauth</code> (<code>sudo apt install xclip xauth</code>, alebo <code>sudo dnf install xclip xorg-x11-xauth</code>) a <code>X11Forwarding yes</code> v <code>/etc/ssh/sshd_config</code>, čo väčšina distribúcií už nastavuje.
+Overíte to pomocou <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Potom sa pripojte s <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Prvýkrát sa môže zobraziť <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. To je neškodné: <code>xauth</code>
+súbor vytvorí a správa sa už nevráti. Ako overiť, že to funguje:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Navigator spustite z tej istej relácie so zapnutým <em>Používať systémovú schránku</em>. Ak chcete preposielať X11 pri
+každom pripojení k tomuto serveru, pridajte toto do <code>~/.ssh/config</code> na svojom počítači:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Čo treba vedieť:</p>
+<ul>
+<li><strong>Bezpečnosť.</strong> <code>-Y</code> dôveruje serveru vašu reláciu X: program na ňom alebo ktokoľvek s právami root tam môže
+čítať vaše stlačenia klávesov, obrazovku a schránku, kým ste pripojení. Používajte ho len so servermi, ktorým
+dôverujete. Obyčajné <code>-X</code> server obmedzí, ale obmedzenie môže zabrániť aj tomu, aby <code>xclip</code> čítal vašu schránku,
+takže vkladanie nemusí fungovať.</li>
+<li><strong>Vkladanie má krátke oneskorenie.</strong> Každé vloženie v Navigatore spustí na serveri <code>xclip</code>, ktorý načíta vašu
+schránku cez sieť. Niekoľko stoviek milisekúnd je cez internet normálne. Kláves terminálu na vkladanie sa tejto
+okľuke vyhne. Ak načítanie trvá dlhšie ako 2 sekundy, Navigator to vzdá a vloží svoju poslednú kópiu.</li>
+<li><strong>Kópia môže po odpojení zmiznúť.</strong> <code>xclip</code> obsluhuje skopírovaný text zo servera, takže ho vložte niekam na
+svojom počítači skôr, než sa odhlásite, ak ho potrebujete aj potom.</li>
+</ul>
+<h3 id="v-tmux-alebo-screen">V tmux alebo screen<a class="anchor" href="#v-tmux-alebo-screen" aria-hidden="true">§</a></h3>
+<p>V <strong>tmux</strong> nechajte tmux posielať žiadosti o kopírovanie OSC 52 ďalej vášmu terminálu tak, že do <code>~/.tmux.conf</code>
+pridáte:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Preposielanie X11 funguje v tmux, pokiaľ bola relácia tmux spustená z relácie ssh s preposielaním. Skôr vytvorená
+relácia alebo relácia pripojená znova z nového spojenia si ponecháva starý <code>DISPLAY</code>. Spustite tam <code>export DISPLAY=...</code> s novou hodnotou, alebo spustite Navigator v novom okne tmux.</p>
+<p>Ak terminál pri kopírovaní vypisuje nezmysly, cestu cez terminál môžete vypnúť spustením Navigatora s
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="riešenie-problémov">Riešenie problémov<a class="anchor" href="#rie%C5%A1enie-probl%C3%A9mov" aria-hidden="true">§</a></h2>
+<p><strong>Kopírovanie nerobí nič, alebo text nedorazí do iných programov.</strong>
+Nie je nainštalovaný nástroj pre schránku a váš terminál ignoruje žiadosť Navigatora. Nainštalujte <code>xclip</code> alebo
+<code>wl-clipboard</code> (pozrite <a href="#r%C3%BDchly-%C5%A1tart">Rýchly štart</a>).</p>
+<p><strong>Vkladanie vloží starý text, nie to, čo som práve skopíroval v inom programe.</strong>
+Navigator nemohol prečítať schránku pracovnej plochy a použil svoju poslednú kópiu. Nainštalujte nástroj pre
+schránku. V Ghostty môžete nastaviť aj <code>clipboard-read = allow</code>. Dovtedy používajte kláves terminálu na vkladanie
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins vkladá niečo iné než Ctrl+V.</strong>
+Váš terminál zachytil Shift+Ins a vložil <em>primárny výber</em> (text, ktorý ste naposledy kdekoľvek zvýraznili) namiesto
+schránky. V Ghostty zrušte priradenie, ako je uvedené vyššie. V xfce4-terminal a GNOME Terminal používajte Ctrl+V.</p>
+<p><strong>Kláves nerobí vôbec nič.</strong>
+Váš terminál alebo pracovná plocha si ten kláves pravdepodobne ponecháva. Zo zdrojového adresára Navigatora si
+môžete pozrieť, čo skutočne dorazí:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Stlačte kláves. Ak sa nevypíše nič, terminál si ho ponechal. Dvojitým stlačením <code>q</code> skončíte. Použite iný z vyššie
+uvedených klávesov, alebo si priraďte vlastný (nasledujúca časť).</p>
+<p><strong>Cez ssh sa skopírovaný text nikdy nedostane do môjho počítača.</strong>
+Server nemá pracovnú plochu a váš lokálny terminál ignoruje OSC 52. Použite preposielanie X11 (<code>ssh -Y</code>), alebo
+terminál, ktorý OSC 52 podporuje; pozrite <a href="#na-vzdialenom-serveri-cez-ssh">Na vzdialenom serveri cez ssh</a>.</p>
+<p><strong>Cez ssh trvá vkladanie chvíľu.</strong>
+Pri preposielaní X11 každé vloženie načítava vašu schránku cez sieť. Pre text z vášho počítača používajte kláves
+terminálu na vkladanie (Ctrl+Shift+V); okľuku nepotrebuje.</p>
+<p><strong>V jednom termináli to funguje a v inom nie.</strong>
+To je očakávané. Pozrite si ten terminál v časti <a href="#pozn%C3%A1mky-k-termin%C3%A1lom">Poznámky k terminálom</a>.</p>
+<h2 id="zmena-klávesov">Zmena klávesov<a class="anchor" href="#zmena-kl%C3%A1vesov" aria-hidden="true">§</a></h2>
+<p>Každý kláves môžete zmeniť v <strong>Možnosti &gt; Konfigurácia &gt; Klávesové skratky</strong>, alebo v
+<code>~/.config/navigator/keybindings.ini</code>. Príkaz môže mať viac klávesov oddelených čiarkami:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Kláves môže patriť len jednému príkazu na tom istom mieste. Ak chcete v editore dať Ctrl+C niečomu inému, najprv
+ho odoberte príkazu <code>clipboard_copy</code>.</p>
+<p>Navigator súbor pri prvom spustení zapíše so všetkými predvolenými hodnotami a ponecháva to, čo je v ňom zapísané.
+Ak je váš súbor starší než zmena predvolených hodnôt, ponechá vaše staré klávesy. Vyberte príkaz v dialógu
+Klávesové skratky a stlačením <strong>Predvolené</strong> vezmite nové.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Inštalácia</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Predchádzajúca</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Nasledujúca</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sk/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

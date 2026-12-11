@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.database - Navigator</title>
+<meta name="description" content="Source: navkit/database.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/database.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.database</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html" aria-current="page">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.database</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/database.py" rel="noopener" class="external"><code>navkit/database.py</code></a></p>
+<p>The one database: SQLite, a model per table, and a schema checked only when it changed.</p>
+<p>What Navigator remembers between runs and that is not a setting -- input-line
+histories now, bookmarks and positions later -- lives in one SQLite file, opened
+once by whoever owns the command line (<a href="#database-1"><code>DATABASE</code></a>, the way
+<a href="../navml/history.html#history"><code>navml.history.HISTORY</code></a> and <code>navigator.settings.SETTINGS</code> are the one
+store of theirs).  Until something opens a file it is <code>:memory:</code>, which is
+what keeps a test, or an application constructed without <code>main()</code>, off the
+disk.</p>
+<p><strong>A model is a class, usually generated.</strong>  A <code>.nml</code> document whose root
+extends <a href="#model"><code>Model</code></a> declares fields rather than children, and <code>navml build</code>
+writes the class with everything this module needs already computed: the
+fields, the statements that create the table (<a href="#ddl_for"><code>ddl_for()</code></a>) and their
+fingerprint (<a href="#fingerprint"><code>fingerprint()</code></a>).  A handler then talks to the table through
+the class alone -- <code>HistoryEntry.where(list_id=&quot;copy&quot;).order(&quot;-seq&quot;)</code> -- with
+no session, engine or connection in sight.</p>
+<p><strong>The schema is examined only when it changed.</strong>  Every fingerprint the file
+has been migrated to is kept in one small table, <code>_navml_schema</code>, read whole
+when the file is opened.  The first time a model touches the database its own
+fingerprint is compared with that one row; a match costs a dictionary lookup
+and the model is never asked again in this process, so a file that is up to
+date is opened with one <code>SELECT</code> and no <code>PRAGMA table_info</code> at all.  A
+mismatch -- a first run, a new field, a newer or older Navigator having been
+there -- migrates that one table under <code>BEGIN IMMEDIATE</code> and records the new
+fingerprint.  A model never imported costs nothing.</p>
+<p><strong>A migration diffs against the live table, not the old fingerprint</strong>, so it
+never needs to know which version wrote the file: a missing table is created,
+a missing column added, the indexes recreated, and only a column whose
+definition changed, or one a model names in <code>__dropped__</code>, makes the table be
+rebuilt.  A column the model does not mention is kept, which is what lets an
+older Navigator open a newer file: every field has a default, so a row inserted
+without the newer columns is still a valid row.</p>
+<p>Writes are synchronous and committed one call at a time.  They are small and
+bounded, in WAL mode, and run on the loop for the reason <code>SETTINGS.save</code>
+does; anything bulky belongs on a thread, the way file operations go.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="databaseerror"><code>DatabaseError</code><a class="anchor" href="#databaseerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DatabaseError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>A model or a query asked for something its table cannot answer.</p>
+<h3 id="codec"><code>Codec</code><a class="anchor" href="#codec" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Codec</span>
+</code></pre>
+<p>How one Python type is stored: its column type, its zero, both directions.</p>
+<h4 id="codecsql"><code>Codec.sql</code><a class="anchor" href="#codecsql" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sql</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="codecencode"><code>Codec.encode</code><a class="anchor" href="#codecencode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">encode</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="codecdecode"><code>Codec.decode</code><a class="anchor" href="#codecdecode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">decode</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="codeczero"><code>Codec.zero</code><a class="anchor" href="#codeczero" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">zero</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The value a field of this type defaults to when it names none, or
+<code>_NO_ZERO</code> for a type that has no natural empty value.</p>
+<h3 id="field"><code>Field</code><a class="anchor" href="#field" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Field</span>
+</code></pre>
+<p>One column: its name, the Python type it holds, and its default.</p>
+<p><code>null</code> is whether <code>None</code> is a value it may hold; a field that is not
+nullable is <code>NOT NULL</code> with its default as the column's <code>DEFAULT</code>, which
+is what keeps a row inserted by an older model -- one that never heard of
+this field -- a valid row.</p>
+<h4 id="fieldname"><code>Field.name</code><a class="anchor" href="#fieldname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="fieldtype"><code>Field.type</code><a class="anchor" href="#fieldtype" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">type</span><span class="p">:</span> <span class="nb">type</span>
+</code></pre>
+<h4 id="fielddefault"><code>Field.default</code><a class="anchor" href="#fielddefault" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="fieldnull"><code>Field.null</code><a class="anchor" href="#fieldnull" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">null</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="fieldcodec"><code>Field.codec</code><a class="anchor" href="#fieldcodec" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">codec</span><span class="p">:</span> <span class="n">Codec</span>
+</code></pre>
+<p>The <a href="#codec"><code>Codec</code></a> for this field's type.</p>
+<h4 id="fieldencode"><code>Field.encode()</code><a class="anchor" href="#fieldencode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>value</em> as the column stores it; None stays None.</p>
+<h4 id="fielddecode"><code>Field.decode()</code><a class="anchor" href="#fielddecode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A stored <em>value</em> back as the field's type; None stays None.</p>
+<h4 id="fieldcolumn"><code>Field.column()</code><a class="anchor" href="#fieldcolumn" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">column</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The column definition, as <code>CREATE TABLE</code> and <code>ADD COLUMN</code> take it.</p>
+<h3 id="index"><code>Index</code><a class="anchor" href="#index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Index</span>
+</code></pre>
+<p><code>CREATE [UNIQUE] INDEX</code>: a name of its own, and the columns it covers.</p>
+<h4 id="indexname"><code>Index.name</code><a class="anchor" href="#indexname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="indexcolumns"><code>Index.columns</code><a class="anchor" href="#indexcolumns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">columns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="indexunique"><code>Index.unique</code><a class="anchor" href="#indexunique" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">unique</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="database"><code>Database</code><a class="anchor" href="#database" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Database</span>
+</code></pre>
+<p>One SQLite connection and the fingerprints its tables are migrated to.</p>
+<h4 id="database__init__"><code>Database.__init__()</code><a class="anchor" href="#database__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="databaseopen"><code>Database.open()</code><a class="anchor" href="#databaseopen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="o">=</span><span class="s1">':memory:'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Connect to <em>path</em>, creating it if needed, closing whatever was open.</p>
+<p>Raises <code>sqlite3.Error</code> (or <code>OSError</code> for the directory)
+when the file cannot be used; the caller decides whether to carry on
+in memory.</p>
+<h4 id="databaseclose"><code>Database.close()</code><a class="anchor" href="#databaseclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Close the connection and forget the path and every schema checked through it.</p>
+<h4 id="databaseconnection"><code>Database.connection</code><a class="anchor" href="#databaseconnection" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">connection</span><span class="p">:</span> <span class="n">sqlite3</span><span class="o">.</span><span class="n">Connection</span>
+</code></pre>
+<p>The open connection, opening <code>:memory:</code> if nothing has been.</p>
+<h4 id="databaseexecute"><code>Database.execute()</code><a class="anchor" href="#databaseexecute" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="n">sql</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">parameters</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="n">sqlite3</span><span class="o">.</span><span class="n">Cursor</span>
+</code></pre>
+<p>Run one statement: the way out when a query is beyond <a href="#query"><code>Query</code></a>.</p>
+<h4 id="databasetransaction"><code>Database.transaction()</code><a class="anchor" href="#databasetransaction" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">transaction</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>Everything inside commits together, or not at all.</p>
+<p><code>BEGIN IMMEDIATE</code> takes the write lock up front, so two processes
+each reading before writing cannot both decide to.  A transaction
+opened inside another is a savepoint of it; one on another thread
+waits for the first to finish.</p>
+<h4 id="database_forget_schemas"><code>Database._forget_schemas()</code><a class="anchor" href="#database_forget_schemas" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_forget_schemas</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Read the fingerprints again, after a rollback may have undone one.</p>
+<h4 id="databaseschema_of"><code>Database.schema_of()</code><a class="anchor" href="#databaseschema_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">schema_of</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The fingerprint <em>table</em> was last migrated to, as read at open.</p>
+<h4 id="databaseensure"><code>Database.ensure()</code><a class="anchor" href="#databaseensure" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ensure</span><span class="p">(</span><span class="n">model</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Model</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make <em>model</em>'s table match it, if it does not already.</p>
+<p>The fast path is the whole point: one set lookup once a model has been
+seen, one dictionary lookup the first time when nothing changed.</p>
+<h4 id="database_migrate"><code>Database._migrate()</code><a class="anchor" href="#database_migrate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_migrate</span><span class="p">(</span><span class="n">model</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Model</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Migrate under the write lock, unless another process just did.</p>
+<p>Inside a caller's transaction this is only a savepoint of it, and a
+rollback takes the table with it: <a href="#databasetransaction"><code>transaction()</code></a> forgets the
+caches when that happens, so they are never left claiming a table
+that is not there.</p>
+<h3 id="query"><code>Query</code><a class="anchor" href="#query" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Query</span><span class="p">(</span><span class="n">Generic</span><span class="p">[</span><span class="n">M</span><span class="p">])</span>
+</code></pre>
+<p>A <code>SELECT</code> being described: immutable, run when iterated.</p>
+<p><code>where</code> takes <code>field=value</code> for equality and <code>field__op=value</code> for the
+rest (<code>lt le gt ge ne like in</code>); <code>None</code> compares with <code>IS</code>.  Names are
+checked against the model and every value is a parameter, so nothing a
+caller passes is ever spliced into the SQL.</p>
+<h4 id="query__init__"><code>Query.__init__()</code><a class="anchor" href="#query__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">model</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">M</span><span class="p">],</span> <span class="n">where</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">parameters</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">order</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="querywhere"><code>Query.where()</code><a class="anchor" href="#querywhere" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">where</span><span class="p">(</span><span class="o">**</span><span class="n">conditions</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>A copy narrowed by <em>conditions</em>, ANDed with the ones already there (the operators are in
+the class's description); an empty <code>__in</code> list matches nothing.</p>
+<h4 id="queryorder"><code>Query.order()</code><a class="anchor" href="#queryorder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">order</span><span class="p">(</span><span class="o">*</span><span class="n">names</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>Sort by <em>names</em>; a leading <code>-</code> sorts that one descending.</p>
+<h4 id="querylimit"><code>Query.limit()</code><a class="anchor" href="#querylimit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">limit</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>A copy that returns at most <em>count</em> rows.</p>
+<h4 id="queryoffset"><code>Query.offset()</code><a class="anchor" href="#queryoffset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">offset</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>A copy that skips the first <em>count</em> rows.</p>
+<h4 id="queryall"><code>Query.all()</code><a class="anchor" href="#queryall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>Every matching row, as a list of models.</p>
+<h4 id="queryfirst"><code>Query.first()</code><a class="anchor" href="#queryfirst" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">first</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">M</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The first matching row, or None.</p>
+<h4 id="querycount"><code>Query.count()</code><a class="anchor" href="#querycount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">count</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many rows match, honouring a limit or offset.</p>
+<h4 id="queryexists"><code>Query.exists()</code><a class="anchor" href="#queryexists" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">exists</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether any row matches.</p>
+<h4 id="queryvalues"><code>Query.values()</code><a class="anchor" href="#queryvalues" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">values</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>One column of every row, decoded.</p>
+<h4 id="querydelete"><code>Query.delete()</code><a class="anchor" href="#querydelete" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">delete</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Delete every row this query selects; how many there were.</p>
+<h4 id="queryupdate"><code>Query.update()</code><a class="anchor" href="#queryupdate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Set <em>values</em> on every row this query selects; how many there were.</p>
+<h3 id="model"><code>Model</code><a class="anchor" href="#model" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Model</span>
+</code></pre>
+<p>A row of a table, and through its class the table itself.</p>
+<p>Generated from markup, normally: the build fills the class attributes
+below.  The instance is plain -- an attribute per field and <code>id</code> -- so a
+hand-written half may add methods and properties freely.</p>
+<h4 id="model__table__"><code>Model.__table__</code><a class="anchor" href="#model__table__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__table__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>The table the rows live in.</p>
+<h4 id="model__fields__"><code>Model.__fields__</code><a class="anchor" href="#model__fields__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__fields__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Field</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Every declared field, in the order the document gives them.</p>
+<h4 id="model__indexes__"><code>Model.__indexes__</code><a class="anchor" href="#model__indexes__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__indexes__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Index</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p><code>index</code> and <code>unique</code> lines.</p>
+<h4 id="model__dropped__"><code>Model.__dropped__</code><a class="anchor" href="#model__dropped__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__dropped__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Columns a migration removes, by name.</p>
+<h4 id="model__ddl__"><code>Model.__ddl__</code><a class="anchor" href="#model__ddl__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__ddl__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>What <a href="#ddl_for"><code>ddl_for()</code></a> made of the three above.</p>
+<h4 id="model__schema__"><code>Model.__schema__</code><a class="anchor" href="#model__schema__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">__schema__</span><span class="p">:</span> <span class="n">ClassVar</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p><a href="#fingerprint"><code>fingerprint()</code></a> of <a href="#model__ddl__"><code>__ddl__</code></a>, compared with <code>_navml_schema</code>.</p>
+<h4 id="modelid"><code>Model.id</code><a class="anchor" href="#modelid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">id</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="model__init__"><code>Model.__init__()</code><a class="anchor" href="#model__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="modelquery"><code>Model.query()</code><a class="anchor" href="#modelquery" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">query</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>A <a href="#query"><code>Query</code></a> over every row of this model.</p>
+<h4 id="modelwhere"><code>Model.where()</code><a class="anchor" href="#modelwhere" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">where</span><span class="p">(</span><span class="o">**</span><span class="n">conditions</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Query</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>A <a href="#query"><code>Query</code></a> over the rows matching <em>conditions</em> (see <a href="#querywhere"><code>Query.where()</code></a>).</p>
+<h4 id="modelall"><code>Model.all()</code><a class="anchor" href="#modelall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">M</span><span class="p">]</span>
+</code></pre>
+<p>Every row of this model.</p>
+<h4 id="modelget"><code>Model.get()</code><a class="anchor" href="#modelget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="o">**</span><span class="n">conditions</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">M</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The one row matching <em>conditions</em>, or <code>None</code>.</p>
+<h4 id="modelcount"><code>Model.count()</code><a class="anchor" href="#modelcount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">count</span><span class="p">(</span><span class="o">**</span><span class="n">conditions</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many rows match <em>conditions</em>.</p>
+<h4 id="modeldelete_where"><code>Model.delete_where()</code><a class="anchor" href="#modeldelete_where" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">delete_where</span><span class="p">(</span><span class="o">**</span><span class="n">conditions</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Delete the rows matching <em>conditions</em>, returning how many went.</p>
+<h4 id="modelcreate"><code>Model.create()</code><a class="anchor" href="#modelcreate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">M</span>
+</code></pre>
+<p>Insert a row and return it, its <code>id</code> filled in.</p>
+<h4 id="modelupsert"><code>Model.upsert()</code><a class="anchor" href="#modelupsert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">upsert</span><span class="p">(</span><span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">M</span>
+</code></pre>
+<p>Insert a row, or update the one a unique index says it already is.</p>
+<p>The index is the first <code>unique</code> one whose columns <em>values</em> covers.
+Only the fields given are written over an existing row; the rest keep
+what they held, which is how a history entry added again keeps its pin.</p>
+<h4 id="modelsave"><code>Model.save()</code><a class="anchor" href="#modelsave" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">save</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Insert this row, or write it over the one with its <code>id</code>.</p>
+<h4 id="modeldelete"><code>Model.delete()</code><a class="anchor" href="#modeldelete" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">delete</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Delete this row, leaving <code>id</code> None; nothing for one never saved.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="zero_of"><code>zero_of()</code><a class="anchor" href="#zero_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">zero_of</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The default a field of <em>kind</em> has when it names none, or raise.</p>
+<h3 id="create_table"><code>create_table()</code><a class="anchor" href="#create_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">create_table</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fields</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Field</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The <code>CREATE TABLE</code> statement for <em>fields</em>, with the implicit key first.</p>
+<h3 id="index_name"><code>index_name()</code><a class="anchor" href="#index_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index_name</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n">Index</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Index names are per database, so each is prefixed with its table's.</p>
+<h3 id="ddl_for"><code>ddl_for()</code><a class="anchor" href="#ddl_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ddl_for</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fields</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Field</span><span class="p">],</span> <span class="n">indexes</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Index</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Every statement that makes <em>table</em> from nothing, in order.</p>
+<p>The build calls this to write <code>__ddl__</code> and a migration calls it again to
+rebuild, so the two can never disagree about what a model's table is.</p>
+<h3 id="fingerprint"><code>fingerprint()</code><a class="anchor" href="#fingerprint" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fingerprint</span><span class="p">(</span><span class="n">ddl</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">dropped</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <code>_navml_schema</code> records for a model: a hash of its statements.</p>
+<p><code>__dropped__</code> is in it because it changes what a migration does without
+changing a single statement.</p>
+<h3 id="_literal"><code>_literal()</code><a class="anchor" href="#_literal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_literal</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>value</em> as an SQL literal, for a <code>DEFAULT</code> clause, which takes no parameter.</p>
+<h3 id="migrate"><code>migrate()</code><a class="anchor" href="#migrate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">migrate</span><span class="p">(</span><span class="n">database</span><span class="p">:</span> <span class="n">Database</span><span class="p">,</span> <span class="n">model</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Model</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring <em>model</em>'s table in line with it, judged against the live table.</p>
+<p>Called inside a transaction.  Public so a test can watch what it does.</p>
+<h3 id="_same_column"><code>_same_column()</code><a class="anchor" href="#_same_column" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_same_column</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="n">field</span><span class="p">:</span> <span class="n">Field</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Does a <code>PRAGMA table_info</code> row say what <em>field</em> would create?</p>
+<h3 id="_rebuild"><code>_rebuild()</code><a class="anchor" href="#_rebuild" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rebuild</span><span class="p">(</span><span class="n">database</span><span class="p">:</span> <span class="n">Database</span><span class="p">,</span> <span class="n">model</span><span class="p">:</span> <span class="nb">type</span><span class="p">[</span><span class="n">Model</span><span class="p">],</span> <span class="n">live</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>SQLite's own recipe for a change <code>ALTER TABLE</code> cannot make.</p>
+<p>Create the new table beside the old one, copy every column the two share,
+drop the old one and rename the new one into its place.  A live column the
+model does not mention and does not drop is carried over as it was, so a
+newer Navigator's columns survive an older one rebuilding the table.</p>
+<h3 id="_column_from"><code>_column_from()</code><a class="anchor" href="#_column_from" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_column_from</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A column definition recovered from a <code>PRAGMA table_info</code> row.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="schema_table"><code>SCHEMA_TABLE</code><a class="anchor" href="#schema_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCHEMA_TABLE</span> <span class="o">=</span> <span class="s1">'_navml_schema'</span>
+</code></pre>
+<p>The table every fingerprint is kept in, one row per model table.</p>
+<h3 id="key"><code>KEY</code><a class="anchor" href="#key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEY</span> <span class="o">=</span> <span class="s1">'id'</span>
+</code></pre>
+<p>The primary key every table has and no model declares.</p>
+<h3 id="busy_timeout"><code>BUSY_TIMEOUT</code><a class="anchor" href="#busy_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BUSY_TIMEOUT</span> <span class="o">=</span> <span class="mi">2000</span>
+</code></pre>
+<p>How long a writer waits for another process's write to finish, in ms.</p>
+<h3 id="codecs"><code>CODECS</code><a class="anchor" href="#codecs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CODECS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="n">Codec</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="nb">str</span><span class="p">:</span> <span class="n">Codec</span><span class="p">(</span><span class="s1">'TEXT'</span><span class="p">,</span> <span class="n">zero</span><span class="o">=</span><span class="s1">''</span><span class="p">),</span> <span class="nb">int</span><span class="p">:</span> <span class="n">Codec</span><span class="p">(</span><span class="s1">'INTEGER'</span><span class="p">,</span> <span class="n">zero</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span> <span class="nb">float</span><span class="p">:</span> <span class="n">Codec</span><span class="p">(</span><span class="s1">'RE...</span>
+</code></pre>
+<p>Every type a field may hold.  A type absent here is refused by the build.</p>
+<h3 id="database-1"><code>DATABASE</code><a class="anchor" href="#database-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DATABASE</span> <span class="o">=</span> <span class="n">Database</span><span class="p">()</span>
+</code></pre>
+<p>The one database every model uses.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="console.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="events.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/database.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

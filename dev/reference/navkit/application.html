@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.application - Navigator</title>
+<meta name="description" content="Source: navkit/application.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/application.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.application</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html" aria-current="page">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.application</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/application.py" rel="noopener" class="external"><code>navkit/application.py</code></a></p>
+<p>The application object and its event loop.</p>
+<p><a href="#application"><code>Application</code></a> is the only place in navkit that owns an asyncio loop.  It
+wires the terminal's input to an event queue, dispatches events to the widget
+tree, and repaints the screen once per batch of events rather than once per
+event -- so a burst of keystrokes or a fast mouse drag costs a single frame.</p>
+<p>The order within one turn of the loop is fixed: dispatch the whole batch, run
+the reactive effects it queued, then paint.  Effects may change state and so
+must run before the frame is composed; nothing reactive runs during the paint
+itself.</p>
+<p>The methods are split by feature into mixins (<a href="widget.html#mixin"><code>navkit.widget.Mixin</code></a>)
+in <a href="app/index.html"><code>navkit.app</code></a> -- <code>focus</code>, <code>painting</code>, <code>dispatch</code>, <code>input</code> --
+imported just before the class, since each takes what it shares from here.
+What stays here is the state, the lifecycle, the clipboard, failures, holding
+the mouse and <code>enables</code>/<code>checks</code>; the globals the tests patch on this
+module (<code>REPEAT_DELAY</code>, <code>CLIPBOARD_ANSWER_TIMEOUT</code>) are read by these.</p>
+<pre class="code" dir="ltr"><code>class Hello(Application):
+    def on_key(self, event):
+        if event.matches(&quot;f10&quot;, &quot;ctrl+q&quot;):
+            self.exit()
+            return True
+        return False
+
+Hello(root=SomeWidget()).run()
+</code></pre>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="repeat"><code>Repeat</code><a class="anchor" href="#repeat" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Repeat</span>
+</code></pre>
+<p>A callback <a href="#applicationcall_every"><code>Application.call_every()</code></a> runs every <em>seconds</em>.</p>
+<p>Returned rather than hidden so its owner can <a href="#repeatcancel"><code>cancel()</code></a> it -- a widget
+from <a href="widget.html#widgetunmounting"><code>Widget.unmounting()</code></a>, which is the hook that exists for exactly
+this.  Every tick is delivered <strong>through the event queue</strong>, so the callback
+runs inside a batch like any handler: its effects are flushed and one frame
+is painted after it, and an exception it raises goes to
+<a href="#applicationfail"><code>Application.fail()</code></a>, as a handler's does.
+See <em>Timers: through the queue</em> in <code>navkit/DESIGN.md</code>.</p>
+<h4 id="repeat__init__"><code>Repeat.__init__()</code><a class="anchor" href="#repeat__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">seconds</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]],</span> <span class="n">once</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="repeatcancel"><code>Repeat.cancel()</code><a class="anchor" href="#repeatcancel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cancel</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Stop ticking.  Idempotent, and a tick already queued is dropped.</p>
+<h4 id="repeat_arm"><code>Repeat._arm()</code><a class="anchor" href="#repeat_arm" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_arm</span><span class="p">(</span><span class="n">loop</span><span class="p">:</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">AbstractEventLoop</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Start counting from now.  The first tick is one period away.</p>
+<h4 id="repeat_fire"><code>Repeat._fire()</code><a class="anchor" href="#repeat_fire" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fire</span><span class="p">(</span><span class="n">loop</span><span class="p">:</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">AbstractEventLoop</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The loop's timer went off: queue a tick and arm the next one.</p>
+<p>Scheduled against the original start rather than the moment this ran,
+so a slow batch does not push every later tick back.  A loop that fell
+more than a period behind <strong>skips</strong> the slots it missed instead of
+queueing a burst of them -- a clock that was stalled has nothing to
+catch up on.</p>
+<h3 id="mousehold"><code>MouseHold</code><a class="anchor" href="#mousehold" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MouseHold</span>
+</code></pre>
+<p>A held mouse button repeating, <a href="#applicationhold_mouse"><code>Application.hold_mouse()</code></a>'s.</p>
+<p><em>step</em> is awaited as <code>step(x, y, auto)</code> with the pointer's last place in
+the widget's coordinates: <code>auto</code> True for a tick of the clock (TV's
+<code>evMouseAuto</code>), False for a move when <em>moves</em> is set (its
+<code>evMouseMove</code>).  It returning False stops the ticks; the capture stays
+until the release, as DN's loop went on waiting for it.  <em>done</em>, if
+given, is called once when the hold ends, however it ends.</p>
+<h4 id="mousehold__init__"><code>MouseHold.__init__()</code><a class="anchor" href="#mousehold__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">step</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]],</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">delay</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">every</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">moves</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">done</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="mouseholdcancel"><code>MouseHold.cancel()</code><a class="anchor" href="#mouseholdcancel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cancel</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>End the hold: no more ticks or moves, and <em>done</em> called.  Idempotent.</p>
+<h3 id="_threadhook"><code>_ThreadHook</code><a class="anchor" href="#_threadhook" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_ThreadHook</span>
+</code></pre>
+<p><code>threading.excepthook</code> while an application runs: a thread's death
+goes to it (<a href="#application_thread_exception"><code>Application._thread_exception()</code></a>), and once it is gone,
+to the hook that was there before.</p>
+<p>Holds the application weakly.  A <code>Thread</code> keeps the hook in place when
+it was made, so a long-lived worker -- a shared pool's -- started while an
+application ran would otherwise keep that application, and everything it
+built, alive as long as the worker: in a process that runs many (a test
+suite), all of them.</p>
+<h4 id="_threadhook__init__"><code>_ThreadHook.__init__()</code><a class="anchor" href="#_threadhook__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">,</span> <span class="n">previous</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">threading</span><span class="o">.</span><span class="n">ExceptHookArgs</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="_tick"><code>_Tick</code><a class="anchor" href="#_tick" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Tick</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>Internal: one period of a <a href="#repeat"><code>Repeat</code></a> elapsed.</p>
+<p>Private, like the wake, and never offered to <code>on_event</code>: it is how a
+timer gets into a batch, not something the terminal said.</p>
+<h4 id="_tickrepeat"><code>_Tick.repeat</code><a class="anchor" href="#_tickrepeat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">repeat</span><span class="p">:</span> <span class="n">Repeat</span>
+</code></pre>
+<h3 id="clicktracker"><code>ClickTracker</code><a class="anchor" href="#clicktracker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClickTracker</span>
+</code></pre>
+<p>Counts presses of one button at one cell into a run of clicks.</p>
+<p><strong>Deliberately clockless</strong>: <a href="#clicktrackerpress"><code>press()</code></a> is told the time rather than
+reading one.  That is what lets the whole rule be tested in a plain
+function with no event loop, no application and no fake clock -- the one
+thing <code>tests/conftest.py</code> cannot provide.  The application owns
+<code>loop.time()</code> and passes it in.</p>
+<p>See <em>What the detector keys on</em> in <code>navkit/DESIGN.md</code>.</p>
+<h4 id="clicktracker__init__"><code>ClickTracker.__init__()</code><a class="anchor" href="#clicktracker__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">DOUBLE_CLICK_TIMEOUT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="clicktrackerpress"><code>ClickTracker.press()</code><a class="anchor" href="#clicktrackerpress" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">press</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">,</span> <span class="n">now</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many clicks <em>event</em> completes -- 1, 2, 3... -- or 0 for none.</p>
+<p><strong>The run counts upward and never restarts inside itself</strong>, so a
+triple click reports 3 and a fourth press 4.  Only a count of exactly
+two raises anything, which is how a fast triple click cannot fire a
+second double-click: restarting at 1 after each pair would have
+entered the same directory twice.</p>
+<p>A wheel detent arrives as a press and is not one -- two notches at one
+cell inside the window is the <em>normal</em> way to use a wheel.  It ends
+the run as well as being excluded from it, because the content under
+the pointer has just moved and the cell no longer denotes what it did.</p>
+<h4 id="clicktrackerreset"><code>ClickTracker.reset()</code><a class="anchor" href="#clicktrackerreset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reset</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Forget the run: the cell no longer denotes what it did.</p>
+<p>Called whenever navkit knows that much -- a wheel scrolled the content
+out from under the pointer, a resize moved the layout, a modal opened
+or closed over it.</p>
+<h3 id="application"><code>Application</code><a class="anchor" href="#application" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Application</span><span class="p">(</span><span class="n">Focus</span><span class="p">,</span> <span class="n">Painting</span><span class="p">,</span> <span class="n">Dispatch</span><span class="p">,</span> <span class="n">Input</span><span class="p">)</span>
+</code></pre>
+<p>Owns the event loop, the terminal and the root of the widget tree.</p>
+<p><strong>Methods from its mixins</strong> (each documented on the mixin's page):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Mixin</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="app/focus.html#focusmodal"><code>modal</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>The widget holding all input, or None.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focusoverlay"><code>overlay()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Put <em>widget</em> on top of everything, and return it.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focusmouse_capture"><code>mouse_capture</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>The widget holding the mouse, or None.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focuscapture_mouse"><code>capture_mouse()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Send every mouse action to <em>widget</em> until the button is released.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focusmouse_hold"><code>mouse_hold</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>The held button repeating, or None.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focusrelease_mouse"><code>release_mouse()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Let the mouse route by position again.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focus_set_capture"><code>_set_capture()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>The one place the capture changes, so a hold never outlives it.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focus_push_modal"><code>_push_modal()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Called by the mount walk.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focus_pop_modal"><code>_pop_modal()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Called by the unmount walk.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focus_claim_focus"><code>_claim_focus()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Put the focus inside the active modal, if it is not there already.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focusfocus_next"><code>focus_next()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Move focus along the tab order, wrapping.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focuspost_event"><code>post_event()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Queue <em>event</em> as if it had arrived from the terminal.</td>
+</tr>
+<tr>
+<td><a href="app/focus.html#focuscall_from_thread"><code>call_from_thread()</code></a></td>
+<td><a href="app/focus.html#focus"><code>Focus</code></a></td>
+<td>Run <em>callback</em> on the loop, from any thread, then let it paint.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintinginvalidate"><code>invalidate()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Request a repaint.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_reactive_changed"><code>_reactive_changed()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>One of the application's own observables changed: repaint.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_wake"><code>_wake()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Nudge the loop when it is parked waiting for input.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingreleased"><code>released</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Whether the terminal is lent out by <a href="app/painting.html#paintingrelease_terminal"><code>release_terminal()</code></a>.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingrelease_terminal"><code>release_terminal()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Lend the real terminal out, as Midnight Commander's Ctrl+O does.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingbell"><code>bell()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Ring the terminal's bell -- DOS Navigator's <code>Beep</code> -- now: a frame is written whole within one turn, so nothing of one is pending here.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingredraw"><code>redraw()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Paint the next frame whole, every cell, whatever the terminal is thought to show already -- for a screen something else has written over.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintinguse_terminal_info"><code>use_terminal_info()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Use <em>info</em> -- a <a href="capabilities.html#terminalinfo"><code>TerminalInfo</code></a> -- from the next frame on, and paint that frame whole.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingreclaim_terminal"><code>reclaim_terminal()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>End a <a href="app/painting.html#paintingrelease_terminal"><code>release_terminal()</code></a> loan: the screen back, repainted whole.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_render"><code>_render()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Compose a frame and flush the difference to the terminal.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_render_damage"><code>_render_damage()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Repaint only what the widgets that asked for this frame cover, over the last frame still in <code>_back</code>; False when the whole frame has to be painted instead.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_place_of"><code>_place_of()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td><em>widget</em>'s rectangle on the screen, or None when it is not shown -- detached, or itself or an ancestor hidden.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_painting_modal"><code>_painting_modal()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td><em>widget</em>, a modal, is about to paint: dim what is already painted.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_render_above"><code>_render_above()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Paint <em>modal</em> and everything painted after it, over its underlay.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_cursor"><code>_cursor()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Screen position, shape and colour of the terminal cursor, or None.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#paintingrtl"><code>rtl</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Whether the screen is mirrored, reading right to left (<a href="../navigator/settings.html#interfacedatadirection"><code>direction</code></a>).</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_mirror_x"><code>_mirror_x()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td>Screen column <em>x</em> of the frame as painted, where a mirrored screen shows it -- or, since mirroring is its own inverse, the other way.</td>
+</tr>
+<tr>
+<td><a href="app/painting.html#painting_unmirror"><code>_unmirror()</code></a></td>
+<td><a href="app/painting.html#painting"><code>Painting</code></a></td>
+<td><em>event</em>, a mouse report in screen columns, in the frame's own.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_paint"><code>_paint()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td><a href="app/painting.html#painting_render"><code>_render()</code></a>, where a failure always stops the application.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_flush_effects"><code>_flush_effects()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Run the reactions this batch of events queued, before painting.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_tick"><code>_tick()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Run one tick of <em>repeat</em>, as a handler: failure stops the app.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_now"><code>_now()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>The loop's clock, or a real one when there is no loop yet.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_deliver_mouse"><code>_deliver_mouse()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Offer <em>event</em> to this application's own hook, then to the tree.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatchtooltip_here"><code>tooltip_here()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>The tooltip for where the pointer is, or <code>&quot;&quot;</code>.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatchtooltip_from"><code>tooltip_from()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>The tooltip at screen cell <em>x</em>, <em>y</em>, asked of <em>widget</em> -- what is painted there -- and then its ancestors, nearest first, each in its own coordinates, until one answers or stops the walk (<a href="widget.html#widgettooltip_passes"><code>Widget.tooltip_passes</code></a>).</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_show_tooltip"><code>_show_tooltip()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>The pointer rested: put up what it rests on says, if anything.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatchon_show_tooltip"><code>on_show_tooltip()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Show the tooltip of where the keyboard is (<a href="app/dispatch.html#dispatchshow_focus_tooltip"><code>show_focus_tooltip()</code></a>); always handled.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatchshow_focus_tooltip"><code>show_focus_tooltip()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Put up the tooltip of where the keyboard is, beside it -- the nearest widget on the focus path's <a href="widget.html#widgettooltip_anchor"><code>Widget.tooltip_anchor()</code></a>, asked of whatever is painted there and its ancestors as the pointer would be.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_drop_tooltip"><code>_drop_tooltip()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Forget the tooltip waiting to show and take down the one shown.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_middle_claimer"><code>_middle_claimer()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Whether the widget at screen <em>x</em>, <em>y</em> (or one above it) claims the middle button.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_hold_paste"><code>_hold_paste()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Hold a terminal's <em>event</em> while the pointer rests where the middle button is claimed.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_release_held_paste"><code>_release_held_paste()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>The held paste was a paste after all: deliver it.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_lone_middle_release"><code>_lone_middle_release()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>A middle release with no press: VTE pasted instead of reporting it.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_hover"><code>_hover()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Move <a href="#applicationhovered"><code>hovered</code></a> to whatever is under <em>event</em>'s position.</td>
+</tr>
+<tr>
+<td><a href="app/dispatch.html#dispatch_dispatch_mouse"><code>_dispatch_mouse()</code></a></td>
+<td><a href="app/dispatch.html#dispatch"><code>Dispatch</code></a></td>
+<td>Route a mouse action into the tree, or into the modal alone.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_key_tables"><code>_key_tables()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>The tables a key is looked up in, in the order it is: the application's (not past a modal), then the focus path's, nearest first.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_deliver_key"><code>_deliver_key()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>A key through the chord, the application's table, its own <code>on_key</code> and the focus path; whether anything took it.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_chord_key"><code>_chord_key()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>A key that begins, continues or ends a chord; False for any other.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_raw_keys"><code>_raw_keys()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Whether a widget on the focus path takes keys raw just now (<a href="widget.html#widgettakes_raw_keys"><code>Widget.takes_raw_keys()</code></a>), so no chord may begin.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_run_key"><code>_run_key()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>The application's own key table, before the tree and never past a modal.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputrun_command"><code>run_command()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Ask for a command as if its key had been pressed.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputcommand_enabled"><code>command_enabled()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Whether asking for <em>binding</em>'s command now would run it.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputcommand_checked"><code>command_checked()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Whether <em>binding</em>'s command is a toggle that is on now -- see <a href="commands.html#checked"><code>navkit.commands.checked()</code></a>.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputbindings"><code>bindings()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Every key that asks for a command right now -- what a key bar shows.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputon_event"><code>on_event()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Handle any event.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputon_key"><code>on_key()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>A key no chord or key table took, before the focus path is offered it; True keeps it.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputon_mouse_click"><code>on_mouse_click()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>A mouse click, before the widgets are offered it; True keeps it.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputon_resize"><code>on_resize()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>The terminal changed size; a hook for an application subclass.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#inputon_paste"><code>on_paste()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>A paste, before the focused widget is offered it; True keeps it.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_schedule_escape_flush"><code>_schedule_escape_flush()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Arm the timer that turns an ambiguous <code>ESC</code> into an escape key.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_ask_graphics"><code>_ask_graphics()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>Ask the terminal how it draws pictures, if anything wants to know.</td>
+</tr>
+<tr>
+<td><a href="app/input.html#input_graphics_answered"><code>_graphics_answered()</code></a></td>
+<td><a href="app/input.html#input"><code>Input</code></a></td>
+<td>The terminal has said all it will: draw pictures its way.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="applicationkeys"><code>Application.keys</code><a class="anchor" href="#applicationkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Keys bound before any widget sees them -- the application's key table,
+which runs where <a href="app/input.html#inputon_key"><code>on_key()</code></a> runs and so keeps its keys from the
+whole tree.  Stood aside from while a modal is up, because a modal
+means <em>nothing outside me</em> and this table is outside it.</p>
+<h4 id="applicationstylesheet"><code>Application.stylesheet</code><a class="anchor" href="#applicationstylesheet" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">stylesheet</span><span class="p">:</span> <span class="n">Stylesheet</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The sheet every widget under this application resolves against.
+Observable, which is what makes loading a theme restyle the tree: each
+widget's style is derived from this, so replacing it marks all of them
+stale and the next frame repaints in the new colours.  A sheet held in a
+plain attribute would change nothing until an unrelated write happened.</p>
+<h4 id="applicationfocused"><code>Application.focused</code><a class="anchor" href="#applicationfocused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focused</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The widget keys are sent to, or None while nothing holds the keyboard.
+Observable for the same reason the sheet is: <code>Widget.focused</code> is
+derived from it, so moving focus restyles the widget that had it and the
+one that takes it without either being told.  Assigning it directly is
+allowed and unpoliced -- <a href="widget.html#widgetfocus"><code>Widget.focus()</code></a> is the door with the
+checks on it, and delivery re-checks what it needs anyway.</p>
+<h4 id="applicationhovered"><code>Application.hovered</code><a class="anchor" href="#applicationhovered" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hovered</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The innermost widget under the mouse pointer, or None.  Moved by every
+report of the pointer's position -- a plain motion, which reaches no
+widget, and a press -- so <code>Widget.hovered</code> and the <code>:hovered</code> state
+follow it the way <code>focused</code> follows the keyboard.  Left alone while
+the mouse is captured: a drag is not the pointer wandering.</p>
+<h4 id="applicationpointer"><code>Application.pointer</code><a class="anchor" href="#applicationpointer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">pointer</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Where the terminal last said the mouse pointer was, <code>(x, y)</code> on the
+screen, or None before it has said.  Plain, not reactive: a fact for
+whoever asks (DN's <code>MouseWhere</code>), moved by every report.</p>
+<h4 id="applicationmodifiers"><code>Application.modifiers</code><a class="anchor" href="#applicationmodifiers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">modifiers</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="nb">frozenset</span><span class="p">())</span>
+</code></pre>
+<p>The modifier keys held down right now -- some of <code>ctrl</code>, <code>alt</code> and
+<code>shift</code>.  Moved only by a <a href="events.html#modifiersevent"><code>ModifiersEvent</code></a>, which only a
+terminal speaking the kitty keyboard protocol sends, so elsewhere it is
+always empty.  Reactive, so a key bar reading it in <code>render()</code> swaps
+its row while Alt is held and swaps it back on the release.</p>
+<h4 id="applicationterminal_focused"><code>Application.terminal_focused</code><a class="anchor" href="#applicationterminal_focused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">terminal_focused</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>Whether the terminal's window has the focus: True or False as its last
+focus report said (<a href="events.html#focusevent"><code>FocusEvent</code></a>), <code>None</code> while it has said
+nothing -- a terminal without focus reports, or the screen just taken
+back from a <a href="app/painting.html#paintingrelease_terminal"><code>release_terminal()</code></a>.  What decides whether a
+<a href="#applicationnotify"><code>notify()</code></a> is worth sending.</p>
+<h4 id="applicationchord"><code>Application.chord</code><a class="anchor" href="#applicationchord" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">chord</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<p>The keys of a chord pressed so far -- <code>&quot;ctrl+k&quot;</code> after Ctrl+K, when
+some table on the way to the focus binds a chord beginning with it --
+or empty.  The next key completes the chord or abandons it, and is
+swallowed either way, as WordStar's was.  Reactive, so whatever shows
+that a chord is pending (an editor's info line) follows it.</p>
+<h4 id="applicationinput_tap"><code>Application.input_tap</code><a class="anchor" href="#applicationinput_tap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">input_tap</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Event</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Given every key and paste before anything handles it, when set: what a
+recorder of keystrokes hangs off (Navigator's macros).  Plain, and
+called on the loop; it must not raise or block.</p>
+<h4 id="applicationmarks"><code>Application.marks</code><a class="anchor" href="#applicationmarks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">marks</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">DEFAULT_MARKS</span>
+</code></pre>
+<p>Which set of <a href="glyphs.html#marks-1"><code>navkit.glyphs.MARKS</code></a> a check box or radio button
+whose <code>look</code> is <code>auto</code> draws with.  Plain, read at every paint:
+whoever changes it calls <a href="app/painting.html#paintinginvalidate"><code>invalidate()</code></a>.</p>
+<h4 id="applicationinfo_revision"><code>Application.info_revision</code><a class="anchor" href="#applicationinfo_revision" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">info_revision</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Counts the times <a href="app/painting.html#paintinguse_terminal_info"><code>use_terminal_info()</code></a> replaced what the terminal
+is thought to support.  Nothing reads the number: <a href="widget.html#widgetglyphs"><code>Widget.glyphs</code></a>
+reads the field so that a caption bound to the glyph tier is
+recomputed when the tier changes.</p>
+<h4 id="application__init__"><code>Application.__init__()</code><a class="anchor" href="#application__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">terminal</span><span class="p">:</span> <span class="n">Terminal</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">background</span><span class="p">:</span> <span class="n">Style</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">stylesheet</span><span class="p">:</span> <span class="n">Stylesheet</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">max_fps</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">mouse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">double_click</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">DOUBLE_CLICK_TIMEOUT</span><span class="p">,</span> <span class="n">tooltip_delay</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">TOOLTIP_DELAY</span><span class="p">,</span> <span class="n">palette</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">reprogram_palette</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">dim_modal</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="applicationbackground"><code>Application.background</code><a class="anchor" href="#applicationbackground" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">background</span><span class="p">:</span> <span class="n">Style</span>
+</code></pre>
+<p>What a cell looks like where no widget painted.</p>
+<p><strong>Derived from the root widget's resolved style</strong>, not stated twice.
+The sheet already says what the desktop looks like -- <code>navigator.nss</code>
+has <code>Manager { fg: $desktop-fg; bg: $desktop-bg }</code> -- and an
+application that also took the colour as a constructor argument was
+reading the same two variables by a second route, through a helper
+that had to go behind the cascade to the raw variables because it ran
+&quot;before any widget exists to ask&quot;.  Asking the root at paint time is
+later, and later is when the answer exists.</p>
+<p>Passing an explicit <code>background=</code> still overrides it, for a root
+that paints only part of itself, or for no root at all.</p>
+<h4 id="applicationroot"><code>Application.root</code><a class="anchor" href="#applicationroot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">root</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The widget filling the screen.</p>
+<h4 id="applicationis_running"><code>Application.is_running</code><a class="anchor" href="#applicationis_running" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_running</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True between the first frame and <a href="#applicationexit"><code>exit()</code></a>.</p>
+<h4 id="applicationbusy"><code>Application.busy</code><a class="anchor" href="#applicationbusy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">busy</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether an event <a href="app/focus.html#focuspost_event"><code>post_event()</code></a> queued is still to be handled
+and painted: what a driver waits out before it looks, so it sees what
+the event did.  Timer ticks and terminal input do not count -- a fast
+timer would keep the queue from ever being empty.</p>
+<h4 id="applicationrun"><code>Application.run()</code><a class="anchor" href="#applicationrun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Run the application until it exits, returning <code>result</code>.</p>
+<h4 id="applicationrun_async"><code>Application.run_async()</code><a class="anchor" href="#applicationrun_async" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">run_async</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Run the application on the current asyncio loop.</p>
+<p><strong>Never ends silently on a failure.</strong>  Whatever stopped it -- a
+handler, an effect, a spawned task, a loop callback, a thread -- is
+raised from here once the terminal has been given back, so it reaches
+a normal screen the way any Python program's traceback does.  See
+<a href="#applicationfail"><code>fail()</code></a>.</p>
+<h4 id="applicationtitle"><code>Application.title</code><a class="anchor" href="#applicationtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What the terminal's window or tab is called while this runs.</p>
+<h4 id="applicationexit"><code>Application.exit()</code><a class="anchor" href="#applicationexit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">exit</span><span class="p">(</span><span class="n">result</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask the event loop to stop after the current batch of events.</p>
+<h4 id="applicationspawn"><code>Application.spawn()</code><a class="anchor" href="#applicationspawn" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">spawn</span><span class="p">(</span><span class="n">work</span><span class="p">:</span> <span class="n">Coroutine</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">Task</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Run <em>work</em> beside the event loop, so that it may wait for input.</p>
+<p><strong>A handler cannot wait for input, and this is the way out.</strong>
+<code>_main_loop()</code> awaits <code>_handle</code> and only then paints, so a
+handler that awaits something a later keystroke will resolve is
+holding the one consumer of the event queue: the keystroke is read,
+queued, and never dispatched, and no frame is produced in the
+meantime.  A dialog awaited from inside <code>on_key</code> therefore never
+appears and never answers.  Starting the work here instead lets the
+handler return, the batch finish and the frame paint, and the waiting
+happens in a task that is not in anybody's way.</p>
+<p>The task is <strong>held</strong> rather than left to the caller: a bare
+<code>create_task</code> whose result nobody keeps may be collected while it is
+still running, and takes its exception with it.  Whatever is still
+pending when the application stops is cancelled, so a dialog left open
+at exit tears itself down through its own <code>finally</code> instead of
+leaking.</p>
+<h4 id="applicationnotify"><code>Application.notify()</code><a class="anchor" href="#applicationnotify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">notify</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">method</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">app_name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A desktop notification of <em>title</em> and <em>body</em> (<a href="notify.html"><code>navkit.notify</code></a>),
+by <em>method</em> -- <code>&quot;osc9&quot;</code>, <code>&quot;osc777&quot;</code>, <code>&quot;notify-send&quot;</code> or
+<code>&quot;none&quot;</code> -- else as the terminal's info says; <em>app_name</em> is what
+<code>notify-send</code> files it under.  Sent whatever the
+focus; a caller that wants it only for an absent user asks
+<a href="#applicationterminal_focused"><code>terminal_focused</code></a> first.  Whether it went out.</p>
+<h4 id="applicationprivate_clipboard"><code>Application.private_clipboard()</code><a class="anchor" href="#applicationprivate_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">private_clipboard</span><span class="p">(</span><span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The application's own last copy (or primary selection), &quot;&quot; when none.</p>
+<h4 id="applicationcopy_to_clipboard"><code>Application.copy_to_clipboard()</code><a class="anchor" href="#applicationcopy_to_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_to_clipboard</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put <em>text</em> on the clipboard, or on the primary selection.</p>
+<p>Both ways at once (<a href="clipboard.html"><code>navkit.clipboard</code></a>): OSC 52 to the terminal,
+which reaches a clipboard over ssh, and the desktop's own tool beside
+it, which reaches one whatever the terminal thinks of OSC 52.  The
+tool runs in an executor and is not waited for.</p>
+<h4 id="applicationrequest_clipboard"><code>Application.request_clipboard()</code><a class="anchor" href="#applicationrequest_clipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">request_clipboard</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">primary</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask for the clipboard; what it holds arrives as a <a href="events.html#pasteevent"><code>PasteEvent</code></a>.</p>
+<p>So a paste the user asked Navigator for -- Ctrl+V, a middle click --
+and one the terminal made on its own take the one path.  The desktop's
+tool is asked first, since it answers without a prompt; the terminal
+only if there is none.  A terminal that does not answer within
+<a href="#clipboard_answer_timeout"><code>CLIPBOARD_ANSWER_TIMEOUT</code></a> -- VTE and JediTerm never do -- gets
+the application's own last copy pasted instead, and
+<a href="#applicationclipboard_unavailable"><code>clipboard_unavailable()</code></a> is called once to say so.</p>
+<h4 id="applicationclipboard_unavailable"><code>Application.clipboard_unavailable()</code><a class="anchor" href="#applicationclipboard_unavailable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clipboard_unavailable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A paste had to use the application's own copy; called once a run.</p>
+<p>The desktop's clipboard could not be read -- no tool for it is
+installed and the terminal did not answer OSC 52 -- so what was
+pasted is the application's last copy, not what another program may
+have copied since.  Nothing here; an application tells its user.
+Called after the paste has been dispatched, so a dialog it opens
+cannot catch the paste.</p>
+<h4 id="applicationcall_every"><code>Application.call_every()</code><a class="anchor" href="#applicationcall_every" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">call_every</span><span class="p">(</span><span class="n">seconds</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n">Repeat</span>
+</code></pre>
+<p>Await <em>callback</em> every <em>seconds</em>, inside a batch, until cancelled.</p>
+<p><strong>The one clock navkit offers</strong>, because the loop is the only one event
+handling can reach.  May be called before the application runs -- a
+tree is mounted from the constructor, long before there is a loop --
+in which case the count starts when <a href="#applicationrun_async"><code>run_async()</code></a> does.  Stopping
+the application cancels every one.</p>
+<p><em>callback</em> takes no argument and must be <code>async</code>, for the reason
+every <code>on_*</code> must: it is awaited where a handler would be.</p>
+<h4 id="applicationcall_later"><code>Application.call_later()</code><a class="anchor" href="#applicationcall_later" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">call_later</span><span class="p">(</span><span class="n">seconds</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">callback</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n">Repeat</span>
+</code></pre>
+<p>Await <em>callback</em> once, <em>seconds</em> from now, inside a batch.</p>
+<p><a href="#applicationcall_every"><code>call_every()</code></a> ticking once: the same handle, cancellable until
+the tick has run, and the same path through the event queue.</p>
+<h4 id="application_finished"><code>Application._finished()</code><a class="anchor" href="#application_finished" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_finished</span><span class="p">(</span><span class="n">task</span><span class="p">:</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">Task</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Forget a finished task, and let its failure out.</p>
+<p>Through <a href="#applicationfail"><code>fail()</code></a>, as a handler's is.  It used to be re-raised
+here, inside a done-callback, where asyncio's default handler printed
+it into the alternate screen just before that was wiped -- and the
+application exited without a word.</p>
+<h4 id="applicationfail"><code>Application.fail()</code><a class="anchor" href="#applicationfail" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fail</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">fatal</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>error</em> escaped the application's code: report it, or stop.</p>
+<p><strong>The one funnel every failure goes through</strong>, wherever it was raised:
+a handler, a tick, an effect, a widget's <code>render</code>, a spawned task, a
+loop callback or a thread.  <a href="#applicationlog_error"><code>log_error()</code></a> is told first, always.
+Then <a href="#applicationreport_error"><code>report_error()</code></a> is offered it, and True from there means the
+application has shown it and carries on.  Otherwise -- <em>fatal</em>, no
+loop running, a failure while one is being reported, or too many in
+a row (<a href="#error_storm_limit"><code>ERROR_STORM_LIMIT</code></a>) -- the error is kept and the
+application stops, and <a href="#applicationrun_async"><code>run_async()</code></a> raises it once the terminal
+is given back.  Returns whether the application carries on.</p>
+<p>The first fatal failure wins; a later one is logged and dropped,
+because the first is the cause and the rest are usually its echo.</p>
+<h4 id="applicationreport_error"><code>Application.report_error()</code><a class="anchor" href="#applicationreport_error" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">report_error</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Show <em>error</em> to the user and return True to carry on, or False to stop.</p>
+<p>Called from <a href="#applicationfail"><code>fail()</code></a>, synchronously and possibly from inside a
+frame's paint, so it must not wait for anything: an application that
+shows a box starts it with <code>spawn</code>.  The default returns False -- stop, and
+let <a href="#applicationrun_async"><code>run_async()</code></a> raise it -- which is what a test wants too.</p>
+<h4 id="applicationlog_error"><code>Application.log_error()</code><a class="anchor" href="#applicationlog_error" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">log_error</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record <em>error</em> somewhere that outlives the screen.  Nothing by default.</p>
+<p>Called for every failure <a href="#applicationfail"><code>fail()</code></a> sees, whether it is then shown,
+stopped on, or dropped as an echo.  Must not raise and must not wait.</p>
+<h4 id="application_loop_exception"><code>Application._loop_exception()</code><a class="anchor" href="#application_loop_exception" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_loop_exception</span><span class="p">(</span><span class="n">loop</span><span class="p">:</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">AbstractEventLoop</span><span class="p">,</span> <span class="n">context</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>asyncio's exception handler: a callback or a task nobody awaited failed.</p>
+<p>A context without an exception is a warning -- a task destroyed while
+pending -- and goes to asyncio's own handler, as before.</p>
+<h4 id="application_thread_exception"><code>Application._thread_exception()</code><a class="anchor" href="#application_thread_exception" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_thread_exception</span><span class="p">(</span><span class="n">args</span><span class="p">:</span> <span class="n">threading</span><span class="o">.</span><span class="n">ExceptHookArgs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A thread died of <em>args</em>: fail on the loop, where the box can open.</p>
+<h4 id="application_cancel_tasks"><code>Application._cancel_tasks()</code><a class="anchor" href="#application_cancel_tasks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_cancel_tasks</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Stop everything <a href="#applicationspawn"><code>spawn()</code></a> started, on the way out.</p>
+<h4 id="applicationhold_mouse"><code>Application.hold_mouse()</code><a class="anchor" href="#applicationhold_mouse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hold_mouse</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">,</span> <span class="n">step</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]],</span> <span class="o">*</span><span class="p">,</span> <span class="n">delay</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">every</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">moves</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">done</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">MouseHold</span>
+</code></pre>
+<p>Capture the mouse for <em>widget</em> and repeat <em>step</em> while the button is held.</p>
+<p>Turbo Vision's <code>repeat ... until not MouseEvent(Event, evMouseAuto)</code>
+loop, which a terminal cannot give by itself: it reports a press,
+moves and a release, and nothing while the pointer rests.  So a clock
+does: <em>delay</em> after the press (<a href="#repeat_delay"><code>REPEAT_DELAY</code></a>), then every
+<em>every</em> (<a href="#repeat_every"><code>REPEAT_EVERY</code></a>), <code>step(x, y, True)</code> is awaited inside
+a batch, at the pointer's last place.  With <em>moves</em>, a move awaits
+<code>step(x, y, False)</code> too.  The press itself is the caller's to act
+on, from the handler that called this with it (<em>event</em>).  <em>done</em> is
+called once when the hold ends.</p>
+<p>While it holds, the captured moves and the release go to it and not
+to <em>widget</em>'s handler; a double click still reaches the handler.  It
+ends with whatever ends the capture: the release, <a href="app/focus.html#focusrelease_mouse"><code>release_mouse()</code></a>,
+<em>widget</em> unmounted, or a modal opening that does not hold it.</p>
+<h4 id="applicationon_start"><code>Application.on_start()</code><a class="anchor" href="#applicationon_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Called once the terminal is ready, before the first frame.</p>
+<p><code>async def</code> like every other <code>on_*</code>, and it costs nothing here:
+this runs inside <a href="#applicationrun_async"><code>run_async()</code></a>, which can await it.  That is the
+whole of the rule -- a hook that <em>cannot</em> be awaited where it is
+called does not get an <code>on_*</code> name, which is why the widget
+lifecycle is <a href="widget.html#widgetmounted"><code>Widget.mounted()</code></a> rather than <code>on_mount</code>.</p>
+<h4 id="applicationon_stop"><code>Application.on_stop()</code><a class="anchor" href="#applicationon_stop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Called after the loop ends, before the terminal is restored.</p>
+<h4 id="applicationenables"><code>Application.enables()</code><a class="anchor" href="#applicationenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the application will run <em>command</em> now.  See
+<a href="widget.html#widgetenables"><code>Widget.enables()</code></a>.</p>
+<h4 id="applicationrefusal"><code>Application.refusal()</code><a class="anchor" href="#applicationrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why the application will not run <em>command</em> now, <code>&quot;&quot;</code> when it
+will.  See <a href="widget.html#widgetrefusal"><code>Widget.refusal()</code></a>.</p>
+<h4 id="applicationcommand_disabled_reason"><code>Application.command_disabled_reason()</code><a class="anchor" href="#applicationcommand_disabled_reason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_disabled_reason</span><span class="p">(</span><span class="n">binding</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why <em>binding</em>'s command cannot run now, <code>&quot;&quot;</code> when it can or
+nobody says -- see <a href="commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>.</p>
+<h4 id="applicationchecks"><code>Application.checks()</code><a class="anchor" href="#applicationchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether <em>command</em> is a toggle that is on now.  See
+<a href="widget.html#widgetchecks"><code>Widget.checks()</code></a>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_is_plain_motion"><code>_is_plain_motion()</code><a class="anchor" href="#_is_plain_motion" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_plain_motion</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A report of the pointer moving with no button held -- mode 1003's.</p>
+<h3 id="describe_event"><code>describe_event()</code><a class="anchor" href="#describe_event" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">describe_event</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>event</em> in a few words for a log: a key by its name, a mouse action
+with its cell, a paste by its length only -- never the text it carried.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="escape_timeout"><code>ESCAPE_TIMEOUT</code><a class="anchor" href="#escape_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ESCAPE_TIMEOUT</span> <span class="o">=</span> <span class="mf">0.05</span>
+</code></pre>
+<p>How long to wait before deciding a lone <code>ESC</code> really was the escape key
+and not the start of a sequence the terminal is still sending.</p>
+<h3 id="_arrow_mirror"><code>_ARROW_MIRROR</code><a class="anchor" href="#_arrow_mirror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ARROW_MIRROR</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'left'</span><span class="p">:</span> <span class="s1">'right'</span><span class="p">,</span> <span class="s1">'right'</span><span class="p">:</span> <span class="s1">'left'</span><span class="p">}</span>
+</code></pre>
+<p>Left and Right on a mirrored screen: each is the other (<code>Application._unmirror</code>).</p>
+<h3 id="double_click_timeout"><code>DOUBLE_CLICK_TIMEOUT</code><a class="anchor" href="#double_click_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DOUBLE_CLICK_TIMEOUT</span> <span class="o">=</span> <span class="mf">0.4</span>
+</code></pre>
+<p>How long after a press a second one at the same cell is a double-click.
+What GTK and Qt both default to.  Unlike <a href="#escape_timeout"><code>ESCAPE_TIMEOUT</code></a> the
+constructor takes it: the escape window is calibrated against a terminal's
+transmission, which is nobody's preference, and this one against a user's
+hand, which is the application's to state.</p>
+<h3 id="middle_paste_window"><code>MIDDLE_PASTE_WINDOW</code><a class="anchor" href="#middle_paste_window" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MIDDLE_PASTE_WINDOW</span> <span class="o">=</span> <span class="mf">0.5</span>
+</code></pre>
+<p>How long a terminal's paste is held while the pointer rests on a widget
+that claims the middle button, waiting for the release that says it was
+VTE's middle click (see <a href="app/dispatch.html#dispatch_hold_paste"><code>Application._hold_paste()</code></a>).</p>
+<h3 id="repeat_delay"><code>REPEAT_DELAY</code><a class="anchor" href="#repeat_delay" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REPEAT_DELAY</span> <span class="o">=</span> <span class="mi">8</span> <span class="o">/</span> <span class="mf">18.2</span>
+</code></pre>
+<p>A held button's repetition (<a href="#applicationhold_mouse"><code>Application.hold_mouse()</code></a>): Turbo Vision's
+<code>evMouseAuto</code>, which came <code>RepeatDelay</code> (8) ticks of the 18.2 Hz clock
+after the press and then one every tick while the button stayed down
+(<code>DRIVERS.PAS</code>).  DN zeroed <code>RepeatDelay</code> around a few of its loops (the
+viewer's quarters, the panel, the dBase viewer), which repeated as fast as
+the machine polled the mouse; a departure: Navigator waits the same first
+delay there too, since on a modern loop no delay turns a click into a page.</p>
+<h3 id="repeat_every"><code>REPEAT_EVERY</code><a class="anchor" href="#repeat_every" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REPEAT_EVERY</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">/</span> <span class="mf">18.2</span>
+</code></pre>
+<h3 id="clipboard_answer_timeout"><code>CLIPBOARD_ANSWER_TIMEOUT</code><a class="anchor" href="#clipboard_answer_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLIPBOARD_ANSWER_TIMEOUT</span> <span class="o">=</span> <span class="mf">0.5</span>
+</code></pre>
+<p>How long a paste waits for the terminal to answer an OSC 52 query before it
+pastes the application's own copy instead.  A terminal that answers does so
+in milliseconds; one that is slower is asking its user first (Ghostty's
+<code>clipboard-read = ask</code>), and one that never answers (VTE, JediTerm) is
+the case this is for.</p>
+<h3 id="graphics_answer_timeout"><code>GRAPHICS_ANSWER_TIMEOUT</code><a class="anchor" href="#graphics_answer_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GRAPHICS_ANSWER_TIMEOUT</span> <span class="o">=</span> <span class="mf">1.0</span>
+</code></pre>
+<p>How long the terminal has to answer <a href="terminal.html#terminalquery_graphics"><code>Terminal.query_graphics()</code></a> before
+it is taken to draw no pictures.  Its last question is one every terminal
+answers, so this is only for one that answers nothing at all.</p>
+<h3 id="tooltip_delay"><code>TOOLTIP_DELAY</code><a class="anchor" href="#tooltip_delay" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOOLTIP_DELAY</span> <span class="o">=</span> <span class="mi">1000</span>
+</code></pre>
+<p>Milliseconds the mouse pointer must rest on a widget with a tooltip before
+the tooltip shows.  Overridable per application (<code>tooltip_delay=</code>); zero off.</p>
+<h3 id="tooltip_follow_on"><code>TOOLTIP_FOLLOW_ON</code><a class="anchor" href="#tooltip_follow_on" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOOLTIP_FOLLOW_ON</span> <span class="o">=</span> <span class="mf">2.0</span>
+</code></pre>
+<p>Seconds after a tooltip was taken down by the pointer moving on during
+which the next one shows at once (<a href="#tooltip_follow_on_delay"><code>TOOLTIP_FOLLOW_ON_DELAY</code></a>) rather
+than after the whole delay: sweeping along the key bar or down a menu reads
+one tooltip after another without stopping at each.</p>
+<h3 id="tooltip_follow_on_delay"><code>TOOLTIP_FOLLOW_ON_DELAY</code><a class="anchor" href="#tooltip_follow_on_delay" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOOLTIP_FOLLOW_ON_DELAY</span> <span class="o">=</span> <span class="mf">0.08</span>
+</code></pre>
+<p>Seconds the pointer rests before a follow-on tooltip shows: long enough
+that the cells crossed on the way show nothing.</p>
+<h3 id="error_storm_limit"><code>ERROR_STORM_LIMIT</code><a class="anchor" href="#error_storm_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ERROR_STORM_LIMIT</span> <span class="o">=</span> <span class="mi">5</span>
+</code></pre>
+<p>How many failures <a href="#applicationreport_error"><code>Application.report_error()</code></a> may be offered inside
+<a href="#error_storm_window"><code>ERROR_STORM_WINDOW</code></a> seconds before the next one stops the
+application regardless: an effect or a timer that fails every turn would
+otherwise bury the user in error boxes.</p>
+<h3 id="error_storm_window"><code>ERROR_STORM_WINDOW</code><a class="anchor" href="#error_storm_window" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ERROR_STORM_WINDOW</span> <span class="o">=</span> <span class="mf">10.0</span>
+</code></pre>
+<h3 id="dimmed_styles_limit"><code>DIMMED_STYLES_LIMIT</code><a class="anchor" href="#dimmed_styles_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DIMMED_STYLES_LIMIT</span> <span class="o">=</span> <span class="mi">4096</span>
+</code></pre>
+<p>How many dimmed styles <a href="app/painting.html#painting_painting_modal"><code>Application._painting_modal()</code></a> remembers
+before starting over.  A frame holds a few dozen; this only bounds a
+session that paints an unbounded variety of colours behind a dialog.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="app/painting.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="bidi.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/application.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,1564 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.calendars - Navigator</title>
+<meta name="description" content="Source: navml/calendars.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/calendars.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.calendars</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="build.html">build</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="calendars.html" aria-current="page">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.calendars</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/calendars.py" rel="noopener" class="external"><code>navml/calendars.py</code></a></p>
+<p>Calendars other than the Gregorian: what a <a href="widgets/dialog/date_button/date_button.html#calendarview"><code>CalendarView</code></a> pages
+through when told to, and spells the day under its cursor in.</p>
+<p>Not DOS Navigator's, which had no calendar, nor TVDEMO's, whose month was
+Gregorian only -- a departure, asked for with the Hebrew, Arabic, Chinese and
+Japanese catalogues.  This first round holds the calendars that are pure
+arithmetic, so they are exact without a table: Julian, Hebrew, Islamic (the
+tabular one), Persian, Indian national (Śaka), Ethiopian and Coptic; and the
+Chinese, which is astronomical and comes from the Hong Kong Observatory's
+tables (the Korean and Vietnamese are computed by its rules in their own
+time), Nepal's Bikram Sambat, published only as an almanac, and Saudi
+Arabia's Umm al-Qura, which is computed and published as a
+table, so they know only their tables' years (<code>CalendarSystem.span</code>).</p>
+<p><strong>A day is a</strong> <code>datetime.date</code> <strong>throughout</strong>; a calendar only says
+what that day is called in it.  Every conversion goes through the day's
+ordinal, which is Reingold and Dershowitz's <em>fixed</em> day number (<code>R.D. 1</code> is
+the Gregorian 1 January 1), so their formulas from <em>Calendrical Calculations</em>
+are written here unchanged.</p>
+<p><strong>A month is numbered in the order of its year</strong>, from 1: Hebrew Tishri is 1,
+however the calendar itself counts Nisan first, so turning a page is adding
+one to the month and carrying into the year, the same for every calendar.</p>
+<p>Two are approximations of an observed or astronomical calendar, and say so in
+their names or here: the <strong>tabular Islamic</strong> calendar may be a day off the
+month a sighting of the moon or Saudi Arabia's Umm al-Qura table begins, and
+the <strong>Persian</strong> one follows the 33-year leap rule, which agrees with Iran's
+astronomical calendar from 1799 to 2256 and drifts outside it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="calendarsystem"><code>CalendarSystem</code><a class="anchor" href="#calendarsystem" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CalendarSystem</span>
+</code></pre>
+<p>One calendar: how a day is called in it, and how long its months are.</p>
+<p>A subclass gives <a href="#calendarsystemcaption"><code>caption()</code></a>, <a href="#calendarsystemfrom_fixed"><code>from_fixed()</code></a>, <a href="#calendarsystemto_fixed"><code>to_fixed()</code></a>,
+<a href="#calendarsystemmonths_in_year"><code>months_in_year()</code></a>, <a href="#calendarsystemdays_in_month"><code>days_in_month()</code></a> and <a href="#calendarsystemmonth_names"><code>month_names()</code></a>;
+the rest is worked out from those.</p>
+<h4 id="calendarsystemkey"><code>CalendarSystem.key</code><a class="anchor" href="#calendarsystemkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>Its name in <code>[country] calendar</code> and the window's menu.</p>
+<h4 id="calendarsystemcaption"><code>CalendarSystem.caption()</code><a class="anchor" href="#calendarsystemcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="calendarsystemname"><code>CalendarSystem.name()</code><a class="anchor" href="#calendarsystemname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">name</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Its name, in the current language.</p>
+<h4 id="calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed()</code><a class="anchor" href="#calendarsystemfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="calendarsystemto_fixed"><code>CalendarSystem.to_fixed()</code><a class="anchor" href="#calendarsystemto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year()</code><a class="anchor" href="#calendarsystemmonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="calendarsystemdays_in_month"><code>CalendarSystem.days_in_month()</code><a class="anchor" href="#calendarsystemdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="calendarsystemmonth_names"><code>CalendarSystem.month_names()</code><a class="anchor" href="#calendarsystemmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="calendarsystemfrom_date"><code>CalendarSystem.from_date()</code><a class="anchor" href="#calendarsystemfrom_date" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_date</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The year, month and day of <em>day</em> in this calendar.</p>
+<h4 id="calendarsystemspan"><code>CalendarSystem.span()</code><a class="anchor" href="#calendarsystemspan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="calendarsystemholds"><code>CalendarSystem.holds()</code><a class="anchor" href="#calendarsystemholds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">holds</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>day</em> falls within <a href="#calendarsystemspan"><code>span()</code></a>.</p>
+<h4 id="calendarsystemto_date"><code>CalendarSystem.to_date()</code><a class="anchor" href="#calendarsystemto_date" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_date</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p>The day, or ValueError when it is not one a <code>date</code> can be or
+this calendar knows.</p>
+<h4 id="calendarsystemmonth_name"><code>CalendarSystem.month_name()</code><a class="anchor" href="#calendarsystemmonth_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_name</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The name of <em>month</em> of <em>year</em>, in the current language.</p>
+<h4 id="calendarsystemyears"><code>CalendarSystem.years()</code><a class="anchor" href="#calendarsystemyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="calendarsystemmonth_days"><code>CalendarSystem.month_days()</code><a class="anchor" href="#calendarsystemmonth_days" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_days</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">]</span>
+</code></pre>
+<p>Every day of <em>day</em>'s month that a <code>date</code> can be.</p>
+<h4 id="calendarsystemadd_months"><code>CalendarSystem.add_months()</code><a class="anchor" href="#calendarsystemadd_months" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_months</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">months</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p><em>day</em>, <em>months</em> on, on the same day of the month or the last one
+there is; ValueError past the years a <code>date</code> holds.</p>
+<h4 id="calendarsystemadd_years"><code>CalendarSystem.add_years()</code><a class="anchor" href="#calendarsystemadd_years" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_years</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">years</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p><em>day</em>, <em>years</em> on: the same month by its name where the next year
+has one more or one fewer (Hebrew Adar), else its place, clamped.</p>
+<h4 id="calendarsystemday_label"><code>CalendarSystem.day_label()</code><a class="anchor" href="#calendarsystemday_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">day_label</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The number <em>day</em> is written with in its month: its place there for
+most calendars; the Tibetan, which skips and doubles day numbers,
+writes its own.</p>
+<h4 id="calendarsystemyear_text"><code>CalendarSystem.year_text()</code><a class="anchor" href="#calendarsystemyear_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_text</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">short</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>day</em>'s year as the calendar writes it -- its number for most, an
+era's name and year for one that counts by eras; <em>short</em>, a form for
+where the long one does not fit.</p>
+<h4 id="calendarsystemyear_label"><code>CalendarSystem.year_label()</code><a class="anchor" href="#calendarsystemyear_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_label</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>year</em> in a list of years: its number, or its name and the number
+it is counted by for a calendar that writes it otherwise.</p>
+<h4 id="calendarsystemtitle"><code>CalendarSystem.title()</code><a class="anchor" href="#calendarsystemtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">title</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>day</em>'s month and year for a month's top row of <em>room</em> cells: the
+year written short when the long one does not fit.</p>
+<h4 id="calendarsystemspell"><code>CalendarSystem.spell()</code><a class="anchor" href="#calendarsystemspell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">spell</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>day</em> written out: <code>19 Heshvan 5787</code>.</p>
+<h4 id="calendarsystemnote"><code>CalendarSystem.note()</code><a class="anchor" href="#calendarsystemnote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="julian"><code>Julian</code><a class="anchor" href="#julian" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Julian</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Old Style, which the Orthodox churches of Jerusalem, Russia,
+Serbia, Georgia and Mount Athos keep: thirteen days behind until 2100.</p>
+<h4 id="juliankey"><code>Julian.key</code><a class="anchor" href="#juliankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'julian'</span>
+</code></pre>
+<h4 id="juliancaption"><code>Julian.caption()</code><a class="anchor" href="#juliancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="julianfrom_fixed"><code>Julian.from_fixed()</code><a class="anchor" href="#julianfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="julianto_fixed"><code>Julian.to_fixed()</code><a class="anchor" href="#julianto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="juliandays_in_month"><code>Julian.days_in_month()</code><a class="anchor" href="#juliandays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="julianmonth_names"><code>Julian.month_names()</code><a class="anchor" href="#julianmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="juliannote"><code>Julian.note()</code><a class="anchor" href="#juliannote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemnote"><code>CalendarSystem.note</code></a>:</em></p>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="hebrew"><code>Hebrew</code><a class="anchor" href="#hebrew" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Hebrew</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Jewish calendar, fixed by Hillel II's rules: a year of twelve
+months, or of thirteen with Adar I before Adar II, seven times in nineteen
+years; it begins at Tishri, so Tishri is month 1 here.</p>
+<h4 id="hebrewkey"><code>Hebrew.key</code><a class="anchor" href="#hebrewkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'hebrew'</span>
+</code></pre>
+<h4 id="hebrewepoch"><code>Hebrew.EPOCH</code><a class="anchor" href="#hebrewepoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">EPOCH</span> <span class="o">=</span> <span class="n">_julian_fixed</span><span class="p">(</span><span class="o">-</span><span class="mi">3761</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span>
+</code></pre>
+<p>Its 1 Tishri 1 (7 October 3761 BC, Julian).</p>
+<h4 id="hebrewcaption"><code>Hebrew.caption()</code><a class="anchor" href="#hebrewcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="hebrewleap"><code>Hebrew.leap()</code><a class="anchor" href="#hebrewleap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="hebrew_elapsed"><code>Hebrew._elapsed()</code><a class="anchor" href="#hebrew_elapsed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_elapsed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Days from the epoch to the molad of Tishri, Tuesday-Thursday-Saturday
+postponed (the <em>molad zaken</em> and <em>lo ADU rosh</em>).</p>
+<h4 id="hebrew_new_year"><code>Hebrew._new_year()</code><a class="anchor" href="#hebrew_new_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_new_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>1 Tishri of <em>year</em>: a year 356 or 382 days long is put right.</p>
+<h4 id="hebrew_last_day"><code>Hebrew._last_day()</code><a class="anchor" href="#hebrew_last_day" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_last_day</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>R&amp;D's <code>last-day-of-hebrew-month</code>, by Nisan's numbering.</p>
+<h4 id="hebrew_order"><code>Hebrew._order()</code><a class="anchor" href="#hebrew_order" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_order</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Nisan's numbers of <em>year</em>'s months, Tishri first.</p>
+<h4 id="hebrewmonths_in_year"><code>Hebrew.months_in_year()</code><a class="anchor" href="#hebrewmonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="hebrewdays_in_month"><code>Hebrew.days_in_month()</code><a class="anchor" href="#hebrewdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="hebrewto_fixed"><code>Hebrew.to_fixed()</code><a class="anchor" href="#hebrewto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="hebrewfrom_fixed"><code>Hebrew.from_fixed()</code><a class="anchor" href="#hebrewfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="hebrewmonth_names"><code>Hebrew.month_names()</code><a class="anchor" href="#hebrewmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="hebrewadd_years"><code>Hebrew.add_years()</code><a class="anchor" href="#hebrewadd_years" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_years</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">years</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemadd_years"><code>CalendarSystem.add_years</code></a>:</em></p>
+<p><em>day</em>, <em>years</em> on: the same month by its name where the next year
+has one more or one fewer (Hebrew Adar), else its place, clamped.</p>
+<h3 id="islamic"><code>Islamic</code><a class="anchor" href="#islamic" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Islamic</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Hijri calendar by its arithmetic: twelve months of 30 and 29 days
+in turn, Dhu al-Hijja given a 30th eleven years in thirty.  A month that
+begins by sighting the moon, or by Saudi Arabia's Umm al-Qura table, may
+begin a day either side.</p>
+<h4 id="islamickey"><code>Islamic.key</code><a class="anchor" href="#islamickey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'islamic'</span>
+</code></pre>
+<h4 id="islamicepoch"><code>Islamic.EPOCH</code><a class="anchor" href="#islamicepoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">EPOCH</span> <span class="o">=</span> <span class="n">_julian_fixed</span><span class="p">(</span><span class="mi">622</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">16</span><span class="p">)</span>
+</code></pre>
+<p>1 Muharram 1, Friday 16 July 622 (Julian).</p>
+<h4 id="islamiccaption"><code>Islamic.caption()</code><a class="anchor" href="#islamiccaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="islamicleap"><code>Islamic.leap()</code><a class="anchor" href="#islamicleap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="islamicto_fixed"><code>Islamic.to_fixed()</code><a class="anchor" href="#islamicto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="islamicfrom_fixed"><code>Islamic.from_fixed()</code><a class="anchor" href="#islamicfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="islamicdays_in_month"><code>Islamic.days_in_month()</code><a class="anchor" href="#islamicdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="islamicmonth_names"><code>Islamic.month_names()</code><a class="anchor" href="#islamicmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="tabledislamic"><code>TabledIslamic</code><a class="anchor" href="#tabledislamic" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabledIslamic</span><span class="p">(</span><span class="n">Islamic</span><span class="p">)</span>
+</code></pre>
+<p>A Hijri calendar whose months are a table of their first days rather
+than the tabular cycle: <a href="#tabledislamicdata"><code>data</code></a> holds <code>FIRST_YEAR</code>, <code>FIRST_MONTH</code>
+(1 when absent), <code>MONTH_STARTS</code> -- each month's first day, then the day
+after the last -- and <code>PUBLISHED_LAST</code>, the last published month's first
+day, after which the months are computed (absent, all are published).  It
+knows no day outside the table (<a href="#tabledislamicspan"><code>span()</code></a>).</p>
+<h4 id="tabledislamicdata"><code>TabledIslamic.data</code><a class="anchor" href="#tabledislamicdata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span><span class="p">:</span> <span class="nb">object</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="tabledislamicspan"><code>TabledIslamic.span()</code><a class="anchor" href="#tabledislamicspan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="tabledislamicyears"><code>TabledIslamic.years()</code><a class="anchor" href="#tabledislamicyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="tabledislamicto_fixed"><code>TabledIslamic.to_fixed()</code><a class="anchor" href="#tabledislamicto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="tabledislamicfrom_fixed"><code>TabledIslamic.from_fixed()</code><a class="anchor" href="#tabledislamicfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="tabledislamicdays_in_month"><code>TabledIslamic.days_in_month()</code><a class="anchor" href="#tabledislamicdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="tabledislamicnote"><code>TabledIslamic.note()</code><a class="anchor" href="#tabledislamicnote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemnote"><code>CalendarSystem.note</code></a>:</em></p>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="ummalqura"><code>UmmAlQura</code><a class="anchor" href="#ummalqura" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UmmAlQura</span><span class="p">(</span><span class="n">TabledIslamic</span><span class="p">)</span>
+</code></pre>
+<p>Saudi Arabia's official Hijri calendar, whose months begin by a
+computed rule rather than the tabular cycle: the table R. H. van Gent
+keeps (<code>navml/ummalqura_data.py</code>, written by <code>tools/umm_al_qura.py</code>),
+1 Muharram 1356 (14 March 1937) to the end of 1500 (16 November 2077).
+The tabular calendar puts two days in three of those years in another
+month or a day off.</p>
+<h4 id="ummalqurakey"><code>UmmAlQura.key</code><a class="anchor" href="#ummalqurakey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'ummalqura'</span>
+</code></pre>
+<h4 id="ummalquradata"><code>UmmAlQura.data</code><a class="anchor" href="#ummalquradata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">ummalqura_data</span>
+</code></pre>
+<h4 id="ummalquracaption"><code>UmmAlQura.caption()</code><a class="anchor" href="#ummalquracaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h3 id="diyanet"><code>Diyanet</code><a class="anchor" href="#diyanet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Diyanet</span><span class="p">(</span><span class="n">TabledIslamic</span><span class="p">)</span>
+</code></pre>
+<p>Turkey's Hijri calendar, which its Presidency of Religious Affairs
+(Diyanet) publishes: R. H. van Gent's tabulation of it, 1318 to 1449 AH
+(1900 to 2027), then computed (<code>navml/diyanet_data.py</code>,
+<code>tools/hijri_criteria.py</code>) by the rule it has kept since 2016, the
+Istanbul congress's -- the month begins when the crescent is 5 degrees
+high and 8 from the Sun at sunset somewhere on Earth before 0h UT, or
+later on the Americas' mainland if the conjunction came before dawn in
+New Zealand -- which gives 137 of its 140 months since.</p>
+<h4 id="diyanetkey"><code>Diyanet.key</code><a class="anchor" href="#diyanetkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'diyanet'</span>
+</code></pre>
+<h4 id="diyanetdata"><code>Diyanet.data</code><a class="anchor" href="#diyanetdata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">diyanet_data</span>
+</code></pre>
+<h4 id="diyanetcaption"><code>Diyanet.caption()</code><a class="anchor" href="#diyanetcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h3 id="mabimsindonesia"><code>MabimsIndonesia</code><a class="anchor" href="#mabimsindonesia" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MabimsIndonesia</span><span class="p">(</span><span class="n">TabledIslamic</span><span class="p">)</span>
+</code></pre>
+<p>Indonesia's Hijri calendar by the MABIMS criterion (Brunei, Indonesia,
+Malaysia and Singapore's): van Gent's tabulation, 1999 to 2015, then
+computed (<code>navml/mabims_id_data.py</code>) by its rule over Indonesia --
+altitude 2 degrees and elongation 3 or age 8 hours at sunset until 1442
+AH, which gives 96% of the published months, Neo-MABIMS (3 and 6.4)
+from 1443.</p>
+<h4 id="mabimsindonesiakey"><code>MabimsIndonesia.key</code><a class="anchor" href="#mabimsindonesiakey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'mabims_id'</span>
+</code></pre>
+<h4 id="mabimsindonesiadata"><code>MabimsIndonesia.data</code><a class="anchor" href="#mabimsindonesiadata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">mabims_id_data</span>
+</code></pre>
+<h4 id="mabimsindonesiacaption"><code>MabimsIndonesia.caption()</code><a class="anchor" href="#mabimsindonesiacaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h3 id="mabimsmalaysia"><code>MabimsMalaysia</code><a class="anchor" href="#mabimsmalaysia" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MabimsMalaysia</span><span class="p">(</span><span class="n">TabledIslamic</span><span class="p">)</span>
+</code></pre>
+<p>Malaysia's Hijri calendar by the MABIMS criterion: van Gent's
+tabulation, 1994 to 2015, then computed (<code>navml/mabims_my_data.py</code>)
+by its rule over Malaysia -- altitude 2 and elongation 3 degrees, or age
+8 hours, at sunset until 1442 AH, which gives every published month,
+Neo-MABIMS (altitude 3, elongation 6.4) from 1443.  Singapore's and
+Brunei's follow it but for a day now and then.</p>
+<h4 id="mabimsmalaysiakey"><code>MabimsMalaysia.key</code><a class="anchor" href="#mabimsmalaysiakey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'mabims_my'</span>
+</code></pre>
+<h4 id="mabimsmalaysiadata"><code>MabimsMalaysia.data</code><a class="anchor" href="#mabimsmalaysiadata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">mabims_my_data</span>
+</code></pre>
+<h4 id="mabimsmalaysiacaption"><code>MabimsMalaysia.caption()</code><a class="anchor" href="#mabimsmalaysiacaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h3 id="persian"><code>Persian</code><a class="anchor" href="#persian" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Persian</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Solar Hijri calendar of Iran and Afghanistan: six months of 31
+days, five of 30 and Esfand of 29, or 30 in a leap year -- here the
+33-year rule's eight, which Iran's astronomical one agrees with from 1178
+to 1634 (1799 to 2256).</p>
+<h4 id="persiankey"><code>Persian.key</code><a class="anchor" href="#persiankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'persian'</span>
+</code></pre>
+<h4 id="persianleap"><code>Persian.LEAP</code><a class="anchor" href="#persianleap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">LEAP</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">26</span><span class="p">,</span> <span class="mi">30</span><span class="p">})</span>
+</code></pre>
+<p>The years of a 33 that are leap.</p>
+<h4 id="persiancaption"><code>Persian.caption()</code><a class="anchor" href="#persiancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="persianleap-1"><code>Persian.leap()</code><a class="anchor" href="#persianleap-1" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="persian_leaps_through"><code>Persian._leaps_through()</code><a class="anchor" href="#persian_leaps_through" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leaps_through</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How many years up to and including <em>year</em> are leap (from year 0).</p>
+<h4 id="persianto_fixed"><code>Persian.to_fixed()</code><a class="anchor" href="#persianto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="persianfrom_fixed"><code>Persian.from_fixed()</code><a class="anchor" href="#persianfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="persiandays_in_month"><code>Persian.days_in_month()</code><a class="anchor" href="#persiandays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="persianmonth_names"><code>Persian.month_names()</code><a class="anchor" href="#persianmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="indian"><code>Indian</code><a class="anchor" href="#indian" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Indian</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>India's national calendar, of the Śaka era, the Gazette's since 1957:
+Chaitra begins on 22 March (21 in a Gregorian leap year), the next five
+months have 31 days and the last six 30.</p>
+<h4 id="indiankey"><code>Indian.key</code><a class="anchor" href="#indiankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'indian'</span>
+</code></pre>
+<h4 id="indiancaption"><code>Indian.caption()</code><a class="anchor" href="#indiancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="indianleap"><code>Indian.leap()</code><a class="anchor" href="#indianleap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="indiandays_in_month"><code>Indian.days_in_month()</code><a class="anchor" href="#indiandays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="indianto_fixed"><code>Indian.to_fixed()</code><a class="anchor" href="#indianto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="indianfrom_fixed"><code>Indian.from_fixed()</code><a class="anchor" href="#indianfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="indianmonth_names"><code>Indian.month_names()</code><a class="anchor" href="#indianmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="coptic"><code>Coptic</code><a class="anchor" href="#coptic" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Coptic</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Coptic Church's calendar, of the Era of the Martyrs: twelve months
+of thirty days and a thirteenth of five, or six before a Julian leap year.</p>
+<h4 id="coptickey"><code>Coptic.key</code><a class="anchor" href="#coptickey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'coptic'</span>
+</code></pre>
+<h4 id="copticepoch"><code>Coptic.EPOCH</code><a class="anchor" href="#copticepoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">EPOCH</span> <span class="o">=</span> <span class="n">_julian_fixed</span><span class="p">(</span><span class="mi">284</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">29</span><span class="p">)</span>
+</code></pre>
+<p>1 Thout 1, 29 August 284 (Julian).</p>
+<h4 id="copticcaption"><code>Coptic.caption()</code><a class="anchor" href="#copticcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="copticleap"><code>Coptic.leap()</code><a class="anchor" href="#copticleap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="copticmonths_in_year"><code>Coptic.months_in_year()</code><a class="anchor" href="#copticmonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="copticto_fixed"><code>Coptic.to_fixed()</code><a class="anchor" href="#copticto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="copticfrom_fixed"><code>Coptic.from_fixed()</code><a class="anchor" href="#copticfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="copticdays_in_month"><code>Coptic.days_in_month()</code><a class="anchor" href="#copticdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="copticmonth_names"><code>Coptic.month_names()</code><a class="anchor" href="#copticmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="ethiopian"><code>Ethiopian</code><a class="anchor" href="#ethiopian" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Ethiopian</span><span class="p">(</span><span class="n">Coptic</span><span class="p">)</span>
+</code></pre>
+<p>Ethiopia's and Eritrea's calendar: the Coptic months under their Ge'ez
+names, its years counted from the Incarnation as Ethiopia reckons it.</p>
+<h4 id="ethiopiankey"><code>Ethiopian.key</code><a class="anchor" href="#ethiopiankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'ethiopian'</span>
+</code></pre>
+<h4 id="ethiopianethiopic_epoch"><code>Ethiopian.ETHIOPIC_EPOCH</code><a class="anchor" href="#ethiopianethiopic_epoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ETHIOPIC_EPOCH</span> <span class="o">=</span> <span class="n">_julian_fixed</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">29</span><span class="p">)</span>
+</code></pre>
+<p>1 Meskerem 1, 29 August 8 (Julian).</p>
+<h4 id="ethiopiancaption"><code>Ethiopian.caption()</code><a class="anchor" href="#ethiopiancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="ethiopianto_fixed"><code>Ethiopian.to_fixed()</code><a class="anchor" href="#ethiopianto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="ethiopianfrom_fixed"><code>Ethiopian.from_fixed()</code><a class="anchor" href="#ethiopianfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="ethiopianmonth_names"><code>Ethiopian.month_names()</code><a class="anchor" href="#ethiopianmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="chinese"><code>Chinese</code><a class="anchor" href="#chinese" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Chinese</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Chinese lunisolar calendar (农历), as the Hong Kong Observatory
+publishes it for 1901 to 2099 (<code>navml/self.data.py</code>, written by
+<code>tools/chinese_calendar.py</code>): a month begins on the day of the new moon
+in Beijing, and a year of thirteen repeats the number of the month its
+leap month follows -- the solar terms decide which.  There is no formula,
+so outside those years it knows no day (<a href="#chinesespan"><code>span()</code></a>).  A year is
+numbered by the Gregorian one its first month begins in, and named in the
+sexagenary cycle in its <a href="#chinesenote"><code>note()</code></a>.</p>
+<h4 id="chinesekey"><code>Chinese.key</code><a class="anchor" href="#chinesekey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'chinese'</span>
+</code></pre>
+<h4 id="chinesedata"><code>Chinese.data</code><a class="anchor" href="#chinesedata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">chinese_data</span>
+</code></pre>
+<p>Its months: <code>FIRST_YEAR</code> and <code>YEARS</code>, as <code>tools/chinese_calendar.py</code> writes them.</p>
+<h4 id="chinese__init__"><code>Chinese.__init__()</code><a class="anchor" href="#chinese__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="chinesecaption"><code>Chinese.caption()</code><a class="anchor" href="#chinesecaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="chinesespan"><code>Chinese.span()</code><a class="anchor" href="#chinesespan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="chineseyears"><code>Chinese.years()</code><a class="anchor" href="#chineseyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="chinesemonths_in_year"><code>Chinese.months_in_year()</code><a class="anchor" href="#chinesemonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="chinesedays_in_month"><code>Chinese.days_in_month()</code><a class="anchor" href="#chinesedays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="chineseto_fixed"><code>Chinese.to_fixed()</code><a class="anchor" href="#chineseto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="chinesefrom_fixed"><code>Chinese.from_fixed()</code><a class="anchor" href="#chinesefrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="chinesenumber"><code>Chinese.number()</code><a class="anchor" href="#chinesenumber" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">number</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>Month <em>month</em> of <em>year</em> (in year order) as the calendar numbers it,
+and whether it is the leap one.</p>
+<h4 id="chinesemonth_names"><code>Chinese.month_names()</code><a class="anchor" href="#chinesemonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="chineseadd_years"><code>Chinese.add_years()</code><a class="anchor" href="#chineseadd_years" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_years</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">years</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemadd_years"><code>CalendarSystem.add_years</code></a>:</em></p>
+<p><em>day</em>, <em>years</em> on: the same month by its name where the next year
+has one more or one fewer (Hebrew Adar), else its place, clamped.</p>
+<h4 id="chinesenote"><code>Chinese.note()</code><a class="anchor" href="#chinesenote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The year's name in the sexagenary cycle and its animal, and the
+Spring Festival on New Year's day.</p>
+<h4 id="chineseanimals"><code>Chinese.animals()</code><a class="anchor" href="#chineseanimals" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">animals</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The twelve animals of the branches, the Rat first.</p>
+<h4 id="chinesenew_year"><code>Chinese.new_year()</code><a class="anchor" href="#chinesenew_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_year</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="korean"><code>Korean</code><a class="anchor" href="#korean" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Korean</span><span class="p">(</span><span class="n">Chinese</span><span class="p">)</span>
+</code></pre>
+<p>Korea's lunisolar calendar (음력), the Chinese calendar's rules in Korea's
+standard time, so a month begins a day after China's when the new moon
+falls in the hour before Seoul's midnight (Seollal 1997 and 2027, a day
+after China's New Year).  Korea's astronomers publish no open table, so
+its months are computed (<code>navml/korean_data.py</code>, <code>tools/lunisolar.py</code>,
+whose method gives the Hong Kong Observatory's months when reckoned in
+Beijing's time).</p>
+<h4 id="koreankey"><code>Korean.key</code><a class="anchor" href="#koreankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'korean'</span>
+</code></pre>
+<h4 id="koreandata"><code>Korean.data</code><a class="anchor" href="#koreandata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">korean_data</span>
+</code></pre>
+<h4 id="koreancaption"><code>Korean.caption()</code><a class="anchor" href="#koreancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="koreannew_year"><code>Korean.new_year()</code><a class="anchor" href="#koreannew_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_year</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="vietnamese"><code>Vietnamese</code><a class="anchor" href="#vietnamese" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Vietnamese</span><span class="p">(</span><span class="n">Chinese</span><span class="p">)</span>
+</code></pre>
+<p>Vietnam's lunisolar calendar (âm lịch): the Chinese calendar until
+1968, then its rules in UTC+7, so Tết can fall a day before China's New
+Year -- or a month, as in 1985.  Computed like the Korean
+(<code>navml/vietnamese_data.py</code>); its zodiac has the Buffalo and the Cat
+where China's has the Ox and the Rabbit.</p>
+<h4 id="vietnamesekey"><code>Vietnamese.key</code><a class="anchor" href="#vietnamesekey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'vietnamese'</span>
+</code></pre>
+<h4 id="vietnamesedata"><code>Vietnamese.data</code><a class="anchor" href="#vietnamesedata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span> <span class="o">=</span> <span class="n">vietnamese_data</span>
+</code></pre>
+<h4 id="vietnamesecaption"><code>Vietnamese.caption()</code><a class="anchor" href="#vietnamesecaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="vietnameseanimals"><code>Vietnamese.animals()</code><a class="anchor" href="#vietnameseanimals" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">animals</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#chineseanimals"><code>Chinese.animals</code></a>:</em></p>
+<p>The twelve animals of the branches, the Rat first.</p>
+<h4 id="vietnamesenew_year"><code>Vietnamese.new_year()</code><a class="anchor" href="#vietnamesenew_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_year</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="japanese"><code>Japanese</code><a class="anchor" href="#japanese" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Japanese</span><span class="p">(</span><span class="n">Gregorian</span><span class="p">)</span>
+</code></pre>
+<p>The Gregorian calendar as Japan has kept it since 1873, its years
+counted by the emperor's era (元号): Meiji, Taishō, Shōwa, Heisei, Reiwa,
+each beginning on the day it was proclaimed, so a month can hold two
+(January 1989: Shōwa 64 to the 7th, Heisei 1 from the 8th).  Before 1873
+Japan's calendar was lunisolar, which this is not, so it knows no day
+before it (<a href="#japanesespan"><code>span()</code></a>).  The first year of an era is written 1, not 元
+(<em>gannen</em>), as most software writes it.</p>
+<h4 id="japanesekey"><code>Japanese.key</code><a class="anchor" href="#japanesekey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'japanese'</span>
+</code></pre>
+<h4 id="japaneseeras"><code>Japanese.ERAS</code><a class="anchor" href="#japaneseeras" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ERAS</span> <span class="o">=</span> <span class="p">((</span><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">1868</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">23</span><span class="p">),</span> <span class="s1">'M'</span><span class="p">),</span> <span class="p">(</span><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">1912</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">30</span><span class="p">),</span> <span class="s1">'T'</span><span class="p">),</span> <span class="p">(</span><span class="n">date</span><span class="o">...</span>
+</code></pre>
+<p>Each era's first day, and the Latin letter its year is written short with.</p>
+<h4 id="japanesecaption"><code>Japanese.caption()</code><a class="anchor" href="#japanesecaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="japanesespan"><code>Japanese.span()</code><a class="anchor" href="#japanesespan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="japaneseyears"><code>Japanese.years()</code><a class="anchor" href="#japaneseyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="japaneseera"><code>Japanese.era()</code><a class="anchor" href="#japaneseera" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">era</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>day</em>'s era's name, its letter, and the year of it.</p>
+<h4 id="japaneseyear_text"><code>Japanese.year_text()</code><a class="anchor" href="#japaneseyear_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_text</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">short</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_text"><code>CalendarSystem.year_text</code></a>:</em></p>
+<p><em>day</em>'s year as the calendar writes it -- its number for most, an
+era's name and year for one that counts by eras; <em>short</em>, a form for
+where the long one does not fit.</p>
+<h4 id="japaneseyear_label"><code>Japanese.year_label()</code><a class="anchor" href="#japaneseyear_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_label</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_label"><code>CalendarSystem.year_label</code></a>:</em></p>
+<p><em>year</em> in a list of years: its number, or its name and the number
+it is counted by for a calendar that writes it otherwise.</p>
+<h4 id="japanesenote"><code>Japanese.note()</code><a class="anchor" href="#japanesenote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemnote"><code>CalendarSystem.note</code></a>:</em></p>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="thai"><code>Thai</code><a class="anchor" href="#thai" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Thai</span><span class="p">(</span><span class="n">Gregorian</span><span class="p">)</span>
+</code></pre>
+<p>Thailand's solar calendar: the Gregorian months, its years those of
+the Buddhist Era (พ.ศ.), 543 more.  Before 1941 the Thai year began on
+1 April; here it begins in January throughout, as Thailand's has since.</p>
+<h4 id="thaikey"><code>Thai.key</code><a class="anchor" href="#thaikey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'thai'</span>
+</code></pre>
+<h4 id="thaicaption"><code>Thai.caption()</code><a class="anchor" href="#thaicaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="thaiyear_text"><code>Thai.year_text()</code><a class="anchor" href="#thaiyear_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_text</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">short</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_text"><code>CalendarSystem.year_text</code></a>:</em></p>
+<p><em>day</em>'s year as the calendar writes it -- its number for most, an
+era's name and year for one that counts by eras; <em>short</em>, a form for
+where the long one does not fit.</p>
+<h4 id="thaiyear_label"><code>Thai.year_label()</code><a class="anchor" href="#thaiyear_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_label</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_label"><code>CalendarSystem.year_label</code></a>:</em></p>
+<p><em>year</em> in a list of years: its number, or its name and the number
+it is counted by for a calendar that writes it otherwise.</p>
+<h3 id="minguo"><code>Minguo</code><a class="anchor" href="#minguo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Minguo</span><span class="p">(</span><span class="n">Gregorian</span><span class="p">)</span>
+</code></pre>
+<p>The Republic of China's calendar, Taiwan's official one: the Gregorian
+months, its years counted from 1912 (民國), and those before it back from
+then (民前, 1911 is 1 before).</p>
+<h4 id="minguokey"><code>Minguo.key</code><a class="anchor" href="#minguokey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'roc'</span>
+</code></pre>
+<h4 id="minguocaption"><code>Minguo.caption()</code><a class="anchor" href="#minguocaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="minguoyear_text"><code>Minguo.year_text()</code><a class="anchor" href="#minguoyear_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_text</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">,</span> <span class="n">short</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_text"><code>CalendarSystem.year_text</code></a>:</em></p>
+<p><em>day</em>'s year as the calendar writes it -- its number for most, an
+era's name and year for one that counts by eras; <em>short</em>, a form for
+where the long one does not fit.</p>
+<h4 id="minguoyear_label"><code>Minguo.year_label()</code><a class="anchor" href="#minguoyear_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">year_label</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyear_label"><code>CalendarSystem.year_label</code></a>:</em></p>
+<p><em>year</em> in a list of years: its number, or its name and the number
+it is counted by for a calendar that writes it otherwise.</p>
+<h3 id="bengali"><code>Bengali</code><a class="anchor" href="#bengali" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Bengali</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>Bangladesh's Bengali calendar (বঙ্গাব্দ) as revised in 2019: the year
+begins on 14 April (Pohela Boishakh), its first six months have 31 days,
+Falgun 29 or 30 in a Gregorian leap year and the rest 30, so that 21
+February is always 8 Falgun, 26 March 12 Chaitra and 16 December 1 Poush.
+Kept by that rule throughout, before 2019 too; West Bengal's, which
+follows the sidereal sun, is not this.</p>
+<h4 id="bengalikey"><code>Bengali.key</code><a class="anchor" href="#bengalikey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'bengali'</span>
+</code></pre>
+<h4 id="bengalicaption"><code>Bengali.caption()</code><a class="anchor" href="#bengalicaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="bengali_leap"><code>Bengali._leap()</code><a class="anchor" href="#bengali_leap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether Falgun of <em>year</em> falls in a Gregorian leap year's February.</p>
+<h4 id="bengalidays_in_month"><code>Bengali.days_in_month()</code><a class="anchor" href="#bengalidays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="bengalito_fixed"><code>Bengali.to_fixed()</code><a class="anchor" href="#bengalito_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="bengalifrom_fixed"><code>Bengali.from_fixed()</code><a class="anchor" href="#bengalifrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="bengalimonth_names"><code>Bengali.month_names()</code><a class="anchor" href="#bengalimonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="nepali"><code>Nepali</code><a class="anchor" href="#nepali" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Nepali</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>Nepal's official calendar, Bikram Sambat (विक्रम संवत्): solar and
+sidereal, a month beginning with the Sun's entry into the next sign and
+lasting 29 to 32 days, the year with Baisakh in mid-April.  Its months
+are a table (<code>navml/nepali_data.py</code>, <code>tools/bikram_sambat.py</code>): the
+almanac's as published, 1975 to 2083 BS, then computed by the rule that
+gives those, to 2156 BS -- which the <a href="#nepalinote"><code>note()</code></a> of such a day says, the
+almanac being free to differ by a day.</p>
+<h4 id="nepalikey"><code>Nepali.key</code><a class="anchor" href="#nepalikey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'nepali'</span>
+</code></pre>
+<h4 id="nepali__init__"><code>Nepali.__init__()</code><a class="anchor" href="#nepali__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="nepalicaption"><code>Nepali.caption()</code><a class="anchor" href="#nepalicaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="nepalispan"><code>Nepali.span()</code><a class="anchor" href="#nepalispan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="nepaliyears"><code>Nepali.years()</code><a class="anchor" href="#nepaliyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="nepalidays_in_month"><code>Nepali.days_in_month()</code><a class="anchor" href="#nepalidays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="nepalito_fixed"><code>Nepali.to_fixed()</code><a class="anchor" href="#nepalito_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="nepalifrom_fixed"><code>Nepali.from_fixed()</code><a class="anchor" href="#nepalifrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="nepalimonth_names"><code>Nepali.month_names()</code><a class="anchor" href="#nepalimonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="nepalinote"><code>Nepali.note()</code><a class="anchor" href="#nepalinote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemnote"><code>CalendarSystem.note</code></a>:</em></p>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="badi"><code>Badi</code><a class="anchor" href="#badi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Badi</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Badíʿ calendar of the Baháʼí Faith: nineteen months of nineteen
+days, and before the last the days of Ayyám-i-Há, four or five, so the
+year reaches the next Naw-Rúz -- here a month of its own, the 19th, and
+ʿAláʼ, the fast, the 20th.  Year 1 began at Naw-Rúz 1844.  Naw-Rúz was 21
+March until 171 BE; since 172 (2015) it is the day that holds the March
+equinox at Ṭihrán (<code>navml/badi_data.py</code>, <code>tools/badi.py</code>: the World
+Centre's published days to 221 BE, computed after).  A Baháʼí day begins
+at sunset; a date here is the day that ends it, as the World Centre's
+tables give the Gregorian equivalent.</p>
+<h4 id="badikey"><code>Badi.key</code><a class="anchor" href="#badikey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'badi'</span>
+</code></pre>
+<h4 id="badicaption"><code>Badi.caption()</code><a class="anchor" href="#badicaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="badinaw_ruz"><code>Badi.naw_ruz()</code><a class="anchor" href="#badinaw_ruz" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">naw_ruz</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The first day of <em>year</em>, as an ordinal.</p>
+<h4 id="badispan"><code>Badi.span()</code><a class="anchor" href="#badispan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="badiyears"><code>Badi.years()</code><a class="anchor" href="#badiyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="badimonths_in_year"><code>Badi.months_in_year()</code><a class="anchor" href="#badimonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="badidays_in_month"><code>Badi.days_in_month()</code><a class="anchor" href="#badidays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="badito_fixed"><code>Badi.to_fixed()</code><a class="anchor" href="#badito_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="badifrom_fixed"><code>Badi.from_fixed()</code><a class="anchor" href="#badifrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="badimonth_names"><code>Badi.month_names()</code><a class="anchor" href="#badimonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="badinote"><code>Badi.note()</code><a class="anchor" href="#badinote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemnote"><code>CalendarSystem.note</code></a>:</em></p>
+<p>What the day is in this calendar beyond its date -- a feast, for
+one that keeps them; <code>&quot;&quot;</code> for most.</p>
+<h3 id="burmese"><code>Burmese</code><a class="anchor" href="#burmese" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Burmese</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Myanmar calendar (ME, Myanmar Era): lunisolar, its months from Tagu
+in April, a second Waso inserted in a <em>watat</em> year and a 30th day of
+Nayon in a big one.  Its rules are Yan Naing Aye's (&quot;Modern Myanmar
+Calendrical Calculations&quot;, the <code>ceMmDateTime</code> library, MIT licence,
+copyright (c) 2018 Yan Naing Aye), ported here: the era's constants and
+the published exceptions, then arithmetic.  A year here runs from 1 Tagu;
+the Myanmar year number officially changes on New Year's Day after
+Thingyan, mid-April, which <a href="#burmesenote"><code>note()</code></a> marks.  ME 1 began in 639.</p>
+<h4 id="burmesekey"><code>Burmese.key</code><a class="anchor" href="#burmesekey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'burmese'</span>
+</code></pre>
+<h4 id="burmesesy"><code>Burmese.SY</code><a class="anchor" href="#burmesesy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">SY</span> <span class="o">=</span> <span class="mf">1577917828.0</span> <span class="o">/</span> <span class="mf">4320000.0</span>
+</code></pre>
+<h4 id="burmeselm"><code>Burmese.LM</code><a class="anchor" href="#burmeselm" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">LM</span> <span class="o">=</span> <span class="mf">1577917828.0</span> <span class="o">/</span> <span class="mf">53433336.0</span>
+</code></pre>
+<h4 id="burmesemo"><code>Burmese.MO</code><a class="anchor" href="#burmesemo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MO</span> <span class="o">=</span> <span class="mf">1954168.050623</span>
+</code></pre>
+<h4 id="burmeseorder"><code>Burmese.ORDER</code><a class="anchor" href="#burmeseorder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ORDER</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+</code></pre>
+<p>The calendar's months in its own numbers, as each year has them: Tagu 1 ... Tabaung 12, the
+first Waso of a watat year 0, between Nayon and (the second) Waso.</p>
+<h4 id="burmesecaption"><code>Burmese.caption()</code><a class="anchor" href="#burmesecaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="burmese_constants"><code>Burmese._constants()</code><a class="anchor" href="#burmese_constants" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_constants</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The era's constants for <em>year</em> (<code>GetMyConst</code>): EI, WO, NM and EW.</p>
+<h4 id="burmese_watat"><code>Burmese._watat()</code><a class="anchor" href="#burmese_watat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_watat</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Whether <em>year</em> has an intercalary month, and its second Waso's full moon (<code>cal_watat</code>).</p>
+<h4 id="burmese_year"><code>Burmese._year()</code><a class="anchor" href="#burmese_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>year</em>'s type (0 common, 1 little watat, 2 big watat) and its 1 Tagu as a JDN (<code>cal_my</code>).</p>
+<h4 id="burmese_jdn"><code>Burmese._jdn()</code><a class="anchor" href="#burmese_jdn" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_jdn</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>m2j</code>: the JDN of <em>day</em> of month <em>number</em> (the calendar's numbers) of <em>year</em>.</p>
+<h4 id="burmesemonths_in_year"><code>Burmese.months_in_year()</code><a class="anchor" href="#burmesemonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="burmese_length"><code>Burmese._length()</code><a class="anchor" href="#burmese_length" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_length</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>cal_mml</code>.</p>
+<h4 id="burmesedays_in_month"><code>Burmese.days_in_month()</code><a class="anchor" href="#burmesedays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="burmeseto_fixed"><code>Burmese.to_fixed()</code><a class="anchor" href="#burmeseto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="burmesefrom_fixed"><code>Burmese.from_fixed()</code><a class="anchor" href="#burmesefrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="burmeseyears"><code>Burmese.years()</code><a class="anchor" href="#burmeseyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="burmesespan"><code>Burmese.span()</code><a class="anchor" href="#burmesespan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="burmesemonth_names"><code>Burmese.month_names()</code><a class="anchor" href="#burmesemonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="burmesenote"><code>Burmese.note()</code><a class="anchor" href="#burmesenote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Full moon and new moon (the sabbaths' phases), and Myanmar New Year's Day.</p>
+<h3 id="tibetan"><code>Tibetan</code><a class="anchor" href="#tibetan" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Tibetan</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The Tibetan calendar of the Phugpa school (ཕུག་ལུགས), the one Tibet,
+Bhutan and the Tibetan diaspora keep: lunisolar, its days <em>tithis</em> named
+by the Moon's age, so a day number can be skipped or doubled and a leap
+month comes before the month of its number.  Pure arithmetic: Reingold
+and Dershowitz's (<em>Calendrical Calculations</em>, &quot;The Tibetan Calendar&quot;).
+Its year is counted from 127 BC; <a href="#tibetannote"><code>note()</code></a> names it by element and
+animal and marks Losar, New Year's Day.  A day's place in its month is
+its column here, and <a href="#tibetanday_label"><code>day_label()</code></a> the number it is written with.</p>
+<h4 id="tibetankey"><code>Tibetan.key</code><a class="anchor" href="#tibetankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'tibetan'</span>
+</code></pre>
+<h4 id="tibetanepoch"><code>Tibetan.EPOCH</code><a class="anchor" href="#tibetanepoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">EPOCH</span> <span class="o">=</span> <span class="n">_gregorian_fixed</span><span class="p">(</span><span class="o">-</span><span class="mi">127</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span>
+</code></pre>
+<p>Its epoch, 7 December 127 BC (Gregorian), as a fixed day.</p>
+<h4 id="tibetansun"><code>Tibetan.SUN</code><a class="anchor" href="#tibetansun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">SUN</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">6</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">10</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">11</span> <span class="o">/</span> <span class="mi">60</span><span class="p">)</span>
+</code></pre>
+<h4 id="tibetanmoon"><code>Tibetan.MOON</code><a class="anchor" href="#tibetanmoon" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MOON</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">10</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">15</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">19</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">22</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">24</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">25</span> <span class="o">/</span> <span class="mi">60</span><span class="p">)</span>
+</code></pre>
+<h4 id="tibetancaption"><code>Tibetan.caption()</code><a class="anchor" href="#tibetancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="tibetan_fixed"><code>Tibetan._fixed()</code><a class="anchor" href="#tibetan_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">leap_month</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">leap_day</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>fixed-from-tibetan</code>.</p>
+<h4 id="tibetan_date"><code>Tibetan._date()</code><a class="anchor" href="#tibetan_date" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_date</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p><code>tibetan-from-fixed</code>: year, month, leap month, day, leap day.</p>
+<h4 id="tibetan_leap"><code>Tibetan._leap()</code><a class="anchor" href="#tibetan_leap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leap</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>year</em> has a leap month numbered <em>month</em> (<code>tibetan-leap-month?</code>).</p>
+<h4 id="tibetan_months"><code>Tibetan._months()</code><a class="anchor" href="#tibetan_months" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_months</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><em>year</em>'s months in order, each <code>(number, leap, first day)</code>, the day after its last
+month closing it as <code>(0, False, day)</code>.</p>
+<h4 id="tibetanmonths_in_year"><code>Tibetan.months_in_year()</code><a class="anchor" href="#tibetanmonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="tibetandays_in_month"><code>Tibetan.days_in_month()</code><a class="anchor" href="#tibetandays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="tibetanto_fixed"><code>Tibetan.to_fixed()</code><a class="anchor" href="#tibetanto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="tibetanfrom_fixed"><code>Tibetan.from_fixed()</code><a class="anchor" href="#tibetanfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="tibetanday_label"><code>Tibetan.day_label()</code><a class="anchor" href="#tibetanday_label" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">day_label</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemday_label"><code>CalendarSystem.day_label</code></a>:</em></p>
+<p>The number <em>day</em> is written with in its month: its place there for
+most calendars; the Tibetan, which skips and doubles day numbers,
+writes its own.</p>
+<h4 id="tibetanyears"><code>Tibetan.years()</code><a class="anchor" href="#tibetanyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="tibetanspan"><code>Tibetan.span()</code><a class="anchor" href="#tibetanspan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="tibetanmonth_names"><code>Tibetan.month_names()</code><a class="anchor" href="#tibetanmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="tibetannote"><code>Tibetan.note()</code><a class="anchor" href="#tibetannote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The year by element and animal, Losar, and a doubled or skipped day number.</p>
+<h3 id="afghan"><code>Afghan</code><a class="anchor" href="#afghan" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Afghan</span><span class="p">(</span><span class="n">Persian</span><span class="p">)</span>
+</code></pre>
+<p>Afghanistan's Solar Hijri calendar: the Persian calendar's year and days
+(here its 33-year rule, Iran's equinox reckoning, which Afghanistan's
+follows but for a day now and then), with the months named after the
+signs of the zodiac (Hamal, Sawr, Jawza ...).  Afghanistan's official
+calendar since 1957; since 2021 its government keeps the lunar Hijri
+for its own business, the solar one still the calendar of daily life.</p>
+<h4 id="afghankey"><code>Afghan.key</code><a class="anchor" href="#afghankey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'afghan'</span>
+</code></pre>
+<h4 id="afghancaption"><code>Afghan.caption()</code><a class="anchor" href="#afghancaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="afghanmonth_names"><code>Afghan.month_names()</code><a class="anchor" href="#afghanmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h3 id="chhankitek"><code>Chhankitek</code><a class="anchor" href="#chhankitek" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Chhankitek</span><span class="p">(</span><span class="n">CalendarSystem</span><span class="p">)</span>
+</code></pre>
+<p>The lunisolar calendar of Cambodia, Thailand and Laos (Khmer ចន្ទគតិ,
+Chhankitek): months of 29 and 30 days by turns, a second Asadh in a
+leap-month (adhikamāsa) year and a 30-day Jesth in a leap-day one, both
+decided by the Sūrya Siddhānta's arithmetic as the Khmer almanac keeps
+it.  Ported from ThyrithSor's <code>momentkh</code> (MIT licence, copyright (c)
+2018 ThyrithSor): the year's quantities (<em>aharkun</em>, <em>avoman</em>, <em>bodithey</em>),
+then the months stepped from 1 Boss, 1 January 1900.  Thailand's and
+Laos's almanacs keep the same rules and part from Cambodia's only in an
+odd year's leap.  A year here runs from 1 Pisakh, numbered by the
+Buddhist Era it enters at Visakha Bochea, mid-Pisakh; <a href="#chhankiteknote"><code>note()</code></a> marks
+the full and new moons and the three great Buddhist holy days.</p>
+<h4 id="chhankitekkey"><code>Chhankitek.key</code><a class="anchor" href="#chhankitekkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span> <span class="o">=</span> <span class="s1">'chhankitek'</span>
+</code></pre>
+<h4 id="chhankitekepoch"><code>Chhankitek.EPOCH</code><a class="anchor" href="#chhankitekepoch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">EPOCH</span> <span class="o">=</span> <span class="n">_gregorian_fixed</span><span class="p">(</span><span class="mi">1900</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</code></pre>
+<p>The months are stepped from this day, 1 Boss.</p>
+<h4 id="chhankitekend"><code>Chhankitek.END</code><a class="anchor" href="#chhankitekend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">END</span> <span class="o">=</span> <span class="n">_gregorian_fixed</span><span class="p">(</span><span class="mi">2101</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</code></pre>
+<p>And to this one.</p>
+<h4 id="chhankitekcaption"><code>Chhankitek.caption()</code><a class="anchor" href="#chhankitekcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemcaption"><code>CalendarSystem.caption</code></a>:</em></p>
+<p>Its name with a menu's hotkey marked, in the current language.</p>
+<h4 id="chhankitek_leap_type"><code>Chhankitek._leap_type()</code><a class="anchor" href="#chhankitek_leap_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leap_type</span><span class="p">(</span><span class="n">be</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>0 a common year, 1 a leap month's, 2 a leap day's (<code>getLeapType</code>).</p>
+<h4 id="chhankitek_be"><code>Chhankitek._be()</code><a class="anchor" href="#chhankitek_be" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_be</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>getMaybeBEYear</code>: the Buddhist Era of a day, by its Gregorian month alone.</p>
+<h4 id="chhankitek_months"><code>Chhankitek._months</code><a class="anchor" href="#chhankitek_months" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_months</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>Every month <code>(first day, index)</code> from the epoch to <a href="#chhankitekend"><code>END</code></a>, stepped as momentkh steps them.</p>
+<h4 id="chhankitek_years"><code>Chhankitek._years</code><a class="anchor" href="#chhankitek_years" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_years</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]]</span>
+</code></pre>
+<p>Each Buddhist year's months, from its Pisakh, with the next year's first day closing it.</p>
+<h4 id="chhankitekspan"><code>Chhankitek.span()</code><a class="anchor" href="#chhankitekspan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">span</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemspan"><code>CalendarSystem.span</code></a>:</em></p>
+<p>The first and last fixed day this calendar knows: every <code>date</code>
+for one that is arithmetic, a table's years for one that is not.</p>
+<h4 id="chhankitekyears"><code>Chhankitek.years()</code><a class="anchor" href="#chhankitekyears" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemyears"><code>CalendarSystem.years</code></a>:</em></p>
+<p>The first and last year a <code>date</code> reaches, the first no earlier
+than this calendar's year 1.</p>
+<h4 id="chhankitekmonths_in_year"><code>Chhankitek.months_in_year()</code><a class="anchor" href="#chhankitekmonths_in_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months_in_year</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonths_in_year"><code>CalendarSystem.months_in_year</code></a>:</em></p>
+<p>How many months <em>year</em> has; twelve unless a calendar says otherwise.</p>
+<h4 id="chhankitekdays_in_month"><code>Chhankitek.days_in_month()</code><a class="anchor" href="#chhankitekdays_in_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">days_in_month</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemdays_in_month"><code>CalendarSystem.days_in_month</code></a>:</em></p>
+<p>How many days <em>month</em> of <em>year</em> has.</p>
+<h4 id="chhankitekto_fixed"><code>Chhankitek.to_fixed()</code><a class="anchor" href="#chhankitekto_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">to_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemto_fixed"><code>CalendarSystem.to_fixed</code></a>:</em></p>
+<p>The fixed day of <em>year</em>, <em>month</em> (in year order) and <em>day</em>.</p>
+<h4 id="chhankitekfrom_fixed"><code>Chhankitek.from_fixed()</code><a class="anchor" href="#chhankitekfrom_fixed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_fixed</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemfrom_fixed"><code>CalendarSystem.from_fixed</code></a>:</em></p>
+<p>The year, month (in year order) and day of the fixed day.</p>
+<h4 id="chhankitekindex"><code>Chhankitek.index()</code><a class="anchor" href="#chhankitekindex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Month <em>month</em> of <em>year</em> (in year order) as momentkh numbers it.</p>
+<h4 id="chhankitekmonth_names"><code>Chhankitek.month_names()</code><a class="anchor" href="#chhankitekmonth_names" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">month_names</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#calendarsystemmonth_names"><code>CalendarSystem.month_names</code></a>:</em></p>
+<p><em>year</em>'s months, in year order, in the current language.</p>
+<h4 id="chhankiteknote"><code>Chhankitek.note()</code><a class="anchor" href="#chhankiteknote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">note</span><span class="p">(</span><span class="n">day</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Full and new moons, and the holy days.  In a year whose Asadh is
+doubled (2023, 2026), Thailand and Laos keep Magha Puja and Vesak a
+month later than Cambodia -- at the full moons of Phalkun and Jesth
+-- so both are named.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="plain"><code>plain()</code><a class="anchor" href="#plain" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plain</span><span class="p">(</span><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>caption</em> without its hotkey, and without the brackets a hotkey written
+after it is in: <code>~H~ebrew</code> is <code>Hebrew</code>, <code>ヘブライ暦(~H~)</code> <code>ヘブライ暦</code>.</p>
+<h3 id="gregorian_month_names"><code>gregorian_month_names()</code><a class="anchor" href="#gregorian_month_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">gregorian_month_names</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The twelve months, January first, in the current language.</p>
+<h3 id="_gregorian_fixed"><code>_gregorian_fixed()</code><a class="anchor" href="#_gregorian_fixed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_gregorian_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The fixed day of a Gregorian date, any year (0 and before included).</p>
+<h3 id="_julian_fixed"><code>_julian_fixed()</code><a class="anchor" href="#_julian_fixed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_julian_fixed</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">month</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">day</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The fixed day of a Julian date; there is no year 0, -1 is 1 BC.</p>
+<h3 id="_sunday_after"><code>_sunday_after()</code><a class="anchor" href="#_sunday_after" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_sunday_after</span><span class="p">(</span><span class="n">fixed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The first Sunday after <em>fixed</em> (R.D. 0 was a Sunday).</p>
+<h3 id="orthodox_easter"><code>orthodox_easter()</code><a class="anchor" href="#orthodox_easter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">orthodox_easter</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p>Easter of the Gregorian <em>year</em> as the Orthodox churches keep it: the
+Julian computus, on its Gregorian day.</p>
+<h3 id="easter"><code>easter()</code><a class="anchor" href="#easter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">easter</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">datetime</span><span class="o">.</span><span class="n">date</span>
+</code></pre>
+<p>Easter of the Gregorian <em>year</em> as the Western churches keep it.</p>
+<h3 id="system"><code>system()</code><a class="anchor" href="#system" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">system</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">CalendarSystem</span>
+</code></pre>
+<p>The calendar named <em>key</em>, the Gregorian for one not known.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_trailing_hotkey"><code>_TRAILING_HOTKEY</code><a class="anchor" href="#_trailing_hotkey" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_TRAILING_HOTKEY</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">s*[(（]~[^~]+~[)）]$'</span><span class="p">)</span>
+</code></pre>
+<p>A hotkey a language writes after its caption, as Japanese and Chinese do: <code>暦(~H~)</code>.</p>
+<h3 id="ordinal_jdn"><code>ORDINAL_JDN</code><a class="anchor" href="#ordinal_jdn" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ORDINAL_JDN</span> <span class="o">=</span> <span class="mi">1721425</span>
+</code></pre>
+<p>A day's Julian Day Number less its <code>date</code> ordinal.</p>
+<h3 id="julian_epoch"><code>JULIAN_EPOCH</code><a class="anchor" href="#julian_epoch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">JULIAN_EPOCH</span> <span class="o">=</span> <span class="n">_gregorian_fixed</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>
+</code></pre>
+<p>The Julian 1 January 1: two days before the Gregorian one.</p>
+<h3 id="systems"><code>SYSTEMS</code><a class="anchor" href="#systems" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SYSTEMS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">CalendarSystem</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="n">system</span><span class="o">.</span><span class="n">key</span><span class="p">:</span> <span class="n">system</span> <span class="k">for</span> <span class="n">system</span> <span class="ow">in</span> <span class="p">(</span><span class="n">Gregorian</span><span class="p">(),</span> <span class="n">Julian</span><span class="p">(),</span> <span class="n">Hebrew</span><span class="p">(),</span> <span class="n">Islamic</span><span class="p">()</span><span class="o">...</span>
+</code></pre>
+<p>Every calendar by its key, in the order a menu lists them.</p>
+<h3 id="gregorian"><code>GREGORIAN</code><a class="anchor" href="#gregorian" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GREGORIAN</span> <span class="o">=</span> <span class="n">SYSTEMS</span><span class="p">[</span><span class="s1">'gregorian'</span><span class="p">]</span>
+</code></pre>
+<p>The Gregorian, which a view is in unless told otherwise.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="build.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="checks.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/calendars.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

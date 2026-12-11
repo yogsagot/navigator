@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.shell.links - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/shell/links.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/shell/links.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.shell.links</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calendar_window/index.html">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_line/index.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_palette/index.html">command_palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../console/index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="colors.html">colors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="command_line.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="completion.html">completion</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="console_keys.html">console_keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="links.html" aria-current="page">links</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="running.html">running</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="shell.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="user_menu.html">user_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="utilities.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.shell.links</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/shell/links.py" rel="noopener" class="external"><code>navigator/widgets/shell/shell/links.py</code></a></p>
+<p>Other drives: Navigator Link, the link managers, connecting, remote shells, hanging up, and
+root access.</p>
+<p>A mixin of <a href="shell.html#shell"><code>Shell</code></a> (<code>navkit.widget.Mixin</code>): methods only; its state,
+keys and <code>checks</code> are in <code>shell.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="links"><code>Links</code><a class="anchor" href="#links" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Links</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Other drives: Navigator Link, the link managers, connecting, remote shells, hanging up, and</p>
+<h4 id="linkson_navy_link"><code>Links.on_navy_link()</code><a class="anchor" href="#linkson_navy_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_navy_link</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">NavyLink</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>SSH link (SFTP)</em>, Alt+F11: where to connect asked, and the active panel sent there
+(<a href="#linksnavy_link"><code>navy_link()</code></a>).</p>
+<h4 id="linkson_gvfs_link"><code>Links.on_gvfs_link()</code><a class="anchor" href="#linkson_gvfs_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_gvfs_link</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">GvfsLink</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>GVfs/KIO link</em>: a place the desktop's GVfs or KIO reaches asked for, and the active
+panel sent there (<a href="#linksnavy_link"><code>navy_link()</code></a>).</p>
+<h4 id="linkson_plugin_link"><code>Links.on_plugin_link()</code><a class="anchor" href="#linkson_plugin_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_plugin_link</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PluginLink</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>Link</em> &gt; a plugin's protocol: its connect box or link manager, and the active panel sent
+there (<a href="#linksnavy_link"><code>navy_link()</code></a>).</p>
+<h4 id="linkson_plugin_shell"><code>Links.on_plugin_shell()</code><a class="anchor" href="#linkson_plugin_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_plugin_shell</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PluginShell</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>Remote shell</em> &gt; a plugin's protocol: a shell there (<a href="#linksopen_remote_shell"><code>open_remote_shell()</code></a>).</p>
+<h4 id="linksnavy_link"><code>Links.navy_link()</code><a class="anchor" href="#linksnavy_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">navy_link</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">request</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'sftp'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>Navigator Link</em>: <code>cmNavyLink</code> -- where to connect,
+asked; <em>panel</em> sent there once connected, and the place kept by name
+if <em>Keep</em> was ticked.  True once the panel is there.</p>
+<h4 id="linkslink_manager"><code>Links.link_manager()</code><a class="anchor" href="#linkslink_manager" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">link_manager</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>SSH link</em>, <em>FTP link</em>, <em>SMB link</em>, <em>GVfs/KIO link</em> and a
+plugin's protocol: <em>family</em>'s connection manager (<code>LinkManagerDialog</code>),
+and <em>panel</em> sent where <em>Connect</em> says.  True once the panel is there.</p>
+<h4 id="linksgvfs_link"><code>Links.gvfs_link()</code><a class="anchor" href="#linksgvfs_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">gvfs_link</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>GVfs/KIO link</em>: its connection manager, the places
+kept by URI -- <code>mtp://</code>, <code>dav://</code>, <code>google-drive://</code>... -- and
+<em>panel</em> sent there, mounted through GVfs (<a href="../../../lib/drives/gvfs.html"><code>navigator.lib.drives.gvfs</code></a>)
+or, where the desktop's plumbing is KDE's, kio-fuse
+(<a href="../../../lib/drives/kio.html"><code>navigator.lib.drives.kio</code></a>).  True once the panel is there.</p>
+<h4 id="linksgo_remote"><code>Links.go_remote()</code><a class="anchor" href="#linksgo_remote" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">go_remote</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">forwards</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>panel</em> to <em>target</em> on another drive, connected first -- asking
+what the connection needs, <em>forwards</em> opened with it (<a href="#linksreach"><code>reach()</code></a>).
+A <em>target</em> whose path is <code>.</code> opens on the home directory there.
+True once the panel is there.</p>
+<h4 id="linksreach"><code>Links.reach()</code><a class="anchor" href="#linksreach" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">reach</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">forwards</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>target</em>'s drive connected, if it is not already: the host key, a
+password or a passphrase asked as the connection needs them, and
+tried again with each answer.  False if it could not be, which is
+said, or was cancelled.  <em>forwards</em> are SSH's port forwards to open
+with a new connection; None, the ones a profile for the place keeps.</p>
+<h4 id="links_interactive_asker"><code>Links._interactive_asker()</code><a class="anchor" href="#links_interactive_asker" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_interactive_asker</span><span class="p">(</span><span class="n">protocol</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>What a connecting thread calls with a server's own questions
+(SSH's keyboard-interactive: a one-time code, a PIN): each put in a
+box on the loop, the thread waiting for the replies -- None if one was
+cancelled -- as a copy's worker waits for its questions.</p>
+<h4 id="linkson_edit_links"><code>Links.on_edit_links()</code><a class="anchor" href="#linkson_edit_links" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_edit_links</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">EditLinks</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Utilities &gt; <em>Saved links</em>: the connection profiles in one box (<a href="#linksedit_links"><code>edit_links()</code></a>), <em>Connect</em> sending
+the active panel there.</p>
+<h4 id="linksedit_links"><code>Links.edit_links()</code><a class="anchor" href="#linksedit_links" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">edit_links</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Saved links</em>: the profiles read on a thread, edited in
+one box, written back on OK in one transaction -- and, for <em>Connect</em>,
+<em>panel</em> sent to the one chosen.</p>
+<h4 id="links_running_remote_shell"><code>Links._running_remote_shell()</code><a class="anchor" href="#links_running_remote_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_running_remote_shell</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The command window still logged in to <em>site</em> by Remote shell, brought
+forward -- DN's <code>OpenTerminal</code> selecting its one terminal -- or None.</p>
+<h4 id="linksopen_remote_shell"><code>Links.open_remote_shell()</code><a class="anchor" href="#linksopen_remote_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">open_remote_shell</span><span class="p">(</span><span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'sftp'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Utilities &gt; <em>Remote shell</em> &gt; <em>SSH</em> or a plugin's protocol:
+<code>cmTerminal</code>'s <code>OpenTerminal</code>.
+<em>family</em>'s link manager (<code>LinkManagerDialog</code>) in its shell mode, and
+<em>Connect</em> runs <code>ssh -t</code> (or the plugin's command, <code>docker exec -it</code>) there
+in a command window (<a href="../../../lib/drives/remote_shell.html"><code>navigator.lib.drives.remote_shell</code></a>) -- or
+brings forward the one still running for that place.  Nothing is
+taken from the panel: where is chosen in the box.  Returns the
+window, or None when cancelled.</p>
+<h4 id="linkscopy_ssh_key"><code>Links.copy_ssh_key()</code><a class="anchor" href="#linkscopy_ssh_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_ssh_key</span><span class="p">(</span><span class="n">request</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The SSH link manager's <em>Copy key...</em>: <code>ssh-copy-id</code> putting
+<em>request</em>'s public key on its server, in a command window that stays
+to show how it went (<code>ssh</code> asks the password there, <code>ssh-keygen</code>
+a passphrase first when the key is being made).  Returns the window.</p>
+<h4 id="linkshang_up"><code>Links.hang_up()</code><a class="anchor" href="#linkshang_up" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">hang_up</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Disconnect</em>: <code>cmHangUp</code> -- the one connection closed
+once agreed to, or one chosen of several (or all); its panels go back
+to the disk (<a href="#linksclose_linked"><code>close_linked()</code></a>).</p>
+<h4 id="links_heard_closed"><code>Links._heard_closed()</code><a class="anchor" href="#links_heard_closed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_heard_closed</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">why</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A connection closed, on whatever thread closed it: the loop told.</p>
+<h4 id="linksclose_linked"><code>Links.close_linked()</code><a class="anchor" href="#linksclose_linked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_linked</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">why</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'closed'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>DN's <code>cmCloseLinked</code>: every panel on <em>site</em> back on the disk, where
+it last was there; <em>why</em> <code>&quot;lost&quot;</code> says so once.</p>
+<h4 id="linksconnections_in_use"><code>Links.connections_in_use()</code><a class="anchor" href="#linksconnections_in_use" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">connections_in_use</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The sites some panel is on now: those no idle timer closes.</p>
+<h4 id="linksfollow_root"><code>Links.follow_root()</code><a class="anchor" href="#linksfollow_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">follow_root</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether root access is open, looked at once a second: the helper
+starts and ends on threads, the reaper's among them.</p>
+<h4 id="links_back_to_user_shell"><code>Links._back_to_user_shell()</code><a class="anchor" href="#links_back_to_user_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_back_to_user_shell</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The console's own shell back from root's, where the panel is now.</p>
+<h4 id="links_name_root_access"><code>Links._name_root_access()</code><a class="anchor" href="#links_name_root_access" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_name_root_access</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities' one root entry says what it would do: <em>Elevate root
+access</em> while root access is closed, <em>Close root access</em> while open.</p>
+<h4 id="linksopen_root_access"><code>Links.open_root_access()</code><a class="anchor" href="#linksopen_root_access" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">open_root_access</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Elevate root access</em>: the root helper started, asking
+for the password as <em>As root</em> does; the ROOT mark up at once, and the
+console's shell root's too (<a href="../console/console.html#consolego_root"><code>Console.go_root()</code></a>), the user's own
+parked until root access closes.</p>
+<h4 id="links_root_shell_ended"><code>Links._root_shell_ended()</code><a class="anchor" href="#links_root_shell_ended" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_root_shell_ended</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>exit</code> typed at the root shell: the user's back, root access left open.</p>
+<h4 id="linksclose_root_access"><code>Links.close_root_access()</code><a class="anchor" href="#linksclose_root_access" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">close_root_access</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Close root access</em>: the panels at <code>root:</code> back on
+the disk (<a href="#linksclose_linked"><code>close_linked()</code></a>), then the helper closed -- a window
+still reading a file as root reads no more of it.</p>
+<h4 id="linksreap_connections"><code>Links.reap_connections()</code><a class="anchor" href="#linksreap_connections" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">reap_connections</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Communications</em>' <em>Close an idle connection after</em>, looked at once a minute.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="fill_plugin_menu"><code>fill_plugin_menu()</code><a class="anchor" href="#fill_plugin_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill_plugin_menu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">shells</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Link</em> (or, <em>shells</em>, <em>Remote shell</em>) as it opens: the
+plugins' protocols (<code>sessions.LINK_ENTRIES</code>; for <em>Remote shell</em> those
+giving a shell) after Navigator's own, under a line, each greyed with why
+where it cannot be had.  Nothing -- not even the line -- while no plugin
+has one; what it added before is taken out first, as File &gt; Projects'
+filler does.</p>
+<h3 id="fill_link_menu"><code>fill_link_menu()</code><a class="anchor" href="#fill_link_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill_link_menu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Link</em>'s filler: the plugins' protocols after Navigator's own (<a href="#fill_plugin_menu"><code>fill_plugin_menu()</code></a>).</p>
+<h3 id="fill_shell_menu"><code>fill_shell_menu()</code><a class="anchor" href="#fill_shell_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill_shell_menu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Utilities &gt; <em>Remote shell</em>'s filler: the plugins' protocols giving a shell (<a href="#fill_plugin_menu"><code>fill_plugin_menu()</code></a>).</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_filled"><code>_FILLED</code><a class="anchor" href="#_filled" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_FILLED</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>What <code>fill_link_menu</code> added to each menu last, to take it out again.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="helpers.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="running.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/shell/links.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,2103 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.manager.manager.manager - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/manager/manager/manager.py, manager.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/manager/manager/manager.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.manager.manager.manager</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../advanced_search_dialog/index.html">advanced_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../bookmark_label_dialog/index.html">bookmark_label_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../columns_dialog/index.html">columns_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_dialog/index.html">compare_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../compare_progress/index.html">compare_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../delete_bookmark_dialog/index.html">delete_bookmark_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../dir_history_dialog/index.html">dir_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../duplicates_dialog/index.html">duplicates_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../fast_rename.html">fast_rename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../filter_dialog/index.html">filter_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_file_dialog/index.html">find_file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_progress/index.html">find_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../info_panel/index.html">info_panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../make_list_dialog/index.html">make_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="archives.html">archives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="compare.html">compare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="copying.html">copying</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="directories.html">directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="encoding.html">encoding</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="erasing.html">erasing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="links.html">links</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="listings.html">listings</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="manager.html" aria-current="page">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="navigation.html">navigation</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="opening.html">opening</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="panel_options.html">panel_options</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="renaming.html">renaming</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="sides.html">sides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="undo_trash.html">undo_trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="views.html">views</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../miller/index.html">miller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panel/index.html">panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panel_setup_dialog/index.html">panel_setup_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panelize_dialog/index.html">panelize_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../remember_directory_dialog/index.html">remember_directory_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../select_dialog/index.html">select_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_list/index.html">sync_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../sync_options_dialog/index.html">sync_options_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../sync_window/index.html">sync_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.manager.manager.manager</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/manager/manager.py" rel="noopener" class="external"><code>navigator/widgets/manager/manager/manager.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/manager/manager.nml" rel="noopener" class="external"><code>manager.nml</code></a></p>
+<p>The handlers behind <code>manager.nml</code>.</p>
+<p>The file manager window.  What the document says is the two panels, their
+geometry and the keys; what is left here is the logic -- what the commands
+do, which panel is active, and where the panels open.</p>
+<p>This file never names the generated class.  <code>class Manager(..., Window)</code> is
+the base the markup's <code>Manager(Window):</code> head asks for, after the mixins the
+methods are split into by feature, one module each beside this one
+(<code>navkit.widget.Mixin</code>).  What stays here is the state, the keys, the
+constructor, <code>checks</code>/<code>refusal</code> and which panel is active.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="manager"><code>Manager</code><a class="anchor" href="#manager" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Manager</span><span class="p">(</span><span class="n">Encoding</span><span class="p">,</span> <span class="n">Archives</span><span class="p">,</span> <span class="n">Listings</span><span class="p">,</span> <span class="n">Navigation</span><span class="p">,</span> <span class="n">PanelOptions</span><span class="p">,</span> <span class="n">Renaming</span><span class="p">,</span> <span class="n">UndoTrash</span><span class="p">,</span> <span class="n">Compare</span><span class="p">,</span> <span class="n">Copying</span><span class="p">,</span> <span class="n">Erasing</span><span class="p">,</span> <span class="n">Directories</span><span class="p">,</span> <span class="n">Links</span><span class="p">,</span> <span class="n">Opening</span><span class="p">,</span> <span class="n">Sides</span><span class="p">,</span> <span class="n">Views</span><span class="p">,</span> <span class="n">Window</span><span class="p">)</span>
+</code></pre>
+<p>The file manager: two panels, in a window on the desktop.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/manager/manager.nml" rel="noopener" class="external"><code>manager.nml</code></a></p>
+<p><strong>Methods from its mixins</strong> (each documented on the mixin's page):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Mixin</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="encoding.html#encodinguu_encode"><code>uu_encode()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Ctrl+F7: <code>UuEncode</code> -- <em>UU Encode</em> asks where and how, and the file at the cursor is encoded on a thread, into one file a section.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodinguu_decode"><code>uu_decode()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Ctrl+F8: <code>UuDecode</code> -- <em>UU Decode</em> asks into which directory, and every file the one at the cursor holds is decoded on a thread.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_staged"><code>_staged()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>UU on another drive -- or into one: <em>place</em> fetched, <em>work</em> run on the copy with a staging directory for what it makes; when it answers <code>(result, directory)</code> the staged files go up into that directory on its drive, <em>ask(existing, job)</em> asked first of those there already (<code>usefile.put_files</code>).</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_uu_other"><code>_uu_other()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td><code>cmPushFirstName</code>: the other panel's directory, while it shows.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_keep_uucode"><code>_keep_uucode()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>What the dialog was accepted with, kept for the next time and saved, as DN set <code>ConfigModified</code> when it changed.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingkeep_section"><code>keep_section()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td><em>values</em> kept in the settings section <em>name</em> and saved, when they changed it -- a file that cannot be written said once, in a toast (<code>settings.save_or_say</code>), the values kept for the session.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_run_uucode"><code>_run_uucode()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td><em>work_on(job)</em> on a thread under a box saying <em>notice</em>, its questions answered, its failure said, and the panels read again.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingsplit_combine"><code>split_combine()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>File &gt; Split/combine: <code>LongCopy</code> -- the file at the cursor split into parts of the size asked, or, when it is a part or the set's <code>.crc</code> (DN's <code>Tuda</code>), the set combined; on a thread either way.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingcalculate_checksums"><code>calculate_checksums()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>File &gt; Encoding &gt; Checksums &gt; Calculate: the tagged files' -- or the cursor's -- digests, a tagged directory's files to the bottom, written as <code>sha256sum</code> writes them: in one list, its names from the list's directory, or in <code>name.&lt;ext&gt;</code> beside each file.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingverify_checksums"><code>verify_checksums()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>File &gt; Encoding &gt; Checksums &gt; Verify: every file the tagged lists name hashed again and checked, on a thread through its drive.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingrun_in_box"><code>run_in_box()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td><em>work</em> on a thread, under the checksums box once it takes a while.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_ask_over_list"><code>_ask_over_list()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Whether a list file is appended to: False for a new one or <em>Yes</em>, True for <em>Append</em>, None for Cancel -- Alt+L's question.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingsay_errors"><code>say_errors()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>What could not be read, the first eight of it, as the archive test says its failures; <em>heading</em> in place of <em>N files could not be read:</em>.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingwrites_allowed"><code>writes_allowed()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Whether the plugins let every one of <em>targets</em> be written (<code>file.write</code>, asked of each before any is); a refusal is said, and nothing is done.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingreload_landing"><code>reload_landing()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Every panel read again, one showing <em>landed</em>'s directory with its cursor on it -- what an operation made, as F5's on its copy.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingconvert_text"><code>convert_text()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>File &gt; Encoding &gt; Convert text: the tagged files -- or the cursor's -- a tagged directory's to the bottom, each rewritten in place in the encoding and with the line endings the box asks for, on a thread.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_converted_landing"><code>_converted_landing()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Where the cursor goes after Convert text, which makes nothing new: on its own file if that was converted, else on the first converted in <em>panel</em>'s directory, else the first of all -- Alt+A's rule.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_convert_as_root"><code>_convert_as_root()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>The files the disk refused permission, converted again through the root helper once asked (<a href="encoding.html#encodingagain_as_root"><code>again_as_root()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingagain_as_root"><code>again_as_root()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>A batch's files the disk refused permission (<code>job.refused</code>: <code>(location, size, reason)</code>), offered <em>As root</em> in <strong>one</strong> question -- the names, then <em>question</em> -- and done again by <em>rerun(refused)</em> through the root helper, which is let go of after.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encoding_say_conversion"><code>_say_conversion()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>How the conversion went, in one box.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodingask_over_targets"><code>ask_over_targets()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>Whether <em>there</em> files already where the results go are written over.</td>
+</tr>
+<tr>
+<td><a href="encoding.html#encodinguntag_done"><code>untag_done()</code></a></td>
+<td><a href="encoding.html#encoding"><code>Encoding</code></a></td>
+<td>The entries untagged whose files -- a directory's every one -- were done.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archiveson_mount_image"><code>on_mount_image()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Disk &gt; <em>Mount image</em>: Enter's mounting (<code>enter_image</code>), asked for by name -- the image at the cursor, whatever <em>ENTER mounts disc images</em> says.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archivesunmount_image"><code>unmount_image()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>The disk image <em>panel</em> is in -- or at its cursor -- unmounted and detached (<a href="../../drives/disk_image.html#unmount_image"><code>navigator.widgets.drives.disk_image.unmount_image()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="archives.html#archiveson_extract_archive"><code>on_extract_archive()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Shift+F2: the archives at the cursor or tagged extracted -- or, in an archive, what is tagged there (<em>Extract to...</em>), so the one key extracts wherever the panel is.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archivesarchive_files"><code>archive_files()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Shift+F1: <em>panel</em>'s selection copied into a new archive, after the Archive dialog asks for its name and kind.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archives_archive_place"><code>_archive_place()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Where the new archive goes and its name without an ending: named after the one entry, or after the panel's directory for several, in the other panel's place when it can be written, else this one's -- never inside an archive.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archives_extract_target"><code>_extract_target()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td><code>cmPushFirstName</code>: the other panel's place, where it can be written.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archives_push_first_name"><code>_push_first_name()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>DN's <code>cmPushFirstName</code>, what a target line opens on: <em>other</em>'s place -- none where it cannot be written, or where it is a <em>Find:</em> listing, which has no one place (<code>TFindDrive.GetRealName</code> was empty, so DN's line opened empty).</td>
+</tr>
+<tr>
+<td><a href="archives.html#archivesextract_files"><code>extract_files()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td><code>cmExtractTo</code>, <code>TArcDrive.CopyFiles</code>' <em>Extract files</em>: what is tagged in the archive, or at the cursor, copied out where the box says -- with its path inside, or (<em>Extract with path names</em> off) straight into the target -- or, with <em>Test only</em>, tested instead.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archives_extract"><code>_extract()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td><em>sources</em> in the archive at <em>outer</em> copied out as <em>answer</em> says: an empty target is the archive's own directory, as DN's empty <code>ExtrDir</code> was.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archivesextract_archives"><code>extract_archives()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Shift+F2, <code>cmExtractArchive</code>: each archive tagged, or the one at the cursor, opened on a thread and all that is in it extracted where the one <em>Extract files</em> box says -- or tested.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archivestest_archive"><code>test_archive()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td><code>cmArcTest</code>: what is tagged in the archive -- the whole of it at <code>..</code> with nothing tagged -- read through on a thread, and what failed its check said.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archiveson_enter_without_archive"><code>on_enter_without_archive()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Shift+Enter: in a <em>Find:</em> listing <code>cmChangeInactive</code>; elsewhere Enter without the archive (and disk image) test.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archiveson_change_inactive"><code>on_change_inactive()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Shift+Enter in a <em>Find:</em> listing: <code>cmChangeInactive</code>, the passive panel on the found file's directory, its cursor on the file -- shown, if it was hidden or stood behind the tree or the quick view.</td>
+</tr>
+<tr>
+<td><a href="archives.html#archives_way_back"><code>_way_back()</code></a></td>
+<td><a href="archives.html#archives"><code>Archives</code></a></td>
+<td>Where the cursor goes in the directory when a new listing is left for good: the entry it is on -- or, made from a listing, that listing's own way back, its entries being from other directories.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsshow_listing"><code>show_listing()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td><em>entries</em> (<code>DirEntry</code>s, each with its <code>directory</code>: what <code>navigator.lib.drives.listing.entry_at(path, path.parent)</code> makes) shown in <em>panel</em> as a <em>Find:</em> listing titled <em>title</em>, <code>..</code> leading back to where the panel was, on the entry it was on -- for a plugin's own search (the tags plugin's <em>Find by tag</em>).</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsread_file_list"><code>read_file_list()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+V: <code>cmPanelMakeList</code> -- the list file at the cursor read on a thread (<a href="../../../lib/file_ops/filefind.html#read_list"><code>navigator.lib.file_ops.filefind.read_list()</code></a>) into a listing titled with its name (<code>TFindDrive.InitList</code>), <code>..</code> leading back.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingspanelize"><code>panelize()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+O: what <em>command</em> prints, run in <em>panel</em>'s directory on a thread, as a listing titled with it (<a href="../../../lib/file_ops/panelize.html"><code>navigator.lib.file_ops.panelize</code></a>); asked for first when not given.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsfind_file"><code>find_file()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+F7: <code>FindFile</code>, what <em>Find File</em> asks for found into <em>panel</em>.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsreplace_in_files"><code>replace_in_files()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>File &gt; Replace in files (a departure, asked for): Find File's search from <em>panel</em>, the text replaced in each file holding it once <a href="../../file_ops/replace_query/replace_query.html#replacequery"><code>ReplaceQuery</code></a> says so (<a href="../../../lib/file_ops/filereplace.html#replace"><code>navigator.lib.file_ops.filereplace.replace()</code></a>, on a thread).</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsfind_duplicates"><code>find_duplicates()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Panel &gt; Find duplicates: the identical files below <em>panel</em>'s directory, asked for first when <em>request</em> is not given, compared on a thread (<a href="../../../lib/file_ops/duplicates.html#find_duplicates"><code>navigator.lib.file_ops.duplicates.find_duplicates()</code></a>) into a listing that keeps its groups together.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listings_search_into"><code>_search_into()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td><em>request</em> searched from <em>panel</em>'s directory into a listing titled <em>title</em>, filling as it is found; nothing found says so.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listingsmake_list"><code>make_list()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+L: <code>CM_MakeList</code> -&gt; <code>MakeListFile</code>, the tagged files in a list file.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listings_make_list_elsewhere"><code>_make_list_elsewhere()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+L on another drive: the list written there, on its drive, naming its files by that drive's own paths -- a list made on a server is for use there.</td>
+</tr>
+<tr>
+<td><a href="listings.html#listings_write_list"><code>_write_list()</code></a></td>
+<td><a href="listings.html#listings"><code>Listings</code></a></td>
+<td>Alt+L's <em>write</em> on a thread, its failure said; True once written.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_go_to"><code>_go_to()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td><em>panel</em> to <em>place</em> (<code>cmChangeDirectory</code>), or why not.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationon_jump_to_directory"><code>on_jump_to_directory()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+J: fzf over zoxide's directories and the panels' history (a departure), and the active panel to the one chosen -- connected first if it is on another drive, as Alt+Backspace's are.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationdir_history"><code>dir_history()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+Backspace: <code>DirHistoryMenu</code> -- the directories the panels have been to (Interface's <em>Track directories</em>, else DN's <code>dlSetDirHistory</code>), and <em>panel</em> to the one chosen.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationon_quick_change"><code>on_quick_change()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+<em>N</em>: <code>DoChange(DirsToChange[N])</code> -- the <em>N</em>-th bookmark, with no box between; there being none that far, nothing is done.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationstore_quick_dir"><code>store_quick_dir()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+Shift+<em>N</em>: DN's <code>dlPromptForQDir</code>, then the panel's directory bookmarked at place <em>N</em> (<code>place_bookmark</code>), so Alt+<em>N</em> comes back to it.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationremember_directory"><code>remember_directory()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Panel &gt; <em>Remember for this directory</em>: <em>panel</em>'s directory keeps what it is shown with, a box asking whether those below do too; or, remembered already, forgets it (<code>directory_settings</code>).</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationremembered_directories"><code>remembered_directories()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Panel &gt; <em>Remembered directories</em>: every directory with a record in a box over <em>panel</em>, placed as the bookmarks' is; Enter takes <em>panel</em> there, Del forgets one and opens the box again without it.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_tree_menu"><code>_tree_menu()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Ctrl+T's tree, right-clicked -- a departure, asked for, as every context menu is: where Enter goes, the tree read again, its quick search, and Ctrl+T's way back to the panel.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationon_rescan"><code>on_rescan()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Ctrl+R: the tree read again when it has the focus; else the active panel, a panelized command's listing by running the command again.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationon_change_directory"><code>on_change_directory()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+T: <em>Choose Directory</em>'s tree, and the active panel sent where it points.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_change_side"><code>_change_side()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td><code>ChangeDrvLeft</code>/<code>ChangeDrvRight</code>: the box for <em>side</em>'s panel -- hidden or behind a view, it is asked first and the side changes only on a choice (<code>if S = &#x27;&#x27; then Exit</code>); the keyboard goes there only with <em>focus</em> (Shift held).</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationbring_side"><code>bring_side()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td><em>side</em>'s panel, showing: Alt+F1 and Alt+F2 change a panel, so one hidden by Ctrl+F1/F2 comes back, and the tree or quick view standing in its place gives way, as DN's <code>_ChangeDrive</code> replaced a drive that was not a disk.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationchoose_bookmark"><code>choose_bookmark()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>The bookmarks in a box over <em>panel</em>, and <em>panel</em> goes where it says.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_confirm_delete_bookmark"><code>_confirm_delete_bookmark()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Whether Del may delete <em>row</em>: at once with Confirmations' <em>Delete bookmark</em> unticked, else when <code>DeleteBookmarkDialog</code> is answered <em>Yes</em> -- whose <em>Don't ask again</em> unticks it, saved, as Alt+X's does <em>Exit confirmation</em>.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_profile_key"><code>_profile_key()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>One of the bookmarks' keys on an entry of the <em>Link</em> list: F2 edits the profile (the SSH link box, saving rather than connecting), Del removes it, unasked, as it removes a bookmark, and Ctrl+Up/Down move it.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationequalize_panels"><code>equalize_panels()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+=: the passive panel on the active panel's directory -- shown, if it was hidden or stood behind the tree or the quick view, as Alt+F1/Alt+F2 bring theirs.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationchange_directory"><code>change_directory()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+T: <em>Choose Directory</em>, and the active panel goes where it says.</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigation_made_in"><code>_made_in()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Alt+T's <em>MkDir</em> made <em>name</em> in <em>base</em>: a panel showing <em>base</em> looks again with its cursor on it, as F7's does (<code>a/b</code> on <code>a</code>).</td>
+</tr>
+<tr>
+<td><a href="navigation.html#navigationon_go_parent"><code>on_go_parent()</code></a></td>
+<td><a href="navigation.html#navigation"><code>Navigation</code></a></td>
+<td>Ctrl+PgUp or Backspace: the active panel to the parent directory -- except a Backspace held to clear the command line, which is swallowed.</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionsadvanced_filter"><code>advanced_filter()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Alt+Del: <code>CM_AdvancedFilter</code> -- the <em>Filter</em> box over <em>panel</em>'s extensions, again after each <em>Show</em> or <em>Hide</em>, on the mask it was on, until <em>Close</em> (<a href="../../../lib/file_ops/advfilter.html"><code>navigator.lib.file_ops.advfilter</code></a>).</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionssetup_columns"><code>setup_columns()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Alt+K: <code>CM_SetShowParms</code>, <em>panel</em>'s columns.</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionsdirectory_branch"><code>directory_branch()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Panel &gt; Directory Branch: <code>CM_Branch</code> -- every file in the panel's directory and every one below it, directories left out, as a listing titled <code>Branch:</code> and the directory (DN's <code>dlBranch</code>).</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionspanel_setup"><code>panel_setup()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Alt+S: <code>cmPanelSetup</code>, DN's <code>Setup</code> -- <em>Panel Options</em> for <em>panel</em>, and its answer becomes that panel's own (<a href="../panel/modes.html#modesset_options"><code>Panel.set_options()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionson_select_group"><code>on_select_group()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Gray <code>+</code>: ask for a mask, then tag what it matches (<a href="panel_options.html#paneloptionsselect_group"><code>select_group()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionsselect_group"><code>select_group()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td>Gray <code>+</code>/<code>-</code>: ask for a mask, then tag or untag what it matches.</td>
+</tr>
+<tr>
+<td><a href="panel_options.html#paneloptionschoose_sort"><code>choose_sort()</code></a></td>
+<td><a href="panel_options.html#paneloptions"><code>PanelOptions</code></a></td>
+<td><code>CM_SortBy</code>'s box, on the mode the panel has (<code>Menu^.Default</code>); a choice re-sorts it.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renamingfast_rename"><code>fast_rename()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td>Alt+F6: <code>cmFastRename</code> -&gt; <code>CM_RenameSingle</code>, the name edited in place.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renaming_rename_candidate"><code>_rename_candidate()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td>The one entry Quick rename would rename: the one tagged, else the one at the cursor -- None for <code>..</code>, nothing, or more than one.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renamingquick_rename"><code>quick_rename()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td>File &gt; Quick rename: Alt+F6's rename, the new name asked in a box.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renaming_rename_entry"><code>_rename_entry()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td><em>entry</em> renamed to <em>new</em> beside itself, on a thread.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renaming_after_renames"><code>_after_renames()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td>What <em>panel</em> knows of files renamed, <code>(place, old, new)</code> each: a listing's entries and the tags take the new names, an editor holding one hears of it, and the panel -- the cursor on <em>at</em> if given -- and the other one showing the same place are read again, the other's cursor on <em>at</em> too when it shows <em>at</em>'s directory (as F5/F6's).</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renamingmulti_rename"><code>multi_rename()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td>Alt+A: the tagged files -- or the one at the cursor -- renamed by a pattern, every new name previewed first (<a href="../../../lib/file_ops/multirename.html"><code>navigator.lib.file_ops.multirename</code></a>), then renamed on a thread.</td>
+</tr>
+<tr>
+<td><a href="renaming.html#renaming_run_renames"><code>_run_renames()</code></a></td>
+<td><a href="renaming.html#renaming"><code>Renaming</code></a></td>
+<td><em>pairs</em> renamed on a thread (<a href="../../../lib/file_ops/multirename.html#run"><code>navigator.lib.file_ops.multirename.run()</code></a>), a box showing how far it is once it takes a moment; what was done.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrashundo"><code>undo()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>File &gt; Undo (Ctrl+Z): the newest operation in the session's history taken back, after a Yes, through the worker that did it.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrashundo_landing"><code>undo_landing</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>Where what an Undo put back now is, a <code>Location</code>: the panel showing its directory lands on it.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_plugin"><code>_undo_plugin()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>A plugin's record taken back by its own <code>undo</code>.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_renames"><code>_undo_renames()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>The names put back (<a href="renaming.html#renaming_run_renames"><code>_run_renames()</code></a>); what was not, as an entry.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_move"><code>_undo_move()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>Each destination moved back to its source through the copier (<a href="copying.html#copying_run_copy"><code>_run_copy()</code></a>, its questions and box), a source's directory made again if the move emptied it away.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_copy"><code>_undo_copy()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>What the copy made removed -- only what is still as it left it (<a href="../../../lib/file_ops/uncopy.html#check"><code>navigator.lib.file_ops.uncopy.check()</code></a>, on a thread), the rest kept and said in one box -- through the eraser: to the Trash on the disk (its <em>erase instead?</em> question where there is none), for good elsewhere.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_trash"><code>_undo_trash()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>The items restored where each came from (<code>trash.restore_all</code>: never over anything, <em>Skip</em> or <em>Cancel</em> when the name is taken).</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_undo_mkdir"><code>_undo_mkdir()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>F7's directory removed -- only while it is empty: Undo erases nothing.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrashopen_trash"><code>open_trash()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td><em>panel</em> (the active one) on the Trash, and the keyboard with it unless not <em>focus</em>.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrashrestore_trash"><code>restore_trash()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>File &gt; Restore from Trash: the selection put back where each came from.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrash_told_restored"><code>_told_restored()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td><code>file.move</code>, after: <em>items</em> restored from the Trash, <em>job</em> the restore's.</td>
+</tr>
+<tr>
+<td><a href="undo_trash.html#undotrashempty_trash"><code>empty_trash()</code></a></td>
+<td><a href="undo_trash.html#undotrash"><code>UndoTrash</code></a></td>
+<td>Disk &gt; Empty Trash: asked, then everything in it erased through the one eraser (<a href="erasing.html#erasing_run_erase"><code>_run_erase()</code></a>), its box and its questions.</td>
+</tr>
+<tr>
+<td><a href="compare.html#comparecompare_directories"><code>compare_directories()</code></a></td>
+<td><a href="compare.html#compare"><code>Compare</code></a></td>
+<td>Panel &gt; Compare directories: <code>CM_CompareDirs</code>, each panel against the other.</td>
+</tr>
+<tr>
+<td><a href="compare.html#comparesync_directories"><code>sync_directories()</code></a></td>
+<td><a href="compare.html#compare"><code>Compare</code></a></td>
+<td><em>Compare directories</em>' <em>Window, recursive</em>: the two panels' trees walked (<a href="../sync_window/sync_window.html#walk_trees"><code>walk_trees()</code></a>) and what differs listed in the <em>Synchronize</em> window -- the left panel's tree on the left, whichever is active.</td>
+</tr>
+<tr>
+<td><a href="compare.html#comparesynchronize"><code>synchronize()</code></a></td>
+<td><a href="compare.html#compare"><code>Compare</code></a></td>
+<td>The <em>Synchronize</em> window's F5: <em>plan</em>'s copies, then its deletes, once confirmed.</td>
+</tr>
+<tr>
+<td><a href="compare.html#compare_diff_pair"><code>_diff_pair()</code></a></td>
+<td><a href="compare.html#compare"><code>Compare</code></a></td>
+<td>The two files File &gt; Compare files compares: two tagged in the active panel; else the one at its cursor and its namesake in the other panel -- or, without one, the file at the other's cursor.</td>
+</tr>
+<tr>
+<td><a href="compare.html#comparediff_files"><code>diff_files()</code></a></td>
+<td><a href="compare.html#compare"><code>Compare</code></a></td>
+<td>File &gt; Compare files: <a href="../../viewer/diff_window/diff_window.html#open_diff"><code>open_diff()</code></a> on <a href="compare.html#compare_diff_pair"><code>_diff_pair()</code></a>'s two files.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingprint_files"><code>print_files()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>The selection's files to the printer, untagged as each is queued.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingtree_copy"><code>tree_copy()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>F5/F6 in the Ctrl+T tree: <code>TTreePanel.CopyDir</code>, the directory under its cursor copied (or moved), the Copy box offering the active panel's directory -- the other side; then the tree and the panels look again.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingcopy_files"><code>copy_files()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>Ask where, copy on a thread, and let both panels look again.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingclip_files"><code>clip_files()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>The selection's paths on the clipboard, one a line, and the entries in <a href="../../../lib/file_ops/clip.html#clip"><code>CLIP</code></a>.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingpaste_files"><code>paste_files()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>F5's or F6's dialog on the clipped entries, into the active panel.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingon_dropped"><code>on_dropped()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>Files dropped from one of this window's panels: <code>CM_Dropped</code> -- or on the trash can, which erases them.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_dropped"><code>_dropped()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>The rest of <a href="copying.html#copyingon_dropped"><code>on_dropped()</code></a>, in a task: where it was dropped is resolved on a thread (a hung mount waits there, not on the loop).</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_say_into_itself"><code>_say_into_itself()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>DN's <code>erIntoItself</code>: a directory pasted or dropped into itself, said in an error box, and nothing copied.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_drop_on_trash"><code>_drop_on_trash()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td><code>TTrashCan</code>: <code>cmEraseGroup</code> once a Yes/No box agrees.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_drop_menu"><code>_drop_menu()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>Copy, move or link what was dropped, as chosen from a menu at the drop.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingcopy_entries"><code>copy_entries()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td><em>entries</em> of <em>panel</em> copied (or moved) to <em>target</em>: the Copy dialog first when <em>ask</em>, else at once in the dialog's session mode and options; then <em>panel</em> and <em>others</em> look again.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_run_copy"><code>_run_copy()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td><em>request</em> run on a thread under the copy's box and questions; then what went is untagged in <em>panel</em>, and it and <em>others</em> look again.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingsay_refused"><code>say_refused()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>What a plugin's refusal (<code>call</code>, a vetoed <code>before</code>) says, in a toast under <em>title</em>: the plugin's own words, or its name when it gave none -- a refusal is never silent.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_watch_copy"><code>_watch_copy()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>The copy's progress box, <em>Stop</em>, and the worker's questions, until <em>work</em> ends.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copyingwatch_job"><code>watch_job()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>A worker's box and questions until <em>work</em> ends, as Navigator's own operations have them -- for a plugin's: <em>make_box</em> put up once the work takes a while, <em>refresh</em> copying <em>job</em>'s fields into it each tick, closing it asking <em>abort</em> (<em>Abort operation?</em>) before the job stops.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_watch_job"><code>_watch_job()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>A worker's progress box, its one button, and its questions, until <em>work</em> ends.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_answer_copy_question"><code>_answer_copy_question()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>Put one of the worker's questions to the user, and answer as it expects.</td>
+</tr>
+<tr>
+<td><a href="copying.html#copying_ask_skip"><code>_ask_skip()</code></a></td>
+<td><a href="copying.html#copying"><code>Copying</code></a></td>
+<td>An error with <em>Skip</em> and <em>Cancel</em>: True to go on without this file.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasingtree_erase"><code>tree_erase()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td>F8/Del in the Ctrl+T tree: <code>EraseDir</code>, the directory under its cursor erased as F8 erases (the Delete box, the Trash, the questions); then the tree and the panels look again.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasingdelete_files"><code>delete_files()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td>Ask, delete on a thread, and let both panels look again.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasingerase_entries"><code>erase_entries()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td><em>entries</em> of <em>panel</em> erased, as F8 erases them -- or, <em>quiet</em>, as the trash can did with <code>Confirms := 0</code>: no dialog, and Yes to the questions on the way.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasingerase_located"><code>erase_located()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td><em>entries</em>, named in the directory <em>here</em>, erased as F8 erases them -- the dialog, the Trash, the questions; what went in full.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasing_trashes"><code>_trashes()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td>Whether erasing <em>entries</em> moves them to the Trash: File Manager Setup's <em>F8 moves to Trash</em> (not DN's), and only what is on the disk.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasing_run_erase"><code>_run_erase()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td><em>request</em> run on a thread under <em>Deleting</em> and the eraser's questions; what went in full.</td>
+</tr>
+<tr>
+<td><a href="erasing.html#erasing_answer_erase_question"><code>_answer_erase_question()</code></a></td>
+<td><a href="erasing.html#erasing"><code>Erasing</code></a></td>
+<td>Put one of the eraser's questions to the user, and answer as it expects.</td>
+</tr>
+<tr>
+<td><a href="directories.html#directorieson_make_directory"><code>on_make_directory()</code></a></td>
+<td><a href="directories.html#directories"><code>Directories</code></a></td>
+<td>F7: a directory made under the tree's cursor when the tree has the focus, else in the active panel's.</td>
+</tr>
+<tr>
+<td><a href="directories.html#directoriestree_make_directory"><code>tree_make_directory()</code></a></td>
+<td><a href="directories.html#directories"><code>Directories</code></a></td>
+<td>F7 in the Ctrl+T tree: <code>MkDirectory</code>, DN's <code>MakeDirectory</code> (a <code>;</code> list, parents made) under the one at the tree's cursor, which the tree then shows and goes to -- the first part.</td>
+</tr>
+<tr>
+<td><a href="directories.html#directories_make_directories"><code>_make_directories()</code></a></td>
+<td><a href="directories.html#directories"><code>Directories</code></a></td>
+<td><code>make_directories</code> in <em>base</em>, its failure said in DN's <code>dlFCNoCreateDir</code> box; what was made.</td>
+</tr>
+<tr>
+<td><a href="directories.html#directoriesmake_directory"><code>make_directory()</code></a></td>
+<td><a href="directories.html#directories"><code>Directories</code></a></td>
+<td>F7: ask for a name, and make it in the active panel.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksmake_links"><code>make_links()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Ask where, link each entry there, and let both panels look again.</td>
+</tr>
+<tr>
+<td><a href="links.html#linkslink_entries"><code>link_entries()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Links to <em>entries</em> of <em>panel</em> made in <em>target</em>: the Create symlink dialog first when <em>ask</em> (its <em>Relative link</em> box ticked as <em>relative</em> says, or as the session left it for None), else at once; then <em>panel</em> and <em>others</em> look again, one showing where the links went with its cursor on the first made, as F7's is on its directory.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksselected_links"><code>selected_links()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>The symbolic links in <a href="#managerselection"><code>selection()</code></a>: what File &gt; Symlink's <em>Edit link target</em>, <em>Make relative</em> and <em>Make absolute</em> change.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksshow_hard_links"><code>show_hard_links()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Every name of the file at <em>panel</em>'s cursor, found on its file system on a thread (<a href="../../../lib/file_ops/hardlinks.html#find_names"><code>navigator.lib.file_ops.hardlinks.find_names()</code></a>) and shown in <em>panel</em> as a <em>Links:</em> listing, the file's own name first and the cursor on it.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksselect_broken_links"><code>select_broken_links()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Tag every link in <em>panel</em> that points nowhere, beside the tags there.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksbad_names"><code>bad_names()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>The keys of <em>panel</em>'s entries Multi-rename's <em>Clean up names</em> would change: a name wrong on its own, or one differing from another in its directory only by case (a listing's entries each in their own).</td>
+</tr>
+<tr>
+<td><a href="links.html#linksselect_bad_names"><code>select_bad_names()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Tag every bad name in <em>panel</em> (<a href="links.html#linksbad_names"><code>bad_names()</code></a>), beside the tags there.</td>
+</tr>
+<tr>
+<td><a href="links.html#linksedit_link_targets"><code>edit_link_targets()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>One link: its target in a line (<code>LinkTargetDialog</code>).</td>
+</tr>
+<tr>
+<td><a href="links.html#linksswitch_links"><code>switch_links()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td><em>Make relative</em> / <em>Make absolute</em>: each selected link rewritten to reach the same file (<a href="../../../lib/file_ops/filelink.html#switched"><code>filelink.switched()</code></a>), no question asked.</td>
+</tr>
+<tr>
+<td><a href="links.html#links_retarget"><code>_retarget()</code></a></td>
+<td><a href="links.html#links"><code>Links</code></a></td>
+<td>Each <code>(link, target)</code> of <em>changes</em> made so, on a thread, a failure put as Copy's <em>Skip</em> / <em>Cancel</em> (and <em>As root</em> for a local refusal); then the changed and the <em>already</em> right untagged, and both panels re-read.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingchange_attributes"><code>change_attributes()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Ask what to change, change it on a thread, and let both panels look again.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingapply_attributes"><code>apply_attributes()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Change what <em>request</em> (a <code>fileattr.AttrRequest</code>) says, as Alt+E does once its box is accepted -- for a plugin that knows what to change without asking (the tags plugin's <code>user.xdg.tags</code>): the <code>file.attributes</code> hook asked first and told after, the work on a thread under a box titled <em>title</em> (<em>Attributes</em>) when it is long, <em>As root</em> offered on a refusal, each failure <em>Skip</em> / <em>Cancel</em>, and both panels read again.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingon_open_with"><code>on_open_with()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>File &gt; <em>Open with</em>: the file at the cursor in one of the desktop's applications.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingview_file"><code>view_file()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>DN's <code>ViewFile(Intern, ...)</code>: F3 is <em>intern</em>, Alt+F3 is not.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_has_window_of_its_own"><code>_has_window_of_its_own()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Whether F3 opens <em>entry</em> in the sheet or database window rather than the viewer: <a href="opening.html#openingview"><code>view()</code></a>'s tests, on a thread (an SQLite file on the disk is told by its first bytes).</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_run_associated"><code>_run_associated()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>What <em>file_name</em> has for the selected file, run; False if nothing.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_view_sheet"><code>_view_sheet()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>F3 on a CSV or TSV, or <em>As Spreadsheet</em>: DN's <code>XT = &#x27;.WKZ&#x27;</code> -- the database window, on a copy for a file on another drive.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingview"><code>view()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Open the selected file in a viewer on this window's desktop.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingon_edit"><code>on_edit()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>F4: <code>cmEditFile</code>, the selected file in an editor window.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingedit_info_file"><code>edit_info_file()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>F4 in the information panel: <code>TDiskInfo</code>'s <em>Edit DirInfo</em> -- the <code>DirInfo</code> or <code>File_ID.DIZ</code> it shows, in the editor; the panel reads it again once saved (<code>cmRereadInfo</code> from <code>FileChanged</code>).</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingedit_file"><code>edit_file()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>DN's <code>EditFile(Intern, ...)</code>, as <a href="opening.html#openingview_file"><code>view_file()</code></a> for the viewer: <code>editors.ini</code> (DN's <code>DN.EDT</code>) for the key that disagrees with <em>Internal editor</em>, falling back to <code>$EDITOR</code> for F4 and, for Alt+F4, the editor window if F4 runs <code>$EDITOR</code> -- else a box of the console editors installed, each run in a window of its own.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_save_before_external"><code>_save_before_external()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>The selected file about to be edited outside: a changed editor window on it asks to save first (<a href="../../editor/external.html#save_before_external"><code>save_before_external()</code></a>); False is Cancel.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingconsole_editor"><code>console_editor()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Alt+F4 with nothing in <code>editors.ini</code>: a box of the console editors installed (<a href="../../../lib/editor/console_editors.html"><code>navigator.lib.editor.console_editors</code></a>) and <em>Internal editor</em>, the one chosen run on the file in a window of its own (<code>TerminalWindow</code>).</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingrun_external"><code>run_external()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Run the program <code>$variable</code> names (or <em>fallback</em>) on <em>path</em>, else the selected file.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_run_external_elsewhere"><code>_run_external_elsewhere()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td><code>$PAGER</code> or <code>$EDITOR</code> on a file on another drive: on its fetched copy, offered back once the program is done.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingedit_named"><code>edit_named()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Shift+F4, <em>Edit...</em>: DN's <code>OpenEditor</code> (<code>MICROED.PAS:1284</code>) -- the name asked in the file dialog <em>Open a File</em>, with <em>~O~pen</em>, in the history the editor's F3 shares (<code>hsEditOpen</code>, <code>edit_open</code>), listing the active panel's directory; that file edited, which saving creates if it is new.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_disk_directory"><code>_disk_directory()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Where a file dialog opened from the panels starts: the active panel's directory if it is on the disk, else the passive one's, else home -- the box browses the disk alone (<code>EditWindow._start_directory</code>'s rule).</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_edit_named_elsewhere"><code>_edit_named_elsewhere()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Shift+F4 on a name on another drive: connected to (or the archive opened) first, then fetched and edited -- or, not there yet, an empty file F2 makes there.</td>
+</tr>
+<tr>
+<td><a href="opening.html#openingedit"><code>edit()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Open the selected file in an editor on this window's desktop.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_release_if"><code>_release_if()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>Root's helper let go as <code>root_timeout</code> says, if <em>used</em> -- the end of an operation that answered <em>As root</em> part way.</td>
+</tr>
+<tr>
+<td><a href="opening.html#opening_may_as_root"><code>_may_as_root()</code></a></td>
+<td><a href="opening.html#opening"><code>Opening</code></a></td>
+<td>For a local step refused permission: <em>As root</em> asked, True once the helper runs.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidestoggle_miller"><code>toggle_miller()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Alt+F12: Miller columns in the two panels' place, or the panels back.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sideslist_name"><code>list_name()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>What the window list shows for this window: DN's <code>cmGetName</code> (DBLWND.PAS:670-671), answered by the double window itself -- <code>File Manager</code>, the left panel's directory and the right's, each <code>Cut</code> to 20, whichever has the keyboard or a view stands in.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesshort_name"><code>short_name()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>The window strip's chip: the last part of the active panel's directory.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesswitch_panel"><code>switch_panel()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Move the keyboard to the other panel, or between panel and tree.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesside_view"><code>side_view()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>What stands on <em>side</em>: its panel, or the tree or quick view in its place.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidestoggle_side"><code>toggle_side()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Ctrl+F1 / Ctrl+F2: <code>cmHideLeft</code> / <code>cmHideRight</code>.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidestoggle_inactive_side"><code>toggle_inactive_side()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Ctrl+P: <code>cmSwitchOther</code>, the side without the keyboard hidden or shown.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesswap_panels"><code>swap_panels()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Ctrl+U: <code>cmSwapPanels</code>, the two sides change places.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sides_sides"><code>_sides()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>The views the row is showing, left to right.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesplace_divider"><code>place_divider()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Give the row's first side the width <a href="#managersplit"><code>split</code></a> asks for.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesmove_divider_to"><code>move_divider_to()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>The divider where the right side starts at <em>column</em> of the row.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesdivider_hit"><code>divider_hit()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Whether <em>x</em>, <em>y</em> -- in the window's coordinates -- takes hold of the divider.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidestooltip_at"><code>tooltip_at()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Over the divider, how to move it -- a mouse affordance nothing else announces, its keys and the double click that evens it out; read off <a href="sides.html#sidesdivider_hit"><code>divider_hit()</code></a>, so it shows exactly where a press takes hold.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesdispatch_mouse"><code>dispatch_mouse()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>The divider before anything else.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sideschrome_hit"><code>chrome_hit()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>The window's chrome -- but not a panel's title on the top row: a press there is the panel's (<code>TTopView</code>: <em>Change drive</em> or <em>Change directory</em>), and the rest of the row still moves the window.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sideson_mouse_click"><code>on_mouse_click()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>A divider drag in progress, else the window's own.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sideson_double_click"><code>on_double_click()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>A double click on the divider puts it back in the middle.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesrender_after"><code>render_after()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>While the divider is held, its two columns drawn with single lines.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesshow_only"><code>show_only()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td><em>side</em> showing and the other hidden: DN's <code>cmPostHideLeft</code>/<kbd>Right</kbd>.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesapply_left_panel"><code>apply_left_panel()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td><em>New Manager defaults</em>' <em>Left panel in a new Manager</em>, once the window is open: <code>TDoubleWindow.Init</code> sent <code>cmDiskInfo</code>, <code>cmDirTree</code> or <code>cmHideLeft</code> with the right panel selected, so the information panel or the tree stood in the left one's place, or the left side was hidden.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sideshide_side"><code>hide_side()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Hide <em>side</em>, and shrink the window to what is left: <code>SwitchLeft</code>.</td>
+</tr>
+<tr>
+<td><a href="sides.html#sidesshow_side"><code>show_side()</code></a></td>
+<td><a href="sides.html#sides"><code>Sides</code></a></td>
+<td>Show the hidden <em>side</em> again, and grow the window back to hold it.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewson_zoom_window"><code>on_zoom_window()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Alt+Z with the quick view selected: <code>TDoubleWindow</code>'s <code>cmZoom</code>.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_quick_selected"><code>_quick_selected()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Whether the quick view stands in a panel's place with the keyboard.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_unzoom_view"><code>_unzoom_view()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Undo the zoom Alt+Z put on top of hiding the followed side, while the window is still as it left it; else leave the window be.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewson_tree_chosen"><code>on_tree_chosen()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Enter in the tree: the panel goes there now, not after the pause -- a <code>root:</code> directory the user may read as the disk's own again.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewstoggle_tree"><code>toggle_tree()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Ctrl+T: <code>SwitchView(dtTree)</code>.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewsquick"><code>quick</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Ctrl+Q's quick view (<code>QuickViewer</code>), hidden at the end of the panels' row until <a href="views.html#viewsswitch_view"><code>switch_view()</code></a> moves it beside the panel it replaces -- made the first time it is wanted.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewsis_quick"><code>is_quick()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Whether <em>view</em> is the quick view -- never making one to compare.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewstoggle_quick_view"><code>toggle_quick_view()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>Ctrl+Q: <code>SwitchView(dtView)</code>, and the view loads the file under the cursor.</td>
+</tr>
+<tr>
+<td><a href="views.html#viewsswitch_view"><code>switch_view()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>DOS Navigator's <code>SwitchView</code>: <em>view</em> in the passive panel's place, or out of it.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_info_follows_panel"><code>_info_follows_panel()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>The information panel describes the active panel's directory, read again whenever the panel is (<code>cmRereadInfo</code>).</td>
+</tr>
+<tr>
+<td><a href="views.html#viewsreread_info"><code>reread_info()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td><code>cmRereadInfo</code>: the information panel, if it is up, reads its directory and disk again -- a save elsewhere still changed the free space.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_info_follows_cursor"><code>_info_follows_cursor()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>The information panel's <em>Current file</em> is whatever the active panel's cursor is on -- apart from <a href="views.html#views_info_follows_panel"><code>_info_follows_panel()</code></a>, so a move does not read the disk's facts again.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_quick_view_follows_panel"><code>_quick_view_follows_panel()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>The quick view shows whatever the active panel's cursor is on: <code>SendLocated</code>.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_tree_follows_panel"><code>_tree_follows_panel()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>The tree's cursor goes wherever the active panel goes: <code>cmChangeTree</code>.</td>
+</tr>
+<tr>
+<td><a href="views.html#views_panel_follows_tree"><code>_panel_follows_tree()</code></a></td>
+<td><a href="views.html#views"><code>Views</code></a></td>
+<td>A cursor at rest in a focused tree takes the panel with it.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="managerframed"><code>Manager.framed</code><a class="anchor" href="#managerframed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">framed</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The panels' frames are this window's frame.</p>
+<h4 id="managerkeyless_commands"><code>Manager.keyless_commands</code><a class="anchor" href="#managerkeyless_commands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keyless_commands</span> <span class="o">=</span> <span class="p">(</span><span class="n">CompareDir</span><span class="p">,</span> <span class="n">DiffFiles</span><span class="p">,</span> <span class="n">SplitCombine</span><span class="p">,</span> <span class="n">CalculateChecksums</span><span class="p">,</span> <span class="n">VerifyChecksums</span><span class="p">,</span> <span class="n">Co</span><span class="o">...</span>
+</code></pre>
+<p>Handled here and bound to no key, but listed in Key bindings so one can
+be given: Ctrl+C, DN's for <em>Compare directories</em>, is the clipboard's.</p>
+<h4 id="managerkeys"><code>Manager.keys</code><a class="anchor" href="#managerkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'insert'</span><span class="p">:</span> <span class="n">ToggleMark</span><span class="p">(</span><span class="n">by_key</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="s1">'plus'</span><span class="p">:</span> <span class="n">SelectGroup</span><span class="p">(</span><span class="n">by_key</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="s1">'-'</span><span class="p">:</span> <span class="n">Un</span><span class="o">...</span>
+</code></pre>
+<p>The Gray keys, merged with the markup's <code>keys:</code> block, which names a
+command and cannot construct one.  Each says <code>by_key</code>, so it steps
+aside while the command line has text; Shift+Gray <code>+</code>/<code>-</code> open the
+dialog with <em>Except mask</em> ticked, as DN's <code>ShiftState and 3 &lt;&gt; 0</code>
+did, and Ctrl+Gray <code>*</code> inverts the directories too (<code>kbCtrlGAst</code>).</p>
+<p><strong>And the plain <code>+</code>, <code>-</code> and <code>*</code></strong>, Midnight Commander's rule.
+Only a terminal that reports the keypad on its own -- the kitty
+protocol, or application keypad mode honoured -- can tell Gray <code>+</code>
+from the other one, and VTE (xfce4-terminal, GNOME Terminal) and
+PyCharm's JediTerm send a bare <code>+</code> for both.  Binding the character
+too makes the keys work everywhere; what it costs is starting a command
+with one of the three from the panel, and after any other character
+they type as usual.</p>
+<h4 id="managerlocate_delay"><code>Manager.LOCATE_DELAY</code><a class="anchor" href="#managerlocate_delay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">LOCATE_DELAY</span> <span class="o">=</span> <span class="mi">30</span> <span class="o">/</span> <span class="mf">18.2</span>
+</code></pre>
+<p>How long the tree's cursor has to rest before the panel follows it:
+DOS Navigator's thirty ticks of the 18.2 Hz timer (<code>NeedLocated</code>).</p>
+<h4 id="managerreplaced"><code>Manager.replaced</code><a class="anchor" href="#managerreplaced" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">replaced</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The panel something else stands in for -- the directory tree (Ctrl+T)
+or the quick view (Ctrl+Q) -- and that something, or None for both
+while the two panels are showing.  One side at a time is ever not a
+panel -- a departure: DN's <code>LType</code>/<code>RType</code> were a side each, and a
+view taking a side while another view held the keyboard took the
+opposite one's place (DBLWND.PAS:541-556), so a tree and a quick view
+could stand together with no panel showing.  Kept to one, asked about:
+<code>active_panel</code> and every command reaching it need a panel showing,
+and one pair is what the saved desktop and the follow effects read.
+Reactive, so <code>active_panel</code> and the follow effects move with them.</p>
+<h4 id="managerreplacement"><code>Manager.replacement</code><a class="anchor" href="#managerreplacement" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">replacement</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="manager_last_panel"><code>Manager._last_panel</code><a class="anchor" href="#manager_last_panel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_last_panel</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The panel that last held the keyboard.  What <code>active_panel</code> answers
+while neither does -- Ctrl+O has given the keyboard to the console, or
+a dialog has it -- since the panel the user left active is still the
+one a command means.</p>
+<h4 id="managerhidden_side"><code>Manager.hidden_side</code><a class="anchor" href="#managerhidden_side" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hidden_side</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The side Ctrl+F1 or Ctrl+F2 has hidden -- <code>&quot;left&quot;</code>, <code>&quot;right&quot;</code> --
+or None while both are showing.  DOS Navigator's <code>LVisible</code> and
+<code>RVisible</code>, of which at most one was ever false.</p>
+<h4 id="managersplit"><code>Manager.split</code><a class="anchor" href="#managersplit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">split</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The left side's share of the window's width, or None for the even
+split, the odd column to the right.  DOS Navigator's <code>TSeparator</code>
+kept the same thing as <code>OldX</code>/<code>OldW</code>, so a window resized or zoomed
+keeps its proportion rather than its column.</p>
+<h4 id="managermin_side"><code>Manager.MIN_SIDE</code><a class="anchor" href="#managermin_side" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MIN_SIDE</span> <span class="o">=</span> <span class="mi">3</span>
+</code></pre>
+<p>The narrowest the divider leaves a side: its two frame columns and one
+cell between them.  DN's <code>(P.X &gt;= 1) and (P.X &lt; Owner^.Size.X-2)</code>.</p>
+<h4 id="managerlast_panelized"><code>Manager.last_panelized</code><a class="anchor" href="#managerlast_panelized" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">last_panelized</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>The last command panelized, offered again in the box (the session's).</p>
+<h4 id="manager_tree_own"><code>Manager._TREE_OWN</code><a class="anchor" href="#manager_tree_own" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_TREE_OWN</span> <span class="o">=</span> <span class="p">(</span><span class="n">Copy</span><span class="p">,</span> <span class="n">RenameMove</span><span class="p">,</span> <span class="n">MakeDirectory</span><span class="p">,</span> <span class="n">Delete</span><span class="p">)</span>
+</code></pre>
+<p>What DN's panel tree (<code>TTreePanel.HandleEvent</code>) did itself, on the
+directory under its cursor: F5/F6 <code>CopyDir</code>, F7 <code>MkDirectory</code>,
+F8/Del <code>EraseDir</code>.</p>
+<h4 id="manager_as_root_declined"><code>Manager._as_root_declined</code><a class="anchor" href="#manager_as_root_declined" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_as_root_declined</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether the last <a href="opening.html#opening_may_as_root"><code>_may_as_root()</code></a> put the question and was told no.</p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>panels</code>: <code>HorizontalLayout</code></li>
+<li><code>left</code>: <code>Panel</code></li>
+<li><code>right</code>: <code>Panel</code></li>
+<li><code>tree</code>: <code>DirectoryTree</code> -- The directory tree Ctrl+T puts in the passive panel's place. Last here, and hidden; <code>manager.py</code> moves it beside the panel it replaces, since a row lays its children out in order. Typing goes to the command line, as it does from a panel; Ctrl+S searches it.</li>
+<li><code>info</code>: <code>InfoPanel</code> -- The information panel Ctrl+L puts there instead (DN's <code>TDiskInfo</code>).</li>
+<li><code>miller</code>: <code>MillerView</code> -- Miller columns (Alt+F12), in both panels' place: a departure, asked for. Hidden, and empty, until then (<code>miller_view.py</code>).</li>
+<li><code>panel_menu</code>: <code>SubMenu</code> -- DOS Navigator's <em>Panel</em> menu (<code>dlgMainMenu</code>), the file manager's own: on the main bar after <em>Utilities</em>, where DN had it, but only while this window is the active one -- every entry acts on its panels, and from a viewer or an editor every one was greyed.</li>
+<li><code>panel_display</code>: <code>SubMenu</code></li>
+<li><code>panel_remember</code>: <code>SubMenu</code> -- Not DN's, which remembered nothing per directory (<code>navigator/lib/config/directory_settings.py</code>).</li>
+<li><code>panel_select</code>: <code>SubMenu</code></li>
+<li><code>panel_other</code>: <code>SubMenu</code></li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tab</code></td>
+<td><code>SwitchPanel</code></td>
+</tr>
+<tr>
+<td><code>space</code></td>
+<td><code>ToggleMarkBySpace</code></td>
+</tr>
+<tr>
+<td><code>ctrl+enter</code></td>
+<td><code>InsertName</code></td>
+</tr>
+<tr>
+<td><code>alt+enter</code></td>
+<td><code>InsertName</code></td>
+</tr>
+<tr>
+<td><code>ctrl+shift+enter</code></td>
+<td><code>InsertPath</code></td>
+</tr>
+<tr>
+<td><code>alt+shift+enter</code></td>
+<td><code>InsertPath</code></td>
+</tr>
+<tr>
+<td><code>f2</code></td>
+<td><code>UserMenu</code></td>
+</tr>
+<tr>
+<td><code>f3</code></td>
+<td><code>View</code></td>
+</tr>
+<tr>
+<td><code>f4</code></td>
+<td><code>Edit</code></td>
+</tr>
+<tr>
+<td><code>alt+f3</code></td>
+<td><code>AlternateView</code></td>
+</tr>
+<tr>
+<td><code>ctrl+k</code></td>
+<td><code>AlternateEdit</code></td>
+</tr>
+<tr>
+<td><code>alt+f4</code></td>
+<td><code>AlternateEdit</code></td>
+</tr>
+<tr>
+<td><code>f5</code></td>
+<td><code>Copy</code></td>
+</tr>
+<tr>
+<td><code>f6</code></td>
+<td><code>RenameMove</code></td>
+</tr>
+<tr>
+<td><code>f7</code></td>
+<td><code>MakeDirectory</code></td>
+</tr>
+<tr>
+<td><code>f8</code></td>
+<td><code>Delete</code></td>
+</tr>
+<tr>
+<td><code>alt+b</code></td>
+<td><code>SortBy</code></td>
+</tr>
+<tr>
+<td><code>alt+c</code></td>
+<td><code>ChangeDrive</code></td>
+</tr>
+<tr>
+<td><code>alt+f1</code></td>
+<td><code>ChangeLeft</code></td>
+</tr>
+<tr>
+<td><code>alt+f2</code></td>
+<td><code>ChangeRight</code></td>
+</tr>
+<tr>
+<td><code>alt+shift+f1</code></td>
+<td><code>ChangeLeft(focus=True)</code></td>
+</tr>
+<tr>
+<td><code>alt+shift+f2</code></td>
+<td><code>ChangeRight(focus=True)</code></td>
+</tr>
+<tr>
+<td><code>alt+s</code></td>
+<td><code>PanelSetup</code></td>
+</tr>
+<tr>
+<td><code>alt+l</code></td>
+<td><code>MakeList</code></td>
+</tr>
+<tr>
+<td><code>alt+f6</code></td>
+<td><code>FastRename</code></td>
+</tr>
+<tr>
+<td><code>shift+f6</code></td>
+<td><code>QuickRename</code></td>
+</tr>
+<tr>
+<td><code>alt+f7</code></td>
+<td><code>FindFile</code></td>
+</tr>
+<tr>
+<td><code>alt+shift+f7</code></td>
+<td><code>ReplaceInFiles</code></td>
+</tr>
+<tr>
+<td><code>alt+r</code></td>
+<td><code>Rescan</code></td>
+</tr>
+<tr>
+<td><code>alt+t</code></td>
+<td><code>ChangeDirectory</code></td>
+</tr>
+<tr>
+<td><code>alt+e</code></td>
+<td><code>ChangeAttributes</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f6</code></td>
+<td><code>Calculator</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f9</code></td>
+<td><code>PrintFile</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f7</code></td>
+<td><code>UuEncode</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f8</code></td>
+<td><code>UuDecode</code></td>
+</tr>
+<tr>
+<td><code>ctrl+l</code></td>
+<td><code>DiskInfo</code></td>
+</tr>
+<tr>
+<td><code>ctrl+p</code></td>
+<td><code>HideInactive</code></td>
+</tr>
+<tr>
+<td><code>ctrl+u</code></td>
+<td><code>SwapPanels</code></td>
+</tr>
+<tr>
+<td><code>alt+f12</code></td>
+<td><code>ToggleMiller</code></td>
+</tr>
+<tr>
+<td><code>alt+=</code></td>
+<td><code>EqualizePanels</code></td>
+</tr>
+<tr>
+<td><code>alt+g</code></td>
+<td><code>CountLength</code></td>
+</tr>
+<tr>
+<td><code>shift+enter</code></td>
+<td><code>EnterWithoutArchive</code></td>
+</tr>
+<tr>
+<td><code>alt+v</code></td>
+<td><code>ReadFileList</code></td>
+</tr>
+<tr>
+<td><code>alt+y</code></td>
+<td><code>Panelize</code></td>
+</tr>
+<tr>
+<td><code>alt+a</code></td>
+<td><code>MultiRename</code></td>
+</tr>
+<tr>
+<td><code>alt+k</code></td>
+<td><code>SetupColumns</code></td>
+</tr>
+<tr>
+<td><code>alt+delete</code></td>
+<td><code>AdvancedFilter</code></td>
+</tr>
+<tr>
+<td><code>alt+backspace</code></td>
+<td><code>DirHistory</code></td>
+</tr>
+<tr>
+<td><code>alt+j</code></td>
+<td><code>JumpToDirectory</code></td>
+</tr>
+<tr>
+<td><code>ctrl+t</code></td>
+<td><code>ToggleTree</code></td>
+</tr>
+<tr>
+<td><code>ctrl+q</code></td>
+<td><code>QuickView</code></td>
+</tr>
+<tr>
+<td><code>ctrl+y</code></td>
+<td><code>ToggleShowMode</code></td>
+</tr>
+<tr>
+<td><code>ctrl+h</code></td>
+<td><code>ToggleHidden</code></td>
+</tr>
+<tr>
+<td><code>alt+i</code></td>
+<td><code>ToggleInfoLines</code></td>
+</tr>
+<tr>
+<td><code>ctrl+r</code></td>
+<td><code>Rescan</code></td>
+</tr>
+<tr>
+<td><code>ctrl+s</code></td>
+<td><code>QuickSearch</code></td>
+</tr>
+<tr>
+<td><code>shift+f1</code></td>
+<td><code>ArchiveFiles</code></td>
+</tr>
+<tr>
+<td><code>shift+f2</code></td>
+<td><code>ExtractArchive</code></td>
+</tr>
+<tr>
+<td><code>shift+f4</code></td>
+<td><code>EditNamed</code></td>
+</tr>
+<tr>
+<td><code>shift+f5</code></td>
+<td><code>MakeLink</code></td>
+</tr>
+<tr>
+<td><code>shift+f8</code></td>
+<td><code>DeleteSingle</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ToggleMiller</code></td>
+<td><code>root.toggle_miller()</code></td>
+</tr>
+<tr>
+<td><code>HideRight</code></td>
+<td><code>await root.toggle_side(&#x27;right&#x27;)</code></td>
+</tr>
+<tr>
+<td><code>CountLength</code></td>
+<td><code>root.spawn(root.count_length(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>UuEncode</code></td>
+<td><code>root.spawn(root.uu_encode(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>UuDecode</code></td>
+<td><code>root.spawn(root.uu_decode(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>SplitCombine</code></td>
+<td><code>root.spawn(root.split_combine(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>CalculateChecksums</code></td>
+<td><code>root.spawn(root.calculate_checksums(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>VerifyChecksums</code></td>
+<td><code>root.spawn(root.verify_checksums(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ConvertText</code></td>
+<td><code>root.spawn(root.convert_text(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ExtractTo</code></td>
+<td><code>root.spawn(root.extract_files(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ArcTest</code></td>
+<td><code>root.spawn(root.test_archive(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>GoInto</code></td>
+<td><code>root.active_panel.go_into()</code></td>
+</tr>
+<tr>
+<td><code>OpenArchive</code></td>
+<td><code>root.active_panel.open_as_archive()</code></td>
+</tr>
+<tr>
+<td><code>UnmountImage</code></td>
+<td><code>root.spawn(root.unmount_image(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ArchiveFiles</code></td>
+<td><code>root.spawn(root.archive_files(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>GoToFile</code></td>
+<td><code>root.active_panel.go_to_entry()</code></td>
+</tr>
+<tr>
+<td><code>ReadFileList</code></td>
+<td><code>root.spawn(root.read_file_list(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>Panelize</code></td>
+<td><code>root.spawn(root.panelize(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>FindFile</code></td>
+<td><code>root.spawn(root.find_file(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ReplaceInFiles</code></td>
+<td><code>root.spawn(root.replace_in_files(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>DirHistory</code></td>
+<td><code>root.spawn(root.dir_history(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>StoreQuickDir</code></td>
+<td><code>root.spawn(root.store_quick_dir(root.active_panel, event.slot))</code></td>
+</tr>
+<tr>
+<td><code>ListOfDirs</code></td>
+<td><code>root.spawn(root.choose_bookmark(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>AdvancedFilter</code></td>
+<td><code>root.spawn(root.advanced_filter(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>SetupColumns</code></td>
+<td><code>root.spawn(root.setup_columns(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>DirBranch</code></td>
+<td><code>root.spawn(root.directory_branch(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>FindDuplicates</code></td>
+<td><code>root.spawn(root.find_duplicates(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>FastRename</code></td>
+<td><code>root.spawn(root.fast_rename(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>QuickRename</code></td>
+<td><code>root.spawn(root.quick_rename(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>MultiRename</code></td>
+<td><code>root.spawn(root.multi_rename(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>Undo</code></td>
+<td><code>root.spawn(root.undo(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>RestoreTrash</code></td>
+<td><code>root.spawn(root.restore_trash(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>MakeList</code></td>
+<td><code>root.spawn(root.make_list(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>RememberDirectory</code></td>
+<td><code>root.spawn(root.remember_directory(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>RememberedDirectories</code></td>
+<td><code>root.spawn(root.remembered_directories(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>PanelSetup</code></td>
+<td><code>root.spawn(root.panel_setup(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>CompareDir</code></td>
+<td><code>root.spawn(root.compare_directories())</code></td>
+</tr>
+<tr>
+<td><code>DiffFiles</code></td>
+<td><code>root.spawn(root.diff_files())</code></td>
+</tr>
+<tr>
+<td><code>EqualizePanels</code></td>
+<td><code>root.equalize_panels()</code></td>
+</tr>
+<tr>
+<td><code>SwapPanels</code></td>
+<td><code>root.swap_panels()</code></td>
+</tr>
+<tr>
+<td><code>HideInactive</code></td>
+<td><code>root.toggle_inactive_side()</code></td>
+</tr>
+<tr>
+<td><code>GoToTreeDirectory</code></td>
+<td><code>await root.tree.choose()</code></td>
+</tr>
+<tr>
+<td><code>ChangeLeft</code></td>
+<td><code>root.spawn(root._change_side(&#x27;left&#x27;, event.focus))</code></td>
+</tr>
+<tr>
+<td><code>ChangeRight</code></td>
+<td><code>root.spawn(root._change_side(&#x27;right&#x27;, event.focus))</code></td>
+</tr>
+<tr>
+<td><code>ChangeDrive</code></td>
+<td><code>root.spawn(root.choose_bookmark(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ScrollNames</code></td>
+<td><code>root.active_panel.scroll_names(event.step)</code></td>
+</tr>
+<tr>
+<td><code>SelectSimilar</code></td>
+<td><code>root.active_panel.select_similar(event.by, invert=event.invert)</code></td>
+</tr>
+<tr>
+<td><code>UnselectSimilar</code></td>
+<td><code>root.active_panel.select_similar(event.by, select=False, invert=event.invert)</code></td>
+</tr>
+<tr>
+<td><code>GoRoot</code></td>
+<td><code>root.active_panel.go_root()</code></td>
+</tr>
+<tr>
+<td><code>ToggleMark</code></td>
+<td><code>root.active_panel.toggle_mark()</code></td>
+</tr>
+<tr>
+<td><code>InvertSelection</code></td>
+<td><code>root.active_panel.invert_marks(directories=event.directories)</code></td>
+</tr>
+<tr>
+<td><code>SelectAll</code></td>
+<td><code>root.active_panel.select_all()</code></td>
+</tr>
+<tr>
+<td><code>UnselectGroup</code></td>
+<td><code>root.spawn(root.select_group(select=False, invert=event.invert))</code></td>
+</tr>
+<tr>
+<td><code>ToggleShowMode</code></td>
+<td><code>root.active_panel.cycle_view_mode()</code></td>
+</tr>
+<tr>
+<td><code>SortBy</code></td>
+<td><code>root.spawn(root.choose_sort(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ToggleHidden</code></td>
+<td><code>root.active_panel.toggle_hidden()</code></td>
+</tr>
+<tr>
+<td><code>ToggleInfoLines</code></td>
+<td><code>root.active_panel.toggle_info()</code></td>
+</tr>
+<tr>
+<td><code>QuickSearch</code></td>
+<td><code>root.active_panel.start_quick_search()</code></td>
+</tr>
+<tr>
+<td><code>ToggleTree</code></td>
+<td><code>root.toggle_tree()</code></td>
+</tr>
+<tr>
+<td><code>QuickView</code></td>
+<td><code>root.toggle_quick_view()</code></td>
+</tr>
+<tr>
+<td><code>DiskInfo</code></td>
+<td><code>root.switch_view(root.info)</code></td>
+</tr>
+<tr>
+<td><code>PrintFile</code></td>
+<td><code>root.spawn(root.print_files())</code></td>
+</tr>
+<tr>
+<td><code>Copy</code></td>
+<td><code>root.spawn(root.tree_copy(move=False) if root.tree.focused else root.copy_fil...</code></td>
+</tr>
+<tr>
+<td><code>RenameMove</code></td>
+<td><code>root.spawn(root.tree_copy(move=True) if root.tree.focused else root.copy_file...</code></td>
+</tr>
+<tr>
+<td><code>PutInClipboard</code></td>
+<td><code>root.clip_files(move=False)</code></td>
+</tr>
+<tr>
+<td><code>CutToClipboard</code></td>
+<td><code>root.clip_files(move=True)</code></td>
+</tr>
+<tr>
+<td><code>PasteFromClipboard</code></td>
+<td><code>root.spawn(root.paste_files())</code></td>
+</tr>
+<tr>
+<td><code>ClearClipboard</code></td>
+<td><code>CLIP.clear()</code></td>
+</tr>
+<tr>
+<td><code>Delete</code></td>
+<td><code>root.spawn(root.tree_erase() if root.tree.focused else root.delete_files(sing...</code></td>
+</tr>
+<tr>
+<td><code>DeleteSingle</code></td>
+<td><code>root.spawn(root.delete_files(single=True))</code></td>
+</tr>
+<tr>
+<td><code>MakeLink</code></td>
+<td><code>root.spawn(root.make_links())</code></td>
+</tr>
+<tr>
+<td><code>EditLinkTarget</code></td>
+<td><code>root.spawn(root.edit_link_targets())</code></td>
+</tr>
+<tr>
+<td><code>LinkRelative</code></td>
+<td><code>root.spawn(root.switch_links(relative=True))</code></td>
+</tr>
+<tr>
+<td><code>LinkAbsolute</code></td>
+<td><code>root.spawn(root.switch_links(relative=False))</code></td>
+</tr>
+<tr>
+<td><code>SelectBrokenLinks</code></td>
+<td><code>root.select_broken_links(root.active_panel)</code></td>
+</tr>
+<tr>
+<td><code>SelectBadNames</code></td>
+<td><code>root.select_bad_names(root.active_panel)</code></td>
+</tr>
+<tr>
+<td><code>ShowHardLinks</code></td>
+<td><code>root.spawn(root.show_hard_links(root.active_panel))</code></td>
+</tr>
+<tr>
+<td><code>ChangeAttributes</code></td>
+<td><code>root.spawn(root.change_attributes())</code></td>
+</tr>
+<tr>
+<td><code>View</code></td>
+<td><code>root.spawn(root.view_file(True))</code></td>
+</tr>
+<tr>
+<td><code>AlternateView</code></td>
+<td><code>root.spawn(root.view_file(False))</code></td>
+</tr>
+<tr>
+<td><code>ViewAsText</code></td>
+<td><code>root.spawn(root.view(&#x27;text&#x27;))</code></td>
+</tr>
+<tr>
+<td><code>ViewAsHex</code></td>
+<td><code>root.spawn(root.view(&#x27;hex&#x27;))</code></td>
+</tr>
+<tr>
+<td><code>ViewAsDataBase</code></td>
+<td><code>root.spawn(root.view(&#x27;database&#x27;))</code></td>
+</tr>
+<tr>
+<td><code>ViewAsSpreadsheet</code></td>
+<td><code>root.spawn(root.view(&#x27;sheet&#x27;))</code></td>
+</tr>
+<tr>
+<td><code>AlternateEdit</code></td>
+<td><code>root.spawn(root.edit_file(False))</code></td>
+</tr>
+<tr>
+<td><code>EditNamed</code></td>
+<td><code>root.spawn(root.edit_named())</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="manager__init__"><code>Manager.__init__()</code><a class="anchor" href="#manager__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">left</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">right</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+</code></pre>
+<p>Build the window, then seed where the panels open.</p>
+<p><code>super().__init__()</code> is the generated half, so the whole tree exists
+from the next line on -- which is the contract the merge rests on.</p>
+<p><strong>Where the panels open is seeded rather than bound.</strong>  A markup
+property line compiles to a binding, a bound attribute is read-only
+until something unbinds it, and
+<code>enter()</code> assigns <code>path</code> every
+time the user descends a directory.  So a property a widget
+<em>navigates</em> can be given a starting value by its parent and cannot be
+bound to one.</p>
+<h4 id="managermounted"><code>Manager.mounted()</code><a class="anchor" href="#managermounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="manager_keep_panel_state"><code>Manager._keep_panel_state()</code><a class="anchor" href="#manager_keep_panel_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_keep_panel_state</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Hidden files, the footer, the view mode and the order, kept for the
+next file manager on that side (<code>panel_state</code>) as each changes --
+by key, menu, dialog, a column title or Ctrl+U.  The first run only
+notes them, so opening a file manager writes nothing.</p>
+<h4 id="manageron_switch_panel"><code>Manager.on_switch_panel()</code><a class="anchor" href="#manageron_switch_panel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_switch_panel</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SwitchPanel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Tab: the keyboard to the other panel, or to the other Miller column.</p>
+<h4 id="manageron_hide_left"><code>Manager.on_hide_left()</code><a class="anchor" href="#manageron_hide_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_hide_left</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">HideLeft</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+F1: the left side hidden, or shown again (<a href="sides.html#sidestoggle_side"><code>toggle_side()</code></a>).</p>
+<h4 id="manageron_move_separator"><code>Manager.on_move_separator()</code><a class="anchor" href="#manageron_move_separator" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_move_separator</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MoveSeparator</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Alt+Left/Alt+Right: the divider moved by the event's <code>step</code>, while both sides are shown.</p>
+<h4 id="managercount_length"><code>Manager.count_length()</code><a class="anchor" href="#managercount_length" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">count_length</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Alt+G: <code>CountLen</code>, each directory's bytes into its size column.</p>
+<p>The directory at the cursor -- <code>..</code> standing for the one listed --
+and every tagged one, counted on a thread (<a href="../../../lib/file_ops/dirlength.html"><code>navigator.lib.file_ops.dirlength</code></a>)
+under <em>Counting directory length</em> if it takes a while -- the bytes,
+files and directories met so far, and when there are several, which
+one and what is in it beside the total (<code>CountProgress</code>).  Nothing is done with the cursor on a
+file and nothing tagged.  Esc there stops
+it: what was counted before keeps its count, and the rest stays
+<code>DIR</code>, as DN's <code>Abort</code> left them.</p>
+<h4 id="managerrefusal"><code>Manager.refusal()</code><a class="anchor" href="#managerrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why the active panel cannot do <em>command</em> now, <code>&quot;&quot;</code> when it can.</p>
+<p>Tagging and the quick search are the active panel's, and not while
+the tree or the quick view standing beside it has the keyboard -- those
+are not a listing.  Asked of a menu too, where neither has it and the
+panel is meant.  A refusal of a key that falls through to the command
+line (<code>by_key</code>) says so, though no menu asks it that way.</p>
+<h4 id="managerchecks"><code>Manager.checks()</code><a class="anchor" href="#managerchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Ctrl+H is ticked in the menu while the active panel shows its
+dot-files, Alt+I while it shows its footer, <em>Remember for this
+directory</em> while its directory has a record of its own.</p>
+<h4 id="manager_aside_focused"><code>Manager._aside_focused()</code><a class="anchor" href="#manager_aside_focused" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_aside_focused</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the keyboard is in something beside the listing -- the tree,
+the quick view, the information panel, or the file Miller columns
+preview -- not a panel.  DN's <code>TDiskInfo</code> handled none of a panel's
+commands, so F5/F6/F8 there did nothing.</p>
+<h4 id="manager_tree_takes"><code>Manager._tree_takes()</code><a class="anchor" href="#manager_tree_takes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_tree_takes</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>command</em> is one the Ctrl+T tree, holding the keyboard, does itself.</p>
+<h4 id="manager_tree_refusal"><code>Manager._tree_refusal()</code><a class="anchor" href="#manager_tree_refusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_tree_refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why the tree cannot do <em>command</em> now: its root is not copied, moved
+or erased (<code>if ScrollBar^.Value &lt; 1 then Exit</code>).</p>
+<h4 id="manager_tree_entry"><code>Manager._tree_entry()</code><a class="anchor" href="#manager_tree_entry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_tree_entry</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The directory under the tree's cursor as a file operation takes it:
+<code>(where it is listed, its entry)</code>, or None if it is gone.</p>
+<h4 id="manager_command_line"><code>Manager._command_line()</code><a class="anchor" href="#manager_command_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_command_line</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The command line of the screen this window is on, or None.</p>
+<h4 id="manager_command_line_has_text"><code>Manager._command_line_has_text()</code><a class="anchor" href="#manager_command_line_has_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_command_line_has_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the command line of the screen this window is on holds
+anything -- a blank included, as for Space.  <code>False</code> with none, and
+for a hidden one (<code>ouiHideCmdline</code>): DN's took no keys, so the
+panel had them all, whatever the line held.</p>
+<h4 id="managerselection"><code>Manager.selection()</code><a class="anchor" href="#managerselection" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">:</span> <span class="n">Panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>DN's <code>GetSelection</code>: the tagged entries, or else the one under the cursor.</p>
+<p>Empty when nothing is tagged and the cursor is on <code>..</code>, which is
+never a thing to copy.</p>
+<h4 id="managershows_trash"><code>Manager.shows_trash</code><a class="anchor" href="#managershows_trash" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">shows_trash</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the active panel lists the Trash's own items, at its root:
+what <em>Restore from Trash</em> acts on, and when File shows it.</p>
+<h4 id="manageractive_panel"><code>Manager.active_panel</code><a class="anchor" href="#manageractive_panel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">active_panel</span><span class="p">:</span> <span class="n">Panel</span>
+</code></pre>
+<p>Whichever panel has the keyboard, or had it last.</p>
+<p><strong>Last, not &quot;the left one&quot;</strong>, while the focus is somewhere else --
+the console after Ctrl+O, a dialog.  DOS Navigator's active panel
+stayed active while its user screen was up, and a command typed then
+ran in <em>its</em> directory; answering &quot;left&quot; whenever neither panel held
+the keyboard sent the shell back to the left panel's directory the
+moment the console was shown.  While the tree stands in for one
+panel, the other is the active one whether or not it holds the
+keyboard: it is the one the tree steers.</p>
+<h4 id="managerpassive_panel"><code>Manager.passive_panel</code><a class="anchor" href="#managerpassive_panel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">passive_panel</span><span class="p">:</span> <span class="n">Panel</span>
+</code></pre>
+<p>The panel that is not the active one, showing or not.</p>
+<p>While the tree or the quick view stands in for it, it is the panel
+they stand in for: its directory is still where DN's <code>cmPushFirstName</code>
+would have pointed a copy.</p>
+<p>In Miller columns there is no other panel: it is the active one, so
+F5 and F6 offer the directory browsed (Ctrl+C/Ctrl+V go between two).</p>
+<h4 id="managermiller_mode"><code>Manager.miller_mode</code><a class="anchor" href="#managermiller_mode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">miller_mode</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether Miller columns stand in the two panels' place (Alt+F12).</p>
+<h4 id="managerall_panels"><code>Manager.all_panels</code><a class="anchor" href="#managerall_panels" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">all_panels</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Panel</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Both panels, and every Miller column while they show: what a
+change on the disk or a drive closing must reach.</p>
+<h4 id="managertree_replaces"><code>Manager.tree_replaces</code><a class="anchor" href="#managertree_replaces" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">tree_replaces</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>The panel the directory tree stands in for, or None while there is none.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_local_only"><code>_LOCAL_ONLY</code><a class="anchor" href="#_local_only" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LOCAL_ONLY</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>What works only on the local disk: greyed out while the active panel is on
+another drive (<a href="../../../lib/drives/index.html"><code>navigator.lib.drives</code></a>).  Empty now -- every command
+asks the drive, or works on a fetched copy -- and the place a new command
+that cannot goes, until it is taught to.  What a drive cannot do at all is
+its capabilities' to grey (<code>enables</code>).</p>
+<h3 id="_not_in_miller"><code>_NOT_IN_MILLER</code><a class="anchor" href="#_not_in_miller" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_NOT_IN_MILLER</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">SwapPanels</span><span class="p">,</span> <span class="n">HideLeft</span><span class="p">,</span> <span class="n">HideRight</span><span class="p">,</span> <span class="n">HideInactive</span><span class="p">,</span> <span class="n">ToggleTree</span><span class="p">,</span> <span class="n">QuickView</span><span class="p">,</span> <span class="n">DiskIn</span><span class="o">...</span>
+</code></pre>
+<p>What means nothing in Miller columns (Alt+F12): the other panel, a side
+to hide, swap or stand in for, the divider, the view modes and footer of
+one column, and the listings that are no directory.  Greyed there.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="listings.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="navigation.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/manager/manager/manager.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

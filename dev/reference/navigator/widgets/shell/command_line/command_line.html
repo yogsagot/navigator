@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.command_line.command_line - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/command_line/command_line.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/command_line/command_line.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.command_line.command_line</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calendar_window/index.html">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">command_line</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="command_line.html" aria-current="page">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_palette/index.html">command_palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../console/index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.command_line.command_line</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/command_line/command_line.py" rel="noopener" class="external"><code>navigator/widgets/shell/command_line/command_line.py</code></a></p>
+<p>DOS Navigator's command line: a prompt, and a line that runs on Enter.</p>
+<p><code>TCommandLine</code> (<code>CMDLINE.PAS</code>), one row directly above the key bar.  It is
+an <a href="../../../../navml/widgets/dialog/input_line/input_line.html#inputline"><code>InputLine</code></a> in everything but three
+respects, each of which is the original's:</p>
+<ul>
+<li><strong>It never holds the keyboard.</strong>  DOS Navigator's line was <code>ofPostProcess</code>
+and not selectable: it got the keys the focused panel left alone, which is
+every printable character and the editing keys a list has no use for.
+Here that is <code>Shell.on_key</code>, which is where a key the panel declined walks
+up to -- so the caret is drawn here by <code>Shell.cursor_position</code> rather than
+by focus, and the line is never in anybody's tab order.</li>
+<li><strong>It paints its prompt</strong> before the text, and scrolls the text in the room
+that is left.  No <code>◄</code>/<code>►</code> margins: the original scrolled silently.  The
+prompt is the shell's own, colours and all (<code>prompt_cells</code>), and DOS
+Navigator's <code>&lt;directory&gt;&gt;</code> (<code>prompt</code>) only until the shell has printed
+one for the directory in front -- the one place this line is not the
+original's, whose <code>SetDirShape</code> ignored <code>PROMPT</code>.</li>
+<li><strong>Esc clears it and Ctrl+E / Ctrl+X walk the command history</strong>, the keys
+<code>CMDLINE.PAS</code> answers to while the panel eats Up and Down.</li>
+</ul>
+<p>It also remembers when it last took a Backspace, so the panel can tell that a
+Backspace arriving once the line is empty belongs to the same held key or
+burst of taps that emptied it (<a href="#commandlineholds_backspace"><code>CommandLine.holds_backspace()</code></a>) -- a
+departure: DN's <code>fmoBackGoesBack</code> went up on the very next repeat, and
+holding the key to clear a line climbed to the root.</p>
+<p>Enter is not here.  It runs the line only while there is something on it and
+belongs to the panel otherwise, which is a question about the line asked by a
+key table -- <code>ExecuteCommandLine</code> in <code>navigator/widgets/shell/commands.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="commandline"><code>CommandLine</code><a class="anchor" href="#commandline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandLine</span><span class="p">(</span><span class="n">InputLine</span><span class="p">)</span>
+</code></pre>
+<p>A prompt and one line of input, above the key bar.</p>
+<h4 id="commandlinemirrors"><code>CommandLine.mirrors</code><a class="anchor" href="#commandlinemirrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mirrors</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Kept left to right on a right-to-left screen (<code>Widget.mirrors</code>):
+a shell command and the prompt before it read left to right.</p>
+<h4 id="commandlineaccepts_focus"><code>CommandLine.accepts_focus</code><a class="anchor" href="#commandlineaccepts_focus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">accepts_focus</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Not a dialog control: keys reach it without the focus.</p>
+<h4 id="commandlineprompt"><code>CommandLine.prompt</code><a class="anchor" href="#commandlineprompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">prompt</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<p>What is painted before the text -- the active panel's directory and
+<code>&gt;</code>.  Bound by <code>Shell</code>.</p>
+<h4 id="commandlineoverwrite"><code>CommandLine.overwrite</code><a class="anchor" href="#commandlineoverwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>DN's <code>Overwrite</code> (<code>CMDLINE.PAS:302, 389</code>): typing replaces the
+character at the caret.  Ins toggles it while the line holds text (an
+empty line's Ins is the panel's, tagging); the session keeps it.</p>
+<h4 id="commandlinetimer"><code>CommandLine.timer</code><a class="anchor" href="#commandlinetimer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">timer</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>DN's <code>ltTimer</code> (Alt+/): the prompt shown in <code>{ }</code>, and how long each
+command took said once it is done (<code>Shell.command_finished</code>).</p>
+<h4 id="commandlineprompt_cells"><code>CommandLine.prompt_cells</code><a class="anchor" href="#commandlineprompt_cells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">prompt_cells</span><span class="p">:</span> <span class="nb">tuple</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+</code></pre>
+<p>The shell's prompt as cells, each in the style the shell asked for.
+Painted instead of <code>prompt</code> whenever it holds any.  Bound by <code>Shell</code>.</p>
+<h4 id="commandlineparts"><code>CommandLine.parts</code><a class="anchor" href="#commandlineparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'prompt'</span><span class="p">,)</span>
+</code></pre>
+<p><code>::prompt</code> beside the input line's own parts.</p>
+<h4 id="commandline__init__"><code>CommandLine.__init__()</code><a class="anchor" href="#commandline__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+</code></pre>
+<h4 id="commandline_keep"><code>CommandLine._keep</code><a class="anchor" href="#commandline_keep" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_keep</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The most a prompt may take: a third of the row stays for text.</p>
+<h4 id="commandlineshown_prompt"><code>CommandLine.shown_prompt</code><a class="anchor" href="#commandlineshown_prompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">shown_prompt</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The prompt, cut from the left so a third of the row stays for text --
+in <code>{ }</code> for the Timer type (DN's <code>SetDirShape</code>), cut first so the
+braces always show.</p>
+<h4 id="commandlineshown_cells"><code>CommandLine.shown_cells</code><a class="anchor" href="#commandlineshown_cells" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">shown_cells</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Cell</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The shell's prompt, cut from the left the same way, and in <code>{ }</code>
+for the Timer type, the braces in the prompt's first colour.</p>
+<h4 id="commandlinetooltip_at"><code>CommandLine.tooltip_at()</code><a class="anchor" href="#commandlinetooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Over the prompt, the whole of it where it was cut from the left --
+a deep directory's start; elsewhere the line's own (<a href="../../../../navkit/widget.html#widgettooltip_at"><code>InputLine.tooltip_at()</code></a>).</p>
+<h4 id="commandlineprompt_width"><code>CommandLine.prompt_width</code><a class="anchor" href="#commandlineprompt_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">prompt_width</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many columns the prompt takes, whichever of the two is painted.</p>
+<h4 id="commandlineroom"><code>CommandLine.room</code><a class="anchor" href="#commandlineroom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The row less the prompt: every column, the last one included, as
+DN's (<code>CMDLINE.PAS:226-232</code>) -- the caret's room at the end of a long
+line is <code>_follow_cursor</code>'s, which keeps it within this.  There is no
+length limit, a departure: DN's held 127 characters (<code>String[127]</code>),
+and a shell's command lines run longer.</p>
+<h4 id="commandlineclear"><code>CommandLine.clear()</code><a class="anchor" href="#commandlineclear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Empties the line, forgetting any recalled command and the draft kept while walking the history.</p>
+<h4 id="commandlineset_text"><code>CommandLine.set_text()</code><a class="anchor" href="#commandlineset_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Puts <em>text</em> on the line, the cursor after it and nothing selected.</p>
+<h4 id="commandlineinsert_name"><code>CommandLine.insert_name()</code><a class="anchor" href="#commandlineinsert_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">insert_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Type <em>name</em> at the caret as <code>cmInsertName</code> did (<code>CMDLINE.PAS</code>).</p>
+<p>A space goes after it, so the next name or argument can follow -- but
+not after a directory ending in <code>/</code>, which the next name continues.
+And a space goes before it if the caret sits right after a word, so a
+name is never glued onto one.</p>
+<h4 id="commandline_delete_word_left"><code>CommandLine._delete_word_left()</code><a class="anchor" href="#commandline_delete_word_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_delete_word_left</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ctrl+Backspace, DN's <code>#127</code> (<code>CMDLINE.PAS:313-319</code>): the word
+before the caret, then the separators before it -- the other way
+round from Ctrl+Left, as DN had it.  A selection goes instead.</p>
+<h4 id="commandline_breaks_word"><code>CommandLine._breaks_word()</code><a class="anchor" href="#commandline_breaks_word" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_breaks_word</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>DN's <code>Separators</code>: Ctrl+Left/Right stop at each <code>/</code>, <code>.</code>, <code>;</code>...</p>
+<h4 id="commandlinehome"><code>CommandLine.home()</code><a class="anchor" href="#commandlinehome" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">home</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The cursor to the line's start, the selection dropped.</p>
+<h4 id="commandlineend"><code>CommandLine.end()</code><a class="anchor" href="#commandlineend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">end</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The cursor to the line's end, the selection dropped.</p>
+<h4 id="commandlineinsert"><code>CommandLine.insert()</code><a class="anchor" href="#commandlineinsert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">insert</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Type <em>text</em> at the caret, as though it had been typed.</p>
+<h4 id="commandlineon_key"><code>CommandLine.on_key()</code><a class="anchor" href="#commandlineon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_key"><code>Widget.on_key</code></a>:</em></p>
+<p>Handle a key press.  Return True to stop it propagating.</p>
+<h4 id="commandlineholds_backspace"><code>CommandLine.holds_backspace()</code><a class="anchor" href="#commandlineholds_backspace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">holds_backspace</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a Backspace now is still the run that went to this line.</p>
+<p>Asked by the panel before Backspace goes to the parent directory: True
+while the key keeps coming within <a href="#backspace_run"><code>BACKSPACE_RUN</code></a> of the last
+one the line took or swallowed, and each such call starts the wait
+again, so a held key stays swallowed however long it is held.</p>
+<h4 id="commandlinewalk_to"><code>CommandLine.walk_to()</code><a class="anchor" href="#commandlinewalk_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">walk_to</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>command</em> on the line with the history walk set to it, so Ctrl+E and
+Ctrl+X go on from there: Commands history's <em>Drop</em>, DN's <code>CurString := DT.I` (`HISTRIES.PAS:658</code>).  What was on the line is kept aside
+as the draft, as <a href="#commandlinerecall"><code>recall()</code></a> keeps it.</p>
+<h4 id="commandlinerecall"><code>CommandLine.recall()</code><a class="anchor" href="#commandlinerecall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">recall</span><span class="p">(</span><span class="n">step</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+E goes back a command, Ctrl+X forward, and past the newest
+gives back what was being typed -- and Shift+Up/Down from the panels
+(<code>RecallCommand</code>).</p>
+<p>DN's <code>TCommandLine</code> kept an edited line (<code>StrModified</code>) by adding
+it to the history (<code>AddCommand</code>) before stepping, the walk then
+starting again from the newest.  Here it is kept aside instead -- a
+departure: a line never run does not enter the history.  An edit
+since the last step (the text no longer what the walk put there)
+makes the line the draft and starts the walk again; moving the caret
+is no edit, and the walk goes on, as DN's did.</p>
+<h4 id="commandlinetext_origin"><code>CommandLine.text_origin</code><a class="anchor" href="#commandlinetext_origin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">text_origin</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/dialog/input_line/input_line.html#inputlinetext_origin"><code>InputLine.text_origin</code></a>:</em></p>
+<p>The column <code>value[first]</code> is painted in: past the left arrow.</p>
+<h4 id="commandlineon_mouse_click"><code>CommandLine.on_mouse_click()</code><a class="anchor" href="#commandlineon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The input line's caret and selection, without its taking the focus:
+navml's mouse -- the caret, a drag's selection, a double click's word,
+a right click's Cut/Copy/Paste.  A departure: DN's line opened Commands
+history on a double click, stepped the caret by the half of the line
+right-clicked and ignored the prompt (<code>CMDLINE.PAS:262-279</code>); the
+menu and the word are worth more, and Alt+F8 opens the history.</p>
+<h4 id="commandlinecursor_position"><code>CommandLine.cursor_position()</code><a class="anchor" href="#commandlinecursor_position" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/dialog/input_line/input_line.html#inputlinecursor_position"><code>InputLine.cursor_position</code></a>:</em></p>
+<p>Where the terminal's own cursor belongs, in this widget: beside the
+character it is before, wherever right-to-left ordering painted that.</p>
+<h4 id="commandlinerender"><code>CommandLine.render()</code><a class="anchor" href="#commandlinerender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_over"><code>_over()</code><a class="anchor" href="#_over" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_over</span><span class="p">(</span><span class="n">cell</span><span class="p">:</span> <span class="n">Style</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="n">Style</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Style</span>
+</code></pre>
+<p>A prompt cell's style, with what the shell left unsaid taken from the line.</p>
+<p>A cell the shell gave no colour is the terminal's default in a plain
+terminal, and the line's own colour is this one's default -- so it takes
+that whole, pinned palette included, keeping only the shell's attributes.
+A cell with a colour of its own keeps it and fills in the other half.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="history_id"><code>HISTORY_ID</code><a class="anchor" href="#history_id" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HISTORY_ID</span> <span class="o">=</span> <span class="s1">'command'</span>
+</code></pre>
+<p>The history list the command line keeps, in <a href="../../../../navml/history.html#history"><code>HISTORY</code></a>.</p>
+<h3 id="_separators"><code>_SEPARATORS</code><a class="anchor" href="#_separators" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SEPARATORS</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="s1">':.,/[]+&gt;&lt;|; '</span><span class="p">)</span>
+</code></pre>
+<p>What ends a word for <code>cmInsertName</code> and for Ctrl+Left/Right
+(<code>kbCtrlLeft</code>/<code>kbCtrlRight</code>): <code>CMDLINE.PAS</code>'s <code>Separators</code>, less
+<code>\\</code>, DOS's path separator and a POSIX shell's escape.</p>
+<h3 id="backspace_run"><code>BACKSPACE_RUN</code><a class="anchor" href="#backspace_run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BACKSPACE_RUN</span> <span class="o">=</span> <span class="mf">0.6</span>
+</code></pre>
+<p>How long after the line took a Backspace another one still counts as the
+same run of them, in seconds.  Longer than a terminal's auto-repeat delay
+(250-600 ms is usual), so holding the key over a one-character line is
+covered too; each Backspace swallowed starts the wait again.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../command_palette/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/command_line/command_line.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

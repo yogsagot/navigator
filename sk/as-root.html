@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="sk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Práca ako root - Navigator</title>
+<meta name="description" content="Keď je krok na vašom disku odmietnutý, pretože vám chýba oprávnenie, Navigator ho môže vykonať znova ako root. Opýta sa na vaše heslo cez sudo, alebo nechá pýtať pkexec. Heslo sa neuchováva, ale...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sk/as-root.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/as-root.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/as-root.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/as-root.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/as-root.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/as-root.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/as-root.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/as-root.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/as-root.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/as-root.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/as-root.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/as-root.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/as-root.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/as-root.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/as-root.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/as-root.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/as-root.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/as-root.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/as-root.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/as-root.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/as-root.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/as-root.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/as-root.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/as-root.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/as-root.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/as-root.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/as-root.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/as-root.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/as-root.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/as-root.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/as-root.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/as-root.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/as-root.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/as-root.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/as-root.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/as-root.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/as-root.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/as-root.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/as-root.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/as-root.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/as-root.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/as-root.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/as-root.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/as-root.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/as-root.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/as-root.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/as-root.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/as-root.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/as-root.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/as-root.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/as-root.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/as-root.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/as-root.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/as-root.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/as-root.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/as-root.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/as-root.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/as-root.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/as-root.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/as-root.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/as-root.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/as-root.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/as-root.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/as-root.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Práca ako root</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">O</span>bsah</a>
+    <a href="../install/index.html"><span class="hot">I</span>nštalácia</a>
+    <a href="../dev/guides/sk/index.html"><span class="hot">P</span>ríručky</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../en/as-root.html" lang="en">English</a></li>
+<li><a href="../lv/as-root.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/as-root.html" lang="ru">Русский</a></li>
+<li><a href="../he/as-root.html" lang="he">עברית</a></li>
+<li><a href="../ar/as-root.html" lang="ar">العربية</a></li>
+<li><a href="../ja/as-root.html" lang="ja">日本語</a></li>
+<li><a href="../zh/as-root.html" lang="zh">中文</a></li>
+<li><a href="../de/as-root.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/as-root.html" lang="fr">Français</a></li>
+<li><a href="../es/as-root.html" lang="es">Español</a></li>
+<li><a href="../pt/as-root.html" lang="pt">Português</a></li>
+<li><a href="../it/as-root.html" lang="it">Italiano</a></li>
+<li><a href="../ko/as-root.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/as-root.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/as-root.html" lang="uk">Українська</a></li>
+<li><a href="../pl/as-root.html" lang="pl">Polski</a></li>
+<li><a href="../tr/as-root.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/as-root.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/as-root.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/as-root.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/as-root.html" lang="th">ไทย</a></li>
+<li><a href="../hi/as-root.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/as-root.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/as-root.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/as-root.html" lang="ur">اردو</a></li>
+<li><a href="../cs/as-root.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/as-root.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/as-root.html" lang="ro">Română</a></li>
+<li><a href="../hu/as-root.html" lang="hu">Magyar</a></li>
+<li><a href="../el/as-root.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/as-root.html" lang="da">Dansk</a></li>
+<li><a href="../fi/as-root.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/as-root.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="as-root.html" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="../bg/as-root.html" lang="bg">Български</a></li>
+<li><a href="../hr/as-root.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/as-root.html" lang="sr">Српски</a></li>
+<li><a href="../sl/as-root.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/as-root.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/as-root.html" lang="et">Eesti</a></li>
+<li><a href="../ca/as-root.html" lang="ca">Català</a></li>
+<li><a href="../ms/as-root.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/as-root.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/as-root.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/as-root.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/as-root.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/as-root.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/as-root.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/as-root.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/as-root.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/as-root.html" lang="gl">Galego</a></li>
+<li><a href="../eu/as-root.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/as-root.html" lang="sq">Shqip</a></li>
+<li><a href="../is/as-root.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/as-root.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/as-root.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/as-root.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/as-root.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/as-root.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/as-root.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/as-root.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/as-root.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/as-root.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové písmo s pevnou šírkou</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Pomocník Navigatora</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Súbory a adresáre</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panely</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operácie so súbormi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archívy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Porovnávanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Stromy adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Iné miesta než disk</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html" aria-current="page">Práca ako root</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ot%C3%A1zka-ako-root">Otázka Ako root</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pr%C3%ADstup-root">Prístup root</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#nastavenia">Nastavenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Pripojenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Prezeranie a úprava súborov</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Prehliadač</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrá</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Práca s Navigatorom</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Príkazový riadok a konzola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Spustenie Navigatora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okná</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialógové okná</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopírovanie a vkladanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Nastavenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klávesy a farby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Používateľská ponuka a asociácie súborov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Zásuvné moduly</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Nástroje</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulačka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Nástroje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Hra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Pomoc k pomoci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Zásuvné moduly</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Jazykové servery</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Klient API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Klient IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Náhľad vedľa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Služby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Veľkosti adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Zoznam procesov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Šifrovanie</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Práca ako root</h1>
+<article>
+<p>Keď je krok na vašom disku odmietnutý, pretože vám chýba oprávnenie, Navigator ho môže vykonať znova ako root.
+Opýta sa na vaše heslo cez <code>sudo</code>, alebo nechá pýtať <code>pkexec</code>. Heslo sa neuchováva, ale prístup root zostane
+otvorený niekoľko minút po svojom poslednom kroku a zavrie sa, keď Navigator skončí.</p>
+<h2 id="otázka-ako-root">Otázka Ako root<a class="anchor" href="#ot%C3%A1zka-ako-root" aria-hidden="true">§</a></h2>
+<p>Keď je odmietnuté kopírovanie, presun, zmazanie, premenovanie, vytvorenie adresára alebo odkazu, zmena atribútov,
+uloženie v editore alebo čítanie súboru, správa ponúkne <em>Ako root</em>: vedľa <em>Preskočiť</em> a <em>Zrušiť</em>, keď zostáva viac
+súborov na pokračovanie, ako pri kopírovaní alebo mazaní, a inak iba vedľa <em>Zrušiť</em>. Zvoľte ho, zadajte heslo a krok
+sa vykoná znova ako root -- rovnako ako každý ďalší krok tej istej operácie, bez ďalšieho pýtania.</p>
+<p>Vstup do adresára, ktorý nesmiete čítať, kladie rovnakú otázku. Po odpovedi panel vypíše adresár ako root: jeho
+cesta sa zobrazí ako <code>root:///path</code> a kopírovanie, mazanie, prezeranie, úpravy a ostatné tam fungujú ako všade
+inde. Príkazy, ktoré by bežali ako vy, a nie ako root, napríklad <em>Do panela</em> a <em>Zobraziť pevné odkazy</em>, sú tam
+zosivené. Pri návrate hore do adresára, ktorý smiete čítať, sa panel vráti na disk.</p>
+<h2 id="prístup-root">Prístup root<a class="anchor" href="#pr%C3%ADstup-root" aria-hidden="true">§</a></h2>
+<p><em>Nástroje &gt; Získať prístup root</em> sa raz opýta na heslo a ponechá prístup root otvorený: kým sa nezavrie, adresár,
+ktorý nesmiete čítať, sa otvorí ako root bez pýtania a <a href="console.html">konzola</a> spustí shell root, ktorý sleduje
+panel. Kým je otvorený, na lište ponúk vedľa hodín sa zobrazuje <em>ROOT</em>, a na lište klávesov, keď je lišta ponúk
+skrytá alebo je zobrazená konzola.</p>
+<p><em>Nástroje &gt; Zavrieť prístup root</em> -- tá istá položka, premenovaná počas otvoreného prístupu root -- alebo kliknutie
+na <em>ROOT</em> ho zavrie: panely, ktoré prehliadali ako root, sa vrátia na disk a konzola sa vráti k vášmu vlastnému
+shellu.</p>
+<p>Prístup root sa tiež zavrie sám, keď sa istý čas nepoužíval, a vždy, keď Navigator skončí.</p>
+<h2 id="nastavenia">Nastavenia<a class="anchor" href="#nastavenia" aria-hidden="true">§</a></h2>
+<p>Na stránke <a href="settings.html#syst%C3%A9m">Systém</a> v nastaveniach:</p>
+<ul>
+<li><em>Prístup root</em> určuje, ako sa stať rootom: <em>Auto</em> použije <code>sudo</code>, inak <code>pkexec</code>; <em>sudo</em> a <em>pkexec</em> použijú ten
+jeden; <em>Nikdy neponúkať</em> to vypne. Pri <em>Nikdy neponúkať</em>, alebo keď nie je nainštalovaný ani jeden program,
+nič neponúka <em>Ako root</em>.</li>
+<li><em>Držať root otvorený</em> je počet minút, počas ktorých prístup root zostane otvorený po svojom poslednom kroku. Pri
+<code>0</code> sa zavrie hneď po skončení každej operácie.</li>
+</ul>
+<p>Ak už Navigator beží ako root, nič sa neponúka: každý krok je krokom rootu.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Inštalácia</a>
+<a href="drives.html" data-key="F3" rel="previous"><span class="key">3</span>Predchádzajúca</a>
+<a href="connections.html" data-key="F4" rel="next"><span class="key">4</span>Nasledujúca</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sk/as-root.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

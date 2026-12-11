@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.reactive - Navigator</title>
+<meta name="description" content="Source: navkit/reactive.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/reactive.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.reactive</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html" aria-current="page">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.reactive</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/reactive.py" rel="noopener" class="external"><code>navkit/reactive.py</code></a></p>
+<p>Observable attributes and the bindings between them.</p>
+<p>A reactive attribute looks like an ordinary attribute but remembers who read
+it.  Assigning one marks every attribute derived from it out of date; the next
+read recomputes exactly those that are actually needed.  So a value is never
+stale, and never recomputed more often than it is used.</p>
+<p>Two declarations cover everything a widget class needs:</p>
+<pre class="code" dir="ltr"><code>class Panel(Widget):
+    cursor = reactive(0)
+    entries = reactive(factory=list)
+
+    @computed
+    def selected(self) -&gt; DirEntry | None:
+        return self.entries[self.cursor] if self.entries else None
+</code></pre>
+<p>and assigning a <a href="#bind"><code>bind()</code></a> expression covers what markup needs, where the
+expression belongs to a single <em>instance</em> rather than to the class:</p>
+<pre class="code" dir="ltr"><code>panel.width = bind(lambda w: w.parent.width // 2)
+</code></pre>
+<p>Dependencies are discovered by running the expression and noting what it read,
+so nothing is ever declared twice and a conditional expression subscribes only
+to the branch it actually took.</p>
+<p>The propagation is push-pull.  A write eagerly walks the graph marking
+dependents stale -- cheap, and it stops at anything already marked -- but
+recomputes nothing.  Values are recomputed lazily on read and memoised, which
+makes the system glitch-free by construction: a diamond-shaped dependency is
+recomputed once, from inputs that are all final, and no observer can catch it
+half updated.  That is the same discipline the event loop uses one layer up,
+where a whole batch of events is dispatched before a single frame is painted.</p>
+<p>Impure reactions -- rescanning a directory when a path changes -- cannot wait
+to be read, so they are <a href="#effect-1"><code>effect()</code></a> nodes: the only eager part of the graph.
+They are queued on write and drained by the application between dispatching a
+batch of events and painting the frame, never during a paint.</p>
+<p>Two rules the rest of the project has to live with:</p>
+<ul>
+<li>An object carrying reactive attributes needs a <code>__dict__</code>, because that is
+where its cells live.  <a href="style.html#style"><code>Style</code></a> and other slotted value
+types therefore cannot host them -- which is right, they are values.</li>
+<li>A collection has to be <em>replaced</em> to count as changed.  Mutating a list in
+place and assigning it back over itself changes nothing observable, because
+the equality guard sees the same object.  Build a new list instead.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="reactiveerror"><code>ReactiveError</code><a class="anchor" href="#reactiveerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReactiveError</span><span class="p">(</span><span class="ne">RuntimeError</span><span class="p">)</span>
+</code></pre>
+<p>The reactive graph was used in a way that cannot be made to work.</p>
+<h3 id="cycleerror"><code>CycleError</code><a class="anchor" href="#cycleerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CycleError</span><span class="p">(</span><span class="n">ReactiveError</span><span class="p">)</span>
+</code></pre>
+<p>A value depends on itself, directly or through other values.</p>
+<h3 id="reactivetypeerror"><code>ReactiveTypeError</code><a class="anchor" href="#reactivetypeerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReactiveTypeError</span><span class="p">(</span><span class="n">ReactiveError</span><span class="p">,</span> <span class="ne">TypeError</span><span class="p">)</span>
+</code></pre>
+<p>A value contradicts the type its attribute was declared with.</p>
+<p>Both bases are deliberate: it is a misuse of the reactive layer, and it
+is a type error, so either <code>except</code> catches it.</p>
+<h3 id="_state"><code>_State</code><a class="anchor" href="#_state" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_State</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">)</span>
+</code></pre>
+<p>How much a cell knows about whether its value is still good.</p>
+<p><code>CHECK</code> is the interesting one: a source further upstream changed, but
+something in between may have absorbed the change by recomputing to an
+equal value, so this cell has to ask before it recomputes.</p>
+<h4 id="_stateclean"><code>_State.CLEAN</code><a class="anchor" href="#_stateclean" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CLEAN</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="_statecheck"><code>_State.CHECK</code><a class="anchor" href="#_statecheck" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">CHECK</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h4 id="_statedirty"><code>_State.DIRTY</code><a class="anchor" href="#_statedirty" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">DIRTY</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<h3 id="_cell"><code>_Cell</code><a class="anchor" href="#_cell" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Cell</span>
+</code></pre>
+<p>One observable value belonging to one object.</p>
+<p>A cell with no <code>compute</code> is a source: it holds whatever was assigned to
+it.  Give it a <code>compute</code> -- at class level with <a href="#computed-1"><code>computed()</code></a>, or per
+instance with <a href="#bind"><code>bind()</code></a> -- and it derives its value instead.  The two
+are deliberately the same object, because attaching a binding to a plain
+attribute at runtime is what markup needs to do.</p>
+<h4 id="_cellwritable"><code>_Cell.writable</code><a class="anchor" href="#_cellwritable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">writable</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Computeds may not assign reactive attributes; effects may.</p>
+<h4 id="_cell__init__"><code>_Cell.__init__()</code><a class="anchor" href="#_cell__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">compute</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="_celllabel"><code>_Cell.label</code><a class="anchor" href="#_celllabel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>How this cell names itself in an error message.</p>
+<h4 id="_cellget"><code>_Cell.get()</code><a class="anchor" href="#_cellget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Return the current value, subscribing whoever is asking.</p>
+<h4 id="_cell_validate"><code>_Cell._validate()</code><a class="anchor" href="#_cell_validate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_validate</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring the value up to date, doing as little work as possible.</p>
+<h4 id="_cellset"><code>_Cell.set()</code><a class="anchor" href="#_cellset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Assign a new value.  Refused while a binding is driving this cell.</p>
+<h4 id="_cellnotify"><code>_Cell.notify()</code><a class="anchor" href="#_cellnotify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">notify</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Mark everything derived from this cell as needing a second look.</p>
+<h4 id="_cellschedule"><code>_Cell.schedule()</code><a class="anchor" href="#_cellschedule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">schedule</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask to be re-run.  Only effects need to; values wait to be read.</p>
+<h4 id="_cellunlink"><code>_Cell.unlink()</code><a class="anchor" href="#_cellunlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unlink</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Detach from the graph, keeping whatever value was last computed.</p>
+<h3 id="effect"><code>Effect</code><a class="anchor" href="#effect" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Effect</span><span class="p">(</span><span class="n">_Cell</span><span class="p">)</span>
+</code></pre>
+<p>A reaction that has to happen whether or not anybody reads a value.</p>
+<p>Effects are the only eager part of the graph.  They are queued when a
+dependency changes and run at a point the application chooses -- between
+dispatching a batch of events and painting the frame -- so the work they
+do, rescanning a directory or clamping a scroll position, never happens in
+the middle of a repaint.</p>
+<h4 id="effectwritable"><code>Effect.writable</code><a class="anchor" href="#effectwritable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">writable</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="effect__init__"><code>Effect.__init__()</code><a class="anchor" href="#effect__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="n">scheduler</span><span class="p">:</span> <span class="n">Scheduler</span><span class="p">)</span>
+</code></pre>
+<h4 id="effectschedule"><code>Effect.schedule()</code><a class="anchor" href="#effectschedule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">schedule</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#_cellschedule"><code>_Cell.schedule</code></a>:</em></p>
+<p>Ask to be re-run.  Only effects need to; values wait to be read.</p>
+<h4 id="effectrun"><code>Effect.run()</code><a class="anchor" href="#effectrun" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Re-run the reaction now, letting any failure reach the caller.</p>
+<h4 id="effectdispose"><code>Effect.dispose()</code><a class="anchor" href="#effectdispose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dispose</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Stop reacting.  Safe to call more than once.</p>
+<h3 id="scheduler"><code>Scheduler</code><a class="anchor" href="#scheduler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Scheduler</span>
+</code></pre>
+<p>Collects effects whose dependencies changed and drains them in order.</p>
+<p>Within one flush effects run in the order they were declared, which is how
+a panel says &quot;clamp the cursor, then clamp the scroll&quot; simply by declaring
+them that way round.  An effect queued by another effect runs in the next
+pass of the same flush, so one batch of events settles completely before
+the frame is composed.</p>
+<h4 id="scheduler__init__"><code>Scheduler.__init__()</code><a class="anchor" href="#scheduler__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">max_passes</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+</code></pre>
+<h4 id="schedulerpending"><code>Scheduler.pending</code><a class="anchor" href="#schedulerpending" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">pending</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if there is queued work waiting for <a href="#schedulerflush"><code>flush()</code></a>.</p>
+<h4 id="scheduleradd"><code>Scheduler.add()</code><a class="anchor" href="#scheduleradd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="n">effect</span><span class="p">:</span> <span class="n">Effect</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Queue <em>effect</em> to run, by its order, and wake the loop.</p>
+<h4 id="schedulerflush"><code>Scheduler.flush()</code><a class="anchor" href="#schedulerflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run every queued effect, and everything they queue in turn.</p>
+<h4 id="schedulerclear"><code>Scheduler.clear()</code><a class="anchor" href="#schedulerclear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Drop queued work without running it.  Tests use this to isolate.</p>
+<h3 id="_unknown"><code>_Unknown</code><a class="anchor" href="#_unknown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Unknown</span>
+</code></pre>
+<p>No type could be determined, which is not the same as no constraint.</p>
+<p><code>Any</code> is an answer -- the author said this attribute takes anything.
+This is the absence of one: an attribute with no annotation, or one whose
+annotation names something that does not exist at run time, such as an
+import made only under <code>TYPE_CHECKING</code>.  Both go unchecked, and a
+consumer that cares about the difference can still tell them apart.</p>
+<h3 id="declaration"><code>Declaration</code><a class="anchor" href="#declaration" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Declaration</span>
+</code></pre>
+<p>What the class-level declarations have in common.</p>
+<p>Public because it is an extension point rather than an implementation
+detail: the markup layer subclasses it to declare an <em>alias</em>, an attribute
+that forwards to one on another widget.  The contract a subclass takes on
+is one method -- <a href="#declarationcell"><code>cell()</code></a> may be overridden to answer for a cell the
+declaration does not own, and every other path here funnels through it, so
+reads, writes, <code>bind()</code>, <code>unbind()</code>, <code>is_bound()</code> and <code>peek()</code>
+follow without being told.  See <em>Aliases</em> in <code>navml/DESIGN.md</code>.</p>
+<p>A declaration is shared by every instance and holds nothing that changes;
+everything mutable lives in the per-instance cell it hands out.  Keeping
+those apart is the whole reason two panels can have different widths.</p>
+<p>It also carries the attribute's <em>declared type</em>, taken from the annotation
+written beside it -- <code>width: int = reactive(0)</code>.  Resolving one costs
+some hundred times what checking a value against it does, so both the type
+and its erased form are worked out once, lazily, and kept.</p>
+<h4 id="declarationname"><code>Declaration.name</code><a class="anchor" href="#declarationname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="declarationequal"><code>Declaration.equal</code><a class="anchor" href="#declarationequal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="declarationdeclaring_class"><code>Declaration.declaring_class</code><a class="anchor" href="#declarationdeclaring_class" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declaring_class</span><span class="p">:</span> <span class="nb">type</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The class whose body this declaration appeared in, kept so the
+annotation written beside it can be found again.</p>
+<h4 id="declarationtype"><code>Declaration.type</code><a class="anchor" href="#declarationtype" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="nb">type</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>The type this attribute was declared with, or <a href="#unknown"><code>UNKNOWN</code></a>.</p>
+<p>Resolved on first ask rather than in <code>__set_name__()</code>, which runs
+while the class body is still being executed -- <code>parent: Widget | None` cannot be evaluated there, because `Widget</code> is precisely what
+is being defined.</p>
+<h4 id="declarationcheck"><code>Declaration.check</code><a class="anchor" href="#declarationcheck" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">check</span><span class="p">:</span> <span class="n">Any</span>
+</code></pre>
+<p>The declared type as <code>isinstance()</code> takes it, or <code>None</code>.</p>
+<h4 id="declaration_resolve_type"><code>Declaration._resolve_type()</code><a class="anchor" href="#declaration_resolve_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_resolve_type</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The annotation written beside this declaration.</p>
+<p>The search starts at the class that declared the attribute and walks
+its bases, so a subclass that re-declares an attribute without
+annotating it inherits the type rather than losing it -- the same way
+attribute lookup itself behaves.</p>
+<h4 id="declarationverify"><code>Declaration.verify()</code><a class="anchor" href="#declarationverify" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">verify</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Raise if <em>value</em> contradicts the type this attribute declares.</p>
+<p>Silent for an attribute that declared nothing to contradict: no
+annotation, one that names something absent at run time, or <code>Any</code>.
+Opting out is therefore the same act as never opting in, which is why
+there is no flag for it.</p>
+<h4 id="declarationcell"><code>Declaration.cell()</code><a class="anchor" href="#declarationcell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cell</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">_Cell</span>
+</code></pre>
+<p>The cell holding this declaration's value on <em>obj</em>, made on first use.</p>
+<h4 id="declarationmake"><code>Declaration.make()</code><a class="anchor" href="#declarationmake" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">make</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">_Cell</span>
+</code></pre>
+<p>A new cell for <em>obj</em>; each kind of declaration makes its own.</p>
+<h3 id="reactive"><code>Reactive</code><a class="anchor" href="#reactive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Reactive</span><span class="p">(</span><span class="n">Declaration</span><span class="p">,</span> <span class="n">Generic</span><span class="p">[</span><span class="n">T</span><span class="p">])</span>
+</code></pre>
+<p>An attribute that reports its reads and its writes.</p>
+<p>A write is checked against the type the attribute was declared with, and
+<a href="#reactivetypeerror"><code>ReactiveTypeError</code></a> refuses one that contradicts it.  The check
+guards the boundary where a value enters the graph from outside, so an
+attribute that declared no type takes anything -- see <a href="#declarationverify"><code>verify()</code></a> --
+and a value a bound expression <em>computed</em> is not checked at all, since it
+was derived from values that were.</p>
+<h4 id="reactive__init__"><code>Reactive.__init__()</code><a class="anchor" href="#reactive__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">default</span><span class="p">:</span> <span class="n">T</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">factory</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">T</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">T</span><span class="p">,</span> <span class="n">T</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="reactivemake"><code>Reactive.make()</code><a class="anchor" href="#reactivemake" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">make</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">_Cell</span>
+</code></pre>
+<p>A cell holding the default (or the factory's fresh value) for <em>obj</em>.</p>
+<h4 id="reactive_bind"><code>Reactive._bind()</code><a class="anchor" href="#reactive_bind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_bind</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Drive this attribute from <em>binding</em>'s expression from now on.</p>
+<p>The expression is not run here and what it will produce is unknown, so
+there is nothing to check; neither is the value it later computes.</p>
+<h3 id="computed"><code>Computed</code><a class="anchor" href="#computed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Computed</span><span class="p">(</span><span class="n">Declaration</span><span class="p">,</span> <span class="n">Generic</span><span class="p">[</span><span class="n">T</span><span class="p">])</span>
+</code></pre>
+<p>An attribute derived from other reactive attributes.</p>
+<h4 id="computed__init__"><code>Computed.__init__()</code><a class="anchor" href="#computed__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">T</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">T</span><span class="p">,</span> <span class="n">T</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="computedmake"><code>Computed.make()</code><a class="anchor" href="#computedmake" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">make</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">_Cell</span>
+</code></pre>
+<p>A cell that computes its value from the function on <em>obj</em>.</p>
+<h3 id="binding"><code>Binding</code><a class="anchor" href="#binding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Binding</span>
+</code></pre>
+<p>An expression on its way to a reactive attribute.</p>
+<p>Assigning one is how a binding is installed: the descriptor recognises it
+and drives the attribute from the expression instead of storing it as a
+value.  Assigned to anything that is not reactive there is no descriptor
+to notice, so it is simply stored -- which is what its repr is written to
+make obvious.</p>
+<h4 id="binding__init__"><code>Binding.__init__()</code><a class="anchor" href="#binding__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">expression</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">yielding</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="bindingowned_by"><code>Binding.owned_by()</code><a class="anchor" href="#bindingowned_by" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">owned_by</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Binding</span>
+</code></pre>
+<p>A copy whose expression is always called with <em>owner</em>.</p>
+<p><code>bind()</code>'s convention is that an expression's one argument is the
+object that owns the attribute, and there is one place where those two
+are not the same object: an attribute that <em>forwards</em> to another
+widget's.  The expression was written against the forwarding object
+and would otherwise be handed the target -- which usually has an
+attribute of that name too, so nothing raises and the wrong number is
+computed for ever.  That is the worst shape a binding failure takes,
+which is why the copy is navkit's to hand out rather than something
+each caller improvises.</p>
+<p>The expression is lifted into a local first: closing over <code>self</code>
+while the caller rebinds the name on the same line gives a wrapper
+that finds itself at call time and recurses.  <code>equal</code> comes along,
+because the copy replaces the original at the cell.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_equal"><code>_equal()</code><a class="anchor" href="#_equal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_equal</span><span class="p">(</span><span class="n">old</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">new</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if replacing <em>old</em> with <em>new</em> changes nothing observable.</p>
+<p>Identity is checked first, which is also why a list mutated in place and
+then assigned back looks unchanged; pass <code>equal=</code> if a type needs other
+treatment.  A comparison that refuses to produce a bool counts as a
+change, because guessing the other way loses updates silently.</p>
+<h3 id="untracked"><code>untracked()</code><a class="anchor" href="#untracked" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">untracked</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>Read reactive attributes without subscribing to them.</p>
+<p>Nests: the marker is pushed and popped like any other frame, so a tracked
+computation resumes tracking once the region ends.  It grants no licence
+to write -- a computed is still pure inside one.</p>
+<h3 id="_reader"><code>_reader()</code><a class="anchor" href="#_reader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reader</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">_Cell</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The cell a read should be attributed to, if any.</p>
+<h3 id="_check_writable"><code>_check_writable()</code><a class="anchor" href="#_check_writable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_check_writable</span><span class="p">(</span><span class="n">cell</span><span class="p">:</span> <span class="n">_Cell</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Refuse a write made from inside a computed.</p>
+<p>Computeds have to be pure: they are recomputed at unpredictable moments,
+including in the middle of composing a frame, so a computed that assigns
+would turn painting into a source of state changes.  Effects exist for
+exactly that job and are allowed to write.</p>
+<h3 id="flush_effects"><code>flush_effects()</code><a class="anchor" href="#flush_effects" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush_effects</span><span class="p">(</span><span class="n">scheduler</span><span class="p">:</span> <span class="n">Scheduler</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run every effect waiting to react.</p>
+<h3 id="_store"><code>_store()</code><a class="anchor" href="#_store" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_store</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The <code>__dict__</code> of <em>obj</em>, with a better error when there is none.</p>
+<h3 id="_cells"><code>_cells()</code><a class="anchor" href="#_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cells</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">_Cell</span><span class="p">]</span>
+</code></pre>
+<p>The cell store belonging to <em>obj</em>, created on first use.</p>
+<h3 id="_resolve_annotation"><code>_resolve_annotation()</code><a class="anchor" href="#_resolve_annotation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_resolve_annotation</span><span class="p">(</span><span class="n">raw</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">local</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>One annotation, resolved, or <a href="#unknown"><code>UNKNOWN</code></a> if it cannot be.</p>
+<p>Resolved <em>one at a time</em> and never through <code>typing.get_type_hints()</code>,
+which is all-or-nothing: a single name it cannot see -- <code>Widget</code>'s
+<code>_application</code>, whose <code>Application</code> is imported only under
+<code>TYPE_CHECKING</code> to break a cycle -- would take every other annotation
+on the class down with it.</p>
+<p><em>local</em> carries the class being defined, because <code>from __future__ import annotations` turns `parent: Widget | None</code> into a string that has to be
+evaluated, and the module global may not be bound yet when it is.</p>
+<h3 id="runtime_type"><code>runtime_type()</code><a class="anchor" href="#runtime_type" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">runtime_type</span><span class="p">(</span><span class="n">annotation</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>What <code>isinstance()</code> can be given for <em>annotation</em>, or <code>None</code>.</p>
+<p><code>None</code> means &quot;nothing to check&quot; -- <a href="#unknown"><code>UNKNOWN</code></a>, <code>Any</code>, or a form
+too clever to erase.  Everything else comes back as a type or a tuple of
+them, which is what <code>isinstance</code> takes.</p>
+<p>The erasure is deliberately shallow.  <code>frozenset[str]</code> becomes
+<code>frozenset</code>: the container is checked and the elements are not, because
+checking them would mean walking every collection on every write.  A union
+becomes the tuple of its arms, so <code>Stylesheet | None</code> accepts both --
+note that the arms are erased individually rather than the union being
+handed to <code>isinstance</code> whole, which works for <code>X | Y</code> but not for
+<code>Optional[X]</code> or for a union with a parameterised arm.</p>
+<h3 id="_type_name"><code>_type_name()</code><a class="anchor" href="#_type_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_type_name</span><span class="p">(</span><span class="n">annotation</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>How a declared type names itself in an error message.</p>
+<h3 id="reactive-1"><code>reactive()</code><a class="anchor" href="#reactive-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reactive</span><span class="p">(</span><span class="n">default</span><span class="p">:</span> <span class="n">T</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">factory</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">T</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">T</span><span class="p">,</span> <span class="n">T</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Declare an observable attribute.</p>
+<p>Give <em>factory</em> rather than <em>default</em> for a mutable value, so instances do
+not end up sharing one.  <em>equal</em> decides what counts as a change; the
+default compares with <code>==</code> and treats an unchanged value as no event.</p>
+<h3 id="computed-1"><code>computed()</code><a class="anchor" href="#computed-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">computed</span><span class="p">(</span><span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">T</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">T</span><span class="p">,</span> <span class="n">T</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Declare an attribute derived from others, as a decorator or a call.</p>
+<p>The expression must be pure: it is re-run whenever something it read has
+changed and somebody asks for the result, which may be in the middle of
+painting a frame.</p>
+<h3 id="declarations"><code>declarations()</code><a class="anchor" href="#declarations" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">declarations</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Declaration</span><span class="p">]</span>
+</code></pre>
+<p>Every reactive attribute <em>cls</em> declares, inherited ones included.</p>
+<p>Maps each name to its declaration rather than returning bare names, which
+is what tells a <a href="#reactive"><code>Reactive</code></a> and a <a href="#computed"><code>Computed</code></a> apart:</p>
+<pre class="code" dir="ltr"><code>writable = {n for n, d in declarations(cls).items()
+            if not isinstance(d, Computed)}
+</code></pre>
+<p>A code generator needs both, and for opposite reasons: a reactive
+attribute is one markup may bind, and a computed one is one it may <em>not</em>,
+because <code>Computed.__set__()</code> refuses a binding.  Reporting only the
+first would leave the second to fail at the first paint instead of when
+the document is compiled.</p>
+<p>An override wins over the declaration it shadows, exactly as attribute
+lookup does: <code>cls.__mro__</code> runs most-derived first and the first name
+seen is the one kept.</p>
+<p>Distinct from <a href="widget.html#widgetstyle_declarations"><code>navkit.widget.Widget.style_declarations</code></a>, which
+holds the <em>stylesheet</em> declarations that cascaded onto one widget.  That
+property carries the longer name because of this function: one is the
+reactive surface a class declares, the other is what a sheet said about
+an instance.</p>
+<h3 id="_declaration"><code>_declaration()</code><a class="anchor" href="#_declaration" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_declaration</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">attribute</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Declaration</span>
+</code></pre>
+<p>The declaration <em>attribute</em> refers to, checked against <em>obj</em>'s class.</p>
+<p>The attribute is named by the class attribute itself -- <code>Widget.width</code>,
+which is the declaration object -- rather than by a string, so the editor
+can complete it and a rename carries it along.</p>
+<h3 id="_bindable"><code>_bindable()</code><a class="anchor" href="#_bindable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_bindable</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">attribute</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Declaration</span>
+</code></pre>
+<p>The declaration <em>attribute</em> refers to, refusing a computed.</p>
+<p>A computed is never <em>bound</em> in the sense <a href="#unbind"><code>unbind()</code></a> and
+<a href="#is_bound"><code>is_bound()</code></a> ask about.  Its cell carries a <code>compute</code> because that
+is what a computed is, not because an expression was assigned to this one
+instance -- so <code>is_bound</code> would answer True for every computed ever
+declared, and <code>unbind</code> would unlink the cell and leave it frozen at
+whatever it last returned, deaf to its sources for good.</p>
+<p>The check is against <code>Computed</code> rather than for <code>Reactive</code>, so that a
+declaration subclassed outside this module -- which is what the markup
+layer does, see <code>navkit/DESIGN.md</code> -- is still bindable.</p>
+<h3 id="bind"><code>bind()</code><a class="anchor" href="#bind" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bind</span><span class="p">(</span><span class="n">expression</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">equal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">yielding</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>An expression for a reactive attribute to follow, assigned to it:</p>
+<pre class="code" dir="ltr"><code>widget.width = bind(lambda w: w.parent.width // 2)
+</code></pre>
+<p>This is the per-instance half of the system, and the one markup compiles
+to: <code>width: parent.width // 2</code> becomes a binding on that one widget, not
+a declaration on its class.  The expression is called with the object that
+owns the attribute and is not run until the value is read.</p>
+<p>Assigning another one replaces the expression, but a plain value while a
+binding is live is an error rather than a silent override -- call
+<a href="#unbind"><code>unbind()</code></a> to take the attribute back by hand.</p>
+<p>A <em>yielding</em> binding is the exception: a default rather than a rule, which
+an assigned value replaces.  Markup's translated captions are bound that
+way -- <code>text: &quot;Cancel&quot;</code> follows the language, and a handler that sets
+the button's text to something else simply has.</p>
+<h3 id="unbind"><code>unbind()</code><a class="anchor" href="#unbind" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unbind</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">attribute</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Detach the binding on <em>attribute</em>, keeping the value it last produced.</p>
+<h3 id="is_bound"><code>is_bound()</code><a class="anchor" href="#is_bound" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_bound</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">attribute</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>True if <em>attribute</em> currently derives its value from an expression.</p>
+<h3 id="peek"><code>peek()</code><a class="anchor" href="#peek" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">peek</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">attribute</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Read <em>attribute</em> without subscribing to it.</p>
+<p>What an effect uses to look at the value it is about to assign, so that
+assigning does not wake it up again.</p>
+<h3 id="effect-1"><code>effect()</code><a class="anchor" href="#effect-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">effect</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">immediate</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">scheduler</span><span class="p">:</span> <span class="n">Scheduler</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Effect</span>
+</code></pre>
+<p>React to changes with something a computed is not allowed to do.</p>
+<p><em>function</em> is called with <em>obj</em> and may assign reactive attributes, read
+the filesystem, or anything else with a side effect.  It runs once now --
+which is also how its dependencies are discovered -- and afterwards
+whenever one of them changes, at the next flush rather than immediately.</p>
+<p>The returned handle can be disposed; until then the effect lives exactly
+as long as <em>obj</em> does.</p>
+<h3 id="dispose_effects"><code>dispose_effects()</code><a class="anchor" href="#dispose_effects" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dispose_effects</span><span class="p">(</span><span class="n">obj</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Stop every effect registered on <em>obj</em>.  Returns how many there were.</p>
+<p>The counterpart of calling <a href="#effect-1"><code>effect()</code></a> without keeping the handle.  An
+effect is eager, so one whose expression stops making sense -- a widget
+reading <code>self.parent.width</code> after it was detached -- does not wait to be
+read before it fails: it is queued by the very write that broke it and
+raises at the next flush.  Disposing them is how an owner that is going
+out of use stops that, and it is what
+<a href="widget.html#widgetremove"><code>navkit.widget.Widget.remove()</code></a> does on its way out.</p>
+<p>The list is cleared as well as disposed, so an owner that is put back to
+work registers a fresh set rather than accumulating dead ones.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="t"><code>T</code><a class="anchor" href="#t" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">T</span> <span class="o">=</span> <span class="n">TypeVar</span><span class="p">(</span><span class="s1">'T'</span><span class="p">)</span>
+</code></pre>
+<h3 id="_cells-1"><code>_CELLS</code><a class="anchor" href="#_cells-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CELLS</span> <span class="o">=</span> <span class="s1">'_reactive_cells'</span>
+</code></pre>
+<p>Where an object's cells live in its <code>__dict__</code>.</p>
+<h3 id="_effects"><code>_EFFECTS</code><a class="anchor" href="#_effects" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_EFFECTS</span> <span class="o">=</span> <span class="s1">'_reactive_effects'</span>
+</code></pre>
+<p>Where an object's effects live, so they last exactly as long as it does.</p>
+<h3 id="_order"><code>_order</code><a class="anchor" href="#_order" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_order</span> <span class="o">=</span> <span class="n">itertools</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+</code></pre>
+<p>Hands out the declaration order that decides how a flush is sequenced.</p>
+<h3 id="_stack"><code>_stack</code><a class="anchor" href="#_stack" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_stack</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Cell</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>The cells currently being computed, innermost last.  <code>None</code> marks an
+<a href="#untracked"><code>untracked()</code></a> region, which hides the frames below it from reads.</p>
+<h3 id="scheduler-1"><code>SCHEDULER</code><a class="anchor" href="#scheduler-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCHEDULER</span> <span class="o">=</span> <span class="n">Scheduler</span><span class="p">()</span>
+</code></pre>
+<p>The scheduler effects use unless they are given another one.  The
+application drains this between dispatching events and painting.</p>
+<h3 id="unknown"><code>UNKNOWN</code><a class="anchor" href="#unknown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UNKNOWN</span> <span class="o">=</span> <span class="n">_Unknown</span><span class="p">()</span>
+</code></pre>
+<p>See <a href="#_unknown"><code>_Unknown</code></a>.</p>
+<h3 id="_missing"><code>_MISSING</code><a class="anchor" href="#_missing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MISSING</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="nb">object</span><span class="p">()</span>
+</code></pre>
+<p>&quot;Not asked yet&quot;, distinct from every answer including <code>None</code>.</p>
+<h3 id="_declaration-1"><code>_Declaration</code><a class="anchor" href="#_declaration-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_Declaration</span> <span class="o">=</span> <span class="n">Declaration</span>
+</code></pre>
+<p>The name this was called before it was an extension point.  Kept because
+the expression-compiler prototype in <code>navml/DESIGN.md</code> imports it.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="process.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="screen.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/reactive.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

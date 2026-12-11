@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.generator - Navigator</title>
+<meta name="description" content="Source: navml/generator.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/generator.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.generator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="generator.html" aria-current="page">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.generator</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/generator.py" rel="noopener" class="external"><code>navml/generator.py</code></a></p>
+<p>Emitting the Python a document becomes.</p>
+<p>The second half of the toolchain.  Everything a document can get wrong has been
+said by the time this module runs -- <a href="parser.html"><code>navml.parser</code></a> refused what a document
+could fail on its own and <a href="checks.html"><code>navml.checks</code></a> refused the rest -- so nothing
+here validates anything.  It writes.</p>
+<p><strong>The file is written through</strong> <a href="coder.html#coder"><code>navml.coder.Coder</code></a> <strong>rather than built
+as a syntax tree and unparsed.</strong>  A tree carries no comments, and comments are
+load-bearing here: every emitted line ends in a trailing <code># button.nml:12</code>,
+which is the whole of the source map, and a <code>#:</code> run above a declaration in
+the markup is re-emitted above the declaration in the Python.  <code>ast.unparse</code>
+is still what turns a document's expressions into source, one fragment at a
+time, through <a href="expression.html"><code>navml.expression</code></a>; the frame around them is lines.</p>
+<p><strong>The tree is built inline in <code>__init__</code>, and every widget is constructed
+before any property is installed.</strong>  Inline because a shared <code>_build()</code> would
+be overridden by a derived component's, so the base's children would never be
+built and the derived one's would be built twice.  Construct-first because
+<a href="../navkit/widget.html#widgetadd"><code>navkit.widget.Widget.add()</code></a> lays out and mounts a child the moment it joins
+a tree that is already mounted, so a widget can be asked for a value before a
+sibling named further down the document exists.</p>
+<p>The one thing the emitter decides for itself is the source map, and <em>Source
+mapping</em> in <code>navml/DESIGN.md</code> records why it is a comment rather than a
+<code>linecache</code> entry under a <code>.nml</code> filename: <code>button_nml.py</code> is a real
+tracked file, so a traceback names it for free and every tool that reads Python
+follows.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="_line"><code>_Line</code><a class="anchor" href="#_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Line</span>
+</code></pre>
+<p>One emitted statement, the markup line it came from, and its indent.</p>
+<p><em>indent</em> is an offset from whatever block the line is written into, which
+is how a handler body sits inside its own <code>async def</code> and how a binding
+too long for one line wraps.</p>
+<h4 id="_linecode"><code>_Line.code</code><a class="anchor" href="#_linecode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">code</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_lineline"><code>_Line.line</code><a class="anchor" href="#_lineline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_lineindent"><code>_Line.indent</code><a class="anchor" href="#_lineindent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">indent</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="_build"><code>_Build</code><a class="anchor" href="#_build" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Build</span>
+</code></pre>
+<p>What the walk collects, before anything is written.</p>
+<h4 id="_buildresolved"><code>_Build.resolved</code><a class="anchor" href="#_buildresolved" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">resolved</span><span class="p">:</span> <span class="n">Resolved</span>
+</code></pre>
+<h4 id="_buildneeds"><code>_Build.needs</code><a class="anchor" href="#_buildneeds" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">needs</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="p">{</span><span class="s1">'_Any'</span><span class="p">,</span> <span class="s1">'_Component'</span><span class="p">})</span>
+</code></pre>
+<h4 id="_buildevents"><code>_Build.events</code><a class="anchor" href="#_buildevents" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">EventDecl</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_builddeclarations"><code>_Build.declarations</code><a class="anchor" href="#_builddeclarations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declarations</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildids"><code>_Build.ids</code><a class="anchor" href="#_buildids" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ids</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildstubs"><code>_Build.stubs</code><a class="anchor" href="#_buildstubs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">stubs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildconstruct"><code>_Build.construct</code><a class="anchor" href="#_buildconstruct" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">construct</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildinstall"><code>_Build.install</code><a class="anchor" href="#_buildinstall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">install</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildcounter"><code>_Build.counter</code><a class="anchor" href="#_buildcounter" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">counter</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="_buildlocals"><code>_Build.locals</code><a class="anchor" href="#_buildlocals" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">locals</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="_buildneeding"><code>_Build.needing()</code><a class="anchor" href="#_buildneeding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">needing</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="generate"><code>generate()</code><a class="anchor" href="#generate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">generate</span><span class="p">(</span><span class="n">resolved</span><span class="p">:</span> <span class="n">Resolved</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The whole of <code>&lt;stem&gt;_nml.py</code>, as text.</p>
+<h3 id="_collect_lines"><code>_collect_lines()</code><a class="anchor" href="#_collect_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_lines</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The property, style and handler lines of one block.</p>
+<h3 id="_collect_once"><code>_collect_once()</code><a class="anchor" href="#_collect_once" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_once</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">prop</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>name = expression</code>: evaluated once, here, and assigned unbound.</p>
+<p>Compiled the way a handler body is, with the widget's own names read
+through <em>owner</em> itself rather than a lambda's argument, so the line is a
+plain assignment a later write from Python is free to replace.  A caption
+is translated into the language of the moment the widget was built.</p>
+<h3 id="command_handler"><code>command_handler()</code><a class="anchor" href="#command_handler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_handler</span><span class="p">(</span><span class="n">resolved</span><span class="p">:</span> <span class="n">Resolved</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The command class a <code>commands:</code> line names, evaluated as the class
+body will, and the handler navkit delivers it to: <code>(name, on_name)</code>.</p>
+<h3 id="_write_commands"><code>_write_commands()</code><a class="anchor" href="#_write_commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_commands</span><span class="p">(</span><span class="n">coder</span><span class="p">:</span> <span class="n">Coder</span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">table</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Each line a handler method; <code>enabled</code>/<code>checked</code> lines become the
+branches of an <code>enables</code>/<code>checks</code> override that asks <code>super()</code> for
+every other command.</p>
+<h3 id="_followable"><code>_followable()</code><a class="anchor" href="#_followable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_followable</span><span class="p">(</span><span class="n">resolved</span><span class="p">:</span> <span class="n">Resolved</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>name</em> on <em>block</em> is reactive, so a binding to it is followed.</p>
+<h3 id="_assignment"><code>_assignment()</code><a class="anchor" href="#_assignment" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_assignment</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">compiled</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]</span>
+</code></pre>
+<p><code>target = value</code>, wrapped at the binding's bracket when it is long.</p>
+<p>Wrapping has to be decided here rather than left to a formatter, because
+<code>navml build --check</code> compares the text: a rule nobody applies twice the
+same way would report drift on every run.</p>
+<h3 id="_collect_handler"><code>_collect_handler()</code><a class="anchor" href="#_collect_handler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_handler</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">handler</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A handler is a one-statement <code>async def</code> closing over its widget.</p>
+<p>Not a lambda, because the commonest body is an assignment and a lambda
+cannot hold one; not a method, because a derived component's would shadow
+its base's by the same naming rule.  The <code>return True</code> is the generator's:
+a markup handler always consumes.</p>
+<h3 id="_collect_stubs"><code>_collect_stubs()</code><a class="anchor" href="#_collect_stubs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_stubs</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>One handler per event this child declares it emits.</p>
+<p>Bubbling says <em>a click happened</em>; it cannot say <em>which child</em>.  The
+component never asks -- the name it is called by is the answer, composed
+from the <code>id:</code> line and the handler navkit derives from the event class.
+An explicit markup line for the same event suppresses the convention,
+because both would assign to the same attribute.</p>
+<h3 id="_collect_declaration"><code>_collect_declaration()</code><a class="anchor" href="#_collect_declaration" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_declaration</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">declaration</span><span class="p">,</span> <span class="n">install</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>One root-block directive, and where each kind of it lands.</p>
+<p>An <code>event</code> is the one that does not land in the class body at all: the
+class it declares goes above the component, and only its <code>emits</code> entry
+joins the body.</p>
+<h3 id="_collect_property"><code>_collect_property()</code><a class="anchor" href="#_collect_property" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_collect_property</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">declaration</span><span class="p">:</span> <span class="n">PropertyDecl</span><span class="p">,</span> <span class="n">install</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Where a <code>property</code> line lands, which is one of three places.</p>
+<p>A literal is a default.  An expression that reads nothing reactive is a
+<code>factory</code>, so that two instances do not share one mutable value.  An
+expression that reads something is a binding, and a binding belongs to an
+instance -- so the class body gets an empty declaration and <code>__init__</code>
+gets the expression.</p>
+<h3 id="_write_gap"><code>_write_gap()</code><a class="anchor" href="#_write_gap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_gap</span><span class="p">(</span><span class="n">coder</span><span class="p">:</span> <span class="n">Coder</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Two blank lines, which is what separates two top-level definitions.</p>
+<h3 id="_write_imports"><code>_write_imports()</code><a class="anchor" href="#_write_imports" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_imports</span><span class="p">(</span><span class="n">coder</span><span class="p">:</span> <span class="n">Coder</span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The generator's own imports, then the document's, verbatim.</p>
+<h3 id="_import_order"><code>_import_order()</code><a class="anchor" href="#_import_order" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_import_order</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>stdlib, then navkit, then navml -- the order the repository writes.</p>
+<h3 id="_write_docstring"><code>_write_docstring()</code><a class="anchor" href="#_write_docstring" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_docstring</span><span class="p">(</span><span class="n">coder</span><span class="p">:</span> <span class="n">Coder</span><span class="p">,</span> <span class="n">indent</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A <code>#:</code> run above a head, re-emitted as the class's docstring.</p>
+<p>One line stays one line; a run becomes a summary, a blank line and the
+rest, which is the shape every docstring in this repository already has.</p>
+<h3 id="_bases"><code>_bases()</code><a class="anchor" href="#_bases" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_bases</span><span class="p">(</span><span class="n">resolved</span><span class="p">:</span> <span class="n">Resolved</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>_Component</code> is appended to whatever the document declared.</p>
+<p>Unconditionally, so that a component derived from a <em>Python-only</em> widget
+still stops <code>Widget.layout</code> cascading into the children the markup placed.</p>
+<h3 id="_owner"><code>_owner()</code><a class="anchor" href="#_owner" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_owner</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Block</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The expression naming <em>block</em>'s widget inside the generated <code>__init__</code>.</p>
+<p>An id becomes an attribute of the component; anything else becomes a local
+that dies when the constructor returns, which is all the anonymity rule is.</p>
+<h3 id="_literal_annotation"><code>_literal_annotation()</code><a class="anchor" href="#_literal_annotation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_literal_annotation</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>text: str = _reactive(&quot;&quot;)</code> -- the type the literal already is.</p>
+<p>Only for a literal, and only for the handful of builtins whose name is
+always in scope.  A declaration with no annotation is unchecked, which is
+the right default rather than a gap.</p>
+<h3 id="_alias_annotation"><code>_alias_annotation()</code><a class="anchor" href="#_alias_annotation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_alias_annotation</span><span class="p">(</span><span class="n">build</span><span class="p">:</span> <span class="n">_Build</span><span class="p">,</span> <span class="n">declaration</span><span class="p">:</span> <span class="n">AliasDecl</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The target's declared type, where the generated module can name it.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="marker"><code>MARKER</code><a class="anchor" href="#marker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MARKER</span> <span class="o">=</span> <span class="s1">'# navml: generated'</span>
+</code></pre>
+<p>The first line of every file this module writes, and what <code>navml build</code>
+looks for before it is willing to overwrite one.</p>
+<h3 id="_width"><code>_WIDTH</code><a class="anchor" href="#_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_WIDTH</span> <span class="o">=</span> <span class="mi">79</span>
+</code></pre>
+<p>Where an emitted statement wraps.  The <em>code</em> is held to it; the trailing
+source-map comment is allowed to overhang, because wrapping a line to make
+room for a comment about it would be the tail wagging the dog.</p>
+<h3 id="_body"><code>_BODY</code><a class="anchor" href="#_body" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BODY</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>The indent every statement in the generated <code>__init__</code> carries, counted in
+characters, so that the wrap above measures the line as it will be written.</p>
+<h3 id="_imports"><code>_IMPORTS</code><a class="anchor" href="#_imports" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_IMPORTS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'_Any'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'typing'</span><span class="p">,</span> <span class="s1">'Any'</span><span class="p">),</span> <span class="s1">'_dataclass'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'dataclasses'</span><span class="p">,</span> <span class="s1">'dataclass'</span><span class="p">),</span> <span class="s1">'_Eve...</span>
+</code></pre>
+<p>What the generated module imports for itself, by the reason it needs it.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="fuzzy.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="history.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/generator.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

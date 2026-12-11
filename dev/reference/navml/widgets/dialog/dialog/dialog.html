@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.dialog.dialog.dialog - Navigator</title>
+<meta name="description" content="Source: navml/widgets/dialog/dialog/dialog.py, dialog.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/dialog/dialog/dialog.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.dialog.dialog.dialog</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button/index.html">button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button_row/index.html">button_row</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../check_boxes/index.html">check_boxes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_field/index.html">choice_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_line/index.html">choice_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../cluster/index.html">cluster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../color_selector/index.html">color_selector</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../control/index.html">control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_button/index.html">date_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_field/index.html">date_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="dialog.html" aria-current="page">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../drop_down/index.html">drop_down</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../field/index.html">field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_dialog/index.html">file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_list/index.html">file_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../group_box/index.html">group_box</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../hex_line/index.html">hex_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../history/index.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../input_line/index.html">input_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../label/index.html">label</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../list_viewer/index.html">list_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_field/index.html">masked_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_line/index.html">masked_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../modal/index.html">modal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../radio_buttons/index.html">radio_buttons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../scroll_bar/index.html">scroll_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../static_text/index.html">static_text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../tab_page/index.html">tab_page</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../tab_view/index.html">tab_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_button/index.html">time_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_field/index.html">time_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../tree_view/index.html">tree_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.dialog.dialog.dialog</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/dialog/dialog/dialog.py" rel="noopener" class="external"><code>navml/widgets/dialog/dialog/dialog.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/dialog/dialog/dialog.nml" rel="noopener" class="external"><code>dialog.nml</code></a></p>
+<p>The handlers behind <code>dialog.nml</code>.</p>
+<p>Two things worth reading this file for.</p>
+<p><strong>Which child spoke is never asked.</strong>  The generated half wires each id'd
+child to an <code>on_&lt;id&gt;_&lt;event&gt;</code> method, so the question is answered by the
+time this file runs -- see <em>Which child it was is a question the generator
+answers</em> in <code>navml/DESIGN.md</code>.  <code>ok</code> and <code>cancel</code> each override their
+stub; a button a later revision adds without one falls through to this
+class's own <code>on_click</code>, which is still reached and still free to catch it.</p>
+<p><strong>A handler starts a dialog; it does not wait for one.</strong>  <code>execute()</code> is a
+coroutine that returns when the dialog closes, and it must be started with
+<code>Application.spawn</code> rather than awaited from inside a handler.
+<code>_main_loop</code> awaits <code>_handle</code> and only then paints, so a handler that
+waits is holding the event queue's only consumer: the dialog is never drawn,
+the key that would dismiss it is never dispatched, and the terminal is frozen
+with the old frame on it.  Measured, not reasoned -- and <code>execute()</code>
+refuses outright rather than hanging, because a diagnosable error at the call
+site is worth three lines.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="dialog"><code>Dialog</code><a class="anchor" href="#dialog" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Dialog</span><span class="p">(</span><span class="n">Modal</span><span class="p">)</span>
+</code></pre>
+<p>A modal window with an OK and a Cancel, and an answer.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/dialog/dialog/dialog.nml" rel="noopener" class="external"><code>dialog.nml</code></a></p>
+<h4 id="dialogbuttons"><code>Dialog.buttons</code><a class="anchor" href="#dialogbuttons" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">buttons</span><span class="p">:</span> <span class="s2">"ok-cancel"</span>
+</code></pre>
+<p><code>ok</code>, <code>ok-cancel</code>, <code>ok-cancel-help</code>, <code>yes-no-cancel</code>
+(<code>mfYesNoCancel</code>, OK captioned <em>Yes</em>) or <code>yes-no</code> (<code>mfYesButton + mfNoButton`, the same without Cancel; Esc still answers `None</code>) --
+or <code>none</code>, for a dialog that places buttons of its own, in a
+<code>ButtonRow</code> or by hand, and wants no row of this one's.  Which buttons is a
+<em>visibility</em> question, because markup has no conditional and needs
+none: all four are declared and a hidden one is already out of the
+tab order, out of the shortcut walk and out of the paint.</p>
+<h4 id="dialogprompt"><code>Dialog.prompt</code><a class="anchor" href="#dialogprompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">prompt</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>The line of text above the buttons.</p>
+<h4 id="dialogbuttons_row"><code>Dialog.buttons_row</code><a class="anchor" href="#dialogbuttons_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">buttons_row</span><span class="p">:</span> <span class="p">(</span><span class="n">ok</span><span class="p">,</span> <span class="n">no</span><span class="p">,</span> <span class="n">cancel</span><span class="p">,</span> <span class="n">info</span><span class="p">)</span>
+</code></pre>
+<p>This dialog's own buttons, left to right: last in the tab order and
+last to answer an Alt+letter.  A derived document lists its own --
+<code>buttons_row: (pick, abandon)</code> -- in one place.</p>
+<h4 id="dialogclose_on_outside_click"><code>Dialog.close_on_outside_click</code><a class="anchor" href="#dialogclose_on_outside_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">close_on_outside_click</span><span class="p">:</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether a click outside the dialog cancels it, as Esc does.  Off,
+because a dialog usually holds the user's work and a stray click must
+not cost it; a small one that is opened from another dialog -- and is
+cheap to open again -- says yes in its own document.</p>
+<h4 id="dialogresult"><code>Dialog.result</code><a class="anchor" href="#dialogresult" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">result</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>What OK meant, readable while the dialog is still up.  A <em>state</em>, so
+reactive; <a href="#dialogexecute"><code>execute()</code></a>'s return value is this at the moment it
+closed, and <code>None</code> means cancelled.</p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>message</code>: <code>StaticText</code></li>
+<li><code>row</code>: <code>ButtonRow</code> -- The buttons, centred as a row. Each is 11 columns -- nine of face, two of bracket, one of shadow -- with two between, and a hidden one gives up its slot, so two stay centred as well as three do.</li>
+<li><code>ok</code>: <code>Button</code></li>
+<li><code>no</code>: <code>Button</code> -- <em>No</em> answers False, where Cancel answers None.</li>
+<li><code>cancel</code>: <code>Button</code></li>
+<li><code>info</code>: <code>Button</code> -- Routed by an explicit line, because <a href="#dialogshow_info"><code>show_info()</code></a> is named for what the dialog <em>does</em> rather than for what happened to it -- the escape hatch from the <code>on_&lt;id&gt;_&lt;event&gt;</code> convention, and the third of the three ways a child's event reaches this component's Python half.</li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>escape</code></td>
+<td><code>Cancel</code></td>
+</tr>
+<tr>
+<td><code>enter</code></td>
+<td><code>Default</code></td>
+</tr>
+<tr>
+<td><code>tab</code></td>
+<td><code>SelectNext</code></td>
+</tr>
+<tr>
+<td><code>shift+tab</code></td>
+<td><code>SelectPrevious</code></td>
+</tr>
+<tr>
+<td><code>f1</code></td>
+<td><code>Help</code></td>
+</tr>
+<tr>
+<td><code>menu</code></td>
+<td><code>ShowContextMenu</code></td>
+</tr>
+<tr>
+<td><code>shift+f10</code></td>
+<td><code>ShowContextMenu</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SelectNext</code></td>
+<td><code>root._application_or_raise().focus_next()</code></td>
+</tr>
+<tr>
+<td><code>SelectPrevious</code></td>
+<td><code>root._application_or_raise().focus_next(reverse=True)</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="dialog__init__"><code>Dialog.__init__()</code><a class="anchor" href="#dialog__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="dialogexecute"><code>Dialog.execute()</code><a class="anchor" href="#dialogexecute" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Show the dialog and answer when it closes.</p>
+<p>Start it with <a href="../../../../navkit/widget.html#widgetspawn"><code>navkit.widget.Widget.spawn()</code></a>, never with a bare
+<code>await</code> inside a handler -- the module docstring says why, and the
+first line here refuses the mistake instead of hanging.</p>
+<h4 id="dialogclose"><code>Dialog.close()</code><a class="anchor" href="#dialogclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">(</span><span class="n">result</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Answer with <em>result</em> and come down.</p>
+<h4 id="dialogaccept"><code>Dialog.accept()</code><a class="anchor" href="#dialogaccept" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>What OK means.  <code>True</code> unless a derived dialog says otherwise.</p>
+<h4 id="dialogvalid"><code>Dialog.valid()</code><a class="anchor" href="#dialogvalid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">valid</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether OK may close the dialog: Turbo Vision's <code>Valid(cmOK)</code>.</p>
+<p>True unless a derived dialog finds something it cannot accept -- a
+date that is not one, say -- in which case it says so itself and the
+dialog stays up with what the user typed still in it.</p>
+<h4 id="dialogmust_ask"><code>Dialog.must_ask()</code><a class="anchor" href="#dialogmust_ask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether dismissing needs the dialog's say first: <code>Valid(cmCancel)</code>.</p>
+<p><code>navml.widgets.window.Window.must_ask()</code> for a dialog: False
+unless what the user typed would be lost.  Asked synchronously, so a
+dialog with nothing to lose still comes down in one call.</p>
+<h4 id="dialogask_to_close"><code>Dialog.ask_to_close()</code><a class="anchor" href="#dialogask_to_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Say whether the dialog may be dismissed; asked only when <a href="#dialogmust_ask"><code>must_ask()</code></a>.</p>
+<p>A dialog may be shown from here: <a href="#dialogrequest_close"><code>request_close()</code></a> starts this as
+a task rather than awaiting it inside a handler.</p>
+<h4 id="dialogrequest_close"><code>Dialog.request_close()</code><a class="anchor" href="#dialogrequest_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">request_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Dismiss as the user asked to -- Esc, the close icon, a click outside.</p>
+<p>At once, or after <a href="#dialogask_to_close"><code>ask_to_close()</code></a>.  <a href="#dialogclose"><code>close()</code></a> stays the
+unconditional one.  Neither OK nor the Cancel button comes here: a
+press on Cancel is the answer itself, and asking whether it was meant
+would be asking twice.</p>
+<h4 id="dialogunmounting"><code>Dialog.unmounting()</code><a class="anchor" href="#dialogunmounting" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Answer anyway, if something else took the dialog out of the tree.</p>
+<p>A replaced root or an ancestor going with it leaves whoever is
+awaiting <a href="#dialogexecute"><code>execute()</code></a> owed an answer, and <code>None</code> is the same
+answer a cancel gives.</p>
+<h4 id="dialogfocusable"><code>Dialog.focusable()</code><a class="anchor" href="#dialogfocusable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">focusable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Widget</span><span class="p">]</span>
+</code></pre>
+<p>The tab order, with this dialog's own buttons last -- but for a
+widget saying <code>focus_last</code>, which comes after them.</p>
+<p>A generated <code>__init__</code> calls <code>super().__init__()</code> first, so a
+<em>derived</em> dialog's controls are built after this one's buttons and
+land after them in the tree -- which would open every dialog with the
+focus on OK and run Tab backwards.  One override fixes both, because
+<code>_claim_focus</code> reads the first of this list and <code>focus_next</code> reads
+the same list.</p>
+<h4 id="dialogactivate_shortcut"><code>Dialog.activate_shortcut()</code><a class="anchor" href="#dialogactivate_shortcut" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">activate_shortcut</span><span class="p">(</span><span class="n">letter</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Alt+<em>letter</em> to the first control answering to it, this dialog's own
+buttons last.</p>
+<p>The tree puts them first, for <a href="#dialogfocusable"><code>focusable()</code></a>'s reason.  Turbo
+Vision gave the key to the control inserted first, and a resource
+inserted its buttons last, so a caption sharing a letter with
+<em>Cancel</em> -- <em>Compare ~c~ontents</em>, <em>~C~ase sensitive</em> -- won it.</p>
+<h4 id="dialogdefault_button"><code>Dialog.default_button</code><a class="anchor" href="#dialogdefault_button" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">default_button</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The button Enter presses, wherever the focus is.</p>
+<h4 id="dialogenables"><code>Dialog.enables()</code><a class="anchor" href="#dialogenables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enables</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Enter needs a default button to press.</p>
+<h4 id="dialogon_cancel"><code>Dialog.on_cancel()</code><a class="anchor" href="#dialogon_cancel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_cancel</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Cancel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Esc: ask the dialog to close.</p>
+<h4 id="dialogon_click_outside"><code>Dialog.on_click_outside()</code><a class="anchor" href="#dialogon_click_outside" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_click_outside</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ClickOutsideEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A click past the dialog is its Esc, where the dialog says so.</p>
+<p>Asked as the Cancel command from where the keyboard is, exactly as the
+key asks it, so a dialog that answers Cancel its own way -- or refuses
+it -- does the same for the click.</p>
+<h4 id="dialogon_default"><code>Dialog.on_default()</code><a class="anchor" href="#dialogon_default" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_default</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Default</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Enter: press the default button.</p>
+<h4 id="dialogon_ok_click"><code>Dialog.on_ok_click()</code><a class="anchor" href="#dialogon_ok_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_ok_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>ok</code> was clicked, and the generated half said so by name.</p>
+<h4 id="dialogrecord_history"><code>Dialog.record_history()</code><a class="anchor" href="#dialogrecord_history" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">record_history</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Remember every line in this dialog that has a history button.</p>
+<p>What accepting a dialog did in Turbo Vision, by its <code>cmRecordHistory</code>
+broadcast.  Cancelling records nothing, so a mistyped name abandoned
+with Esc does not come back to be picked.</p>
+<h4 id="dialogon_click"><code>Dialog.on_click()</code><a class="anchor" href="#dialogon_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Any click a more specific handler did not claim.</p>
+<p>Which is <code>cancel</code>, whose generated stub declines, and would be any
+button a later revision of the markup adds without a handler.  The
+specific hook does not take the general one away; it sits in front of
+it, the same order <code>Widget.emit</code> already walks in -- and dismissing
+is the right thing for a button this class has not been told about.</p>
+<p>A stub nobody overrides costs exactly nothing, which is what makes it
+safe for the generator to write one for every child without being
+told to.</p>
+<p>It closes without <a href="#dialogmust_ask"><code>must_ask()</code></a>: pressing Cancel already says the
+changes are to go, where Esc and the close icon may be a slip.</p>
+<h4 id="dialogshow_info"><code>Dialog.show_info()</code><a class="anchor" href="#dialogshow_info" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">show_info</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Reached from <code>dialog.nml</code>'s one <code>on_click:</code> line.</p>
+<p>Deliberately not an <code>on_*</code>: that prefix means navkit found the
+method under <code>event.handler</code>, and this one was found by a line of
+markup.  A markup handler is one line and always consumes, so
+everything the line cannot say lives here -- and it returns nothing,
+because the generated function supplies the <code>return True</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../drop_down/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/dialog/dialog/dialog.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

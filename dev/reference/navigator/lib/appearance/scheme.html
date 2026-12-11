@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.appearance.scheme - Navigator</title>
+<meta name="description" content="Source: navigator/lib/appearance/scheme.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/appearance/scheme.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.appearance.scheme</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filetypes.html">filetypes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="icons.html">icons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="palette.html">palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panel_extras.html">panel_extras</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="savers.html">savers</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="scheme.html" aria-current="page">scheme</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.appearance.scheme</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/appearance/scheme.py" rel="noopener" class="external"><code>navigator/lib/appearance/scheme.py</code></a></p>
+<p>Where a colour scheme comes from.</p>
+<p>Colour is split from structure and neither half is authored by hand:
+<code>navigator.nss</code> holds the rules and defines no variable, so it does not parse
+alone, and a theme defines every variable and no rule.  One is always loaded
+after the other, which is what this module is for.</p>
+<p>Kept apart from the widgets that read it, and not only for tidiness: the
+desktop resolves against a sheet and a sheet is checked against the properties
+widgets declare, so a module holding both would have to be careful about the
+order of its own contents.  Here the question does not arise.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_theme_dirs"><code>_theme_dirs()</code><a class="anchor" href="#_theme_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_theme_dirs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Where a theme is looked for by name: the user's own first (Store
+palette's default directory, <code>~/.config/navigator/themes</code>), so one
+stored under a shipped name is the one that loads, then the shipped ones.</p>
+<h3 id="theme_names"><code>theme_names()</code><a class="anchor" href="#theme_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">theme_names</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every theme that can be asked for by name, the user's among them.</p>
+<h3 id="theme_path"><code>theme_path()</code><a class="anchor" href="#theme_path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">theme_path</span><span class="p">(</span><span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>The file <em>theme</em> names; <code>LookupError</code> for none.</p>
+<h3 id="register_sheet"><code>register_sheet()</code><a class="anchor" href="#register_sheet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_sheet</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Add a plugin's <code>.nss</code> -- <em>source</em> a <code>Path</code> to read, or the text --
+to every scheme loaded from now on.  <em>name</em> is what an error calls it.
+<strong>Before the scheme is loaded</strong> (<code>register</code>, not <code>start</code>): a scheme
+already made is not made again.  A sheet that cannot be read or parsed
+is left out, said in <a href="#sheet_problems"><code>SHEET_PROBLEMS</code></a> and <code>errors.log</code>, and the
+rest load.  <code>ValueError</code> for a name in use.</p>
+<h3 id="unregister_sheet"><code>unregister_sheet()</code><a class="anchor" href="#unregister_sheet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unregister_sheet</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take back the sheet <a href="#register_sheet"><code>register_sheet()</code></a> added as <em>name</em>: schemes loaded from now on go without it.</p>
+<h3 id="plugin_sources"><code>plugin_sources()</code><a class="anchor" href="#plugin_sources" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plugin_sources</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The plugins' sheets as <code>(name, text)</code>; one that cannot be read is dropped.</p>
+<h3 id="load_scheme"><code>load_scheme()</code><a class="anchor" href="#load_scheme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load_scheme</span><span class="p">(</span><span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DEFAULT_THEME</span><span class="p">,</span> <span class="o">*</span><span class="n">extra</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p>The rules, with <em>theme</em>'s palette merged over them.</p>
+<p>Merged rather than concatenated: the palette is only variable definitions,
+and those resolve across sheets before any rule is read, so a palette needs
+no rules of its own and cannot accidentally out-specify one.</p>
+<p><em>extra</em> is anything <a href="../../../navkit/stylesheet.html#read"><code>read()</code></a> accepts, loaded last --
+a path to a sheet of one's own, or a <code>(name, text)</code> pair.</p>
+<p><strong>The widgets are imported first, and that import is the whole reason this
+function has a body rather than being a constant.</strong>  A sheet is checked
+against the properties widgets declare, and a widget declares them by its
+class body running -- so <code>navigator.nss</code>'s <code>icons: auto</code> is an unknown
+property until <a href="../../widgets/manager/panel/panel.html#panel"><code>Panel</code></a> has been imported.
+While every screen lived in one module that was a rule about where to put
+the parse; now it is a rule about what to import before it, so the import
+is here instead of being left to whoever calls.  Ordering is the price of
+catching a misspelled property at its <code>.nss</code> line.</p>
+<h3 id="_drop_breaking"><code>_drop_breaking()</code><a class="anchor" href="#_drop_breaking" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drop_breaking</span><span class="p">(</span><span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">plugins</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">extra</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="o">...</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The plugins' sheets added one at a time to the theme's; each one the
+scheme will not parse with is dropped.  Whether any was.</p>
+<h3 id="renamed"><code>renamed()</code><a class="anchor" href="#renamed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">renamed</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em>, a sheet, with the names <a href="#_renamed"><code>_RENAMED</code></a> lists in their present spelling.</p>
+<h3 id="_source"><code>_source()</code><a class="anchor" href="#_source" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_source</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>An <em>extra</em> sheet as a <code>(name, text)</code> pair (old names in their new spelling, <a href="#renamed"><code>renamed()</code></a>);
+<code>StylesheetError</code> for a file that cannot be read, as <a href="../../../navkit/stylesheet.html#read"><code>read()</code></a> raises.</p>
+<h3 id="theme_sources"><code>theme_sources()</code><a class="anchor" href="#theme_sources" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">theme_sources</span><span class="p">(</span><span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DEFAULT_THEME</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The rules, the attributes and <em>theme</em>, read: what <a href="#scheme_from"><code>scheme_from()</code></a>
+parses.  The disk half of <a href="#load_scheme"><code>load_scheme()</code></a>, for a caller that parses
+the same three again and again -- Options &gt; Colors, at every change --
+and reads them once, on a thread.  Raises <code>OSError</code> and <code>LookupError</code>.</p>
+<h3 id="scheme_from"><code>scheme_from()</code><a class="anchor" href="#scheme_from" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scheme_from</span><span class="p">(</span><span class="n">sources</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="o">*</span><span class="n">extra</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p><a href="#theme_sources"><code>theme_sources()</code></a>' sheets parsed, with <em>extra</em> loaded last (old names in their new spelling).</p>
+<h3 id="palette_source"><code>palette_source()</code><a class="anchor" href="#palette_source" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">palette_source</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>A palette's <em>text</em>, as <a href="#scheme_from"><code>scheme_from()</code></a> takes it.</p>
+<h3 id="user_scheme"><code>user_scheme()</code><a class="anchor" href="#user_scheme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">user_scheme</span><span class="p">(</span><span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DEFAULT_THEME</span><span class="p">,</span> <span class="n">unmarked</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">DEFAULT_THEME</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Stylesheet</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>theme</em> with the user's palette for it (Options &gt; Colors,
+<code>palettes/&lt;theme&gt;.nss</code>) over it, and what was wrong with the palette,
+or None.  A palette that cannot be read or parsed is left out, so a broken
+hand edit costs its colours and not the session.</p>
+<p>Each theme has its own: a palette is what differs from the theme it was
+made over, and laid over another it recoloured that one in the first
+one's colours.  Without one, the single <code>palette.nss</code> Navigator kept
+before is used if it was made over <em>theme</em> -- by what its header says, or
+for one too old to say, if <em>theme</em> is <em>unmarked</em>, the configured one.</p>
+<h3 id="default_scheme"><code>default_scheme()</code><a class="anchor" href="#default_scheme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">default_scheme</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Stylesheet</span>
+</code></pre>
+<p>The scheme a desktop that does not ask for a theme resolves against.</p>
+<p>Parsed once, because a sheet is immutable and every such desktop wants the
+same one -- but parsed on the first <em>call</em> rather than at import, which is
+what lets <a href="#load_scheme"><code>load_scheme()</code></a> import the widgets it needs without this
+module importing them at its own import time.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="styles"><code>STYLES</code><a class="anchor" href="#styles" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STYLES</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">files</span><span class="p">(</span><span class="s1">'navigator.styles'</span><span class="p">)))</span>
+</code></pre>
+<p>Where sheets live.  A directory rather than a single file because a theme is
+nothing more than another <code>.nss</code> loaded after the default one, so this is
+also where one would be dropped.</p>
+<p>Located through the package rather than by walking out from <code>__file__</code>,
+so it resolves the same from a source checkout, from an installed copy, and
+whether this module is run as <code>__main__</code> or imported by name.</p>
+<h3 id="scheme_path"><code>SCHEME_PATH</code><a class="anchor" href="#scheme_path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCHEME_PATH</span> <span class="o">=</span> <span class="n">STYLES</span> <span class="o">/</span> <span class="s1">'navigator.nss'</span>
+</code></pre>
+<p>What the screens are made of: the rules, in terms of variables it does not
+define.  It does not parse on its own; a palette always follows it.</p>
+<h3 id="attributes_path"><code>ATTRIBUTES_PATH</code><a class="anchor" href="#attributes_path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ATTRIBUTES_PATH</span> <span class="o">=</span> <span class="n">STYLES</span> <span class="o">/</span> <span class="s1">'attributes.nss'</span>
+</code></pre>
+<p>Every entry's text attributes, between the rules and the theme
+(<code>attributes.nss</code>): what Options &gt; Colors sets beyond the colours.</p>
+<h3 id="themes"><code>THEMES</code><a class="anchor" href="#themes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">THEMES</span> <span class="o">=</span> <span class="n">STYLES</span> <span class="o">/</span> <span class="s1">'themes'</span>
+</code></pre>
+<p>The palettes, one per colour scheme, each defining every variable the sheet
+above reads.  They are DOS Navigator's own <code>COLORS/*.PAL</code> files decoded by
+<code>tools/palconv.py</code>, so retheming is picking one rather than writing one.</p>
+<h3 id="palette_source-1"><code>PALETTE_SOURCE</code><a class="anchor" href="#palette_source-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PALETTE_SOURCE</span> <span class="o">=</span> <span class="s1">'&lt;palette&gt;'</span>
+</code></pre>
+<p>What a palette given as text is called in an error.</p>
+<h3 id="default_theme"><code>DEFAULT_THEME</code><a class="anchor" href="#default_theme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DEFAULT_THEME</span> <span class="o">=</span> <span class="s1">'default'</span>
+</code></pre>
+<p>The scheme DOS Navigator itself starts in -- <code>DEFAULT.PAL</code>.</p>
+<h3 id="plugin_sheets"><code>PLUGIN_SHEETS</code><a class="anchor" href="#plugin_sheets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLUGIN_SHEETS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Sheets plugins add, by name: a <code>Path</code> is read when the scheme is, any
+text is the sheet itself.  Loaded after the theme and before <em>extra</em>'s
+(the user's palette), so a rule of theirs is a theme's to restyle and a
+palette's variable still wins.</p>
+<h3 id="sheet_problems"><code>SHEET_PROBLEMS</code><a class="anchor" href="#sheet_problems" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SHEET_PROBLEMS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>What was wrong with a plugin's sheet, one line each; the sheet is gone.</p>
+<h3 id="cache_dir"><code>CACHE_DIR</code><a class="anchor" href="#cache_dir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CACHE_DIR</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Where <a href="#load_scheme"><code>load_scheme()</code></a> keeps the sheet it parsed for the next start
+(<code>navkit.stylesheet.load_cached</code>), or None to parse every time.  Set by
+<code>main()</code> alone, so a test or a tool never reads a cache.</p>
+<h3 id="_renamed"><code>_RENAMED</code><a class="anchor" href="#_renamed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_RENAMED</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">$git-(modified|added|deleted|renamed|untracked|ignored|conflict...</span>
+</code></pre>
+<p>Names a sheet written before 2026-12-09 may use, and what they are now: the status colours and the panel's
+decoration part were git's while git was Navigator's own, and are every version control's (the git, vcs and
+tags plugins').  A user's palette or theme, or a plugin installed before, still reads.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="savers.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../codepages.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/appearance/scheme.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

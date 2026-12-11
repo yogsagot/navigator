@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mines - Navigator</title>
+<meta name="description" content="The minefield game: some of the field&#x27;s cells hide mines. Open every cell that is not a mine; a cell you open tells how many mines touch it. Open a mine and the game is lost. Choose ≡ &gt; Games &gt; Mines.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ja/plugin_mines/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_mines/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_mines/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_mines/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_mines/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_mines/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_mines/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_mines/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_mines/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_mines/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_mines/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_mines/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_mines/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_mines/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_mines/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_mines/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_mines/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_mines/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_mines/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_mines/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_mines/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_mines/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_mines/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_mines/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_mines/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_mines/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_mines/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_mines/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_mines/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_mines/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_mines/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_mines/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_mines/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_mines/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_mines/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_mines/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_mines/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_mines/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_mines/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_mines/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_mines/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_mines/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_mines/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_mines/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_mines/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_mines/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_mines/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_mines/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_mines/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_mines/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_mines/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_mines/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_mines/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_mines/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_mines/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_mines/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_mines/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_mines/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_mines/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_mines/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_mines/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_mines/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_mines/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_mines/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Mines</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>次</a>
+    <a href="../../install/index.html"><span class="hot">イ</span>ンストール</a>
+    <a href="../../dev/guides/ja/index.html"><span class="hot">ガ</span>イド</a>
+    <a href="../../dev/reference/index.html"><span class="hot">リ</span>ファレンス</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">言</span>語</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_mines/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_mines/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_mines/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_mines/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_mines/index.html" lang="ar">العربية</a></li>
+<li><a href="index.html" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="../../zh/plugin_mines/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_mines/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_mines/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_mines/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_mines/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_mines/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_mines/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_mines/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_mines/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_mines/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_mines/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_mines/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_mines/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_mines/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_mines/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_mines/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_mines/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_mines/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_mines/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_mines/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_mines/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_mines/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_mines/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_mines/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_mines/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_mines/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_mines/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_mines/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_mines/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_mines/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_mines/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_mines/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_mines/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_mines/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_mines/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_mines/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_mines/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_mines/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_mines/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_mines/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_mines/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_mines/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_mines/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_mines/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_mines/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_mines/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_mines/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_mines/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_mines/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_mines/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_mines/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_mines/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_mines/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_mines/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_mines/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_mines/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_mines/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">フ</span>ォント</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> システムの等幅フォント</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目次</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目次">
+    <div class="frame">
+      <p class="caption">目次</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator ヘルプ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルとディレクトリ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">パネル</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ファイル操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">アーカイブ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ディレクトリツリー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ディスク以外の場所</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root としての作業</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">接続</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">ブックマーク</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルを見る、変える</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">ビューア</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">エディタ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">マクロ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator を使う</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">コマンドラインとコンソール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator の起動</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">ウィンドウ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ダイアログボックス</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">コピーと貼り付け</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">キーと色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ユーザーメニューとファイルの関連付け</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">プラグイン</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ツール</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">電卓</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ツール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">ゲーム</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">ヘルプの使い方</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">プラグイン</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Mines</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#playing">Playing</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#best-times">Best times</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#setup">Setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">サービス</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">ディレクトリサイズ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">プロジェクト</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">プロセス一覧</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">分割プレビュー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">暗号化</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_lsp/index.html">言語サーバー</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Mines</h1>
+<p class="note" lang="ja">このページはまだ翻訳されていないため、英語で表示しています。</p>
+<article>
+<p>The minefield game: some of the field's cells hide mines. Open every cell that is not a mine; a cell you open tells
+how many mines touch it. Open a mine and the game is lost. Choose <code>≡ &gt; Games &gt; Mines</code>.</p>
+<h2 id="playing">Playing<a class="anchor" href="#playing" aria-hidden="true">§</a></h2>
+<p>Your first cell is never a mine, and opens an area to start from. A cell with no mines round it opens its neighbours
+too. Mark a cell you are sure of with a flag; the counter over the field shows the mines left, less your flags.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Mouse</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Left button</td>
+<td>Opens the cell. On an open number whose flags are all placed, opens every other cell round it</td>
+</tr>
+<tr>
+<td>Right button</td>
+<td>Flags a cell; again, a question mark (see Setup); again, nothing</td>
+</tr>
+<tr>
+<td>Middle button</td>
+<td>Opens round an open number, as the left button does on it</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arrows, <kbd>Home</kbd>, <kbd>End</kbd>, <kbd>PgUp</kbd>, <kbd>PgDn</kbd></td>
+<td>Move the cursor</td>
+</tr>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Enter</kbd></td>
+<td>Open the cell, or round an open number</td>
+</tr>
+<tr>
+<td><code>F</code>, <kbd>Ins</kbd></td>
+<td>Flag, question mark, nothing</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>A new game</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>The best times</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td>Setup</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Close the window</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The clock starts with the first cell and stops while you are in another window.</p>
+<h2 id="best-times">Best times<a class="anchor" href="#best-times" aria-hidden="true">§</a></h2>
+<p>The ten best times are kept for each field. A time good enough for the list asks for your name.</p>
+<h2 id="setup">Setup<a class="anchor" href="#setup" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field</td>
+<td>Beginner (9 × 9, 10 mines), Intermediate (16 × 16, 40 mines), Expert (30 × 16, 99 mines), or Custom</td>
+</tr>
+<tr>
+<td>Width, Height, Mines</td>
+<td>The custom field: 5 to 30 wide, 5 to 16 high, at least one mine and one free cell</td>
+</tr>
+<tr>
+<td>Question marks</td>
+<td>A flag's second right-click makes a question mark; off, it clears the flag</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>OK starts a new game. They are kept in <code>navigator.ini</code> under <code>[plugin_mines]</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>ヘルプ</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>インストール</a>
+<a href="../plugin_mail/index.html" data-key="F3" rel="previous"><span class="key">3</span>前へ</a>
+<a href="../plugin_music/index.html" data-key="F4" rel="next"><span class="key">4</span>次へ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/mines/navigator_plugin_mines/docs/en/README.md" data-key="F8" rel="noopener"><span class="key">8</span>ソースコード</a>
+</footer>
+</body>
+</html>

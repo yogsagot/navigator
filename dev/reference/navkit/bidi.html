@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.bidi - Navigator</title>
+<meta name="description" content="Source: navkit/bidi.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/bidi.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.bidi</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html" aria-current="page">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.bidi</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/bidi.py" rel="noopener" class="external"><code>navkit/bidi.py</code></a></p>
+<p>Right-to-left text, laid out by Navigator rather than by the terminal.</p>
+<p>A terminal is handed cells, left to right, and what it does with Hebrew or
+Arabic among them differs from one to the next: VTE reorders a whole screen
+row as one paragraph (tearing apart whatever shares it), kitty reverses the
+letters of a word and nothing else, ghostty does nothing at all and joins no
+Arabic letter.  None of that can be relied on, so the reordering is done here,
+once per painted string, and the terminal is told -- or trusted -- to leave
+the cells where they are put.</p>
+<p><a href="#layout"><code>layout()</code></a> is the one entry point.  It takes the logical text a widget
+paints and returns <em>cells</em>: the visual order, left to right, each cell the
+logical index it came from and what it shows.  The index is what lets a style
+follow its character (the <code>~A~</code> run of a caption, wherever it lands), and a
+caret be put beside the right one.</p>
+<p>Three things happen on the way:</p>
+<ul>
+<li><strong>Arabic is shaped</strong>: each letter becomes the presentation form its
+neighbours call for (<code>arabic-reshaper</code>, without its ligatures, so one
+letter stays one cell), and lam followed by alef becomes the one ligature
+glyph it must be, in one cell, its alef folded into the lam's.</li>
+<li><strong>The Unicode Bidi Algorithm orders it</strong>: <code>python-bidi</code>'s pure-Python
+implementation, run step by step so every character keeps its index -- its
+<code>get_display</code> returns only a string.  The paragraph direction is the first
+strong letter's, and the caller's <em>rtl</em> when there is none (&quot;( )&quot;, &quot;12:30&quot;).</li>
+<li><strong>Marks stay on their letter</strong>: a combining mark is folded into the cell of
+the letter before it before ordering, so reversing a run cannot put niqqud
+or harakat in front of what they belong to.</li>
+</ul>
+<p>Text with nothing right-to-left in it, and a left-to-right paragraph, comes
+back one cell per character without the algorithm being run: that is nearly
+every string a frame paints.  Everything else is cached, since a frame paints
+the same few hundred strings every time.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="is_mark"><code>is_mark()</code><a class="anchor" href="#is_mark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_mark</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>char</em> draws on the character before it rather than a cell.</p>
+<h3 id="reveal"><code>reveal()</code><a class="anchor" href="#reveal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reveal</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mark</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'⁇'</span><span class="p">,</span> <span class="n">keep</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> with each character that would hide or reorder part of it --
+a direction override, an embedding, an isolate, a control -- shown as
+<em>mark</em>, one cell, and doing nothing.  <em>keep</em> names controls left alone
+(a caption's line breaks).</p>
+<p>For a file name on screen: what the name <em>is</em> (a copy, a rename, the
+command line) keeps every character.  One character for one, so a
+length measured before still holds.</p>
+<h3 id="reveal_runs"><code>reveal_runs()</code><a class="anchor" href="#reveal_runs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reveal_runs</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">mark</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mark_style</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p><em>text</em>, revealed with <a href="#revealed"><code>REVEALED</code></a> and then cut to fit, as runs
+for <code>draw_runs</code>: the stand-ins become <em>mark</em> in <em>mark_style</em>.</p>
+<h3 id="has_rtl"><code>has_rtl()</code><a class="anchor" href="#has_rtl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">has_rtl</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether anything in <em>text</em> could make it lay out other than as written.</p>
+<h3 id="clusters"><code>clusters()</code><a class="anchor" href="#clusters" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clusters</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><em>text</em> as (index, what one cell shows), in logical order: a base and
+the marks on it, as the terminal groups them (<a href="graphemes.html"><code>navkit.graphemes</code></a>).</p>
+<p>Two Regional Indicators are one cell too: a flag, which a terminal draws
+two cells wide over both (<code>navkit.screen.is_flag</code>).</p>
+<h3 id="_shape"><code>_shape()</code><a class="anchor" href="#_shape" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_shape</span><span class="p">(</span><span class="n">clusters</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Arabic letters in the forms their neighbours call for.</p>
+<p>The reshaper is asked for the bases alone, which keeps it one character
+in, one out (a mark would only be passed through), and a lam-alef pair is
+then folded into its ligature, which keeps the lam's index.</p>
+<h3 id="text_rtl"><code>text_rtl()</code><a class="anchor" href="#text_rtl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">text_rtl</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">default</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>text</em> is a right-to-left paragraph: its first strong letter's
+direction, else <em>default</em>.</p>
+<h3 id="layout"><code>layout()</code><a class="anchor" href="#layout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">layout</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">LaidCell</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><em>text</em> in visual order, left to right, as <code>LaidCell</code> cells.</p>
+<p><em>rtl</em> is the direction of a paragraph with no strong letter to decide it,
+which is the surroundings': a right-to-left screen's <code>( )</code> is laid out
+as it would be inside Hebrew.  Explicit formatting characters (embeddings,
+overrides, marks of direction) take part in the ordering and are then
+left out: they have no cell of their own.</p>
+<h3 id="order_cells"><code>order_cells()</code><a class="anchor" href="#order_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">order_cells</span><span class="p">(</span><span class="n">chars</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">detect</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">LaidCell</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A row of cells already laid out one per column, in visual order.</p>
+<p><em>chars</em> is what each column shows -- a character and the marks on it,
+<code>&quot;&quot;</code> for the second half of a wide one, a tab already spread over its
+columns -- as the viewer and the editor build their rows.  Returns
+<code>(column, shown)</code> per column, left to right, the column being the one
+in <em>chars</em> the cell came from; or None when the row reads as it is,
+which is what nearly every row of nearly every file does.  A lam-alef
+pair becomes one column, so a row can come back a column shorter.</p>
+<p>The paragraph's direction is its first strong letter's, else <em>rtl</em>;
+with <em>detect</em> false it is <em>rtl</em> whatever the row holds, which is what a
+terminal does with a line (VTE: left to right, unless told otherwise) --
+a row padded with blanks keeps them at its end.</p>
+<h3 id="order_columns"><code>order_columns()</code><a class="anchor" href="#order_columns" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">order_columns</span><span class="p">(</span><span class="n">chars</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">detect</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">LaidCell</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#order_cells"><code>order_cells()</code></a>, with every column of the row kept.</p>
+<p>A lam-alef pair, one ligature in one cell, leaves the alef's column over;
+it is given a blank cell (<code>&quot;&quot;</code>, as the second half of a wide character
+is: painted as nothing, passed over by a move) so what follows on the row
+-- a tab stop most of all -- stays in the column the text has it in.  Not
+beside the ligature, which would open a gap inside the word, but beside
+the next blank after it in the text (one blank wider, where a tab or a
+space is anyway), or at the row's end when none follows.  The editor's
+rule first; the viewer and the diff view lost a column to each ligature
+until they shared it.</p>
+<h3 id="_classifiable"><code>_classifiable()</code><a class="anchor" href="#_classifiable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_classifiable</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> as the algorithm is given it: the same length, every character
+one python-bidi 0.4 has a class for.  Only the ordering sees this; each
+cell still shows its own character.</p>
+<h3 id="_order"><code>_order()</code><a class="anchor" href="#_order" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_order</span><span class="p">(</span><span class="n">clusters</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">LaidCell</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><em>clusters</em> -- (index, a letter and its marks), logical order -- shaped,
+ordered by the Unicode Bidi Algorithm in a paragraph that is right to
+left when <em>rtl</em>, and mirrored where right-to-left.</p>
+<h3 id="_written"><code>_written()</code><a class="anchor" href="#_written" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_written</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">LaidCell</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The column each visual cell is painted in, from the start of the text,
+as <a href="screen.html#surfacedraw_runs"><code>navkit.screen.Surface.draw_runs()</code></a> paints it.</p>
+<h3 id="display_width"><code>display_width()</code><a class="anchor" href="#display_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">display_width</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The cells <em>text</em> takes once painted (<code>Surface.draw_runs</code>): marks on
+their letter, format characters in none, a wide character in two, and an
+Arabic lam-alef pair in the one cell of its ligature -- where <code>len()</code>
+would leave a centred Arabic caption a cell off.</p>
+<h3 id="fit_cells"><code>fit_cells()</code><a class="anchor" href="#fit_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fit_cells</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">cells</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> cut to at most <em>cells</em> cells; a wide character that would
+straddle the edge is left out whole.</p>
+<h3 id="pad_cells"><code>pad_cells()</code><a class="anchor" href="#pad_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pad_cells</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">cells</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">align</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> padded with blanks to <em>cells</em> cells -- <code>str.ljust</code>, <code>rjust</code>
+(<em>align</em> <code>&quot;right&quot;</code>) and <code>center</code> counting cells, so a column of Chinese
+or Japanese lines up.  Never cut.</p>
+<h3 id="painted_cells"><code>painted_cells()</code><a class="anchor" href="#painted_cells" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">painted_cells</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p><code>(index, column, width)</code> for each cell <em>text</em> paints, left to right:
+the first character it holds, where it is painted from the start of the
+text (as <a href="#caret_column"><code>caret_column()</code></a> counts) and how wide it is.  For marking
+painted cells by what they hold -- a link over an address.</p>
+<h3 id="caret_column"><code>caret_column()</code><a class="anchor" href="#caret_column" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caret_column</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The column, from where <em>text</em> starts, of a caret before <code>text[index]</code>.</p>
+<p>On the character itself, as a block caret sits on what will be pushed
+along, whichever way that is; at the end, past the end the paragraph
+grows from -- the left of a right-to-left one.  Columns are as
+<a href="screen.html#surfacedraw_runs"><code>draw_runs()</code></a> paints on a surface whose <code>rtl</code>
+is <em>rtl</em> (reversed there, for the screen's mirror to put back), so the
+answer can be -1 or the text's width: just outside it.</p>
+<h3 id="index_at"><code>index_at()</code><a class="anchor" href="#index_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index_at</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">column</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The index in <em>text</em> a click at <em>column</em> (as <a href="#caret_column"><code>caret_column()</code></a>
+counts) lands on: the character painted there, or an end of the text.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_rtl_classes"><code>_RTL_CLASSES</code><a class="anchor" href="#_rtl_classes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_RTL_CLASSES</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'R'</span><span class="p">,</span> <span class="s1">'AL'</span><span class="p">,</span> <span class="s1">'AN'</span><span class="p">,</span> <span class="s1">'RLE'</span><span class="p">,</span> <span class="s1">'RLO'</span><span class="p">,</span> <span class="s1">'RLI'</span><span class="p">,</span> <span class="s1">'LRE'</span><span class="p">,</span> <span class="s1">'LRO'</span><span class="p">,</span> <span class="s1">'PDF'</span><span class="p">,</span> <span class="s1">'FSI'</span><span class="p">})</span>
+</code></pre>
+<p>The classes that make text right-to-left, or able to be: the strong
+letters, Arabic digits, and the explicit embeddings and overrides.</p>
+<h3 id="_lam_joining"><code>_LAM_JOINING</code><a class="anchor" href="#_lam_joining" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LAM_JOINING</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ﻟ'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'ﻠ'</span><span class="p">:</span> <span class="mi">1</span><span class="p">}</span>
+</code></pre>
+<p>Lam's initial and medial forms, which a following alef joins.</p>
+<h3 id="_lam_alef"><code>_LAM_ALEF</code><a class="anchor" href="#_lam_alef" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LAM_ALEF</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ﺂ'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'ﻵ'</span><span class="p">,</span> <span class="s1">'ﻶ'</span><span class="p">),</span> <span class="s1">'ﺄ'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'ﻷ'</span><span class="p">,</span> <span class="s1">'ﻸ'</span><span class="p">),</span> <span class="s1">'ﺈ'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'ﻹ'</span><span class="p">,</span> <span class="s1">'ﻺ'</span><span class="p">),</span> <span class="s1">'ﺎ'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'ﻻ'</span><span class="p">,</span> <span class="s1">'ﻼ'</span><span class="p">)}</span>
+</code></pre>
+<p>Alef's final forms (madda, hamza above, hamza below, plain), and the
+lam-alef ligature each makes: (isolated, final), by whether the lam was
+joined to the letter before it.</p>
+<h3 id="_hidden"><code>_HIDDEN</code><a class="anchor" href="#_hidden" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_HIDDEN</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">([</span><span class="nb">chr</span><span class="p">(</span><span class="n">code</span><span class="p">)</span> <span class="k">for</span> <span class="n">code</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">8234</span><span class="p">,</span> <span class="mi">8239</span><span class="p">)]</span> <span class="o">+</span> <span class="p">[</span><span class="nb">chr</span><span class="p">(</span><span class="n">code</span><span class="p">)</span> <span class="k">for</span> <span class="n">code</span> <span class="ow">in</span> <span class="o">...</span>
+</code></pre>
+<p>What <a href="#reveal"><code>reveal()</code></a> makes visible: the embeddings and overrides
+(U+202A..U+202E) and isolates (U+2066..U+2069), which take no cell and
+reorder what follows -- <code>photo</code> + U+202E + <code>gpj.exe</code> is painted as
+<code>photoexe.jpg</code> -- and the C0 and C1 controls, which a terminal must
+never be sent.  The marks of direction (LRM, RLM, ALM) stay hidden: they
+cannot turn letters round, and right-to-left names use them in earnest.</p>
+<h3 id="revealed"><code>REVEALED</code><a class="anchor" href="#revealed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REVEALED</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\U0010fffd</span><span class="s1">'</span>
+</code></pre>
+<p>A stand-in one cell wide (a private-use character, plane 16) that
+<a href="#reveal_runs"><code>reveal_runs()</code></a> turns into the shown mark and its style, so the mark
+is told apart from the same character typed in the name.</p>
+<h3 id="_isolates"><code>_ISOLATES</code><a class="anchor" href="#_isolates" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ISOLATES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'</span><span class="se">\u2066</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\u202a</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\u2067</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\u202b</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\u2069</span><span class="s1">'</span><span class="p">:</span> <span class="s1">'</span><span class="se">\u202c</span><span class="s1">'</span><span class="p">}</span>
+</code></pre>
+<p>The isolates (Unicode 6.3), which python-bidi 0.4 predates and refuses
+(<code>AssertionError: LRI not allowed here</code>), as the embeddings they
+generalise: what differs is only how neutrals at their edges resolve.</p>
+<h3 id="_fsi"><code>_FSI</code><a class="anchor" href="#_fsi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_FSI</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\u2068</span><span class="s1">'</span>
+</code></pre>
+<p>FSI's stand-in: an embedding in the direction of what follows it.</p>
+<h3 id="_neutral"><code>_NEUTRAL</code><a class="anchor" href="#_neutral" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_NEUTRAL</span> <span class="o">=</span> <span class="s1">'�'</span>
+</code></pre>
+<p>What stands for a character with no bidirectional class -- unassigned, or a
+noncharacter, for which <code>unicodedata</code> answers <code>&quot;&quot;</code> and python-bidi
+fails the same way: a neutral, U+FFFD, which is what it is shown as.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="application.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="capabilities.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/bidi.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

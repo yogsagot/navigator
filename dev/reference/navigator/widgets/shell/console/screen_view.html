@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.console.screen_view - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/console/screen_view.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/console/screen_view.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.console.screen_view</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calendar_window/index.html">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_line/index.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_palette/index.html">command_palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="screen_view.html" aria-current="page">screen_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.console.screen_view</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/console/screen_view.py" rel="noopener" class="external"><code>navigator/widgets/shell/console/screen_view.py</code></a></p>
+<p>A program's screen as a widget: what the console and a terminal window share.</p>
+<p>The emulation is <a href="../../../../navkit/console.html#consolescreen"><code>ConsoleScreen</code></a>; what lives here is
+showing one -- painting it, scrolling back through it, selecting from it, and
+passing keys and the mouse on to the program behind it.  Which program that is,
+and how it is started, is a subclass's: <a href="console.html#console"><code>Console</code></a>
+drives the command line's shell, a <a href="../terminal_view/terminal_view.html#terminalview"><code>TerminalView</code></a>
+one command on a pty of its own.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="screenview"><code>ScreenView</code><a class="anchor" href="#screenview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScreenView</span><span class="p">(</span><span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>A <a href="../../../../navkit/console.html#consolescreen"><code>ConsoleScreen</code></a> on the desktop.</p>
+<p>A subclass says three things: <a href="#screenviewbusy"><code>busy</code></a> (a program is running and has
+the keys), <a href="#screenviewalive"><code>alive</code></a> (there is a child to write to) and
+<a href="#screenviewwrite_child"><code>write_child()</code></a>.</p>
+<h4 id="screenviewmirrors"><code>ScreenView.mirrors</code><a class="anchor" href="#screenviewmirrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mirrors</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Kept left to right on a right-to-left screen (<code>Widget.mirrors</code>):
+a program's screen, whose direction is the terminal's own.</p>
+<h4 id="screenviewrevision"><code>ScreenView.revision</code><a class="anchor" href="#screenviewrevision" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">revision</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Bumped whenever the child writes, so the reactive layer knows the cells
+moved.  The screen behind it is not observable -- it is a great deal of
+mutable state that changes together -- so one counter stands for it.</p>
+<h4 id="screenviewselection"><code>ScreenView.selection</code><a class="anchor" href="#screenviewselection" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">selection</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>What the mouse has selected: the cell it started on and the cell it
+is on now, both <code>(x, y)</code> in the view, or None.  Cleared whenever the
+view moves under it -- new output, a scroll -- since the cells it
+named are then somewhere else.</p>
+<h4 id="screenview__init__"><code>ScreenView.__init__()</code><a class="anchor" href="#screenview__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+</code></pre>
+<h4 id="screenviewbusy"><code>ScreenView.busy</code><a class="anchor" href="#screenviewbusy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">busy</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A program is running, so what is typed is the program's.</p>
+<h4 id="screenviewalive"><code>ScreenView.alive</code><a class="anchor" href="#screenviewalive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">alive</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>There is a child to write to.</p>
+<h4 id="screenviewwrite_child"><code>ScreenView.write_child()</code><a class="anchor" href="#screenviewwrite_child" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_child</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Send <em>data</em> to the child.</p>
+<h4 id="screenviewsend"><code>ScreenView.send()</code><a class="anchor" href="#screenviewsend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">send</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Type <em>event</em> at the child; <code>False</code> if there is nobody to type at.</p>
+<h4 id="screenviewtracks_mouse"><code>ScreenView.tracks_mouse</code><a class="anchor" href="#screenviewtracks_mouse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">tracks_mouse</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A running program asked for the mouse, so the view passes it on.</p>
+<h4 id="screenviewon_mouse_click"><code>ScreenView.on_mouse_click()</code><a class="anchor" href="#screenviewon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Clicks, drags and the wheel, for a program that turned the mouse on.</p>
+<p><code>mc</code> and <code>htop</code> both do, and a console that kept the mouse for
+itself left them with a pointer that did nothing.  The position is
+already the view's own -- <code>dispatch_mouse</code> shifted it on the way
+down -- which is the program's screen, cell for cell.</p>
+<p>Otherwise the mouse selects, as a terminal's does -- the terminal's
+own selection is out of reach while Navigator tracks the mouse.</p>
+<h4 id="screenview_cell"><code>ScreenView._cell()</code><a class="anchor" href="#screenview_cell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cell</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The cell under <em>event</em>, held inside the view while a drag outruns it.</p>
+<h4 id="screenview_select"><code>ScreenView._select()</code><a class="anchor" href="#screenview_select" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_select</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A left drag selects; a middle click pastes the primary selection.</p>
+<h4 id="screenviewon_double_click"><code>ScreenView.on_double_click()</code><a class="anchor" href="#screenviewon_double_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_double_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">DoubleClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The word under the pointer: the run of non-blank cells around it --
+a double-width character's second half, which the screen holds as an
+empty cell, part of it, so either half finds the whole word.</p>
+<h4 id="screenviewselected_text"><code>ScreenView.selected_text</code><a class="anchor" href="#screenviewselected_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">selected_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The text the selection covers, empty with none.</p>
+<h4 id="screenviewclear_selection"><code>ScreenView.clear_selection()</code><a class="anchor" href="#screenviewclear_selection" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear_selection</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Drops the selection, if there is one.</p>
+<h4 id="screenviewcontext_menu"><code>ScreenView.context_menu()</code><a class="anchor" href="#screenviewcontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">ContextMenu</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Copy, Paste and Clear selection -- or nothing while a program has
+the mouse, which has the right click too.</p>
+<h4 id="screenviewrefusal"><code>ScreenView.refusal()</code><a class="anchor" href="#screenviewrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrefusal"><code>Widget.refusal</code></a>:</em></p>
+<p>Why this widget will not run <em>command</em> now, translated -- <code>&quot;&quot;</code>
+when it will.  <a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> is <code>not refusal(...)</code>, so a widget
+overriding this rather than <a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> cannot grey a command out
+without saying why: a greyed menu item, key bar button or option shows
+the reason as its tooltip (<a href="../../../../navkit/commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>).</p>
+<p>A command given to the class from outside
+(<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>) answers with its own refusal
+here, for an override that ends in <code>super().refusal(command)</code>.</p>
+<h4 id="screenviewon_clipboard_copy"><code>ScreenView.on_clipboard_copy()</code><a class="anchor" href="#screenviewon_clipboard_copy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_clipboard_copy</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ClipboardCopy</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmCopy</code>: the selected text put on the clipboard.</p>
+<h4 id="screenviewon_clipboard_paste"><code>ScreenView.on_clipboard_paste()</code><a class="anchor" href="#screenviewon_clipboard_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_clipboard_paste</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ClipboardPaste</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask for the clipboard: it arrives as a paste, and goes wherever the
+terminal's own paste would -- to the program, or the command line.</p>
+<h4 id="screenviewon_clear"><code>ScreenView.on_clear()</code><a class="anchor" href="#screenviewon_clear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_clear</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Clear</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>cmClear</code>: the selection dropped.</p>
+<h4 id="screenviewcopy_key"><code>ScreenView.copy_key()</code><a class="anchor" href="#screenviewcopy_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+Ins copies what is selected here; so does Ctrl+C, unless a program runs.</p>
+<p>Ctrl+C belongs to a running program -- it is how one is interrupted --
+and is only a copy while nothing is.</p>
+<h4 id="screenviewon_key"><code>ScreenView.on_key()</code><a class="anchor" href="#screenviewon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The scrollback keys, a copy, and -- while a program runs -- the rest.</p>
+<p>Shift+PgUp/PgDn half a page and Shift+Up/Down a line (both what
+xfce4-terminal binds for itself, so they reach here only where the
+terminal leaves them), and while nothing runs the bare PgUp/PgDn a page
+and Home/End all the way.  A full-screen program on the alternate
+screen has no scrollback and gets Shift+Up/Down, which editors select
+with, and Shift+PgUp/PgDn, which <code>less</code> and <code>mc</code> page with.</p>
+<p><strong>While a program runs the rest is the program's</strong>, swallowed whether
+or not there is a child to send it to, so a keystroke aimed at <code>vim</code>
+never lands on whatever is underneath.  Otherwise a key is declined.</p>
+<h4 id="screenviewscroll_lines"><code>ScreenView.scroll_lines()</code><a class="anchor" href="#screenviewscroll_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_lines</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>lines</em> rows back (negative) or forward (positive) through the scrollback.</p>
+<h4 id="screenviewscroll_above"><code>ScreenView.scroll_above</code><a class="anchor" href="#screenviewscroll_above" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">scroll_above</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Rows of history above the view: a scroll bar's value.</p>
+<h4 id="screenviewscroll_total"><code>ScreenView.scroll_total</code><a class="anchor" href="#screenviewscroll_total" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">scroll_total</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>Rows of history above and below the view: a scroll bar's range.</p>
+<h4 id="screenviewoverflows"><code>ScreenView.overflows</code><a class="anchor" href="#screenviewoverflows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there is more than the view shows: history, kept by a
+program not on the alternate screen.</p>
+<h4 id="screenviewscroll_to"><code>ScreenView.scroll_to()</code><a class="anchor" href="#screenviewscroll_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_to</span><span class="p">(</span><span class="n">above</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The view with <em>above</em> rows of history over it, as near as there is.</p>
+<h4 id="screenviewcursor_position"><code>ScreenView.cursor_position()</code><a class="anchor" href="#screenviewcursor_position" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where the child program put its cursor, for navkit to place ours.</p>
+<p>None while nothing runs, and while the view is scrolled back: the rows
+on screen are history then, and the live cursor's position means
+nothing among them.</p>
+<h4 id="screenviewrender"><code>ScreenView.render()</code><a class="anchor" href="#screenviewrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="screenview_render_selection"><code>ScreenView._render_selection()</code><a class="anchor" href="#screenview_render_selection" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_render_selection</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The selected cells reversed, as a terminal shows its own selection.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="wheel_lines"><code>WHEEL_LINES</code><a class="anchor" href="#wheel_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WHEEL_LINES</span> <span class="o">=</span> <span class="mi">3</span>
+</code></pre>
+<p>Rows one notch of the wheel scrolls the console, as most terminals do.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="console.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../edit_line_dialog/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/console/screen_view.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

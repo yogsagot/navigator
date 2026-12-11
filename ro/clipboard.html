@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="ro" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copiere și lipire în Navigator - Navigator</title>
+<meta name="description" content="Copierea și lipirea într-un program de terminal sunt mai puțin simple decât par. Navigator nu are o fereastră proprie, așa că nu poate comunica direct cu clipboardul desktopului, cum face un...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Copiere și lipire în Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">C</span>uprins</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalare</a>
+    <a href="../dev/guides/ro/index.html"><span class="hot">G</span>hiduri</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferință</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>imbă</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="clipboard.html" lang="ro" aria-current="true">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fontul monospațiat al sistemului</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Cuprins</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Cuprins">
+    <div class="frame">
+      <p class="caption">Cuprins</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Ajutor Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fișiere și directoare</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panouri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operații cu fișiere</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Comparare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Arbori de directoare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Alte locuri decât discul</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Lucrul ca root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Conexiuni</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Marcaje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Vizualizarea și modificarea fișierelor</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Vizualizatorul</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editorul</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macrouri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Lucrul cu Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Linia de comandă și consola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Pornirea Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Ferestre</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Casete de dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Copiere și lipire</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pornire-rapid%C4%83">Pornire rapidă</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#taste">Taste</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mouse-ul-%C8%99i-selec%C8%9Bia-primar%C4%83">Mouse-ul și selecția primară</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lipirea-proprie-a-terminalului">Lipirea proprie a terminalului</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#setarea-clipboardul-sistemului">Setarea „Clipboardul sistemului”</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#note-despre-terminale">Note despre terminale</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#f%C4%83r%C4%83-un-utilitar-de-clipboard">Fără un utilitar de clipboard</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pe-un-server-la-distan%C8%9B%C4%83-prin-ssh">Pe un server la distanță prin ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#depanare">Depanare</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#schimbarea-tastelor">Schimbarea tastelor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Setări</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Taste și culori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Meniul utilizatorului și asocierile de fișiere</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Pluginuri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Instrumente</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Calculatorul</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Utilitare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Jocul</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Ajutor despre ajutor</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Pluginuri</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Client API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Client IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Criptare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Listă de procese</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Mărimile directoarelor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Previzualizare alăturată</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Proiecte</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Servere de limbaj</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Servicii</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ro" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Copiere și lipire în Navigator</h1>
+<article>
+<p>Copierea și lipirea într-un program de terminal sunt mai puțin simple decât par. Navigator nu are o fereastră proprie,
+așa că nu poate comunica direct cu clipboardul desktopului, cum face un editor grafic. Are două căi de a ajunge la el:</p>
+<ul>
+<li><strong>Un mic utilitar de clipboard</strong> instalat pe calculator (<code>xclip</code> sau <code>xsel</code> pe X11, <code>wl-clipboard</code> pe Wayland).
+Navigator îi dă textul utilitarului, iar acesta îl pune în clipboard. Aceasta este calea sigură.</li>
+<li><strong>Terminalul dumneavoastră.</strong> Navigator poate cere terminalului să pună text în clipboard sau să-l citească înapoi.
+Unele terminale fac acest lucru, altele vă întreabă mai întâi, iar altele ignoră cu totul cererea.</li>
+</ul>
+<p>Pe deasupra, terminalele păstrează unele taste pentru ele însele, așa că o tastă care copiază într-un terminal s-ar
+putea să nu ajungă niciodată la Navigator în altul. Acest ghid explică ce funcționează și unde, și cum să configurați
+lucrurile astfel încât totul să meargă de la sine.</p>
+<h2 id="pornire-rapidă">Pornire rapidă<a class="anchor" href="#pornire-rapid%C4%83" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instalați un utilitar de clipboard.</strong> Aflați ce fel de sesiune de desktop rulați:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Apoi instalați utilitarul potrivit:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesiune</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> funcționează la fel de bine ca <code>xclip</code>; aveți nevoie doar de unul dintre ele.</p>
+</li>
+<li>
+<p><strong>În editor, folosiți Ctrl+C, Ctrl+X și Ctrl+V.</strong> Funcționează în toate terminalele încercate până acum.</p>
+</li>
+<li>
+<p><strong>Dacă folosiți Ghostty</strong>, adăugați aceste linii în <code>~/.config/ghostty/config</code> (sau <code>config.ghostty</code>) și reporniți
+Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Atât le trebuie celor mai mulți. Restul ghidului este detaliul din spatele acestor pași. Rulați Navigator pe un server
+prin ssh? Vedeți <a href="#pe-un-server-la-distan%C8%9B%C4%83-prin-ssh">Pe un server la distanță prin ssh</a>.</p>
+<h2 id="taste">Taste<a class="anchor" href="#taste" aria-hidden="true">§</a></h2>
+<p>Tastele depind de locul în care vă aflați în Navigator.</p>
+<h3 id="în-editor-f4">În editor (F4)<a class="anchor" href="#%C3%AEn-editor-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pentru a</th>
+<th>Apăsați</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copia</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins sau Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Tăia</td>
+<td><strong>Ctrl+X</strong>, Shift+Del sau Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Lipi</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins sau Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Șterge blocul marcat fără a-l copia</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Toate patru se află și în partea de sus a meniului <strong>Editare</strong> (pe bara de meniu cât timp un editor este activ).</p>
+<p>Copierea și tăierea lucrează asupra blocului marcat. Pentru a marca un bloc, țineți apăsat Shift în timp ce mutați
+cursorul sau trageți cu mouse-ul.</p>
+<p>Există trei seturi de taste pentru că niciun set nu funcționează peste tot:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> sunt tastele originale din DOS Navigator. Unele terminale păstrează Ctrl+Ins și
+Shift+Ins pentru ele (vedeți <a href="#note-despre-terminale">Note despre terminale</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> sunt tastele pe care le folosesc toate celelalte programe.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> sunt un set de rezervă, pentru cazul în care terminalul sau desktopul le
+ocupă pe celelalte două.</li>
+</ul>
+<blockquote>
+<p><strong>Veniți din DOS Navigator?</strong> Editorul său folosea Ctrl+C, Ctrl+X și Ctrl+V pentru pagina în jos, cursorul în jos
+și comutarea inserare/suprascriere (tastele WordStar). Navigator le folosește în schimb pentru clipboard. PgDn,
+Down și Ins fac în continuare aceste lucruri. Nici celelalte taste WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S și
+așa mai departe) nu sunt atribuite implicit; încărcați <code>keybindings_wordstar.ini</code> din <em>Opțiuni &gt; Configurare &gt;
+Atribuire taste &gt; Încărcare</em> pentru a le recupera, sau <code>keybindings_dn151.ini</code> pentru a avea și Ctrl+C/X/V ale lui
+DN.</p>
+</blockquote>
+<h3 id="în-liniile-de-introducere-din-casete-de-dialog-și-în-linia-de-comandă">În liniile de introducere din casete de dialog și în linia de comandă<a class="anchor" href="#%C3%AEn-liniile-de-introducere-din-casete-de-dialog-%C8%99i-%C3%AEn-linia-de-comand%C4%83" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pentru a</th>
+<th>Apăsați</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copia</td>
+<td>Ctrl+Ins: copiază selecția sau toată linia dacă nu este nimic selectat. Ctrl+C copiază o selecție.</td>
+</tr>
+<tr>
+<td>Tăia</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Lipi</td>
+<td>Shift+Ins sau Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Pentru a selecta text într-o linie, țineți apăsat Shift și mutați cursorul, sau trageți cu mouse-ul.</p>
+<p>În linia de comandă de sub panouri, <strong>Ctrl+E și Ctrl+X merg înapoi și înainte prin istoricul comenzilor</strong>, așa că
+acolo Ctrl+X nu taie.</p>
+<h3 id="în-consolă-ctrlo">În consolă (Ctrl+O)<a class="anchor" href="#%C3%AEn-consol%C4%83-ctrlo" aria-hidden="true">§</a></h3>
+<p>Selectați text trăgând cu mouse-ul sau faceți dublu clic pe un cuvânt. Apoi:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pentru a</th>
+<th>Apăsați</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copia</td>
+<td>Ctrl+Ins, sau Ctrl+C când nu rulează niciun program</td>
+</tr>
+<tr>
+<td>Lipi</td>
+<td>Tasta de lipire proprie a terminalului (de obicei Ctrl+Shift+V) sau un clic de mijloc</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Când în consolă rulează un program, Ctrl+C merge la acel program (de obicei pentru a-l opri), cum v-ați aștepta.
+Textul pe care îl lipiți merge tot la programul care rulează.</p>
+<h3 id="alte-moduri-de-a-copia">Alte moduri de a copia<a class="anchor" href="#alte-moduri-de-a-copia" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Calculator</strong>: butonul <em>Copiază</em> (<em>Clasic</em>) și <em>Calculator &gt; Copiază</em> (în orice variantă) pun rezultatul în
+clipboard.</li>
+<li><strong>Captură de ecran</strong> (Alt+Shift+Ins): mutați și dimensionați zona cu săgețile și Shift+săgeți, apoi apăsați Enter
+pentru a copia acea parte a ecranului ca text -- sau trageți zona cu mouse-ul, iar ea este copiată când eliberați
+butonul. Esc sau un clic dreapta ies fără a copia.</li>
+<li><strong>Suma pe coloană</strong> (Alt+Ins în editor, cu blocurile verticale activate): adună numerele din coloana marcată și pune
+totalul în clipboard.</li>
+</ul>
+<h2 id="mouse-ul-și-selecția-primară">Mouse-ul și selecția primară<a class="anchor" href="#mouse-ul-%C8%99i-selec%C8%9Bia-primar%C4%83" aria-hidden="true">§</a></h2>
+<p>Pe Linux există de fapt două clipboarduri:</p>
+<ul>
+<li><strong>clipboardul</strong>, umplut de Copiere și citit de Lipire;</li>
+<li><strong>selecția primară</strong>, umplută doar prin selectarea textului și lipită cu butonul din mijloc al mouse-ului.</li>
+</ul>
+<p>Navigator urmează aceeași convenție. Când trageți peste text în editor, în consolă sau într-o linie de introducere,
+acesta devine selecția primară, iar un <strong>clic de mijloc</strong> lipește selecția primară. Un <strong>dublu clic</strong> selectează un
+cuvânt.</p>
+<p>Deoarece Navigator folosește el însuși mouse-ul, selecția cu mouse-ul a terminalului nu este disponibilă cât timp
+rulează Navigator. Pentru a o folosi totuși (pentru a selecta text în felul terminalului sau pentru a ajunge la
+meniul său de clic dreapta), <strong>țineți apăsat Shift</strong> în timp ce trageți sau faceți clic. Acest lucru funcționează în
+majoritatea terminalelor.</p>
+<h2 id="lipirea-proprie-a-terminalului">Lipirea proprie a terminalului<a class="anchor" href="#lipirea-proprie-a-terminalului" aria-hidden="true">§</a></h2>
+<p>Terminalul are propria tastă de lipire, de obicei <strong>Ctrl+Shift+V</strong>, și un element Paste în meniul său. Această lipire
+o face terminalul: tastează conținutul clipboardului desktopului în Navigator ca și cum l-ați fi tastat dumneavoastră.
+Funcționează indiferent de setările lui Navigator și indiferent dacă este instalat sau nu un utilitar de clipboard.</p>
+<p>De aceea lipirea unui text copiat în alt program poate funcționa foarte bine, în timp ce copierea <em>din</em> Navigator nu
+funcționează: prima direcție este treaba terminalului, a doua este a lui Navigator.</p>
+<h2 id="setarea-clipboardul-sistemului">Setarea „Clipboardul sistemului”<a class="anchor" href="#setarea-clipboardul-sistemului" aria-hidden="true">§</a></h2>
+<p><strong>Opțiuni &gt; Configurare &gt; Configurare sistem &gt; Clipboardul sistemului</strong></p>
+<ul>
+<li><strong>Activată</strong> (implicit): Copierea pune textul în clipboardul desktopului, astfel încât alte programe îl pot lipi,
+iar Lipirea citește clipboardul desktopului.</li>
+<li><strong>Dezactivată</strong>: Navigator își păstrează un clipboard privat, cum făcea DOS Navigator. Nimic din ce copiați nu
+iese din Navigator. Lipirea proprie a terminalului (Ctrl+Shift+V) aduce în continuare ce conține clipboardul
+desktopului.</li>
+</ul>
+<p>Navigator păstrează întotdeauna propria copie a ultimului lucru copiat, oricum ar fi setată această opțiune.</p>
+<h2 id="note-despre-terminale">Note despre terminale<a class="anchor" href="#note-despre-terminale" aria-hidden="true">§</a></h2>
+<p>Unele terminale păstrează anumite taste pentru ele înainte ca Navigator să le vadă vreodată și diferă în privința
+permisiunii pe care o dau unui program de a folosi clipboardul.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Păstrează pentru sine</th>
+<th>Îi permite lui Navigator să folosească clipboardul</th>
+<th>Ce trebuie făcut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Copiere: da. Lipire: vă întreabă mai întâi</td>
+<td>Dezactivați tastele (mai jos)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nu se poate schimba)</td>
+<td>Nu</td>
+<td>Instalați un utilitar de clipboard; folosiți Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm și alte terminale JetBrains</strong></td>
+<td>–</td>
+<td>Nu</td>
+<td>Instalați un utilitar de clipboard</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Implicit, Ghostty folosește <strong>Ctrl+Ins</strong> pentru a copia propria selecție și <strong>Shift+Ins</strong> pentru a lipi selecția
+primară, așa că aceste taste nu ajung niciodată la Navigator. Mai folosește Shift+PgUp, Shift+PgDn, Shift+Home și
+Shift+End pentru derulare, de care editorul are nevoie pentru marcarea textului. Adăugați acestea în fișierul de
+configurare al lui Ghostty și reporniți Ghostty (închideți toate ferestrele; o filă nouă nu este suficientă):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Puteți copia și lipi în continuare în Ghostty însuși cu Ctrl+Shift+C și Ctrl+Shift+V.</p>
+<p>Ghostty cere permisiunea înainte ca un program să poată <em>citi</em> clipboardul. Dacă nu aveți instalat niciun utilitar de
+clipboard, Navigator nu vă așteaptă răspunsul și lipește în schimb propria ultimă copie. Pentru a-i permite lui
+Navigator să citească clipboardul fără să întrebe, adăugați:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Pentru a vedea ce taste atribuie Ghostty, rulați <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Aceste terminale sunt toate construite pe aceeași bibliotecă (VTE), care tratează ea însăși <strong>Ctrl+Ins</strong> (copiere) și
+<strong>Shift+Ins</strong> (lipirea selecției primare). Nu există nicio setare care să elibereze aceste taste, așa că folosiți în
+schimb <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (sau Ctrl+Alt+C / X / V).</p>
+<p>Ele ignoră și cererile unui program de a folosi clipboardul, așa că <strong>un utilitar de clipboard este obligatoriu</strong>
+pentru a copia din Navigator.</p>
+<p>În <strong>xfce4-terminal</strong>, deschideți și <em>Edit &gt; Preferences &gt; Advanced</em> și activați <strong>Disable all menu access keys</strong> și
+<strong>Disable menu shortcut key</strong>. Altfel terminalul își deschide propriile meniuri la Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H și F10, pe care le folosește Navigator. Aceasta nu are legătură cu clipboardul, dar este următorul lucru de
+care v-ați lovi.</p>
+<h3 id="pycharm-și-alte-ide-uri-jetbrains">PyCharm și alte IDE-uri JetBrains<a class="anchor" href="#pycharm-%C8%99i-alte-ide-uri-jetbrains" aria-hidden="true">§</a></h3>
+<p>Terminalul încorporat ignoră cererile unui program de a folosi clipboardul, așa că instalați un utilitar de
+clipboard. Cu opțiunea <em>Clipboardul sistemului</em> dezactivată, copierea și lipirea în interiorul lui Navigator
+funcționează și fără el.</p>
+<h2 id="fără-un-utilitar-de-clipboard">Fără un utilitar de clipboard<a class="anchor" href="#f%C4%83r%C4%83-un-utilitar-de-clipboard" aria-hidden="true">§</a></h2>
+<p>Navigator funcționează și fără un utilitar de clipboard instalat:</p>
+<ul>
+<li>Copierea și lipirea <strong>în interiorul lui Navigator</strong> funcționează. Când clipboardul desktopului nu poate fi citit,
+Navigator lipește propria ultimă copie. Prima dată când se întâmplă acest lucru, un mesaj sugerează instalarea unui
+utilitar de clipboard.</li>
+<li>Copierea <strong>din Navigator</strong> în alte programe funcționează doar dacă terminalul acceptă cererea (Ghostty o acceptă;
+xfce4-terminal, GNOME Terminal și PyCharm nu).</li>
+<li>Lipirea <strong>în Navigator</strong> din alte programe funcționează întotdeauna cu tasta de lipire proprie a terminalului
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Problema este că Lipirea din Navigator poate lipi atunci ce <em>ați copiat ultima dată în Navigator</em>, nu ce ați copiat
+între timp în alt program.</p>
+<h2 id="pe-un-server-la-distanță-prin-ssh">Pe un server la distanță prin ssh<a class="anchor" href="#pe-un-server-la-distan%C8%9B%C4%83-prin-ssh" aria-hidden="true">§</a></h2>
+<p>Când rulați Navigator pe altă mașină prin ssh, Navigator rulează <em>acolo</em>, dar clipboardul pe care îl doriți este pe
+calculatorul <em>dumneavoastră</em>. Un utilitar de clipboard pe server nu poate ajuta singur: serverul nu are desktop, așa
+că <code>xclip</code> de acolo nu are unde să pună textul. Există trei moduri de a acoperi această distanță și puteți folosi mai
+multe dintre ele.</p>
+<p><strong>Copierea și lipirea în interiorul lui Navigator funcționează întotdeauna</strong>, orice ați configura. Când clipboardul de
+pe calculatorul dumneavoastră nu poate fi accesat, Navigator lipește propria ultimă copie.</p>
+<h3 id="lipirea-înăuntru-tasta-de-lipire-a-terminalului">Lipirea înăuntru: tasta de lipire a terminalului<a class="anchor" href="#lipirea-%C3%AEn%C4%83untru-tasta-de-lipire-a-terminalului" aria-hidden="true">§</a></h3>
+<p>Lipirea proprie a terminalului (de obicei <strong>Ctrl+Shift+V</strong>, sau meniul său) tastează clipboardul local în sesiunea
+ssh. Nu are nevoie de nicio configurare și este cea mai rapidă cale de a aduce text de pe calculatorul
+dumneavoastră, deoarece nimic nu trebuie să călătorească înapoi pentru a-l aduce. Tastele de lipire ale lui Navigator
+sunt necesare doar pentru textul copiat în interiorul lui Navigator.</p>
+<h3 id="copierea-în-afară-terminalul-osc-52">Copierea în afară: terminalul (OSC 52)<a class="anchor" href="#copierea-%C3%AEn-afar%C4%83-terminalul-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator îi cere terminalului local să pună textul copiat în clipboard, folosind o funcție a terminalului numită
+OSC 52. Cererea circulă prin conexiunea ssh ca orice altă ieșire, așa că nu are nevoie de nimic pe server. Dacă
+funcționează depinde de terminalul <strong>local</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Copiere în afară</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Funcționează</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Funcționează (<code>clipboard_control</code> trebuie să permită <code>write-clipboard</code>, cum face implicit)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Funcționează (<code>osc52</code> din <code>[terminal]</code> nu trebuie să fie <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nu este acceptat; folosiți redirecționarea X11 (mai jos)</td>
+</tr>
+<tr>
+<td>PyCharm și alte terminale JetBrains</td>
+<td>Nu este acceptat</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Pentru a vă testa terminalul fără Navigator, rulați aceasta pe server și apoi lipiți pe calculatorul dumneavoastră:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Dacă sosește <code>hello</code>, atunci funcționează și copierea din Navigator. Dacă nu, terminalul ignoră OSC 52.</p>
+<p>OSC 52 poate și <em>citi</em> clipboardul, dar majoritatea terminalelor refuză sau vă întreabă mai întâi, așa că pentru a
+lipi înăuntru folosiți tasta de lipire a terminalului.</p>
+<h3 id="în-ambele-sensuri-redirecționarea-x11">În ambele sensuri: redirecționarea X11<a class="anchor" href="#%C3%AEn-ambele-sensuri-redirec%C8%9Bionarea-x11" aria-hidden="true">§</a></h3>
+<p>ssh poate transporta conexiunile X11 de la server înapoi la calculatorul dumneavoastră. Serverul primește atunci un
+<code>DISPLAY</code> care duce la desktopul dumneavoastră, iar utilitarul de clipboard al lui Navigator de pe server ajunge la
+clipboardul <strong>dumneavoastră</strong>, pentru copiere și pentru lipire, indiferent ce acceptă terminalul.</p>
+<p>Aveți nevoie de:</p>
+<ul>
+<li><strong>Pe calculatorul dumneavoastră</strong>: un server X. Orice desktop X11 are unul; pe Wayland, XWayland face această treabă
+și împarte clipboardul cu programele Wayland.</li>
+<li><strong>Pe server</strong>: <code>xclip</code> (sau <code>xsel</code>) și <code>xauth</code> (<code>sudo apt install xclip xauth</code>, sau <code>sudo dnf install xclip xorg-x11-xauth</code>), și <code>X11Forwarding yes</code> în <code>/etc/ssh/sshd_config</code>, pe care majoritatea distribuțiilor îl setează
+deja. Verificați cu <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Apoi conectați-vă cu <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Prima dată s-ar putea să vedeți <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Este inofensiv: <code>xauth</code>
+creează fișierul, iar mesajul nu mai apare. Pentru a verifica dacă funcționează:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Porniți Navigator din aceeași sesiune, cu opțiunea <em>Clipboardul sistemului</em> activată. Pentru a redirecționa X11 la
+fiecare conectare la acel server, adăugați aceasta în <code>~/.ssh/config</code> pe calculatorul dumneavoastră:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>De reținut:</p>
+<ul>
+<li><strong>Securitate.</strong> <code>-Y</code> îi încredințează serverului sesiunea X: un program de pe el, sau oricine are root acolo, vă
+poate citi tastele apăsate, ecranul și clipboardul cât timp sunteți conectat. Folosiți-l doar cu servere în care
+aveți încredere. Simplul <code>-X</code> restricționează serverul, dar restricția poate împiedica și <code>xclip</code> să vă citească
+clipboardul, așa că lipirea s-ar putea să nu funcționeze.</li>
+<li><strong>Lipirea are o mică întârziere.</strong> Fiecare lipire din Navigator pornește <code>xclip</code> pe server, care vă aduce
+clipboardul prin rețea. Câteva sute de milisecunde sunt normale prin internet. Tasta de lipire a terminalului evită
+acest drum dus-întors. Dacă aducerea durează mai mult de 2 secunde, Navigator renunță și lipește propria ultimă
+copie.</li>
+<li><strong>O copie poate dispărea la deconectare.</strong> <code>xclip</code> continuă să servească textul copiat de pe server, așa că lipiți-l
+undeva pe calculatorul dumneavoastră înainte de a vă deconecta, dacă aveți nevoie de el după aceea.</li>
+</ul>
+<h3 id="în-tmux-sau-screen">În tmux sau screen<a class="anchor" href="#%C3%AEn-tmux-sau-screen" aria-hidden="true">§</a></h3>
+<p>În <strong>tmux</strong>, lăsați tmux să transmită cererile de copiere OSC 52 către terminal adăugând aceasta în <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Redirecționarea X11 funcționează în tmux atâta timp cât sesiunea tmux a fost pornită dintr-o sesiune ssh cu
+redirecționare. O sesiune creată mai devreme, sau reatașată dintr-o conexiune nouă, păstrează vechiul <code>DISPLAY</code>.
+Rulați acolo <code>export DISPLAY=...</code> cu noua valoare, sau porniți Navigator într-o fereastră tmux nouă.</p>
+<p>Dacă un terminal afișează caractere fără sens când copiați, puteți dezactiva calea prin terminal pornind Navigator cu
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="depanare">Depanare<a class="anchor" href="#depanare" aria-hidden="true">§</a></h2>
+<p><strong>Copierea nu face nimic, sau textul nu ajunge în alte programe.</strong>
+Nu este instalat niciun utilitar de clipboard, iar terminalul ignoră cererea lui Navigator. Instalați <code>xclip</code> sau
+<code>wl-clipboard</code> (vedeți <a href="#pornire-rapid%C4%83">Pornire rapidă</a>).</p>
+<p><strong>Lipirea lipește un text vechi, nu ce tocmai am copiat în alt program.</strong>
+Navigator nu a putut citi clipboardul desktopului și a folosit propria ultimă copie. Instalați un utilitar de
+clipboard. În Ghostty puteți seta și <code>clipboard-read = allow</code>. Până atunci, folosiți tasta de lipire a terminalului
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins lipește altceva decât Ctrl+V.</strong>
+Terminalul a prins Shift+Ins și a lipit <em>selecția primară</em> (ultimul text evidențiat oriunde) în loc de clipboard. În
+Ghostty, dezactivați tasta cum este arătat mai sus. În xfce4-terminal și GNOME Terminal, folosiți Ctrl+V.</p>
+<p><strong>O tastă nu face absolut nimic.</strong>
+Probabil terminalul sau desktopul păstrează acea tastă. Dintr-o copie a surselor lui Navigator puteți vedea ce sosește
+de fapt:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Apăsați tasta. Dacă nu se afișează nimic, terminalul a păstrat-o. Apăsați <code>q</code> de două ori pentru a ieși. Folosiți o
+altă tastă dintre cele enumerate mai sus, sau atribuiți-o pe a dumneavoastră (secțiunea următoare).</p>
+<p><strong>Prin ssh, textul copiat nu ajunge niciodată pe calculatorul meu.</strong>
+Serverul nu are desktop, iar terminalul local ignoră OSC 52. Folosiți redirecționarea X11 (<code>ssh -Y</code>) sau un terminal
+care acceptă OSC 52; vedeți <a href="#pe-un-server-la-distan%C8%9B%C4%83-prin-ssh">Pe un server la distanță prin ssh</a>.</p>
+<p><strong>Prin ssh, lipirea durează puțin.</strong>
+Cu redirecționarea X11, fiecare lipire vă aduce clipboardul prin rețea. Folosiți tasta de lipire a terminalului
+(Ctrl+Shift+V) pentru text de pe calculatorul dumneavoastră; nu are nevoie de drumul dus-întors.</p>
+<p><strong>Funcționează într-un terminal și în altul nu.</strong>
+Este de așteptat. Verificați acel terminal în <a href="#note-despre-terminale">Note despre terminale</a>.</p>
+<h2 id="schimbarea-tastelor">Schimbarea tastelor<a class="anchor" href="#schimbarea-tastelor" aria-hidden="true">§</a></h2>
+<p>Fiecare tastă poate fi schimbată în <strong>Opțiuni &gt; Configurare &gt; Atribuire taste</strong>, sau în
+<code>~/.config/navigator/keybindings.ini</code>. O comandă poate avea mai multe taste, separate prin virgule:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>O tastă poate aparține unei singure comenzi în același loc. Pentru a da Ctrl+C altei funcții în editor, luați-o mai
+întâi de la <code>clipboard_copy</code>.</p>
+<p>Navigator scrie fișierul cu toate valorile implicite la prima pornire și păstrează ce este scris acolo. Dacă fișierul
+dumneavoastră este mai vechi decât o schimbare a valorilor implicite, își păstrează tastele vechi. Alegeți comanda în
+caseta de dialog <em>Atribuire taste</em> și apăsați <strong>Implicit</strong> pentru a le lua pe cele noi.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ajutor</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalare</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Anterioara</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Următoarea</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ro/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Cod sursă</a>
+</footer>
+</body>
+</html>

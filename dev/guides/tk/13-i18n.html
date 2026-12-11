@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="tk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terjime we sagdan çepe tekst - Navigator</title>
+<meta name="description" content="Iňlis teksti açar bolup hyzmat edýär; her dil TOML katalogydyr. Tekst görkezilýän ýerinde tr() arkaly terjime edilýär we ýewreý we arap dillerini dogry ýerleşdirýän çagyryşlar bilen çyzylýar.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/tk/13-i18n.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/13-i18n.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/13-i18n.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/13-i18n.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/13-i18n.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/13-i18n.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/13-i18n.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/13-i18n.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/13-i18n.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/13-i18n.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/13-i18n.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/13-i18n.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/13-i18n.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/13-i18n.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/13-i18n.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/13-i18n.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/13-i18n.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/13-i18n.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/13-i18n.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/13-i18n.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/13-i18n.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/13-i18n.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/13-i18n.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/13-i18n.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/13-i18n.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/13-i18n.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/13-i18n.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/13-i18n.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/13-i18n.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/13-i18n.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/13-i18n.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/13-i18n.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/13-i18n.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/13-i18n.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/13-i18n.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/13-i18n.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/13-i18n.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/13-i18n.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/13-i18n.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/13-i18n.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/13-i18n.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/13-i18n.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/13-i18n.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/13-i18n.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/13-i18n.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/13-i18n.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/13-i18n.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/13-i18n.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/13-i18n.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/13-i18n.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/13-i18n.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/13-i18n.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/13-i18n.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/13-i18n.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/13-i18n.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/13-i18n.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/13-i18n.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/13-i18n.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/13-i18n.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/13-i18n.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/13-i18n.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/13-i18n.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/13-i18n.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/13-i18n.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Terjime we sagdan çepe tekst</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../tk/index.html"><span class="hot">M</span>azmuny</a>
+    <a href="../../../install/index.html"><span class="hot">G</span>urnama</a>
+    <a href="index.html"><span class="hot">G</span>ollanmalar</a>
+    <a href="../../reference/index.html"><span class="hot">S</span>algylanma</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../en/13-i18n.html" lang="en">English</a></li>
+<li><a href="../lv/13-i18n.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/13-i18n.html" lang="ru">Русский</a></li>
+<li><a href="../he/13-i18n.html" lang="he">עברית</a></li>
+<li><a href="../ar/13-i18n.html" lang="ar">العربية</a></li>
+<li><a href="../ja/13-i18n.html" lang="ja">日本語</a></li>
+<li><a href="../zh/13-i18n.html" lang="zh">中文</a></li>
+<li><a href="../de/13-i18n.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/13-i18n.html" lang="fr">Français</a></li>
+<li><a href="../es/13-i18n.html" lang="es">Español</a></li>
+<li><a href="../pt/13-i18n.html" lang="pt">Português</a></li>
+<li><a href="../it/13-i18n.html" lang="it">Italiano</a></li>
+<li><a href="../ko/13-i18n.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/13-i18n.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/13-i18n.html" lang="uk">Українська</a></li>
+<li><a href="../pl/13-i18n.html" lang="pl">Polski</a></li>
+<li><a href="../tr/13-i18n.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/13-i18n.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/13-i18n.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/13-i18n.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/13-i18n.html" lang="th">ไทย</a></li>
+<li><a href="../hi/13-i18n.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/13-i18n.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/13-i18n.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/13-i18n.html" lang="ur">اردو</a></li>
+<li><a href="../cs/13-i18n.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/13-i18n.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/13-i18n.html" lang="ro">Română</a></li>
+<li><a href="../hu/13-i18n.html" lang="hu">Magyar</a></li>
+<li><a href="../el/13-i18n.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/13-i18n.html" lang="da">Dansk</a></li>
+<li><a href="../fi/13-i18n.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/13-i18n.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/13-i18n.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/13-i18n.html" lang="bg">Български</a></li>
+<li><a href="../hr/13-i18n.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/13-i18n.html" lang="sr">Српски</a></li>
+<li><a href="../sl/13-i18n.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/13-i18n.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/13-i18n.html" lang="et">Eesti</a></li>
+<li><a href="../ca/13-i18n.html" lang="ca">Català</a></li>
+<li><a href="../ms/13-i18n.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/13-i18n.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/13-i18n.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/13-i18n.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/13-i18n.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/13-i18n.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/13-i18n.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/13-i18n.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/13-i18n.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/13-i18n.html" lang="gl">Galego</a></li>
+<li><a href="../eu/13-i18n.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/13-i18n.html" lang="sq">Shqip</a></li>
+<li><a href="../is/13-i18n.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/13-i18n.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/13-i18n.html" lang="ky">Кыргызча</a></li>
+<li><a href="13-i18n.html" lang="tk" aria-current="true">Türkmençe</a></li>
+<li><a href="../tg/13-i18n.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/13-i18n.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/13-i18n.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/13-i18n.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/13-i18n.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/13-i18n.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ş</span>rift</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Ulgamyň deň giňlikli şrifti</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mazmuny</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mazmuny">
+    <div class="frame">
+      <p class="caption">Mazmuny</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Programmistler üçin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programmirleme gollanmalary</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Umumy syn</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Wakalar sikli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widjetler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktiw bahalar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Wakalar, buýruklar we düwmeler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stil tablisalary</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml dili</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponentler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialog penjireleri we dolandyryş elementleri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Penjireler we menýular</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python-dan widjetler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Maglumat bazasy</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html" aria-current="page">Terjime we sagdan çepe tekst</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tr-we-onu%C5%88-d%C3%BCzg%C3%BCnleri">tr() we onuň düzgünleri</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#belgilemed%C3%A4ki-%C3%BDazgylar">Belgilemedäki ýazgylar</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#python-dan-janly-tekst">Python-dan janly tekst</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kataloglar">Kataloglar</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#dili-sa%C3%BDlamak">Dili saýlamak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kataloglary-de%C5%88-saklamak">Kataloglary deň saklamak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#teksti-%C3%B6l%C3%A7emek">Teksti ölçemek</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#teksti-bidi-%C3%BC%C3%A7in-howpsuz-%C3%A7yzmak">Teksti bidi üçin howpsuz çyzmak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator-yň içi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Plagin ýazmak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testirlemek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Kitaphana salgylanmasy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="tk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Terjime we sagdan çepe tekst</h1>
+<article>
+<p>Iňlis teksti açar bolup hyzmat edýär; her dil TOML katalogydyr. Tekst görkezilýän ýerinde <a href="../../reference/navkit/i18n.html#tr"><code>tr()</code></a> arkaly terjime edilýär we ýewreý we arap dillerini dogry ýerleşdirýän çagyryşlar bilen çyzylýar.</p>
+<h2 id="tr-we-onuň-düzgünleri"><code>tr()</code> we onuň düzgünleri<a class="anchor" href="#tr-we-onu%C5%88-d%C3%BCzg%C3%BCnleri" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+
+<span class="n">title</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy"</span><span class="p">)</span>                                               <span class="c1"># a literal key</span>
+<span class="n">message</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy </span><span class="si">{name}</span><span class="s2"> to </span><span class="si">{target}</span><span class="s2">?"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"a.txt"</span><span class="p">,</span> <span class="n">target</span><span class="o">=</span><span class="s2">"/tmp"</span><span class="p">)</span>
+<span class="n">count</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>                         <span class="c1"># "3 files"</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">folder</span><span class="o">=</span><span class="s2">"docs"</span><span class="p">)</span>
+<span class="n">button</span> <span class="o">=</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~B~ackground"</span><span class="p">,</span> <span class="n">context</span><span class="o">=</span><span class="s2">"job"</span><span class="p">)</span>                       <span class="c1"># one caption, two meanings</span>
+</code></pre>
+<ul>
+<li><strong>Açar literaldyr.</strong> Çykaryjy açarlary çeşme kody okap tapýar; <code>tr(variable)</code> hiç haçan çykarylmaýar.</li>
+<li><strong>Bütin sözlemler, atly ýer tutujylar.</strong> Terjime edilen bölekleri hiç haçan birleşdirmäň: <code>tr(&quot;Copy&quot;) + &quot; &quot; + name</code> ady birinji goýýan dile terjime edilip bilinmeýär.</li>
+<li><strong>Sanlar <a href="../../reference/navkit/i18n.html#tr_n"><code>tr_n()</code></a> arkaly geçýär</strong>, hiç haçan <code>&quot;s&quot; if n != 1</code> däl: köp dilde üç ýa-da ondan köp görnüş bar. Ol <code>{n}</code>-i we atly argumentleri özi goýýar.</li>
+<li><strong><code>context=</code></strong> iki zady aňladýan bir iňlis ýazgysyny aýyrýar; katalogdaky açar <code>&quot;job|~B~ackground&quot;</code>.</li>
+<li><strong><code>~X~</code> çalt düwmäni belleýär.</strong> Terjimeçi terjimedäki harpy özi saýlaýar.</li>
+</ul>
+<p>Ýazylan ýerinde terjime edilmeýän tekst üçin iki kömekçi:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_noop</span><span class="p">,</span> <span class="n">verbatim</span>
+
+<span class="n">SORT_ORDERS</span> <span class="o">=</span> <span class="p">(</span><span class="n">tr_noop</span><span class="p">(</span><span class="s2">"Name"</span><span class="p">),</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s2">"Size"</span><span class="p">))</span>   <span class="c1"># extracted, stays English here</span>
+<span class="n">shown</span> <span class="o">=</span> <span class="p">[</span><span class="n">tr</span><span class="p">(</span><span class="n">order</span><span class="p">)</span> <span class="k">for</span> <span class="n">order</span> <span class="ow">in</span> <span class="n">SORT_ORDERS</span><span class="p">]</span>        <span class="c1"># translated where shown</span>
+<span class="n">symbol</span> <span class="o">=</span> <span class="n">verbatim</span><span class="p">(</span><span class="s2">"Aa"</span><span class="p">)</span>                             <span class="c1"># in markup: a caption never translated</span>
+</code></pre>
+<p>Terjime edilmeýär: buýruk klaslarynyň atlary (olary düwme zolagy terjime edýär), düwmeleriň beýany, taryh identifikatorlary, ýollar, žurnal teksti we programmistiň ýalňyşlyklary. Ulanyja görkezilýän ýalňyşlyk döredilýän ýerinde terjime edilýär.</p>
+<h2 id="belgilemedäki-ýazgylar">Belgilemedäki ýazgylar<a class="anchor" href="#belgilemed%C3%A4ki-%C3%BDazgylar" aria-hidden="true">§</a></h2>
+<p><code>text</code>, <code>title</code>, <code>label_text</code>, <code>items</code> ýa-da <code>prompt</code> häsiýetine berlen setir literalyny generator <code>tr()</code> bilen örtýär we ol programma işläp durka diliň üýtgemegine eýerýär. Hiç zat ýazmak gerek däl:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">OptionsDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Options"</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">40</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">36</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~S~how hidden files"</span><span class="p">,</span> <span class="s2">"~C~onfirm deletion"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">tooltips</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Files whose names start with a dot"</span><span class="p">,</span> <span class="s2">""</span><span class="p">]</span>
+</code></pre>
+<p>Galan ähli zat <code>tr</code>-i özi çagyrýar; şeýle setir hem baglanýar, sebäbi ol dili okaýar:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Summary</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">files</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">folder</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files in </span><span class="si">{folder}</span><span class="s2">"</span><span class="p">,</span> <span class="n">root</span><span class="o">.</span><span class="n">files</span><span class="p">,</span> <span class="n">folder</span><span class="o">=</span><span class="n">root</span><span class="o">.</span><span class="n">folder</span><span class="p">)</span>
+</code></pre>
+<h2 id="python-dan-janly-tekst">Python-dan janly tekst<a class="anchor" href="#python-dan-janly-tekst" aria-hidden="true">§</a></h2>
+<p><code>render()</code> içinde çyzylýan tekst dile özi eýerýär. Ekranda galýan widjete bir gezek berlen tekst baglama bolmaly, ýogsa ol döredilen dilinde galýar; her gezek görkezilende täzeden döredilýän penjire ýönekeý <code>tr()</code> alyp biler.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">label</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p><code>yielding=True</code> soňky kodyň onuň üstünden başga ýazgy bermegine ýol berýär.</p>
+<h2 id="kataloglar">Kataloglar<a class="anchor" href="#kataloglar" aria-hidden="true">§</a></h2>
+<p><code>navml/locales/CODE.toml</code> widjet kitaphanasynyň tekstini, <code>navigator/locales/CODE.toml</code> bolsa programmanyňkyny saklaýar; ulanyjynyň <code>navigator.ini</code> ýanyndaky öz <code>locales/</code> bukjasy iň soňunda okalýar we ýeňýär.</p>
+<pre class="code" dir="ltr"><code><span class="k">[meta]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Latviešu"</span>
+<span class="n">flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"LV"</span>
+
+<span class="k">[strings]</span>
+<span class="c1"># navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37</span>
+<span class="s2">"~D~irectory name"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"~D~irektorija nosaukums"</span>
+<span class="s2">"Copy {name}?"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Kopēt {name}?"</span>
+<span class="c1"># one, other, zero: Latvian's plural forms, in its rule's order</span>
+<span class="s2">"{n} file"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"{n} fails"</span><span class="p">,</span><span class="w"> </span><span class="s2">"{n} faili"</span><span class="p">,</span><span class="w"> </span><span class="s2">"{n} failu"</span><span class="p">]</span>
+<span class="s2">"job|~B~ackground"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"~F~onā"</span>
+</code></pre>
+<p>Boş baha terjime edilmedik hasaplanýar we iňlisçe görkezilýär. <code>[meta] direction = &quot;rtl&quot;</code> bütin ekrany aýna görnüşinde öwürýär (ýewreý, arap).</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">LOCALE</span><span class="p">,</span> <span class="n">register_directory</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">locales</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"locales"</span><span class="p">)</span>
+<span class="n">locales</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+<span class="p">(</span><span class="n">locales</span> <span class="o">/</span> <span class="s2">"lv.toml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">[meta]</span>
+<span class="s2">name = "Latviešu"</span>
+
+<span class="s2">[strings]</span>
+<span class="s2">"~N~ame" = "~V~ārds"</span>
+<span class="s2">"Copy </span><span class="si">{name}</span><span class="s2">?" = "Kopēt </span><span class="si">{name}</span><span class="s2">?"</span>
+<span class="s2">"</span><span class="si">{n}</span><span class="s2"> file" = ["</span><span class="si">{n}</span><span class="s2"> fails", "</span><span class="si">{n}</span><span class="s2"> faili", "</span><span class="si">{n}</span><span class="s2"> failu"]</span>
+<span class="s2">"""</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+<span class="n">register_directory</span><span class="p">(</span><span class="n">locales</span><span class="p">)</span>
+
+<span class="n">label</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="n">LOCALE</span><span class="o">.</span><span class="n">code</span> <span class="o">=</span> <span class="s2">"lv"</span>                      <span class="c1"># what --language lv does</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Copy </span><span class="si">{name}</span><span class="s2">?"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"a.txt"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"Kopēt a.txt?"</span>
+    <span class="k">assert</span> <span class="p">[</span><span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files"</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">10</span><span class="p">)]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"1 fails"</span><span class="p">,</span> <span class="s2">"2 faili"</span><span class="p">,</span> <span class="s2">"10 failu"</span><span class="p">]</span>
+    <span class="k">assert</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Not in the catalogue"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"Not in the catalogue"</span>
+    <span class="k">assert</span> <span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~V~ārds"</span>     <span class="c1"># the binding followed</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">LOCALE</span><span class="o">.</span><span class="n">code</span> <span class="o">=</span> <span class="s2">"en"</span>
+<span class="k">assert</span> <span class="n">label</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~N~ame"</span>
+</code></pre>
+<h2 id="dili-saýlamak">Dili saýlamak<a class="anchor" href="#dili-sa%C3%BDlamak" aria-hidden="true">§</a></h2>
+<p><code>nav --language lv</code>, soňra <em>Parametrler &gt; Interfeýs</em> içindäki <em>Dil</em>, soňra <code>$LC_ALL</code>/<code>$LC_MESSAGES</code>/<code>$LANG</code>, soňra iňlis dili. Kodda <a href="../../reference/navkit/i18n.html#localecode"><code>LOCALE.code</code></a> häzirki dildir; oňa baha bermek <code>tr()</code>-e baglanan ähli zady çalyşýar.</p>
+<h2 id="kataloglary-deň-saklamak">Kataloglary deň saklamak<a class="anchor" href="#kataloglary-de%C5%88-saklamak" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>extract<span class="w"> </span>de<span class="w"> </span>--name<span class="w"> </span>Deutsch<span class="w">   </span><span class="c1"># both layers: add what is missing</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>check<span class="w">                       </span><span class="c1"># exit 1 on gaps, unused keys, hotkey clashes</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>check<span class="w"> </span>lv
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>extract<span class="w"> </span>de<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w">       </span><span class="c1"># the same for any package</span>
+./venv/bin/python<span class="w"> </span>tools/fitcheck.py<span class="w"> </span>--language<span class="w"> </span>de<span class="w"> </span>--check<span class="w">   </span><span class="c1"># every caption fits its control</span>
+</code></pre>
+<p><code>extract</code> terjime edileni saklaýar, täze açarlary ulanylýan ýerleri bilen <code>&quot;&quot;</code> görnüşinde goşýar we indi hiç zat ulanmaýan açarlary <code>[unused]</code> tablisasyna geçirýär. Bir test <code>check</code>-i işledýär.</p>
+<h2 id="teksti-ölçemek">Teksti ölçemek<a class="anchor" href="#teksti-%C3%B6l%C3%A7emek" aria-hidden="true">§</a></h2>
+<p>CJK nyşany iki öýjük, birleşdiriji belgi bolsa nol öýjük tutýar. Görkezilýän teksti <code>len()</code> bilen däl-de, <a href="../../reference/navkit/bidi.html"><code>navkit.bidi</code></a> bilen ölçäň, kesiň we dolduryň:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.bidi</span><span class="w"> </span><span class="kn">import</span> <span class="n">display_width</span><span class="p">,</span> <span class="n">fit_cells</span><span class="p">,</span> <span class="n">pad_cells</span>
+
+<span class="k">assert</span> <span class="n">display_width</span><span class="p">(</span><span class="s2">"名前"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">fit_cells</span><span class="p">(</span><span class="s2">"名前です"</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"名前"</span>
+<span class="k">assert</span> <span class="n">pad_cells</span><span class="p">(</span><span class="s2">"OK"</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="s2">"center"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"  OK  "</span>
+</code></pre>
+<h2 id="teksti-bidi-üçin-howpsuz-çyzmak">Teksti bidi üçin howpsuz çyzmak<a class="anchor" href="#teksti-bidi-%C3%BC%C3%A7in-howpsuz-%C3%A7yzmak" aria-hidden="true">§</a></h2>
+<p>Teksti <a href="../../reference/navkit/screen.html#surfacedraw_text"><code>draw_text()</code></a> ýa-da <a href="../../reference/navkit/screen.html#surfacedraw_runs"><code>draw_runs()</code></a> bilen çyzyň, hiç haçan <code>set_cell()</code> bilen nyşanma-nyşan däl: bölek bitewiligine ýerleşdirilýär, şonuň üçin ýewreý we arap dilleri okalyş tertibinde we birleşdirilen görnüşde çykýar, aýna görnüşli ekranda bolsa tekst dogry tarapa yzyna öwrülýär.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScreenBuffer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.style</span><span class="w"> </span><span class="kn">import</span> <span class="n">Style</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_shortcut</span><span class="p">,</span> <span class="n">shortcut_runs</span>
+
+<span class="n">screen</span> <span class="o">=</span> <span class="n">ScreenBuffer</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+
+<span class="c1"># One run: Hebrew is reordered as a whole.</span>
+<span class="n">screen</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"abc שלום"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">8</span><span class="p">))</span> <span class="o">==</span> <span class="s2">"abc םולש"</span>
+
+<span class="c1"># A caption with a highlighted letter is ONE draw_runs call, several styles.</span>
+<span class="n">caption</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">letter</span> <span class="o">=</span> <span class="n">parse_shortcut</span><span class="p">(</span><span class="s2">"~S~ave"</span><span class="p">)</span>
+<span class="n">used</span> <span class="o">=</span> <span class="n">screen</span><span class="o">.</span><span class="n">draw_runs</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">shortcut_runs</span><span class="p">(</span><span class="n">caption</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">Style</span><span class="p">(),</span> <span class="n">Style</span><span class="p">(</span><span class="n">bold</span><span class="o">=</span><span class="kc">True</span><span class="p">)))</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">caption</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="n">used</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="s2">"Save"</span><span class="p">,</span> <span class="s2">"s"</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bold</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">screen</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bold</span>
+</code></pre>
+<ul>
+<li>Bir tekst ýaly okalýan birnäçe bölek (düwme we onuň bahasy, ýazgy we onuň çalt düwmesi) bir <code>draw_runs()</code> çagyryşydyr; iki çagyryş iki abzasdyr, her biri aýratyn ýerleşdirilýär.</li>
+<li>Ýerleşişiň ugruny görkezýän nyşan (aşaky menýunyň <code>►</code> nyşany) <code>set_cell()</code> bolýar, şonuň üçin aýna ony öwürýär.</li>
+<li>Mazmunynyň öz ugry bolan widjet (terminal, görüjidäki faýl, buýruk setiri) <code>mirrors = False</code> goýýar we aýna görnüşli ekranda çepden saga galýar.</li>
+<li><code>--direction {auto,ltr,rtl}</code> ýerleşişi synap görmek üçin katalogyň aýdýanyny ýatyrýar.</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../tk/index.html" data-key="F1"><span class="key">1</span>Kömek</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Gurnama</a>
+<a href="12-database.html" data-key="F3" rel="previous"><span class="key">3</span>Öňki</a>
+<a href="14-navigator-app.html" data-key="F4" rel="next"><span class="key">4</span>Indiki</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/tk/13-i18n.md" data-key="F8" rel="noopener"><span class="key">8</span>Çeşme kody</a>
+</footer>
+</body>
+</html>

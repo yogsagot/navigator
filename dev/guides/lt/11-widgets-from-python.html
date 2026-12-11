@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="lt" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valdikliai iš Python - Navigator</title>
+<meta name="description" content="Viską, ką daro žymėjimas, galima padaryti Python kalba: žymėjimas tik generuoja Python kodą. Šiame puslapyje valdikliai kode kuriami, keičiami, susiejami, randami, jiems suteikiamas fokusas ir jie...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/lt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/11-widgets-from-python.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/11-widgets-from-python.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/11-widgets-from-python.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/11-widgets-from-python.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/11-widgets-from-python.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/11-widgets-from-python.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/11-widgets-from-python.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/11-widgets-from-python.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/11-widgets-from-python.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/11-widgets-from-python.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/11-widgets-from-python.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Valdikliai iš Python</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../lt/index.html"><span class="hot">T</span>urinys</a>
+    <a href="../../../install/index.html"><span class="hot">Į</span>diegimas</a>
+    <a href="index.html"><span class="hot">V</span>adovai</a>
+    <a href="../../reference/index.html"><span class="hot">Ž</span>inynas</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>alba</summary>
+      <ul class="menubox">
+<li><a href="../en/11-widgets-from-python.html" lang="en">English</a></li>
+<li><a href="../lv/11-widgets-from-python.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/11-widgets-from-python.html" lang="ru">Русский</a></li>
+<li><a href="../he/11-widgets-from-python.html" lang="he">עברית</a></li>
+<li><a href="../ar/11-widgets-from-python.html" lang="ar">العربية</a></li>
+<li><a href="../ja/11-widgets-from-python.html" lang="ja">日本語</a></li>
+<li><a href="../zh/11-widgets-from-python.html" lang="zh">中文</a></li>
+<li><a href="../de/11-widgets-from-python.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/11-widgets-from-python.html" lang="fr">Français</a></li>
+<li><a href="../es/11-widgets-from-python.html" lang="es">Español</a></li>
+<li><a href="../pt/11-widgets-from-python.html" lang="pt">Português</a></li>
+<li><a href="../it/11-widgets-from-python.html" lang="it">Italiano</a></li>
+<li><a href="../ko/11-widgets-from-python.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/11-widgets-from-python.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/11-widgets-from-python.html" lang="uk">Українська</a></li>
+<li><a href="../pl/11-widgets-from-python.html" lang="pl">Polski</a></li>
+<li><a href="../tr/11-widgets-from-python.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/11-widgets-from-python.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/11-widgets-from-python.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/11-widgets-from-python.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/11-widgets-from-python.html" lang="th">ไทย</a></li>
+<li><a href="../hi/11-widgets-from-python.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/11-widgets-from-python.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/11-widgets-from-python.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/11-widgets-from-python.html" lang="ur">اردو</a></li>
+<li><a href="../cs/11-widgets-from-python.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/11-widgets-from-python.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/11-widgets-from-python.html" lang="ro">Română</a></li>
+<li><a href="../hu/11-widgets-from-python.html" lang="hu">Magyar</a></li>
+<li><a href="../el/11-widgets-from-python.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/11-widgets-from-python.html" lang="da">Dansk</a></li>
+<li><a href="../fi/11-widgets-from-python.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/11-widgets-from-python.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/11-widgets-from-python.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/11-widgets-from-python.html" lang="bg">Български</a></li>
+<li><a href="../hr/11-widgets-from-python.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/11-widgets-from-python.html" lang="sr">Српски</a></li>
+<li><a href="../sl/11-widgets-from-python.html" lang="sl">Slovenščina</a></li>
+<li><a href="11-widgets-from-python.html" lang="lt" aria-current="true">Lietuvių</a></li>
+<li><a href="../et/11-widgets-from-python.html" lang="et">Eesti</a></li>
+<li><a href="../ca/11-widgets-from-python.html" lang="ca">Català</a></li>
+<li><a href="../ms/11-widgets-from-python.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/11-widgets-from-python.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/11-widgets-from-python.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/11-widgets-from-python.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/11-widgets-from-python.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/11-widgets-from-python.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/11-widgets-from-python.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/11-widgets-from-python.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/11-widgets-from-python.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/11-widgets-from-python.html" lang="gl">Galego</a></li>
+<li><a href="../eu/11-widgets-from-python.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/11-widgets-from-python.html" lang="sq">Shqip</a></li>
+<li><a href="../is/11-widgets-from-python.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/11-widgets-from-python.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/11-widgets-from-python.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/11-widgets-from-python.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/11-widgets-from-python.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/11-widgets-from-python.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/11-widgets-from-python.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/11-widgets-from-python.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/11-widgets-from-python.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/11-widgets-from-python.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Š</span>riftas</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemos lygiaplotis šriftas</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Turinys</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Turinys">
+    <div class="frame">
+      <p class="caption">Turinys</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Kūrėjams</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programavimo vadovai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Apžvalga</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Įvykių ciklas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Valdikliai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktyviosios reikšmės</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Įvykiai, komandos ir klavišai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stilių lapai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Kalba .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponentai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialogo langai ir valdymo elementai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Langai ir meniu</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html" aria-current="page">Valdikliai iš Python</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#k%C5%ABrimas">Kūrimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#prid%C4%97jimas-ir-i%C5%A1d%C4%97stymas">Pridėjimas ir išdėstymas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#savas-valdiklis-paleistas-be-ekrano">Savas valdiklis, paleistas be ekrano</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#savybi%C5%B3-keitimas">Savybių keitimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#efektai-priklauso-mounted">Efektai priklauso mounted()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#valdikli%C5%B3-paie%C5%A1ka">Valdiklių paieška</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#fokusas">Fokusas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C5%A1alinimas">Šalinimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lang%C5%B3-ir-dialogo-lang%C5%B3-u%C5%BEv%C4%97rimas">Langų ir dialogo langų užvėrimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#dialogo-lang%C5%B3-paleidimas-i%C5%A1-apdorojimo-funkcij%C5%B3">Dialogo langų paleidimas iš apdorojimo funkcijų</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Duomenų bazė</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Vertimas ir tekstas iš dešinės į kairę</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator iš vidaus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Papildinio rašymas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testavimas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Bibliotekos žinynas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="lt" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Valdikliai iš Python</h1>
+<article>
+<p>Viską, ką daro žymėjimas, galima padaryti Python kalba: žymėjimas tik generuoja Python kodą. Šiame puslapyje valdikliai
+kode kuriami, keičiami, susiejami, randami, jiems suteikiamas fokusas ir jie šalinami, o pabaigoje aptariamos
+taisyklės, kurias pažeidus kyla bėdų.</p>
+<h2 id="kūrimas">Kūrimas<a class="anchor" href="#k%C5%ABrimas" aria-hidden="true">§</a></h2>
+<p>Kiekvienas <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> savo geometriją ir <code>parent</code> priima kaip vardinius
+argumentus. Komponentas taip pat priima kiekvieną savo deklaruotą savybę:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Label</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">panel</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>   <span class="c1"># added to root</span>
+<span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Connect"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok-cancel"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">host</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">46</span><span class="p">,</span> <span class="n">label_text</span><span class="o">=</span><span class="s2">"~H~ost"</span><span class="p">,</span> <span class="n">label_width</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">ok</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="s2">"~G~o"</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>Kiekvienas vaikas, kurį sukuria komponento žymėjimas, jau yra po konstruktoriaus: <code>dialog.ok</code>, <code>dialog.cancel</code>,
+<code>host.entry</code>.</p>
+<h2 id="pridėjimas-ir-išdėstymas">Pridėjimas ir išdėstymas<a class="anchor" href="#prid%C4%97jimas-ir-i%C5%A1d%C4%97stymas" aria-hidden="true">§</a></h2>
+<p><code>parent.add(child)</code> (arba <code>parent=</code> konstruktoriuje) prijungia valdiklį. Pridėtas prie valdiklio, kuris jau yra
+ekrane, jis iškart išdėstomas ir prijungiamas.</p>
+<p>Paprastas <code>Widget</code> tėvas išdėsto savo vaikus per visą savo dydį, nebent kuri nors kraštinė yra <strong>susieta</strong>. Norėdami
+vaiką padėti patys, susiekite jį:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>                 <span class="c1"># this rectangle, kept</span>
+<span class="n">backdrop</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">backdrop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                        <span class="c1"># the parent's whole area, following it</span>
+<span class="n">sidebar</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>    <span class="c1"># insets, as markup's anchors:</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>Žymėjimo komponento (<code>Dialog</code>, <code>Window</code>) vaikai išlaiko tai, kas jiems duota: komponentas niekada pats neišdėsto savo
+vaikų.</p>
+<h2 id="savas-valdiklis-paleistas-be-ekrano">Savas valdiklis, paleistas be ekrano<a class="anchor" href="#savas-valdiklis-paleistas-be-ekrano" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Count: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">count</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"+"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span>          <span class="c1"># a reactive write: the widget repaints</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>                 <span class="c1"># not ours: let it go on</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">counter</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">counter</span><span class="o">.</span><span class="n">focus</span><span class="p">(),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="s2">"Count: 0"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</code></pre>
+<ul>
+<li>Kiekviena <code>on_*</code> apdorojimo funkcija yra <code>async def</code>; sinchroninė atmetama kuriant klasę.</li>
+<li>Apdorojimo funkcija grąžina True, kai įvykį sunaudojo.</li>
+<li>Reaktyvusis atributas, įrašytas bet kur, perpiešia viską, kas jį skaitė.</li>
+</ul>
+<h2 id="savybių-keitimas">Savybių keitimas<a class="anchor" href="#savybi%C5%B3-keitimas" aria-hidden="true">§</a></h2>
+<p>Priskirkite reaktyviajam atributui, ir viskas, kas jį skaito, seka paskui. Du dalykai atmetami arba praleidžiami:</p>
+<ul>
+<li><strong>Priskyrimas per gyvą susiejimą iškelia išimtį.</strong> Pirma jį <code>unbind()</code>.</li>
+<li><strong>Kolekciją reikia pakeisti, o ne keisti jos turinį</strong>, kad ji būtų laikoma pasikeitusia:
+<code>w.items = [*w.items, &quot;new&quot;]</code>, niekada <code>w.items.append(&quot;new&quot;)</code>.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">ReactiveError</span><span class="p">,</span> <span class="n">bind</span><span class="p">,</span> <span class="n">is_bound</span><span class="p">,</span> <span class="n">unbind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">side</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>     <span class="c1"># what markup's `width: parent.width // 2` is</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">40</span>
+<span class="n">root</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">50</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">except</span> <span class="n">ReactiveError</span><span class="p">:</span>
+    <span class="k">pass</span>                                             <span class="c1"># bound: refused</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">"assigning over a binding should raise"</span><span class="p">)</span>
+
+<span class="n">unbind</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>                           <span class="c1"># keep 50, follow nothing</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">10</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">is_bound</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<p><code>unbind()</code> atributą nurodo pagal jo deklaraciją (<code>Widget.width</code>, <code>Label.text</code>), o ne eilute.</p>
+<p><strong>Nusileidžiantis</strong> (yielding) susiejimas yra numatytoji reikšmė, kurią paprastas priskyrimas pakeičia, užuot buvęs
+atmestas. Taip susietos žymėjimo išverstos antraštės, todėl <code>dialog.ok.text = &quot;~S~ave&quot;</code> veikia per <code>text: &quot;O~K~&quot;</code>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">caption</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>   <span class="c1"># follows the language</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="s2">"~T~itle"</span>                                    <span class="c1"># allowed: replaces it</span>
+</code></pre>
+<p>Valdiklio išvaizda aprašoma per <code>inline_style</code> arba <code>merge_style()</code>; jo <code>style</code> yra apskaičiuojamoji reikšmė ir jai
+priskirti negalima.</p>
+<h2 id="efektai-priklauso-mounted">Efektai priklauso <code>mounted()</code><a class="anchor" href="#efektai-priklauso-mounted" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/reactive.html#effect"><code>effect</code></a> įvykdo funkciją dabar ir vėl kaskart, kai pasikeičia tai, ką ji
+skaitė. Pašalinus valdiklį jo efektai sunaikinami, todėl valdiklis, kurį galima pašalinti ir vėl įdėti (kiekvienas
+dialogo langas, kiekvienas langas), juos deklaruoja metode
+<a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a>, kuris vykdomas po kiekvieno prijungimo. Viską, kas yra
+už reaktyviojo grafo ribų (laikmatį, procesą), atlaisvinkite metode
+<a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">ticks</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">mounted</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">effect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">w</span><span class="o">.</span><span class="n">ticks</span><span class="p">))</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">watcher</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>        <span class="c1"># mounted: the effect runs once</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">settle</span><span class="p">()</span>                              <span class="c1"># what the loop does between events</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">watcher</span><span class="p">)</span>                  <span class="c1"># its effects are disposed</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">watcher</span><span class="o">.</span><span class="n">is_mounted</span>
+</code></pre>
+<p>Už veikiančio ciklo ribų tarp pakeitimo ir efekto rezultato skaitymo iškvieskite <code>settle()</code> iš <code>navigator.testing</code>.</p>
+<h2 id="valdiklių-paieška">Valdiklių paieška<a class="anchor" href="#valdikli%C5%B3-paie%C5%A1ka" aria-hidden="true">§</a></h2>
+<p>Užklausų kalbos nėra; medis susideda iš paprastų atributų.</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_all</span><span class="p">(</span><span class="n">widget</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Every widget of class *kind* under *widget*."""</span>
+    <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="n">widget</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+            <span class="k">yield</span> <span class="n">child</span>
+        <span class="k">yield from</span> <span class="n">find_all</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">)</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ką pasiekti</th>
+<th>Kuo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>žymėjimo vaiką</td>
+<td>jo <code>id</code> kaip atributu: <code>dialog.ok</code>, <code>field.entry</code></td>
+</tr>
+<tr>
+<td>medį</td>
+<td><code>widget.children</code>, <code>widget.parent</code></td>
+</tr>
+<tr>
+<td>programą</td>
+<td><code>widget.application</code> (None, kol neprijungtas)</td>
+</tr>
+<tr>
+<td>tai, kas turi klaviatūrą</td>
+<td><code>app.focused</code></td>
+</tr>
+<tr>
+<td>viršutinį dialogo langą ar meniu</td>
+<td><code>app.modal</code></td>
+</tr>
+<tr>
+<td>langus</td>
+<td><code>desktop.windows()</code>, <code>desktop.active_window</code></td>
+</tr>
+<tr>
+<td>dialogo lango valdymo elementus</td>
+<td><code>dialog.controls()</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Widget.name</code> yra tai, ką stilių lape atitinka selektorius <code>#name</code>; tai nėra id.</p>
+<h2 id="fokusas">Fokusas<a class="anchor" href="#fokusas" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> atiduoda valdikliui klaviatūrą ir atsako, ar tai pavyko:
+valdiklis turi turėti <code>can_focus</code>, būti matomas, neišjungtas, prijungtas ir, jei yra viršutinis dialogo langas, būti
+jo viduje. <code>app.focus_next()</code> ir <code>app.focus_next(reverse=True)</code> yra Tab ir Shift+Tab.</p>
+<p><strong>Fokusą perkelkite tame pačiame iškvietime, kuris keičia tai, kas rodoma</strong>, niekada ne iš efekto, kuris vykdomas tik
+po viso įvykių paketo:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pages</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_page</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">page</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">first</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+            <span class="n">child</span><span class="o">.</span><span class="n">visible</span> <span class="o">=</span> <span class="n">child</span> <span class="ow">is</span> <span class="n">page</span>
+        <span class="n">first</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>            <span class="c1"># here, in this call</span>
+</code></pre>
+<p>Dialogo langas ar langas, kuris valdymo elementas pirmas gauna klaviatūrą, nurodo per <code>first_focus</code> žymėjime arba
+vardiniu argumentu.</p>
+<h2 id="šalinimas">Šalinimas<a class="anchor" href="#%C5%A1alinimas" aria-hidden="true">§</a></h2>
+<p><code>parent.remove(child)</code> atjungia vaiką ir viską po juo, įvykdo jų <code>unmounting()</code>, sunaikina jų efektus ir nuima
+fokusą, jei jis buvo viduje. Valdiklį vėliau galima vėl pridėti.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">note</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">note</span><span class="o">.</span><span class="n">parent</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="n">root</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>                    <span class="c1"># back again; mounted() runs again</span>
+</code></pre>
+<h2 id="langų-ir-dialogo-langų-užvėrimas">Langų ir dialogo langų užvėrimas<a class="anchor" href="#lang%C5%B3-ir-dialogo-lang%C5%B3-u%C5%BEv%C4%97rimas" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">dialog</span><span class="p">,</span> <span class="n">window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"done"</span><span class="p">)</span>          <span class="c1"># execute() answers "done"</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># ... or None, a cancel</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">request_close</span><span class="p">()</span>        <span class="c1"># as the close icon: asks first if must_ask()</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># at once</span>
+</code></pre>
+<p>Niekada nešalinkite dialogo lango ar lango iš jo tėvo rankomis: <code>close()</code> dar ir atsako tam, kas jo laukia, ir
+suaktyvina kitą langą.</p>
+<h2 id="dialogo-langų-paleidimas-iš-apdorojimo-funkcijų">Dialogo langų paleidimas iš apdorojimo funkcijų<a class="anchor" href="#dialogo-lang%C5%B3-paleidimas-i%C5%A1-apdorojimo-funkcij%C5%B3" aria-hidden="true">§</a></h2>
+<p>Apdorojimo funkcija, kuri laukia dialogo lango, užšaldo programą: ji laiko užimtą ciklą, kuris turėtų dialogo langą
+nupiešti ir perduoti jam klavišus. Darbą paleiskite su <code>spawn</code> ir grįžkite:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"f8"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">erase</span><span class="p">())</span>    <span class="c1"># started; the handler returns at once</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">erase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Erase"</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Erase it?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="o">...</span>
+</code></pre>
+<p><code>spawn</code> reikia veikiančios programos; valdiklyje, neprijungtame prie programos, jis iškelia išimtį.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../lt/index.html" data-key="F1"><span class="key">1</span>Pagalba</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Įdiegimas</a>
+<a href="10-windows-and-menus.html" data-key="F3" rel="previous"><span class="key">3</span>Ankstesnis</a>
+<a href="12-database.html" data-key="F4" rel="next"><span class="key">4</span>Kitas</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/lt/11-widgets-from-python.md" data-key="F8" rel="noopener"><span class="key">8</span>Išeities kodas</a>
+</footer>
+</body>
+</html>

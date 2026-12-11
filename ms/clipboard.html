@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="ms" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salin dan tampal dalam Navigator - Navigator</title>
+<meta name="description" content="Menyalin dan menampal dalam program terminal tidak semudah yang disangka. Navigator tidak memiliki tetingkap, jadi ia tidak boleh berhubung terus dengan papan keratan desktop anda seperti editor...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Salin dan tampal dalam Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">K</span>andungan</a>
+    <a href="../install/index.html"><span class="hot">P</span>emasangan</a>
+    <a href="../dev/guides/ms/index.html"><span class="hot">P</span>anduan</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>ujukan</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">B</span>ahasa</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="clipboard.html" lang="ms" aria-current="true">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>on</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fon monoruang sistem</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Kandungan</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Kandungan">
+    <div class="frame">
+      <p class="caption">Kandungan</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Bantuan Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fail dan direktori</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operasi fail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Perbandingan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Pepohon direktori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Tempat selain cakera</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Bekerja sebagai root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Sambungan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Tanda buku</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Melihat fail dan mengubahnya</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Pemapar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Bekerja dengan Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Baris arahan dan konsol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Memulakan Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Tetingkap</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Kotak dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Salin dan tampal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mula-pantas">Mula pantas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kekunci">Kekunci</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tetikus-dan-pemilihan-utama">Tetikus dan pemilihan utama</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tampal-terminal-anda-sendiri">Tampal terminal anda sendiri</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tetapan-guna-papan-keratan-sistem">Tetapan &quot;Guna papan keratan sistem&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#catatan-terminal">Catatan terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tanpa-alat-papan-keratan">Tanpa alat papan keratan</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pada-pelayan-jauh-melalui-ssh">Pada pelayan jauh melalui ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#penyelesaian-masalah">Penyelesaian masalah</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#mengubah-kekunci">Mengubah kekunci</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Tetapan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Kekunci dan warna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Menu pengguna dan perkaitan fail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Pemalam</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Alat</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Utiliti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Permainan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Bantuan tentang bantuan</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Pemalam</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Klien API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Klien IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Pelayan bahasa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Penyulitan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Perkhidmatan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Pratonton berpisah</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Saiz direktori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Senarai proses</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ms" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Salin dan tampal dalam Navigator</h1>
+<article>
+<p>Menyalin dan menampal dalam program terminal tidak semudah yang disangka. Navigator tidak memiliki tetingkap, jadi ia
+tidak boleh berhubung terus dengan papan keratan desktop anda seperti editor grafik. Ia mempunyai dua cara untuk
+mencapainya:</p>
+<ul>
+<li><strong>Alat papan keratan kecil</strong> yang dipasang pada komputer anda (<code>xclip</code> atau <code>xsel</code> pada X11, <code>wl-clipboard</code> pada
+Wayland). Navigator menyerahkan teks kepada alat itu, dan alat itu meletakkannya pada papan keratan. Inilah cara
+yang boleh dipercayai.</li>
+<li><strong>Terminal anda.</strong> Navigator boleh meminta terminal meletakkan teks pada papan keratan, atau membacanya semula.
+Sesetengah terminal melakukannya, sesetengah bertanya anda dahulu, dan sesetengah mengabaikan permintaan itu
+sepenuhnya.</li>
+</ul>
+<p>Selain itu, terminal menyimpan beberapa kekunci untuk dirinya sendiri, jadi kekunci yang menyalin dalam satu terminal
+mungkin tidak pernah sampai kepada Navigator dalam terminal lain. Panduan ini menerangkan apa yang berfungsi di mana,
+dan cara menyediakan semuanya supaya ia berfungsi dengan baik.</p>
+<h2 id="mula-pantas">Mula pantas<a class="anchor" href="#mula-pantas" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Pasang alat papan keratan.</strong> Ketahui jenis sesi desktop yang anda jalankan:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Kemudian pasang alat untuknya:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesi</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> berfungsi sebaik <code>xclip</code>; anda hanya memerlukan salah satu daripadanya.</p>
+</li>
+<li>
+<p><strong>Dalam editor, gunakan Ctrl+C, Ctrl+X dan Ctrl+V.</strong> Ia berfungsi dalam setiap terminal yang diuji setakat ini.</p>
+</li>
+<li>
+<p><strong>Jika anda menggunakan Ghostty</strong>, tambahkan baris ini pada <code>~/.config/ghostty/config</code> (atau <code>config.ghostty</code>) dan
+mulakan semula Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Itu sahaja yang diperlukan kebanyakan orang. Selebihnya panduan ini ialah perincian di sebaliknya. Menjalankan
+Navigator pada pelayan melalui ssh? Lihat <a href="#pada-pelayan-jauh-melalui-ssh">Pada pelayan jauh melalui ssh</a>.</p>
+<h2 id="kekunci">Kekunci<a class="anchor" href="#kekunci" aria-hidden="true">§</a></h2>
+<p>Kekunci bergantung pada tempat anda berada dalam Navigator.</p>
+<h3 id="dalam-editor-f4">Dalam editor (F4)<a class="anchor" href="#dalam-editor-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salin</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins atau Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Potong</td>
+<td><strong>Ctrl+X</strong>, Shift+Del atau Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Tampal</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins atau Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Padam blok bertanda tanpa menyalinnya</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Keempat-empatnya juga terdapat di bahagian atas menu <strong>Editor</strong> (pada bar menu semasa editor aktif).</p>
+<p>Salin dan Potong berfungsi pada blok bertanda. Untuk menanda blok, tahan Shift sambil menggerakkan kursor, atau seret
+dengan tetikus.</p>
+<p>Terdapat tiga set kekunci kerana tiada satu set pun yang berfungsi di mana-mana:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> ialah kekunci asal DOS Navigator. Sesetengah terminal menyimpan Ctrl+Ins dan
+Shift+Ins untuk dirinya sendiri (lihat <a href="#catatan-terminal">Catatan terminal</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> ialah kekunci yang digunakan setiap program lain.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> ialah set simpanan, jika terminal atau desktop anda mengambil dua set yang
+lain.</li>
+</ul>
+<blockquote>
+<p><strong>Datang dari DOS Navigator?</strong> Editornya menggunakan Ctrl+C, Ctrl+X dan Ctrl+V untuk Page Down, kursor ke bawah dan
+togol sisip/tulis ganti (kekunci WordStar). Navigator menggunakannya untuk papan keratan. PgDn, Down dan Ins masih
+melakukan tugas itu. Kekunci WordStar yang lain (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S dan seterusnya) juga tidak diikat
+secara lalai; muatkan <code>keybindings_wordstar.ini</code> daripada Pilihan &gt; Konfigurasi &gt; Kekunci pintas &gt; Muat untuk
+mendapatkannya semula, atau <code>keybindings_dn151.ini</code> untuk mendapatkan Ctrl+C/X/V DN juga.</p>
+</blockquote>
+<h3 id="dalam-baris-input-dialog-dan-pada-baris-arahan">Dalam baris input dialog dan pada baris arahan<a class="anchor" href="#dalam-baris-input-dialog-dan-pada-baris-arahan" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salin</td>
+<td>Ctrl+Ins: menyalin pemilihan, atau seluruh baris jika tiada yang dipilih. Ctrl+C menyalin pemilihan.</td>
+</tr>
+<tr>
+<td>Potong</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Tampal</td>
+<td>Shift+Ins atau Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Untuk memilih teks dalam baris, tahan Shift dan gerakkan kursor, atau seret dengan tetikus.</p>
+<p>Pada baris arahan di bawah panel, <strong>Ctrl+E dan Ctrl+X bergerak ke belakang dan ke hadapan melalui sejarah arahan</strong>,
+jadi Ctrl+X tidak memotong di situ.</p>
+<h3 id="dalam-konsol-ctrlo">Dalam konsol (Ctrl+O)<a class="anchor" href="#dalam-konsol-ctrlo" aria-hidden="true">§</a></h3>
+<p>Pilih teks dengan menyeret tetikus, atau klik dua kali pada sesuatu perkataan. Kemudian:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salin</td>
+<td>Ctrl+Ins, atau Ctrl+C apabila tiada program berjalan</td>
+</tr>
+<tr>
+<td>Tampal</td>
+<td>Kekunci tampal terminal anda sendiri (biasanya Ctrl+Shift+V), atau klik tengah</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Apabila program berjalan di konsol, Ctrl+C dihantar kepada program itu (biasanya untuk menghentikannya), seperti yang
+anda jangkakan. Teks yang anda tampal juga dihantar kepada program yang sedang berjalan.</p>
+<h3 id="cara-lain-untuk-menyalin">Cara lain untuk menyalin<a class="anchor" href="#cara-lain-untuk-menyalin" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulator</strong>: butang <em>Salin</em> (Klasik) dan <em>Kalkulator &gt; Salin</em> (setiap rupa) meletakkan hasilnya pada papan
+keratan.</li>
+<li><strong>Penangkap skrin</strong> (Alt+Shift+Ins): gerakkan dan saizkan kawasan dengan anak panah dan Shift+anak panah, kemudian
+tekan Enter untuk menyalin bahagian skrin itu sebagai teks -- atau seret kawasan itu dengan tetikus, dan ia disalin
+apabila anda melepaskannya. Esc atau klik kanan keluar tanpa menyalin.</li>
+<li><strong>Jumlah lajur</strong> (Alt+Ins dalam editor, dengan blok menegak dihidupkan): menjumlahkan nombor dalam lajur bertanda
+dan meletakkan jumlahnya pada papan keratan.</li>
+</ul>
+<h2 id="tetikus-dan-pemilihan-utama">Tetikus dan pemilihan utama<a class="anchor" href="#tetikus-dan-pemilihan-utama" aria-hidden="true">§</a></h2>
+<p>Pada Linux sebenarnya terdapat dua papan keratan:</p>
+<ul>
+<li><strong>papan keratan</strong>, diisi oleh Salin dan dibaca oleh Tampal;</li>
+<li><strong>pemilihan utama</strong>, diisi hanya dengan memilih teks dan ditampal dengan butang tengah tetikus.</li>
+</ul>
+<p>Navigator mengikut konvensyen yang sama. Apabila anda menyeret pada teks dalam editor, konsol atau baris input, ia
+menjadi pemilihan utama, dan <strong>klik tengah</strong> menampal pemilihan utama. <strong>Klik dua kali</strong> memilih satu perkataan.</p>
+<p>Oleh kerana Navigator menggunakan tetikus sendiri, pemilihan tetikus terminal anda sendiri tidak dapat dicapai semasa
+Navigator berjalan. Untuk menggunakannya juga (untuk memilih teks dengan cara terminal, atau untuk mencapai menu klik
+kanannya), <strong>tahan Shift</strong> semasa menyeret atau mengklik. Itu berfungsi dalam kebanyakan terminal.</p>
+<h2 id="tampal-terminal-anda-sendiri">Tampal terminal anda sendiri<a class="anchor" href="#tampal-terminal-anda-sendiri" aria-hidden="true">§</a></h2>
+<p>Terminal anda mempunyai kekunci tampalnya sendiri, biasanya <strong>Ctrl+Shift+V</strong>, dan item Tampal dalam menunya. Tampal
+itu dilakukan oleh terminal: ia menaip papan keratan desktop ke dalam Navigator seolah-olah anda menaipnya. Ia
+berfungsi walau apa pun tetapan Navigator dan sama ada alat papan keratan dipasang atau tidak.</p>
+<p>Inilah sebabnya menampal teks yang disalin dalam program lain boleh berfungsi dengan baik sedangkan menyalin <em>keluar
+daripada</em> Navigator tidak: arah pertama ialah tugas terminal, arah kedua tugas Navigator.</p>
+<h2 id="tetapan-guna-papan-keratan-sistem">Tetapan &quot;Guna papan keratan sistem&quot;<a class="anchor" href="#tetapan-guna-papan-keratan-sistem" aria-hidden="true">§</a></h2>
+<p><strong>Pilihan &gt; Konfigurasi &gt; Tetapan Sistem &gt; Guna papan keratan sistem</strong></p>
+<ul>
+<li><strong>Hidup</strong> (lalai): Salin meletakkan teks pada papan keratan desktop anda, supaya program lain boleh menampalnya,
+dan Tampal membaca papan keratan desktop.</li>
+<li><strong>Mati</strong>: Navigator menyimpan papan keratan peribadinya sendiri, seperti DOS Navigator. Tiada yang anda salin
+keluar daripada Navigator. Tampal terminal anda sendiri (Ctrl+Shift+V) masih membawa masuk apa sahaja yang dipegang
+papan keratan desktop.</li>
+</ul>
+<p>Navigator sentiasa menyimpan salinannya sendiri bagi perkara terakhir yang anda salin, walau bagaimana ini
+ditetapkan.</p>
+<h2 id="catatan-terminal">Catatan terminal<a class="anchor" href="#catatan-terminal" aria-hidden="true">§</a></h2>
+<p>Sesetengah terminal menyimpan kekunci untuk dirinya sendiri sebelum Navigator sempat melihatnya, dan ia berbeza dalam
+sama ada ia membenarkan program menggunakan papan keratan.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Diambil untuk dirinya sendiri</th>
+<th>Membenarkan Navigator menggunakan papan keratan</th>
+<th>Apa yang perlu dilakukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Salin: ya. Tampal: bertanya anda dahulu</td>
+<td>Nyahikat kekunci (di bawah)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (tidak boleh diubah)</td>
+<td>Tidak</td>
+<td>Pasang alat papan keratan; gunakan Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm dan terminal JetBrains lain</strong></td>
+<td>–</td>
+<td>Tidak</td>
+<td>Pasang alat papan keratan</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Secara lalai Ghostty menggunakan <strong>Ctrl+Ins</strong> untuk menyalin pemilihannya sendiri dan <strong>Shift+Ins</strong> untuk menampal
+pemilihan utama, jadi kekunci itu tidak pernah sampai kepada Navigator. Ia juga menggunakan Shift+PgUp, Shift+PgDn,
+Shift+Home dan Shift+End untuk menatal, yang diperlukan editor untuk menanda teks. Tambahkan ini pada fail konfigurasi
+Ghostty dan mulakan semula Ghostty (tutup setiap tetingkap; tab baharu tidak mencukupi):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Anda masih boleh menyalin dan menampal dalam Ghostty sendiri dengan Ctrl+Shift+C dan Ctrl+Shift+V.</p>
+<p>Ghostty meminta kebenaran sebelum program boleh <em>membaca</em> papan keratan. Jika anda tidak memasang alat papan keratan,
+Navigator tidak menunggu jawapan anda dan menampal salinan terakhirnya sendiri. Untuk membenarkan Navigator membaca
+papan keratan tanpa bertanya, tambahkan:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Untuk melihat kekunci yang diikat Ghostty, jalankan <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Terminal ini semuanya dibina atas pustaka yang sama (VTE), yang mengendalikan <strong>Ctrl+Ins</strong> (salin) dan <strong>Shift+Ins</strong>
+(tampal pemilihan utama) sendiri. Tiada tetapan untuk mengembalikan kekunci ini, jadi gunakan <strong>Ctrl+C / Ctrl+X /
+Ctrl+V</strong> (atau Ctrl+Alt+C / X / V) sebagai gantinya.</p>
+<p>Ia juga mengabaikan permintaan program untuk menggunakan papan keratan, jadi <strong>alat papan keratan diperlukan</strong> untuk
+menyalin keluar daripada Navigator.</p>
+<p>Dalam <strong>xfce4-terminal</strong>, buka juga <em>Edit &gt; Preferences &gt; Advanced</em> dan hidupkan <strong>Disable all menu access keys</strong> dan
+<strong>Disable menu shortcut key</strong>. Jika tidak, terminal membuka menunya sendiri pada Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H dan F10, yang digunakan Navigator. Ini tiada kaitan dengan papan keratan, tetapi ia perkara seterusnya yang akan
+anda hadapi.</p>
+<h3 id="pycharm-dan-ide-jetbrains-lain">PyCharm dan IDE JetBrains lain<a class="anchor" href="#pycharm-dan-ide-jetbrains-lain" aria-hidden="true">§</a></h3>
+<p>Terminal terbina dalam mengabaikan permintaan program untuk menggunakan papan keratan, jadi pasang alat papan keratan.
+Dengan <em>Guna papan keratan sistem</em> dimatikan, menyalin dan menampal dalam Navigator berfungsi tanpanya.</p>
+<h2 id="tanpa-alat-papan-keratan">Tanpa alat papan keratan<a class="anchor" href="#tanpa-alat-papan-keratan" aria-hidden="true">§</a></h2>
+<p>Navigator masih berfungsi tanpa alat papan keratan dipasang:</p>
+<ul>
+<li>Salin dan tampal <strong>dalam Navigator</strong> berfungsi. Apabila papan keratan desktop tidak dapat dibaca, Navigator
+menampal salinan terakhirnya sendiri. Kali pertama ini berlaku, satu mesej mencadangkan agar alat papan keratan
+dipasang.</li>
+<li>Menyalin <strong>keluar daripada Navigator</strong> ke program lain hanya berfungsi jika terminal anda menerima permintaan itu
+(Ghostty menerimanya; xfce4-terminal, GNOME Terminal dan PyCharm tidak).</li>
+<li>Menampal <strong>ke dalam Navigator</strong> daripada program lain sentiasa berfungsi dengan kekunci tampal terminal anda sendiri
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Masalahnya ialah Tampal Navigator kemudian mungkin menampal apa yang <em>terakhir anda salin dalam Navigator</em>, bukan apa
+yang anda salin dalam program lain sejak itu.</p>
+<h2 id="pada-pelayan-jauh-melalui-ssh">Pada pelayan jauh melalui ssh<a class="anchor" href="#pada-pelayan-jauh-melalui-ssh" aria-hidden="true">§</a></h2>
+<p>Apabila anda menjalankan Navigator pada mesin lain melalui ssh, Navigator berjalan <em>di sana</em>, tetapi papan keratan yang
+anda mahu berada pada komputer <em>anda</em>. Alat papan keratan pada pelayan tidak dapat membantu dengan sendirinya: pelayan
+tidak mempunyai desktop, jadi <code>xclip</code> di sana tidak mempunyai tempat untuk meletakkan teks. Terdapat tiga cara untuk
+merapatkan jurang itu, dan anda boleh menggunakan lebih daripada satu.</p>
+<p><strong>Menyalin dan menampal dalam Navigator sentiasa berfungsi</strong>, apa pun yang anda sediakan. Apabila papan keratan pada
+komputer anda tidak dapat dicapai, Navigator menampal salinan terakhirnya sendiri.</p>
+<h3 id="menampal-masuk-kekunci-tampal-terminal-anda">Menampal masuk: kekunci tampal terminal anda<a class="anchor" href="#menampal-masuk-kekunci-tampal-terminal-anda" aria-hidden="true">§</a></h3>
+<p>Tampal terminal anda sendiri (biasanya <strong>Ctrl+Shift+V</strong>, atau menunya) menaip papan keratan setempat anda ke dalam
+sesi ssh. Ia tidak memerlukan persediaan dan cara paling pantas untuk membawa masuk teks dari komputer anda, kerana
+tiada apa yang perlu pergi balik untuk mengambilnya. Kekunci Tampal Navigator sendiri hanya diperlukan untuk teks yang
+anda salin dalam Navigator.</p>
+<h3 id="menyalin-keluar-terminal-anda-osc-52">Menyalin keluar: terminal anda (OSC 52)<a class="anchor" href="#menyalin-keluar-terminal-anda-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator meminta terminal setempat anda meletakkan teks yang disalin pada papan keratan anda, menggunakan ciri
+terminal yang dipanggil OSC 52. Permintaan itu bergerak melalui sambungan ssh seperti output lain, jadi ia tidak
+memerlukan apa-apa pada pelayan. Sama ada ia berfungsi bergantung pada terminal <strong>setempat</strong> anda:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Salin keluar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Berfungsi</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Berfungsi (<code>clipboard_control</code> mesti membenarkan <code>write-clipboard</code>, seperti secara lalai)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Berfungsi (<code>osc52</code> dalam <code>[terminal]</code> tidak boleh <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Tidak disokong; gunakan pemajuan X11 (di bawah)</td>
+</tr>
+<tr>
+<td>PyCharm dan terminal JetBrains lain</td>
+<td>Tidak disokong</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Untuk menguji terminal anda tanpa Navigator, jalankan ini pada pelayan dan kemudian tampal pada komputer anda:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Jika <code>hello</code> sampai, menyalin keluar daripada Navigator juga berfungsi. Jika tidak, terminal anda mengabaikan OSC 52.</p>
+<p>OSC 52 juga boleh <em>membaca</em> papan keratan, tetapi kebanyakan terminal menolak atau bertanya anda dahulu, jadi untuk
+menampal masuk, gunakan kekunci tampal terminal.</p>
+<h3 id="kedua-dua-arah-pemajuan-x11">Kedua-dua arah: pemajuan X11<a class="anchor" href="#kedua-dua-arah-pemajuan-x11" aria-hidden="true">§</a></h3>
+<p>ssh boleh membawa sambungan X11 dari pelayan kembali ke komputer anda. Pelayan kemudian mendapat <code>DISPLAY</code> yang menuju
+ke desktop anda, dan alat papan keratan Navigator pada pelayan mencapai papan keratan <strong>anda</strong>, untuk menyalin dan
+menampal, apa pun yang disokong terminal anda.</p>
+<p>Anda memerlukan:</p>
+<ul>
+<li><strong>Pada komputer anda</strong>: pelayan X. Mana-mana desktop X11 mempunyainya; pada Wayland, XWayland melakukan tugas itu
+dan berkongsi papan keratan dengan program Wayland.</li>
+<li><strong>Pada pelayan</strong>: <code>xclip</code> (atau <code>xsel</code>) dan <code>xauth</code> (<code>sudo apt install xclip xauth</code>, atau <code>sudo dnf install xclip xorg-x11-xauth</code>), dan <code>X11Forwarding yes</code> dalam <code>/etc/ssh/sshd_config</code>, yang ditetapkan kebanyakan distribusi.
+Semak dengan <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Kemudian sambung dengan <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Kali pertama, anda mungkin melihat <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Itu tidak
+berbahaya: <code>xauth</code> mencipta fail itu dan mesej tidak muncul lagi. Untuk menyemak bahawa ia berfungsi:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Mulakan Navigator daripada sesi yang sama, dengan <em>Guna papan keratan sistem</em> dihidupkan. Untuk memajukan X11 setiap
+kali anda menyambung ke pelayan itu, tambahkan ini pada <code>~/.ssh/config</code> pada komputer anda:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Perkara yang perlu diketahui:</p>
+<ul>
+<li><strong>Keselamatan.</strong> <code>-Y</code> mempercayai pelayan dengan sesi X anda: program padanya, atau sesiapa yang mempunyai root di
+sana, boleh membaca ketukan kekunci, skrin dan papan keratan anda semasa anda bersambung. Gunakannya hanya dengan
+pelayan yang anda percayai. <code>-X</code> biasa menyekat pelayan, tetapi sekatan itu juga boleh menghalang <code>xclip</code> membaca
+papan keratan anda, jadi menampal mungkin tidak berfungsi.</li>
+<li><strong>Menampal mempunyai sedikit kelewatan.</strong> Setiap tampal Navigator memulakan <code>xclip</code> pada pelayan, yang mengambil
+papan keratan anda melalui rangkaian. Beberapa ratus milisaat adalah biasa melalui internet. Kekunci tampal terminal
+anda mengelakkan pusingan itu. Jika pengambilan mengambil masa lebih daripada 2 saat, Navigator menyerah dan menampal
+salinan terakhirnya sendiri.</li>
+<li><strong>Salinan boleh hilang apabila anda memutuskan sambungan.</strong> <code>xclip</code> terus menyediakan teks yang disalin dari
+pelayan, jadi tampalkannya di suatu tempat pada komputer anda sebelum anda log keluar jika anda memerlukannya
+selepas itu.</li>
+</ul>
+<h3 id="dalam-tmux-atau-screen">Dalam tmux atau screen<a class="anchor" href="#dalam-tmux-atau-screen" aria-hidden="true">§</a></h3>
+<p>Dalam <strong>tmux</strong>, biarkan tmux meneruskan permintaan salin OSC 52 kepada terminal anda dengan menambah ini pada
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Pemajuan X11 berfungsi dalam tmux selagi sesi tmux dimulakan daripada sesi ssh dengan pemajuan. Sesi yang dicipta
+lebih awal, atau disambung semula daripada sambungan baharu, mengekalkan <code>DISPLAY</code> lama. Jalankan <code>export DISPLAY=...</code> dengan nilai baharu di sana, atau mulakan Navigator dalam tetingkap tmux baharu.</p>
+<p>Jika terminal mencetak sampah apabila anda menyalin, anda boleh mematikan laluan terminal dengan memulakan Navigator
+dengan <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="penyelesaian-masalah">Penyelesaian masalah<a class="anchor" href="#penyelesaian-masalah" aria-hidden="true">§</a></h2>
+<p><strong>Salin tidak berbuat apa-apa, atau teks tidak sampai ke program lain.</strong>
+Tiada alat papan keratan dipasang, dan terminal anda mengabaikan permintaan Navigator. Pasang <code>xclip</code> atau
+<code>wl-clipboard</code> (lihat <a href="#mula-pantas">Mula pantas</a>).</p>
+<p><strong>Tampal menampal teks lama, bukan apa yang baru saya salin dalam program lain.</strong>
+Navigator tidak dapat membaca papan keratan desktop dan menggunakan salinan terakhirnya sendiri. Pasang alat papan
+keratan. Dalam Ghostty anda juga boleh menetapkan <code>clipboard-read = allow</code>. Sementara itu, gunakan kekunci tampal
+terminal anda (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins menampal sesuatu yang berbeza daripada Ctrl+V.</strong>
+Terminal anda menangkap Shift+Ins dan menampal <em>pemilihan utama</em> (teks terakhir yang anda serlahkan di mana-mana)
+sebagai ganti papan keratan. Dalam Ghostty, nyahikatnya seperti yang ditunjukkan di atas. Dalam xfce4-terminal dan
+GNOME Terminal, gunakan Ctrl+V.</p>
+<p><strong>Sesuatu kekunci langsung tidak berbuat apa-apa.</strong>
+Terminal atau desktop anda mungkin menyimpan kekunci itu. Daripada checkout sumber Navigator anda boleh melihat apa
+yang sebenarnya sampai:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Tekan kekunci itu. Jika tiada apa dicetak, terminal menyimpannya. Tekan <code>q</code> dua kali untuk keluar. Gunakan salah satu
+kekunci lain yang disenaraikan di atas, atau ikat kekunci anda sendiri (bahagian seterusnya).</p>
+<p><strong>Melalui ssh, teks yang disalin tidak pernah sampai ke komputer saya.</strong>
+Pelayan tidak mempunyai desktop, dan terminal setempat anda mengabaikan OSC 52. Gunakan pemajuan X11 (<code>ssh -Y</code>), atau
+terminal yang menyokong OSC 52; lihat <a href="#pada-pelayan-jauh-melalui-ssh">Pada pelayan jauh melalui ssh</a>.</p>
+<p><strong>Melalui ssh, menampal mengambil sedikit masa.</strong>
+Dengan pemajuan X11, setiap tampal mengambil papan keratan anda melalui rangkaian. Gunakan kekunci tampal terminal
+anda (Ctrl+Shift+V) untuk teks dari komputer anda; ia tidak memerlukan pusingan itu.</p>
+<p><strong>Ia berfungsi dalam satu terminal dan tidak dalam yang lain.</strong>
+Itu dijangka. Semak terminal itu dalam <a href="#catatan-terminal">Catatan terminal</a>.</p>
+<h2 id="mengubah-kekunci">Mengubah kekunci<a class="anchor" href="#mengubah-kekunci" aria-hidden="true">§</a></h2>
+<p>Setiap kekunci boleh anda ubah dalam <strong>Pilihan &gt; Konfigurasi &gt; Kekunci pintas</strong>, atau dalam
+<code>~/.config/navigator/keybindings.ini</code>. Satu arahan boleh mempunyai beberapa kekunci, dipisahkan oleh koma:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Satu kekunci hanya boleh dimiliki satu arahan di tempat yang sama. Untuk memberikan Ctrl+C kepada sesuatu yang lain
+dalam editor, ambil dahulu daripada <code>clipboard_copy</code>.</p>
+<p>Navigator menulis fail itu dengan semua nilai lalainya apabila ia mula-mula bermula, dan mengekalkan apa yang ditulis
+di sana. Jika fail anda lebih lama daripada perubahan pada nilai lalai, ia mengekalkan kekunci lama anda. Pilih arahan
+dalam dialog Kekunci pintas dan tekan <strong>Lalai</strong> untuk mengambil yang baharu.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Bantuan</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Pemasangan</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Sebelumnya</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Seterusnya</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ms/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Kod sumber</a>
+</footer>
+</body>
+</html>

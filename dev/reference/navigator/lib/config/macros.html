@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.config.macros - Navigator</title>
+<meta name="description" content="Source: navigator/lib/config/macros.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/config/macros.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.config.macros</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="bookmarks.html">bookmarks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="country.html">country</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_state.html">desktop_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="directory_settings.html">directory_settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="file_history.html">file_history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="keybindings.html">keybindings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="language.html">language</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="macros.html" aria-current="page">macros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="openers.html">openers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panel_state.html">panel_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="usermenu.html">usermenu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.config.macros</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/config/macros.py" rel="noopener" class="external"><code>navigator/lib/config/macros.py</code></a></p>
+<p>Macros: DOS Navigator's two kinds.</p>
+<p><strong>Key macros</strong> (<code>DN.PAS</code>'s <code>KeyMacroses</code>, <code>TKeyMacros</code>): every key typed,
+anywhere, recorded into one of nine slots and played back as if typed again.
+DN recorded with Alt+Shift+N and played with Alt+N; here <code>Ctrl+J R N</code> and
+<code>Ctrl+J N</code> (a departure: the file manager's Alt+digits are its quick
+directories, and terminals take them).  Recorded through
+<code>Application.input_tap</code>; kept in the database (<code>KeyMacro</code>), where DN kept
+them as long as its desktop.</p>
+<p><strong>Editor macros</strong> (<code>MACRO.PAS</code>'s <code>TEditMacros</code>): <code>MACRO … ENDMACRO</code>
+blocks DN read from <code>DN.HGL</code> for a file's type, here from <code>macros.ini</code>
+beside <code>navigator.ini</code> -- <code>[masks]</code> sections, <code>[*]</code> for every file
+(DN's <code>DEFAULT</code>).  Each line is DN's:</p>
+<ul>
+<li><code>PRINT &#x27;text&#x27;, n</code> -- the text typed, <em>n</em> times (<code>&#x27;&#x27;</code> a quote, <code>^M</code>
+a control character, <code>#13</code> a code);</li>
+<li><code>GOTOXY x, y</code>, <code>GOTOX x</code>, <code>GOTOY y</code> -- the cursor to a column and a
+line, counted from 0 as DN's <code>ScrollTo</code> did;</li>
+<li><code>MARK n</code>, <code>GOTO n</code> -- set marker <em>n</em>, or go to it (<code>MarkPos</code>);</li>
+<li>a command and a repeat count -- <code>WordLeft, 3</code>: DN's names (<code>MakeIDs</code>),
+or <code>keybindings.ini</code>'s (<code>word_left</code>).</li>
+</ul>
+<p>DN played them with Ctrl+J 1..9; here those play key macros, and Ctrl+J 0 --
+DN's <code>cmSelectMacro</code>, whose body was empty -- offers the file's editor
+macros in a box.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="recorder"><code>Recorder</code><a class="anchor" href="#recorder" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Recorder</span>
+</code></pre>
+<p>The application's macros: the one recording, and the one playing.</p>
+<p><code>start</code> sets <code>Application.input_tap</code>; every key and paste is kept
+until <code>stop</code>, which drops the keys of the chord that stopped it --
+however many it has, as rebound -- and stores the rest.  <code>play</code> posts a slot's keys one at a time, each when
+the application has finished with the last -- so a key that opened a
+dialog has it take the next, as DN's <code>GetEvent</code> feed did.</p>
+<h4 id="recorder__init__"><code>Recorder.__init__()</code><a class="anchor" href="#recorder__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="recorderstart"><code>Recorder.start()</code><a class="anchor" href="#recorderstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="n">slot</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Start recording into <em>slot</em>: every key and paste from now on is kept, through <code>Application.input_tap</code>.</p>
+<h4 id="recorder_tap"><code>Recorder._tap()</code><a class="anchor" href="#recorder_tap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_tap</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every key and paste, as typed.  A key that comes with no chord
+pending may begin one: where the chord that ends the recording (or
+plays a macro) began, which <a href="#recorderstop"><code>stop()</code></a> and <a href="#recorderdrop_chord"><code>drop_chord()</code></a> cut.</p>
+<h4 id="recorderdrop_chord"><code>Recorder.drop_chord()</code><a class="anchor" href="#recorderdrop_chord" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">drop_chord</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The keys of the chord just completed taken out of the recording.</p>
+<h4 id="recorderstop"><code>Recorder.stop()</code><a class="anchor" href="#recorderstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>End the recording, the chord that ended it left out, and keep it.
+The slot recorded, or None.</p>
+<h4 id="recorderplay"><code>Recorder.play()</code><a class="anchor" href="#recorderplay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">play</span><span class="p">(</span><span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>events</em> typed again; False if a macro is playing already.</p>
+<h3 id="step"><code>Step</code><a class="anchor" href="#step" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Step</span>
+</code></pre>
+<p>One line of a macro: what it does and its arguments.</p>
+<h4 id="stepkind"><code>Step.kind</code><a class="anchor" href="#stepkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="steptext"><code>Step.text</code><a class="anchor" href="#steptext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="stepcount"><code>Step.count</code><a class="anchor" href="#stepcount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">count</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h4 id="stepx"><code>Step.x</code><a class="anchor" href="#stepx" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">x</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="stepy"><code>Step.y</code><a class="anchor" href="#stepy" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">y</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="editmacro"><code>EditMacro</code><a class="anchor" href="#editmacro" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditMacro</span>
+</code></pre>
+<p><code>TEditMacros</code>: a name and its lines.</p>
+<h4 id="editmacroname"><code>EditMacro.name</code><a class="anchor" href="#editmacroname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="editmacrosteps"><code>EditMacro.steps</code><a class="anchor" href="#editmacrosteps" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">steps</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Step</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h3 id="macrosection"><code>MacroSection</code><a class="anchor" href="#macrosection" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MacroSection</span>
+</code></pre>
+<p>A <code>[masks]</code> section: the files it is for, and their macros.</p>
+<h4 id="macrosectionmasks"><code>MacroSection.masks</code><a class="anchor" href="#macrosectionmasks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">masks</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<h4 id="macrosectionmacros"><code>MacroSection.macros</code><a class="anchor" href="#macrosectionmacros" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">macros</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">EditMacro</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="macrosectionlayer"><code>MacroSection.layer</code><a class="anchor" href="#macrosectionlayer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">layer</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>A plugin's (<code>associations.add_layer</code>), read after the user's file:
+its macros give way to the user's of the same name.</p>
+<h4 id="macrosectionmatches"><code>MacroSection.matches()</code><a class="anchor" href="#macrosectionmatches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the file <em>name</em> matches one of the section's masks, case ignored.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="encode"><code>encode()</code><a class="anchor" href="#encode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode</span><span class="p">(</span><span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>events</em> -- keys and pastes -- as the JSON a <code>KeyMacro</code> keeps.</p>
+<h3 id="decode"><code>decode()</code><a class="anchor" href="#decode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p><a href="#encode"><code>encode()</code></a> the other way; what does not read is left out.</p>
+<h3 id="load"><code>load()</code><a class="anchor" href="#load" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">slot</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>What slot <em>slot</em> holds; nothing if it was never recorded.</p>
+<h3 id="store"><code>store()</code><a class="anchor" href="#store" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">store</span><span class="p">(</span><span class="n">slot</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>events</em> into slot <em>slot</em>, over what it held.</p>
+<h3 id="keys_of"><code>keys_of()</code><a class="anchor" href="#keys_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">keys_of</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">KeyEvent</span><span class="p">]</span>
+</code></pre>
+<p><em>text</em> as the keys that type it: DN's <code>TMacroString</code> sent each
+character as a key press, so <code>^M</code> is Enter and <code>^I</code> Tab.</p>
+<h3 id="settle"><code>settle()</code><a class="anchor" href="#settle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">settle</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Until <em>app</em> has handled what was posted and what that started has had
+its turn -- a dialog a key opened is up before the next key comes.</p>
+<h3 id="tokens"><code>tokens()</code><a class="anchor" href="#tokens" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tokens</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>DN's <code>Token</code>, every one on a line: words and quoted strings, ended by
+a comma or a blank outside quotes; <code>&#x27;&#x27;</code> in quotes is a quote, <code>^X</code>
+outside them a control character, <code>#NN</code> a character's code.</p>
+<h3 id="parse_step"><code>parse_step()</code><a class="anchor" href="#parse_step" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_step</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Step</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>One macro line as a <a href="#step"><code>Step</code></a>, or None if it does not read.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">MacroSection</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>macros.ini</code>: its sections and their macros, and a note for every
+line that does not read -- left out, as <code>keybindings.ini</code> leaves one.</p>
+<h3 id="macros_for"><code>macros_for()</code><a class="anchor" href="#macros_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">macros_for</span><span class="p">(</span><span class="n">sections</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">MacroSection</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">EditMacro</span><span class="p">]</span>
+</code></pre>
+<p>The macros for a file called <em>name</em>: every section whose masks match,
+in the file's order -- <code>[*]</code> among them.  A plugin's layered macro whose
+name one of the user's own already has is left out: the user's wins.</p>
+<h3 id="read"><code>read()</code><a class="anchor" href="#read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">MacroSection</span><span class="p">]</span>
+</code></pre>
+<p><code>macros.ini</code>'s sections (<code>associations.MACROS</code>, written from its
+template at the first start).  A thread calls it.</p>
+<h3 id="snake"><code>snake()</code><a class="anchor" href="#snake" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">snake</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>WordLeft</code> as <code>word_left</code>; <code>word_left</code> as itself.</p>
+<h3 id="resolve"><code>resolve()</code><a class="anchor" href="#resolve" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">entries</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The binding a macro line's command names: from <em>entries</em> (the editor
+tables' <code>keybindings.ini</code> names), through <a href="#dn_names"><code>DN_NAMES</code></a>, else an
+editor command class of that name made with no arguments.  None if none.</p>
+<h3 id="editor_entries"><code>editor_entries()</code><a class="anchor" href="#editor_entries" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">editor_entries</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The editor's commands by their <code>keybindings.ini</code> names: what a
+macro line's command is looked up among.</p>
+<h3 id="play_steps"><code>play_steps()</code><a class="anchor" href="#play_steps" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">play_steps</span><span class="p">(</span><span class="n">editor</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">steps</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Step</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>An editor macro's lines played in <em>editor</em>, in order: <code>PRINT</code> typed
+as keys (DN's <code>TMacroString</code> sent key presses), a command run as its
+key would run it, <code>GOTOXY</code> and the markers set straight.  The names of
+commands that are none, which are passed over.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="slots"><code>SLOTS</code><a class="anchor" href="#slots" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SLOTS</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+</code></pre>
+<p>The slots: Ctrl+J R 1..9 and Ctrl+J 1..9.</p>
+<h3 id="settle_limit"><code>SETTLE_LIMIT</code><a class="anchor" href="#settle_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SETTLE_LIMIT</span> <span class="o">=</span> <span class="mf">2.0</span>
+</code></pre>
+<p>How long a played key waits for what it started, at most, in seconds.</p>
+<h3 id="dn_names"><code>DN_NAMES</code><a class="anchor" href="#dn_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DN_NAMES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'scrolldn'</span><span class="p">:</span> <span class="s1">'scroll_down'</span><span class="p">,</span> <span class="s1">'delbackchar'</span><span class="p">:</span> <span class="s1">'delete_back'</span><span class="p">,</span> <span class="s1">'delchar'</span><span class="p">:</span> <span class="s1">'delete_...</span>
+</code></pre>
+<p>DN's <code>MakeIDs</code> names that are not just <code>keybindings.ini</code>'s spelt in
+camel case: what each is here.</p>
+<h3 id="dn_commands"><code>DN_COMMANDS</code><a class="anchor" href="#dn_commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DN_COMMANDS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'specchar'</span><span class="p">:</span> <span class="s1">'AsciiTable'</span><span class="p">}</span>
+</code></pre>
+<p>DN's <code>MakeIDs</code> names that are another command class's name here.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="language.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="openers.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/config/macros.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

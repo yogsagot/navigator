@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="ka" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ენა .nml - Navigator</title>
+<meta name="description" content="დოკუმენტი .nml ერთ ვიჯეტის კლასს აცხადებს: მის თვისებებს, მის შვილებს და მათ განლაგებას, ასევე მოვლენებზე ერთსტრიქონიან რეაქციებს. აწყობა მას Python-ად აქცევს (იხ. კომპონენტები). სინტაქსი...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/07-nml-syntax.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/07-nml-syntax.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/07-nml-syntax.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/07-nml-syntax.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/07-nml-syntax.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/07-nml-syntax.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/07-nml-syntax.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/07-nml-syntax.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/07-nml-syntax.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/07-nml-syntax.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/07-nml-syntax.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/07-nml-syntax.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/07-nml-syntax.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/07-nml-syntax.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/07-nml-syntax.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/07-nml-syntax.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/07-nml-syntax.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/07-nml-syntax.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/07-nml-syntax.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/07-nml-syntax.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/07-nml-syntax.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/07-nml-syntax.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/07-nml-syntax.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/07-nml-syntax.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/07-nml-syntax.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/07-nml-syntax.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/07-nml-syntax.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/07-nml-syntax.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/07-nml-syntax.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/07-nml-syntax.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/07-nml-syntax.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/07-nml-syntax.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/07-nml-syntax.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/07-nml-syntax.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/07-nml-syntax.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/07-nml-syntax.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/07-nml-syntax.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/07-nml-syntax.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/07-nml-syntax.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/07-nml-syntax.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/07-nml-syntax.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/07-nml-syntax.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/07-nml-syntax.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/07-nml-syntax.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/07-nml-syntax.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/07-nml-syntax.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/07-nml-syntax.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/07-nml-syntax.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/07-nml-syntax.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/07-nml-syntax.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/07-nml-syntax.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/07-nml-syntax.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/07-nml-syntax.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/07-nml-syntax.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/07-nml-syntax.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/07-nml-syntax.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/07-nml-syntax.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/07-nml-syntax.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">ენა .nml</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ka/index.html"><span class="hot">ს</span>არჩევი</a>
+    <a href="../../../install/index.html"><span class="hot">ი</span>ნსტალაცია</a>
+    <a href="index.html"><span class="hot">ს</span>ახელმძღვანელოები</a>
+    <a href="../../reference/index.html"><span class="hot">ბ</span>იბლიოთეკა</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ე</span>ნა</summary>
+      <ul class="menubox">
+<li><a href="../en/07-nml-syntax.html" lang="en">English</a></li>
+<li><a href="../lv/07-nml-syntax.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/07-nml-syntax.html" lang="ru">Русский</a></li>
+<li><a href="../he/07-nml-syntax.html" lang="he">עברית</a></li>
+<li><a href="../ar/07-nml-syntax.html" lang="ar">العربية</a></li>
+<li><a href="../ja/07-nml-syntax.html" lang="ja">日本語</a></li>
+<li><a href="../zh/07-nml-syntax.html" lang="zh">中文</a></li>
+<li><a href="../de/07-nml-syntax.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/07-nml-syntax.html" lang="fr">Français</a></li>
+<li><a href="../es/07-nml-syntax.html" lang="es">Español</a></li>
+<li><a href="../pt/07-nml-syntax.html" lang="pt">Português</a></li>
+<li><a href="../it/07-nml-syntax.html" lang="it">Italiano</a></li>
+<li><a href="../ko/07-nml-syntax.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/07-nml-syntax.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/07-nml-syntax.html" lang="uk">Українська</a></li>
+<li><a href="../pl/07-nml-syntax.html" lang="pl">Polski</a></li>
+<li><a href="../tr/07-nml-syntax.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/07-nml-syntax.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/07-nml-syntax.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/07-nml-syntax.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/07-nml-syntax.html" lang="th">ไทย</a></li>
+<li><a href="../hi/07-nml-syntax.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/07-nml-syntax.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/07-nml-syntax.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/07-nml-syntax.html" lang="ur">اردو</a></li>
+<li><a href="../cs/07-nml-syntax.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/07-nml-syntax.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/07-nml-syntax.html" lang="ro">Română</a></li>
+<li><a href="../hu/07-nml-syntax.html" lang="hu">Magyar</a></li>
+<li><a href="../el/07-nml-syntax.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/07-nml-syntax.html" lang="da">Dansk</a></li>
+<li><a href="../fi/07-nml-syntax.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/07-nml-syntax.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/07-nml-syntax.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/07-nml-syntax.html" lang="bg">Български</a></li>
+<li><a href="../hr/07-nml-syntax.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/07-nml-syntax.html" lang="sr">Српски</a></li>
+<li><a href="../sl/07-nml-syntax.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/07-nml-syntax.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/07-nml-syntax.html" lang="et">Eesti</a></li>
+<li><a href="../ca/07-nml-syntax.html" lang="ca">Català</a></li>
+<li><a href="../ms/07-nml-syntax.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/07-nml-syntax.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/07-nml-syntax.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/07-nml-syntax.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/07-nml-syntax.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/07-nml-syntax.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="07-nml-syntax.html" lang="ka" aria-current="true">ქართული</a></li>
+<li><a href="../hy/07-nml-syntax.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/07-nml-syntax.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/07-nml-syntax.html" lang="gl">Galego</a></li>
+<li><a href="../eu/07-nml-syntax.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/07-nml-syntax.html" lang="sq">Shqip</a></li>
+<li><a href="../is/07-nml-syntax.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/07-nml-syntax.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/07-nml-syntax.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/07-nml-syntax.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/07-nml-syntax.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/07-nml-syntax.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/07-nml-syntax.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/07-nml-syntax.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/07-nml-syntax.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/07-nml-syntax.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">შ</span>რიფტი</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> სისტემის მონოსივრცული შრიფტი</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ სარჩევი</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="სარჩევი">
+    <div class="frame">
+      <p class="caption">სარჩევი</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">დეველოპერებს</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">პროგრამირების სახელმძღვანელოები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">მიმოხილვა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">მოვლენების ციკლი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">ვიჯეტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">რეაქტიული მნიშვნელობები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">მოვლენები, ბრძანებები და ღილაკები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">სტილების ცხრილები</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html" aria-current="page">ენა .nml</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98">სრული დოკუმენტი</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%AC%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%98">ლექსიკური წესები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%98%E1%83%9B%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%94%E1%83%91%E1%83%98-%E1%83%93%E1%83%90-%E1%83%AB%E1%83%98%E1%83%A0%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%91%E1%83%9A%E1%83%9D%E1%83%99%E1%83%98">იმპორტები და ძირეული ბლოკი</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98-%E1%83%93%E1%83%90-id">შვილები და id</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A5%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98">თვისების სტრიქონები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%94%E1%83%A0%E1%83%97%E1%83%AF%E1%83%94%E1%83%A0%E1%83%90%E1%83%93%E1%83%98-%E1%83%9B%E1%83%98%E1%83%9C%E1%83%98%E1%83%AD%E1%83%94%E1%83%91%E1%83%90-name--expression">ერთჯერადი მინიჭება: name = expression</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%94%E1%83%99%E1%83%9A%E1%83%90%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98">დეკლარაციები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%90%E1%83%9B%E1%83%9B%E1%83%A3%E1%83%A8%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98">დამმუშავებლები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A9%E1%83%90%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90">შვილის ჩაშენებული ფორმა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#style">style:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#keys">keys:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#commands">commands:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#anchors">anchors:</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%91%E1%83%9A%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98-when">ბლოკები when</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%90%E1%83%AA%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98">დაცული სახელები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E1%83%AC%E1%83%90%E1%83%A0%E1%83%AC%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98-%E1%83%98%E1%83%97%E1%83%90%E1%83%A0%E1%83%92%E1%83%9B%E1%83%9C%E1%83%94%E1%83%91%E1%83%90">წარწერები ითარგმნება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">კომპონენტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">დიალოგები და მართვის ელემენტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">ფანჯრები და მენიუები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">ვიჯეტები Python-იდან</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">მონაცემთა ბაზა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">თარგმანი და მარჯვნიდან მარცხნივ ტექსტი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator შიგნიდან</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">დანამატის დაწერა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">ტესტირება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">ბიბლიოთეკის ცნობარი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ka" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">ენა .nml</h1>
+<article>
+<p>დოკუმენტი <code>.nml</code> ერთ ვიჯეტის კლასს აცხადებს: მის თვისებებს, მის შვილებს და მათ განლაგებას, ასევე მოვლენებზე
+ერთსტრიქონიან რეაქციებს. აწყობა მას Python-ად აქცევს (იხ. <a href="08-components.html">კომპონენტები</a>). სინტაქსი შეწევებზეა
+დაფუძნებული, როგორც Kivy-ში; მოდელი QML-ისაა: ვიჯეტების ხე, რომლის თვისებების მნიშვნელობები გამოსახულებებია და
+მუდამ განახლებული რჩება.</p>
+<h2 id="სრული-დოკუმენტი">სრული დოკუმენტი<a class="anchor" href="#%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.check_boxes</span><span class="w"> </span><span class="kn">import</span> <span class="n">CheckBoxes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: Ask for a file's new name.</span>
+<span class="nc">RenameDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The name before the rename.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">old_name</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rename"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~N~ew name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+
+<span class="w">    </span><span class="nc">CheckBoxes</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">options</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~K~eep the extension"</span><span class="p">]</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span> <span class="ow">in</span> <span class="n">root</span><span class="o">.</span><span class="n">old_name</span>
+</code></pre>
+<p>ზემოდან ქვემოთ: Python-ის იმპორტები, <code>#:</code> დოკუმენტაციის კომენტარი, ძირეული ბლოკი, რომელიც კლასსა და მის საბაზო
+კლასს ასახელებს, გამოცხადებული თვისება, სამი სტრიქონი, რომლებიც საბაზო კლასის გამოცხადებულ თვისებებს აყენებს, და
+შემდეგ სამი შვილი, თითოეული საკუთარი ბლოკით.</p>
+<h2 id="ლექსიკური-წესები">ლექსიკური წესები<a class="anchor" href="#%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%AC%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<ul>
+<li>ბლოკები შეწევით იქმნება, ჰარებით. ტაბულაცია შეცდომაა.</li>
+<li>სტრიქონი, რომელიც <code>:</code>-ით მთავრდება და მის შემდეგ არაფერია, ბლოკს ხსნის.</li>
+<li>ლოგიკური სტრიქონი გრძელდება მხოლოდ მანამ, სანამ ფრჩხილი ღიაა, როგორც Python-ში.</li>
+<li><code>#</code> კომენტარს იწყებს მხოლოდ მაშინ, როცა მას მოსდევს ჰარი, სტრიქონის დასასრული ან <code>:</code>, ამიტომ <code>#1e1e2e</code> ბლოკში
+<code>style:</code> ფერია.</li>
+<li>სტრიქონები <code>#:</code> უშუალოდ დეკლარაციის, თვისების სტრიქონის ან შვილის ზემოთ მისი დოკუმენტაციაა. გენერატორი მათ მის
+მიერ დაწერილ Python-ში აკოპირებს.</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Banner</span><span class="p">:</span>
+<span class="w">    </span><span class="c1"># An ordinary comment: dropped.</span>
+<span class="w">    </span><span class="cs">#: The text shown.  Kept: it documents the property.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">message</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">message</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="mh">#1e1e2e</span>
+</code></pre>
+<h2 id="იმპორტები-და-ძირეული-ბლოკი">იმპორტები და ძირეული ბლოკი<a class="anchor" href="#%E1%83%98%E1%83%9B%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%94%E1%83%91%E1%83%98-%E1%83%93%E1%83%90-%E1%83%AB%E1%83%98%E1%83%A0%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%91%E1%83%9A%E1%83%9D%E1%83%99%E1%83%98" aria-hidden="true">§</a></h2>
+<p>დოკუმენტი თავის ტიპებს ასახელებს Python-ის ჩვეულებრივი <code>from ... import ...</code> სტრიქონებით, რომლებიც უცვლელად
+კოპირდება გენერირებულ მოდულში. <code>import *</code> და <code>from __future__</code> უარყოფილია.</p>
+<p>ძირეული ბლოკის თავი კლასს ასახელებს. <code>Name(Base):</code> იმპორტირებული კლასიდან მემკვიდრეობს; შიშველი <code>Name:</code>
+მემკვიდრეობს <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a>-იდან.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A window on the desktop.</span>
+<span class="nc">NotesWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Notes"</span>
+</code></pre>
+<ul>
+<li>ძირეული ბლოკი <code>id</code>-ს არ იღებს: ყოველ გამოსახულებაში იგი არის <code>root</code>.</li>
+<li>დაწერეთ შიშველი <code>Banner:</code> და არასოდეს <code>Banner(Widget):</code>; დასახელებული საბაზო კლასი იმპორტირებული უნდა იყოს.</li>
+<li>შვილის ტიპი არგუმენტების გარეშე უნდა იქმნებოდეს: შვილის ბლოკი კომპილირდება როგორც <code>Type(parent=self)</code>.</li>
+</ul>
+<h2 id="შვილები-და-id">შვილები და id<a class="anchor" href="#%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98-%E1%83%93%E1%83%90-id" aria-hidden="true">§</a></h2>
+<p>ბლოკის შიგნით დიდი ასოთი დაწყებული თავი შვილი ვიჯეტია. <code>id</code> მას ძირეული ელემენტის ატრიბუტად აქცევს, რომელიც
+ხელმისაწვდომია დოკუმენტის ყოველი გამოსახულებიდან და Python-ის ნახევრიდან.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="nc">Prompt</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~Q~uery"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">query</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">query</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">9</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>id დოკუმენტში უნიკალურია და არ უნდა ფარავდეს ძირეული ელემენტის თვისებას (<code>name</code> არის <code>Widget.name</code>, ამიტომ
+უარყოფილია).</li>
+<li>Python-ში შვილი არის <code>prompt.query</code>.</li>
+</ul>
+<h2 id="თვისების-სტრიქონები">თვისების სტრიქონები<a class="anchor" href="#%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A5%E1%83%9D%E1%83%9C%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p><code>name: expression</code> თვისებას აყენებს. გამოსახულება, რომელიც რაიმე რეაქტიულს კითხულობს, <strong>მიბმა</strong> ხდება: იგი
+ხელახლა გამოითვლება ყოველთვის, როცა წაკითხული იცვლება.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Status</span><span class="p">:</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">count</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">line</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Nothing"</span> <span class="k">if</span> <span class="n">root</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="o">.</span><span class="n">count</span><span class="p">)</span>
+<span class="w">        </span><span class="na">visible</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">height</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</code></pre>
+<p>გამოსახულებაში სახელები ამ თანმიმდევრობით იხსნება:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>სახელი</th>
+<th>ნიშნავს</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>self</code></td>
+<td>ვიჯეტს, რომელზეც სტრიქონია</td>
+</tr>
+<tr>
+<td><code>parent</code></td>
+<td>ამ ვიჯეტის მშობელს</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>კომპონენტს, რომელსაც დოკუმენტი აცხადებს</td>
+</tr>
+<tr>
+<td>თავად ვიჯეტის თვისება (<code>width</code>, <code>text</code>)</td>
+<td>ამ თვისებას</td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>ძირეული ელემენტის ამ შვილს</td>
+</tr>
+<tr>
+<td>ყველაფერი დანარჩენი</td>
+<td>გლობალურს: ჩაშენებულს ან იმპორტს</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>შიშველი სახელი პირველ რიგში ვიჯეტის საკუთარ თვისებას ნიშნავს: <code>Label</code>-ის ქვეშ <code>text</code> ჭდის წარწერაა, თუნდაც
+არსებობდეს <code>id: text</code>. შვილამდე მისაღწევად დაწერეთ <code>root.text</code>.</p>
+<p>სტრიქონი, რომელიც არაფერს რეაქტიულს არ კითხულობს, ჩვეულებრივი მინიჭებაა (<code>width: 11</code>). სტრიქონი, რომელიც
+იმპორტირებულ მოდულს ან ობიექტს კითხულობს (<code>SETTINGS.interface.clock</code>), მიბმულია, რადგან ის შეიძლება შეიცვალოს.</p>
+<h2 id="ერთჯერადი-მინიჭება-name--expression">ერთჯერადი მინიჭება: <code>name = expression</code><a class="anchor" href="#%E1%83%94%E1%83%A0%E1%83%97%E1%83%AF%E1%83%94%E1%83%A0%E1%83%90%E1%83%93%E1%83%98-%E1%83%9B%E1%83%98%E1%83%9C%E1%83%98%E1%83%AD%E1%83%94%E1%83%91%E1%83%90-name--expression" aria-hidden="true">§</a></h2>
+<p><code>=</code> <code>:</code>-ის ნაცვლად გამოსახულებას ერთხელ გამოითვლის, ვიჯეტის აგებისას, და შედეგს მიანიჭებს. გამოიყენეთ ეს
+თვისებისთვის, რომელსაც მოგვიანებით თავად ვიჯეტი ცვლის (პანელის გზა, ფანჯრის მართკუთხედი) და რასაც მიბმა
+აკრძალავდა.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: Opens at a fixed place; the user moves it afterwards.</span>
+<span class="nc">ToolWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools"</span>
+</code></pre>
+<p>ცოცხალ მიბმაზე მინიჭება გამონაკლისს აგდებს, ამიტომ ის, რაც თვისებას ცვლის ნავიგაციისას, მას არ უნდა მიაბას.</p>
+<h2 id="დეკლარაციები">დეკლარაციები<a class="anchor" href="#%E1%83%93%E1%83%94%E1%83%99%E1%83%9A%E1%83%90%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p>ხუთი დირექტივის სტრიქონი ძირეული ელემენტის კლასზე რაღაცას აცხადებს. ყველა მათგანი ძირეული ბლოკის სტრიქონია.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+
+<span class="nc">Search</span><span class="p">:</span>
+<span class="w">    </span><span class="cs">#: A new reactive property, with its default.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">case_sensitive</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+
+<span class="w">    </span><span class="cs">#: A property a stylesheet sets: its default, then the other values allowed.</span>
+<span class="w">    </span><span class="kd">style_property</span><span class="w"> </span><span class="nv">icons</span><span class="p">:</span><span class="w"> </span><span class="no">auto</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="no">none</span>
+
+<span class="w">    </span><span class="cs">#: Another name for a child's property, read and written through.</span>
+<span class="w">    </span><span class="kd">alias</span><span class="w"> </span><span class="nv">query</span><span class="p">:</span><span class="w"> </span><span class="n">entry</span><span class="o">.</span><span class="n">value</span>
+
+<span class="w">    </span><span class="cs">#: Override a plain class attribute the base already has.</span>
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">default_height</span><span class="p">:</span> <span class="mi">1</span>
+
+<span class="w">    </span><span class="cs">#: An event class this component emits, created in the generated module.</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Submitted</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+</code></pre>
+<ul>
+<li><code>property</code>-ის მნიშვნელობები გამოსახულებებია; ტიპი ნაგულისხმევი მნიშვნელობიდან გამოიყვანება.</li>
+<li><code>style_property</code>-ის მნიშვნელობები სტილების ცხრილის მნიშვნელობებია და არა Python: <code>auto | none</code>, <code>0</code>, <code>true</code>.</li>
+<li><code>alias</code>-ის სამიზნეებია <code>id.attribute</code>, ერთი დონის სიღრმით. ფსევდონიმის გავლით მინიჭებული მიბმა ფსევდონიმის
+მქონე ვიჯეტის მიმართ გამოითვლება.</li>
+<li><code>class</code> უნდა ასახელებდეს ატრიბუტს, რომელიც საბაზო კლასს უკვე აქვს, და მის მნიშვნელობას მხოლოდ იმპორტების
+გამოყენება შეუძლია.</li>
+<li><code>event Submitted</code> კლასს აძლევს <code>emits</code>-ის ჩანაწერს და დამმუშავებლის სახელს, <code>on_submitted</code>. მოვლენა, რომელსაც
+Python-ის ნახევარი აგზავნის, Python-შივე ცხადდება და არასოდეს ორივეგან.</li>
+</ul>
+<h2 id="დამმუშავებლები">დამმუშავებლები<a class="anchor" href="#%E1%83%93%E1%83%90%E1%83%9B%E1%83%9B%E1%83%A3%E1%83%A8%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%9A%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p><code>on_&lt;event&gt;: statement</code> ვიჯეტზე ერთსტრიქონიანი დამმუშავებელია. მისი ერთადერთი არგუმენტია <code>event</code>; იგი მოვლენას
+ყოველთვის მოიხმარს. <code>await</code> დაშვებულია.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">AskDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+<span class="w">    </span><span class="kd">event</span><span class="w"> </span><span class="nc">Picked</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">pick</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~P~ick"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="k">await</span> <span class="n">root</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">Picked</span><span class="p">())</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">later</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">15</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~L~ater"</span>
+<span class="w">        </span><span class="nf">on_click</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"later"</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>სტრიქონს შეუძლია მხოლოდ ისეთი მოვლენის დამუშავება, რომელსაც ვიჯეტის კლასი აგზავნის (<code>Button</code> აგზავნის
+<code>ClickEvent</code>-ს, ამიტომ <code>on_click</code>).</li>
+<li>ყველაფერი, რაც ერთ ინსტრუქციაზე გრძელია, Python-ის ნახევრის მეთოდია, რომელსაც სტრიქონი იძახებს.</li>
+<li>დამმუშავებლიდან დიალოგის დასაწყებად გადაეცით იგი <code>spawn</code>-ს: <code>on_click: root.spawn(root.edit_link())</code>.
+დამმუშავებლის შიგნით დიალოგს არასოდეს დაელოდოთ (await).</li>
+</ul>
+<p><code>id</code>-ის მქონე ყოველი შვილი ასევე იღებს მეთოდს <code>on_&lt;id&gt;_&lt;event&gt;</code> ყოველი მოვლენისთვის, რომელსაც მისი კლასი აგზავნის.
+გენერირებული მეთოდი არაფერს აკეთებს; გადაფარეთ იგი Python-ის ნახევარში:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+<span class="nc">PathDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">browse</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~B~rowse"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># path_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PathDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_browse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">browse</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">browse</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<p>ცხადი სტრიქონი <code>on_click:</code> ამ შვილზე <code>on_browse_click</code>-ის მარშრუტს ცვლის.</p>
+<h2 id="შვილის-ჩაშენებული-ფორმა">შვილის ჩაშენებული ფორმა<a class="anchor" href="#%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A9%E1%83%90%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90" aria-hidden="true">§</a></h2>
+<p>შვილის თავს შეუძლია თავისი თვისებები საკვანძო არგუმენტებად ატაროს. თითოეული ხდება თვისების ის სტრიქონი, რომელსაც
+ის ცვლის, ამიტომ შედეგი ბლოკის ფორმისას იგივეა. მას შემდეგ ტანი მაინც შეიძლება მოჰყვეს.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">ViewerWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~V~iew'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">view_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"What the viewer shows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-Z'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close this window"</span>
+</code></pre>
+<p>თავზე დაუშვებელია: <code>id=</code>, <code>on_*=</code> და ბლოკები (<code>style</code>, <code>keys</code>, <code>anchors</code>, <code>when</code>). ძირეულ ბლოკს ჩაშენებული ფორმა
+არ აქვს.</p>
+<h2 id="style"><code>style:</code><a class="anchor" href="#style" aria-hidden="true">§</a></h2>
+<p>ბლოკი <code>style:</code> ნებისმიერ ვიჯეტზე სტილების ცხრილის დეკლარაციების ნაკრებია მხოლოდ ამ ვიჯეტისთვის. იგი აწყობისას
+მოწმდება; <code>$variables</code> პროგრამის გაშვებისას იხსნება. იხ. <a href="06-stylesheets.html">სტილების ცხრილები</a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Footer</span><span class="p">:</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$dialog-bg</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">parent</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ready"</span>
+<span class="w">        </span><span class="k">style</span><span class="p">:</span>
+<span class="w">            </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span>
+<span class="w">            </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+</code></pre>
+<h2 id="keys"><code>keys:</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h2>
+<p>მხოლოდ ძირეულ ელემენტზე: კომპონენტის ღილაკების ცხრილი, ღილაკის აღწერა ბრძანებასთან.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">LogWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+<span class="w">        </span><span class="ss">f5</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="ss">ctrl+k z</span><span class="p">:</span><span class="w"> </span><span class="n">ZoomWindow</span>
+</code></pre>
+<p><code>ctrl+k z</code> აკორდია: ორი ღილაკი ერთმანეთის მიყოლებით. იხ. <a href="05-events-commands-keys.html">მოვლენები, ბრძანებები და ღილაკები</a>.</p>
+<h2 id="commands"><code>commands:</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h2>
+<p>მხოლოდ ძირეულ ელემენტზე: ბრძანებები, რომლებსაც ეს კომპონენტი ამუშავებს, თითო ინსტრუქცია თითოეულზე. სტრიქონები
+<code>enabled:</code> და <code>checked:</code> ბრძანების ქვეშ ამბობს, როდის შეიძლება მისი გაშვება და მონიშნავს თუ არა მას მენიუ.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Clear</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.input_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">InputLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">EditorWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="nc">commands</span><span class="p">:</span>
+<span class="w">        </span><span class="na">ZoomWindow</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">toggle_zoom</span><span class="p">()</span>
+<span class="w">            </span><span class="na">checked</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">zoomed</span>
+<span class="w">        </span><span class="na">Clear</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">            </span><span class="na">enabled</span><span class="p">:</span><span class="w"> </span><span class="n">root</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span> <span class="o">!=</span> <span class="s2">""</span>
+
+<span class="w">    </span><span class="nc">InputLine</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>თითოეული სტრიქონი კომპილირდება იმ მეთოდად, რომელსაც ბრძანება მიეწოდება (<code>on_zoom_window</code>, <code>on_clear</code>).
+დამმუშავებელი, რომელსაც ერთზე მეტი ინსტრუქცია სჭირდება ან ბრძანებაზე უარი უნდა თქვას, Python-ში რჩება.</p>
+<h2 id="anchors"><code>anchors:</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h2>
+<p>სად დგას ვიჯეტი, კიდეებით გამოხატული. აწყობა მათ <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code> მიბმებად აქცევს.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.button</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+
+<span class="nc">Picker</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">heading</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">top</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick one"</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">below</span><span class="p">:</span><span class="w"> </span><span class="n">heading</span> <span class="o">+</span> <span class="mi">1</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">Button</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">ok</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">center</span><span class="p">:</span><span class="w"> </span><span class="n">horizontal</span>
+<span class="w">            </span><span class="na">bottom</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"O~K~"</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>გასაღები</th>
+<th>ნიშნავს</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>left</code>, <code>top</code></td>
+<td>დაშორება მშობლის საწყისი კიდიდან</td>
+</tr>
+<tr>
+<td><code>right</code>, <code>bottom</code></td>
+<td>დაშორება მშობლის ბოლო კიდიდან; მარტოდ ვიჯეტი ზომას ინარჩუნებს</td>
+</tr>
+<tr>
+<td><code>after: id + gap</code>, <code>below: id + gap</code></td>
+<td>ამდენით მეზობლის ბოლო კიდის იქით</td>
+</tr>
+<tr>
+<td><code>before: id + gap</code>, <code>above: id + gap</code></td>
+<td>ამდენით მეზობლის საწყის კიდემდე</td>
+</tr>
+<tr>
+<td>საწყისი და ბოლო ერთ ღერძზე</td>
+<td>გაჭიმვა მათ შორის</td>
+</tr>
+<tr>
+<td><code>fill: N</code></td>
+<td>ოთხივე დაშორება</td>
+</tr>
+<tr>
+<td><code>center: horizontal</code>, <code>vertical</code>, <code>both</code></td>
+<td>მშობელში ცენტრირებული</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>მიმაგრებული მხარე თვისების სტრიქონადაც ვერ დაიწერება. განლაგების შვილებს განლაგება ათავსებს და ისინი anchors-ს არ
+იღებენ.</p>
+<h2 id="ბლოკები-when">ბლოკები <code>when</code><a class="anchor" href="#%E1%83%91%E1%83%9A%E1%83%9D%E1%83%99%E1%83%94%E1%83%91%E1%83%98-when" aria-hidden="true">§</a></h2>
+<p><code>when CONDITION:</code> შეიცავს თვისების სტრიქონებს (და არაუმეტეს ერთი <code>anchors:</code> ბლოკისა), რომლებიც ვიჯეტის საკუთარს
+ცვლის, სანამ პირობა სრულდება. ყოველი სტრიქონი, რომელსაც იგი ცვლის, მის გარეთაც უნდა იყოს დაწერილი.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.radio_buttons</span><span class="w"> </span><span class="kn">import</span> <span class="n">RadioButtons</span>
+
+<span class="nc">Choice</span><span class="p">:</span>
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~M~ode"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">mode</span>
+
+<span class="w">    </span><span class="nc">RadioButtons</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">mode</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="n">when</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">&lt;</span> <span class="mi">60</span><span class="p">:</span>
+<span class="w">            </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">            </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span>
+<span class="w">            </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">items</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"~F~ast"</span><span class="p">,</span> <span class="s2">"~S~afe"</span><span class="p">]</span>
+</code></pre>
+<p>რამდენიმე <code>when</code> ბლოკი: იმარჯვებს პირველი, რომლის პირობაც სრულდება.</p>
+<h2 id="დაცული-სახელები">დაცული სახელები<a class="anchor" href="#%E1%83%93%E1%83%90%E1%83%AA%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>self</code>, <code>root</code>, <code>parent</code> და <code>event</code> ყოველ გამოსახულებაში რაღაცას ნიშნავს; ვერცერთი id, თვისება ან იმპორტი მათ
+ვერ დაიკავებს.</li>
+<li><code>when</code> საკვანძო სიტყვაა; ვერცერთი თვისება ან id ასე ვერ დაერქმევა.</li>
+<li>ყველაფერი, რასაც გენერატორი თავისთვის წერს, <code>_</code>-ით იწყება, ამიტომ ნებისმიერი სხვა სახელი თავისუფალია.</li>
+</ul>
+<h2 id="წარწერები-ითარგმნება">წარწერები ითარგმნება<a class="anchor" href="#%E1%83%AC%E1%83%90%E1%83%A0%E1%83%AC%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%98-%E1%83%98%E1%83%97%E1%83%90%E1%83%A0%E1%83%92%E1%83%9B%E1%83%9C%E1%83%94%E1%83%91%E1%83%90" aria-hidden="true">§</a></h2>
+<p>სტრიქონული ლიტერალი, მიცემული <code>text</code>-ის, <code>title</code>-ის, <code>label_text</code>-ის, <code>items</code>-ის ან <code>prompt</code>-ისთვის, ავტომატურად
+ითარგმნება და ენის ცვლილებას მიჰყვება. სხვა თვისებების სტრიქონები (<code>key:</code>, <code>history_id:</code>) სახელებია და ისე რჩება,
+როგორც დაწერილია. იხ. <a href="13-i18n.html">თარგმანი და მარჯვნიდან მარცხნივ ტექსტი</a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ka/index.html" data-key="F1"><span class="key">1</span>ცნობარი</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>ინსტალაცია</a>
+<a href="06-stylesheets.html" data-key="F3" rel="previous"><span class="key">3</span>წინა</a>
+<a href="08-components.html" data-key="F4" rel="next"><span class="key">4</span>შემდეგი</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ka/07-nml-syntax.md" data-key="F8" rel="noopener"><span class="key">8</span>წყარო კოდი</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.viewer.diff_view.diff_view - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/viewer/diff_view/diff_view.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/viewer/diff_view/diff_view.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.viewer.diff_view.diff_view</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_list_dialog/index.html">db_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_search_dialog/index.html">db_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_window/index.html">db_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="index.html">diff_view</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │     │ └─</span><a class="label" href="diff_view.html" aria-current="page">diff_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../diff_window/index.html">diff_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../file_viewer/index.html">file_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../file_window/index.html">file_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../filter_lines_dialog/index.html">filter_lines_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../goto_dialog/index.html">goto_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../layout_view/index.html">layout_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../memo_dialog/index.html">memo_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../query_dialog/index.html">query_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../quick_viewer/index.html">quick_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../search_progress/index.html">search_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../struct_window/index.html">struct_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../table_format_dialog/index.html">table_format_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../viewer_find_dialog/index.html">viewer_find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     └─</span><a class="label" href="../viewer_host.html">viewer_host</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.viewer.diff_view.diff_view</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/diff_view/diff_view.py" rel="noopener" class="external"><code>navigator/widgets/viewer/diff_view/diff_view.py</code></a></p>
+<p>The inside of a <em>Compare files</em> window: two files side by side.</p>
+<p><strong>A departure</strong>: DOS Navigator had no such view (<a href="../../../lib/file_ops/filediff.html"><code>navigator.lib.file_ops.filediff</code></a>
+says what it took instead).  Written in Python alone, as <code>FileViewer</code> is,
+because everything in it is painted.</p>
+<p><strong>One widget paints both sides</strong>, so that they cannot scroll apart: <code>top</code>
+is the row on top of both, <code>x_delta</code> how far both are scrolled sideways.
+The paths head the two columns, a <code>│</code> between them, and every row begins
+with a mark column -- <code>-</code> on the left for a line removed or changed, <code>+</code>
+on the right for one added or changed -- so a difference reads without
+colour too.  A line one side lacks faces a filler row there.</p>
+<p>The keys that move are this widget's own, in <code>on_key</code>, as the viewer's are
+(<code>FileViewer._text_key</code>); the ones that jump between differences are the
+window's, in its key table.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="diffview"><code>DiffView</code><a class="anchor" href="#diffview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DiffView</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>Two texts' aligned rows (a <a href="../../../lib/file_ops/filediff.html#textdiff"><code>TextDiff</code></a>),
+and the keys that scroll them.</p>
+<h4 id="diffviewmirrors"><code>DiffView.mirrors</code><a class="anchor" href="#diffviewmirrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mirrors</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Kept left to right on a right-to-left screen (<code>Widget.mirrors</code>):
+two files' text side by side, as they are written.</p>
+<h4 id="diffviewparts"><code>DiffView.parts</code><a class="anchor" href="#diffviewparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'heading'</span><span class="p">,</span> <span class="s1">'line'</span><span class="p">,</span> <span class="s1">'mark'</span><span class="p">,</span> <span class="s1">'filler'</span><span class="p">,</span> <span class="s1">'divider'</span><span class="p">)</span>
+</code></pre>
+<p>The paths over the columns, a line by what it is (<code>added</code>,
+<code>removed</code>, <code>changed</code>), the <code>-</code>/<code>+</code> marks (<code>current</code> in the
+difference last gone to), a filler row, and the <code>│</code> between.</p>
+<h4 id="diffviewmodel"><code>DiffView.model</code><a class="anchor" href="#diffviewmodel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">model</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The comparison shown; set by the window.</p>
+<h4 id="diffviewleft_title"><code>DiffView.left_title</code><a class="anchor" href="#diffviewleft_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">left_title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<h4 id="diffviewright_title"><code>DiffView.right_title</code><a class="anchor" href="#diffviewright_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">right_title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<h4 id="diffviewtop"><code>DiffView.top</code><a class="anchor" href="#diffviewtop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">top</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The row on top of both columns.</p>
+<h4 id="diffviewx_delta"><code>DiffView.x_delta</code><a class="anchor" href="#diffviewx_delta" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">x_delta</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Columns both sides are scrolled to the left.</p>
+<h4 id="diffviewcurrent"><code>DiffView.current</code><a class="anchor" href="#diffviewcurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+</code></pre>
+<p>The difference last gone to (an index into <code>model.hunks</code>), -1 for none.</p>
+<h4 id="diffview__init__"><code>DiffView.__init__()</code><a class="anchor" href="#diffview__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="diffviewtotal"><code>DiffView.total</code><a class="anchor" href="#diffviewtotal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">total</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many rows there are.</p>
+<h4 id="diffviewpage"><code>DiffView.page</code><a class="anchor" href="#diffviewpage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">page</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many rows are on show: all but the headings.</p>
+<h4 id="diffviewlast_top"><code>DiffView.last_top</code><a class="anchor" href="#diffviewlast_top" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">last_top</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The furthest <code>top</code> goes: the last row at the bottom.</p>
+<h4 id="diffviewoverflows"><code>DiffView.overflows</code><a class="anchor" href="#diffviewoverflows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there are more rows than the view shows: the right bar.</p>
+<h4 id="diffviewroom"><code>DiffView.room</code><a class="anchor" href="#diffviewroom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many columns of text one side shows, past its mark column:
+how far End scrolls each line in.</p>
+<h4 id="diffviewrow_span"><code>DiffView.row_span</code><a class="anchor" href="#diffviewrow_span" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">row_span</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The longest line on show, either side: the bottom bar's range.</p>
+<h4 id="diffviewoverflows_across"><code>DiffView.overflows_across</code><a class="anchor" href="#diffviewoverflows_across" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows_across</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a line on show is wider than its side, or both are scrolled
+sideways: the bottom bar.</p>
+<h4 id="diffviewinfo_text"><code>DiffView.info_text</code><a class="anchor" href="#diffviewinfo_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">info_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The bottom frame's: which difference, of how many, and what they come to.</p>
+<h4 id="diffviewscroll_to"><code>DiffView.scroll_to()</code><a class="anchor" href="#diffviewscroll_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_to</span><span class="p">(</span><span class="n">top</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put row <em>top</em> on top, as near as the rows allow.</p>
+<h4 id="diffviewscroll_rows"><code>DiffView.scroll_rows()</code><a class="anchor" href="#diffviewscroll_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_rows</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The view scrolled by <em>count</em> rows, down for a positive one.</p>
+<h4 id="diffviewgo_to"><code>DiffView.go_to()</code><a class="anchor" href="#diffviewgo_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">go_to</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Difference <em>index</em> brought into view, a few rows below the top.</p>
+<h4 id="diffview_anchor"><code>DiffView._anchor()</code><a class="anchor" href="#diffview_anchor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_anchor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The row the next and previous differences are counted from: the
+current one's while it is on show, else none (counted from the view).</p>
+<h4 id="diffviewnext_difference"><code>DiffView.next_difference()</code><a class="anchor" href="#diffviewnext_difference" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">next_difference</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>To the difference after the current one -- or after the top of the
+view, when the current one is out of it.  False when there is none.</p>
+<h4 id="diffviewprevious_difference"><code>DiffView.previous_difference()</code><a class="anchor" href="#diffviewprevious_difference" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">previous_difference</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>To the difference before the current one -- or before the top of the view, when the current one is
+out of it.  False when there is none.</p>
+<h4 id="diffview_longest"><code>DiffView._longest()</code><a class="anchor" href="#diffview_longest" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_longest</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The longest line on show, in bytes: as far as End scrolls.</p>
+<h4 id="diffviewon_key"><code>DiffView.on_key()</code><a class="anchor" href="#diffviewon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_key"><code>Widget.on_key</code></a>:</em></p>
+<p>Handle a key press.  Return True to stop it propagating.</p>
+<h4 id="diffviewon_mouse_click"><code>DiffView.on_mouse_click()</code><a class="anchor" href="#diffviewon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h4 id="diffviewtooltip_at"><code>DiffView.tooltip_at()</code><a class="anchor" href="#diffviewtooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A heading's whole path where cut; on a row, which line of its file
+it is -- no numbers are painted -- and what became of it on the other
+side.</p>
+<h4 id="diffviewrender"><code>DiffView.render()</code><a class="anchor" href="#diffviewrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="diffview_paint_line"><code>DiffView._paint_line()</code><a class="anchor" href="#diffview_paint_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_paint_line</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">look</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>line</em> from column <code>x_delta</code>, in <em>width</em> cells from <em>x</em>.</p>
+<h4 id="diffview_cut_start"><code>DiffView._cut_start()</code><a class="anchor" href="#diffview_cut_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cut_start</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">room</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> in <em>room</em> cells, its start cut and marked if it must be:
+the end of a path is what tells two apart.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="big_step"><code>BIG_STEP</code><a class="anchor" href="#big_step" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIG_STEP</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>How far Ctrl+Left and Ctrl+Right scroll sideways, as the viewer's.</p>
+<h3 id="wheel_rows"><code>WHEEL_ROWS</code><a class="anchor" href="#wheel_rows" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WHEEL_ROWS</span> <span class="o">=</span> <span class="mi">3</span>
+</code></pre>
+<p>Rows a turn of the wheel scrolls.</p>
+<h3 id="context"><code>CONTEXT</code><a class="anchor" href="#context" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CONTEXT</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>Rows kept above a difference brought into view, so it is seen in context.</p>
+<h3 id="_left_class"><code>_LEFT_CLASS</code><a class="anchor" href="#_left_class" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LEFT_CLASS</span> <span class="o">=</span> <span class="p">{</span><span class="n">REPLACE</span><span class="p">:</span> <span class="s1">'changed'</span><span class="p">,</span> <span class="n">DELETE</span><span class="p">:</span> <span class="s1">'removed'</span><span class="p">}</span>
+</code></pre>
+<p>How a row's kind reads on each side: the class its line is styled by.</p>
+<h3 id="_row_text"><code>_ROW_TEXT</code><a class="anchor" href="#_row_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ROW_TEXT</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'left'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'equal'</span><span class="p">:</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s1">'Line </span><span class="si">{line}</span><span class="s1">, the same as line </span><span class="si">{other}</span><span class="s1"> on the r...</span>
+</code></pre>
+<p>What a row says of the line it is on each side, called when asked so that
+each is translated in the language of the moment: a sentence a side, whole.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../diff_window/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/viewer/diff_view/diff_view.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.rootservices.sysvinit - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/rootservices/sysvinit.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/rootservices/sysvinit.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.rootservices.sysvinit</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../diskinfo.html">diskinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../elevate.html">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../gio.html">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../job.html">job</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="index.html">rootservices</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ │ ├─</span><a class="label" href="common.html">common</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ │ ├─</span><a class="label" href="openrc.html">openrc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ │ ├─</span><a class="label" href="runit.html">runit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ │ ├─</span><a class="label" href="systemd.html">systemd</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ │ └─</span><a class="label" href="sysvinit.html" aria-current="page">sysvinit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../subshell.html">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../title.html">title</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../udisks.html">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="../volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="../which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.rootservices.sysvinit</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/rootservices/sysvinit.py" rel="noopener" class="external"><code>navigator/lib/system/rootservices/sysvinit.py</code></a></p>
+<p>SysVinit as root: an init script's own actions, <code>update-rc.d</code>/<code>chkconfig</code>, the scripts' <code>status</code>.</p>
+<p>The root helper's copy (<code>navigator.lib.system.roothelper</code>): what Utilities &gt; Services -- the services
+plugin -- asks done as root, kept in Navigator itself so that no plugin's code ever runs as root.  Copied
+from the plugin's backend, trimmed to what the helper's <code>service</code>, <code>service_states</code>, <code>after_edit</code> and
+<code>journal_follow</code> ops need; the two are kept alike by hand.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="sysvinit"><code>SysVinit</code><a class="anchor" href="#sysvinit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SysVinit</span>
+</code></pre>
+<p>What the helper does through SysVinit.</p>
+<h4 id="sysvinitname"><code>SysVinit.name</code><a class="anchor" href="#sysvinitname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span> <span class="o">=</span> <span class="s1">'sysvinit'</span>
+</code></pre>
+<h4 id="sysvinitreload_after_edit"><code>SysVinit.reload_after_edit</code><a class="anchor" href="#sysvinitreload_after_edit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reload_after_edit</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="sysvinitstates_need_root"><code>SysVinit.states_need_root</code><a class="anchor" href="#sysvinitstates_need_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">states_need_root</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="sysvinitverbs"><code>SysVinit.verbs</code><a class="anchor" href="#sysvinitverbs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">verbs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The script's actions, and enable/disable only with a tool for them.</p>
+<h4 id="sysvinitvalid_name"><code>SysVinit.valid_name()</code><a class="anchor" href="#sysvinitvalid_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">valid_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>name</em> may go on the manager's command line as a service's.</p>
+<h4 id="sysvinitinstalled"><code>SysVinit.installed()</code><a class="anchor" href="#sysvinitinstalled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">installed</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A listed script root owns and nobody else may write: the only
+kind the root helper runs.</p>
+<h4 id="sysvinitact"><code>SysVinit.act()</code><a class="anchor" href="#sysvinitact" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">act</span><span class="p">(</span><span class="n">unit</span><span class="p">:</span> <span class="n">Unit</span><span class="p">,</span> <span class="n">verb</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>verb</em> (one of <a href="#sysvinitverbs"><code>verbs</code></a>) done to <em>unit</em>, as root.</p>
+<h4 id="sysvinitafter_edit"><code>SysVinit.after_edit()</code><a class="anchor" href="#sysvinitafter_edit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">after_edit</span><span class="p">(</span><span class="n">user</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What makes an edited unit file count (systemd's daemon-reload); nothing for the others.</p>
+<h4 id="sysvinitstates"><code>SysVinit.states()</code><a class="anchor" href="#sysvinitstates" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">states</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Every service's <code>(state, sub)</code>, read by the manager's own fixed status command.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="valid_service"><code>valid_service()</code><a class="anchor" href="#valid_service" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">valid_service</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>name</em> may be an init script's: letters, digits and <code>._@:+-</code>, not starting with a dot or a
+dash, at most 255 long.</p>
+<h3 id="init_dir"><code>init_dir()</code><a class="anchor" href="#init_dir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">init_dir</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The directory the init scripts are in (<a href="#init_dirs"><code>INIT_DIRS</code></a>), or None.</p>
+<h3 id="header"><code>header()</code><a class="anchor" href="#header" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">header</span><span class="p">(</span><span class="n">script</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The LSB header's fields (<code>Short-Description</code>, <code>Default-Start</code>...),
+with Red Hat's <code>description</code> and <code>chkconfig</code> where there is no LSB one.</p>
+<h3 id="shutdown_only"><code>shutdown_only()</code><a class="anchor" href="#shutdown_only" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shutdown_only</span><span class="p">(</span><span class="n">fields</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a script's header starts it only to take the system down
+(halt, reboot): runlevels 0 and 6, or none, and stopped in 0 or 6.</p>
+<h3 id="has_status"><code>has_status()</code><a class="anchor" href="#has_status" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">has_status</span><span class="p">(</span><span class="n">script</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the script handles a <code>status</code> action -- the only ones asked.</p>
+<h3 id="scripts"><code>scripts()</code><a class="anchor" href="#scripts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scripts</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Every service's script, by name: executable files, <a href="#hidden"><code>HIDDEN</code></a> and
+the shutdown-only left out.</p>
+<h3 id="state_of"><code>state_of()</code><a class="anchor" href="#state_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">state_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>path</em>'s <code>status</code>: <code>running</code>, <code>fail</code> (dead, a pid or lock file
+left), <code>stopped</code>, <a href="#unknown"><code>UNKNOWN</code></a> (code 4 or refused: root may know) or
+<code>unknown</code> (no status action, no answer, or one LSB does not have).</p>
+<h3 id="states"><code>states()</code><a class="anchor" href="#states" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">states</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Every listed script's state, <a href="#parallel"><code>PARALLEL</code></a> at a time -- also the root
+helper's <code>service_states</code>, which runs these fixed <code>status</code> actions.</p>
+<h3 id="enabler"><code>enabler()</code><a class="anchor" href="#enabler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enabler</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What enables a service here: <code>update-rc.d</code>, <code>chkconfig</code>, or None.</p>
+<h3 id="verbs"><code>verbs()</code><a class="anchor" href="#verbs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">verbs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>What may be done to a service here: the scripts' own actions, and enable/disable when there is a tool
+for them (<a href="#enabler"><code>enabler()</code></a>).</p>
+<h3 id="act"><code>act()</code><a class="anchor" href="#act" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">act</span><span class="p">(</span><span class="n">unit</span><span class="p">:</span> <span class="n">Unit</span><span class="p">,</span> <span class="n">verb</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>verb</em> done to <em>unit</em>: its script for what it is doing, <code>update-rc.d</code>
+or <code>chkconfig</code> for whether it starts.  Raises <code>OSError</code> -- <code>EPERM</code>
+when refused.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="unknown"><code>UNKNOWN</code><a class="anchor" href="#unknown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UNKNOWN</span> <span class="o">=</span> <span class="s1">'?'</span>
+</code></pre>
+<p>A state no one may read without root, as the services plugin calls it.</p>
+<h3 id="init_dirs"><code>INIT_DIRS</code><a class="anchor" href="#init_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">INIT_DIRS</span> <span class="o">=</span> <span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/etc/init.d'</span><span class="p">),</span> <span class="n">Path</span><span class="p">(</span><span class="s1">'/etc/rc.d/init.d'</span><span class="p">))</span>
+</code></pre>
+<p>Where the scripts are, the first there.</p>
+<h3 id="rc_bases"><code>RC_BASES</code><a class="anchor" href="#rc_bases" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RC_BASES</span> <span class="o">=</span> <span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/etc'</span><span class="p">),</span> <span class="n">Path</span><span class="p">(</span><span class="s1">'/etc/rc.d'</span><span class="p">))</span>
+</code></pre>
+<p>Where <code>rc&lt;N&gt;.d</code> are: Debian's <code>/etc/rc2.d</code>, Red Hat's <code>/etc/rc.d/rc2.d</code>.</p>
+<h3 id="runlevels"><code>RUNLEVELS</code><a class="anchor" href="#runlevels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RUNLEVELS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'S'</span><span class="p">,</span> <span class="s1">'1'</span><span class="p">,</span> <span class="s1">'2'</span><span class="p">,</span> <span class="s1">'3'</span><span class="p">,</span> <span class="s1">'4'</span><span class="p">,</span> <span class="s1">'5'</span><span class="p">)</span>
+</code></pre>
+<p>The runlevels a service's start-up is told by: multi-user ones, and <code>S</code>, boot.</p>
+<h3 id="hidden"><code>HIDDEN</code><a class="anchor" href="#hidden" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HIDDEN</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'rc'</span><span class="p">,</span> <span class="s1">'rcS'</span><span class="p">,</span> <span class="s1">'rc.local'</span><span class="p">,</span> <span class="s1">'README'</span><span class="p">,</span> <span class="s1">'skeleton'</span><span class="p">,</span> <span class="s1">'functions'</span><span class="p">,</span> <span class="s1">'halt'</span><span class="o">...</span>
+</code></pre>
+<p>Never listed: not services, or what takes the system down.</p>
+<h3 id="script_verbs"><code>SCRIPT_VERBS</code><a class="anchor" href="#script_verbs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCRIPT_VERBS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'start'</span><span class="p">,</span> <span class="s1">'stop'</span><span class="p">,</span> <span class="s1">'restart'</span><span class="p">,</span> <span class="s1">'reload'</span><span class="p">)</span>
+</code></pre>
+<p>The actions every script has.</p>
+<h3 id="status_timeout"><code>STATUS_TIMEOUT</code><a class="anchor" href="#status_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STATUS_TIMEOUT</span> <span class="o">=</span> <span class="mf">3.0</span>
+</code></pre>
+<p>How long one script's <code>status</code> may take, and how many run at once.</p>
+<h3 id="parallel"><code>PARALLEL</code><a class="anchor" href="#parallel" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PARALLEL</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<h3 id="owner"><code>OWNER</code><a class="anchor" href="#owner" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">OWNER</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<p>Who must own a script the root helper runs.</p>
+<h3 id="service_name"><code>SERVICE_NAME</code><a class="anchor" href="#service_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SERVICE_NAME</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[A-Za-z0-9_@:+][A-Za-z0-9._@:+-]*'</span><span class="p">)</span>
+</code></pre>
+<p>A script's name: never an option, never a path.</p>
+<h3 id="_status_case"><code>_STATUS_CASE</code><a class="anchor" href="#_status_case" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_STATUS_CASE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'(?m)(?:^|[</span><span class="se">\\</span><span class="s1">s|(])["</span><span class="se">\'</span><span class="s1">]?status["</span><span class="se">\'</span><span class="s1">]?</span><span class="se">\\</span><span class="s1">s*[|)]'</span><span class="p">)</span>
+</code></pre>
+<p>A <code>case</code> that handles <code>status</code>: <code>status)</code>, <code>status|</code>, <code>&quot;status&quot;)</code>...</p>
+<h3 id="_script_bytes"><code>_SCRIPT_BYTES</code><a class="anchor" href="#_script_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SCRIPT_BYTES</span> <span class="o">=</span> <span class="mi">64</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>How much of a script is read.</p>
+<h3 id="backend"><code>BACKEND</code><a class="anchor" href="#backend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BACKEND</span> <span class="o">=</span> <span class="n">SysVinit</span><span class="p">()</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="systemd.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../subshell.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/rootservices/sysvinit.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

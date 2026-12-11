@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="hi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator में कॉपी और पेस्ट - Navigator</title>
+<meta name="description" content="टर्मिनल प्रोग्राम के भीतर कॉपी और पेस्ट करना जितना सरल दिखता है, उतना नहीं है। Navigator की अपनी कोई विंडो नहीं होती, इसलिए वह ग्राफ़िकल संपादक की तरह आपके डेस्कटॉप के क्लिपबोर्ड से सीधे बात नहीं...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator में कॉपी और पेस्ट</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">व</span>िषय-सूची</a>
+    <a href="../install/index.html"><span class="hot">इ</span>ंस्टॉल</a>
+    <a href="../dev/guides/hi/index.html"><span class="hot">ग</span>ाइड</a>
+    <a href="../dev/reference/index.html"><span class="hot">स</span>ंदर्भ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">भ</span>ाषा</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="clipboard.html" lang="hi" aria-current="true">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">फ</span>़ॉन्ट</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> सिस्टम का मोनोस्पेस फ़ॉन्ट</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ विषय-सूची</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="विषय-सूची">
+    <div class="frame">
+      <p class="caption">विषय-सूची</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator सहायता</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फ़ाइलें और निर्देशिकाएँ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">पैनल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">फ़ाइल संचालन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">आर्काइव</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">तुलना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">निर्देशिका ट्री</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">डिस्क के अलावा अन्य स्थान</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root के रूप में काम करना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">कनेक्शन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">बुकमार्क</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फ़ाइलें देखना और उन्हें बदलना</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">व्यूअर</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">संपादक</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">मैक्रो</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator के साथ काम करना</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">कमांड लाइन और कंसोल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator शुरू करना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">विंडो</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">संवाद बॉक्स</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">कॉपी और पेस्ट</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%9D%E0%A4%9F%E0%A4%AA%E0%A4%9F-%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4">झटपट शुरुआत</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81">कुंजियाँ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%B8-%E0%A4%94%E0%A4%B0-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A5%E0%A4%AE%E0%A4%BF%E0%A4%95-%E0%A4%9A%E0%A4%AF%E0%A4%A8">माउस और प्राथमिक चयन</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%86%E0%A4%AA%E0%A4%95%E0%A5%87-%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%95%E0%A4%BE-%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A4%BE-%E0%A4%AA%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F">आपके टर्मिनल का अपना पेस्ट</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97">&quot;सिस्टम क्लिपबोर्ड उपयोग करें&quot; सेटिंग</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%9F%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81">टर्मिनल संबंधी टिप्पणियाँ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%9F%E0%A5%82%E0%A4%B2-%E0%A4%95%E0%A5%87-%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A4%BE">क्लिपबोर्ड टूल के बिना</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ssh-%E0%A4%95%E0%A5%87-%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A5-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%B0">ssh के ज़रिए दूरस्थ सर्वर पर</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%A3">समस्या निवारण</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81-%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A4%A8%E0%A4%BE">कुंजियाँ बदलना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">सेटिंग्स</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">कुंजियाँ और रंग</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">उपयोगकर्ता मेनू और फ़ाइल संबद्धताएँ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">प्लगइन</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">टूल</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">कैलकुलेटर</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">उपयोगिताएँ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">खेल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">सहायता के बारे में सहायता</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">प्लगइन</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API क्लाइंट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC क्लाइंट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">एन्क्रिप्शन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">निर्देशिका आकार</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">प्रोजेक्ट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">प्रोसेस सूची</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">भाषा सर्वर</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">विभाजित पूर्वावलोकन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_services/index.html">सेवाएँ</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator में कॉपी और पेस्ट</h1>
+<article>
+<p>टर्मिनल प्रोग्राम के भीतर कॉपी और पेस्ट करना जितना सरल दिखता है, उतना नहीं है। Navigator की अपनी कोई विंडो नहीं होती,
+इसलिए वह ग्राफ़िकल संपादक की तरह आपके डेस्कटॉप के क्लिपबोर्ड से सीधे बात नहीं कर सकता। उस तक पहुँचने के उसके दो तरीक़े हैं:</p>
+<ul>
+<li><strong>एक छोटा क्लिपबोर्ड टूल</strong>, जो आपके कंप्यूटर पर इंस्टॉल हो (X11 पर <code>xclip</code> या <code>xsel</code>, Wayland पर <code>wl-clipboard</code>)।
+Navigator पाठ टूल को सौंपता है, और टूल उसे क्लिपबोर्ड पर रखता है। यही भरोसेमंद तरीक़ा है।</li>
+<li><strong>आपका टर्मिनल।</strong> Navigator टर्मिनल से पाठ को क्लिपबोर्ड पर रखने, या उसे वापस पढ़ने को कह सकता है। कुछ टर्मिनल
+ऐसा करते हैं, कुछ पहले आपसे पूछते हैं, और कुछ इस अनुरोध को पूरी तरह अनदेखा कर देते हैं।</li>
+</ul>
+<p>इसके ऊपर, टर्मिनल कुछ कुंजियाँ अपने लिए रख लेते हैं, इसलिए जो कुंजी एक टर्मिनल में कॉपी करती है, वह दूसरे में शायद
+Navigator तक कभी न पहुँचे। यह गाइड बताती है कि कहाँ क्या काम करता है, और सब कुछ बिना झंझट के चले, इसके लिए चीज़ें
+कैसे सेट करें।</p>
+<h2 id="झटपट-शुरुआत">झटपट शुरुआत<a class="anchor" href="#%E0%A4%9D%E0%A4%9F%E0%A4%AA%E0%A4%9F-%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>एक क्लिपबोर्ड टूल इंस्टॉल करें।</strong> पता करें कि आप किस प्रकार का डेस्कटॉप सत्र चला रहे हैं:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>फिर उसके लिए टूल इंस्टॉल करें:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>सत्र</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> भी <code>xclip</code> जितना ही अच्छा काम करता है; आपको इनमें से केवल एक चाहिए।</p>
+</li>
+<li>
+<p><strong>संपादक में Ctrl+C, Ctrl+X और Ctrl+V का उपयोग करें।</strong> अब तक परखे गए हर टर्मिनल में ये काम करती हैं।</p>
+</li>
+<li>
+<p><strong>यदि आप Ghostty का उपयोग करते हैं</strong>, तो ये पंक्तियाँ <code>~/.config/ghostty/config</code> (या <code>config.ghostty</code>) में जोड़ें
+और Ghostty को फिर से चालू करें:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>अधिकतर लोगों को बस इतना ही चाहिए। इस गाइड का बाक़ी हिस्सा इसके पीछे का विवरण है। क्या आप Navigator को ssh के ज़रिए किसी
+सर्वर पर चला रहे हैं? देखें <a href="#ssh-%E0%A4%95%E0%A5%87-%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A5-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%B0">ssh के ज़रिए दूरस्थ सर्वर पर</a>।</p>
+<h2 id="कुंजियाँ">कुंजियाँ<a class="anchor" href="#%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81" aria-hidden="true">§</a></h2>
+<p>कुंजियाँ इस पर निर्भर करती हैं कि आप Navigator में कहाँ हैं।</p>
+<h3 id="संपादक-में-f4">संपादक में (F4)<a class="anchor" href="#%E0%A4%B8%E0%A4%82%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%95-%E0%A4%AE%E0%A5%87%E0%A4%82-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>किसके लिए</th>
+<th>दबाएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कॉपी</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins या Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>काटना</td>
+<td><strong>Ctrl+X</strong>, Shift+Del या Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>चिपकाना</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins या Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>चिह्नित ब्लॉक को कॉपी किए बिना हटाना</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>चारों <strong>संपादक</strong> मेनू के ऊपरी भाग में भी हैं (जब संपादक सक्रिय हो, तब वह मेनू पट्टी पर होता है)।</p>
+<p>कॉपी और काटना चिह्नित ब्लॉक पर काम करते हैं। ब्लॉक चिह्नित करने के लिए कर्सर चलाते समय Shift दबाए रखें, या माउस से
+खींचें।</p>
+<p>कुंजियों के तीन सेट इसलिए हैं क्योंकि कोई एक सेट हर जगह काम नहीं करता:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> मूल DOS Navigator की कुंजियाँ हैं। कुछ टर्मिनल Ctrl+Ins और Shift+Ins अपने लिए
+रख लेते हैं (देखें <a href="#%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%9F%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81">टर्मिनल संबंधी टिप्पणियाँ</a>)।</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> वे कुंजियाँ हैं जिनका हर दूसरा प्रोग्राम उपयोग करता है।</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> एक अतिरिक्त सेट है, उस स्थिति के लिए जब आपका टर्मिनल या डेस्कटॉप बाक़ी दोनों
+ले ले।</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator से आ रहे हैं?</strong> उसका संपादक Ctrl+C, Ctrl+X और Ctrl+V का उपयोग Page Down, कर्सर नीचे और
+insert/overwrite बदलने के लिए करता था (WordStar कुंजियाँ)। Navigator इनका उपयोग क्लिपबोर्ड के लिए करता है। PgDn,
+Down और Ins अब भी वे काम करती हैं। बाक़ी WordStar कुंजियाँ (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S आदि) भी डिफ़ॉल्ट रूप से
+बँधी नहीं हैं; उन्हें वापस पाने के लिए <em>विकल्प &gt; कॉन्फ़िगरेशन &gt; कुंजी बाइंडिंग &gt; लोड करें</em> से
+<code>keybindings_wordstar.ini</code> लोड करें, या DN की Ctrl+C/X/V भी पाने के लिए <code>keybindings_dn151.ini</code>।</p>
+</blockquote>
+<h3 id="संवाद-बॉक्स-की-इनपुट-पंक्तियों-में-और-कमांड-लाइन-पर">संवाद बॉक्स की इनपुट पंक्तियों में और कमांड लाइन पर<a class="anchor" href="#%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A4%BE%E0%A4%A6-%E0%A4%AC%E0%A5%89%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%95%E0%A5%80-%E0%A4%87%E0%A4%A8%E0%A4%AA%E0%A5%81%E0%A4%9F-%E0%A4%AA%E0%A4%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%94%E0%A4%B0-%E0%A4%95%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%A1-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%AA%E0%A4%B0" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>किसके लिए</th>
+<th>दबाएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कॉपी</td>
+<td>Ctrl+Ins: चयन को कॉपी करती है, या कुछ चयनित न हो तो पूरी पंक्ति को। Ctrl+C चयन को कॉपी करती है।</td>
+</tr>
+<tr>
+<td>काटना</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>चिपकाना</td>
+<td>Shift+Ins या Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>पंक्ति में पाठ चुनने के लिए Shift दबाए रखकर कर्सर चलाएँ, या माउस से खींचें।</p>
+<p>पैनलों के नीचे की कमांड लाइन पर <strong>Ctrl+E और Ctrl+X कमांड इतिहास में पीछे और आगे जाती हैं</strong>, इसलिए वहाँ Ctrl+X
+काटती नहीं है।</p>
+<h3 id="कंसोल-में-ctrlo">कंसोल में (Ctrl+O)<a class="anchor" href="#%E0%A4%95%E0%A4%82%E0%A4%B8%E0%A5%8B%E0%A4%B2-%E0%A4%AE%E0%A5%87%E0%A4%82-ctrlo" aria-hidden="true">§</a></h3>
+<p>माउस से खींचकर पाठ चुनें, या किसी शब्द पर डबल-क्लिक करें। फिर:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>किसके लिए</th>
+<th>दबाएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कॉपी</td>
+<td>Ctrl+Ins, या जब कोई प्रोग्राम न चल रहा हो तब Ctrl+C</td>
+</tr>
+<tr>
+<td>चिपकाना</td>
+<td>आपके टर्मिनल की अपनी पेस्ट कुंजी (आमतौर पर Ctrl+Shift+V), या मध्य क्लिक</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>जब कंसोल में कोई प्रोग्राम चल रहा हो, तो Ctrl+C उस प्रोग्राम को जाती है (आमतौर पर उसे रोकने के लिए), जैसी आप अपेक्षा
+करेंगे। आप जो पाठ चिपकाते हैं, वह भी चल रहे प्रोग्राम को जाता है।</p>
+<h3 id="कॉपी-करने-के-अन्य-तरीक़े">कॉपी करने के अन्य तरीक़े<a class="anchor" href="#%E0%A4%95%E0%A5%89%E0%A4%AA%E0%A5%80-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%95%E0%A5%87-%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF-%E0%A4%A4%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A4%BC%E0%A5%87" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>कैलकुलेटर</strong>: <em>कॉपी करें</em> बटन (Classic) और <em>कैलकुलेटर &gt; कॉपी करें</em> (हर रूप में) परिणाम को क्लिपबोर्ड पर रखते हैं।</li>
+<li><strong>स्क्रीन ग्रैबर</strong> (Alt+Shift+Ins): तीर कुंजियों और Shift+तीर से क्षेत्र को खिसकाएँ और उसका आकार बदलें, फिर स्क्रीन
+के उस हिस्से को पाठ के रूप में कॉपी करने के लिए Enter दबाएँ -- या माउस से क्षेत्र खींचें, और छोड़ते ही वह कॉपी हो
+जाता है। Esc या दायाँ क्लिक बिना कॉपी किए बाहर निकलता है।</li>
+<li><strong>कॉलम योग</strong> (संपादक में Alt+Ins, लंबवत ब्लॉक चालू होने पर): चिह्नित कॉलम की संख्याओं को जोड़ता है और कुल योग
+क्लिपबोर्ड पर रखता है।</li>
+</ul>
+<h2 id="माउस-और-प्राथमिक-चयन">माउस और प्राथमिक चयन<a class="anchor" href="#%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%B8-%E0%A4%94%E0%A4%B0-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A5%E0%A4%AE%E0%A4%BF%E0%A4%95-%E0%A4%9A%E0%A4%AF%E0%A4%A8" aria-hidden="true">§</a></h2>
+<p>Linux पर वास्तव में दो क्लिपबोर्ड होते हैं:</p>
+<ul>
+<li><strong>क्लिपबोर्ड</strong>, जिसे कॉपी भरता है और पेस्ट पढ़ता है;</li>
+<li><strong>प्राथमिक चयन</strong> (primary selection), जो केवल पाठ चुनने से भर जाता है और माउस के मध्य बटन से चिपकाया जाता है।</li>
+</ul>
+<p>Navigator भी यही परिपाटी अपनाता है। जब आप संपादक, कंसोल या किसी इनपुट पंक्ति में पाठ पर माउस खींचते हैं, तो वह
+प्राथमिक चयन बन जाता है, और <strong>मध्य क्लिक</strong> प्राथमिक चयन को चिपकाता है। <strong>डबल क्लिक</strong> एक शब्द चुनता है।</p>
+<p>क्योंकि Navigator स्वयं माउस का उपयोग करता है, इसलिए Navigator चलते समय आपके टर्मिनल का अपना माउस चयन पहुँच से बाहर
+रहता है। फिर भी उसका उपयोग करने के लिए (टर्मिनल के तरीक़े से पाठ चुनने, या उसके दायाँ-क्लिक मेनू तक पहुँचने के लिए),
+खींचते या क्लिक करते समय <strong>Shift दबाए रखें</strong>। यह अधिकतर टर्मिनलों में काम करता है।</p>
+<h2 id="आपके-टर्मिनल-का-अपना-पेस्ट">आपके टर्मिनल का अपना पेस्ट<a class="anchor" href="#%E0%A4%86%E0%A4%AA%E0%A4%95%E0%A5%87-%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%95%E0%A4%BE-%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A4%BE-%E0%A4%AA%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F" aria-hidden="true">§</a></h2>
+<p>आपके टर्मिनल की अपनी पेस्ट कुंजी होती है, आमतौर पर <strong>Ctrl+Shift+V</strong>, और उसके मेनू में एक Paste आइटम। वह पेस्ट टर्मिनल
+करता है: वह डेस्कटॉप के क्लिपबोर्ड को Navigator में ऐसे टाइप करता है मानो आपने उसे टाइप किया हो। यह Navigator की
+सेटिंग्स चाहे जो हों, और क्लिपबोर्ड टूल इंस्टॉल हो या न हो, दोनों स्थितियों में काम करता है।</p>
+<p>इसीलिए किसी दूसरे प्रोग्राम में कॉपी किया गया पाठ चिपकाना ठीक काम कर सकता है, जबकि Navigator <em>से बाहर</em> कॉपी करना नहीं:
+पहली दिशा टर्मिनल का काम है, दूसरी Navigator का।</p>
+<h2 id="सिस्टम-क्लिपबोर्ड-उपयोग-करें-सेटिंग">&quot;सिस्टम क्लिपबोर्ड उपयोग करें&quot; सेटिंग<a class="anchor" href="#%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97" aria-hidden="true">§</a></h2>
+<p><strong>विकल्प &gt; कॉन्फ़िगरेशन &gt; सिस्टम सेटअप &gt; सिस्टम क्लिपबोर्ड उपयोग करें</strong></p>
+<ul>
+<li><strong>चालू</strong> (डिफ़ॉल्ट): कॉपी पाठ को आपके डेस्कटॉप के क्लिपबोर्ड पर रखता है, ताकि दूसरे प्रोग्राम उसे चिपका सकें, और
+पेस्ट डेस्कटॉप का क्लिपबोर्ड पढ़ता है।</li>
+<li><strong>बंद</strong>: Navigator अपना एक निजी क्लिपबोर्ड रखता है, जैसा DOS Navigator करता था। आप जो कुछ कॉपी करते हैं, वह Navigator
+से बाहर नहीं जाता। आपके टर्मिनल का अपना पेस्ट (Ctrl+Shift+V) तब भी वह ले आता है जो डेस्कटॉप के क्लिपबोर्ड में है।</li>
+</ul>
+<p>यह सेटिंग चाहे जैसी हो, Navigator आपकी पिछली कॉपी की हुई चीज़ की अपनी एक प्रति हमेशा रखता है।</p>
+<h2 id="टर्मिनल-संबंधी-टिप्पणियाँ">टर्मिनल संबंधी टिप्पणियाँ<a class="anchor" href="#%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%9F%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81" aria-hidden="true">§</a></h2>
+<p>कुछ टर्मिनल कुछ कुंजियों को Navigator तक पहुँचने से पहले ही अपने लिए रख लेते हैं, और वे इस बात में भी भिन्न हैं कि
+किसी प्रोग्राम को क्लिपबोर्ड का उपयोग करने देते हैं या नहीं।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>टर्मिनल</th>
+<th>अपने लिए रखता है</th>
+<th>Navigator को क्लिपबोर्ड का उपयोग करने देता है</th>
+<th>क्या करें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>कॉपी: हाँ। पेस्ट: पहले आपसे पूछता है</td>
+<td>कुंजियों को अनबाइंड करें (नीचे)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (बदला नहीं जा सकता)</td>
+<td>नहीं</td>
+<td>क्लिपबोर्ड टूल इंस्टॉल करें; Ctrl+C/X/V का उपयोग करें</td>
+</tr>
+<tr>
+<td><strong>PyCharm और अन्य JetBrains टर्मिनल</strong></td>
+<td>–</td>
+<td>नहीं</td>
+<td>क्लिपबोर्ड टूल इंस्टॉल करें</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>डिफ़ॉल्ट रूप से Ghostty अपने चयन को कॉपी करने के लिए <strong>Ctrl+Ins</strong> और प्राथमिक चयन चिपकाने के लिए <strong>Shift+Ins</strong> का उपयोग
+करता है, इसलिए ये कुंजियाँ Navigator तक कभी नहीं पहुँचतीं। वह स्क्रॉल करने के लिए Shift+PgUp, Shift+PgDn, Shift+Home
+और Shift+End का भी उपयोग करता है, जिनकी संपादक को पाठ चिह्नित करने के लिए ज़रूरत होती है। इसे Ghostty की config फ़ाइल
+में जोड़ें और Ghostty को फिर से चालू करें (हर विंडो बंद करें; नया टैब काफ़ी नहीं है):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty में ही आप अब भी Ctrl+Shift+C और Ctrl+Shift+V से कॉपी और पेस्ट कर सकते हैं।</p>
+<p>कोई प्रोग्राम क्लिपबोर्ड <em>पढ़</em> सके, इससे पहले Ghostty अनुमति माँगता है। यदि आपके पास कोई क्लिपबोर्ड टूल इंस्टॉल नहीं है,
+तो Navigator आपके उत्तर की प्रतीक्षा नहीं करता और उसकी जगह अपनी पिछली कॉपी चिपका देता है। Navigator को बिना पूछे
+क्लिपबोर्ड पढ़ने देने के लिए यह जोड़ें:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty कौन-सी कुंजियाँ बाँधता है, यह देखने के लिए <code>ghostty +list-keybinds --default</code> चलाएँ।</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>ये सभी टर्मिनल एक ही लाइब्रेरी (VTE) पर बने हैं, जो <strong>Ctrl+Ins</strong> (कॉपी) और <strong>Shift+Ins</strong> (प्राथमिक चयन चिपकाना)
+स्वयं संभालती है। इन कुंजियों को वापस देने की कोई सेटिंग नहीं है, इसलिए इनकी जगह <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (या
+Ctrl+Alt+C / X / V) का उपयोग करें।</p>
+<p>ये किसी प्रोग्राम के क्लिपबोर्ड उपयोग करने के अनुरोधों को भी अनदेखा करते हैं, इसलिए Navigator से बाहर कॉपी करने के लिए
+<strong>क्लिपबोर्ड टूल ज़रूरी है</strong>।</p>
+<p><strong>xfce4-terminal</strong> में <em>Edit &gt; Preferences &gt; Advanced</em> भी खोलें और <strong>Disable all menu access keys</strong> तथा <strong>Disable menu
+shortcut key</strong> चालू करें। अन्यथा टर्मिनल Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H और F10 पर अपने मेनू खोलता है,
+जिनका Navigator उपयोग करता है। इसका क्लिपबोर्ड से कोई लेना-देना नहीं है, पर यही अगली समस्या होगी जिससे आप टकराएँगे।</p>
+<h3 id="pycharm-और-अन्य-jetbrains-ide">PyCharm और अन्य JetBrains IDE<a class="anchor" href="#pycharm-%E0%A4%94%E0%A4%B0-%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>बिल्ट-इन टर्मिनल किसी प्रोग्राम के क्लिपबोर्ड उपयोग करने के अनुरोधों को अनदेखा करता है, इसलिए क्लिपबोर्ड टूल इंस्टॉल करें।
+<em>सिस्टम क्लिपबोर्ड उपयोग करें</em> बंद होने पर Navigator के भीतर कॉपी और पेस्ट बिना टूल के भी काम करते हैं।</p>
+<h2 id="क्लिपबोर्ड-टूल-के-बिना">क्लिपबोर्ड टूल के बिना<a class="anchor" href="#%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%9F%E0%A5%82%E0%A4%B2-%E0%A4%95%E0%A5%87-%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A4%BE" aria-hidden="true">§</a></h2>
+<p>क्लिपबोर्ड टूल इंस्टॉल न होने पर भी Navigator काम करता है:</p>
+<ul>
+<li><strong>Navigator के भीतर</strong> कॉपी और पेस्ट काम करते हैं। जब डेस्कटॉप का क्लिपबोर्ड पढ़ा नहीं जा सकता, तो Navigator अपनी
+पिछली कॉपी चिपकाता है। पहली बार ऐसा होने पर एक संदेश क्लिपबोर्ड टूल इंस्टॉल करने का सुझाव देता है।</li>
+<li><strong>Navigator से बाहर</strong> दूसरे प्रोग्रामों में कॉपी करना केवल तभी काम करता है जब आपका टर्मिनल अनुरोध स्वीकार करे
+(Ghostty करता है; xfce4-terminal, GNOME Terminal और PyCharm नहीं करते)।</li>
+<li>दूसरे प्रोग्रामों से <strong>Navigator में</strong> चिपकाना आपके टर्मिनल की अपनी पेस्ट कुंजी (Ctrl+Shift+V) से हमेशा काम करता है।</li>
+</ul>
+<p>दिक़्क़त यह है कि तब Navigator का पेस्ट वह चिपका सकता है जो <em>आपने पिछली बार Navigator में कॉपी किया था</em>, न कि वह जो आपने
+उसके बाद किसी दूसरे प्रोग्राम में कॉपी किया।</p>
+<h2 id="ssh-के-ज़रिए-दूरस्थ-सर्वर-पर">ssh के ज़रिए दूरस्थ सर्वर पर<a class="anchor" href="#ssh-%E0%A4%95%E0%A5%87-%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A5-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%B0" aria-hidden="true">§</a></h2>
+<p>जब आप Navigator को ssh के ज़रिए किसी दूसरी मशीन पर चलाते हैं, तो Navigator <em>वहाँ</em> चलता है, पर जो क्लिपबोर्ड आप चाहते हैं
+वह <em>आपके</em> कंप्यूटर पर है। सर्वर पर क्लिपबोर्ड टूल अकेले मदद नहीं कर सकता: सर्वर पर कोई डेस्कटॉप नहीं है, इसलिए वहाँ
+<code>xclip</code> के पास पाठ रखने की कोई जगह नहीं है। इस दूरी को पाटने के तीन तरीक़े हैं, और आप एक से अधिक का उपयोग कर सकते हैं।</p>
+<p><strong>Navigator के भीतर कॉपी और पेस्ट हमेशा काम करते हैं</strong>, आप चाहे जो सेट करें। जब आपके कंप्यूटर का क्लिपबोर्ड पहुँच में न
+हो, तो Navigator अपनी पिछली कॉपी चिपकाता है।</p>
+<h3 id="भीतर-चिपकाना-आपके-टर्मिनल-की-पेस्ट-कुंजी">भीतर चिपकाना: आपके टर्मिनल की पेस्ट कुंजी<a class="anchor" href="#%E0%A4%AD%E0%A5%80%E0%A4%A4%E0%A4%B0-%E0%A4%9A%E0%A4%BF%E0%A4%AA%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%86%E0%A4%AA%E0%A4%95%E0%A5%87-%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%95%E0%A5%80-%E0%A4%AA%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F-%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A5%80" aria-hidden="true">§</a></h3>
+<p>आपके टर्मिनल का अपना पेस्ट (आमतौर पर <strong>Ctrl+Shift+V</strong>, या उसका मेनू) आपके स्थानीय क्लिपबोर्ड को ssh सत्र में टाइप कर
+देता है। इसके लिए किसी सेटअप की ज़रूरत नहीं है, और आपके कंप्यूटर से पाठ लाने का यही सबसे तेज़ तरीक़ा है, क्योंकि उसे लाने
+के लिए कुछ भी वापस यात्रा नहीं करता। Navigator की अपनी पेस्ट कुंजियों की ज़रूरत केवल Navigator के भीतर कॉपी किए गए पाठ
+के लिए है।</p>
+<h3 id="बाहर-कॉपी-करना-आपका-टर्मिनल-osc-52">बाहर कॉपी करना: आपका टर्मिनल (OSC 52)<a class="anchor" href="#%E0%A4%AC%E0%A4%BE%E0%A4%B9%E0%A4%B0-%E0%A4%95%E0%A5%89%E0%A4%AA%E0%A5%80-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE-%E0%A4%86%E0%A4%AA%E0%A4%95%E0%A4%BE-%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator आपके स्थानीय टर्मिनल से कॉपी किए गए पाठ को आपके क्लिपबोर्ड पर रखने को कहता है, OSC 52 नामक टर्मिनल सुविधा के
+ज़रिए। यह अनुरोध किसी भी दूसरे आउटपुट की तरह ssh कनेक्शन से होकर आता है, इसलिए सर्वर पर इसके लिए कुछ नहीं चाहिए। यह काम
+करता है या नहीं, यह आपके <strong>स्थानीय</strong> टर्मिनल पर निर्भर करता है:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>टर्मिनल</th>
+<th>बाहर कॉपी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>काम करता है</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>काम करता है (<code>clipboard_control</code> को <code>write-clipboard</code> की अनुमति देनी चाहिए, जैसा वह डिफ़ॉल्ट रूप से देता है)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>काम करता है (<code>[terminal]</code> में <code>osc52</code> का मान <code>Disabled</code> नहीं होना चाहिए)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>समर्थित नहीं; X11 फ़ॉरवर्डिंग का उपयोग करें (नीचे)</td>
+</tr>
+<tr>
+<td>PyCharm और अन्य JetBrains टर्मिनल</td>
+<td>समर्थित नहीं</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Navigator के बिना अपने टर्मिनल को परखने के लिए, इसे सर्वर पर चलाएँ और फिर अपने कंप्यूटर पर चिपकाएँ:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>यदि <code>hello</code> पहुँच जाता है, तो Navigator से बाहर कॉपी करना भी काम करता है। यदि नहीं, तो आपका टर्मिनल OSC 52 को अनदेखा
+करता है।</p>
+<p>OSC 52 क्लिपबोर्ड को <em>पढ़</em> भी सकता है, पर अधिकतर टर्मिनल मना कर देते हैं या पहले आपसे पूछते हैं, इसलिए भीतर चिपकाने के लिए
+टर्मिनल की पेस्ट कुंजी का उपयोग करें।</p>
+<h3 id="दोनों-दिशाएँ-x11-फ़ॉरवर्डिंग">दोनों दिशाएँ: X11 फ़ॉरवर्डिंग<a class="anchor" href="#%E0%A4%A6%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%82-%E0%A4%A6%E0%A4%BF%E0%A4%B6%E0%A4%BE%E0%A4%8F%E0%A4%81-x11-%E0%A4%AB%E0%A4%BC%E0%A5%89%E0%A4%B0%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%BF%E0%A4%82%E0%A4%97" aria-hidden="true">§</a></h3>
+<p>ssh सर्वर से X11 कनेक्शन वापस आपके कंप्यूटर तक ले जा सकता है। तब सर्वर को एक <code>DISPLAY</code> मिलता है जो आपके डेस्कटॉप तक जाता
+है, और सर्वर पर Navigator का क्लिपबोर्ड टूल <strong>आपके</strong> क्लिपबोर्ड तक पहुँचता है, कॉपी करने और चिपकाने दोनों के लिए, आपका
+टर्मिनल चाहे जो समर्थन करे।</p>
+<p>आपको चाहिए:</p>
+<ul>
+<li><strong>आपके कंप्यूटर पर</strong>: एक X सर्वर। हर X11 डेस्कटॉप में एक होता है; Wayland पर XWayland यह काम करता है और Wayland
+प्रोग्रामों के साथ क्लिपबोर्ड साझा करता है।</li>
+<li><strong>सर्वर पर</strong>: <code>xclip</code> (या <code>xsel</code>) और <code>xauth</code> (<code>sudo apt install xclip xauth</code>, या <code>sudo dnf install xclip xorg-x11-xauth</code>), और <code>/etc/ssh/sshd_config</code> में <code>X11Forwarding yes</code>, जो अधिकतर डिस्ट्रीब्यूशन पहले से सेट करते हैं।
+<code>sudo sshd -T | grep -i x11forwarding</code> से जाँचें।</li>
+</ul>
+<p>फिर <strong><code>-Y</code></strong> के साथ कनेक्ट करें:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>पहली बार आपको <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> दिख सकता है। यह हानिरहित है: <code>xauth</code> फ़ाइल
+बना देता है और संदेश फिर नहीं आता। यह काम करता है या नहीं, जाँचने के लिए:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>उसी सत्र से Navigator शुरू करें, <em>सिस्टम क्लिपबोर्ड उपयोग करें</em> चालू रखकर। उस सर्वर से हर बार कनेक्ट करने पर X11
+फ़ॉरवर्ड करने के लिए, अपने कंप्यूटर पर <code>~/.ssh/config</code> में यह जोड़ें:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>जानने योग्य बातें:</p>
+<ul>
+<li><strong>सुरक्षा।</strong> <code>-Y</code> सर्वर को आपके X सत्र पर भरोसा देता है: जब तक आप कनेक्ट हैं, उस पर चलने वाला कोई प्रोग्राम, या वहाँ root
+अधिकार वाला कोई भी व्यक्ति, आपके कीस्ट्रोक, आपकी स्क्रीन और आपका क्लिपबोर्ड पढ़ सकता है। इसका उपयोग केवल उन सर्वरों के
+साथ करें जिन पर आप भरोसा करते हैं। सादा <code>-X</code> सर्वर को सीमित करता है, पर यह सीमा <code>xclip</code> को आपका क्लिपबोर्ड पढ़ने से भी
+रोक सकती है, इसलिए चिपकाना शायद काम न करे।</li>
+<li><strong>चिपकाने में थोड़ी देरी होती है।</strong> Navigator का हर पेस्ट सर्वर पर <code>xclip</code> शुरू करता है, जो नेटवर्क पर आपका क्लिपबोर्ड
+लाता है। इंटरनेट पर कुछ सौ मिलीसेकंड सामान्य हैं। आपके टर्मिनल की पेस्ट कुंजी इस आने-जाने से बचाती है। यदि लाने में 2
+सेकंड से अधिक लगते हैं, तो Navigator हार मान लेता है और अपनी पिछली कॉपी चिपकाता है।</li>
+<li><strong>डिस्कनेक्ट करने पर कॉपी ग़ायब हो सकती है।</strong> <code>xclip</code> कॉपी किए गए पाठ को सर्वर से ही देता रहता है, इसलिए यदि लॉग आउट
+के बाद आपको उसकी ज़रूरत है, तो लॉग आउट से पहले उसे अपने कंप्यूटर पर कहीं चिपका लें।</li>
+</ul>
+<h3 id="tmux-या-screen-में">tmux या screen में<a class="anchor" href="#tmux-%E0%A4%AF%E0%A4%BE-screen-%E0%A4%AE%E0%A5%87%E0%A4%82" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> के भीतर, <code>~/.tmux.conf</code> में यह जोड़कर tmux को OSC 52 कॉपी अनुरोध आपके टर्मिनल तक पहुँचाने दें:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 फ़ॉरवर्डिंग tmux में तब तक काम करती है जब तक tmux सत्र फ़ॉरवर्डिंग वाले ssh सत्र से शुरू किया गया हो। पहले बनाया गया
+सत्र, या नए कनेक्शन से फिर से जोड़ा गया सत्र, पुराना <code>DISPLAY</code> रखता है। वहाँ नए मान के साथ <code>export DISPLAY=...</code> चलाएँ,
+या Navigator को नई tmux विंडो में शुरू करें।</p>
+<p>यदि कॉपी करते समय कोई टर्मिनल कचरा अक्षर छापता है, तो आप Navigator को <code>NAVKIT_CLIPBOARD=off nav</code> से शुरू करके टर्मिनल
+वाला रास्ता बंद कर सकते हैं।</p>
+<h2 id="समस्या-निवारण">समस्या निवारण<a class="anchor" href="#%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%A3" aria-hidden="true">§</a></h2>
+<p><strong>कॉपी कुछ नहीं करता, या पाठ दूसरे प्रोग्रामों में नहीं पहुँचता।</strong>
+कोई क्लिपबोर्ड टूल इंस्टॉल नहीं है, और आपका टर्मिनल Navigator के अनुरोध को अनदेखा करता है। <code>xclip</code> या <code>wl-clipboard</code>
+इंस्टॉल करें (देखें <a href="#%E0%A4%9D%E0%A4%9F%E0%A4%AA%E0%A4%9F-%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4">झटपट शुरुआत</a>)।</p>
+<p><strong>पेस्ट पुराना पाठ चिपकाता है, न कि वह जो मैंने अभी किसी दूसरे प्रोग्राम में कॉपी किया।</strong>
+Navigator डेस्कटॉप का क्लिपबोर्ड नहीं पढ़ सका और उसने अपनी पिछली कॉपी का उपयोग किया। क्लिपबोर्ड टूल इंस्टॉल करें। Ghostty
+में आप <code>clipboard-read = allow</code> भी सेट कर सकते हैं। तब तक अपने टर्मिनल की पेस्ट कुंजी (Ctrl+Shift+V) का उपयोग करें।</p>
+<p><strong>Shift+Ins, Ctrl+V से कुछ अलग चिपकाती है।</strong>
+आपके टर्मिनल ने Shift+Ins पकड़ ली और क्लिपबोर्ड की जगह <em>प्राथमिक चयन</em> (वह पाठ जिसे आपने पिछली बार कहीं भी हाइलाइट किया)
+चिपका दिया। Ghostty में, ऊपर दिखाए अनुसार उसे अनबाइंड करें। xfce4-terminal और GNOME Terminal में Ctrl+V का उपयोग करें।</p>
+<p><strong>कोई कुंजी कुछ भी नहीं करती।</strong>
+संभवतः आपका टर्मिनल या डेस्कटॉप उस कुंजी को अपने पास रखता है। Navigator के सोर्स चेकआउट से आप देख सकते हैं कि वास्तव में
+क्या पहुँचता है:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>कुंजी दबाएँ। यदि कुछ नहीं छपता, तो टर्मिनल ने उसे रख लिया। बाहर निकलने के लिए <code>q</code> दो बार दबाएँ। ऊपर दी गई कुंजियों में से
+कोई दूसरी इस्तेमाल करें, या अपनी कुंजी बाँधें (अगला खंड)।</p>
+<p><strong>ssh पर, कॉपी किया गया पाठ कभी मेरे कंप्यूटर तक नहीं पहुँचता।</strong>
+सर्वर पर कोई डेस्कटॉप नहीं है, और आपका स्थानीय टर्मिनल OSC 52 को अनदेखा करता है। X11 फ़ॉरवर्डिंग (<code>ssh -Y</code>) का उपयोग करें,
+या ऐसा टर्मिनल जो OSC 52 का समर्थन करता हो; देखें <a href="#ssh-%E0%A4%95%E0%A5%87-%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A5-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%B0">ssh के ज़रिए दूरस्थ सर्वर पर</a>।</p>
+<p><strong>ssh पर, चिपकाने में थोड़ा समय लगता है।</strong>
+X11 फ़ॉरवर्डिंग के साथ, हर पेस्ट नेटवर्क पर आपका क्लिपबोर्ड लाता है। अपने कंप्यूटर के पाठ के लिए अपने टर्मिनल की पेस्ट कुंजी
+(Ctrl+Shift+V) का उपयोग करें; उसे आने-जाने की ज़रूरत नहीं होती।</p>
+<p><strong>यह एक टर्मिनल में काम करता है और दूसरे में नहीं।</strong>
+यह अपेक्षित है। उस टर्मिनल को <a href="#%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%B2-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%9F%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81">टर्मिनल संबंधी टिप्पणियाँ</a> में देखें।</p>
+<h2 id="कुंजियाँ-बदलना">कुंजियाँ बदलना<a class="anchor" href="#%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81-%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A4%A8%E0%A4%BE" aria-hidden="true">§</a></h2>
+<p>हर कुंजी को आप <strong>विकल्प &gt; कॉन्फ़िगरेशन &gt; कुंजी बाइंडिंग</strong> में, या <code>~/.config/navigator/keybindings.ini</code> में बदल सकते हैं।
+किसी कमांड की कई कुंजियाँ हो सकती हैं, अल्पविराम से अलग की हुई:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>एक ही जगह पर कोई कुंजी केवल एक कमांड की हो सकती है। संपादक में Ctrl+C किसी और चीज़ को देने के लिए, पहले उसे
+<code>clipboard_copy</code> से हटाएँ।</p>
+<p>Navigator पहली बार शुरू होने पर फ़ाइल को उसके सभी डिफ़ॉल्ट के साथ लिखता है, और उसमें जो लिखा है उसे बनाए रखता है। यदि आपकी
+फ़ाइल डिफ़ॉल्ट में हुए किसी बदलाव से पुरानी है, तो वह आपकी पुरानी कुंजियाँ रखती है। नई कुंजियाँ लेने के लिए कुंजी बाइंडिंग
+संवाद बॉक्स में कमांड चुनें और <strong>डिफ़ॉल्ट</strong> दबाएँ।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>सहायता</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>इंस्टॉल</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>पिछला</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>अगला</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/hi/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>स्रोत कोड</a>
+</footer>
+</body>
+</html>

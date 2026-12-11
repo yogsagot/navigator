@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.shell.calendar_window.calendar_window - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/shell/calendar_window/calendar_window.py, calendar_window.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/shell/calendar_window/calendar_window.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.shell.calendar_window.calendar_window</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../ascii_chart/index.html">ascii_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../calculator_window/index.html">calculator_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">calendar_window</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="calendar_window.html" aria-current="page">calendar_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../char_table/index.html">char_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../clock/index.html">clock</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_history_dialog/index.html">command_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_line/index.html">command_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../command_palette/index.html">command_palette</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../completion_list/index.html">completion_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../console/index.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_line_dialog/index.html">edit_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../environment_dialog/index.html">environment_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../error_dialog/index.html">error_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../execute_command_dialog/index.html">execute_command_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../exit_dialog/index.html">exit_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_history_dialog/index.html">file_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_record_list/index.html">file_record_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../grabber.html">grabber</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../job_mark.html">job_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../keybar/index.html">keybar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../macro_mark.html">macro_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../main_menu/index.html">main_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../menu_params_dialog/index.html">menu_params_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../process_list/index.html">process_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../root_mark.html">root_mark</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../screen_saver.html">screen_saver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../system_info_dialog/index.html">system_info_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_view/index.html">terminal_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../terminal_window/index.html">terminal_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../trash_can.html">trash_can</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_chart/index.html">unicode_chart</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../unicode_grid/index.html">unicode_grid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../volume_list/index.html">volume_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../volumes_window/index.html">volumes_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.shell.calendar_window.calendar_window</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/calendar_window/calendar_window.py" rel="noopener" class="external"><code>navigator/widgets/shell/calendar_window/calendar_window.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/calendar_window/calendar_window.nml" rel="noopener" class="external"><code>calendar_window.nml</code></a></p>
+<p>The calendar window's size and place, its button, its calendar system and
+what of it is shown (the month is navml's <code>CalendarView</code>).</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="calendarwindow"><code>CalendarWindow</code><a class="anchor" href="#calendarwindow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CalendarWindow</span><span class="p">(</span><span class="n">Window</span><span class="p">)</span>
+</code></pre>
+<p>TVDEMO's <code>TCalendarWindow</code>: a month, today marked.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/calendar_window/calendar_window.nml" rel="noopener" class="external"><code>calendar_window.nml</code></a></p>
+<h4 id="calendarwindowchosen"><code>CalendarWindow.chosen</code><a class="anchor" href="#calendarwindowchosen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">chosen</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>The calendar the menu chose, a key of <code>navml.calendars.SYSTEMS</code>;
+empty, <em>Country support</em>'s.</p>
+<h4 id="calendarwindowdisplay"><code>CalendarWindow.display</code><a class="anchor" href="#calendarwindowdisplay" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display</span><span class="p">:</span> <span class="s2">""</span>
+</code></pre>
+<p>What of it is shown, a <code>CountryData.VIEWS</code> key; empty, <em>Country
+support</em>'s.</p>
+<h4 id="calendarwindowswapped"><code>CalendarWindow.swapped</code><a class="anchor" href="#calendarwindowswapped" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">swapped</span><span class="p">:</span> <span class="kc">False</span>
+</code></pre>
+<p><em>Selected calendar only</em> swapped by <code>C</code> to the Gregorian alone.</p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>month</code>: <code>CalendarView</code> -- The month in the menu's calendar, else <em>Country support</em>'s, and the day spelled in the Gregorian -- or as <em>View</em> says: in the calendar under the Gregorian month, and not at all under one month alone or two side by side, whose grids already say it. The week's first day is <em>Country support</em>'s: navml's view knows no country. Only the weeks the month has, the row spelling the day (if any) right under them.</li>
+<li><code>other</code>: <code>CalendarView</code> -- The Gregorian month beside the calendar system's, in <em>View</em>'s <em>Both months</em>; on the same day as <code>month</code>, which the window keeps.</li>
+<li><code>today_button</code>: <code>Button</code> -- A blank under the weeks, then the button.</li>
+<li><code>calendar_menu</code>: <code>SubMenu</code> -- The window's own menu on the bar after <em>File</em> while it is active, as the Directory Tree window's -- a departure, asked for: TVDEMO's had none, and its paging and picking keys showed nowhere. Each key is the view's table's; written here too for when the button has the keyboard, where the view's table is not on the way out. Also its right-click menu.</li>
+<li><code>system_menu</code>: <code>SubMenu</code> -- Filled from <code>navml.calendars.SYSTEMS</code> in <code>__init__</code>, so a calendar added there is offered here.</li>
+<li><code>view_menu</code>: <code>SubMenu</code> -- Filled in <code>__init__</code> too, from <code>VIEWS</code>.</li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>escape</code></td>
+<td><code>CloseWindow</code></td>
+</tr>
+<tr>
+<td><code>t</code></td>
+<td><code>GoToToday</code></td>
+</tr>
+<tr>
+<td><code>shift+t</code></td>
+<td><code>GoToToday</code></td>
+</tr>
+<tr>
+<td><code>c</code></td>
+<td><code>SwapCalendars</code></td>
+</tr>
+<tr>
+<td><code>shift+c</code></td>
+<td><code>SwapCalendars</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GoToToday</code></td>
+<td><code>root.go_to_today()</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="calendarwindow__init__"><code>CalendarWindow.__init__()</code><a class="anchor" href="#calendarwindow__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="calendarwindowmounted"><code>CalendarWindow.mounted()</code><a class="anchor" href="#calendarwindowmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="calendarwindow_follow_month"><code>CalendarWindow._follow_month()</code><a class="anchor" href="#calendarwindow_follow_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_month</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The second month on the first's day...</p>
+<h4 id="calendarwindow_follow_other"><code>CalendarWindow._follow_other()</code><a class="anchor" href="#calendarwindow_follow_other" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_other</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>...and the first on the second's, whichever the keys moved.</p>
+<h4 id="calendarwindow_fit"><code>CalendarWindow._fit()</code><a class="anchor" href="#calendarwindow_fit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fit</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Wide enough for the months shown, kept on the desktop.</p>
+<h4 id="calendarwindowsize"><code>CalendarWindow.size()</code><a class="anchor" href="#calendarwindowsize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">size</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The window's width and height for the months it shows.</p>
+<h4 id="calendarwindowrows"><code>CalendarWindow.rows()</code><a class="anchor" href="#calendarwindowrows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The weeks the months shown paint: the most either has, side by
+side, so their rows line up.</p>
+<h4 id="calendarwindowspelled_rows"><code>CalendarWindow.spelled_rows()</code><a class="anchor" href="#calendarwindowspelled_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">spelled_rows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>1 with a row under the weeks spelling the day, else 0.</p>
+<h4 id="calendarwindowunspelled"><code>CalendarWindow.unspelled()</code><a class="anchor" href="#calendarwindowunspelled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unspelled</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>No row under the weeks spells the day: <em>Selected calendar only</em>
+and <em>Both months</em>, whose grids already say it.</p>
+<h4 id="calendarwindowcalendar_view"><code>CalendarWindow.calendar_view()</code><a class="anchor" href="#calendarwindowcalendar_view" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">calendar_view</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What of the calendar system is shown: the menu's choice, else
+<em>Country support</em>'s; a key no view has is the calendar's month.</p>
+<h4 id="calendarwindowboth"><code>CalendarWindow.both()</code><a class="anchor" href="#calendarwindowboth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">both</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Two months side by side: <em>Both months</em>, in a calendar not the Gregorian.</p>
+<h4 id="calendarwindowgregorian_grid"><code>CalendarWindow.gregorian_grid()</code><a class="anchor" href="#calendarwindowgregorian_grid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">gregorian_grid</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The first month is the Gregorian: <em>Gregorian month</em>, or <em>Selected
+calendar only</em> swapped -- side by side it is the second.</p>
+<h4 id="calendarwindowview"><code>CalendarWindow.view()</code><a class="anchor" href="#calendarwindowview" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">view</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The month the keys are on: the second while it has them, else the first.</p>
+<h4 id="calendarwindowcalendar_system"><code>CalendarWindow.calendar_system()</code><a class="anchor" href="#calendarwindowcalendar_system" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">calendar_system</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The calendar the month is in: the menu's choice, else <em>Country
+support</em>'s; a key no calendar has is the Gregorian.</p>
+<h4 id="calendarwindowgo_to_today"><code>CalendarWindow.go_to_today()</code><a class="anchor" href="#calendarwindowgo_to_today" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">go_to_today</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Go to current date</em>: today's month, the cursor on today, the keys
+back on the days.</p>
+<h4 id="calendarwindowon_key"><code>CalendarWindow.on_key()</code><a class="anchor" href="#calendarwindowon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Alt and the button's letter presses it, as a dialog's shortcut walk would.</p>
+<h4 id="calendarwindowon_previous_month"><code>CalendarWindow.on_previous_month()</code><a class="anchor" href="#calendarwindowon_previous_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_previous_month</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">PreviousMonth</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>PgUp: the month before, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_next_month"><code>CalendarWindow.on_next_month()</code><a class="anchor" href="#calendarwindowon_next_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_next_month</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">NextMonth</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>PgDn: the month after, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_previous_year"><code>CalendarWindow.on_previous_year()</code><a class="anchor" href="#calendarwindowon_previous_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_previous_year</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">PreviousYear</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The year before, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_next_year"><code>CalendarWindow.on_next_year()</code><a class="anchor" href="#calendarwindowon_next_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_next_year</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">NextYear</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The year after, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_choose_month"><code>CalendarWindow.on_choose_month()</code><a class="anchor" href="#calendarwindowon_choose_month" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_choose_month</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ChooseMonth</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>M: the list of months dropped, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_choose_year"><code>CalendarWindow.on_choose_year()</code><a class="anchor" href="#calendarwindowon_choose_year" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_choose_year</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ChooseYear</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Y: the list of years dropped, on the month the keys are on (<a href="#calendarwindowview"><code>view()</code></a>).</p>
+<h4 id="calendarwindowon_set_calendar_system"><code>CalendarWindow.on_set_calendar_system()</code><a class="anchor" href="#calendarwindowon_set_calendar_system" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_set_calendar_system</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">SetCalendarSystem</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The calendar the month is shown in set to <em>command</em>'s; the keyboard on the first month unless two
+are shown.</p>
+<h4 id="calendarwindowon_swap_calendars"><code>CalendarWindow.on_swap_calendars()</code><a class="anchor" href="#calendarwindowon_swap_calendars" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_swap_calendars</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">SwapCalendars</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>C</code>: the month in the other of the two -- <em>Gregorian month</em> and
+<em>Selected month</em> trade places, <em>Selected calendar only</em> shows the
+Gregorian alone and back.</p>
+<h4 id="calendarwindowrefusal"><code>CalendarWindow.refusal()</code><a class="anchor" href="#calendarwindowrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrefusal"><code>Widget.refusal</code></a>:</em></p>
+<p>Why this widget will not run <em>command</em> now, translated -- <code>&quot;&quot;</code>
+when it will.  <a href="../../../../navml/widgets/window/window.html#windowenables"><code>enables()</code></a> is <code>not refusal(...)</code>, so a widget
+overriding this rather than <a href="../../../../navml/widgets/window/window.html#windowenables"><code>enables()</code></a> cannot grey a command out
+without saying why: a greyed menu item, key bar button or option shows
+the reason as its tooltip (<a href="../../../../navkit/commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>).</p>
+<p>A command given to the class from outside
+(<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>) answers with its own refusal
+here, for an override that ends in <code>super().refusal(command)</code>.</p>
+<h4 id="calendarwindowkey_hints"><code>CalendarWindow.key_hints()</code><a class="anchor" href="#calendarwindowkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>C</code> and the calendar it puts the month in, while it can.</p>
+<h4 id="calendarwindowon_set_calendar_view"><code>CalendarWindow.on_set_calendar_view()</code><a class="anchor" href="#calendarwindowon_set_calendar_view" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_set_calendar_view</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">SetCalendarView</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Which months are shown set to <em>command</em>'s view, a <code>C</code> swap undone; the keyboard on the first month
+unless two are shown.</p>
+<h4 id="calendarwindowchecks"><code>CalendarWindow.checks()</code><a class="anchor" href="#calendarwindowchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The calendar the month is in, ticked.</p>
+<h4 id="calendarwindowprepare_context"><code>CalendarWindow.prepare_context()</code><a class="anchor" href="#calendarwindowprepare_context" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A right click on a day puts the cursor on it.</p>
+<h4 id="calendarwindowcontext_menu"><code>CalendarWindow.context_menu()</code><a class="anchor" href="#calendarwindowcontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">ContextMenu</span>
+</code></pre>
+<p>The <em>Calendar</em> menu's entries, built each time so its captions follow the language.</p>
+<h4 id="calendarwindowon_context_menu"><code>CalendarWindow.on_context_menu()</code><a class="anchor" href="#calendarwindowon_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_context_menu</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ContextMenuEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowon_context_menu"><code>Window.on_context_menu</code></a>:</em></p>
+<p>A right click: the window's menu at the pointer, if it names one;
+otherwise the click goes on outward, as it did.</p>
+<h4 id="calendarwindowon_show_context_menu"><code>CalendarWindow.on_show_context_menu()</code><a class="anchor" href="#calendarwindowon_show_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_show_context_menu</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">ShowContextMenu</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/window/window.html#windowon_show_context_menu"><code>Window.on_show_context_menu</code></a>:</em></p>
+<p>The Menu key or Shift+F10: the window's menu at <a href="../../../../navml/widgets/window/window.html#windowcontext_point"><code>context_point()</code></a>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="view_captions"><code>view_captions()</code><a class="anchor" href="#view_captions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">view_captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>View</em>'s choices by <code>CountryData.VIEWS</code> key, in the current language.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="wide"><code>WIDE</code><a class="anchor" href="#wide" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WIDE</span> <span class="o">=</span> <span class="n">WIDTH</span> <span class="o">+</span> <span class="mi">25</span>
+</code></pre>
+<p>With <em>Both months</em>: the second view, three columns after the first.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../char_table/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/shell/calendar_window/calendar_window.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

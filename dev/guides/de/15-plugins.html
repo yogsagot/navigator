@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="de" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ein Plugin schreiben - Navigator</title>
+<meta name="description" content="Ein Plugin ist ein Python-Paket mit einer plugin.toml, das beim Start von Navigator geladen wird. Diese Seite baut eines von null bis zu einem getesteten Befehl auf; PLUGINS.md ist die...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/de/15-plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/15-plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/15-plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/15-plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/15-plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/15-plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/15-plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/15-plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/15-plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/15-plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/15-plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/15-plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/15-plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/15-plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/15-plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/15-plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/15-plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/15-plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/15-plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/15-plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/15-plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/15-plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/15-plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/15-plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/15-plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/15-plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/15-plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/15-plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/15-plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/15-plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/15-plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/15-plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/15-plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/15-plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/15-plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/15-plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/15-plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/15-plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/15-plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/15-plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/15-plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/15-plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/15-plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/15-plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/15-plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/15-plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/15-plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/15-plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/15-plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/15-plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/15-plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/15-plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/15-plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/15-plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/15-plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/15-plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/15-plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/15-plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/15-plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/15-plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/15-plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/15-plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/15-plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/15-plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Ein Plugin schreiben</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../de/index.html"><span class="hot">I</span>nhalt</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstallation</a>
+    <a href="index.html"><span class="hot">A</span>nleitungen</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferenz</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>prache</summary>
+      <ul class="menubox">
+<li><a href="../en/15-plugins.html" lang="en">English</a></li>
+<li><a href="../lv/15-plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/15-plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/15-plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/15-plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/15-plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/15-plugins.html" lang="zh">中文</a></li>
+<li><a href="15-plugins.html" lang="de" aria-current="true">Deutsch</a></li>
+<li><a href="../fr/15-plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/15-plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/15-plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/15-plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/15-plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/15-plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/15-plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/15-plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/15-plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/15-plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/15-plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/15-plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/15-plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/15-plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/15-plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/15-plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/15-plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/15-plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/15-plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/15-plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/15-plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/15-plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/15-plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/15-plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/15-plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/15-plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/15-plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/15-plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/15-plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/15-plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/15-plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/15-plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/15-plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/15-plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/15-plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/15-plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/15-plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/15-plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/15-plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/15-plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/15-plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/15-plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/15-plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/15-plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/15-plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/15-plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/15-plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/15-plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/15-plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/15-plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/15-plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/15-plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/15-plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/15-plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/15-plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>chrift</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System-Festbreitenschrift</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Inhalt</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Inhalt">
+    <div class="frame">
+      <p class="caption">Inhalt</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Für Entwickler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programmieranleitungen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Überblick</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Die Ereignisschleife</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktive Werte</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Ereignisse, Befehle und Tasten</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Die Sprache .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenten</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialoge und Steuerelemente</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Fenster und Menüs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgets aus Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Die Datenbank</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Übersetzung und Text von rechts nach links</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator von innen</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html" aria-current="page">Ein Plugin schreiben</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mit-dem-ger%C3%BCst-beginnen">Mit dem Gerüst beginnen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#plugintoml">plugin.toml</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#die-plugin-klasse">Die Plugin-Klasse</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#markup">Markup</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#laden">Laden</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nav-plugin-check">nav plugin check</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#es-testen">Es testen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#ver%C3%B6ffentlichen">Veröffentlichen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Bibliotheksreferenz</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="de" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Ein Plugin schreiben</h1>
+<p class="note" lang="de">Die englische Seite wurde geändert, seit diese Seite übersetzt wurde; sie ist möglicherweise veraltet.</p>
+<article>
+<p>Ein Plugin ist ein Python-Paket mit einer <code>plugin.toml</code>, das beim Start von Navigator geladen wird. Diese Seite baut
+eines von null bis zu einem getesteten Befehl auf; <a href="https://github.com/yogsagot/navigator/blob/master/PLUGINS.md">PLUGINS.md</a> ist die vollständige Referenz
+dessen, was ein Plugin registrieren kann, und
+<a href="https://github.com/yogsagot/navigator/blob/master/examples/plugins/protect/navigator_plugin_protect/__init__.py"><code>examples/plugins/protect</code></a> und
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/README.md"><code>plugins/git</code></a> sind funktionierende Beispiele.</p>
+<h2 id="mit-dem-gerüst-beginnen">Mit dem Gerüst beginnen<a class="anchor" href="#mit-dem-ger%C3%BCst-beginnen" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>nav<span class="w"> </span>plugin<span class="w"> </span>new<span class="w"> </span>hello<span class="w"> </span>--name<span class="w"> </span><span class="s2">"Hello"</span><span class="w">     </span><span class="c1"># writes ./navigator-plugin-hello, builds its markup</span>
+nav<span class="w"> </span>--plugin-dev<span class="w"> </span>navigator-plugin-hello<span class="w"> </span><span class="c1"># Navigator with it loaded from there</span>
+nav<span class="w"> </span>plugin<span class="w"> </span>check<span class="w"> </span>navigator-plugin-hello<span class="w"> </span><span class="c1"># what would keep it out of Navigator or the plugin index</span>
+</code></pre>
+<p>In einem Checkout ist <code>nav</code> gleich <code>./venv/bin/python -m navigator</code>. Das Projekt, das es anlegt:</p>
+<pre class="code" dir="ltr"><code>navigator-plugin-hello/
+  pyproject.toml                 # builds the wheel; the navigator.plugins entry point
+  navigator_plugin_hello/
+    plugin.toml                  # what the plugin is
+    __init__.py                  # the Plugin subclass plugin.toml names
+    hello_dialog/                # a .nml component with its generated halves
+    locales/                     # translations
+    docs/en/README.md            # its F1 page
+  tests/test_plugin.py
+</code></pre>
+<h2 id="plugintoml"><code>plugin.toml</code><a class="anchor" href="#plugintoml" aria-hidden="true">§</a></h2>
+<p>Navigator liest sie, ohne das Plugin zu importieren; ein deaktiviertes oder inkompatibles Plugin läuft also nie.</p>
+<pre class="code" dir="ltr"><code><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"hello"</span><span class="w">                     </span><span class="c1"># lower-case letters and digits: owns every name plugin_hello*</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Hello"</span>
+<span class="n">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.1.0"</span>
+<span class="n">api</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w">                          </span><span class="c1"># navigator.plugin.API_VERSION it was written for</span>
+<span class="n">entry</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"navigator_plugin_hello:HelloPlugin"</span>
+<span class="n">description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Says hello"</span>
+<span class="n">license</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"MIT"</span>
+
+<span class="k">[data]</span><span class="w">                           </span><span class="c1"># what `nav plugin remove --purge` deletes</span>
+<span class="n">settings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span>
+<span class="n">tables</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span>
+<span class="n">keybindings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span>
+</code></pre>
+<h2 id="die-plugin-klasse">Die Plugin-Klasse<a class="anchor" href="#die-plugin-klasse" aria-hidden="true">§</a></h2>
+<p><code>entry</code> nennt eine Unterklasse von <a href="../../reference/navigator/plugin.html#plugin"><code>Plugin</code></a>. Alle drei Methoden sind
+optional:</p>
+<ul>
+<li><code>register()</code> läuft beim Start, vor jedem Bildschirm: Hooks abonnieren, Befehle und Fensterarten registrieren.</li>
+<li><code>start(app)</code> läuft, sobald der Desktop gezeichnet ist: Menüeinträge und Tasten hinzufügen.</li>
+<li><code>stop(app)</code> läuft beim Beenden.</li>
+</ul>
+<p>Alles, was über <code>self.host</code> (einen <a href="../../reference/navigator/lib/plugins/index.html#host"><code>Host</code></a>) getan wird, wird
+rückgängig gemacht, wenn das Plugin stoppt oder fehlschlägt; <code>stop</code> hat also selten etwas zu tun.</p>
+<p>Ein Plugin mit einer Einstellung, einem Befehl auf einem Menüeintrag und einer Taste sowie einem Hook, der ein Löschen
+ablehnt:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span><span class="p">,</span> <span class="n">cast</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.plugin</span><span class="w"> </span><span class="kn">import</span> <span class="n">Plugin</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.settings</span><span class="w"> </span><span class="kn">import</span> <span class="n">SETTINGS</span><span class="p">,</span> <span class="n">Section</span><span class="p">,</span> <span class="n">Setting</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">HelloData</span><span class="p">(</span><span class="n">Section</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""[plugin_hello] in navigator.ini."""</span>
+
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"plugin_hello"</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Hello"</span>
+
+    <span class="n">greeting</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="s2">"Hello from a plugin"</span><span class="p">,</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"What the Hello box says"</span><span class="p">)</span>
+    <span class="n">keep_mask</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="s2">"*.keep"</span><span class="p">,</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"Names F8 refuses to erase"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">settings</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">HelloData</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">cast</span><span class="p">(</span><span class="n">HelloData</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">SETTINGS</span><span class="p">,</span> <span class="n">HelloData</span><span class="o">.</span><span class="n">name</span><span class="p">))</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">ShowHello</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Utilities &gt; Hello: its title is what the command palette lists."""</span>
+
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Hello"</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">show_hello</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">ShowHello</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Runs on the loop: start the dialog, never wait for it here."""</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+    <span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Hello"</span><span class="p">),</span> <span class="n">prompt</span><span class="o">=</span><span class="n">settings</span><span class="p">()</span><span class="o">.</span><span class="n">greeting</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">))</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">refuse_kept</span><span class="p">(</span><span class="n">call</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""file.erase, before: a match refuses the whole erase, and Navigator shows the reason."""</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">fnmatch</span>
+
+    <span class="n">kept</span> <span class="o">=</span> <span class="p">[</span><span class="n">source</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">source</span> <span class="ow">in</span> <span class="n">call</span><span class="p">[</span><span class="s2">"sources"</span><span class="p">]</span> <span class="k">if</span> <span class="n">fnmatch</span><span class="o">.</span><span class="n">fnmatch</span><span class="p">(</span><span class="n">source</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">settings</span><span class="p">()</span><span class="o">.</span><span class="n">keep_mask</span><span class="p">)]</span>
+    <span class="k">if</span> <span class="n">kept</span><span class="p">:</span>
+        <span class="n">call</span><span class="o">.</span><span class="n">veto</span><span class="p">(</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Kept: </span><span class="si">{names}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">names</span><span class="o">=</span><span class="s2">", "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">kept</span><span class="p">)))</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">HelloPlugin</span><span class="p">(</span><span class="n">Plugin</span><span class="p">):</span>
+    <span class="n">sections</span> <span class="o">=</span> <span class="p">(</span><span class="n">HelloData</span><span class="p">,)</span>             <span class="c1"># registered for it before register()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">register</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">host</span><span class="o">.</span><span class="n">register_command</span><span class="p">(</span><span class="n">ShowHello</span><span class="p">,</span> <span class="n">show_hello</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">host</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"file.erase"</span><span class="p">,</span> <span class="n">refuse_kept</span><span class="p">,</span> <span class="n">phase</span><span class="o">=</span><span class="s2">"before"</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">host</span><span class="o">.</span><span class="n">add_menu_item</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">menu</span><span class="o">.</span><span class="n">utilities</span><span class="p">,</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~H~ello..."</span><span class="p">),</span> <span class="n">ShowHello</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">host</span><span class="o">.</span><span class="n">register_keys</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">app</span><span class="p">),</span> <span class="p">{</span><span class="s2">"ctrl+shift+h"</span><span class="p">:</span> <span class="n">ShowHello</span><span class="p">})</span>
+</code></pre>
+<p>Hinweise:</p>
+<ul>
+<li><code>register_command</code> ist für einen Befehl, den kein Widget behandelt; der Handler ist <code>async def handler(app, command)</code>.
+Übergeben Sie <code>refusal=lambda app, command: &quot;...&quot;</code>, um ihn mit einem Grund auszugrauen.</li>
+<li><code>register_keys</code> belegt nur freie Tasten, und die eigenen Tastenbelegungen des Benutzers haben Vorrang. Binden Sie
+auf <code>type(app)</code> für eine Taste, die überall wirkt, oder auf eine Widget-Klasse (<code>Manager</code>, <code>FileEditor</code>) für eine,
+die dort wirkt.</li>
+<li>Jeder Name, der dem Plugin gehört, beginnt mit <code>plugin_&lt;id&gt;</code>: Einstellungsabschnitte, Tabellen, Stylesheets,
+Fensterarten.</li>
+<li>Verwenden Sie <code>navkit.i18n.tr</code> für jede Beschriftung, und liefern Sie Kataloge in <code>locales/</code> mit.</li>
+<li>Die Hooks, ihre Nutzdaten und welche ein Veto erlauben, stehen in
+<a href="https://github.com/yogsagot/navigator/blob/master/PLUGINS.md#hooks-watch-or-refuse-what-happens">PLUGINS.md</a>.</li>
+</ul>
+<p>Die Regeln, die jeder Handler einhält, sind die von Navigator selbst: <code>async def</code>-Handler, keine Festplatten- oder
+Netzwerkzugriffe auf der Schleife (<code>asyncio.to_thread</code>), ein Dialog wird mit <code>spawn</code> gestartet statt erwartet.</p>
+<h2 id="markup">Markup<a class="anchor" href="#markup" aria-hidden="true">§</a></h2>
+<p>Ein Plugin darf <code>.nml</code>-Komponenten enthalten (das <code>hello_dialog/</code> des Gerüsts). Navigator kompiliert beim Laden eines
+Plugins nie Markup, daher werden die generierten Hälften mitgeliefert:</p>
+<pre class="code" dir="ltr"><code><span class="nb">cd</span><span class="w"> </span>navigator-plugin-hello
+python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navigator_plugin_hello<span class="w">          </span><span class="c1"># after editing any .nml</span>
+python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>--check<span class="w"> </span>navigator_plugin_hello<span class="w">  </span><span class="c1"># what nav plugin check runs</span>
+</code></pre>
+<h2 id="laden">Laden<a class="anchor" href="#laden" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>nav<span class="w"> </span>--plugin-dev<span class="w"> </span>navigator-plugin-hello<span class="w">   </span><span class="c1"># this session only; repeatable</span>
+nav<span class="w"> </span>--no-plugins<span class="w">                          </span><span class="c1"># none at all</span>
+</code></pre>
+<p>Weitere Orte, an denen Navigator sucht: <code>plugins/</code> neben <code>navigator.ini</code> (ein Verzeichnis je Plugin-Paket), die
+Plugins, die <code>nav plugin install</code> in <code>~/.local/share/navigator/plugins/</code> abgelegt hat, und installierte Pakete mit
+einem Entry Point <code>navigator.plugins</code>. Ein Plugin, dessen Import fehlschlägt oder das eine Ausnahme auslöst, wird
+ausgelassen, mit dem Fehler in <code>errors.log</code> und einer Benachrichtigung; es hält Navigator nie an.</p>
+<h2 id="nav-plugin-check"><code>nav plugin check</code><a class="anchor" href="#nav-plugin-check" aria-hidden="true">§</a></h2>
+<p>Führen Sie es vor jeder Veröffentlichung aus; die CI sollte es auch tun.</p>
+<pre class="code" dir="ltr"><code>nav<span class="w"> </span>plugin<span class="w"> </span>check<span class="w"> </span>navigator-plugin-hello<span class="w">            </span><span class="c1"># manifest, entry point, generated markup, catalogues, a real load</span>
+nav<span class="w"> </span>plugin<span class="w"> </span>check<span class="w"> </span>--no-load<span class="w"> </span>navigator-plugin-hello<span class="w">  </span><span class="c1"># without importing it</span>
+</code></pre>
+<p>Jedes Problem ist eine Zeile: <em>error</em> für das, was das Plugin am Laden oder am Aufgeführtwerden hindert, <em>warning</em> für
+den Rest; der Exit-Status ist 1 bei einem Fehler.</p>
+<h2 id="es-testen">Es testen<a class="anchor" href="#es-testen" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navigator/testing.html"><code>navigator.testing</code></a> braucht kein pytest.
+<a href="../../reference/navigator/testing.html#sandbox"><code>Sandbox</code></a> versetzt jedes XDG-Verzeichnis, die Einstellungen, die
+Datenbank und die Hooks in einen Wegwerfzustand, und <a href="../../reference/navigator/testing.html#plugin_app"><code>plugin_app()</code></a>
+baut einen Navigator auf einem Fake-Terminal, mit dem Plugin durch den echten Loader geladen. <code>run_app</code> startet das
+Plugin und stoppt es am Ende.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">plugin_app</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">PACKAGE</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">"navigator_plugin_hello"</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">started</span><span class="p">(</span><span class="n">app</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">app</span><span class="o">.</span><span class="n">plugins</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"hello"</span><span class="p">)</span><span class="o">.</span><span class="n">state</span> <span class="o">==</span> <span class="s2">"started"</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_the_key_opens_the_box</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">):</span>
+    <span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">):</span>
+        <span class="n">app</span> <span class="o">=</span> <span class="n">plugin_app</span><span class="p">(</span><span class="n">PACKAGE</span><span class="p">)</span>
+        <span class="n">seen</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+            <span class="n">Until</span><span class="p">(</span><span class="n">started</span><span class="p">),</span>
+            <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">shift</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+            <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">),</span>
+            <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">prompt</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">modal</span><span class="o">.</span><span class="n">prompt</span><span class="p">)),</span>
+            <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">),</span>
+        <span class="p">])</span>
+        <span class="k">assert</span> <span class="n">seen</span><span class="p">[</span><span class="s2">"prompt"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Hello from a plugin"</span>
+        <span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">plugins</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"hello"</span><span class="p">)</span><span class="o">.</span><span class="n">state</span> <span class="o">==</span> <span class="s2">"stopped"</span>
+</code></pre>
+<p>Dasselbe gegen das Beispiel-Plugin: F8 auf einer geschützten Datei wird abgelehnt, und die Datei bleibt.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">navigator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">plugin_app</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">PACKAGE</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">navigator</span><span class="o">.</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">"examples/plugins/protect/navigator_plugin_protect"</span>
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"files"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">files</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+<span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"notes.keep"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"keep me"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">started</span><span class="p">(</span><span class="n">app</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">app</span><span class="o">.</span><span class="n">plugins</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"protect"</span><span class="p">)</span><span class="o">.</span><span class="n">state</span> <span class="o">==</span> <span class="s2">"started"</span>
+
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">plugin_app</span><span class="p">(</span><span class="n">PACKAGE</span><span class="p">,</span> <span class="n">directory</span><span class="o">=</span><span class="n">files</span><span class="p">)</span>
+    <span class="n">toasts</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+        <span class="n">Until</span><span class="p">(</span><span class="n">started</span><span class="p">),</span>
+        <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="nb">setattr</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">shell</span><span class="p">,</span> <span class="s2">"toast"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">text</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">:</span> <span class="n">toasts</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">text</span><span class="p">)),</span>
+        <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">),</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"end"</span><span class="p">),</span>                        <span class="c1"># the cursor on notes.keep</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f8"</span><span class="p">),</span>
+        <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">),</span>   <span class="c1"># the Delete box</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">),</span>
+        <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">toasts</span><span class="p">),</span>
+    <span class="p">])</span>
+
+<span class="k">assert</span> <span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"notes.keep"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">toasts</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"Protected: notes.keep"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">plugins</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"protect"</span><span class="p">)</span><span class="o">.</span><span class="n">state</span> <span class="o">==</span> <span class="s2">"stopped"</span>
+</code></pre>
+<p><a href="16-testing.html">Testen</a> behandelt <code>run_app</code>, <code>Until</code> und die anderen Wartebedingungen.</p>
+<h2 id="veröffentlichen">Veröffentlichen<a class="anchor" href="#ver%C3%B6ffentlichen" aria-hidden="true">§</a></h2>
+<p>Bauen Sie das Wheel (<code>python -m build</code>), veröffentlichen Sie es auf PyPI oder in einem GitHub-Release, und öffnen Sie
+einen Pull Request, der <code>plugin-index/entries/&lt;id&gt;.toml</code> hinzufügt; danach findet es <code>nav plugin install &lt;id&gt;</code>. Die
+Schritte stehen in <a href="https://github.com/yogsagot/navigator/blob/master/PLUGINS.md#publishing-a-plugin">PLUGINS.md</a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../de/index.html" data-key="F1"><span class="key">1</span>Hilfe</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Installation</a>
+<a href="14-navigator-app.html" data-key="F3" rel="previous"><span class="key">3</span>Zurück</a>
+<a href="16-testing.html" data-key="F4" rel="next"><span class="key">4</span>Weiter</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/de/15-plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Quellcode</a>
+</footer>
+</body>
+</html>

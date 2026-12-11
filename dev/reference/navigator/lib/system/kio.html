@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.kio - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/kio.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/kio.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.kio</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="diskinfo.html">diskinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="elevate.html">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gio.html">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="job.html">job</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html" aria-current="page">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rootservices/index.html">rootservices</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="subshell.html">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="title.html">title</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="udisks.html">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.kio</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/kio.py" rel="noopener" class="external"><code>navigator/lib/system/kio.py</code></a></p>
+<p>KDE's KIO and Solid, through their commands.</p>
+<p>Not DOS Navigator's, and the KDE counterpart of <a href="gio.html"><code>navigator.lib.system.gio</code></a>:
+where Plasma's plumbing is installed it does the same four things, each
+through a command of KDE Frameworks 6 -- or 5's, named with a <code>5</code> --
+rather than the libraries, which are compiled:</p>
+<ul>
+<li><strong>Volumes</strong> (<a href="#volumes"><code>volumes()</code></a>, <a href="#mount_device"><code>mount_device()</code></a>, <a href="#unmount"><code>unmount()</code></a>,
+<a href="#eject"><code>eject()</code></a>): what Solid knows of, through <code>solid-hardware6</code>; it
+mounts through udisks, without root, as Dolphin does.</li>
+<li><strong>The desktop's applications</strong> (<a href="#open_file"><code>open_file()</code></a>, <a href="#content_type"><code>content_type()</code></a>,
+<a href="#applications"><code>applications()</code></a>, <a href="#launch"><code>launch()</code></a>): <code>kioclient exec</code>,
+<code>kmimetypefinder</code>, <code>ktraderclient6</code> and <code>kstart</code>.</li>
+<li><strong>KIO's workers</strong> (<a href="#kio_schemes"><code>kio_schemes()</code></a>, <a href="#mount_url"><code>mount_url()</code></a>): phones over
+MTP, WebDAV, FISH, Google Drive, KDE Connect..., each reached through
+kio-fuse's FUSE bridge under <code>$XDG_RUNTIME_DIR/kio-fuse-XXXXXX</code>, which is
+asked over D-Bus with <code>dbus-send</code> (<a href="../drives/kio.html"><code>navigator.lib.drives.kio</code></a>).</li>
+<li><strong>The trash</strong> (<a href="#trash"><code>trash()</code></a>): <code>kioclient move PATH trash:/</code>, where the
+freedesktop Trash of <a href="../file_ops/trash.html"><code>navigator.lib.file_ops.trash</code></a> finds no trash
+directory.</li>
+</ul>
+<p>Whether this module or GIO's is asked is
+<a href="desktop.html#backend"><code>navigator.lib.system.desktop.backend()</code></a>'s to say.  Every call but
+<a href="#program"><code>program()</code></a> blocks: a thread runs it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="kiovolume"><code>KioVolume</code><a class="anchor" href="#kiovolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KioVolume</span>
+</code></pre>
+<p>A file system Solid knows of, as <a href="gio.html#giovolume"><code>GioVolume</code></a>
+has it -- the same names, so <a href="volumes.html#merge"><code>navigator.lib.system.volumes.merge()</code></a>
+takes either.  <em>udi</em> is what Solid mounts, unmounts and ejects it by.</p>
+<h4 id="kiovolumename"><code>KioVolume.name</code><a class="anchor" href="#kiovolumename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="kiovolumeudi"><code>KioVolume.udi</code><a class="anchor" href="#kiovolumeudi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">udi</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="kiovolumedevice"><code>KioVolume.device</code><a class="anchor" href="#kiovolumedevice" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">device</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="kiovolumeuuid"><code>KioVolume.uuid</code><a class="anchor" href="#kiovolumeuuid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uuid</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="kiovolumelocal"><code>KioVolume.local</code><a class="anchor" href="#kiovolumelocal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">local</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="kiovolumecan_mount"><code>KioVolume.can_mount</code><a class="anchor" href="#kiovolumecan_mount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_mount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="kiovolumecan_unmount"><code>KioVolume.can_unmount</code><a class="anchor" href="#kiovolumecan_unmount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_unmount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="kiovolumecan_eject"><code>KioVolume.can_eject</code><a class="anchor" href="#kiovolumecan_eject" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_eject</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="kiovolumeuri"><code>KioVolume.uri</code><a class="anchor" href="#kiovolumeuri" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>GIO's only: no URI, no activation root.</p>
+<h4 id="kiovolumeactivation_root"><code>KioVolume.activation_root</code><a class="anchor" href="#kiovolumeactivation_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">activation_root</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="kiovolumemounted"><code>KioVolume.mounted</code><a class="anchor" href="#kiovolumemounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mounted</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether it is mounted: it has a mount point.</p>
+<h4 id="kiovolumeident"><code>KioVolume.ident</code><a class="anchor" href="#kiovolumeident" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ident</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What it is known by: its UUID, else its device, else its Solid UDI.</p>
+<h4 id="kiovolumetarget"><code>KioVolume.target</code><a class="anchor" href="#kiovolumetarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What <a href="#unmount"><code>unmount()</code></a> and <a href="#eject"><code>eject()</code></a> are given.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="command"><code>command()</code><a class="anchor" href="#command" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">which</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The installed program for one of <a href="#commands"><code>COMMANDS</code></a>, or None.</p>
+<p><code>shutil.which</code> is looked up at the call, as <a href="printing.html"><code>printing</code></a> does, so
+that replacing it in a test reaches here.</p>
+<h3 id="program"><code>program()</code><a class="anchor" href="#program" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">program</span><span class="p">(</span><span class="n">which</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The <code>kioclient</code> to run, or None: KIO is not installed.</p>
+<h3 id="_reason"><code>_reason()</code><a class="anchor" href="#_reason" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reason</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A KDE command's own words: its last line, less the program's name.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">TIMEOUT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>argv</em>'s output; <code>OSError</code> with its reason when it fails.</p>
+<h3 id="open_file"><code>open_file()</code><a class="anchor" href="#open_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_file</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> opened in the desktop's default application for its type.</p>
+<p><code>kioclient exec</code> returns once the application has been started, so it
+is run to its end -- its error is the user's to see -- and not detached.
+<code>--noninteractive</code> keeps its errors on stderr rather than in a window.</p>
+<h3 id="content_type"><code>content_type()</code><a class="anchor" href="#content_type" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">content_type</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>path</em>'s MIME type as KDE sees it; <code>&quot;&quot;</code> when it says none.</p>
+<h3 id="parse_trader"><code>parse_trader()</code><a class="anchor" href="#parse_trader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_trader</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>(desktop id, name)</code> of each offer <code>ktraderclient6 --mimetype</code>
+prints, in its order -- the user's preferred first.  An offer is a
+<code>---- Offer N ----</code> line and its <code>Key : &#x27;value&#x27;</code> lines.</p>
+<h3 id="applications"><code>applications()</code><a class="anchor" href="#applications" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">applications</span><span class="p">(</span><span class="n">mime</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">dirs</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">App</span><span class="p">]</span>
+</code></pre>
+<p>The applications that open <em>mime</em>, the preferred first, by their names.</p>
+<h3 id="set_default"><code>set_default()</code><a class="anchor" href="#set_default" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_default</span><span class="p">(</span><span class="n">mime</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">App</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>app</em> what <em>mime</em> opens in from now on: the user's <code>mimeapps.list</code>
+(as <em>File Associations</em> in System Settings writes it), then
+<code>kbuildsycoca6</code> where installed, so KDE's cache -- which
+<code>ktraderclient6</code> reads -- has it at once rather than at its next scan.</p>
+<h3 id="launch"><code>launch()</code><a class="anchor" href="#launch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">launch</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">App</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> opened in <em>app</em>: <code>kstart</code>, detached -- it waits for nothing.</p>
+<p>Plasma 6's <code>kstart</code> takes <code>--application</code>, Plasma 5's <code>kstart5</code>
+<code>--service</code>; both pass the file with <code>--url</code>.</p>
+<h3 id="parse_devices"><code>parse_devices()</code><a class="anchor" href="#parse_devices" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_devices</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Each device <code>solid-hardware6 list details</code> prints, by its UDI: its
+<code>parent</code>, <code>product</code>... and its <code>Interface.property</code> values.</p>
+<h3 id="_ejectable"><code>_ejectable()</code><a class="anchor" href="#_ejectable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ejectable</span><span class="p">(</span><span class="n">devices</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">udi</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>udi</em> is on a medium that comes out: an optical disc, or a
+drive Solid calls removable or hot-pluggable, up its parents.</p>
+<h3 id="parse_solid"><code>parse_solid()</code><a class="anchor" href="#parse_solid" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_solid</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">KioVolume</span><span class="p">]</span>
+</code></pre>
+<p>The file systems in <code>solid-hardware6 list details</code>: every volume
+used for one that Solid does not ignore.</p>
+<h3 id="volumes"><code>volumes()</code><a class="anchor" href="#volumes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">volumes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">KioVolume</span><span class="p">]</span>
+</code></pre>
+<p>What Solid knows of: blocks.</p>
+<h3 id="_udi"><code>_udi()</code><a class="anchor" href="#_udi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_udi</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The UDI <em>where</em> names: one already, or a mount point Solid has.</p>
+<h3 id="mount_device"><code>mount_device()</code><a class="anchor" href="#mount_device" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_device</span><span class="p">(</span><span class="n">volume</span><span class="p">:</span> <span class="n">KioVolume</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>volume</em> mounted, through udisks: no root asked.</p>
+<h3 id="unmount"><code>unmount()</code><a class="anchor" href="#unmount" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmount</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The volume <em>where</em> -- a UDI or a mount point -- unmounted.</p>
+<h3 id="eject"><code>eject()</code><a class="anchor" href="#eject" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">eject</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The volume <em>where</em> unmounted and its medium ejected, or its drive made safe to remove.</p>
+<h3 id="plugin_dirs"><code>plugin_dirs()</code><a class="anchor" href="#plugin_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plugin_dirs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Where KIO's worker plugins are: <code>kf6/kio</code> (or <code>kf5/kio</code>) under each Qt plugin directory.</p>
+<h3 id="kio_schemes"><code>kio_schemes()</code><a class="anchor" href="#kio_schemes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">kio_schemes</span><span class="p">(</span><span class="n">dirs</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Those of <a href="#kio_schemes-1"><code>KIO_SCHEMES</code></a> whose worker is installed.</p>
+<h3 id="kio_url"><code>kio_url()</code><a class="anchor" href="#kio_url" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">kio_url</span><span class="p">(</span><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>uri</em> as KIO writes it: <code>mtp://Phone/Storage</code> is <code>mtp:/Phone/Storage</code>.</p>
+<h3 id="_vfs"><code>_vfs()</code><a class="anchor" href="#_vfs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_vfs</span><span class="p">(</span><span class="n">method</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">argument</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>kio-fuse's <code>org.kde.KIOFuse.VFS.&lt;method&gt;(argument)</code>, its string answer.</p>
+<h3 id="parse_reply"><code>parse_reply()</code><a class="anchor" href="#parse_reply" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_reply</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The string in a <code>dbus-send --print-reply</code> answer.</p>
+<h3 id="mount_url"><code>mount_url()</code><a class="anchor" href="#mount_url" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_url</span><span class="p">(</span><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>Where kio-fuse shows <em>uri</em> -- mounting it if it is not yet.</p>
+<h3 id="remote_url"><code>remote_url()</code><a class="anchor" href="#remote_url" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remote_url</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The KIO URL a path under kio-fuse stands for.</p>
+<h3 id="trash"><code>trash()</code><a class="anchor" href="#trash" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">trash</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>path</em> moved to KIO's trash.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="timeout"><code>TIMEOUT</code><a class="anchor" href="#timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TIMEOUT</span> <span class="o">=</span> <span class="mf">15.0</span>
+</code></pre>
+<p>How long a quick question may take.</p>
+<h3 id="mount_timeout"><code>MOUNT_TIMEOUT</code><a class="anchor" href="#mount_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUNT_TIMEOUT</span> <span class="o">=</span> <span class="mf">60.0</span>
+</code></pre>
+<p>How long mounting may take: a disk spinning up, a server answering.</p>
+<h3 id="no_kio"><code>NO_KIO</code><a class="anchor" href="#no_kio" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_KIO</span> <span class="o">=</span> <span class="s2">"KDE's kioclient (KIO) is not installed"</span>
+</code></pre>
+<p>What says there is no KIO to ask.</p>
+<h3 id="no_solid"><code>NO_SOLID</code><a class="anchor" href="#no_solid" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_SOLID</span> <span class="o">=</span> <span class="s2">"KDE's solid-hardware (Solid) is not installed"</span>
+</code></pre>
+<p>What says Solid's command is missing, which volumes need.</p>
+<h3 id="no_kio_fuse"><code>NO_KIO_FUSE</code><a class="anchor" href="#no_kio_fuse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_KIO_FUSE</span> <span class="o">=</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'kio-fuse is not running, or dbus-send is not installed'</span><span class="p">)</span>
+</code></pre>
+<p>What says kio-fuse cannot be asked, which KIO links need.</p>
+<h3 id="commands"><code>COMMANDS</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COMMANDS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'kioclient'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kioclient'</span><span class="p">,</span> <span class="s1">'kioclient6'</span><span class="p">,</span> <span class="s1">'kioclient5'</span><span class="p">),</span> <span class="s1">'kmimetypefinder'</span><span class="p">:</span> <span class="p">(</span><span class="o">...</span>
+</code></pre>
+<p>Each command, KDE Frameworks 6's name first, then 5's.</p>
+<h3 id="kio_schemes-1"><code>KIO_SCHEMES</code><a class="anchor" href="#kio_schemes-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KIO_SCHEMES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'mtp'</span><span class="p">:</span> <span class="s1">'mtp'</span><span class="p">,</span> <span class="s1">'afc'</span><span class="p">:</span> <span class="s1">'afc'</span><span class="p">,</span> <span class="s1">'webdav'</span><span class="p">:</span> <span class="s1">'http'</span><span class="p">,</span> <span class="s1">'webdavs'</span><span class="p">:</span> <span class="s1">'http'</span><span class="p">,</span> <span class="s1">'fish'</span><span class="p">:</span> <span class="s1">'fi...</span>
+</code></pre>
+<p>The URI schemes KIO's workers reach that Navigator does not itself, and
+the worker's plugin each needs (<code>kf6/kio/NAME.so</code>).  Written out, as
+GIO's are: KIO's plumbing (<code>remote:</code>, <code>desktop:</code>, <code>recentlyused:</code>...)
+and the schemes Navigator speaks (sftp, ftp, smb, trash) are left out.</p>
+<h3 id="hostless"><code>HOSTLESS</code><a class="anchor" href="#hostless" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HOSTLESS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">((</span><span class="s1">'mtp'</span><span class="p">,</span> <span class="s1">'gdrive'</span><span class="p">))</span>
+</code></pre>
+<p>Schemes whose KIO URLs have no host: <code>mtp:/Phone/Storage</code>, where a
+Navigator URL says <code>mtp://Phone/Storage</code>, as GVfs's do.</p>
+<h3 id="_suffix"><code>_SUFFIX</code><a class="anchor" href="#_suffix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SUFFIX</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">s+</span><span class="se">\\</span><span class="s1">([^()]*</span><span class="se">\\</span><span class="s1">)</span><span class="se">\\</span><span class="s1">s*$'</span><span class="p">)</span>
+</code></pre>
+<p>The type <code>solid-hardware</code> writes after a value: <code>(string)</code>, <code>(0x1)</code>, <code>(bool)</code>.</p>
+<h3 id="user_mounts"><code>USER_MOUNTS</code><a class="anchor" href="#user_mounts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">USER_MOUNTS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'/media/'</span><span class="p">,</span> <span class="s1">'/run/media/'</span><span class="p">,</span> <span class="s1">'/mnt/'</span><span class="p">)</span>
+</code></pre>
+<p>Where a desktop mounts what the user plugged in; what is mounted
+elsewhere -- <code>/</code>, <code>/home</code> -- is the system's, and offers no Unmount.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="job.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="mediainfo.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/kio.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

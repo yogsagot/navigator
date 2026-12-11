@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="tr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genel bakış - Navigator</title>
+<meta name="description" content="Navigator, POSIX terminalleri için DOS Navigator&#x27;ı yeniden yaratan iki panelli bir dosya yöneticisidir. Üç katman halinde kuruludur ve her biri, üstündekiler olmadan kullanılabilir.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/tr/01-overview.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/01-overview.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/01-overview.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/01-overview.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/01-overview.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/01-overview.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/01-overview.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/01-overview.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/01-overview.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/01-overview.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/01-overview.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/01-overview.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/01-overview.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/01-overview.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/01-overview.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/01-overview.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/01-overview.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/01-overview.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/01-overview.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/01-overview.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/01-overview.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/01-overview.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/01-overview.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/01-overview.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/01-overview.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/01-overview.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/01-overview.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/01-overview.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/01-overview.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/01-overview.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/01-overview.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/01-overview.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/01-overview.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/01-overview.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/01-overview.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/01-overview.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/01-overview.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/01-overview.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/01-overview.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/01-overview.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/01-overview.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/01-overview.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/01-overview.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/01-overview.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/01-overview.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/01-overview.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/01-overview.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/01-overview.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/01-overview.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/01-overview.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/01-overview.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/01-overview.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/01-overview.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/01-overview.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/01-overview.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/01-overview.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/01-overview.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/01-overview.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/01-overview.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/01-overview.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/01-overview.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/01-overview.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/01-overview.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/01-overview.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Genel bakış</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../tr/index.html"><span class="hot">İ</span>çindekiler</a>
+    <a href="../../../install/index.html"><span class="hot">K</span>urulum</a>
+    <a href="index.html"><span class="hot">K</span>ılavuzlar</a>
+    <a href="../../reference/index.html"><span class="hot">B</span>aşvuru</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../en/01-overview.html" lang="en">English</a></li>
+<li><a href="../lv/01-overview.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/01-overview.html" lang="ru">Русский</a></li>
+<li><a href="../he/01-overview.html" lang="he">עברית</a></li>
+<li><a href="../ar/01-overview.html" lang="ar">العربية</a></li>
+<li><a href="../ja/01-overview.html" lang="ja">日本語</a></li>
+<li><a href="../zh/01-overview.html" lang="zh">中文</a></li>
+<li><a href="../de/01-overview.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/01-overview.html" lang="fr">Français</a></li>
+<li><a href="../es/01-overview.html" lang="es">Español</a></li>
+<li><a href="../pt/01-overview.html" lang="pt">Português</a></li>
+<li><a href="../it/01-overview.html" lang="it">Italiano</a></li>
+<li><a href="../ko/01-overview.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/01-overview.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/01-overview.html" lang="uk">Українська</a></li>
+<li><a href="../pl/01-overview.html" lang="pl">Polski</a></li>
+<li><a href="01-overview.html" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="../nl/01-overview.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/01-overview.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/01-overview.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/01-overview.html" lang="th">ไทย</a></li>
+<li><a href="../hi/01-overview.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/01-overview.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/01-overview.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/01-overview.html" lang="ur">اردو</a></li>
+<li><a href="../cs/01-overview.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/01-overview.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/01-overview.html" lang="ro">Română</a></li>
+<li><a href="../hu/01-overview.html" lang="hu">Magyar</a></li>
+<li><a href="../el/01-overview.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/01-overview.html" lang="da">Dansk</a></li>
+<li><a href="../fi/01-overview.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/01-overview.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/01-overview.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/01-overview.html" lang="bg">Български</a></li>
+<li><a href="../hr/01-overview.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/01-overview.html" lang="sr">Српски</a></li>
+<li><a href="../sl/01-overview.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/01-overview.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/01-overview.html" lang="et">Eesti</a></li>
+<li><a href="../ca/01-overview.html" lang="ca">Català</a></li>
+<li><a href="../ms/01-overview.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/01-overview.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/01-overview.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/01-overview.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/01-overview.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/01-overview.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/01-overview.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/01-overview.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/01-overview.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/01-overview.html" lang="gl">Galego</a></li>
+<li><a href="../eu/01-overview.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/01-overview.html" lang="sq">Shqip</a></li>
+<li><a href="../is/01-overview.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/01-overview.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/01-overview.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/01-overview.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/01-overview.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/01-overview.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/01-overview.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/01-overview.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/01-overview.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/01-overview.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Y</span>azı tipi</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemin eş aralıklı yazı tipi</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ İçindekiler</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="İçindekiler">
+    <div class="frame">
+      <p class="caption">İçindekiler</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Geliştiriciler için</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programlama kılavuzları</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html" aria-current="page">Genel bakış</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C3%BC%C3%A7-katman">Üç katman</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#depo">Depo</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kurulum">Kurulum</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#i%CC%87lk-uygulama">İlk uygulama</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ekrans%C4%B1z-%C3%A7al%C4%B1%C5%9Ft%C4%B1rmak">Ekransız çalıştırmak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#bundan-sonra">Bundan sonra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Olay döngüsü</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widget&#x27;lar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktif değerler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Olaylar, komutlar ve tuşlar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stil sayfaları</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml dili</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Bileşenler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">İletişim kutuları ve denetim öğeleri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Pencereler ve menüler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python&#x27;dan widget&#x27;lar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Veritabanı</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Çeviri ve sağdan sola metin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator&#x27;ın içi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Eklenti yazmak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Test</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Kütüphane başvurusu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="tr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Genel bakış</h1>
+<article>
+<p>Navigator, POSIX terminalleri için DOS Navigator'ı yeniden yaratan iki panelli bir dosya yöneticisidir. Üç katman
+halinde kuruludur ve her biri, üstündekiler olmadan kullanılabilir.</p>
+<h2 id="üç-katman">Üç katman<a class="anchor" href="#%C3%BC%C3%A7-katman" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Paket</th>
+<th>Nedir</th>
+<th>Neyi bilir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>navkit</code></td>
+<td>Uygulama çekirdeği: asyncio döngüsü, tty, ekran arabelleği ve yalnızca farkları yazan çizicisi, reaktif değerler, <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a>, olaylar, komutlar ve tuş tabloları, <code>.nss</code> stil sayfaları, SQLite veritabanı, programları bir pty üzerinde çalıştıran konsol</td>
+<td>standart kütüphane, <code>pyte</code></td>
+</tr>
+<tr>
+<td><code>navml</code></td>
+<td><code>.nml</code> işaretleme dili, kod üreticisi (<code>python -m navml build</code>) ve Turbo Vision tarzı bir widget kütüphanesi: iletişim kutuları, denetim öğeleri, yerleşimler, pencereler, menüler, ağaçlar</td>
+<td><code>navkit</code></td>
+</tr>
+<tr>
+<td><code>navigator</code></td>
+<td>Dosya yöneticisi (<code>nav</code>): paneller, görüntüleyici, düzenleyici, dosya işlemleri, sürücüler, ayarlar, eklentiler</td>
+<td><code>navml</code>, <code>navkit</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Bağımlılık yönü tek yönlüdür.</strong> <code>navkit</code> hiçbir zaman <code>navml</code> ya da <code>navigator</code> içe aktarmaz; <code>navml</code> hiçbir
+zaman <code>navigator</code> içe aktarmaz. Yukarı doğru bir içe aktarma gerektiriyor gibi görünen bir özellik ya üst katmana
+aittir ya da alt katmanda bir kancaya (geçersiz kılınabilen bir metot, bir olay, bir kayıt defteri) ihtiyaç duyar.</p>
+<pre class="code" dir="ltr"><code><span class="c1"># navkit/anything.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>       <span class="c1"># fine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>    <span class="c1"># never: navkit sits below navml</span>
+</code></pre>
+<h2 id="depo">Depo<a class="anchor" href="#depo" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>navkit/              core: application.py, app/ (its mixins), widget.py, reactive.py, events.py,
+                     commands.py, screen.py, style.py, stylesheet.py, database.py, terminal.py, ...
+navml/               parser.py, generator.py, build.py (the markup toolchain)
+  widgets/           dialog/, window/, menu/, layout/, desktop/, ... (the widget library)
+  models/            model documents (HistoryEntry)
+navigator/
+  __main__.py        the command line and the Navigator application class
+  widgets/           the screens: shell/, manager/, file_ops/, viewer/, editor/, tree/, ...
+  lib/               the models behind them: drives/, file_ops/, system/, config/, ...
+  styles/            navigator.nss and themes/*.nss
+  models/            Navigator's database tables, as model documents
+plugins/git/         the git plugin (not part of Navigator's packages)
+tests/               the test suite; the best source of working examples
+tools/               generators and checkers (screenshots, themes, translations, ...)
+devdocs/             this documentation; reference/ is generated by tools/apidoc.py
+</code></pre>
+<p>Bir bileşen bir dizindir: <code>button.nml</code> (işaretleme), <code>button.py</code> (elle yazılmış yarı) ve üretilmiş <code>button_nml.py</code>
+ile <code>button.pyi</code>. Bkz. <a href="08-components.html">Bileşenler</a>.</p>
+<h2 id="kurulum">Kurulum<a class="anchor" href="#kurulum" aria-hidden="true">§</a></h2>
+<p>Python 3.12 ve <code>venv/</code> içinde bir virtualenv:</p>
+<pre class="code" dir="ltr"><code>python3.12<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>venv
+./venv/bin/pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt<span class="w"> </span>-r<span class="w"> </span>requirements-dev.txt
+</code></pre>
+<p>En sık kullanacağınız komutlar:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navigator<span class="w">                          </span><span class="c1"># run the file manager</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w">                             </span><span class="c1"># the whole suite (minutes)</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_widget.py<span class="w"> </span>-q<span class="w">     </span><span class="c1"># one file</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w"> </span><span class="c1"># after editing any .nml</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w"> </span>--check
+</code></pre>
+<p><code>navml build</code> komutuna üç paketin de adını verin: argümansız çalıştırıldığında yalnızca kurulu <code>navml</code> paketini
+derler.</p>
+<h2 id="i̇lk-uygulama">İlk uygulama<a class="anchor" href="#i%CC%87lk-uygulama" aria-hidden="true">§</a></h2>
+<p>Bir widget kendini <code>render()</code> içinde çizer ve tuşları <code>async def on_key()</code> içinde işler. Bir
+<a href="../../reference/navkit/application.html#application"><code>Application</code></a> döngünün, terminalin ve kök widget'ın sahibidir.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Hello</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Hello, world. Press q."</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"q"</span><span class="p">,</span> <span class="s2">"escape"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
+    <span class="n">Application</span><span class="p">(</span><span class="n">Hello</span><span class="p">(),</span> <span class="n">title</span><span class="o">=</span><span class="s2">"Hello"</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</code></pre>
+<p><code>run()</code> terminali devralır (ham kip, alternatif ekran, fare), <code>exit()</code> metoduna verilen değeri döndürür ve
+terminali eski haline getirir. Kök widget terminalin boyutunu alır ve yeniden boyutlandırmaları izler.</p>
+<p>Hiçbir şey odakta değilken bir tuş kök widget'a gider. Olayın işlendiğini söylemek için işleyiciden <code>True</code> döndürün.</p>
+<h2 id="ekransız-çalıştırmak">Ekransız çalıştırmak<a class="anchor" href="#ekrans%C4%B1z-%C3%A7al%C4%B1%C5%9Ft%C4%B1rmak" aria-hidden="true">§</a></h2>
+<p>Testler ve bu kılavuzlar bir uygulamayı, yazılacak olanı kaydeden
+<a href="../../reference/navigator/testing.html#faketerminal"><code>FakeTerminal</code></a> üzerinde çalıştırır ve onu
+<a href="../../reference/navigator/testing.html#run_app"><code>run_app</code></a> ile sürer: her eylem gönderilecek bir olay, uygulamayı
+argüman olarak alan bir çağrılabilir nesne ya da beklenecek bir <code>Until</code> olur.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Hello</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Hello, world"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"q"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="s2">"bye"</span><span class="p">)</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">Hello</span><span class="p">(),</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"q"</span><span class="p">,</span> <span class="s2">"q"</span><span class="p">)])</span> <span class="o">==</span> <span class="s2">"bye"</span>
+<span class="k">assert</span> <span class="s2">"Hello, world"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">painted</span>
+</code></pre>
+<p><code>KeyEvent(key, char)</code> tek bir tuşa basıştır: <code>KeyEvent(&quot;q&quot;, &quot;q&quot;)</code> harftir, <code>KeyEvent(&quot;s&quot;, ctrl=True)</code> Ctrl+S'dir,
+<code>KeyEvent(&quot;f10&quot;)</code> bir işlev tuşudur. Test araçlarının geri kalanı <a href="16-testing.html">Test etme</a> sayfasındadır.</p>
+<h2 id="bundan-sonra">Bundan sonra<a class="anchor" href="#bundan-sonra" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="02-event-loop.html">Olay döngüsü</a>: bir tuşa basışla bir kare arasında olanlar.</li>
+<li><a href="03-widgets.html">Widget'lar</a>: geometri, çizim, odak, ağaç.</li>
+<li><a href="04-reactive.html">Reaktif değerler</a>: kendiliğinden yeniden çizen ve yeniden hesaplanan öznitelikler.</li>
+<li><a href="07-nml-syntax.html"><code>.nml</code> dili</a>: widget'ların çoğu elle değil, işaretleme diliyle yazılır.</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../tr/index.html" data-key="F1"><span class="key">1</span>Yardım</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Kurulum</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Önceki</a>
+<a href="02-event-loop.html" data-key="F4" rel="next"><span class="key">4</span>Sonraki</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/tr/01-overview.md" data-key="F8" rel="noopener"><span class="key">8</span>Kaynak kod</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator でのコピーと貼り付け - Navigator</title>
+<meta name="description" content="端末プログラムの中でのコピーと貼り付けは、見た目ほど単純ではありません。Navigator は自分のウィンドウを持たないので、グラフィカルなエディターのようにデスクトップのクリップボードと直接やり取りすることができません。クリップボードに届く方法は二つあります：">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator でのコピーと貼り付け</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">目</span>次</a>
+    <a href="../install/index.html"><span class="hot">イ</span>ンストール</a>
+    <a href="../dev/guides/ja/index.html"><span class="hot">ガ</span>イド</a>
+    <a href="../dev/reference/index.html"><span class="hot">リ</span>ファレンス</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">言</span>語</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="clipboard.html" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">フ</span>ォント</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> システムの等幅フォント</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目次</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目次">
+    <div class="frame">
+      <p class="caption">目次</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator ヘルプ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルとディレクトリ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">パネル</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">ファイル操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">アーカイブ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">ディレクトリツリー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">ディスク以外の場所</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root としての作業</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">接続</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">ブックマーク</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルを見る、変える</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">ビューア</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">エディタ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">マクロ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator を使う</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">コマンドラインとコンソール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator の起動</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">ウィンドウ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">ダイアログボックス</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">コピーと貼り付け</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88">クイックスタート</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%82%AD%E3%83%BC">キー</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A8%E3%83%97%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%AA%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3">マウスとプライマリセレクション</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%AB%AF%E6%9C%AB%E8%87%AA%E8%BA%AB%E3%81%AE%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91">端末自身の貼り付け</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A">「システムのクリップボード」設定</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%AB%AF%E6%9C%AB%E3%81%94%E3%81%A8%E3%81%AE%E6%B3%A8%E6%84%8F">端末ごとの注意</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E3%83%84%E3%83%BC%E3%83%AB%E3%81%8C%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88">クリップボードツールがない場合</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ssh-%E7%B5%8C%E7%94%B1%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7">ssh 経由のリモートサーバーで</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0">トラブルシューティング</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E3%82%AD%E3%83%BC%E3%81%AE%E5%A4%89%E6%9B%B4">キーの変更</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">キーと色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">ユーザーメニューとファイルの関連付け</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">プラグイン</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ツール</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">電卓</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">ツール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">ゲーム</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">ヘルプの使い方</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">プラグイン</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">サービス</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">ディレクトリサイズ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">プロジェクト</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">プロセス一覧</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">分割プレビュー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">暗号化</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_lsp/index.html">言語サーバー</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ja" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator でのコピーと貼り付け</h1>
+<article>
+<p>端末プログラムの中でのコピーと貼り付けは、見た目ほど単純ではありません。Navigator は自分のウィンドウを持たないので、グラフィカルなエディターのようにデスクトップのクリップボードと直接やり取りすることができません。クリップボードに届く方法は二つあります：</p>
+<ul>
+<li><strong>小さなクリップボードツール</strong> をコンピューターにインストールする方法 (X11 なら <code>xclip</code> か <code>xsel</code>、Wayland なら <code>wl-clipboard</code>)。Navigator がテキストをツールに渡し、ツールがそれをクリップボードに置きます。こちらが確実な方法です。</li>
+<li><strong>端末。</strong> Navigator は、端末にテキストをクリップボードへ置くよう、あるいはクリップボードから読み返すよう頼むことができます。これに応じる端末もあれば、先に確認してくる端末も、頼みをまったく無視する端末もあります。</li>
+</ul>
+<p>さらに、端末はいくつかのキーを自分用に取っておくので、ある端末でコピーできるキーが、別の端末では Navigator まで届かないことがあります。このガイドでは、どこで何が動くのか、そしてすべてがそのまま動くように設定する方法を説明します。</p>
+<h2 id="クイックスタート">クイックスタート<a class="anchor" href="#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>クリップボードツールをインストールします。</strong> まず、どの種類のデスクトップセッションを使っているかを調べます：</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>次に、それに合ったツールをインストールします：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>セッション</th>
+<th>Debian、Ubuntu、Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> も <code>xclip</code> と同じように使えます。どちらか一つあれば十分です。</p>
+</li>
+<li>
+<p><strong>エディターでは Ctrl+C、Ctrl+X、Ctrl+V を使います。</strong> これまでに試したすべての端末で動作します。</p>
+</li>
+<li>
+<p><strong>Ghostty を使っている場合は</strong>、次の行を <code>~/.config/ghostty/config</code> (または <code>config.ghostty</code>) に追加して Ghostty を再起動します：</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>たいていの人に必要なのはこれだけです。このガイドの残りは、その背後にある詳細です。サーバー上で ssh 経由で Navigator を動かしている場合は、<a href="#ssh-%E7%B5%8C%E7%94%B1%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7">ssh 経由のリモートサーバーで</a>を参照してください。</p>
+<h2 id="キー">キー<a class="anchor" href="#%E3%82%AD%E3%83%BC" aria-hidden="true">§</a></h2>
+<p>キーは、Navigator のどこにいるかによって異なります。</p>
+<h3 id="エディター-f4">エディター (F4)<a class="anchor" href="#%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%83%BC-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>コピー</td>
+<td><strong>Ctrl+C</strong>、Ctrl+Ins または Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>切り取り</td>
+<td><strong>Ctrl+X</strong>、Shift+Del または Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>貼り付け</td>
+<td><strong>Ctrl+V</strong>、Shift+Ins または Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>選択したブロックをコピーせずに削除</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>この四つは <strong>エディタ</strong> メニュー (エディターがアクティブな間メニューバーにあります) の先頭にもあります。</p>
+<p>コピーと切り取りは、選択したブロックに対して働きます。ブロックを選択するには、Shift を押しながらカーソルを動かすか、マウスでドラッグします。</p>
+<p>キーが三組あるのは、どこでも動く一組がないからです：</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> は DOS Navigator 本来のキーです。端末によっては Ctrl+Ins と Shift+Ins を自分用に取っておきます (<a href="#%E7%AB%AF%E6%9C%AB%E3%81%94%E3%81%A8%E3%81%AE%E6%B3%A8%E6%84%8F">端末ごとの注意</a>を参照)。</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> は、ほかのどのプログラムも使うキーです。</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> は、端末やデスクトップがほかの二組を取ってしまう場合のための予備です。</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator から来た方へ。</strong> DOS Navigator のエディターは、Ctrl+C、Ctrl+X、Ctrl+V を Page Down、カーソルを下へ、挿入/上書きの切り替えに使っていました (WordStar のキー)。Navigator はこれらを代わりにクリップボードに使います。PgDn、Down、Ins は今もその役目を果たします。ほかの WordStar のキー (Ctrl+K…、Ctrl+Q…、Ctrl+E、Ctrl+S など) も既定では割り当てられていません。設定 &gt; 構成 &gt; キー割り当て &gt; 読込 から <code>keybindings_wordstar.ini</code> を読み込むとそれらが戻り、<code>keybindings_dn151.ini</code> を読み込むと DN の Ctrl+C/X/V も戻ります。</p>
+</blockquote>
+<h3 id="ダイアログの入力行とコマンドライン">ダイアログの入力行とコマンドライン<a class="anchor" href="#%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AD%E3%82%B0%E3%81%AE%E5%85%A5%E5%8A%9B%E8%A1%8C%E3%81%A8%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>コピー</td>
+<td>Ctrl+Ins：選択範囲を、何も選択していなければ行全体をコピーします。Ctrl+C は選択範囲をコピーします。</td>
+</tr>
+<tr>
+<td>切り取り</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>貼り付け</td>
+<td>Shift+Ins または Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>行の中でテキストを選択するには、Shift を押しながらカーソルを動かすか、マウスでドラッグします。</p>
+<p>パネルの下のコマンドラインでは、<strong>Ctrl+E と Ctrl+X はコマンド履歴を前後にたどる</strong> ので、そこでは Ctrl+X で切り取りはできません。</p>
+<h3 id="コンソール-ctrlo">コンソール (Ctrl+O)<a class="anchor" href="#%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB-ctrlo" aria-hidden="true">§</a></h3>
+<p>マウスでドラッグしてテキストを選択するか、単語をダブルクリックします。それから：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>コピー</td>
+<td>Ctrl+Ins、またはプログラムが実行されていなければ Ctrl+C</td>
+</tr>
+<tr>
+<td>貼り付け</td>
+<td>端末自身の貼り付けキー (たいていは Ctrl+Shift+V)、または中クリック</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>コンソールでプログラムが実行されているときは、予想どおり Ctrl+C はそのプログラムに送られます (たいていは停止させます)。貼り付けたテキストも、実行中のプログラムに送られます。</p>
+<h3 id="その他のコピー方法">その他のコピー方法<a class="anchor" href="#%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC%E6%96%B9%E6%B3%95" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>電卓</strong>：<em>コピー</em> ボタン (Classic) と <em>電卓 &gt; コピー</em> (すべての表示形式) は、結果をクリップボードに置きます。</li>
+<li><strong>画面キャプチャ</strong> (Alt+Shift+Ins)：矢印キーと Shift+矢印キーで範囲を移動・サイズ変更し、Enter を押すと画面のその部分がテキストとしてコピーされます。あるいはマウスで範囲をドラッグすると、ボタンを離したときにコピーされます。Esc または右クリックで、コピーせずに抜けます。</li>
+<li><strong>列の合計</strong> (エディターで Alt+Ins、矩形ブロックがオンのとき)：選択した列の数値を合計し、その合計をクリップボードに置きます。</li>
+</ul>
+<h2 id="マウスとプライマリセレクション">マウスとプライマリセレクション<a class="anchor" href="#%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A8%E3%83%97%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%AA%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3" aria-hidden="true">§</a></h2>
+<p>Linux には、実はクリップボードが二つあります：</p>
+<ul>
+<li><strong>クリップボード</strong>。コピーで書き込まれ、貼り付けで読み出されます。</li>
+<li><strong>プライマリセレクション</strong>。テキストを選択するだけで書き込まれ、マウスの中ボタンで貼り付けられます。</li>
+</ul>
+<p>Navigator も同じ慣習に従います。エディター、コンソール、入力行でテキストの上をドラッグすると、それがプライマリセレクションになり、<strong>中クリック</strong> でプライマリセレクションが貼り付けられます。<strong>ダブルクリック</strong> は単語を選択します。</p>
+<p>Navigator はマウスを自分で使うので、Navigator の実行中は端末自身のマウスによる選択は使えません。それでも使いたいとき (端末のやり方でテキストを選択したいときや、端末の右クリックメニューを開きたいとき) は、<strong>Shift を押しながら</strong> ドラッグやクリックをします。たいていの端末で使えます。</p>
+<h2 id="端末自身の貼り付け">端末自身の貼り付け<a class="anchor" href="#%E7%AB%AF%E6%9C%AB%E8%87%AA%E8%BA%AB%E3%81%AE%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91" aria-hidden="true">§</a></h2>
+<p>端末には独自の貼り付けキー (たいていは <strong>Ctrl+Shift+V</strong>) と、メニューの貼り付け項目があります。この貼り付けは端末が行います：デスクトップのクリップボードの内容を、あなたが入力したかのように Navigator に打ち込みます。Navigator の設定がどうであれ、クリップボードツールがインストールされていてもいなくても動きます。</p>
+<p>ほかのプログラムでコピーしたテキストの貼り付けはうまくいくのに、Navigator <em>から</em> のコピーはうまくいかない、ということがあるのはこのためです：前者の向きは端末の仕事で、後者は Navigator の仕事です。</p>
+<h2 id="システムのクリップボード設定">「システムのクリップボード」設定<a class="anchor" href="#%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A" aria-hidden="true">§</a></h2>
+<p><strong>設定 &gt; 構成 &gt; システム設定 &gt; システムのクリップボード</strong></p>
+<ul>
+<li><strong>オン</strong> (既定)：コピーするとテキストがデスクトップのクリップボードに置かれ、ほかのプログラムで貼り付けられます。貼り付けはデスクトップのクリップボードを読みます。</li>
+<li><strong>オフ</strong>：DOS Navigator と同じように、Navigator は独自の非公開のクリップボードを持ちます。コピーしたものが Navigator の外へ出ることはありません。端末自身の貼り付け (Ctrl+Shift+V) では、今もデスクトップのクリップボードの内容を取り込めます。</li>
+</ul>
+<p>この設定がどちらであっても、Navigator は最後にコピーしたものの写しを常に自分でも保持します。</p>
+<h2 id="端末ごとの注意">端末ごとの注意<a class="anchor" href="#%E7%AB%AF%E6%9C%AB%E3%81%94%E3%81%A8%E3%81%AE%E6%B3%A8%E6%84%8F" aria-hidden="true">§</a></h2>
+<p>端末によっては、Navigator に届く前にキーを自分用に取ってしまいます。また、プログラムにクリップボードを使わせるかどうかも端末によって異なります。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>端末</th>
+<th>自分用に取るキー</th>
+<th>Navigator にクリップボードを使わせるか</th>
+<th>対処</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins、Shift+Ins、Shift+PgUp/PgDn/Home/End</td>
+<td>コピー：はい。貼り付け：先に確認する</td>
+<td>キーの割り当てを解除する (下記)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal、GNOME Terminal、Tilix</strong></td>
+<td>Ctrl+Ins、Shift+Ins (変更できない)</td>
+<td>いいえ</td>
+<td>クリップボードツールをインストールし、Ctrl+C/X/V を使う</td>
+</tr>
+<tr>
+<td><strong>PyCharm などの JetBrains の端末</strong></td>
+<td>–</td>
+<td>いいえ</td>
+<td>クリップボードツールをインストールする</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty は既定で、<strong>Ctrl+Ins</strong> を自身の選択範囲のコピーに、<strong>Shift+Ins</strong> をプライマリセレクションの貼り付けに使うので、これらのキーは Navigator に届きません。また、Shift+PgUp、Shift+PgDn、Shift+Home、Shift+End をスクロールに使いますが、エディターはこれらをテキストの選択に必要とします。次の内容を Ghostty の設定ファイルに追加して、Ghostty を再起動してください (すべてのウィンドウを閉じます。新しいタブを開くだけでは不十分です)：</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty 自体では、引き続き Ctrl+Shift+C と Ctrl+Shift+V でコピーと貼り付けができます。</p>
+<p>Ghostty は、プログラムがクリップボードを <em>読む</em> 前に許可を求めます。クリップボードツールがインストールされていなければ、Navigator はあなたの返事を待たずに、自分が最後にコピーしたものを貼り付けます。確認なしで Navigator にクリップボードを読ませるには、次を追加します：</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty がどのキーを割り当てているかを見るには、<code>ghostty +list-keybinds --default</code> を実行します。</p>
+<h3 id="xfce4-terminalgnome-terminaltilix">xfce4-terminal、GNOME Terminal、Tilix<a class="anchor" href="#xfce4-terminalgnome-terminaltilix" aria-hidden="true">§</a></h3>
+<p>これらの端末はどれも同じライブラリ (VTE) の上に作られていて、<strong>Ctrl+Ins</strong> (コピー) と <strong>Shift+Ins</strong> (プライマリセレクションの貼り付け) をライブラリ自身が処理します。これらのキーを返してもらう設定はないので、代わりに <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (または Ctrl+Alt+C / X / V) を使ってください。</p>
+<p>これらの端末は、クリップボードを使いたいというプログラムの要求も無視するので、Navigator からコピーして外へ出すには <strong>クリップボードツールが必要</strong> です。</p>
+<p><strong>xfce4-terminal</strong> では、<em>Edit &gt; Preferences &gt; Advanced</em> も開いて、<strong>Disable all menu access keys</strong> と <strong>Disable menu shortcut key</strong> をオンにしてください。そうしないと、Navigator が使う Alt+E、Alt+F、Alt+V、Alt+T、Alt+B、Alt+H、F10 で端末が自分のメニューを開いてしまいます。クリップボードとは関係ありませんが、次にぶつかる問題です。</p>
+<h3 id="pycharm-などの-jetbrains-の-ide">PyCharm などの JetBrains の IDE<a class="anchor" href="#pycharm-%E3%81%AA%E3%81%A9%E3%81%AE-jetbrains-%E3%81%AE-ide" aria-hidden="true">§</a></h3>
+<p>組み込みの端末は、クリップボードを使いたいというプログラムの要求を無視するので、クリップボードツールをインストールしてください。<em>システムのクリップボード</em> をオフにすれば、Navigator の中でのコピーと貼り付けはツールなしで動きます。</p>
+<h2 id="クリップボードツールがない場合">クリップボードツールがない場合<a class="anchor" href="#%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E3%83%84%E3%83%BC%E3%83%AB%E3%81%8C%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88" aria-hidden="true">§</a></h2>
+<p>クリップボードツールがインストールされていなくても、Navigator は動きます：</p>
+<ul>
+<li><strong>Navigator の中</strong> でのコピーと貼り付けは動きます。デスクトップのクリップボードを読めないときは、Navigator は自分が最後にコピーしたものを貼り付けます。初めてそうなったときに、クリップボードツールのインストールを勧めるメッセージが表示されます。</li>
+<li><strong>Navigator から</strong> ほかのプログラムへのコピーは、端末が要求を受け入れる場合にだけ動きます (Ghostty は受け入れ、xfce4-terminal、GNOME Terminal、PyCharm は受け入れません)。</li>
+<li>ほかのプログラムから <strong>Navigator へ</strong> の貼り付けは、端末自身の貼り付けキー (Ctrl+Shift+V) で常に動きます。</li>
+</ul>
+<p>注意すべきなのは、その場合 Navigator の貼り付けが、その後にほかのプログラムでコピーしたものではなく、<em>Navigator で最後にコピーしたもの</em> を貼り付けることがある点です。</p>
+<h2 id="ssh-経由のリモートサーバーで">ssh 経由のリモートサーバーで<a class="anchor" href="#ssh-%E7%B5%8C%E7%94%B1%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7" aria-hidden="true">§</a></h2>
+<p>ssh 経由で別のマシン上の Navigator を動かすとき、Navigator は <em>そちら</em> で動いていますが、使いたいクリップボードは <em>あなたの</em> コンピューターにあります。サーバー上のクリップボードツールだけでは役に立ちません：サーバーにはデスクトップがないので、そこの <code>xclip</code> にはテキストの置き場所がないのです。この溝を埋める方法は三つあり、複数を併用することもできます。</p>
+<p><strong>Navigator の中でのコピーと貼り付けは、何を設定しても常に動きます。</strong> あなたのコンピューターのクリップボードに届かないときは、Navigator は自分が最後にコピーしたものを貼り付けます。</p>
+<h3 id="取り込む-端末の貼り付けキー">取り込む: 端末の貼り付けキー<a class="anchor" href="#%E5%8F%96%E3%82%8A%E8%BE%BC%E3%82%80-%E7%AB%AF%E6%9C%AB%E3%81%AE%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E3%82%AD%E3%83%BC" aria-hidden="true">§</a></h3>
+<p>端末自身の貼り付け (たいていは <strong>Ctrl+Shift+V</strong>、またはそのメニュー) は、ローカルのクリップボードの内容を ssh セッションに打ち込みます。設定は不要で、取りに戻る必要がないので、コンピューターからテキストを取り込む最も速い方法です。Navigator 自身の貼り付けキーが必要なのは、Navigator の中でコピーしたテキストの場合だけです。</p>
+<h3 id="外へ出す-端末-osc-52">外へ出す: 端末 (OSC 52)<a class="anchor" href="#%E5%A4%96%E3%81%B8%E5%87%BA%E3%81%99-%E7%AB%AF%E6%9C%AB-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator は、OSC 52 という端末の機能を使って、コピーしたテキストをクリップボードに置くようローカルの端末に頼みます。この要求はほかの出力と同じように ssh 接続を流れていくので、サーバー側には何も必要ありません。動くかどうかは <strong>ローカルの</strong> 端末によります：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>端末</th>
+<th>外へのコピー</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty、WezTerm、foot</td>
+<td>動く</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>動く (<code>clipboard_control</code> が <code>write-clipboard</code> を許可している必要がある。既定では許可されている)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>動く (<code>[terminal]</code> の <code>osc52</code> が <code>Disabled</code> でない必要がある)</td>
+</tr>
+<tr>
+<td>xfce4-terminal、GNOME Terminal、Tilix</td>
+<td>非対応。X11 転送を使う (下記)</td>
+</tr>
+<tr>
+<td>PyCharm などの JetBrains の端末</td>
+<td>非対応</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Navigator を使わずに端末を試すには、サーバーで次を実行し、それからコンピューターで貼り付けます：</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p><code>hello</code> が届けば、Navigator からのコピーも動きます。届かなければ、その端末は OSC 52 を無視しています。</p>
+<p>OSC 52 はクリップボードを <em>読む</em> こともできますが、たいていの端末は拒否するか先に確認してくるので、取り込むには端末の貼り付けキーを使ってください。</p>
+<h3 id="両方向-x11-転送">両方向: X11 転送<a class="anchor" href="#%E4%B8%A1%E6%96%B9%E5%90%91-x11-%E8%BB%A2%E9%80%81" aria-hidden="true">§</a></h3>
+<p>ssh は、サーバーからあなたのコンピューターへ X11 の接続を運ぶことができます。するとサーバーはあなたのデスクトップにつながる <code>DISPLAY</code> を得て、サーバー上の Navigator のクリップボードツールが <strong>あなたの</strong> クリップボードに届きます。端末が何に対応しているかにかかわらず、コピーにも貼り付けにも使えます。</p>
+<p>必要なもの：</p>
+<ul>
+<li><strong>あなたのコンピューターに</strong>：X サーバー。X11 のデスクトップならどれにもあります。Wayland では XWayland がその役目を果たし、クリップボードを Wayland のプログラムと共有します。</li>
+<li><strong>サーバーに</strong>：<code>xclip</code> (または <code>xsel</code>) と <code>xauth</code> (<code>sudo apt install xclip xauth</code>、または <code>sudo dnf install xclip xorg-x11-xauth</code>)、そして <code>/etc/ssh/sshd_config</code> の <code>X11Forwarding yes</code> (たいていのディストリビューションでは設定済みです)。<code>sudo sshd -T | grep -i x11forwarding</code> で確認できます。</li>
+</ul>
+<p>それから <strong><code>-Y</code></strong> を付けて接続します：</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>初回は <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> と表示されることがあります。これは無害です：<code>xauth</code> がファイルを作り、このメッセージは二度と出ません。動いているか確認するには：</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># localhost:10.0 のような値</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># それからコンピューターで貼り付ける</span>
+</code></pre>
+<p>その同じセッションから、<em>システムのクリップボード</em> をオンにして Navigator を起動します。そのサーバーに接続するたびに X11 を転送するには、あなたのコンピューターの <code>~/.ssh/config</code> に次を追加します：</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>知っておくべきこと：</p>
+<ul>
+<li><strong>セキュリティ。</strong> <code>-Y</code> は、あなたの X セッションをサーバーに委ねます：接続している間、サーバー上のプログラムや、そこで root 権限を持つ誰もが、あなたのキー入力、画面、クリップボードを読めます。信頼できるサーバーでだけ使ってください。単なる <code>-X</code> はサーバーを制限しますが、その制限によって <code>xclip</code> がクリップボードを読めなくなることもあり、貼り付けが動かない場合があります。</li>
+<li><strong>貼り付けには少し遅れがあります。</strong> Navigator で貼り付けるたびにサーバー上で <code>xclip</code> が起動し、ネットワーク越しにあなたのクリップボードを取ってきます。インターネット越しなら数百ミリ秒は普通です。端末の貼り付けキーなら、この往復が要りません。取得に 2 秒より長くかかると、Navigator はあきらめて自分が最後にコピーしたものを貼り付けます。</li>
+<li><strong>切断するとコピーが消えることがあります。</strong> コピーしたテキストは <code>xclip</code> がサーバーから提供し続けているので、ログアウト後も必要なら、ログアウトする前にコンピューターのどこかに貼り付けておいてください。</li>
+</ul>
+<h3 id="tmux-や-screen-の中で">tmux や screen の中で<a class="anchor" href="#tmux-%E3%82%84-screen-%E3%81%AE%E4%B8%AD%E3%81%A7" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> の中では、<code>~/.tmux.conf</code> に次を追加して、tmux が OSC 52 のコピー要求を端末に渡すようにします：</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 転送は、tmux のセッションが転送ありの ssh セッションから開始されていれば、tmux の中でも動きます。それより前に作られたセッションや、新しい接続から再アタッチしたセッションは、古い <code>DISPLAY</code> を保持しています。そこで新しい値で <code>export DISPLAY=...</code> を実行するか、新しい tmux のウィンドウで Navigator を起動してください。</p>
+<p>コピーしたときに端末がゴミを表示する場合は、Navigator を <code>NAVKIT_CLIPBOARD=off nav</code> で起動して、端末経由の方法をオフにできます。</p>
+<h2 id="トラブルシューティング">トラブルシューティング<a class="anchor" href="#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0" aria-hidden="true">§</a></h2>
+<p><strong>コピーしても何も起きない、またはテキストがほかのプログラムに届かない。</strong>
+クリップボードツールがインストールされておらず、端末が Navigator の要求を無視しています。<code>xclip</code> か <code>wl-clipboard</code> をインストールしてください (<a href="#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88">クイックスタート</a>を参照)。</p>
+<p><strong>貼り付けると、ほかのプログラムで今コピーしたものではなく、古いテキストが貼り付けられる。</strong>
+Navigator がデスクトップのクリップボードを読めず、自分が最後にコピーしたものを使いました。クリップボードツールをインストールしてください。Ghostty では <code>clipboard-read = allow</code> を設定することもできます。それまでは、端末の貼り付けキー (Ctrl+Shift+V) を使ってください。</p>
+<p><strong>Shift+Ins で貼り付けられるものが Ctrl+V と違う。</strong>
+端末が Shift+Ins を捕まえて、クリップボードではなく <em>プライマリセレクション</em> (どこかで最後に強調表示したテキスト) を貼り付けました。Ghostty では、上で示したように割り当てを解除してください。xfce4-terminal と GNOME Terminal では Ctrl+V を使ってください。</p>
+<p><strong>キーを押してもまったく何も起きない。</strong>
+おそらく端末かデスクトップがそのキーを取っています。Navigator のソースをチェックアウトしてあれば、実際に何が届いているかを確認できます：</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>キーを押します。何も表示されなければ、端末がそのキーを取っています。<code>q</code> を二回押すと終了します。上に挙げたほかのキーを使うか、自分で割り当ててください (次のセクション)。</p>
+<p><strong>ssh 経由だと、コピーしたテキストがコンピューターに届かない。</strong>
+サーバーにはデスクトップがなく、ローカルの端末が OSC 52 を無視しています。X11 転送 (<code>ssh -Y</code>) を使うか、OSC 52 に対応した端末を使ってください。<a href="#ssh-%E7%B5%8C%E7%94%B1%E3%81%AE%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7">ssh 経由のリモートサーバーで</a>を参照してください。</p>
+<p><strong>ssh 経由だと、貼り付けに少し時間がかかる。</strong>
+X11 転送では、貼り付けるたびにネットワーク越しにクリップボードを取ってきます。コンピューターからのテキストには、端末の貼り付けキー (Ctrl+Shift+V) を使ってください。往復が要りません。</p>
+<p><strong>ある端末では動くのに、別の端末では動かない。</strong>
+それは想定どおりです。<a href="#%E7%AB%AF%E6%9C%AB%E3%81%94%E3%81%A8%E3%81%AE%E6%B3%A8%E6%84%8F">端末ごとの注意</a>でその端末を確認してください。</p>
+<h2 id="キーの変更">キーの変更<a class="anchor" href="#%E3%82%AD%E3%83%BC%E3%81%AE%E5%A4%89%E6%9B%B4" aria-hidden="true">§</a></h2>
+<p>どのキーも、<strong>設定 &gt; 構成 &gt; キー割り当て</strong> または <code>~/.config/navigator/keybindings.ini</code> で自由に変更できます。一つのコマンドに、カンマで区切って複数のキーを割り当てられます：</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>同じ場所では、一つのキーは一つのコマンドにしか属せません。エディターで Ctrl+C をほかの用途に割り当てるには、まず <code>clipboard_copy</code> から外してください。</p>
+<p>Navigator は最初の起動時に、すべての既定値を書き込んだファイルを作り、そこに書かれた内容を保持します。ファイルが既定値の変更より古い場合は、古いキーのままです。キー割り当てダイアログでコマンドを選び、<strong>既定</strong> を押すと新しいキーになります。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>ヘルプ</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>インストール</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>前へ</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>次へ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ja/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>ソースコード</a>
+</footer>
+</body>
+</html>

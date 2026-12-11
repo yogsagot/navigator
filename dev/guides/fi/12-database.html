@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="fi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tietokanta - Navigator</title>
+<meta name="description" content="Se, mitä sovellus muistaa ja mikä ei ole asetus -- historiat, kirjanmerkit, ikkunoiden sijainnit --, on yhdessä SQLite-tiedostossa. Taulu esitellään .nml-tiedostossa mallidokumenttina; generoitu...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/fi/12-database.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/12-database.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/12-database.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/12-database.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/12-database.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/12-database.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/12-database.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/12-database.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/12-database.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/12-database.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/12-database.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/12-database.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/12-database.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/12-database.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/12-database.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/12-database.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/12-database.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/12-database.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/12-database.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/12-database.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/12-database.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/12-database.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/12-database.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/12-database.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/12-database.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/12-database.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/12-database.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/12-database.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/12-database.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/12-database.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/12-database.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/12-database.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/12-database.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/12-database.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/12-database.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/12-database.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/12-database.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/12-database.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/12-database.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/12-database.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/12-database.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/12-database.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/12-database.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/12-database.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/12-database.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/12-database.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/12-database.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/12-database.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/12-database.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/12-database.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/12-database.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/12-database.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/12-database.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/12-database.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/12-database.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/12-database.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/12-database.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/12-database.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/12-database.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/12-database.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/12-database.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/12-database.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/12-database.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/12-database.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Tietokanta</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../fi/index.html"><span class="hot">S</span>isältö</a>
+    <a href="../../../install/index.html"><span class="hot">A</span>sennus</a>
+    <a href="index.html"><span class="hot">O</span>ppaat</a>
+    <a href="../../reference/index.html"><span class="hot">V</span>iite</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>ieli</summary>
+      <ul class="menubox">
+<li><a href="../en/12-database.html" lang="en">English</a></li>
+<li><a href="../lv/12-database.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/12-database.html" lang="ru">Русский</a></li>
+<li><a href="../he/12-database.html" lang="he">עברית</a></li>
+<li><a href="../ar/12-database.html" lang="ar">العربية</a></li>
+<li><a href="../ja/12-database.html" lang="ja">日本語</a></li>
+<li><a href="../zh/12-database.html" lang="zh">中文</a></li>
+<li><a href="../de/12-database.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/12-database.html" lang="fr">Français</a></li>
+<li><a href="../es/12-database.html" lang="es">Español</a></li>
+<li><a href="../pt/12-database.html" lang="pt">Português</a></li>
+<li><a href="../it/12-database.html" lang="it">Italiano</a></li>
+<li><a href="../ko/12-database.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/12-database.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/12-database.html" lang="uk">Українська</a></li>
+<li><a href="../pl/12-database.html" lang="pl">Polski</a></li>
+<li><a href="../tr/12-database.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/12-database.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/12-database.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/12-database.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/12-database.html" lang="th">ไทย</a></li>
+<li><a href="../hi/12-database.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/12-database.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/12-database.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/12-database.html" lang="ur">اردو</a></li>
+<li><a href="../cs/12-database.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/12-database.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/12-database.html" lang="ro">Română</a></li>
+<li><a href="../hu/12-database.html" lang="hu">Magyar</a></li>
+<li><a href="../el/12-database.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/12-database.html" lang="da">Dansk</a></li>
+<li><a href="12-database.html" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="../nb/12-database.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/12-database.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/12-database.html" lang="bg">Български</a></li>
+<li><a href="../hr/12-database.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/12-database.html" lang="sr">Српски</a></li>
+<li><a href="../sl/12-database.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/12-database.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/12-database.html" lang="et">Eesti</a></li>
+<li><a href="../ca/12-database.html" lang="ca">Català</a></li>
+<li><a href="../ms/12-database.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/12-database.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/12-database.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/12-database.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/12-database.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/12-database.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/12-database.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/12-database.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/12-database.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/12-database.html" lang="gl">Galego</a></li>
+<li><a href="../eu/12-database.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/12-database.html" lang="sq">Shqip</a></li>
+<li><a href="../is/12-database.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/12-database.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/12-database.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/12-database.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/12-database.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/12-database.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/12-database.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/12-database.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/12-database.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/12-database.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">K</span>irjasin</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Järjestelmän tasalevyinen kirjasin</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisältö</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisältö">
+    <div class="frame">
+      <p class="caption">Sisältö</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Kehittäjille</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Ohjelmointioppaat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Yleiskatsaus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Tapahtumasilmukka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgetit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktiiviset arvot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Tapahtumat, komennot ja näppäimet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Tyylitiedostot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml-kieli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponentit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Valintaikkunat ja ohjausobjektit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Ikkunat ja valikot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgetit Pythonista</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html" aria-current="page">Tietokanta</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mallin-esittely">Mallin esittely</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kyselyt">Kyselyt</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#transaktiot-ja-raaka-sql">Transaktiot ja raaka SQL</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tiedoston-avaaminen">Tiedoston avaaminen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mallin-muuttaminen-migraatio">Mallin muuttaminen: migraatio</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#testeiss%C3%A4">Testeissä</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Käännökset ja oikealta vasemmalle kirjoitettu teksti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator sisältä päin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Laajennuksen kirjoittaminen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testaus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Kirjastoviite</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Tietokanta</h1>
+<article>
+<p>Se, mitä sovellus muistaa ja mikä ei ole asetus -- historiat, kirjanmerkit, ikkunoiden sijainnit --, on yhdessä
+SQLite-tiedostossa. Taulu esitellään <code>.nml</code>-tiedostossa <em>mallidokumenttina</em>; generoitu luokka on koko API. Kaikki on
+moduulissa <a href="../../reference/navkit/database.html"><code>navkit.database</code></a>.</p>
+<h2 id="mallin-esittely">Mallin esittely<a class="anchor" href="#mallin-esittely" aria-hidden="true">§</a></h2>
+<p>Malli on komponenttihakemisto, jonka <code>.nml</code>-juuri periytyy luokasta
+<a href="../../reference/navkit/database.html#model"><code>Model</code></a>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
+
+<span class="cs">#: A directory the user bookmarked.</span>
+<span class="nc">Bookmark</span><span class="p">(</span><span class="nc">Model</span><span class="p">):</span>
+<span class="w">    </span><span class="na">table</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookmarks"</span>              <span class="c1"># default: the class name in snake_case</span>
+<span class="w">    </span><span class="cs">#: Where it points.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">path</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span>                 <span class="c1"># no default: the type's empty value ("", 0, 0.0, False, b"")</span>
+<span class="w">    </span><span class="cs">#: Shown in the menu.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">label</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">pinned</span><span class="p">:</span><span class="w"> </span><span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">added</span><span class="p">:</span><span class="w"> </span><span class="n">datetime</span> <span class="o">|</span> <span class="kc">None</span>    <span class="c1"># datetime and Path have no empty value: nullable, or give a default</span>
+<span class="w">    </span><span class="kd">unique</span><span class="w"> </span><span class="nv">by_path</span><span class="p">:</span><span class="w"> </span><span class="n">path</span>
+<span class="w">    </span><span class="kd">index</span><span class="w"> </span><span class="nv">by_label</span><span class="p">:</span><span class="w"> </span><span class="n">label</span><span class="p">,</span> <span class="n">pinned</span>
+</code></pre>
+<ul>
+<li>Kenttätyypit: <code>str</code>, <code>int</code>, <code>float</code>, <code>bool</code>, <code>bytes</code>, <code>datetime</code>, <code>Path</code>. <code>| None</code> sallii kentälle NULL-arvon.</li>
+<li>Jokaisella rivillä on kokonaislukuarvoinen <code>id</code>; kenttää ei saa nimetä niin.</li>
+<li><code>unique NAME: columns</code> ja <code>index NAME: columns</code> luovat indeksejä.</li>
+<li><code>dropped: &quot;old_column&quot;</code> on ainoa tapa poistaa sarake.</li>
+<li>Mallidokumentti sisältää vain näitä rivejä: ei lapsia, käsittelijöitä eikä <code>style:</code>- tai <code>keys:</code>-lohkoja.</li>
+</ul>
+<p>Sijoita se rekisteröidyn paketin komponenttihakemistoon (<code>navigator/models/bookmark/bookmark.nml</code>) ja aja build:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+</code></pre>
+<p>Build kirjoittaa tiedoston <code>bookmark_nml.py</code>, jossa ovat luokka, sen kentät ja <code>CREATE TABLE</code> -lauseet. Metodit
+kuuluvat käsin kirjoitettuun puoliskoon, <code>bookmark.py</code>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Bookmark</span><span class="p">(</span><span class="n">Model</span><span class="p">):</span>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">remember</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"Bookmark"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="n">path</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">label</span><span class="p">)</span>
+</code></pre>
+<h2 id="kyselyt">Kyselyt<a class="anchor" href="#kyselyt" aria-hidden="true">§</a></h2>
+<p>Rivejä käytetään luokan kautta. Istuntoa tai yhteyttä ei tarvitse kuljettaa mukana.</p>
+<pre class="code" dir="ltr"><code><span class="n">Bookmark</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Server"</span><span class="p">)</span>      <span class="c1"># inserts; .id filled in</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">)</span>                          <span class="c1"># one row or None</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">order</span><span class="p">(</span><span class="s2">"label"</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>   <span class="c1"># a list of rows</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">label__like</span><span class="o">=</span><span class="s2">"S%"</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">(</span><span class="s2">"path"</span><span class="p">)</span>    <span class="c1"># one column</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">added</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>                 <span class="c1"># None compares with IS</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Srv"</span><span class="p">)</span>          <span class="c1"># insert, or update the row a unique index finds</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span>      <span class="c1"># returns how many rows</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">delete_where</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/tmp"</span><span class="p">)</span>
+
+<span class="n">row</span> <span class="o">=</span> <span class="n">Bookmark</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">)</span>
+<span class="n">row</span><span class="o">.</span><span class="n">label</span> <span class="o">=</span> <span class="s2">"Servers"</span>
+<span class="n">row</span><span class="o">.</span><span class="n">save</span><span class="p">()</span>
+<span class="n">row</span><span class="o">.</span><span class="n">delete</span><span class="p">()</span>
+</code></pre>
+<p><a href="../../reference/navkit/database.html#query"><code>Query</code></a> on muuttumaton, ja se suoritetaan, kun sitä iteroidaan tai siltä
+pyydetään tuloksia: <code>where()</code>, <code>order(&quot;-field&quot;)</code> (alussa oleva <code>-</code> tarkoittaa laskevaa järjestystä), <code>limit()</code>,
+<code>offset()</code>, sitten <code>all()</code>, <code>first()</code>, <code>count()</code>, <code>exists()</code>, <code>values()</code>, <code>update()</code> tai <code>delete()</code>. Ehdot ovat muotoa
+<code>field=value</code> tai <code>field__op=value</code>, ja operaattorit ovat <code>eq ne lt le gt ge like in</code>. Nimet tarkistetaan mallia
+vasten, ja jokainen arvo on parametri.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.build</span><span class="w"> </span><span class="kn">import</span> <span class="n">build</span>
+
+<span class="n">package</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"notes_demo"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"note"</span><span class="p">)</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"import navml</span><span class="se">\n</span><span class="s2">navml.register(__name__)</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"note"</span> <span class="o">/</span> <span class="s2">"note.nml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s1">'''</span><span class="se">\</span>
+<span class="s1">from navkit.database import Model</span>
+
+<span class="s1">#: One note.</span>
+<span class="s1">Note(Model):</span>
+<span class="s1">    table: "notes"</span>
+<span class="s1">    #: What it says.</span>
+<span class="s1">    field title: str</span>
+<span class="s1">    #: Whether it is done.</span>
+<span class="s1">    field done: bool = False</span>
+<span class="s1">    unique by_title: title</span>
+<span class="s1">'''</span><span class="p">)</span>
+<span class="n">build</span><span class="p">([</span><span class="n">package</span><span class="p">])</span>  <span class="c1"># writes note/note_nml.py and note/note.pyi</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">notes_demo.note.note</span><span class="w"> </span><span class="kn">import</span> <span class="n">Note</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"notes.db"</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"milk"</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"bread"</span><span class="p">,</span> <span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"milk"</span><span class="p">,</span> <span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">Note</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">order</span><span class="p">(</span><span class="s2">"title"</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">(</span><span class="s2">"title"</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"bread"</span><span class="p">,</span> <span class="s2">"milk"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">Note</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">()</span>  <span class="c1"># back to an in-memory database</span>
+</code></pre>
+<h2 id="transaktiot-ja-raaka-sql">Transaktiot ja raaka SQL<a class="anchor" href="#transaktiot-ja-raaka-sql" aria-hidden="true">§</a></h2>
+<p>Jokainen lause vahvistetaan (commit) erikseen.
+<a href="../../reference/navkit/database.html#databasetransaction"><code>DATABASE.transaction()</code></a> ryhmittää useita: kaikki tai ei
+mitään, ja sisäkkäisestä tulee tallennuspiste (savepoint).
+<a href="../../reference/navkit/database.html#databaseexecute"><code>DATABASE.execute(sql, params)</code></a> on pakotie sille, mitä kysely ei
+pysty ilmaisemaan.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span>
+
+<span class="k">with</span> <span class="n">DATABASE</span><span class="o">.</span><span class="n">transaction</span><span class="p">():</span>
+    <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">:</span>
+        <span class="n">Bookmark</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="n">path</span><span class="p">)</span>
+    <span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">delete</span><span class="p">()</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="s2">"SELECT path, COUNT(*) FROM bookmarks GROUP BY path"</span><span class="p">)</span><span class="o">.</span><span class="n">fetchall</span><span class="p">()</span>
+</code></pre>
+<p>Kirjoitukset ovat pieniä ja suoritetaan silmukassa. Massatyö siirretään säikeeseen kuten mikä tahansa muu levytyö
+(<a href="02-event-loop.html">Tapahtumasilmukka</a>); yhteys on jaettu säikeiden kesken, ja <code>transaction()</code> pitää lukkoa.</p>
+<h2 id="tiedoston-avaaminen">Tiedoston avaaminen<a class="anchor" href="#tiedoston-avaaminen" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/database.html#database-1"><code>DATABASE</code></a> on ainoa instanssi.
+<a href="../../reference/navkit/database.html#databaseopen"><code>open(path)</code></a> muodostaa yhteyden ja luo tiedoston tarvittaessa;
+ilman argumenttia se avaa <code>:memory:</code>-tietokannan. Mikään muu kuin ohjelman <code>main()</code> ei avaa sitä: Navigator käyttää
+tiedostoa <code>$XDG_STATE_HOME/navigator/navigator.db</code> (muuten <code>~/.local/state/navigator/navigator.db</code>), ja
+<code>nav --database PATH</code> käyttää toista tiedostoa yhden istunnon ajan. Malli, jota käytetään ennen yhtään
+<code>open()</code>-kutsua, saa muistinvaraisen tietokannan.</p>
+<h2 id="mallin-muuttaminen-migraatio">Mallin muuttaminen: migraatio<a class="anchor" href="#mallin-muuttaminen-migraatio" aria-hidden="true">§</a></h2>
+<p>Build tallentaa sormenjäljen jokaisen mallin taulusta. Kun mallia käytetään prosessissa ensimmäisen kerran, sen
+sormenjälkeä verrataan tiedostoon tallennettuun; vain jos ne eroavat, elävä taulu tutkitaan ja päivitetään ajan
+tasalle:</p>
+<ul>
+<li>puuttuva taulu luodaan, uudesta kentästä tulee <code>ADD COLUMN</code>,</li>
+<li>indeksit pudotetaan ja luodaan uudelleen,</li>
+<li>muuttunut saraketyyppi tai <code>dropped:</code>-sarake rakentaa taulun uudelleen ja kopioi rivit,</li>
+<li><strong>sarake, jota malli ei enää mainitse, säilytetään</strong>, jotta vanhempi ohjelma voi yhä käyttää uudempaa tiedostoa.</li>
+</ul>
+<p>Jokaisella kentällä on oletusarvo, ja juuri se pitää vanhemman mallin kirjoittamat rivit kelvollisina. Taulun
+muuttamiseksi siis muokkaa <code>.nml</code>-tiedostoa ja aja build uudelleen: <code>navml build --check</code> ilmoittaa mallista, jonka
+generoitu puolisko on vanhentunut.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Model</span><span class="p">,</span> <span class="n">ddl_for</span><span class="p">,</span> <span class="n">fingerprint</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">model</span><span class="p">(</span><span class="o">*</span><span class="n">fields</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A model class the way the build writes one."""</span>
+    <span class="n">ddl</span> <span class="o">=</span> <span class="n">ddl_for</span><span class="p">(</span><span class="s2">"tasks"</span><span class="p">,</span> <span class="n">fields</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">type</span><span class="p">(</span><span class="s2">"Task"</span><span class="p">,</span> <span class="p">(</span><span class="n">Model</span><span class="p">,),</span> <span class="p">{</span><span class="s2">"__table__"</span><span class="p">:</span> <span class="s2">"tasks"</span><span class="p">,</span> <span class="s2">"__fields__"</span><span class="p">:</span> <span class="n">fields</span><span class="p">,</span>
+                                   <span class="s2">"__ddl__"</span><span class="p">:</span> <span class="n">ddl</span><span class="p">,</span> <span class="s2">"__schema__"</span><span class="p">:</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">ddl</span><span class="p">)})</span>
+
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"tasks.db"</span><span class="p">)</span>
+<span class="n">Old</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="n">Field</span><span class="p">(</span><span class="s2">"title"</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="s2">""</span><span class="p">))</span>
+<span class="n">Old</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"write docs"</span><span class="p">)</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"tasks.db"</span><span class="p">)</span>  <span class="c1"># a later start, with a newer model</span>
+<span class="n">New</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="n">Field</span><span class="p">(</span><span class="s2">"title"</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="s2">""</span><span class="p">),</span> <span class="n">Field</span><span class="p">(</span><span class="s2">"priority"</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">task</span> <span class="o">=</span> <span class="n">New</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"write docs"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">task</span><span class="o">.</span><span class="n">priority</span> <span class="o">==</span> <span class="mi">0</span>  <span class="c1"># the column was added, with its default</span>
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">()</span>
+</code></pre>
+<h2 id="testeissä">Testeissä<a class="anchor" href="#testeiss%C3%A4" aria-hidden="true">§</a></h2>
+<p>Navigatorin testisarja avaa tuoreen <code>:memory:</code>-tietokannan jokaista testiä varten, joten mitään ei päädy levylle eikä
+mikään testi näe toisen rivejä. Testi, joka tarvitsee tiedoston, avaa sellaisen <code>tmp_path</code>-hakemistoon; saman polun
+avaaminen uudelleen toimii uudelleenkäynnistyksen korvikkeena. Laajennuksen testit saavat saman
+<code>navigator.testing.Sandbox</code>-luokasta (<a href="16-testing.html">Testaus</a>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../fi/index.html" data-key="F1"><span class="key">1</span>Ohje</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Asennus</a>
+<a href="11-widgets-from-python.html" data-key="F3" rel="previous"><span class="key">3</span>Edellinen</a>
+<a href="13-i18n.html" data-key="F4" rel="next"><span class="key">4</span>Seuraava</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/fi/12-database.md" data-key="F8" rel="noopener"><span class="key">8</span>Lähdekoodi</a>
+</footer>
+</body>
+</html>

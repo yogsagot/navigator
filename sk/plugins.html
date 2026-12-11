@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="sk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásuvné moduly - Navigator</title>
+<meta name="description" content="Zásuvný modul je kód, ktorý napísal niekto iný ako autori Navigatora a ktorý Navigator načíta pri spustení. Zásuvný modul môže pridať príkazy, položky ponúk, okná, nastavenia, stĺpce panelov,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Zásuvné moduly</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">O</span>bsah</a>
+    <a href="../install/index.html"><span class="hot">I</span>nštalácia</a>
+    <a href="../dev/guides/sk/index.html"><span class="hot">P</span>ríručky</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="plugins.html" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové písmo s pevnou šírkou</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Pomocník Navigatora</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Súbory a adresáre</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panely</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operácie so súbormi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archívy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Porovnávanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Stromy adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Iné miesta než disk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Práca ako root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Pripojenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Prezeranie a úprava súborov</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Prehliadač</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrá</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Práca s Navigatorom</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Príkazový riadok a konzola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Spustenie Navigatora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okná</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialógové okná</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopírovanie a vkladanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Nastavenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klávesy a farby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Používateľská ponuka a asociácie súborov</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Zásuvné moduly</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#kam-z%C3%A1suvn%C3%A9-moduly-prid%C3%A1vaj%C3%BA-do-pon%C3%BAk">Kam zásuvné moduly pridávajú do ponúk</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#vlastn%C3%A9-z%C3%A1suvn%C3%A9-moduly-navigatora">Vlastné zásuvné moduly Navigatora</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#okno-z%C3%A1suvn%C3%A9-moduly">Okno Zásuvné moduly</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#ke%C4%8F-z%C3%A1suvn%C3%BD-modul-zlyh%C3%A1">Keď zásuvný modul zlyhá</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#katal%C3%B3g">Katalóg</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#in%C5%A1tal%C3%A1cia-zo-s%C3%BAboru">Inštalácia zo súboru</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#z-pr%C3%ADkazov%C3%A9ho-riadka">Z príkazového riadka</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#kde-s%C3%BA-z%C3%A1suvn%C3%A9-moduly-ulo%C5%BEen%C3%A9">Kde sú zásuvné moduly uložené</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Nástroje</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulačka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Nástroje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Hra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Pomoc k pomoci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Zásuvné moduly</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Jazykové servery</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Klient API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Klient IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Náhľad vedľa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Služby</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Veľkosti adresárov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Zoznam procesov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Šifrovanie</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Zásuvné moduly</h1>
+<article>
+<p>Zásuvný modul je kód, ktorý napísal niekto iný ako autori Navigatora a ktorý Navigator načíta pri spustení. Zásuvný
+modul môže pridať príkazy, položky ponúk, okná, nastavenia, stĺpce panelov, pripojenia a formáty archívov, alebo
+odmietnuť operáciu (zásuvný modul môže napríklad zabrániť zmazaniu určitých súborov). Zásuvné moduly nie sú súčasťou
+DOS Navigatora, ktorý žiadne nemal.</p>
+<p><strong>Zásuvný modul beží s vašimi právami</strong>: môže čítať a meniť všetko, čo môžete vy. Inštalujte zásuvné moduly z
+katalógu, ktorého moduly niekto prečítal, alebo od ľudí, ktorým dôverujete.</p>
+<p>Každá zmena zásuvných modulov sa prejaví pri ďalšom spustení Navigatora. Navigator nikdy nenačíta ani neuvoľní
+zásuvný modul, kým beží.</p>
+<h2 id="kam-zásuvné-moduly-pridávajú-do-ponúk">Kam zásuvné moduly pridávajú do ponúk<a class="anchor" href="#kam-z%C3%A1suvn%C3%A9-moduly-prid%C3%A1vaj%C3%BA-do-pon%C3%BAk" aria-hidden="true">§</a></h2>
+<p>Zásuvné moduly ponuky Navigatora nepredlžujú. Hra je v <code>≡ &gt; Hry</code>, ktoré nahradí položku <em>Hra</em>, len čo je
+nainštalovaný herný zásuvný modul, pričom vlastná hra Navigatora je prvá. Čo zásuvný modul pridá do inej ponuky, je v
+podponuke <em>Zásuvné moduly</em> tej ponuky (<code>Nástroje &gt; Zásuvné moduly</code>, <code>Disk &gt; Zásuvné moduly</code>), rovnako ako to, čo pridá
+do ponuky pravého tlačidla, je v podponuke <em>Zásuvné moduly</em> tej ponuky. Každá sa objaví, len keď do nej nejaký
+zásuvný modul niečo vložil.</p>
+<p>Funkcia, ktorá bola súčasťou Navigatora, kým sa nestala jedným z <a href="#vlastn%C3%A9-z%C3%A1suvn%C3%A9-moduly-navigatora">vlastných zásuvných modulov Navigatora</a>, si
+zachováva svoje staré miesto: <em>Súbor &gt; Projekty</em>, <em>Súbor &gt; Kódovanie &gt; Šifrovanie</em>, <em>Editor &gt; Možnosti &gt; Náhľad vedľa</em>, <em>Editor &gt; Jazykový server</em>, <em>Disk &gt; Veľkosti adresárov</em> a
+položky <em>Nástroje &gt; Pripojenie</em> a <em>Nástroje &gt; Vzdialený shell</em>.</p>
+<h2 id="vlastné-zásuvné-moduly-navigatora">Vlastné zásuvné moduly Navigatora<a class="anchor" href="#vlastn%C3%A9-z%C3%A1suvn%C3%A9-moduly-navigatora" aria-hidden="true">§</a></h2>
+<p>Aj tieto zásuvné moduly píšu autori Navigatora, ale nie sú súčasťou balíkov Navigatora: nainštalujte ich z
+<a href="#katal%C3%B3g">katalógu</a> alebo príkazom <code>nav plugin install ID</code>. Po inštalácii je jeho príručka uvedená pod <em>Zásuvné
+moduly</em> na konci obsahu Pomocníka.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zásuvný modul</th>
+<th>Čo pridáva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>Servery FTP a FTPS, zdieľané priečinky Windows a Samba, Amazon S3 a kompatibilné úložiská a každé vzdialené úložisko, ktoré pozná rclone</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Kontajnery Docker a Podman, zariadenia s Androidom cez adb, pody Kubernetes</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument a ďalšie zobrazené klávesom <kbd>F3</kbd> ako stránka</td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Súbor &gt; Kódovanie &gt; Šifrovanie</em>, pomocou GnuPG alebo age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Disk &gt; Veľkosti adresárov</em>: čo zaberá miesto pod adresárom</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Editor &gt; Možnosti &gt; Náhľad vedľa</em>: Zobraziť text Markdown alebo HTML vykreslený vedľa neho</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Editor &gt; Jazykový server</em>: Otvoriť text na jazykovom serveri, ktorý preň určuje lsp.ini</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Nástroje &gt; Zásuvné moduly &gt; Klient API</em>: požiadavky HTTP odosielané a uchovávané tak ako v Bruno, s prostrediami a históriou; import z Postmanu, OpenAPI a cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Nástroje &gt; Zásuvné moduly &gt; Klient IRC</em>: IRC tak, ako ním hovorí mIRC, karta pre každý kanál a súkromný rozhovor, so záznamami a prenosmi súborov cez DCC</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Súbor &gt; Projekty</em>: strom priečinka vedľa editora, jeho súbory na kartách</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>Zoznam procesov a monitor systému; služby systému</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>Log, commity a vetvy gitu; stavové písmená pre git, Mercurial, Subversion a Jujutsu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ostatné uvádza katalóg: zálohy, snímky, trezory, štítky, fotografie, hudba, nástroje na PDF, hudobný prehrávač, úlohy
+cronu, webové zdieľanie, asistent a hry.</p>
+<h2 id="okno-zásuvné-moduly">Okno Zásuvné moduly<a class="anchor" href="#okno-z%C3%A1suvn%C3%A9-moduly" aria-hidden="true">§</a></h2>
+<p><code>Možnosti &gt; Zásuvné moduly</code> uvádza každý zásuvný modul s jeho verziou a stavom:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stav</th>
+<th>Čo znamená</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Beží</td>
+<td>Načítaný a funkčný</td>
+</tr>
+<tr>
+<td>Vyp.</td>
+<td>Zakázaný; Navigator ho nenačítava</td>
+</tr>
+<tr>
+<td>Zlyhalo</td>
+<td>Pri načítaní alebo spúšťaní vyvolal chybu a bol vynechaný. Riadky pod zoznamom najprv hovoria prečo; <a href="#ke%C4%8F-z%C3%A1suvn%C3%BD-modul-zlyh%C3%A1"><code>Prečo</code></a> ukáže celú správu</td>
+</tr>
+<tr>
+<td>Pre iný Navigator</td>
+<td>Bol napísaný pre inú verziu Navigatora alebo jeho rozhrania pre zásuvné moduly a nenačíta sa</td>
+</tr>
+<tr>
+<td>Zapnutý po reštarte, Vypnutý po reštarte, Odstránený po reštarte, <em>verzia</em> po reštarte</td>
+<td>Zmena, ktorá čaká na ďalšie spustenie Navigatora</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Riadky pod zoznamom sa týkajú zásuvného modulu pod kurzorom: prečo zlyhal alebo je vynechaný, ak áno, potom jeho
+popis, kategória a štítky, a potom odkiaľ pochádza: nainštalovaný Navigatorom, nainštalovaný pomocou pip, alebo
+adresár v <code>plugins/</code> vedľa <code>navigator.ini</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tlačidlo</th>
+<th>Čo robí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Povoliť, Zakázať</td>
+<td>Zapne alebo vypne zásuvný modul od ďalšieho spustenia. Zapisuje sa to do <code>navigator.ini</code>, pod <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Odstrániť</td>
+<td>Odstráni zásuvný modul, ktorý nainštaloval Navigator, a opýta sa, či odstrániť aj jeho nastavenia, jeho tabuľky v databáze a jeho súbory. Modul nainštalovaný pomocou pip sa odstraňuje pomocou pip; modul v <code>plugins/</code> zmazaním jeho adresára</td>
+</tr>
+<tr>
+<td>Inštalovať</td>
+<td>Nainštaluje zásuvný modul zo súboru alebo z adresy (pozri nižšie)</td>
+</tr>
+<tr>
+<td>Katalóg</td>
+<td>Otvorí <a href="#katal%C3%B3g">katalóg</a></td>
+</tr>
+<tr>
+<td>Nastaviť</td>
+<td>Otvorí stránku zásuvného modulu v <code>Možnosti &gt; Nastavenia</code>, pri bežiacom module, ktorý ju má</td>
+</tr>
+<tr>
+<td>Prečo</td>
+<td>Pri module, ktorý zlyhal alebo je vynechaný: <a href="#ke%C4%8F-z%C3%A1suvn%C3%BD-modul-zlyh%C3%A1">prečo</a>, celé</td>
+</tr>
+<tr>
+<td>Reštartovať</td>
+<td>Znova spustí Navigator a ponechá okná na pracovnej ploche, aby sa zmeny prejavili. Na neuložené texty a prácu na pozadí sa pýta rovnako ako pri ukončení</td>
+</tr>
+<tr>
+<td>Zavrieť</td>
+<td>Zavrie okno. Čo tlačidlá urobili, zostáva</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="keď-zásuvný-modul-zlyhá">Keď zásuvný modul zlyhá<a class="anchor" href="#ke%C4%8F-z%C3%A1suvn%C3%BD-modul-zlyh%C3%A1" aria-hidden="true">§</a></h2>
+<p><code>Prečo</code> otvorí okno s dôvodom, prečo zásuvný modul zlyhal, a pod ním správu, ktorú Navigator zapísal do <code>errors.log</code>
+(vedľa svojej databázy), keď modul vyvolal chybu pri importe, registrácii alebo spustení: chybu a riadky kódu, z
+ktorých pochádza, posledný riadok je chyba samotná. <code>Kopírovať</code> vloží dôvod a správu do schránky, aby ste ich mohli
+poslať tomu, kto zásuvný modul udržiava. Modul vynechaný skôr, ako bežal akýkoľvek jeho kód (jeho <code>plugin.toml</code> sa
+nedalo prečítať, alebo je pre iný Navigator), nemá žiadnu správu: dôvod je všetko, čo existuje.</p>
+<p>Časté dôvody:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Dôvod</th>
+<th>Čo robiť</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>Zásuvný modul potrebuje knižnicu, ktorá nie je nainštalovaná. Nainštalujte ho znova z katalógu, ktorý nainštaluje, čo potrebuje, alebo nainštalujte knižnicu</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Vstupný bod menuje balík, ktorý Python nenájde: zásuvný modul odstránený pomocou pip, ale nie úplne. Nainštalujte ho znova alebo ho odstráňte pomocou pip</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>Dva zásuvné moduly majú rovnaké id; načíta sa ten nájdený ako prvý a druhý sa vynechá</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="katalóg">Katalóg<a class="anchor" href="#katal%C3%B3g" aria-hidden="true">§</a></h2>
+<p><code>Katalóg</code> prečíta index zásuvných modulov, zoznam modulov, ktoré správcovia Navigatora prečítali, a zobrazí ich v
+mriežke takej veľkej, ako obrazovka dovolí. Píšte do <code>Hľadať</code> (alebo jednoducho do mriežky), aby ste ponechali moduly,
+ktoré majú každé napísané slovo vo svojom názve, popise alebo štítkoch. <code>Kategória</code> ponechá moduly jedného druhu:
+súbory a disky, prehliadače a dokumenty, vývoj, systém, multimédiá, produktivita, AI, hry, alebo všetky. Každý riadok
+ukazuje:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stĺpec</th>
+<th>Čo ukazuje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stav</td>
+<td><em>Nainštalované</em>, <em>Aktualizácia</em> (vyšla novšia verzia než vaša), <em>Nedostupné</em> (žiadna verzia nevyhovuje tomuto Navigatoru, Pythonu alebo počítaču), alebo nič: nenainštalované</td>
+</tr>
+<tr>
+<td>Doplnok, Názov</td>
+<td>Id zásuvného modulu a jeho názov</td>
+</tr>
+<tr>
+<td>Kategória</td>
+<td>Aký druh zásuvného modulu to je (na dosť širokej obrazovke; inak sa zobrazí pod mriežkou)</td>
+</tr>
+<tr>
+<td>Najnovšia</td>
+<td>Jeho najnovšia verzia, ktorá vyhovuje tomuto Navigatoru, Pythonu a počítaču</td>
+</tr>
+<tr>
+<td>Nainštalované</td>
+<td>Verzia, ktorú máte, ak nejakú</td>
+</tr>
+<tr>
+<td>Popis</td>
+<td>Čo robí (na dosť širokej obrazovke; inak sa zobrazí pod mriežkou)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Nainštalované moduly sa kreslia zvýrazňovacou farbou zoznamu, aktualizácie tučne a nedostupné bledo. Kliknutím na
+názov stĺpca podľa neho zoradíte, ďalším kliknutím poradie obrátite. Riadok nad mriežkou počíta uvedené moduly, koľko
+je nainštalovaných a koľko má aktualizáciu. Pod mriežkou je popis modulu pod kurzorom, jeho kategória a štítky a čo z
+neho je nainštalované.</p>
+<p>Tlačidlo vedľa hovorí, čo urobí: <code>Nainštalovať</code> nainštaluje najnovšiu vhodnú verziu, <code>Aktualizovať</code> ňou nahradí vašu
+verziu, a keď máte najnovšiu, má nápis <code>Nainštalované</code> (a nič nerobí). Dvojité kliknutie na riadok alebo Enter na ňom
+urobí to isté. Katalóg zostane otvorený a jeho riadok sa zmení na <em>Nainštalované</em>, takže môžete pokračovať ďalším
+modulom. <code>Aktualizovať všetko</code> hore aktualizuje každý modul, ktorý má aktualizáciu, jeden po druhom pod ukazovateľom
+priebehu; <code>Zrušiť</code> zastaví, len čo je inštalovaný modul hotový, a modul, ktorý zlyhá, je uvedený na konci, zatiaľ čo
+ostatné sa aj tak aktualizujú. Čo je nainštalované, beží od ďalšieho spustenia Navigatora: zatvorením katalógu sa
+vrátite do okna Zásuvné moduly, kde to zariadi <code>Reštartovať</code>.</p>
+<p>Každý zásuvný modul a každá knižnica, ktorú potrebuje, sa stiahne a overí proti kontrolnému súčtu, ktorý uvádza index;
+súbor, ktorý sa líši, je odmietnutý. Index je podpísaný a Navigator podpis overuje, ak je nainštalovaný <code>gpg</code>. Keď
+riadok dole v katalógu hovorí, že index nie je overený, Navigator ho nemohol overiť a spolieha sa na zabezpečené
+pripojenie a kontrolné súčty.</p>
+<h2 id="inštalácia-zo-súboru">Inštalácia zo súboru<a class="anchor" href="#in%C5%A1tal%C3%A1cia-zo-s%C3%BAboru" aria-hidden="true">§</a></h2>
+<p><code>Inštalovať</code> sa opýta na wheel zásuvného modulu (súbor <code>.whl</code>), <code>.zip</code> jeho balíka alebo adresu <code>https://</code> jedného z
+nich. Zásuvný modul nainštalovaný týmto spôsobom nikto nepreveril, preto sa Navigator pred inštaláciou opýta.</p>
+<h2 id="z-príkazového-riadka">Z príkazového riadka<a class="anchor" href="#z-pr%C3%ADkazov%C3%A9ho-riadka" aria-hidden="true">§</a></h2>
+<p>Príkaz <code>nav plugin</code> robí to isté bez otvorenia Navigatora:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    každý zásuvný modul a jeho stav
+nav plugin search WORDS            moduly z katalógu s týmito slovami (--category ID: jedného druhu)
+nav plugin install NAME            modul z katalógu (NAME==VERSION pre jednu verziu)
+nav plugin install FILE.whl        modul zo súboru alebo z adresy https://, po opýtaní
+nav plugin update                  novšie verzie toho, čo nainštaloval katalóg
+nav plugin disable NAME            a enable
+nav plugin remove NAME             --purge odstráni aj jeho nastavenia, tabuľky a súbory
+nav plugin info NAME               čo modul hovorí sám o sebe a kde je
+</code></pre>
+<p><code>nav --no-plugins</code> spustí Navigator bez akéhokoľvek zásuvného modulu, čo pomôže, keď zásuvný modul bráni Navigatoru v
+práci.</p>
+<h2 id="kde-sú-zásuvné-moduly-uložené">Kde sú zásuvné moduly uložené<a class="anchor" href="#kde-s%C3%BA-z%C3%A1suvn%C3%A9-moduly-ulo%C5%BEen%C3%A9" aria-hidden="true">§</a></h2>
+<p>Navigator ukladá zásuvné moduly, ktoré inštaluje, do <code>~/.local/share/navigator/plugins/</code> (pod <code>$XDG_DATA_HOME</code>, ak je
+nastavená) a vlastné súbory zásuvného modulu do <code>~/.local/share/navigator/plugin-data/</code>. Navigator nenačíta žiadny
+zásuvný modul z adresára, ktorý môže meniť iný používateľ. Stránky Pomocníka zásuvného modulu sú uvedené na stránke
+obsahu tohto Pomocníka pod <em>Zásuvné moduly</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Inštalácia</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Predchádzajúca</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Nasledujúca</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sk/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

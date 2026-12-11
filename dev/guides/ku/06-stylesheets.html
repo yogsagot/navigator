@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ku" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelên şêwazan - Navigator</title>
+<meta name="description" content="Reng qet di kodê de nayên nivîsandin. Widgetek bi self.style an self.part_style(...) xêz dike, û pelê şêwazan (stylesheet) .nss dibêje ew çi ne. Ziman di şiklê xwe de CSS e: hilbijêr (selector),...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ku/06-stylesheets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/06-stylesheets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/06-stylesheets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/06-stylesheets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/06-stylesheets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/06-stylesheets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/06-stylesheets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/06-stylesheets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/06-stylesheets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/06-stylesheets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/06-stylesheets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/06-stylesheets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/06-stylesheets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/06-stylesheets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/06-stylesheets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/06-stylesheets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/06-stylesheets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/06-stylesheets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/06-stylesheets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/06-stylesheets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/06-stylesheets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/06-stylesheets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/06-stylesheets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/06-stylesheets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/06-stylesheets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/06-stylesheets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/06-stylesheets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/06-stylesheets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/06-stylesheets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/06-stylesheets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/06-stylesheets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/06-stylesheets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/06-stylesheets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/06-stylesheets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/06-stylesheets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/06-stylesheets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/06-stylesheets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/06-stylesheets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/06-stylesheets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/06-stylesheets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/06-stylesheets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/06-stylesheets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/06-stylesheets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/06-stylesheets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/06-stylesheets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/06-stylesheets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/06-stylesheets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/06-stylesheets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/06-stylesheets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/06-stylesheets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/06-stylesheets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/06-stylesheets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/06-stylesheets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/06-stylesheets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/06-stylesheets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/06-stylesheets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/06-stylesheets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/06-stylesheets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/06-stylesheets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/06-stylesheets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/06-stylesheets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/06-stylesheets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/06-stylesheets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/06-stylesheets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Pelên şêwazan</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ku/index.html"><span class="hot">N</span>averok</a>
+    <a href="../../../install/index.html"><span class="hot">S</span>azkirin</a>
+    <a href="index.html"><span class="hot">R</span>êber</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferans</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Z</span>iman</summary>
+      <ul class="menubox">
+<li><a href="../en/06-stylesheets.html" lang="en">English</a></li>
+<li><a href="../lv/06-stylesheets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/06-stylesheets.html" lang="ru">Русский</a></li>
+<li><a href="../he/06-stylesheets.html" lang="he">עברית</a></li>
+<li><a href="../ar/06-stylesheets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/06-stylesheets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/06-stylesheets.html" lang="zh">中文</a></li>
+<li><a href="../de/06-stylesheets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/06-stylesheets.html" lang="fr">Français</a></li>
+<li><a href="../es/06-stylesheets.html" lang="es">Español</a></li>
+<li><a href="../pt/06-stylesheets.html" lang="pt">Português</a></li>
+<li><a href="../it/06-stylesheets.html" lang="it">Italiano</a></li>
+<li><a href="../ko/06-stylesheets.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/06-stylesheets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/06-stylesheets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/06-stylesheets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/06-stylesheets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/06-stylesheets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/06-stylesheets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/06-stylesheets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/06-stylesheets.html" lang="th">ไทย</a></li>
+<li><a href="../hi/06-stylesheets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/06-stylesheets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/06-stylesheets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/06-stylesheets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/06-stylesheets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/06-stylesheets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/06-stylesheets.html" lang="ro">Română</a></li>
+<li><a href="../hu/06-stylesheets.html" lang="hu">Magyar</a></li>
+<li><a href="../el/06-stylesheets.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/06-stylesheets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/06-stylesheets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/06-stylesheets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/06-stylesheets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/06-stylesheets.html" lang="bg">Български</a></li>
+<li><a href="../hr/06-stylesheets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/06-stylesheets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/06-stylesheets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/06-stylesheets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/06-stylesheets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/06-stylesheets.html" lang="ca">Català</a></li>
+<li><a href="../ms/06-stylesheets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/06-stylesheets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/06-stylesheets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/06-stylesheets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/06-stylesheets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/06-stylesheets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/06-stylesheets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/06-stylesheets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/06-stylesheets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/06-stylesheets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/06-stylesheets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/06-stylesheets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/06-stylesheets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/06-stylesheets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/06-stylesheets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/06-stylesheets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/06-stylesheets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/06-stylesheets.html" lang="mn">Монгол</a></li>
+<li><a href="06-stylesheets.html" lang="ku" aria-current="true">Kurdî</a></li>
+<li><a href="../ne/06-stylesheets.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/06-stylesheets.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/06-stylesheets.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fonta pergalê ya bi firehiya sabît</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Naverok</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Naverok">
+    <div class="frame">
+      <p class="caption">Naverok</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Ji bo pêşdebiran</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Rêberên bernamesaziyê</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Nêrîna giştî</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Xeleka bûyeran</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Nirxên reaktîf</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Bûyer, ferman û bişkojk</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html" aria-current="page">Pelên şêwazan</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pelek">Pelek</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hilbij%C3%AAr">Hilbijêr</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kaskad">Kaskad</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#be%C5%9F">Beş</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#taybetmendiy%C3%AAn-%C5%9F%C3%AAwaz%C3%AA">Taybetmendiyên şêwazê</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#di-n%C3%AE%C5%9Fankirin%C3%AA-de">Di nîşankirinê de</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#barkirina-pel%C3%AAn-%C5%9F%C3%AAwazan-%C3%BB-temayan">Barkirina pelên şêwazan û temayan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Zimanê .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Pêkhate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Diyalog û kontrol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Pace û menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widget ji Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Danegeh</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Werger û nivîsa ji rastê ber bi çepê</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator ji hundir ve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Nivîsandina pêvekekê</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Ceribandin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Referansa pirtûkxaneyê</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ku" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Pelên şêwazan</h1>
+<article>
+<p>Reng qet di kodê de nayên nivîsandin. Widgetek bi <code>self.style</code> an <code>self.part_style(...)</code> xêz dike, û pelê şêwazan
+(stylesheet) <code>.nss</code> dibêje ew çi ne. Ziman di şiklê xwe de CSS e: hilbijêr (selector), kevanên qemitî, kaskadeke li
+gorî taybetbûnê (specificity).</p>
+<h2 id="pelek">Pelek<a class="anchor" href="#pelek" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="cm">/* Variables first; a theme redefines them. */</span>
+<span class="nv">$surface</span><span class="p">:</span><span class="w"> </span><span class="nb">blue</span><span class="p">;</span>
+<span class="nv">$accent</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="p">;</span>
+
+<span class="nt">Panel</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$surface</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:focused</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:active::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Dialog</span><span class="w"> </span><span class="nt">Button</span><span class="nc">.default</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">white</span><span class="w"> </span><span class="p">}</span>
+<span class="nl">#clock</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">MenuBar</span><span class="o">,</span><span class="w"> </span><span class="nt">KeyBar</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+</code></pre>
+<p>Danezan qadên <a href="../../reference/navkit/style.html#style"><code>Style</code></a> in -- <code>fg</code>, <code>bg</code>, <code>bold</code>, <code>dim</code>, <code>italic</code>,
+<code>underline</code>, <code>reverse</code>, <code>strike</code> -- an taybetmendiyeke (property) ku widgetek diyar dike (li jêr). Nirx literal in:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Cure</th>
+<th>Nivîsandin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rengê bi nav</td>
+<td><code>black</code> ... <code>light_gray</code>, <code>dark_gray</code> ... <code>white</code> (şazdeh navên VGA)</td>
+</tr>
+<tr>
+<td>indeksa paletê</td>
+<td><code>0</code> heta <code>255</code></td>
+</tr>
+<tr>
+<td>rengê rastîn (true colour)</td>
+<td><code>#0088ff</code>, <code>rgb(0, 136, 255)</code></td>
+</tr>
+<tr>
+<td>yê termînalê bi xwe</td>
+<td><code>default</code> (li ser <code>fg</code> û <code>bg</code>)</td>
+</tr>
+<tr>
+<td>ala</td>
+<td><code>true</code>, <code>false</code></td>
+</tr>
+<tr>
+<td>guhêrbar</td>
+<td><code>$name</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Taybetmendiyeke nenas, nirxeke ku nayê xwendin an guhêrbareke nediyarkirî xeletiyek e ku rêzê bi nav dike.</p>
+<h2 id="hilbijêr">Hilbijêr<a class="anchor" href="#hilbij%C3%AAr" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Hilbijêr</th>
+<th>Li çi tê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Panel</code></td>
+<td>widgeta ku navê class-a wê, an yê class-eke wê ya bingehîn, <code>Panel</code> e</td>
+</tr>
+<tr>
+<td><code>.default</code></td>
+<td>widgeta ku ew class di <code>classes</code> a wê de heye</td>
+</tr>
+<tr>
+<td><code>:focused</code></td>
+<td>widgeta ku atrîbuta wê ya bi wî navî rast e (<code>focused</code>, <code>focus_within</code>, <code>hovered</code>, <code>inert</code>, an her atrîbuteke reaktîf a te)</td>
+</tr>
+<tr>
+<td><code>:not(.hidden)</code></td>
+<td>neyîniya hilbijêreke hevedudanî (compound)</td>
+</tr>
+<tr>
+<td><code>#clock</code></td>
+<td>widgeta ku <code>name</code> a wê <code>clock</code> e</td>
+</tr>
+<tr>
+<td><code>Panel::row</code></td>
+<td><em>beşek</em> ku widget xêz dike, ne widgetek</td>
+</tr>
+<tr>
+<td><code>Dialog Button</code>, <code>Dialog &gt; Button</code></td>
+<td>nevî (descendant), zarok</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Taybetbûn ya CSS-ê ye: nav, paşê class û rewş, paşê cure. Di wekheviyê de qaîdeya ku paşê hatiye barkirin bi ser
+dikeve. <code>!important</code> tune.</p>
+<p><code>#name</code> li <a href="../../reference/navkit/widget.html#widgetname"><code>Widget.name</code></a> a reaktîf tê, ne li <code>id</code> a nîşankirinê.
+Widgeta ku qaîdeyek wê bi nav dike di nîşankirina xwe de <code>name: &quot;clock&quot;</code> hewce dike.</p>
+<h2 id="kaskad">Kaskad<a class="anchor" href="#kaskad" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetstyle"><code>style</code></a> a widgetekê nirxeke hesabkirî (computed) ye, bi vê rêzê:</p>
+<ol>
+<li>şêwaza dêûbav (her qada <code>Style</code> tê mîraskirin),</li>
+<li>qaîdeyên ku lê tên,</li>
+<li><a href="../../reference/navkit/widget.html#widgetinline_style"><code>inline_style</code></a> a widgetê bi xwe.</li>
+</ol>
+<p>Widgeta ku pelê şêwazan li ser wê tiştekî nabêje wekî konteynera xwe xuya dike. Nirx ji <code>style</code> re nayê dayîn; şêwaza
+widgetekê tenê bi şêwaza wê ya inline, an bi nîşankirina wê bi class-ekê, biguherîne:</p>
+<pre class="code" dir="ltr"><code><span class="n">widget</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"bg: red"</span><span class="p">)</span>        <span class="c1"># overlays one property, keeps the rest</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">inline_style</span> <span class="o">=</span> <span class="s2">"fg: white; bold: true"</span>  <span class="c1"># replaces the inline style</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">add_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>          <span class="c1"># matches .warning rules</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">remove_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>
+</code></pre>
+<p>Tenê atrîbutên reaktîf şêwazê nû dikin: <code>:state</code> ku atrîbuteke asayî dixwîne carekê li hev tê û careke din qet na.</p>
+<h2 id="beş">Beş<a class="anchor" href="#be%C5%9F" aria-hidden="true">§</a></h2>
+<p>Tiştê ku widgetek xêz dike û ne widgeteke wê ya xwe ye -- rêzên lîsteyekê, sernavê çarçoveyekê -- beşek e. Widget
+beşên xwe diyar dike û gava xêz dike rewşên wan dide.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.style</span><span class="w"> </span><span class="kn">import</span> <span class="n">BLUE</span><span class="p">,</span> <span class="n">CYAN</span><span class="p">,</span> <span class="n">WHITE</span><span class="p">,</span> <span class="n">YELLOW</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Names</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"row"</span><span class="p">,)</span>
+    <span class="n">items</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+    <span class="n">cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">items</span><span class="p">[:</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">]):</span>
+            <span class="n">style</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="n">y</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="n">name</span><span class="o">.</span><span class="n">rsplit</span><span class="p">(</span><span class="s2">"."</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="o">-</span><span class="mi">1</span><span class="p">]])</span>
+            <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span><span class="o">.</span><span class="n">ljust</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">),</span> <span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+
+<span class="n">sheet</span> <span class="o">=</span> <span class="n">parse</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">Names { fg: white; bg: blue }</span>
+<span class="s2">Names::row.py { fg: yellow }</span>
+<span class="s2">Names::row:selected { bg: cyan }</span>
+<span class="s2">"""</span><span class="p">)</span>
+<span class="n">names</span> <span class="o">=</span> <span class="n">Names</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">sheet</span><span class="p">)</span>  <span class="c1"># attaching it to an application gives it the sheet</span>
+<span class="n">names</span><span class="o">.</span><span class="n">items</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"setup.py"</span><span class="p">,</span> <span class="s2">"README.md"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">WHITE</span> <span class="ow">and</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">BLUE</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">CYAN</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">YELLOW</span>
+</code></pre>
+<ul>
+<li><code>part_style(part, *, classes=(), **states)</code> class û rewşên beşê digire; tenê rewşên rast (truthy) tên hesibandin.</li>
+<li>Beşek ji şêwaza widgetê bi xwe mîras digire; rewş an class-eke widgetê bi xwe dikare beşekê teng bike:
+<code>Panel:active::row</code>, <code>EditWindow.modified::title</code>.</li>
+<li>Navê beşekê ku widget di <code>parts</code> de nanivîse di xêzkirina yekem de îstîsnayekê davêje.</li>
+<li>Beşekê carekê ji bo her rêzê an çarçoveyê çareser bike, ne ji bo her şaneyê.</li>
+</ul>
+<h2 id="taybetmendiyên-şêwazê">Taybetmendiyên şêwazê<a class="anchor" href="#taybetmendiy%C3%AAn-%C5%9F%C3%AAwaz%C3%AA" aria-hidden="true">§</a></h2>
+<p>Mîhengek ku ne reng e -- sînorek, komek tîpan -- <a href="../../reference/navkit/stylesheet.html#styleproperty"><code>StyleProperty</code></a>
+ye ku li ser widgeta ku wê dixwîne tê diyarkirin. Nirxa standard cureyê dide; <code>values</code> peyveke sereke (keyword) bi
+ferhengokekê sînor dike. Ev nayên mîraskirin.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">StyleProperty</span><span class="p">,</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Meter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">meter_marks</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="s2">"hashes"</span><span class="p">))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">mark</span> <span class="o">=</span> <span class="s2">"#"</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span> <span class="k">else</span> <span class="s2">"█"</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">mark</span> <span class="o">*</span> <span class="mi">5</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="n">meter</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"cpu"</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">meter</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">parse</span><span class="p">(</span><span class="s2">"#cpu { meter_marks: hashes }"</span><span class="p">))</span>
+<span class="k">assert</span> <span class="n">meter</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span>
+
+<span class="n">other</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">()</span>
+<span class="n">other</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"meter_marks: blocks"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">other</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"blocks"</span>
+</code></pre>
+<p>Xwendina taybetmendiyeke şêwazê bersiva kaskadê dide; dayîna nirxekê jê re îstîsnayekê davêje. Pelê şêwazan ê ku
+taybetmendiyekê bi nav dike ku tu widgeteke importkirî wê diyar nake tê redkirin, ji ber vê <strong>pelê şêwazan piştî
+import kirina widgetên ku ew şêwaz dike tê parse kirin</strong>. <code>Widget.border</code> (<code>single</code>, <code>double</code>, ...) û <code>Widget.caret</code>
+(şiklê nîşankerê) li ser her widgetê diyarkirî ne.</p>
+<h2 id="di-nîşankirinê-de">Di nîşankirinê de<a class="anchor" href="#di-n%C3%AE%C5%9Fankirin%C3%AA-de" aria-hidden="true">§</a></h2>
+<p>Bloka <code>style:</code> a pêkhateyekê şêwaza wê ya inline e, bi rêzimana nirxan a pelê şêwazan bi xwe, guhêrbar jî tê de:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="nc">StatusLine</span><span class="p">(</span><span class="nc">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="na">name</span><span class="p">:</span><span class="w"> </span><span class="s2">"status"</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span>
+</code></pre>
+<h2 id="barkirina-pelên-şêwazan-û-temayan">Barkirina pelên şêwazan û temayan<a class="anchor" href="#barkirina-pel%C3%AAn-%C5%9F%C3%AAwazan-%C3%BB-temayan" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/stylesheet.html#parse"><code>parse(text)</code></a> pelekî dixwîne;
+<a href="../../reference/navkit/stylesheet.html#read"><code>read(*paths)</code></a> û <a href="../../reference/navkit/stylesheet.html#load"><code>load(pairs)</code></a>
+çend pelan bi rêzê dikin yek. Guhêrbarên hemûyan pêşî tên yekkirin, yên paşê bi ser dikevin, ji ber vê tema pelekî
+pênaseyên guhêrbaran e ku piştî qaîdeyan tê barkirin.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">read</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="s2">"app.nss"</span><span class="p">,</span> <span class="s2">"themes/dark.nss"</span><span class="p">)</span>  <span class="c1"># reactive: the next frame repaints in the new colours</span>
+</code></pre>
+<p>Widgetek dikare pelê xwe yê şêwazan di <a href="../../reference/navkit/widget.html#widgetstylesheet"><code>stylesheet</code></a> de bîne, ku
+wê demê li şûna yê sepanê wê û binedara (subtree) wê birêve dibe.</p>
+<p>Qaîdeyên Navigator <code>navigator/styles/navigator.nss</code> in (bi <code>attributes.nss</code> re); her temayek di
+<code>navigator/styles/themes/</code> de guhêrbaran pênase dike. <code>load_scheme(theme)</code> di <code>navigator/lib/appearance/scheme.py</code>
+de widgetan import dike û wan bi rêzê dixwîne:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.appearance.scheme</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_scheme</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">load_scheme</span><span class="p">(</span><span class="s2">"nord"</span><span class="p">)</span>
+</code></pre>
+<p><code>--theme NAME</code> di destpêkê de yekê hildibijêre û <code>--list-themes</code> navên wan dide; paletên bikarhêner ên
+<em>Vebijark &gt; Reng</em> û temayên wî yên tomarkirî li kêleka <code>navigator.ini</code> dimînin.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ku/index.html" data-key="F1"><span class="key">1</span>Alîkarî</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Sazkirin</a>
+<a href="05-events-commands-keys.html" data-key="F3" rel="previous"><span class="key">3</span>Berê</a>
+<a href="07-nml-syntax.html" data-key="F4" rel="next"><span class="key">4</span>Paşê</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ku/06-stylesheets.md" data-key="F8" rel="noopener"><span class="key">8</span>Koda çavkaniyê</a>
+</footer>
+</body>
+</html>

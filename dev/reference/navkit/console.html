@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.console - Navigator</title>
+<meta name="description" content="Source: navkit/console.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/console.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.console</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html" aria-current="page">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.console</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/console.py" rel="noopener" class="external"><code>navkit/console.py</code></a></p>
+<p>The screen a child program paints on.</p>
+<p>This is the other half of <a href="terminal.html"><code>navkit.terminal</code></a>.  There, bytes arriving from
+the user are decoded into events; here, bytes arriving from a program
+Navigator started are decoded into cells.  Having them -- rather than letting
+them go straight to the terminal -- is the whole point: DOS Navigator could
+show the last program's output behind its panels because in DOS there was one
+screen and the output was still sitting in it.  A terminal will not hand its
+cells back, so the only way to have them is to have been the one who received
+them.</p>
+<p>The emulation itself is <code>pyte</code>_, which is a complete and well-tested VT
+implementation and the one run-time dependency Navigator carries.  What lives
+here is the translation between pyte's idea of a screen and navkit's:</p>
+<ul>
+<li>pyte stores colours as <em>names</em> (<code>&quot;brown&quot;</code>, <code>&quot;brightblue&quot;</code>) or six-digit
+hex strings, where <a href="style.html#style"><code>Style</code></a> wants a palette index or an
+<code>(r, g, b)</code> triple.  <a href="#palette_names"><code>PALETTE_NAMES</code></a> is the whole of that seam.</li>
+<li>pyte's grid is a sparse mapping; navkit's is a list of rows.  The mirror
+below converts only the rows pyte reports as dirty, so a screenful of output
+costs one row conversion per line that actually changed, and painting the
+console costs one bulk row copy per frame.</li>
+</ul>
+<p>The two happen to agree on the thing that would have been painful to
+reconcile: a double-width character occupies its own cell plus a following
+cell holding <code>&quot;&quot;</code>.</p>
+<p>.. _pyte: https://github.com/selectel/pyte</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="_screen"><code>_Screen</code><a class="anchor" href="#_screen" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Screen</span><span class="p">(</span><span class="n">pyte</span><span class="o">.</span><span class="n">HistoryScreen</span><span class="p">)</span>
+</code></pre>
+<p>pyte's screen with the two things a full-screen program needs of it.</p>
+<p><strong>The alternate screen.</strong>  pyte records mode 1049 and does nothing about
+it, so <code>htop</code> drew over the shell's output and its last frame stayed
+there after it quit.  Here the main buffer is put aside on the way in and
+brought back on the way out, as xterm does; nothing scrolled off the
+alternate screen reaches the scrollback, which is the main screen's.</p>
+<p><strong>Answers.</strong>  A program asking the terminal something -- where the cursor
+is, what the terminal is -- gets pyte's reply through
+<a href="#_screenwrite_process_input"><code>write_process_input()</code></a>, which pyte leaves a no-op.  <em>respond</em> is
+where it goes, which is the pty; a curses program that asks and never
+hears back can sit waiting for an answer.</p>
+<h4 id="_screen__init__"><code>_Screen.__init__()</code><a class="anchor" href="#_screen__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">history</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screendraw"><code>_Screen.draw()</code><a class="anchor" href="#_screendraw" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screen_combine"><code>_Screen._combine()</code><a class="anchor" href="#_screen_combine" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_combine</span><span class="p">(</span><span class="n">mark</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put <em>mark</em> on the cell before the cursor, as pyte does a mark with a
+combining class.</p>
+<h4 id="_screenrepeat_last"><code>_Screen.repeat_last()</code><a class="anchor" href="#_screenrepeat_last" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">repeat_last</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="o">*</span><span class="n">_</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">private</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">__</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>REP</code>: the last character drawn, <em>count</em> more times.</p>
+<h4 id="_screenscroll_up"><code>_Screen.scroll_up()</code><a class="anchor" href="#_screenscroll_up" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_up</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="o">*</span><span class="n">rest</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">private</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">_</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SU</code>: the scrolling region up <em>count</em> rows, the cursor left where it is.</p>
+<p>A private form (<code>CSI ? Pi ; Pa ; Pv S</code>, xterm's graphics query) is
+no scroll and is dropped.</p>
+<h4 id="_screenscroll_down"><code>_Screen.scroll_down()</code><a class="anchor" href="#_screenscroll_down" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_down</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="o">*</span><span class="n">rest</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">private</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">_</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>SD</code>: the scrolling region down <em>count</em> rows.  With more than one
+parameter it is xterm's mouse highlight tracking instead, dropped.</p>
+<h4 id="_screenalternate"><code>_Screen.alternate</code><a class="anchor" href="#_screenalternate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">alternate</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_screenwrite_process_input"><code>_Screen.write_process_input()</code><a class="anchor" href="#_screenwrite_process_input" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_process_input</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenset_mode"><code>_Screen.set_mode()</code><a class="anchor" href="#_screenset_mode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_mode</span><span class="p">(</span><span class="o">*</span><span class="n">modes</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenreset_mode"><code>_Screen.reset_mode()</code><a class="anchor" href="#_screenreset_mode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reset_mode</span><span class="p">(</span><span class="o">*</span><span class="n">modes</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenerase_in_line"><code>_Screen.erase_in_line()</code><a class="anchor" href="#_screenerase_in_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">erase_in_line</span><span class="p">(</span><span class="n">how</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">private</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">_</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenindex"><code>_Screen.index()</code><a class="anchor" href="#_screenindex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenreset"><code>_Screen.reset()</code><a class="anchor" href="#_screenreset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reset</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_screenimplicit_bidi"><code>_Screen.implicit_bidi</code><a class="anchor" href="#_screenimplicit_bidi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">implicit_bidi</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_screenresize"><code>_Screen.resize()</code><a class="anchor" href="#_screenresize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resize</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>pyte's, and tab stops every eight columns for what a wider screen
+gains, as xterm sets them: pyte sets them once, for the width it
+started at, so on a grown screen a tab past the old edge stopped at
+the last column.</p>
+<h3 id="_stream"><code>_Stream</code><a class="anchor" href="#_stream" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Stream</span><span class="p">(</span><span class="n">pyte</span><span class="o">.</span><span class="n">ByteStream</span><span class="p">)</span>
+</code></pre>
+<p>pyte's stream, dispatching the sequences <a href="#_screen"><code>_Screen</code></a> adds, and
+decoding what a program writes in <em>charset</em> rather than always UTF-8.</p>
+<h4 id="_streamcsi"><code>_Stream.csi</code><a class="anchor" href="#_streamcsi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">csi</span> <span class="o">=</span> <span class="p">{</span><span class="o">**</span><span class="n">pyte</span><span class="o">.</span><span class="n">ByteStream</span><span class="o">.</span><span class="n">csi</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">:</span> <span class="s1">'repeat_last'</span><span class="p">,</span> <span class="s1">'S'</span><span class="p">:</span> <span class="s1">'scroll_up'</span><span class="p">,</span> <span class="s1">'T'</span><span class="p">:</span> <span class="s1">'scroll_do...</span>
+</code></pre>
+<h4 id="_stream__init__"><code>_Stream.__init__()</code><a class="anchor" href="#_stream__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">screen</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'utf-8'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="consolescreen"><code>ConsoleScreen</code><a class="anchor" href="#consolescreen" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ConsoleScreen</span>
+</code></pre>
+<p>A terminal screen Navigator owns, and the cells it currently shows.</p>
+<p>Feed it the bytes a child program writes and it keeps a
+<a href="screen.html#screenbuffer"><code>ScreenBuffer</code></a> up to date; <a href="#consolescreenblit_into"><code>blit_into()</code></a> paints
+that buffer wherever it is wanted.</p>
+<h4 id="consolescreen__init__"><code>ConsoleScreen.__init__()</code><a class="anchor" href="#consolescreen__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">24</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">history</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">DEFAULT_HISTORY</span><span class="p">,</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="consolescreencolumns"><code>ConsoleScreen.columns</code><a class="anchor" href="#consolescreencolumns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The screen's width in cells.</p>
+<h4 id="consolescreenlines"><code>ConsoleScreen.lines</code><a class="anchor" href="#consolescreenlines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The screen's height in lines.</p>
+<h4 id="consolescreenresize"><code>ConsoleScreen.resize()</code><a class="anchor" href="#consolescreenresize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resize</span><span class="p">(</span><span class="n">columns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make the screen <em>columns</em> by <em>lines</em> (at least one of each), marking every line to be
+painted again.</p>
+<h4 id="consolescreenfeed"><code>ConsoleScreen.feed()</code><a class="anchor" href="#consolescreenfeed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">feed</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Decode <em>data</em> onto the screen.</p>
+<p><code>ByteStream</code> keeps whatever it cannot yet decode, so a UTF-8
+character or an escape sequence split across two reads is handled
+once the rest arrives -- the same guarantee
+<a href="terminal.html#inputparser"><code>InputParser</code></a> gives in the other direction.</p>
+<h4 id="consolescreenreset"><code>ConsoleScreen.reset()</code><a class="anchor" href="#consolescreenreset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reset</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Clear the screen and its modes back to a fresh terminal's, marking every line to be
+painted again.</p>
+<h4 id="consolescreenrespond"><code>ConsoleScreen.respond</code><a class="anchor" href="#consolescreenrespond" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">respond</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Where the screen's answers to the program's queries are written.</p>
+<h4 id="consolescreenapplication_cursor"><code>ConsoleScreen.application_cursor</code><a class="anchor" href="#consolescreenapplication_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">application_cursor</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>DECCKM: the program wants its arrows as <code>SS3</code>, not <code>CSI</code>.</p>
+<h4 id="consolescreenmouse_tracking"><code>ConsoleScreen.mouse_tracking</code><a class="anchor" href="#consolescreenmouse_tracking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mouse_tracking</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The mouse mode the program turned on (9, 1000, 1002, 1003), or 0.</p>
+<h4 id="consolescreenmouse_sgr"><code>ConsoleScreen.mouse_sgr</code><a class="anchor" href="#consolescreenmouse_sgr" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mouse_sgr</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Mode 1006: mouse reports in SGR's <code>CSI &lt; b ; x ; y M/m</code> form.</p>
+<h4 id="consolescreenalternate"><code>ConsoleScreen.alternate</code><a class="anchor" href="#consolescreenalternate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">alternate</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A full-screen program is on the alternate screen.</p>
+<h4 id="consolescreenprev_page"><code>ConsoleScreen.prev_page()</code><a class="anchor" href="#consolescreenprev_page" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prev_page</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll one page back into history.</p>
+<h4 id="consolescreennext_page"><code>ConsoleScreen.next_page()</code><a class="anchor" href="#consolescreennext_page" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">next_page</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll one page forward, back towards the live screen.</p>
+<h4 id="consolescreenscroll"><code>ConsoleScreen.scroll()</code><a class="anchor" href="#consolescreenscroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll <em>lines</em> rows: back into history when negative, forward when positive.</p>
+<p>pyte only pages, by <code>history.ratio</code> of the screen, so the ratio is
+set for the one step to a fraction that rounds up to exactly <em>lines</em>
+(pyte takes the ceiling) and put back afterwards.</p>
+<p>Nothing on the alternate screen: it keeps no history
+(<a href="#consolescreenscroll_extent"><code>scroll_extent</code></a>), and paging pyte's would move a full-screen
+program's display and drag the shell's lines into it.</p>
+<h4 id="consolescreenscroll_to_top"><code>ConsoleScreen.scroll_to_top()</code><a class="anchor" href="#consolescreenscroll_to_top" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_to_top</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll back to the oldest line history keeps.</p>
+<h4 id="consolescreenscroll_to_bottom"><code>ConsoleScreen.scroll_to_bottom()</code><a class="anchor" href="#consolescreenscroll_to_bottom" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll_to_bottom</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll forward to the live screen.</p>
+<h4 id="consolescreenscrolled_back"><code>ConsoleScreen.scrolled_back</code><a class="anchor" href="#consolescreenscrolled_back" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">scrolled_back</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>True when the view is somewhere above the live screen.</p>
+<h4 id="consolescreenscroll_extent"><code>ConsoleScreen.scroll_extent</code><a class="anchor" href="#consolescreenscroll_extent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">scroll_extent</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>How many rows of history are above the view, and how many below it
+(back towards the live screen): what a scroll bar beside it shows.
+None either way while a full-screen program has the alternate screen,
+which keeps no history.</p>
+<h4 id="consolescreentext"><code>ConsoleScreen.text()</code><a class="anchor" href="#consolescreentext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">text</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">end</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The text shown from cell <em>start</em> through cell <em>end</em>, both <code>(x, y)</code>.</p>
+<p>Read as a terminal reads a selection: row by row from <em>start</em> to
+<em>end</em>, inclusive, each row with its trailing blanks dropped and the
+rows joined by line breaks.  The trailing half of a wide character is
+no character at all and is skipped.  What is shown means what is on
+screen now -- history, when the view is scrolled back.</p>
+<p>The cells are painted ones; on a row laid out right to left in part,
+what they cover is copied in the order it was written, as a terminal
+copies it, so a pasted Hebrew word reads the right way round.</p>
+<h4 id="consolescreenvisual_x"><code>ConsoleScreen.visual_x()</code><a class="anchor" href="#consolescreenvisual_x" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">visual_x</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The painted column of written column <em>x</em> on row <em>y</em>.</p>
+<h4 id="consolescreenlogical_x"><code>ConsoleScreen.logical_x()</code><a class="anchor" href="#consolescreenlogical_x" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">logical_x</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The written column of painted column <em>x</em> on row <em>y</em> -- where a click
+lands for the program, and what a selection covers.</p>
+<h4 id="consolescreencursor"><code>ConsoleScreen.cursor</code><a class="anchor" href="#consolescreencursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">cursor</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p><code>(x, y, hidden)</code> for the child's cursor.</p>
+<h4 id="consolescreensync"><code>ConsoleScreen.sync()</code><a class="anchor" href="#consolescreensync" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sync</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring the mirror up to date; return whether anything moved.</p>
+<p>Only the rows pyte marked dirty are converted, and the mark is cleared
+afterwards, which is the contract pyte documents for <code>Screen.dirty</code>.</p>
+<h4 id="consolescreen_lay_row"><code>ConsoleScreen._lay_row()</code><a class="anchor" href="#consolescreen_lay_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_lay_row</span><span class="p">(</span><span class="n">cells</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Style</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Style</span><span class="p">]]]</span>
+</code></pre>
+<p>One row's written <em>cells</em> as painted: the bidi order (None when the
+row reads left to right) and the cells in it -- a row of history
+laid out exactly as a live one.</p>
+<h4 id="consolescreenhistory_rows"><code>ConsoleScreen.history_rows()</code><a class="anchor" href="#consolescreenhistory_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">history_rows</span><span class="p">(</span><span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Style</span><span class="p">]]]</span>
+</code></pre>
+<p>The last <em>count</em> rows of history above the live screen, oldest
+first, each laid out as a live row -- fewer when there are fewer, and
+none on the alternate screen, which keeps no history.  What a peek
+over the whole screen shows above the console's own rows.</p>
+<h4 id="consolescreensurface"><code>ConsoleScreen.surface</code><a class="anchor" href="#consolescreensurface" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span>
+</code></pre>
+<p>The cells shown, synced as of this call: each row laid out, so a
+Hebrew word reads the right way round (<a href="#consolescreenvisual_x"><code>visual_x()</code></a>).</p>
+<h4 id="consolescreenwritten"><code>ConsoleScreen.written</code><a class="anchor" href="#consolescreenwritten" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">written</span><span class="p">:</span> <span class="n">Surface</span>
+</code></pre>
+<p>The cells as the child wrote them, column for column.</p>
+<h4 id="consolescreenblit_into"><code>ConsoleScreen.blit_into()</code><a class="anchor" href="#consolescreenblit_into" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blit_into</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Paint the console onto <em>surface</em> at <em>x</em>, <em>y</em>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="color_of"><code>color_of()</code><a class="anchor" href="#color_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">color_of</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Translate one pyte colour name into a navkit colour.</p>
+<p><code>None</code> for <code>&quot;default&quot;</code> -- meaning the terminal's own -- an index where
+the colour came from the sixteen, and an <code>(r, g, b)</code> triple otherwise.</p>
+<h3 id="style_of"><code>style_of()</code><a class="anchor" href="#style_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">style_of</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="n">Char</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Style</span>
+</code></pre>
+<p>The <a href="style.html#style"><code>Style</code></a> a pyte cell is asking for.</p>
+<p>Memoised on the cell's <em>appearance</em> rather than on the cell.  A <code>Char</code>
+carries its character too, so caching the whole of it would key the table
+by <code>(character, appearance)</code> and miss on every new letter; a screen full
+of program output has thousands of cells and a handful of appearances
+between them, which is the ratio worth exploiting.</p>
+<p>pyte's <code>blink</code> has nowhere to go -- DOS Navigator's cells had no
+blinking either; <code>strikethrough</code> is <code>Style.strike</code>.</p>
+<h3 id="_cell_width"><code>_cell_width()</code><a class="anchor" href="#_cell_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_cell_width</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>pyte's measure of a character, made navkit's (<code>char_width</code>).</p>
+<p>wcwidth 0.8 gives a spacing vowel sign (Devanagari's ा and ि, category
+Mc) no width, and pyte stops drawing at a character of no width it cannot
+combine: a line of Hindi came out as its first syllable.  navkit paints
+such a sign in a cell of its own, as glibc and the terminals do, and the
+console has to agree with the screen it is drawn on.</p>
+<h3 id="_loose_mark"><code>_loose_mark()</code><a class="anchor" href="#_loose_mark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_loose_mark</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A zero-width mark pyte would not combine: no combining class (Thai's
+vowel and tone marks, many Indic vowel signs; and a spacing vowel sign
+where the terminal folds it into its letter, <a href="graphemes.html#marks"><code>navkit.graphemes.MARKS</code></a>).</p>
+<h3 id="capture_host"><code>capture_host()</code><a class="anchor" href="#capture_host" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">capture_host</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What the host kept of the real screen before we started, <em>lines</em> rows
+of it, and the name of the route that had it; None when no host offers it.</p>
+<p>Best effort, and usually impossible: output printed before Navigator ran
+belongs to the terminal, and no escape sequence asks for it back.  Where a
+host does keep it and will say so, this is the closest thing to what DOS
+Navigator got for free by reading video memory.  It runs other programs,
+so a caller on an event loop runs it on a thread and feeds what it returns
+(<code>Console.start_seeded</code>).</p>
+<h3 id="_capture_kitty"><code>_capture_kitty()</code><a class="anchor" href="#_capture_kitty" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_capture_kitty</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>kitty's copy, over its remote-control socket only.</p>
+<p>Without <code>KITTY_LISTEN_ON</code> <code>kitty @</code> talks through the terminal itself
+-- an escape sequence out, its answer read back from the tty -- which
+races whoever else reads the tty (Navigator's input, once it runs) and,
+where <code>KITTY_WINDOW_ID</code> was only inherited (a terminal or an IDE
+started from a kitty shell), waits out its whole timeout for an answer
+that never comes: two seconds of a start.  kitty refuses either way unless
+remote control is on, and a socket is what <code>listen_on</code> gives it.</p>
+<h3 id="_capture_vcsa"><code>_capture_vcsa()</code><a class="anchor" href="#_capture_vcsa" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_capture_vcsa</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Read a Linux virtual console straight out of the kernel.</p>
+<p><code>/dev/vcsa&lt;n&gt;</code> is this project's ancestor: four header bytes, then one
+attribute byte and one character byte per cell -- the layout DOS
+Navigator read at <code>B800:0000</code>.  It exists only on a real VT, and only
+for a process that may open it.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="default_history"><code>DEFAULT_HISTORY</code><a class="anchor" href="#default_history" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DEFAULT_HISTORY</span> <span class="o">=</span> <span class="mi">2000</span>
+</code></pre>
+<p>How many lines of scrollback a console keeps by default.</p>
+<h3 id="palette_names"><code>PALETTE_NAMES</code><a class="anchor" href="#palette_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PALETTE_NAMES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Color</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'black'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'red'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">'brown'</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s1">'magenta'</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span> <span class="s1">'cyan...</span>
+</code></pre>
+<p>pyte's colour names, in the order of the sixteen palette registers.  pyte
+takes its names from the SGR tables -- 33 is &quot;brown&quot; and 93 is
+&quot;brightbrown&quot; -- so these are not navkit's constant names, but they land on
+navkit's indices, which is what a pinned palette resolves.</p>
+<h3 id="_indexed_hex"><code>_INDEXED_HEX</code><a class="anchor" href="#_indexed_hex" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_INDEXED_HEX</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Color</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="n">hexcode</span><span class="p">:</span> <span class="n">index</span> <span class="k">for</span> <span class="n">index</span><span class="p">,</span> <span class="n">hexcode</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">_graphics</span><span class="o">.</span><span class="n">FG_BG_256</span><span class="p">[:</span><span class="mi">16</span><span class="p">])}</span>
+</code></pre>
+<p>The hex strings pyte produces for the first sixteen entries of the 256
+colour cube, mapped back to the index they came from.  Without this
+<code>ESC [ 38;5;4 m</code> would arrive as an <code>(r, g, b)</code> triple and step around
+the pinned palette, so the same blue would come out two different colours
+depending on which escape asked for it.  Index 16 of the cube is also pure
+black and folds onto index 0, which is the colour it already was.</p>
+<h3 id="alt_screen_modes"><code>ALT_SCREEN_MODES</code><a class="anchor" href="#alt_screen_modes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ALT_SCREEN_MODES</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="mi">47</span><span class="p">,</span> <span class="mi">1047</span><span class="p">,</span> <span class="mi">1049</span><span class="p">})</span>
+</code></pre>
+<p>The private modes that switch to the alternate screen: 47 and 1047 swap
+the buffer, 1049 saves the cursor as well.  xterm's, and what every
+full-screen program's <code>smcup</code> sends.</p>
+<h3 id="mouse_modes"><code>MOUSE_MODES</code><a class="anchor" href="#mouse_modes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUSE_MODES</span> <span class="o">=</span> <span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">1002</span><span class="p">,</span> <span class="mi">1003</span><span class="p">)</span>
+</code></pre>
+<p>The private modes that turn mouse reporting on, least to most: X10 (press
+only), normal (press and release), button-event (and drags), any-event.</p>
+<h3 id="_decckm"><code>_DECCKM</code><a class="anchor" href="#_decckm" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_DECCKM</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">5</span>
+</code></pre>
+<p>DECCKM, application cursor keys.</p>
+<h3 id="_mouse_sgr"><code>_MOUSE_SGR</code><a class="anchor" href="#_mouse_sgr" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MOUSE_SGR</span> <span class="o">=</span> <span class="mi">1006</span> <span class="o">&lt;&lt;</span> <span class="mi">5</span>
+</code></pre>
+<p>SGR mouse encoding, <code>CSI &lt; b ; x ; y M</code>.</p>
+<h3 id="charset"><code>CHARSET</code><a class="anchor" href="#charset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHARSET</span> <span class="o">=</span> <span class="s1">'utf-8'</span>
+</code></pre>
+<p>The charset the programs on the console write in: the terminal's
+(<a href="capabilities.html#terminalinfocharset"><code>navkit.capabilities.TerminalInfo.charset</code></a>), which the application
+sets here as it starts -- every child inherits the same locale, and a
+console screen is made before there is an application to ask.</p>
+<h3 id="_xterm_gt"><code>_XTERM_GT</code><a class="anchor" href="#_xterm_gt" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_XTERM_GT</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">b</span><span class="s1">'</span><span class="se">\\</span><span class="s1">x1b</span><span class="se">\\</span><span class="s1">[[&gt;=][0-9;]*[a-zA-Z]'</span><span class="p">)</span>
+</code></pre>
+<p><code>CSI &gt; Pm m</code> and friends: xterm's key-modifier and query forms, which
+pyte skips the <code>&gt;</code> of and then dispatches as the plain sequence -- so
+vim's <code>CSI &gt; 4 ; 2 m</code> arrived as underline and bold.  None of them draw.</p>
+<h3 id="bidi_mode"><code>BIDI_MODE</code><a class="anchor" href="#bidi_mode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIDI_MODE</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>ECMA-48's Bi-Directional Support Mode, a public mode (<code>CSI 8 h/l</code>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="commands.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="database.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/console.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

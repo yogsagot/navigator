@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.desktop.desktop - Navigator</title>
+<meta name="description" content="Source: navml/widgets/desktop/desktop.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/desktop/desktop.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.desktop.desktop</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">desktop</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="desktop.html" aria-current="page">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.desktop.desktop</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/desktop/desktop.py" rel="noopener" class="external"><code>navml/widgets/desktop/desktop.py</code></a></p>
+<p>The layer windows live on: their z-order, and which one is active.</p>
+<p>Turbo Vision's <code>TDeskTop</code>, less the background: <strong>a desktop paints
+nothing</strong>, so whatever is behind it -- in Navigator, the console -- shows
+between the windows, and a click on bare background falls through to it,
+because nothing here claims one.</p>
+<p><strong>The z-order is the order of the children</strong>, which navkit already paints
+forwards and hit-tests backwards; bringing a window forward is
+<a href="../../../navkit/widget.html#widgetraise_child"><code>raise_child()</code></a>, a reorder and never a re-add, so
+the window stays mounted and keeps its keyboard.  <a href="#desktopactive_window"><code>active_window</code></a>
+exists because the children list is not reactive -- it is the top window,
+and the one thing every window's <code>:active</code> state reads.</p>
+<p><strong>The focus travels with the activation, in the same call.</strong>  Each window
+remembers what had the keyboard when it went to the back and gets it again
+when it comes forward.  Done here rather than from an effect for the reason
+<code>toggle_console</code> gives: an effect runs after the whole batch, and a key
+arriving in the same batch as the click would be routed by a focus that had
+not moved yet.</p>
+<p><strong>Tile and Cascade are DOS Navigator's own arithmetic</strong>, ported from
+<code>TDesktop.Tile</code> and <code>TDesktop.Cascade</code> in <code>DNAPP.PAS</code> rather than
+invented: they arrange every <code>tileable</code> window (all of them unless one
+opts out -- a deliberate departure from <code>ofTileable</code>'s opt-in), count
+the bottom one first, and leave the z-order alone.</p>
+<p>A desktop never holds a modal.  A modal is overlaid on the application's
+root, which is a level above this, so no window can be raised past one.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="openedevent"><code>OpenedEvent</code><a class="anchor" href="#openedevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A window was opened on a desktop.</p>
+<p>Whoever can hide the desktop listens for it, so that a window opened while
+the desktop is out of sight is brought into view by being opened -- not by
+every command that opens one remembering to.</p>
+<h3 id="emptiedevent"><code>EmptiedEvent</code><a class="anchor" href="#emptiedevent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EmptiedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>The last window on a desktop was closed.</p>
+<h3 id="desktop"><code>Desktop</code><a class="anchor" href="#desktop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Desktop</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>The layer windows live on.</p>
+<h4 id="desktopemits"><code>Desktop.emits</code><a class="anchor" href="#desktopemits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">OpenedEvent</span><span class="p">,</span> <span class="n">EmptiedEvent</span><span class="p">)</span>
+</code></pre>
+<h4 id="desktopkeys"><code>Desktop.keys</code><a class="anchor" href="#desktopkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ctrl+f5'</span><span class="p">:</span> <span class="n">SizeMoveWindow</span><span class="p">,</span> <span class="s1">'alt+z'</span><span class="p">:</span> <span class="n">ZoomWindow</span><span class="p">,</span> <span class="s1">'f9'</span><span class="p">:</span> <span class="n">NextWindow</span><span class="p">,</span> <span class="s1">'shift+f9'</span><span class="o">...</span>
+</code></pre>
+<p>The window keys, checked against DOS Navigator's own <em>Window</em> menu
+(<code>dlgMainMenu</code> in <code>DN.DNR</code>): Size/Move Ctrl-F5, Zoom Alt-Z, Close
+Ctrl-F4.  Its menu gives Next and Previous as Alt-Tab and Ctrl-Tab,
+which a terminal cannot deliver -- the window manager takes the one, and
+the other arrives as a plain Tab -- so they take the keys its status
+lines bind <code>cmNext</code> and <code>cmPrev</code> to everywhere, F9 and Shift-F9.
+That leaves Ctrl-F6 for DOS Navigator's Calculator.  Alt-0 is the same
+menu's <em>List</em>, <code>cmWindowManager</code>.  Tile, Cascade and Close all have no
+key, because the original gave them none.  Win+1 .. Win+9 bring a
+window forward by its number and Win+0 is the list again: an addition,
+and a terminal speaking the kitty protocol is the only kind that sends
+them, so Alt+Shift+F1 .. F9 do the same everywhere else (a VTE terminal
+drops Super, and keeps Alt+digit for its tabs).  Consulted after the
+active window's own children, because this desktop is further from the
+focus than they are.</p>
+<h4 id="desktopactive_window"><code>Desktop.active_window</code><a class="anchor" href="#desktopactive_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">active_window</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The top window, which has the keyboard.  None on an empty desktop.</p>
+<h4 id="desktopopen_windows"><code>Desktop.open_windows</code><a class="anchor" href="#desktopopen_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">open_windows</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+</code></pre>
+<p>The windows on the desktop, in the order they came, for whatever
+shows them all -- the children list is not reactive.  Replaced
+whenever one opens or closes; raising one leaves it alone.</p>
+<h4 id="desktopmounted"><code>Desktop.mounted()</code><a class="anchor" href="#desktopmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="desktopwindows"><code>Desktop.windows()</code><a class="anchor" href="#desktopwindows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">windows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Window</span><span class="p">]</span>
+</code></pre>
+<p>The windows on this desktop, bottom to top.</p>
+<h4 id="desktopwindow_numbered"><code>Desktop.window_numbered()</code><a class="anchor" href="#desktopwindow_numbered" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">window_numbered</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Window</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The window whose <a href="../window/window.html#windownumber"><code>number</code></a> is <em>number</em>, if one is.</p>
+<h4 id="desktop_number"><code>Desktop._number()</code><a class="anchor" href="#desktop_number" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_number</span><span class="p">(</span><span class="n">window</span><span class="p">:</span> <span class="n">Window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Give <em>window</em> the lowest number from 1 to 9 nobody holds, or none.</p>
+<h4 id="desktop_renumber"><code>Desktop._renumber()</code><a class="anchor" href="#desktop_renumber" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_renumber</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Close the gap a closed window left: 1 .. 9 again, in the same order.</p>
+<p>A departure from Turbo Vision, whose <code>TWindow.Number</code> stays put
+until the window closes, so closing 2 of three left 1 and 3: with the
+window strip on show the gap read as a fault.  The numbered windows
+keep their order, and one that had none -- a tenth -- takes a number
+freed at the end.</p>
+<h4 id="desktopopen"><code>Desktop.open()</code><a class="anchor" href="#desktopopen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">(</span><span class="n">window</span><span class="p">:</span> <span class="n">Window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Window</span>
+</code></pre>
+<p>Put <em>window</em> on top of the others and give it the keyboard.</p>
+<p>Raises <a href="#openedevent"><code>OpenedEvent</code></a> once the application is running -- a
+window opened while the tree is being built has nothing to announce.</p>
+<h4 id="desktopactivate"><code>Desktop.activate()</code><a class="anchor" href="#desktopactivate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">activate</span><span class="p">(</span><span class="n">window</span><span class="p">:</span> <span class="n">Window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring <em>window</em> forward and hand it back the keyboard it had.</p>
+<h4 id="desktopclose_window"><code>Desktop.close_window()</code><a class="anchor" href="#desktopclose_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_window</span><span class="p">(</span><span class="n">window</span><span class="p">:</span> <span class="n">Window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take <em>window</em> off, and give the keyboard to the one under it.</p>
+<h4 id="desktopselect_window"><code>Desktop.select_window()</code><a class="anchor" href="#desktopselect_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">select_window</span><span class="p">(</span><span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring window <em>number</em> forward; False when no window has it.</p>
+<h4 id="desktopnext_window"><code>Desktop.next_window()</code><a class="anchor" href="#desktopnext_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">next_window</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring the bottom window to the top: repeated, it visits them all.</p>
+<h4 id="desktopprevious_window"><code>Desktop.previous_window()</code><a class="anchor" href="#desktopprevious_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">previous_window</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Send the top window to the bottom, and activate the one under it.</p>
+<h4 id="desktoptileable_windows"><code>Desktop.tileable_windows()</code><a class="anchor" href="#desktoptileable_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tileable_windows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Window</span><span class="p">]</span>
+</code></pre>
+<p>The windows Tile and Cascade arrange, bottom to top.</p>
+<h4 id="desktoptile"><code>Desktop.tile()</code><a class="anchor" href="#desktoptile" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tile</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Window &gt; Tile: share the desktop out between the tileable windows.</p>
+<p>More rows than columns, as DOS Navigator's <code>TileColumnsFirst</code> was
+never set -- two windows lie one above the other -- and the columns a
+grid cannot fill evenly, the rightmost ones, take a row more.  The
+bottom window gets the top-left tile.  A desktop too small for the
+grid is left as it was, which is all <code>TileError</code> ever did.</p>
+<h4 id="desktopcascade"><code>Desktop.cascade()</code><a class="anchor" href="#desktopcascade" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cascade</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Window &gt; Cascade: every tileable window a cell down and right of
+the one under it, <strong>all the same size</strong>.</p>
+<p>A departure from <code>TDesktop.Cascade</code>, which kept every window's
+bottom-right corner on the desktop's, so each one lower in the stack
+was larger and, raised, covered every window above it.  Here the size
+is the desktop's less the steps the stack takes, so only the top
+window reaches the corner, and a window brought forward still leaves
+the edges of the ones above it showing.  Left alone when that size
+is below some window's minimum -- <code>TileError</code> was empty.</p>
+<h4 id="desktopclose_all"><code>Desktop.close_all()</code><a class="anchor" href="#desktopclose_all" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Window &gt; Close all: close every window that has a close icon.</p>
+<p><code>cmClearDesktop</code> broadcast <code>cmClose</code>, which a window without one
+ignores.  Closed front to back, and the last to go raises
+<a href="#emptiedevent"><code>EmptiedEvent</code></a> as a single close would.</p>
+<h4 id="desktopclose_all_asking"><code>Desktop.close_all_asking()</code><a class="anchor" href="#desktopclose_all_asking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">close_all_asking</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Close every closable window, asking those that must, front to back.</p>
+<p>A window that says no stops the rest, as a <em>Cancel</em> did in DN: the
+answer is about the whole command, not about that one window.  True
+when every one closed.</p>
+<h4 id="desktoprefusal"><code>Desktop.refusal()</code><a class="anchor" href="#desktoprefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Every window command needs a window, and two need its consent.</p>
+<p>Tile and Cascade need a window that is tileable, and Close all one that
+is closable, wherever it is in the stack.</p>
+<h4 id="desktopon_size_move_window"><code>Desktop.on_size_move_window()</code><a class="anchor" href="#desktopon_size_move_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_size_move_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SizeMoveWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Start moving or resizing the active window from the keyboard.</p>
+<h4 id="desktopon_zoom_window"><code>Desktop.on_zoom_window()</code><a class="anchor" href="#desktopon_zoom_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_zoom_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ZoomWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Zoom the active window, or put it back.</p>
+<h4 id="desktopon_next_window"><code>Desktop.on_next_window()</code><a class="anchor" href="#desktopon_next_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_next_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">NextWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring the next window forward.</p>
+<h4 id="desktopon_select_window"><code>Desktop.on_select_window()</code><a class="anchor" href="#desktopon_select_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_select_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SelectWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring forward the window with the event's number; whether there is one.</p>
+<h4 id="desktopon_previous_window"><code>Desktop.on_previous_window()</code><a class="anchor" href="#desktopon_previous_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_previous_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PreviousWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Bring the previous window forward.</p>
+<h4 id="desktopon_tile_windows"><code>Desktop.on_tile_windows()</code><a class="anchor" href="#desktopon_tile_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_tile_windows</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">TileWindows</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Tile the windows.</p>
+<h4 id="desktopon_cascade_windows"><code>Desktop.on_cascade_windows()</code><a class="anchor" href="#desktopon_cascade_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_cascade_windows</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CascadeWindows</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Cascade the windows.</p>
+<h4 id="desktopon_close_all_windows"><code>Desktop.on_close_all_windows()</code><a class="anchor" href="#desktopon_close_all_windows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_close_all_windows</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CloseAllWindows</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Close every window.</p>
+<h4 id="desktopon_window_manager"><code>Desktop.on_window_manager()</code><a class="anchor" href="#desktopon_window_manager" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_window_manager</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">WindowManager</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Open the window list (<a href="#desktopwindow_manager"><code>window_manager()</code></a>), started rather than awaited.</p>
+<h4 id="desktopwindow_manager"><code>Desktop.window_manager()</code><a class="anchor" href="#desktopwindow_manager" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">window_manager</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Alt+0: <em>Windows Manager</em>, and the window chosen in it comes forward.</p>
+<p>Activated only once the dialog is down, so the keyboard goes to the
+window rather than staying with the modal.  With no window worth
+listing nothing opens, as in <code>COLORS.PAS</code>.</p>
+<h4 id="desktopon_close_window"><code>Desktop.on_close_window()</code><a class="anchor" href="#desktopon_close_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_close_window</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">CloseWindow</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask the active window to close.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_most_equal_divisors"><code>_most_equal_divisors()</code><a class="anchor" href="#_most_equal_divisors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_most_equal_divisors</span><span class="p">(</span><span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">favor_y</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Columns and rows for <em>n</em> tiles: <code>MostEqualDivisors</code>, favouring rows.</p>
+<h3 id="_divider"><code>_divider()</code><a class="anchor" href="#_divider" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_divider</span><span class="p">(</span><span class="n">lo</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">hi</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">num</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">pos</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where the <em>pos</em>-th of <em>num</em> equal parts of <em>lo</em>..<em>hi</em> starts: <code>DividerLoc</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../dialog/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/desktop/desktop.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.drives.archive - Navigator</title>
+<meta name="description" content="Source: navigator/lib/drives/archive.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/drives/archive.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.drives.archive</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">drives</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="archive.html" aria-current="page">archive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="arctool.html">arctool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="base.html">base</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cpio.html">cpio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="credentials.html">credentials</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="debpkg.html">debpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="execdrive.html">execdrive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="forwards.html">forwards</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gvfs.html">gvfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="listing.html">listing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="local.html">local</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="location.html">location</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="members.html">members</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="pool.html">pool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="profiles.html">profiles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="recent.html">recent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="remote_shell.html">remote_shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="root.html">root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rpmpkg.html">rpmpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sessions.html">sessions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sftp.html">sftp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="squashfs.html">squashfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="stream.html">stream</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="usefile.html">usefile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="zstd.html">zstd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.drives.archive</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/drives/archive.py" rel="noopener" class="external"><code>navigator/lib/drives/archive.py</code></a></p>
+<p>An archive as a drive: DOS Navigator's <code>TArcDrive</code> (<code>ARCVIEW.PAS</code>).</p>
+<p>Enter on an archive put a <code>TArcDrive</code> on top of the panel's drive, through
+<code>Prev</code>; the panel then listed the archive's directories as a disk's, F3 and
+F5 took files out of it, F5 into it packed them (<code>ArchiveFiles</code>, by the
+target's sign), F8 erased in it, and <code>..</code> at its root (<code>ChangeUp</code>) went
+back to the drive below with the cursor on the archive.  <a href="#archivedrive"><code>ArchiveDrive</code></a>
+is that, over Python's own <code>zipfile</code> and <code>tarfile</code> -- where DN ran a
+packer for every step -- and over 7-Zip's command line for 7z and rar
+(<a href="arctool.html"><code>navigator.lib.drives.arctool</code></a>), where Python reads neither.</p>
+<p>A location in an archive has the archive's own location as its <code>outer</code>
+(<code>Location.outer</code> is DN's <code>Prev</code>) and the path inside as its path; its
+text is <code>/dir/name.zip#/inside</code>.  The drive is found by that <code>outer</code>
+(<a href="index.html#drive_of"><code>navigator.lib.drives.drive_of()</code></a>), registered by <a href="#open_archive"><code>open_archive()</code></a>
+and let go once no panel is in it.</p>
+<p><strong>Writing is a rewrite</strong>, as DN's packers rewrote: neither format can take a
+member out, and a compressed tar cannot even take one in.  Each step --
+a file written, a directory made, a name erased or renamed -- changes the
+drive's index in memory, a new file's bytes staged on the disk beside it;
+<a href="#archivedrivefinish"><code>ArchiveDrive.finish()</code></a>, which whoever did the steps calls once at the
+end (<code>Drive.finish</code>), writes the whole archive anew from the index beside
+the old one, keeping each member's compression, and renames it over -- the
+old archive whole until the new one is.  An archive on another drive was
+fetched to be opened; it is put back there afterwards.</p>
+<p>Everything here blocks: opening reads the whole index, which for a
+compressed tar is the whole file, and a rewrite writes it all again.  A
+thread runs it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="archiveoptions"><code>ArchiveOptions</code><a class="anchor" href="#archiveoptions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ArchiveOptions</span>
+</code></pre>
+<p>How <em>Create archive...</em> asked for a new archive to be packed: the
+level (one of <a href="#level_names"><code>LEVEL_NAMES</code></a>) and, for a 7z or zip, a password.</p>
+<h4 id="archiveoptionslevel"><code>ArchiveOptions.level</code><a class="anchor" href="#archiveoptionslevel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">level</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'normal'</span>
+</code></pre>
+<h4 id="archiveoptionspassword"><code>ArchiveOptions.password</code><a class="anchor" href="#archiveoptionspassword" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">password</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="reader"><code>Reader</code><a class="anchor" href="#reader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Reader</span>
+</code></pre>
+<p>A format a plugin reads (<a href="#register_reader"><code>register_reader()</code></a>).</p>
+<h4 id="readerkind"><code>Reader.kind</code><a class="anchor" href="#readerkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the archive is called: a panel's title says it (<code>KIND:</code>) and
+<code>ArchiveDrive.kind</code> is it.  Not one of Navigator's.</p>
+<h4 id="readersniff"><code>Reader.sniff</code><a class="anchor" href="#readersniff" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sniff</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p><code>sniff(local, head)</code>: whether <em>local</em>, whose first 512 bytes are <em>head</em>, is one.</p>
+<h4 id="readeropen"><code>Reader.open</code><a class="anchor" href="#readeropen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">open</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Path</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p><code>open(local, job)</code>: a <a href="members.html#listedarchive"><code>ListedArchive</code></a>
+-- <code>infolist()</code> of <code>ToolInfo</code>, <code>open(info)</code>, <code>close()</code> -- read-only.</p>
+<h4 id="readerowner"><code>Reader.owner</code><a class="anchor" href="#readerowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="notanarchive"><code>NotAnArchive</code><a class="anchor" href="#notanarchive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NotAnArchive</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>The file is not one this drive can read: Enter runs it instead.</p>
+<h3 id="needstool"><code>NeedsTool</code><a class="anchor" href="#needstool" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NeedsTool</span><span class="p">(</span><span class="n">NotAnArchive</span><span class="p">)</span>
+</code></pre>
+<p>An archive by its signature -- a 7z, a rar -- with nothing here to read
+it: Enter says what to install rather than running it.</p>
+<h3 id="needpassword"><code>NeedPassword</code><a class="anchor" href="#needpassword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NeedPassword</span><span class="p">(</span><span class="n">NotAnArchive</span><span class="p">)</span>
+</code></pre>
+<p>An encrypted archive, and no password or the wrong one: asked for,
+and opened again with it (<code>navigator.widgets.drives.archives</code>).</p>
+<h3 id="_locked"><code>_Locked</code><a class="anchor" href="#_locked" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Locked</span><span class="p">(</span><span class="n">io</span><span class="o">.</span><span class="n">RawIOBase</span><span class="p">)</span>
+</code></pre>
+<p>A member being read, one read at a time across every thread: a tar's
+members share its one file, each read seeking where it needs.</p>
+<h4 id="_locked__init__"><code>_Locked.__init__()</code><a class="anchor" href="#_locked__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">handle</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">lock</span><span class="p">:</span> <span class="n">threading</span><span class="o">.</span><span class="n">Lock</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_lockedreadable"><code>_Locked.readable()</code><a class="anchor" href="#_lockedreadable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_lockedread"><code>_Locked.read()</code><a class="anchor" href="#_lockedread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<h4 id="_lockedreadinto"><code>_Locked.readinto()</code><a class="anchor" href="#_lockedreadinto" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readinto</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_lockedclose"><code>_Locked.close()</code><a class="anchor" href="#_lockedclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="archivedrive"><code>ArchiveDrive</code><a class="anchor" href="#archivedrive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ArchiveDrive</span><span class="p">(</span><span class="n">Drive</span><span class="p">)</span>
+</code></pre>
+<p>One archive's files, read and rewritten through <code>zipfile</code> or
+<code>tarfile</code>, or read (and a 7z rewritten) through 7-Zip.</p>
+<h4 id="archivedrivecapabilities"><code>ArchiveDrive.capabilities</code><a class="anchor" href="#archivedrivecapabilities" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">capabilities</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">((</span><span class="n">WRITE</span><span class="p">,</span> <span class="n">RENAME</span><span class="p">,</span> <span class="n">CHMOD</span><span class="p">,</span> <span class="n">SYMLINK</span><span class="p">))</span>
+</code></pre>
+<h4 id="archivedrivequick_listing"><code>ArchiveDrive.quick_listing</code><a class="anchor" href="#archivedrivequick_listing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">quick_listing</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Listed from the index in memory, wherever the archive came from.</p>
+<h4 id="archivedrivesite"><code>ArchiveDrive.site</code><a class="anchor" href="#archivedrivesite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">site</span> <span class="o">=</span> <span class="n">ARCHIVE_SITE</span>
+</code></pre>
+<h4 id="archivedrive__init__"><code>ArchiveDrive.__init__()</code><a class="anchor" href="#archivedrive__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">local</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">use</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">new</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">options</span><span class="p">:</span> <span class="n">ArchiveOptions</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">password</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>new</em> -- <code>(kind, compression)</code> -- makes an empty archive, written
+at the first <a href="#archivedrivefinish"><code>finish()</code></a>, where <em>local</em> is not there yet, packed as
+<em>options</em> say.  <em>password</em> opens an encrypted one.</p>
+<h4 id="archivedrive_load"><code>ArchiveDrive._load()</code><a class="anchor" href="#archivedrive_load" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_load</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The archive on the disk, opened: its kind, its compression, and
+whether 7-Zip reads it.</p>
+<h4 id="archivedrivedirty"><code>ArchiveDrive.dirty</code><a class="anchor" href="#archivedrivedirty" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">dirty</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there are changes <a href="#archivedrivefinish"><code>finish()</code></a> has still to write -- or
+to put back where the archive came from.</p>
+<h4 id="archivedriveat"><code>ArchiveDrive.at()</code><a class="anchor" href="#archivedriveat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">at</span><span class="p">(</span><span class="n">inner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'/'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p><em>inner</em> in this archive.</p>
+<h4 id="archivedrive_refuse"><code>ArchiveDrive._refuse()</code><a class="anchor" href="#archivedrive_refuse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_refuse</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">rewrite</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>EROFS</code> for a step this kind cannot take: none, in a read-only
+one; in a single compressed file any but writing its one member over
+(<em>rewrite</em>).</p>
+<h4 id="archivedrivesign"><code>ArchiveDrive.sign</code><a class="anchor" href="#archivedrivesign" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">sign</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>DN's <code>GetSign</code>: <code>ZIP</code>, <code>TAR</code>; a single compressed file's
+is its compression's, <code>GZ</code>.</p>
+<h4 id="archivedriveget_dir"><code>ArchiveDrive.get_dir()</code><a class="anchor" href="#archivedriveget_dir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get_dir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>ZIP:name.zip:/inside</code>: DN's <code>ZIP:C:NAME.ZIP\INSIDE</code>, the
+archive's own directory left out as DN left it out.</p>
+<h4 id="archivedrivescan"><code>ArchiveDrive.scan()</code><a class="anchor" href="#archivedrivescan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scan</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">free</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivescan"><code>Drive.scan</code></a>:</em></p>
+<p>A panel's read: the entries, why not, and the free space (or None).</p>
+<h4 id="archivedrivestat"><code>ArchiveDrive.stat()</code><a class="anchor" href="#archivedrivestat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivestat"><code>Drive.stat</code></a>:</em></p>
+<p><em>location</em>'s facts with links followed: an <code>os.stat_result</code> or a <a href="base.html#filestat"><code>FileStat</code></a>.</p>
+<h4 id="archivedrivelstat"><code>ArchiveDrive.lstat()</code><a class="anchor" href="#archivedrivelstat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lstat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivelstat"><code>Drive.lstat</code></a>:</em></p>
+<p><em>location</em>'s own facts, a link not followed; <a href="#archivedrivestat"><code>stat()</code></a> where the drive has no links.</p>
+<h4 id="archivedrivechildren"><code>ArchiveDrive.children()</code><a class="anchor" href="#archivedrivechildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Child</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechildren"><code>Drive.children</code></a>:</em></p>
+<p><em>location</em>'s entries, each with its <code>lstat</code> or the error that
+stopped it; raises if the directory cannot be listed at all.</p>
+<h4 id="archivedrivenames"><code>ArchiveDrive.names()</code><a class="anchor" href="#archivedrivenames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">names</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivenames"><code>Drive.names</code></a>:</em></p>
+<p>The names in the directory at <em>location</em>, from <a href="#archivedrivechildren"><code>children()</code></a>.</p>
+<h4 id="archivedrivereadlink"><code>ArchiveDrive.readlink()</code><a class="anchor" href="#archivedrivereadlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivereadlink"><code>Drive.readlink</code></a>:</em></p>
+<p>The target a symbolic link at <em>location</em> names, as written.</p>
+<h4 id="archivedriveopen_read"><code>ArchiveDrive.open_read()</code><a class="anchor" href="#archivedriveopen_read" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_read</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_read"><code>Drive.open_read</code></a>:</em></p>
+<p><em>location</em> opened to read its bytes from the start.</p>
+<h4 id="archivedrive_stage"><code>ArchiveDrive._stage()</code><a class="anchor" href="#archivedrive_stage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_stage</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>A new file to hold bytes written into the archive until it is rewritten.</p>
+<h4 id="archivedriveopen_write"><code>ArchiveDrive.open_write()</code><a class="anchor" href="#archivedriveopen_write" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_write</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">438</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_write"><code>Drive.open_write</code></a>:</em></p>
+<p><em>location</em> opened to write, created with <em>mode</em> if it is not there.</p>
+<h4 id="archivedrivemkdir"><code>ArchiveDrive.mkdir()</code><a class="anchor" href="#archivedrivemkdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mkdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">511</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivemkdir"><code>Drive.mkdir</code></a>:</em></p>
+<p>A directory made at <em>location</em> with <em>mode</em>; its parent must be there.</p>
+<h4 id="archivedrivermdir"><code>ArchiveDrive.rmdir()</code><a class="anchor" href="#archivedrivermdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rmdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivermdir"><code>Drive.rmdir</code></a>:</em></p>
+<p>The empty directory at <em>location</em> removed.</p>
+<h4 id="archivedriveunlink"><code>ArchiveDrive.unlink()</code><a class="anchor" href="#archivedriveunlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveunlink"><code>Drive.unlink</code></a>:</em></p>
+<p>The file or link at <em>location</em> removed (not a directory).</p>
+<h4 id="archivedriverename"><code>ArchiveDrive.rename()</code><a class="anchor" href="#archivedriverename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rename</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driverename"><code>Drive.rename</code></a>:</em></p>
+<p><code>os.rename</code>: <em>dest</em> must not be a directory that is there.</p>
+<h4 id="archivedrivereplace"><code>ArchiveDrive.replace()</code><a class="anchor" href="#archivedrivereplace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replace</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivereplace"><code>Drive.replace</code></a>:</em></p>
+<p><code>os.replace</code>: a file at <em>dest</em> goes.</p>
+<h4 id="archivedrivesymlink"><code>ArchiveDrive.symlink()</code><a class="anchor" href="#archivedrivesymlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">symlink</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivesymlink"><code>Drive.symlink</code></a>:</em></p>
+<p>A symbolic link made at <em>location</em> naming <em>target</em>.</p>
+<h4 id="archivedrivechmod"><code>ArchiveDrive.chmod()</code><a class="anchor" href="#archivedrivechmod" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chmod</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechmod"><code>Drive.chmod</code></a>:</em></p>
+<p><em>location</em>'s permission bits set to <em>mode</em>.</p>
+<h4 id="archivedriveutime"><code>ArchiveDrive.utime()</code><a class="anchor" href="#archivedriveutime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">utime</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">atime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mtime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveutime"><code>Drive.utime</code></a>:</em></p>
+<p><em>location</em>'s access and modification times set, in nanoseconds; a link itself when <em>follow</em>
+is false.</p>
+<h4 id="archivedrivefinish"><code>ArchiveDrive.finish()</code><a class="anchor" href="#archivedrivefinish" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every change since the last, written into the archive: the whole of
+it anew beside it, renamed over it, and -- for one fetched from another
+drive -- put back there.  Nothing to do when nothing changed.</p>
+<p><em>job</em>, given, is a copy's (<code>CopyJob</code>): the packing is counted into
+its <code>total_bytes</code>/<code>done_bytes</code> and <code>source</code>/<code>file_bytes</code>/
+<code>file_done</code>, and stops between chunks (<code>Stopped</code>) when it is
+stopped -- the archive on the disk as it was, the changes still to
+write (<a href="#archivedrivediscard"><code>discard()</code></a> drops them).</p>
+<h4 id="archivedrivediscard"><code>ArchiveDrive.discard()</code><a class="anchor" href="#archivedrivediscard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">discard</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every change since the last <a href="#archivedrivefinish"><code>finish()</code></a> dropped: the index read
+again from the archive as it is on the disk -- empty, for one not
+written yet -- and what was staged deleted.</p>
+<h4 id="archivedrivego_root"><code>ArchiveDrive.go_root()</code><a class="anchor" href="#archivedrivego_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">go_root</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>From now on, written as root: the archive on the disk fetched
+through the root helper into a private copy the rewrite is made in,
+and put back through it -- owner and mode kept (<code>usefile.upload</code>).
+What is staged stays staged, and members are still read from the
+archive as it was opened.  For one on the disk only; blocking.</p>
+<h4 id="archivedrive_put_back"><code>ArchiveDrive._put_back()</code><a class="anchor" href="#archivedrive_put_back" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_put_back</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The rewritten copy of an archive from another drive, back there.</p>
+<h4 id="archivedrive_walk"><code>ArchiveDrive._walk()</code><a class="anchor" href="#archivedrive_walk" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_walk</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">_Member</span><span class="p">,</span> <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>(path, member)</code> for every member of <em>node</em>, parents first.</p>
+<h4 id="archivedrive_write_tool"><code>ArchiveDrive._write_tool()</code><a class="anchor" href="#archivedrive_write_tool" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_tool</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The archive laid out as a directory -- the old one unpacked once,
+not a member at a time, its solid blocks being whole -- and packed
+anew by 7-Zip -- a 7z, or an encrypted zip -- or by rar.  <em>job</em> sees the laying
+out; 7-Zip's own packing it waits through.</p>
+<h4 id="archivedrive_write_stream"><code>ArchiveDrive._write_stream()</code><a class="anchor" href="#archivedrive_write_stream" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_write_stream</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The one member compressed anew as the file was, at <code>level</code>.</p>
+<h4 id="archivedrive_source"><code>ArchiveDrive._source()</code><a class="anchor" href="#archivedrive_source" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_source</span><span class="p">(</span><span class="n">member</span><span class="p">:</span> <span class="n">_Member</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p>Where <em>member</em>'s bytes are: its staged file, or the archive as it was.</p>
+<h4 id="archivedrivedescribe"><code>ArchiveDrive.describe()</code><a class="anchor" href="#archivedrivedescribe" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">describe</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>TArcDrive.GetDirInfo</code>: the archive, what kind, how many files,
+and the packed and unpacked size totals.</p>
+<h4 id="archivedrivetest"><code>ArchiveDrive.test()</code><a class="anchor" href="#archivedrivetest" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">test</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">locations</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Location</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>DN's <code>cmArcTest</code>: every member under <em>locations</em> (the whole
+archive, for None) read through, its check -- a zip's CRC, a 7z's --
+made on the way.  <code>(path, why)</code> for each that fails.  7z and rar are
+tested whole by their tool (<code>7z t</code>), as DN's archivers were.</p>
+<h4 id="archivedrivechange_up"><code>ArchiveDrive.change_up()</code><a class="anchor" href="#archivedrivechange_up" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">change_up</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Location</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>TArcDrive.ChangeUp</code> at the root: back where the archive is, the
+cursor on it.  By the letters alone, as a handler may ask on the loop.</p>
+<h4 id="archivedriveclose"><code>ArchiveDrive.close()</code><a class="anchor" href="#archivedriveclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Let go of the archive, writing what is still to write.  Whatever
+fails on the way is logged (<code>errors.log</code>) and the rest still done:
+the loop's side asks before it comes to this with changes pending
+(<code>navigator.widgets.drives.archive_finish</code>), so a failure here is a
+non-interactive exit's, which has no one to ask.</p>
+<h3 id="_counted"><code>_Counted</code><a class="anchor" href="#_counted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Counted</span>
+</code></pre>
+<p>A member's reader as <code>tarfile</code> reads it, counted into a job.</p>
+<h4 id="_counted__init__"><code>_Counted.__init__()</code><a class="anchor" href="#_counted__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">reader</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_countedread"><code>_Counted.read()</code><a class="anchor" href="#_countedread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="level_of"><code>level_of()</code><a class="anchor" href="#level_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">level_of</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>name</em>'s level to <em>kind</em>'s writer, or None: its own default.</p>
+<h3 id="format_missing"><code>format_missing()</code><a class="anchor" href="#format_missing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">format_missing</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Why a new archive of <em>kind</em> cannot be made here, or None.</p>
+<h3 id="can_encrypt"><code>can_encrypt()</code><a class="anchor" href="#can_encrypt" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_encrypt</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a password can be set on a new archive of <em>kind</em>: a 7z or a
+zip, through 7-Zip -- <code>zipfile</code> writes no encryption -- or a rar,
+through rar.</p>
+<h3 id="register_reader"><code>register_reader()</code><a class="anchor" href="#register_reader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_reader</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sniff</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">],</span> <span class="nb">bool</span><span class="p">],</span> <span class="nb">open</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Path</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">masks</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Reader</span>
+</code></pre>
+<p>Enter on a file <em>sniff</em> says is <em>kind</em> goes inside it, listed by what
+<em>open</em> returns; read-only, like a deb.  <em>masks</em> (<code>*.foo;*.bar</code>) are
+names that are archives -- coloured so, Enter going inside them -- as
+<a href="../appearance/filetypes.html#add_archive_masks"><code>navigator.lib.appearance.filetypes.add_archive_masks()</code></a> says; without
+them Enter on the file runs it as any file.  What <em>sniff</em> or <em>open</em>
+raises is reported (<code>errors.log</code>): the first is &quot;no&quot;, the second &quot;not an
+archive&quot;.  <code>ValueError</code> for a kind in use.  Undone by <a href="#unregister_reader"><code>unregister_reader()</code></a>.</p>
+<h3 id="unregister_reader"><code>unregister_reader()</code><a class="anchor" href="#unregister_reader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unregister_reader</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The reader for archives of <em>kind</em> taken away again, with its file masks: the undoing of
+<a href="#register_reader"><code>register_reader()</code></a>.</p>
+<h3 id="_plugin_open"><code>_plugin_open()</code><a class="anchor" href="#_plugin_open" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_plugin_open</span><span class="p">(</span><span class="n">local</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>local</em> opened by the first plugin reader that says it is one, or None.</p>
+<h3 id="_counting"><code>_counting()</code><a class="anchor" href="#_counting" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_counting</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>job</em> told the member <em>path</em> of <em>size</em> bytes is being packed.</p>
+<h3 id="_pump"><code>_pump()</code><a class="anchor" href="#_pump" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_pump</span><span class="p">(</span><span class="n">reader</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">writer</span><span class="p">:</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>reader</em> into <em>writer</em>, counted into <em>job</em> and stopped with it.</p>
+<h3 id="_private_file"><code>_private_file()</code><a class="anchor" href="#_private_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_private_file</span><span class="p">(</span><span class="n">suffix</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>A new file in Navigator's private directory, for a decompressed tar.</p>
+<h3 id="_zip_time"><code>_zip_time()</code><a class="anchor" href="#_zip_time" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_zip_time</span><span class="p">(</span><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>mtime</em> as a zip keeps it: local time, from 1980, to two seconds.</p>
+<h3 id="_open"><code>_open()</code><a class="anchor" href="#_open" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_open</span><span class="p">(</span><span class="n">local</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">password</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><code>(kind, archive, compression, plain)</code> for <em>local</em>, by what is in it,
+not its name: a 7z or rar -- or a zip with encrypted members -- through
+7-Zip; a squashfs image (or an AppImage's) through <code>unsquashfs</code>; a deb,
+an <code>ar</code>, an rpm or a cpio read here; a compressed tar or cpio, or else
+a single compressed file (<code>stream</code>).  <em>plain</em> is the file a <code>zst</code>
+one was decompressed into (the caller's to delete).  <em>job</em> stops the
+passes that decompress.</p>
+<h3 id="_open_compressed"><code>_open_compressed()</code><a class="anchor" href="#_open_compressed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_open_compressed</span><span class="p">(</span><span class="n">local</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">compression</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>A compressed file: a tar (as <code>tarfile</code> reads it, or a <code>zst</code>
+one through a plain copy), a cpio (decompressed into a plain one -- an
+initramfs, a <code>.cpio.gz</code>), else a single compressed file.</p>
+<h3 id="new_kind"><code>new_kind()</code><a class="anchor" href="#new_kind" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_kind</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>(kind, compression)</code> a new archive called <em>name</em> is written as, or None.</p>
+<h3 id="find"><code>find()</code><a class="anchor" href="#find" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ArchiveDrive</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The archive at <em>outer</em> if it is open already, else None.</p>
+<h3 id="open_archive"><code>open_archive()</code><a class="anchor" href="#open_archive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_archive</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">create</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">as_root</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">options</span><span class="p">:</span> <span class="n">ArchiveOptions</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">password</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ArchiveDrive</span>
+</code></pre>
+<p>The archive at <em>outer</em>, opened (or the one open already) and found by
+<a href="index.html#drive_of"><code>drive_of()</code></a> from now on.  A file on another
+drive is fetched first.  <a href="#notanarchive"><code>NotAnArchive</code></a> for anything else.</p>
+<p><em>create</em>: where nothing is there yet and the name says what kind
+(<a href="#new_kinds"><code>NEW_KINDS</code></a>), an empty archive to write into -- DN's
+<code>ArchiveFiles</code> packing into an archive named on the target line --
+packed as <em>options</em> say.  On another drive it is made in a private
+copy and put there by <a href="#archivedrivefinish"><code>ArchiveDrive.finish()</code></a> (<code>usefile.blank</code>).
+<em>password</em> opens an encrypted archive; <a href="#needpassword"><code>NeedPassword</code></a> without it.</p>
+<p>A file on the disk the user may not read raises <code>PermissionError</code> --
+not <a href="#notanarchive"><code>NotAnArchive</code></a>, which would have it run as a program -- and
+<em>as_root</em> opens it from a private copy fetched through the root helper,
+every rewrite put back through it (a departure;
+<a href="../system/elevate.html"><code>navigator.lib.system.elevate</code></a>).</p>
+<h3 id="hold"><code>hold()</code><a class="anchor" href="#hold" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hold</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">holder</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>holder</em> (a panel) counted in <em>outer</em>'s archive, so it stays open until <a href="#leave"><code>leave()</code></a> lets go of
+the last one.</p>
+<h3 id="leave"><code>leave()</code><a class="anchor" href="#leave" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">leave</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">holder</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ArchiveDrive</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>holder</em> out of <em>outer</em>'s archive; the drive, taken out of the open
+ones, when that was the last -- for the caller to close, on a thread.</p>
+<h3 id="release_unheld"><code>release_unheld()</code><a class="anchor" href="#release_unheld" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">release_unheld</span><span class="p">(</span><span class="n">outer</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>outer</em>'s archive closed if no panel is in it: one opened only to be
+written into (a copy's target), once the copy is done.</p>
+<h3 id="release_unused"><code>release_unused()</code><a class="anchor" href="#release_unused" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">release_unused</span><span class="p">(</span><span class="n">in_use</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="n">Location</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every archive no panel is in any more, closed: DN's <code>TArcDrive.Done</code>.</p>
+<h3 id="close_all"><code>close_all()</code><a class="anchor" href="#close_all" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every open archive closed, held or not: what quitting does, on a thread.</p>
+<h3 id="pending"><code>pending()</code><a class="anchor" href="#pending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pending</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ArchiveDrive</span><span class="p">]</span>
+</code></pre>
+<p>The archives open with changes still to write (<a href="#archivedrivedirty"><code>ArchiveDrive.dirty</code></a>).</p>
+<h3 id="keep_open"><code>keep_open()</code><a class="anchor" href="#keep_open" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">keep_open</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">ArchiveDrive</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ArchiveDrive</span>
+</code></pre>
+<p><em>drive</em>, let go of by its last panel with changes kept unwritten, open
+again among the archives -- held by no one, so <a href="#pending"><code>pending()</code></a> names it
+and the next visit, or quitting, finds it.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="archive_site"><code>ARCHIVE_SITE</code><a class="anchor" href="#archive_site" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ARCHIVE_SITE</span> <span class="o">=</span> <span class="n">Site</span><span class="p">(</span><span class="s1">'arc'</span><span class="p">)</span>
+</code></pre>
+<p>Every archive location's site: which archive is the <code>outer</code>'s business.</p>
+<h3 id="new_kinds"><code>NEW_KINDS</code><a class="anchor" href="#new_kinds" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NEW_KINDS</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'.zip'</span><span class="p">,</span> <span class="s1">'zip'</span><span class="p">,</span> <span class="s1">''</span><span class="p">),</span> <span class="p">(</span><span class="s1">'.jar'</span><span class="p">,</span> <span class="s1">'zip'</span><span class="p">,</span> <span class="s1">''</span><span class="p">),</span> <span class="p">(</span><span class="s1">'.tar.gz'</span><span class="p">,</span> <span class="s1">'tar'</span><span class="p">,</span> <span class="s1">'gz'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'.tgz'</span><span class="p">,</span><span class="o">...</span>
+</code></pre>
+<p>The names a new archive may be made under -- a copy's target that is not
+there yet -- and what each is written as.</p>
+<h3 id="formats"><code>FORMATS</code><a class="anchor" href="#formats" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FORMATS</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'ZIP'</span><span class="p">,</span> <span class="s1">'.zip'</span><span class="p">,</span> <span class="p">(</span><span class="s1">'zip'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)),</span> <span class="p">(</span><span class="s1">'7Z'</span><span class="p">,</span> <span class="s1">'.7z'</span><span class="p">,</span> <span class="p">(</span><span class="s1">'7z'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)),</span> <span class="p">(</span><span class="s1">'TAR'</span><span class="p">,</span> <span class="s1">'.tar'</span><span class="p">,</span> <span class="p">(</span><span class="s1">'t...</span>
+</code></pre>
+<p>File &gt; Archive &gt; <em>Create archive...</em>'s <em>Archive type</em>, in its order: the label,
+the name's suffix, and <code>(kind, compression)</code>.</p>
+<h3 id="level_names"><code>LEVEL_NAMES</code><a class="anchor" href="#level_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LEVEL_NAMES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'store'</span><span class="p">,</span> <span class="s1">'fastest'</span><span class="p">,</span> <span class="s1">'normal'</span><span class="p">,</span> <span class="s1">'maximum'</span><span class="p">,</span> <span class="s1">'ultra'</span><span class="p">)</span>
+</code></pre>
+<p><em>Compression</em>'s levels, in its order -- DN's Normal/Faster/Maximum,
+with <em>Store</em> and <em>Ultra</em> either side.</p>
+<h3 id="levels"><code>LEVELS</code><a class="anchor" href="#levels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LEVELS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{(</span><span class="s1">'zip'</span><span class="p">,</span> <span class="s1">''</span><span class="p">):</span> <span class="p">{</span><span class="s1">'store'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'fastest'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'normal'</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span> <span class="s1">'maximum'</span><span class="p">:</span> <span class="mi">9</span><span class="p">,</span> <span class="s1">'ultra'</span><span class="p">:</span> <span class="o">...</span>
+</code></pre>
+<p>What each level is to each writer: deflate's or a compressor's level, xz's
+preset, 7-Zip's <code>-mx</code>.  A level a format has not got is missing, and
+greyed in the box; a plain tar has none.</p>
+<h3 id="tool_kinds"><code>TOOL_KINDS</code><a class="anchor" href="#tool_kinds" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOOL_KINDS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'7z'</span><span class="p">,</span> <span class="s1">'rar'</span><span class="p">)</span>
+</code></pre>
+<p>The kinds read through an archiver's command line (<code>arctool</code>).</p>
+<h3 id="read_only_kinds"><code>READ_ONLY_KINDS</code><a class="anchor" href="#read_only_kinds" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READ_ONLY_KINDS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'deb'</span><span class="p">,</span> <span class="s1">'rpm'</span><span class="p">,</span> <span class="s1">'cpio'</span><span class="p">,</span> <span class="s1">'squashfs'</span><span class="p">,</span> <span class="s1">'ar'</span><span class="p">]</span>
+</code></pre>
+<p>The kinds read and never written (<code>members.ListedArchive</code>): every step
+that would change one is <code>EROFS</code>, and its capabilities grey them.</p>
+<h3 id="readers"><code>READERS</code><a class="anchor" href="#readers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READERS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Reader</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>The readers plugins added, asked before Navigator's own.</p>
+<h3 id="stream"><code>STREAM</code><a class="anchor" href="#stream" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STREAM</span> <span class="o">=</span> <span class="s1">'stream'</span>
+</code></pre>
+<p>A single compressed file (<a href="stream.html"><code>navigator.lib.drives.stream</code></a>): its one
+member may be written over, nothing else.</p>
+<h3 id="_umask"><code>_UMASK</code><a class="anchor" href="#_umask" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_UMASK</span> <span class="o">=</span> <span class="n">_read_umask</span><span class="p">()</span>
+</code></pre>
+<p>Read once, at import, as <code>filecopy</code>'s is: what a member made here is given.</p>
+<h3 id="_broken"><code>_BROKEN</code><a class="anchor" href="#_broken" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BROKEN</span> <span class="o">=</span> <span class="p">(</span><span class="ne">OSError</span><span class="p">,</span> <span class="ne">EOFError</span><span class="p">,</span> <span class="n">struct</span><span class="o">.</span><span class="n">error</span><span class="p">,</span> <span class="ne">ValueError</span><span class="p">,</span> <span class="ne">UnicodeDecodeError</span><span class="p">,</span> <span class="n">lzma</span><span class="o">.</span><span class="n">LZMAEr</span><span class="o">...</span>
+</code></pre>
+<p>What a damaged archive of the kinds read here raises.</p>
+<h3 id="_holders"><code>_HOLDERS</code><a class="anchor" href="#_holders" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_HOLDERS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="n">Location</span><span class="p">,</span> <span class="nb">set</span><span class="p">[</span><span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>Who is in each archive open: the panels showing a place in it.  The last
+one out closes it.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="arctool.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/drives/archive.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

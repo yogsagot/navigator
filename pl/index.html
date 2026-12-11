@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="pl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pomoc programu Navigator - Navigator</title>
+<meta name="description" content="Navigator to odtworzenie dwupanelowego menedżera plików DOS Navigator dla współczesnych terminali. Te strony są jego podręcznikiem: te same pliki pokazuje F1 wewnątrz programu Navigator.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/pl/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Pomoc programu Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>pis treści</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalacja</a>
+    <a href="../dev/guides/pl/index.html"><span class="hot">P</span>rzewodniki</a>
+    <a href="../dev/reference/index.html"><span class="hot">D</span>okumentacja</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ęzyk</summary>
+      <ul class="menubox">
+<li><a href="../en/index.html" lang="en">English</a></li>
+<li><a href="../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../he/index.html" lang="he">עברית</a></li>
+<li><a href="../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../es/index.html" lang="es">Español</a></li>
+<li><a href="../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="index.html" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">C</span>zcionka</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemowa o stałej szerokości</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Spis treści</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Spis treści">
+    <div class="frame">
+      <p class="caption">Spis treści</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root selected"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html" aria-current="page">Pomoc programu Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Pliki i katalogi</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panele</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operacje na plikach</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archiwa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Porównywanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Drzewa katalogów</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Miejsca inne niż dysk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Praca jako root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Połączenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Zakładki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Przeglądanie i zmienianie plików</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Podgląd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Edytor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makra</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Praca z programem Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Wiersz poleceń i konsola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Uruchamianie programu Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Okna dialogowe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopiowanie i wklejanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Ustawienia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klawisze i kolory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Menu użytkownika i skojarzenia plików</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Wtyczki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Narzędzia</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Narzędzia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Gra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">O pomocy</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Wtyczki</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Klient API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Klient IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Lista procesów</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Podgląd obok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Rozmiary katalogów</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Serwery języka</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Szyfrowanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Usługi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="pl" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Pomoc programu Navigator</h1>
+<article>
+<p>Navigator to odtworzenie dwupanelowego menedżera plików DOS Navigator dla współczesnych terminali. Te strony są jego
+podręcznikiem: te same pliki pokazuje <kbd>F1</kbd> wewnątrz programu Navigator.</p>
+<h2 id="pierwsze-kroki">Pierwsze kroki<a class="anchor" href="#pierwsze-kroki" aria-hidden="true">§</a></h2>
+<p>Na górze ekranu jest pasek menu, pod nim dwa <a href="panels.html">panele</a> z plikami, pod nimi <a href="console.html">wiersz poleceń</a>,
+a w ostatnim wierszu pasek klawiszy, który podaje, co robią klawisze funkcyjne. W terminalu, który to zgłasza,
+przytrzymanie <code>Alt</code>, <code>Ctrl</code> lub <code>Shift</code> pokazuje, co robią klawisze z tym klawiszem.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Klawisz</th>
+<th>Co robi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd></td>
+<td>Przełącza między panelami</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Wchodzi do katalogu albo otwiera plik</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd>, <kbd>F4</kbd></td>
+<td><a href="viewer.html">Wyświetla</a> lub <a href="editor.html">edytuje</a> plik</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd>, <kbd>F6</kbd></td>
+<td><a href="file-operations.html#kopiowanie-i-przenoszenie">Kopiuje albo zmienia nazwę i przenosi</a></td>
+</tr>
+<tr>
+<td><kbd>F7</kbd></td>
+<td>Tworzy katalog</td>
+</tr>
+<tr>
+<td><kbd>F8</kbd></td>
+<td>Usuwa</td>
+</tr>
+<tr>
+<td><kbd>F10</kbd></td>
+<td>Otwiera menu</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+O</kbd></td>
+<td>Pokazuje <a href="console.html">konsolę</a> za oknami</td>
+</tr>
+<tr>
+<td><kbd>Alt+X</kbd></td>
+<td>Kończy pracę</td>
+</tr>
+<tr>
+<td><kbd>F1</kbd></td>
+<td>Pomoc dotycząca tego, co właśnie robisz; zobacz <a href="help.html">O pomocy</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Każde polecenie jest w menu, a obok niego jego klawisz. <kbd>Alt+Shift+P</kbd> znajduje polecenie po wpisaniu części jego
+nazwy.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="464" height="524" viewBox="0 0 464 524" class="shot" role="img" aria-label="Menu Plik otwarte pod paskiem menu, przy każdym poleceniu jego klawisz" style="--w: 464" preserveAspectRatio="xMinYMin meet"><title>Menu Plik otwarte pod paskiem menu, przy każdym poleceniu jego klawisz</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="40" height="20" fill="#aaaaaa"/>
+<rect x="40" y="0" width="60" height="20" fill="#00aa00"/>
+<rect x="100" y="0" width="340" height="20" fill="#aaaaaa"/>
+<rect x="0" y="20" width="30" height="20" fill="#555555"/>
+<rect x="30" y="20" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="20" width="20" height="20" fill="#555555"/>
+<rect x="0" y="40" width="30" height="20" fill="#555555"/>
+<rect x="30" y="40" width="20" height="20" fill="#aaaaaa"/>
+<rect x="50" y="40" width="350" height="20" fill="#00aa00"/>
+<rect x="400" y="40" width="20" height="20" fill="#aaaaaa"/>
+<rect x="420" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="30" height="20" fill="#555555"/>
+<rect x="30" y="60" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="30" height="20" fill="#555555"/>
+<rect x="30" y="80" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="30" height="20" fill="#555555"/>
+<rect x="30" y="100" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="30" height="20" fill="#555555"/>
+<rect x="30" y="120" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="30" height="20" fill="#555555"/>
+<rect x="30" y="140" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="30" height="20" fill="#555555"/>
+<rect x="30" y="160" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="30" height="20" fill="#555555"/>
+<rect x="30" y="180" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="30" height="20" fill="#555555"/>
+<rect x="30" y="200" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="30" height="20" fill="#555555"/>
+<rect x="30" y="220" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="30" height="20" fill="#555555"/>
+<rect x="30" y="240" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="240" width="20" height="20" fill="#000000"/>
+<rect x="0" y="260" width="30" height="20" fill="#555555"/>
+<rect x="30" y="260" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="260" width="20" height="20" fill="#000000"/>
+<rect x="0" y="280" width="30" height="20" fill="#555555"/>
+<rect x="30" y="280" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="280" width="20" height="20" fill="#000000"/>
+<rect x="0" y="300" width="30" height="20" fill="#555555"/>
+<rect x="30" y="300" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="300" width="20" height="20" fill="#000000"/>
+<rect x="0" y="320" width="30" height="20" fill="#555555"/>
+<rect x="30" y="320" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="320" width="20" height="20" fill="#000000"/>
+<rect x="0" y="340" width="30" height="20" fill="#555555"/>
+<rect x="30" y="340" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="340" width="20" height="20" fill="#000000"/>
+<rect x="0" y="360" width="30" height="20" fill="#555555"/>
+<rect x="30" y="360" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="360" width="20" height="20" fill="#000000"/>
+<rect x="0" y="380" width="30" height="20" fill="#555555"/>
+<rect x="30" y="380" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="380" width="20" height="20" fill="#000000"/>
+<rect x="0" y="400" width="30" height="20" fill="#555555"/>
+<rect x="30" y="400" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="400" width="20" height="20" fill="#000000"/>
+<rect x="0" y="420" width="30" height="20" fill="#555555"/>
+<rect x="30" y="420" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="420" width="20" height="20" fill="#000000"/>
+<rect x="0" y="440" width="30" height="20" fill="#555555"/>
+<rect x="30" y="440" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="440" width="20" height="20" fill="#000000"/>
+<rect x="0" y="460" width="30" height="20" fill="#555555"/>
+<rect x="30" y="460" width="390" height="20" fill="#aaaaaa"/>
+<rect x="420" y="460" width="20" height="20" fill="#000000"/>
+<rect x="0" y="480" width="50" height="20" fill="#555555"/>
+<rect x="50" y="480" width="390" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">≡</text>
+<text x="50" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">P</text>
+<text x="60" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">lik</text>
+<text x="110" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">D</text>
+<text x="120" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">ysk</text>
+<text x="170" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">N</text>
+<text x="180" y="15" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">arzędzia</text>
+<text x="280" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">P</text>
+<text x="290" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">a</text>
+<text x="300" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">nel</text>
+<text x="350" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">M</text>
+<text x="360" y="15" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">enedżer</text>
+<text x="20" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[</text>
+<text x="10" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/b</text>
+<text x="60" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">P</text>
+<text x="70" y="55" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">odgląd</text>
+<text x="380" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="420" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">..</text>
+<text x="10" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/d</text>
+<text x="60" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">E</text>
+<text x="70" y="75" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">dytuj</text>
+<text x="380" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="420" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">na</text>
+<text x="10" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/s</text>
+<text x="60" y="95" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Otwórz</text>
+<text x="130" y="95" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">progra</text>
+<text x="190" y="95" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">m</text>
+<text x="200" y="95" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">em...</text>
+<text x="420" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">na</text>
+<text x="10" y="115" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/t</text>
+<text x="60" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">S</text>
+<text x="70" y="115" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">zukaj...</text>
+<text x="330" y="115" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-F7</text>
+<text x="420" y="115" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">na</text>
+<text x="20" y="135" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">.</text>
+<text x="60" y="135" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Zamień</text>
+<text x="130" y="135" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">w</text>
+<text x="150" y="135" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#000000">plikach...</text>
+<text x="270" y="135" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-Shift-F7</text>
+<text x="420" y="135" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">__</text>
+<text x="20" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#87afff">c</text>
+<text x="60" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">K</text>
+<text x="70" y="155" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">opiuj...</text>
+<text x="370" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F5</text>
+<text x="420" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">ap</text>
+<text x="20" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">L</text>
+<text x="60" y="175" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Zmie</text>
+<text x="100" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">ń</text>
+<text x="120" y="175" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#000000">nazwę/przenieś...</text>
+<text x="370" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F6</text>
+<text x="420" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">co</text>
+<text x="20" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">M</text>
+<text x="60" y="195" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">Narzędzia</text>
+<text x="160" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">n</text>
+<text x="170" y="195" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">azw</text>
+<text x="380" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="420" y="195" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">sc</text>
+<text x="20" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">n</text>
+<text x="60" y="215" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">Co</text>
+<text x="80" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">f</text>
+<text x="90" y="215" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">nij</text>
+<text x="130" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">operację</text>
+<text x="330" y="215" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Ctrl-Z</text>
+<text x="420" y="215" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">wi</text>
+<text x="20" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">p</text>
+<text x="60" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">A</text>
+<text x="70" y="235" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">rchiwum</text>
+<text x="380" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="20" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#e5b567">R</text>
+<text x="60" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">D</text>
+<text x="70" y="255" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">owiązania</text>
+<text x="380" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="20" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">s</text>
+<text x="60" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">R</text>
+<text x="70" y="275" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#000000">ozdziel/połącz...</text>
+<text x="60" y="295" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">Porównaj</text>
+<text x="150" y="295" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">p</text>
+<text x="160" y="295" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">l</text>
+<text x="170" y="295" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">iki...</text>
+<text x="60" y="315" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Druku</text>
+<text x="110" y="315" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">j</text>
+<text x="320" y="315" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Ctrl-F9</text>
+<text x="60" y="335" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">U</text>
+<text x="70" y="335" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">t</text>
+<text x="80" y="335" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">wórz</text>
+<text x="130" y="335" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">katalog</text>
+<text x="370" y="335" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F7</text>
+<text x="60" y="355" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">U</text>
+<text x="70" y="355" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">suń</text>
+<text x="370" y="355" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F8</text>
+<text x="60" y="375" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Atry</text>
+<text x="100" y="375" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">b</text>
+<text x="110" y="375" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">uty</text>
+<text x="150" y="375" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">pliku...</text>
+<text x="340" y="375" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-E</text>
+<text x="60" y="395" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Kodowan</text>
+<text x="130" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">i</text>
+<text x="140" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">e</text>
+<text x="380" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="60" y="415" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Usuń</text>
+<text x="110" y="415" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#000000">pojedynczy</text>
+<text x="220" y="415" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">plik</text>
+<text x="310" y="415" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">Shift-F8</text>
+<text x="60" y="435" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Wykonaj</text>
+<text x="140" y="435" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">polecenie</text>
+<text x="240" y="435" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">O</text>
+<text x="250" y="435" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">S</text>
+<text x="60" y="455" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Wyjś</text>
+<text x="100" y="455" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">c</text>
+<text x="110" y="455" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">ie</text>
+<text x="340" y="455" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-X</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="5" y1="30" x2="5" y2="40" stroke="#d8d8d8"/>
+<line x1="5" y1="30" x2="10" y2="30" stroke="#d8d8d8"/>
+<line x1="15" y1="30" x2="10" y2="30" stroke="#d8d8d8"/>
+<line x1="15" y1="30" x2="20" y2="30" stroke="#d8d8d8"/>
+<line x1="45" y1="30" x2="45" y2="40" stroke="#000000"/>
+<line x1="45" y1="30" x2="50" y2="30" stroke="#000000"/>
+<line x1="55" y1="30" x2="50" y2="30" stroke="#000000"/>
+<line x1="55" y1="30" x2="60" y2="30" stroke="#000000"/>
+<line x1="65" y1="30" x2="60" y2="30" stroke="#000000"/>
+<line x1="65" y1="30" x2="70" y2="30" stroke="#000000"/>
+<line x1="75" y1="30" x2="70" y2="30" stroke="#000000"/>
+<line x1="75" y1="30" x2="80" y2="30" stroke="#000000"/>
+<line x1="85" y1="30" x2="80" y2="30" stroke="#000000"/>
+<line x1="85" y1="30" x2="90" y2="30" stroke="#000000"/>
+<line x1="95" y1="30" x2="90" y2="30" stroke="#000000"/>
+<line x1="95" y1="30" x2="100" y2="30" stroke="#000000"/>
+<line x1="105" y1="30" x2="100" y2="30" stroke="#000000"/>
+<line x1="105" y1="30" x2="110" y2="30" stroke="#000000"/>
+<line x1="115" y1="30" x2="110" y2="30" stroke="#000000"/>
+<line x1="115" y1="30" x2="120" y2="30" stroke="#000000"/>
+<line x1="125" y1="30" x2="120" y2="30" stroke="#000000"/>
+<line x1="125" y1="30" x2="130" y2="30" stroke="#000000"/>
+<line x1="135" y1="30" x2="130" y2="30" stroke="#000000"/>
+<line x1="135" y1="30" x2="140" y2="30" stroke="#000000"/>
+<line x1="145" y1="30" x2="140" y2="30" stroke="#000000"/>
+<line x1="145" y1="30" x2="150" y2="30" stroke="#000000"/>
+<line x1="155" y1="30" x2="150" y2="30" stroke="#000000"/>
+<line x1="155" y1="30" x2="160" y2="30" stroke="#000000"/>
+<line x1="165" y1="30" x2="160" y2="30" stroke="#000000"/>
+<line x1="165" y1="30" x2="170" y2="30" stroke="#000000"/>
+<line x1="175" y1="30" x2="170" y2="30" stroke="#000000"/>
+<line x1="175" y1="30" x2="180" y2="30" stroke="#000000"/>
+<line x1="185" y1="30" x2="180" y2="30" stroke="#000000"/>
+<line x1="185" y1="30" x2="190" y2="30" stroke="#000000"/>
+<line x1="195" y1="30" x2="190" y2="30" stroke="#000000"/>
+<line x1="195" y1="30" x2="200" y2="30" stroke="#000000"/>
+<line x1="205" y1="30" x2="200" y2="30" stroke="#000000"/>
+<line x1="205" y1="30" x2="210" y2="30" stroke="#000000"/>
+<line x1="215" y1="30" x2="210" y2="30" stroke="#000000"/>
+<line x1="215" y1="30" x2="220" y2="30" stroke="#000000"/>
+<line x1="225" y1="30" x2="220" y2="30" stroke="#000000"/>
+<line x1="225" y1="30" x2="230" y2="30" stroke="#000000"/>
+<line x1="235" y1="30" x2="230" y2="30" stroke="#000000"/>
+<line x1="235" y1="30" x2="240" y2="30" stroke="#000000"/>
+<line x1="245" y1="30" x2="240" y2="30" stroke="#000000"/>
+<line x1="245" y1="30" x2="250" y2="30" stroke="#000000"/>
+<line x1="255" y1="30" x2="250" y2="30" stroke="#000000"/>
+<line x1="255" y1="30" x2="260" y2="30" stroke="#000000"/>
+<line x1="265" y1="30" x2="260" y2="30" stroke="#000000"/>
+<line x1="265" y1="30" x2="270" y2="30" stroke="#000000"/>
+<line x1="275" y1="30" x2="270" y2="30" stroke="#000000"/>
+<line x1="275" y1="30" x2="280" y2="30" stroke="#000000"/>
+<line x1="285" y1="30" x2="280" y2="30" stroke="#000000"/>
+<line x1="285" y1="30" x2="290" y2="30" stroke="#000000"/>
+<line x1="295" y1="30" x2="290" y2="30" stroke="#000000"/>
+<line x1="295" y1="30" x2="300" y2="30" stroke="#000000"/>
+<line x1="305" y1="30" x2="300" y2="30" stroke="#000000"/>
+<line x1="305" y1="30" x2="310" y2="30" stroke="#000000"/>
+<line x1="315" y1="30" x2="310" y2="30" stroke="#000000"/>
+<line x1="315" y1="30" x2="320" y2="30" stroke="#000000"/>
+<line x1="325" y1="30" x2="320" y2="30" stroke="#000000"/>
+<line x1="325" y1="30" x2="330" y2="30" stroke="#000000"/>
+<line x1="335" y1="30" x2="330" y2="30" stroke="#000000"/>
+<line x1="335" y1="30" x2="340" y2="30" stroke="#000000"/>
+<line x1="345" y1="30" x2="340" y2="30" stroke="#000000"/>
+<line x1="345" y1="30" x2="350" y2="30" stroke="#000000"/>
+<line x1="355" y1="30" x2="350" y2="30" stroke="#000000"/>
+<line x1="355" y1="30" x2="360" y2="30" stroke="#000000"/>
+<line x1="365" y1="30" x2="360" y2="30" stroke="#000000"/>
+<line x1="365" y1="30" x2="370" y2="30" stroke="#000000"/>
+<line x1="375" y1="30" x2="370" y2="30" stroke="#000000"/>
+<line x1="375" y1="30" x2="380" y2="30" stroke="#000000"/>
+<line x1="385" y1="30" x2="380" y2="30" stroke="#000000"/>
+<line x1="385" y1="30" x2="390" y2="30" stroke="#000000"/>
+<line x1="395" y1="30" x2="390" y2="30" stroke="#000000"/>
+<line x1="395" y1="30" x2="400" y2="30" stroke="#000000"/>
+<line x1="405" y1="30" x2="405" y2="40" stroke="#000000"/>
+<line x1="405" y1="30" x2="400" y2="30" stroke="#000000"/>
+<line x1="425" y1="30" x2="420" y2="30" stroke="#d8d8d8"/>
+<line x1="425" y1="30" x2="430" y2="30" stroke="#d8d8d8"/>
+<line x1="435" y1="30" x2="430" y2="30" stroke="#d8d8d8"/>
+<line x1="435" y1="30" x2="440" y2="30" stroke="#d8d8d8"/>
+<line x1="5" y1="50" x2="5" y2="40" stroke="#d8d8d8"/>
+<line x1="5" y1="50" x2="5" y2="60" stroke="#d8d8d8"/>
+<line x1="45" y1="50" x2="45" y2="40" stroke="#000000"/>
+<line x1="45" y1="50" x2="45" y2="60" stroke="#000000"/>
+<line x1="405" y1="50" x2="405" y2="40" stroke="#000000"/>
+<line x1="405" y1="50" x2="405" y2="60" stroke="#000000"/>
+<line x1="5" y1="70" x2="5" y2="60" stroke="#d8d8d8"/>
+<line x1="5" y1="70" x2="5" y2="80" stroke="#d8d8d8"/>
+<line x1="45" y1="70" x2="45" y2="60" stroke="#000000"/>
+<line x1="45" y1="70" x2="45" y2="80" stroke="#000000"/>
+<line x1="405" y1="70" x2="405" y2="60" stroke="#000000"/>
+<line x1="405" y1="70" x2="405" y2="80" stroke="#000000"/>
+<line x1="5" y1="90" x2="5" y2="80" stroke="#d8d8d8"/>
+<line x1="5" y1="90" x2="5" y2="100" stroke="#d8d8d8"/>
+<line x1="45" y1="90" x2="45" y2="80" stroke="#000000"/>
+<line x1="45" y1="90" x2="45" y2="100" stroke="#000000"/>
+<line x1="405" y1="90" x2="405" y2="80" stroke="#000000"/>
+<line x1="405" y1="90" x2="405" y2="100" stroke="#000000"/>
+<line x1="5" y1="110" x2="5" y2="100" stroke="#d8d8d8"/>
+<line x1="5" y1="110" x2="5" y2="120" stroke="#d8d8d8"/>
+<line x1="45" y1="110" x2="45" y2="100" stroke="#000000"/>
+<line x1="45" y1="110" x2="45" y2="120" stroke="#000000"/>
+<line x1="405" y1="110" x2="405" y2="100" stroke="#000000"/>
+<line x1="405" y1="110" x2="405" y2="120" stroke="#000000"/>
+<line x1="5" y1="130" x2="5" y2="120" stroke="#d8d8d8"/>
+<line x1="5" y1="130" x2="5" y2="140" stroke="#d8d8d8"/>
+<line x1="45" y1="130" x2="45" y2="120" stroke="#000000"/>
+<line x1="45" y1="130" x2="45" y2="140" stroke="#000000"/>
+<line x1="405" y1="130" x2="405" y2="120" stroke="#000000"/>
+<line x1="405" y1="130" x2="405" y2="140" stroke="#000000"/>
+<line x1="5" y1="150" x2="5" y2="140" stroke="#d8d8d8"/>
+<line x1="5" y1="150" x2="5" y2="160" stroke="#d8d8d8"/>
+<line x1="45" y1="150" x2="45" y2="140" stroke="#000000"/>
+<line x1="45" y1="150" x2="45" y2="160" stroke="#000000"/>
+<line x1="405" y1="150" x2="405" y2="140" stroke="#000000"/>
+<line x1="405" y1="150" x2="405" y2="160" stroke="#000000"/>
+<line x1="5" y1="170" x2="5" y2="160" stroke="#d8d8d8"/>
+<line x1="5" y1="170" x2="5" y2="180" stroke="#d8d8d8"/>
+<line x1="45" y1="170" x2="45" y2="160" stroke="#000000"/>
+<line x1="45" y1="170" x2="45" y2="180" stroke="#000000"/>
+<line x1="405" y1="170" x2="405" y2="160" stroke="#000000"/>
+<line x1="405" y1="170" x2="405" y2="180" stroke="#000000"/>
+<line x1="5" y1="190" x2="5" y2="180" stroke="#d8d8d8"/>
+<line x1="5" y1="190" x2="5" y2="200" stroke="#d8d8d8"/>
+<line x1="45" y1="190" x2="45" y2="180" stroke="#000000"/>
+<line x1="45" y1="190" x2="45" y2="200" stroke="#000000"/>
+<line x1="405" y1="190" x2="405" y2="180" stroke="#000000"/>
+<line x1="405" y1="190" x2="405" y2="200" stroke="#000000"/>
+<line x1="5" y1="210" x2="5" y2="200" stroke="#d8d8d8"/>
+<line x1="5" y1="210" x2="5" y2="220" stroke="#d8d8d8"/>
+<line x1="45" y1="210" x2="45" y2="200" stroke="#000000"/>
+<line x1="45" y1="210" x2="45" y2="220" stroke="#000000"/>
+<line x1="405" y1="210" x2="405" y2="200" stroke="#000000"/>
+<line x1="405" y1="210" x2="405" y2="220" stroke="#000000"/>
+<line x1="5" y1="230" x2="5" y2="220" stroke="#d8d8d8"/>
+<line x1="5" y1="230" x2="5" y2="240" stroke="#d8d8d8"/>
+<line x1="45" y1="230" x2="45" y2="220" stroke="#000000"/>
+<line x1="45" y1="230" x2="45" y2="240" stroke="#000000"/>
+<line x1="405" y1="230" x2="405" y2="220" stroke="#000000"/>
+<line x1="405" y1="230" x2="405" y2="240" stroke="#000000"/>
+<line x1="5" y1="250" x2="5" y2="240" stroke="#d8d8d8"/>
+<line x1="5" y1="250" x2="5" y2="260" stroke="#d8d8d8"/>
+<line x1="45" y1="250" x2="45" y2="240" stroke="#000000"/>
+<line x1="45" y1="250" x2="45" y2="260" stroke="#000000"/>
+<line x1="405" y1="250" x2="405" y2="240" stroke="#000000"/>
+<line x1="405" y1="250" x2="405" y2="260" stroke="#000000"/>
+<line x1="5" y1="270" x2="5" y2="260" stroke="#d8d8d8"/>
+<line x1="5" y1="270" x2="5" y2="280" stroke="#d8d8d8"/>
+<line x1="45" y1="270" x2="45" y2="260" stroke="#000000"/>
+<line x1="45" y1="270" x2="45" y2="280" stroke="#000000"/>
+<line x1="405" y1="270" x2="405" y2="260" stroke="#000000"/>
+<line x1="405" y1="270" x2="405" y2="280" stroke="#000000"/>
+<line x1="5" y1="290" x2="5" y2="280" stroke="#d8d8d8"/>
+<line x1="5" y1="290" x2="5" y2="300" stroke="#d8d8d8"/>
+<line x1="45" y1="290" x2="45" y2="280" stroke="#000000"/>
+<line x1="45" y1="290" x2="45" y2="300" stroke="#000000"/>
+<line x1="405" y1="290" x2="405" y2="280" stroke="#000000"/>
+<line x1="405" y1="290" x2="405" y2="300" stroke="#000000"/>
+<line x1="5" y1="310" x2="5" y2="300" stroke="#d8d8d8"/>
+<line x1="5" y1="310" x2="5" y2="320" stroke="#d8d8d8"/>
+<line x1="45" y1="310" x2="45" y2="300" stroke="#000000"/>
+<line x1="45" y1="310" x2="45" y2="320" stroke="#000000"/>
+<line x1="405" y1="310" x2="405" y2="300" stroke="#000000"/>
+<line x1="405" y1="310" x2="405" y2="320" stroke="#000000"/>
+<line x1="5" y1="330" x2="5" y2="320" stroke="#d8d8d8"/>
+<line x1="5" y1="330" x2="5" y2="340" stroke="#d8d8d8"/>
+<line x1="45" y1="330" x2="45" y2="320" stroke="#000000"/>
+<line x1="45" y1="330" x2="45" y2="340" stroke="#000000"/>
+<line x1="405" y1="330" x2="405" y2="320" stroke="#000000"/>
+<line x1="405" y1="330" x2="405" y2="340" stroke="#000000"/>
+<line x1="5" y1="350" x2="5" y2="340" stroke="#d8d8d8"/>
+<line x1="5" y1="350" x2="5" y2="360" stroke="#d8d8d8"/>
+<line x1="45" y1="350" x2="45" y2="340" stroke="#000000"/>
+<line x1="45" y1="350" x2="45" y2="360" stroke="#000000"/>
+<line x1="405" y1="350" x2="405" y2="340" stroke="#000000"/>
+<line x1="405" y1="350" x2="405" y2="360" stroke="#000000"/>
+<line x1="5" y1="370" x2="5" y2="360" stroke="#d8d8d8"/>
+<line x1="5" y1="370" x2="5" y2="380" stroke="#d8d8d8"/>
+<line x1="45" y1="370" x2="45" y2="360" stroke="#000000"/>
+<line x1="45" y1="370" x2="45" y2="380" stroke="#000000"/>
+<line x1="405" y1="370" x2="405" y2="360" stroke="#000000"/>
+<line x1="405" y1="370" x2="405" y2="380" stroke="#000000"/>
+<line x1="5" y1="390" x2="5" y2="380" stroke="#d8d8d8"/>
+<line x1="5" y1="390" x2="5" y2="400" stroke="#d8d8d8"/>
+<line x1="45" y1="390" x2="45" y2="380" stroke="#000000"/>
+<line x1="45" y1="390" x2="45" y2="400" stroke="#000000"/>
+<line x1="405" y1="390" x2="405" y2="380" stroke="#000000"/>
+<line x1="405" y1="390" x2="405" y2="400" stroke="#000000"/>
+<line x1="5" y1="410" x2="5" y2="400" stroke="#d8d8d8"/>
+<line x1="5" y1="410" x2="5" y2="420" stroke="#d8d8d8"/>
+<line x1="45" y1="410" x2="45" y2="400" stroke="#000000"/>
+<line x1="45" y1="410" x2="45" y2="420" stroke="#000000"/>
+<line x1="405" y1="410" x2="405" y2="400" stroke="#000000"/>
+<line x1="405" y1="410" x2="405" y2="420" stroke="#000000"/>
+<line x1="5" y1="430" x2="5" y2="420" stroke="#d8d8d8"/>
+<line x1="5" y1="430" x2="5" y2="440" stroke="#d8d8d8"/>
+<line x1="45" y1="430" x2="45" y2="420" stroke="#000000"/>
+<line x1="45" y1="430" x2="45" y2="440" stroke="#000000"/>
+<line x1="405" y1="430" x2="405" y2="420" stroke="#000000"/>
+<line x1="405" y1="430" x2="405" y2="440" stroke="#000000"/>
+<line x1="5" y1="450" x2="5" y2="440" stroke="#d8d8d8"/>
+<line x1="5" y1="450" x2="5" y2="460" stroke="#d8d8d8"/>
+<line x1="45" y1="450" x2="45" y2="440" stroke="#000000"/>
+<line x1="45" y1="450" x2="45" y2="460" stroke="#000000"/>
+<line x1="405" y1="450" x2="405" y2="440" stroke="#000000"/>
+<line x1="405" y1="450" x2="405" y2="460" stroke="#000000"/>
+<line x1="5" y1="470" x2="5" y2="460" stroke="#d8d8d8"/>
+<line x1="5" y1="470" x2="5" y2="480" stroke="#d8d8d8"/>
+<line x1="45" y1="470" x2="45" y2="460" stroke="#000000"/>
+<line x1="45" y1="470" x2="50" y2="470" stroke="#000000"/>
+<line x1="55" y1="470" x2="50" y2="470" stroke="#000000"/>
+<line x1="55" y1="470" x2="60" y2="470" stroke="#000000"/>
+<line x1="65" y1="470" x2="60" y2="470" stroke="#000000"/>
+<line x1="65" y1="470" x2="70" y2="470" stroke="#000000"/>
+<line x1="75" y1="470" x2="70" y2="470" stroke="#000000"/>
+<line x1="75" y1="470" x2="80" y2="470" stroke="#000000"/>
+<line x1="85" y1="470" x2="80" y2="470" stroke="#000000"/>
+<line x1="85" y1="470" x2="90" y2="470" stroke="#000000"/>
+<line x1="95" y1="470" x2="90" y2="470" stroke="#000000"/>
+<line x1="95" y1="470" x2="100" y2="470" stroke="#000000"/>
+<line x1="105" y1="470" x2="100" y2="470" stroke="#000000"/>
+<line x1="105" y1="470" x2="110" y2="470" stroke="#000000"/>
+<line x1="115" y1="470" x2="110" y2="470" stroke="#000000"/>
+<line x1="115" y1="470" x2="120" y2="470" stroke="#000000"/>
+<line x1="125" y1="470" x2="120" y2="470" stroke="#000000"/>
+<line x1="125" y1="470" x2="130" y2="470" stroke="#000000"/>
+<line x1="135" y1="470" x2="130" y2="470" stroke="#000000"/>
+<line x1="135" y1="470" x2="140" y2="470" stroke="#000000"/>
+<line x1="145" y1="470" x2="140" y2="470" stroke="#000000"/>
+<line x1="145" y1="470" x2="150" y2="470" stroke="#000000"/>
+<line x1="155" y1="470" x2="150" y2="470" stroke="#000000"/>
+<line x1="155" y1="470" x2="160" y2="470" stroke="#000000"/>
+<line x1="165" y1="470" x2="160" y2="470" stroke="#000000"/>
+<line x1="165" y1="470" x2="170" y2="470" stroke="#000000"/>
+<line x1="175" y1="470" x2="170" y2="470" stroke="#000000"/>
+<line x1="175" y1="470" x2="180" y2="470" stroke="#000000"/>
+<line x1="185" y1="470" x2="180" y2="470" stroke="#000000"/>
+<line x1="185" y1="470" x2="190" y2="470" stroke="#000000"/>
+<line x1="195" y1="470" x2="190" y2="470" stroke="#000000"/>
+<line x1="195" y1="470" x2="200" y2="470" stroke="#000000"/>
+<line x1="205" y1="470" x2="200" y2="470" stroke="#000000"/>
+<line x1="205" y1="470" x2="210" y2="470" stroke="#000000"/>
+<line x1="215" y1="470" x2="210" y2="470" stroke="#000000"/>
+<line x1="215" y1="470" x2="220" y2="470" stroke="#000000"/>
+<line x1="225" y1="470" x2="220" y2="470" stroke="#000000"/>
+<line x1="225" y1="470" x2="230" y2="470" stroke="#000000"/>
+<line x1="235" y1="470" x2="230" y2="470" stroke="#000000"/>
+<line x1="235" y1="470" x2="240" y2="470" stroke="#000000"/>
+<line x1="245" y1="470" x2="240" y2="470" stroke="#000000"/>
+<line x1="245" y1="470" x2="250" y2="470" stroke="#000000"/>
+<line x1="255" y1="470" x2="250" y2="470" stroke="#000000"/>
+<line x1="255" y1="470" x2="260" y2="470" stroke="#000000"/>
+<line x1="265" y1="470" x2="260" y2="470" stroke="#000000"/>
+<line x1="265" y1="470" x2="270" y2="470" stroke="#000000"/>
+<line x1="275" y1="470" x2="270" y2="470" stroke="#000000"/>
+<line x1="275" y1="470" x2="280" y2="470" stroke="#000000"/>
+<line x1="285" y1="470" x2="280" y2="470" stroke="#000000"/>
+<line x1="285" y1="470" x2="290" y2="470" stroke="#000000"/>
+<line x1="295" y1="470" x2="290" y2="470" stroke="#000000"/>
+<line x1="295" y1="470" x2="300" y2="470" stroke="#000000"/>
+<line x1="305" y1="470" x2="300" y2="470" stroke="#000000"/>
+<line x1="305" y1="470" x2="310" y2="470" stroke="#000000"/>
+<line x1="315" y1="470" x2="310" y2="470" stroke="#000000"/>
+<line x1="315" y1="470" x2="320" y2="470" stroke="#000000"/>
+<line x1="325" y1="470" x2="320" y2="470" stroke="#000000"/>
+<line x1="325" y1="470" x2="330" y2="470" stroke="#000000"/>
+<line x1="335" y1="470" x2="330" y2="470" stroke="#000000"/>
+<line x1="335" y1="470" x2="340" y2="470" stroke="#000000"/>
+<line x1="345" y1="470" x2="340" y2="470" stroke="#000000"/>
+<line x1="345" y1="470" x2="350" y2="470" stroke="#000000"/>
+<line x1="355" y1="470" x2="350" y2="470" stroke="#000000"/>
+<line x1="355" y1="470" x2="360" y2="470" stroke="#000000"/>
+<line x1="365" y1="470" x2="360" y2="470" stroke="#000000"/>
+<line x1="365" y1="470" x2="370" y2="470" stroke="#000000"/>
+<line x1="375" y1="470" x2="370" y2="470" stroke="#000000"/>
+<line x1="375" y1="470" x2="380" y2="470" stroke="#000000"/>
+<line x1="385" y1="470" x2="380" y2="470" stroke="#000000"/>
+<line x1="385" y1="470" x2="390" y2="470" stroke="#000000"/>
+<line x1="395" y1="470" x2="390" y2="470" stroke="#000000"/>
+<line x1="395" y1="470" x2="400" y2="470" stroke="#000000"/>
+<line x1="405" y1="470" x2="405" y2="460" stroke="#000000"/>
+<line x1="405" y1="470" x2="400" y2="470" stroke="#000000"/>
+<line x1="5" y1="490" x2="5" y2="480" stroke="#d8d8d8"/>
+<line x1="5" y1="490" x2="5" y2="500" stroke="#d8d8d8"/>
+<line x1="395" y1="490" x2="395" y2="480" stroke="#555555"/>
+<line x1="395" y1="490" x2="395" y2="500" stroke="#555555"/>
+<line x1="405" y1="490" x2="405" y2="480" stroke="#555555"/>
+<line x1="405" y1="490" x2="405" y2="500" stroke="#555555"/>
+</g>
+</g>
+</svg>
+</p>
+<h2 id="spis-treści">Spis treści<a class="anchor" href="#spis-tre%C5%9Bci" aria-hidden="true">§</a></h2>
+<p>Pliki i katalogi:</p>
+<ul>
+<li><a href="panels.html">Panele</a>: poruszanie się, widoki, sortowanie, zaznaczanie, panel informacyjny, kolumny, filtr,
+wyszukiwanie plików i duplikatów, pliki list</li>
+<li><a href="file-operations.html">Operacje na plikach</a>: kopiowanie i przenoszenie, zmiana nazwy, usuwanie, cofanie,
+atrybuty, dowiązania, dzielenie i łączenie, UU, sumy kontrolne, konwersja tekstu, otwieranie
+w innej aplikacji, drukowanie</li>
+<li><a href="archives.html">Archiwa</a>: formaty, otwieranie, testowanie, tworzenie archiwum i wypakowywanie z niego</li>
+<li><a href="compare.html">Porównywanie</a>: katalogi, okno synchronizacji, dwa pliki</li>
+<li><a href="trees.html">Drzewa katalogów</a>: drzewo obok panelu, zmiana katalogu, okno drzewa</li>
+<li><a href="drives.html">Miejsca inne niż dysk</a>: archiwa, serwery, kontenery, woluminy, obrazy dysków, Kosz</li>
+<li><a href="as-root.html">Praca jako root</a>: robienie tego, do czego brakuje uprawnień, i dostęp roota</li>
+<li><a href="connections.html">Połączenia</a>: menedżer połączeń, hasła, klucze hostów, przekierowania portów, zapisane
+połączenia</li>
+<li><a href="bookmarks.html">Zakładki</a>: lista i jej klawisze</li>
+</ul>
+<p>Przeglądanie i zmienianie plików:</p>
+<ul>
+<li><a href="viewer.html">Podgląd</a>: jego klawisze, otwieranie pliku, strony, pliki PDF i obrazy, wyszukiwanie, filtrowanie
+wierszy, drzewo danych, tabele</li>
+<li><a href="editor.html">Edytor</a>: jego klawisze, otwieranie pliku, bloki, wyszukiwanie i zamiana, przejście do wiersza,
+marginesy, podświetlanie składni</li>
+<li><a href="macros.html">Makra</a>: nagrane klawisze i makra edytora</li>
+</ul>
+<p>Praca z programem Navigator:</p>
+<ul>
+<li><a href="console.html">Wiersz poleceń i konsola</a>: uruchamianie poleceń, okna poleceń, historie</li>
+<li><a href="command-line.html">Uruchamianie programu Navigator</a>: opcje polecenia <code>nav</code></li>
+<li><a href="windows.html">Okna</a>: przechodzenie między oknami, dwa widoki jednego tekstu, operacje w tle, zapisywanie
+pulpitu, lista okien, paleta poleceń</li>
+<li><a href="dialogs.html">Okna dialogowe</a>: ich klawisze i wybieranie pliku</li>
+<li><a href="clipboard.html">Kopiowanie i wklejanie</a>: klawisze, narzędzia schowka i to, co robi z nimi każdy terminal</li>
+<li><a href="settings.html">Ustawienia</a>: każda strona <em>Opcje &gt; Ustawienia</em></li>
+<li><a href="customizing.html">Klawisze i kolory</a>: skróty klawiszowe, kolory motywu</li>
+<li><a href="user-menu.html">Menu użytkownika i skojarzenia plików</a></li>
+<li><a href="plugins.html">Wtyczki</a>: włączanie, wyłączanie, instalowanie i usuwanie, katalog, <code>nav plugin</code></li>
+</ul>
+<p>Narzędzia:</p>
+<ul>
+<li>
+<p><a href="calculator.html">Kalkulator</a>: jego cztery oblicza, wyrażenia i klawisze</p>
+</li>
+<li>
+<p><a href="utilities.html">Narzędzia</a>: środowisko, informacje o systemie,
+kalendarz, tablica znaków, SmartPad, menu systemowe</p>
+</li>
+<li>
+<p><a href="game.html">Gra</a>: jej klawisze, Najlepsza dziesiątka, jej ustawienia</p>
+</li>
+<li>
+<p><a href="help.html">O pomocy</a>: pomoc tam, gdzie jesteś, i klawisze tego okna</p>
+</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalacja</a>
+<a href="panels.html" data-key="F4" rel="next"><span class="key">4</span>Następna</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/pl/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Kod źródłowy</a>
+</footer>
+</body>
+</html>

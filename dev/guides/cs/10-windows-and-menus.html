@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="cs" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okna a nabídky - Navigator</title>
+<meta name="description" content="Okna leží na ploše Desktop a překrývají se; každé je Window, které uživatel může přetáhnout, změnit mu velikost, zvětšit a zavřít. Nabídky jsou stromy neviditelných widgetů položek, které...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/cs/10-windows-and-menus.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/10-windows-and-menus.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/10-windows-and-menus.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/10-windows-and-menus.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/10-windows-and-menus.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/10-windows-and-menus.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/10-windows-and-menus.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/10-windows-and-menus.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/10-windows-and-menus.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/10-windows-and-menus.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/10-windows-and-menus.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/10-windows-and-menus.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/10-windows-and-menus.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/10-windows-and-menus.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/10-windows-and-menus.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/10-windows-and-menus.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/10-windows-and-menus.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/10-windows-and-menus.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/10-windows-and-menus.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/10-windows-and-menus.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/10-windows-and-menus.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/10-windows-and-menus.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/10-windows-and-menus.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Okna a nabídky</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../cs/index.html"><span class="hot">O</span>bsah</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalace</a>
+    <a href="index.html"><span class="hot">P</span>říručky</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../en/10-windows-and-menus.html" lang="en">English</a></li>
+<li><a href="../lv/10-windows-and-menus.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/10-windows-and-menus.html" lang="ru">Русский</a></li>
+<li><a href="../he/10-windows-and-menus.html" lang="he">עברית</a></li>
+<li><a href="../ar/10-windows-and-menus.html" lang="ar">العربية</a></li>
+<li><a href="../ja/10-windows-and-menus.html" lang="ja">日本語</a></li>
+<li><a href="../zh/10-windows-and-menus.html" lang="zh">中文</a></li>
+<li><a href="../de/10-windows-and-menus.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/10-windows-and-menus.html" lang="fr">Français</a></li>
+<li><a href="../es/10-windows-and-menus.html" lang="es">Español</a></li>
+<li><a href="../pt/10-windows-and-menus.html" lang="pt">Português</a></li>
+<li><a href="../it/10-windows-and-menus.html" lang="it">Italiano</a></li>
+<li><a href="../ko/10-windows-and-menus.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/10-windows-and-menus.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/10-windows-and-menus.html" lang="uk">Українська</a></li>
+<li><a href="../pl/10-windows-and-menus.html" lang="pl">Polski</a></li>
+<li><a href="../tr/10-windows-and-menus.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/10-windows-and-menus.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/10-windows-and-menus.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/10-windows-and-menus.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/10-windows-and-menus.html" lang="th">ไทย</a></li>
+<li><a href="../hi/10-windows-and-menus.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/10-windows-and-menus.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/10-windows-and-menus.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/10-windows-and-menus.html" lang="ur">اردو</a></li>
+<li><a href="10-windows-and-menus.html" lang="cs" aria-current="true">Čeština</a></li>
+<li><a href="../sv/10-windows-and-menus.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/10-windows-and-menus.html" lang="ro">Română</a></li>
+<li><a href="../hu/10-windows-and-menus.html" lang="hu">Magyar</a></li>
+<li><a href="../el/10-windows-and-menus.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/10-windows-and-menus.html" lang="da">Dansk</a></li>
+<li><a href="../fi/10-windows-and-menus.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/10-windows-and-menus.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/10-windows-and-menus.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/10-windows-and-menus.html" lang="bg">Български</a></li>
+<li><a href="../hr/10-windows-and-menus.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/10-windows-and-menus.html" lang="sr">Српски</a></li>
+<li><a href="../sl/10-windows-and-menus.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/10-windows-and-menus.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/10-windows-and-menus.html" lang="et">Eesti</a></li>
+<li><a href="../ca/10-windows-and-menus.html" lang="ca">Català</a></li>
+<li><a href="../ms/10-windows-and-menus.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/10-windows-and-menus.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/10-windows-and-menus.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/10-windows-and-menus.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/10-windows-and-menus.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/10-windows-and-menus.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/10-windows-and-menus.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/10-windows-and-menus.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/10-windows-and-menus.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/10-windows-and-menus.html" lang="gl">Galego</a></li>
+<li><a href="../eu/10-windows-and-menus.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/10-windows-and-menus.html" lang="sq">Shqip</a></li>
+<li><a href="../is/10-windows-and-menus.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/10-windows-and-menus.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/10-windows-and-menus.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/10-windows-and-menus.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/10-windows-and-menus.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/10-windows-and-menus.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/10-windows-and-menus.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/10-windows-and-menus.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/10-windows-and-menus.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/10-windows-and-menus.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové neproporcionální písmo</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Pro vývojáře</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programátorské příručky</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Přehled</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Smyčka událostí</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgety</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktivní hodnoty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Události, příkazy a klávesy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Šablony stylů</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Jazyk .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenty</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialogová okna a ovládací prvky</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html" aria-current="page">Okna a nabídky</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#okno-ve-zna%C4%8Dkov%C3%A1n%C3%AD">Okno ve značkování</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#otev%C5%99en%C3%AD-p%C5%99enesen%C3%AD-do-pop%C5%99ed%C3%AD-a-zav%C5%99en%C3%AD">Otevření, přenesení do popředí a zavření</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#dotaz-p%C5%99ed-zav%C5%99en%C3%ADm">Dotaz před zavřením</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#li%C5%A1ta-nab%C3%ADdek-ve-zna%C4%8Dkov%C3%A1n%C3%AD">Lišta nabídek ve značkování</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#vlastn%C3%AD-nab%C3%ADdka-okna">Vlastní nabídka okna</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nab%C3%ADdky-z-pythonu">Nabídky z Pythonu</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#vyskakovac%C3%AD-nab%C3%ADdky">Vyskakovací nabídky</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kontextov%C3%A9-nab%C3%ADdky">Kontextové nabídky</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#paleta-p%C5%99%C3%ADkaz%C5%AF">Paleta příkazů</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgety z Pythonu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Databáze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Překlad a text zprava doleva</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Uvnitř Navigatoru</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Psaní zásuvného modulu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testování</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Referenční příručka knihovny</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="cs" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Okna a nabídky</h1>
+<article>
+<p>Okna leží na ploše <a href="../../reference/navml/widgets/desktop/desktop.html#desktop"><code>Desktop</code></a> a překrývají se; každé je
+<a href="../../reference/navml/widgets/window/window.html#window"><code>Window</code></a>, které uživatel může přetáhnout, změnit mu velikost,
+zvětšit a zavřít. Nabídky jsou stromy neviditelných widgetů položek, které zobrazuje
+<a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubar"><code>MenuBar</code></a> nebo
+<a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a>.</p>
+<h2 id="okno-ve-značkování">Okno ve značkování<a class="anchor" href="#okno-ve-zna%C4%8Dkov%C3%A1n%C3%AD" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.list_viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="cs">#: A list of bookmarks, in a window of its own.</span>
+<span class="nc">BookmarkWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bookmarks"</span>
+<span class="w">    </span><span class="na">help_topic</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookmarks.md"</span>
+<span class="w">    </span><span class="n">x</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="w">    </span><span class="n">y</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="w">    </span><span class="n">width</span> <span class="o">=</span> <span class="mi">40</span>
+<span class="w">    </span><span class="n">height</span> <span class="o">=</span> <span class="mi">15</span>
+<span class="w">    </span><span class="na">min_width</span><span class="p">:</span><span class="w"> </span><span class="mi">24</span>
+<span class="w">    </span><span class="na">first_focus</span><span class="p">:</span><span class="w"> </span><span class="nb">list</span>
+
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">CloseWindow</span>
+
+<span class="w">    </span><span class="nc">ListViewer</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">list</span>
+<span class="w">        </span><span class="na">framed</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">fill</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+</code></pre>
+<ul>
+<li><strong>Obdélník je stav.</strong> Přetažení, změna velikosti i zvětšení přiřazují <code>x</code>, <code>y</code>, <code>width</code> a <code>height</code>, takže jim
+dejte počáteční hodnoty pomocí <code>=</code>, nikdy vazbu.</li>
+<li><code>first_focus</code> určuje ovládací prvek, na který přejde klávesnice, kdykoli se okno stane aktivním.</li>
+<li><code>zoomable</code>, <code>resizable</code>, <code>closable</code> a <code>tileable</code> (všechny ve výchozím stavu zapnuté) vypínají jednotlivé části
+rámu okna.</li>
+<li><code>zoomed = True</code> otevře okno přes celou plochu.</li>
+</ul>
+<h2 id="otevření-přenesení-do-popředí-a-zavření">Otevření, přenesení do popředí a zavření<a class="anchor" href="#otev%C5%99en%C3%AD-p%C5%99enesen%C3%AD-do-pop%C5%99ed%C3%AD-a-zav%C5%99en%C3%AD" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Window</span>
+
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">()</span>
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Notes"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">log</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Log"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span>          <span class="c1"># log: the last opened is on top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>        <span class="c1"># bring notes forward with its keyboard</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()</span>              <span class="c1"># bottom to top</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">window_numbered</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>     <span class="c1"># notes: Win+1 / Alt+Shift+F1</span>
+<span class="n">notes</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                  <span class="c1"># off the desktop; the next one is activated</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Volání</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopopen"><code>Desktop.open(window)</code></a></td>
+<td>přidá okno navrch, očísluje ho a dá mu klávesnici</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktopactivate"><code>Desktop.activate(window)</code></a></td>
+<td>přenese okno do popředí a vrátí klávesnici ovládacímu prvku, který ji měl</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowmove_to"><code>Window.move_to(x, y)</code></a>, <a href="../../reference/navml/widgets/window/window.html#windowresize_to"><code>resize_to(w, h)</code></a>, <a href="../../reference/navml/widgets/window/window.html#windowlocate"><code>locate(x, y, w, h)</code></a></td>
+<td>umístí okno, ponechané na ploše a nad jeho minimální velikostí</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowtoggle_zoom"><code>Window.toggle_zoom()</code></a></td>
+<td>vyplní plochu, nebo se vrátí zpět</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowbegin_move"><code>Window.begin_move()</code></a></td>
+<td>Ctrl+F5: šipky posouvají, Shift+šipky mění velikost, Enter ponechá, Esc vrátí zpět</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/desktop/desktop.html#desktoptile"><code>Desktop.tile()</code></a>, <a href="../../reference/navml/widgets/desktop/desktop.html#desktopcascade"><code>cascade()</code></a>, <a href="../../reference/navml/widgets/desktop/desktop.html#desktopclose_all"><code>close_all()</code></a></td>
+<td><em>Okno &gt; Dlaždice</em>, <em>Kaskáda</em>, <em>Zavřít vše</em></td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowrequest_close"><code>Window.request_close()</code></a></td>
+<td>zavře okno, jako by o to požádal uživatel: nejdřív se zeptá, pokud okno musí</td>
+</tr>
+<tr>
+<td><a href="../../reference/navml/widgets/window/window.html#windowclose"><code>Window.close()</code></a></td>
+<td>zavře okno hned, bez dotazů</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Desktop.open_windows</code> je reaktivní n-tice oken, nahrazená, když se některé otevře nebo zavře; navažte se na ni, chcete-li
+zobrazit všechna. <em>Okno &gt; Seznam</em> (Alt+0) je příkaz <code>WindowManager</code>, který spouští plocha; vypisuje každé okno podle
+<a href="../../reference/navml/widgets/window/window.html#windowlist_name"><code>list_name()</code></a>, kterou okno může přepsat.</p>
+<p>Vlastní klávesy plochy: Ctrl+F5 velikost/přesun, Alt+Z zvětšení, F9/Shift+F9 další/předchozí, Ctrl+F4 zavřít,
+Alt+0 seznam.</p>
+<h2 id="dotaz-před-zavřením">Dotaz před zavřením<a class="anchor" href="#dotaz-p%C5%99ed-zav%C5%99en%C3%ADm" aria-hidden="true">§</a></h2>
+<p>Okno, které má co ztratit, to oznámí v <a href="../../reference/navml/widgets/window/window.html#windowmust_ask"><code>must_ask()</code></a>,
+která je synchronní, a zeptá se v
+<a href="../../reference/navml/widgets/window/window.html#windowask_to_close"><code>ask_to_close()</code></a>, která smí zobrazit dialogové
+okno. Prochází jimi ikona zavření, Ctrl+F4, <em>Zavřít vše</em> i ukončení programu.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Desktop</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Window</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Notes</span><span class="p">(</span><span class="n">Window</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">changed</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">changed</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span>
+            <span class="n">title</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">title</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Discard the changes?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">desktop</span> <span class="o">=</span> <span class="n">Desktop</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">))</span>
+
+<span class="n">notes</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Notes</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"One"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">other</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">Window</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Two"</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">10</span><span class="p">))</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">w</span><span class="o">.</span><span class="n">number</span> <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">tile</span><span class="p">()</span>                       <span class="c1"># one above the other</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">notes</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">other</span><span class="o">.</span><span class="n">y</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>
+
+<span class="n">desktop</span><span class="o">.</span><span class="n">activate</span><span class="p">(</span><span class="n">notes</span><span class="p">)</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"f4"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>   <span class="c1"># Ctrl+F4: close the active window</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"enter"</span><span class="p">),</span>           <span class="c1"># Yes</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">notes</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">desktop</span><span class="o">.</span><span class="n">windows</span><span class="p">()),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">desktop</span><span class="o">.</span><span class="n">active_window</span> <span class="ow">is</span> <span class="n">other</span> <span class="ow">and</span> <span class="n">other</span><span class="o">.</span><span class="n">number</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<h2 id="lišta-nabídek-ve-značkování">Lišta nabídek ve značkování<a class="anchor" href="#li%C5%A1ta-nab%C3%ADdek-ve-zna%C4%8Dkov%C3%A1n%C3%AD" aria-hidden="true">§</a></h2>
+<p>Nabídky se píší jako strom. <code>SubMenu</code> otevírá rozbalovací okno, <code>MenuItem</code> žádá o příkaz, <code>MenuLine</code> je oddělovač.
+Zkrácený zápis drží každou položku na jednom řádku:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CascadeWindows</span><span class="p">,</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">NextWindow</span><span class="p">,</span> <span class="n">TileWindows</span><span class="p">,</span> <span class="n">WindowManager</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_bar</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+
+<span class="cs">#: The application's menu.</span>
+<span class="nc">MainMenu</span><span class="p">(</span><span class="nc">MenuBar</span><span class="p">):</span>
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~W~indow'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Arrange and switch windows"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~N~ext'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">NextWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~T~ile'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">TileWindows</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'C~a~scade'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CascadeWindows</span>
+<span class="w">        </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~M~ore'</span>
+<span class="w">            </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">window_more</span>
+<span class="w">            </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~L~ist...'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">WindowManager</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'Alt-0'</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"Close the active window"</span>
+</code></pre>
+<ul>
+<li>Položka, jejíž příkaz právě nemůže nic spustit, je zašedlá; položka bez <code>command</code> je zašedlá vždy.</li>
+<li><code>key</code> se zobrazuje, jen dokud příkaz neváže žádná tabulka kláves; navázaná klávesa se čte z vazby.</li>
+<li><code>tooltip</code> se zobrazuje nad otevřenou nabídkou; <code>help_topic</code> je to, co ukáže F1, dokud je položka zvýrazněná.</li>
+<li>Znak ✓ u položky pochází z <code>checks()</code> příkazu (řádek <code>checked:</code> v bloku <code>commands:</code>); <code>ticked: True</code> ji zaškrtne
+bez ohledu na to.</li>
+<li>Každé podnabídce dejte <code>id</code>: podle něj ji najde Python (<code>main_menu.window</code>).</li>
+</ul>
+<h2 id="vlastní-nabídka-okna">Vlastní nabídka okna<a class="anchor" href="#vlastn%C3%AD-nab%C3%ADdka-okna" aria-hidden="true">§</a></h2>
+<p><code>SubMenu</code>, které je potomkem okna, se připojí k liště, dokud je to okno aktivní, a umístí se podle <code>after</code>/<code>before</code>
+(anglického popisku na liště). <code>local_menu</code> z téže nabídky udělá jeho nabídku pro pravé tlačítko myši a Shift+F10:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">CloseWindow</span><span class="p">,</span> <span class="n">ZoomWindow</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_line</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuLine</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">GameWindow</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Game"</span>
+<span class="w">    </span><span class="na">local_menu</span><span class="p">:</span><span class="w"> </span><span class="n">game_menu</span>
+
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~G~ame'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'File'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">game_menu</span>
+<span class="w">        </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"This window's commands"</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~Z~oom'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ZoomWindow</span>
+<span class="w">        </span><span class="nc">MenuLine</span><span class="p">:</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~C~lose'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">CloseWindow</span>
+</code></pre>
+<p>Lišta zobrazuje takové nabídky, když je jejím <a href="../../reference/navml/widgets/menu/menu_bar/menu_bar.html#menubarcontext"><code>context</code></a>
+toto okno; Navigator ho váže na aktivní okno plochy.</p>
+<h2 id="nabídky-z-pythonu">Nabídky z Pythonu<a class="anchor" href="#nab%C3%ADdky-z-pythonu" aria-hidden="true">§</a></h2>
+<p><code>MenuBar</code> a <code>SubMenu</code> sdílejí metody třídy
+<a href="../../reference/navml/widgets/menu/sub_menu/sub_menu.html#menucontainer"><code>MenuContainer</code></a>. Kotvou (<code>before=</code>, <code>after=</code>,
+<code>remove_entry</code>) je položka, její anglický popisek bez vlnovek, nebo příkaz.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuBar</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Greet</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Greet"</span>
+
+
+<span class="n">bar</span> <span class="o">=</span> <span class="n">MenuBar</span><span class="p">()</span>
+<span class="n">file</span> <span class="o">=</span> <span class="n">bar</span><span class="o">.</span><span class="n">add_submenu</span><span class="p">(</span><span class="s2">"~F~ile"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">"F3"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_line</span><span class="p">()</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~Q~uit"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~G~reet"</span><span class="p">,</span> <span class="n">Greet</span><span class="p">,</span> <span class="n">before</span><span class="o">=</span><span class="s2">"Quit"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="p">[</span><span class="nb">getattr</span><span class="p">(</span><span class="n">e</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">file</span><span class="o">.</span><span class="n">entries</span><span class="p">()]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~O~pen"</span><span class="p">,</span> <span class="s2">"---"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">,</span> <span class="s2">"~Q~uit"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">bar</span><span class="o">.</span><span class="n">item_for</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"~G~reet"</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">e</span><span class="o">.</span><span class="n">text</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">bar</span><span class="o">.</span><span class="n">path_to</span><span class="p">(</span><span class="n">Greet</span><span class="p">)]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"~F~ile"</span><span class="p">,</span> <span class="s2">"~G~reet"</span><span class="p">]</span>
+
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Open"</span><span class="p">)</span><span class="o">.</span><span class="n">disabled</span> <span class="o">=</span> <span class="kc">True</span>    <span class="c1"># greyed whatever its command says</span>
+<span class="n">file</span><span class="o">.</span><span class="n">entry</span><span class="p">(</span><span class="s2">"Quit"</span><span class="p">)</span><span class="o">.</span><span class="n">hidden</span> <span class="o">=</span> <span class="kc">True</span>      <span class="c1"># left out of the box</span>
+<span class="n">file</span><span class="o">.</span><span class="n">move_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s2">"Open"</span><span class="p">)</span>
+<span class="n">file</span><span class="o">.</span><span class="n">remove_entry</span><span class="p">(</span><span class="n">Greet</span><span class="p">)</span>
+</code></pre>
+<h2 id="vyskakovací-nabídky">Vyskakovací nabídky<a class="anchor" href="#vyskakovac%C3%AD-nab%C3%ADdky" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navml/widgets/menu/popup_menu/popup_menu.html#popupmenu"><code>PopupMenu</code></a> zobrazí jedno <code>SubMenu</code> kdekoli
+a odpoví vybraným <code>MenuItem</code>, nebo <code>None</code>. Stejně jako dialogové okno se spouští pomocí <code>spawn</code> a čeká se na ni až
+tam.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">PopupMenu</span><span class="p">,</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">sort</span> <span class="o">=</span> <span class="n">SubMenu</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">caption</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"By ~n~ame"</span><span class="p">,</span> <span class="s2">"By ~s~ize"</span><span class="p">,</span> <span class="s2">"By ~d~ate"</span><span class="p">):</span>
+    <span class="n">sort</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="n">caption</span><span class="p">)</span>       <span class="c1"># no command: a choice, never greyed</span>
+
+<span class="n">chosen</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">pick</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Application</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">item</span> <span class="o">=</span> <span class="k">await</span> <span class="n">PopupMenu</span><span class="p">(</span><span class="n">sort</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s2">"Sort"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
+    <span class="n">chosen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">item</span><span class="o">.</span><span class="n">text</span> <span class="k">if</span> <span class="n">item</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">Widget</span><span class="p">(),</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="mi">16</span><span class="p">))</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="n">pick</span><span class="p">(</span><span class="n">app</span><span class="p">)),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"s"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">chosen</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">chosen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"By ~s~ize"</span><span class="p">]</span>
+</code></pre>
+<h2 id="kontextové-nabídky">Kontextové nabídky<a class="anchor" href="#kontextov%C3%A9-nab%C3%ADdky" aria-hidden="true">§</a></h2>
+<p>Pravé tlačítko myši, klávesa Menu nebo Shift+F10 otevře kontextovou nabídku widgetu. Okno ji dostane z <code>local_menu</code>.
+Každý jiný widget přimíchá
+<a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhost"><code>ContextMenuHost</code></a> a drží potomka
+<a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenu"><code>ContextMenu</code></a>, který se k liště nikdy
+nepřipojí:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">ContextMenu</span><span class="p">,</span> <span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ClipboardCopy</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">FileList</span><span class="p">(</span><span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">ListViewer</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="n">menu</span> <span class="o">=</span> <span class="n">ContextMenu</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">)</span>
+        <span class="n">menu</span><span class="o">.</span><span class="n">add_item</span><span class="p">(</span><span class="s2">"~C~opy"</span><span class="p">,</span> <span class="n">ClipboardCopy</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">index</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">index_at</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>          <span class="c1"># move to the row clicked first</span>
+        <span class="k">if</span> <span class="n">index</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">index</span>
+</code></pre>
+<p>Vybraný příkaz se spustí z hostitele, ne z toho, co mělo klávesnici. Přepište
+<a href="../../reference/navml/widgets/menu/context_menu/context_menu.html#contextmenuhostcontext_menu"><code>context_menu()</code></a>, chcete-li
+sestavit nabídku, která závisí na tom, co je pod ukazatelem.</p>
+<h2 id="paleta-příkazů">Paleta příkazů<a class="anchor" href="#paleta-p%C5%99%C3%ADkaz%C5%AF" aria-hidden="true">§</a></h2>
+<p>Alt+Shift+P otevře paletu příkazů Navigatoru: každou povolenou i zašedlou položku <code>MenuItem</code> s příkazem, z místa,
+kde byla klávesnice, a k tomu každý příkaz s titulkem, který tam váže některá tabulka kláves. Nový příkaz nepotřebuje
+nic navíc, aby se v ní objevil: stačí položka nabídky nebo klávesová zkratka s <code>title</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../cs/index.html" data-key="F1"><span class="key">1</span>Nápověda</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalace</a>
+<a href="09-dialogs-and-controls.html" data-key="F3" rel="previous"><span class="key">3</span>Předchozí</a>
+<a href="11-widgets-from-python.html" data-key="F4" rel="next"><span class="key">4</span>Další</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/cs/10-windows-and-menus.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

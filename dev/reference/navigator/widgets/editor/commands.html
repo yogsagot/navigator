@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.commands - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/commands.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/commands.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.commands</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">editor</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="commands.html" aria-current="page">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_editor/index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.commands</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/commands.py" rel="noopener" class="external"><code>navigator/widgets/editor/commands.py</code></a></p>
+<p>The editor's commands: what <code>FileEditor</code> and <code>EditWindow</code> handle.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="editormovement"><code>EditorMovement</code><a class="anchor" href="#editormovement" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditorMovement</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>A cursor movement; with <em>extend</em> it drags the block's end along.</p>
+<h4 id="editormovementextend"><code>EditorMovement.extend</code><a class="anchor" href="#editormovementextend" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">extend</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="moveleft"><code>MoveLeft</code><a class="anchor" href="#moveleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveLeft</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveLeft</code>: Left, ^S.</p>
+<h3 id="moveright"><code>MoveRight</code><a class="anchor" href="#moveright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveRight</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveRight</code>: Right, ^D.</p>
+<h3 id="moveup"><code>MoveUp</code><a class="anchor" href="#moveup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveUp</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveUp</code>: Up, ^E.</p>
+<h3 id="movedown"><code>MoveDown</code><a class="anchor" href="#movedown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveDown</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveDown</code>: Down (DN's ^X is Cut here).</p>
+<h3 id="wordleft"><code>WordLeft</code><a class="anchor" href="#wordleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WordLeft</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmWordLeft</code>: Ctrl+Left, ^A.</p>
+<h3 id="wordright"><code>WordRight</code><a class="anchor" href="#wordright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WordRight</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmWordRight</code>: Ctrl+Right, ^F.</p>
+<h3 id="linestart"><code>LineStart</code><a class="anchor" href="#linestart" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LineStart</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p>Home: the horizontal scroll bar's minimum in DN, the line's first column.</p>
+<h3 id="lineend"><code>LineEnd</code><a class="anchor" href="#lineend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LineEnd</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmEnd</code>: End, after the line's last non-blank.</p>
+<h3 id="pageup"><code>PageUp</code><a class="anchor" href="#pageup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PageUp</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmPgUp</code>: PgUp, ^R.</p>
+<h3 id="pagedown"><code>PageDown</code><a class="anchor" href="#pagedown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PageDown</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmPgDn</code>: PgDn (DN's ^C is Copy here).</p>
+<h3 id="screentop"><code>ScreenTop</code><a class="anchor" href="#screentop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScreenTop</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCtrlHome</code>: Ctrl+Home, the top row on screen.</p>
+<h3 id="screenbottom"><code>ScreenBottom</code><a class="anchor" href="#screenbottom" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScreenBottom</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCtrlEnd</code>: Ctrl+End, the bottom row on screen.</p>
+<h3 id="textstart"><code>TextStart</code><a class="anchor" href="#textstart" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TextStart</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+PgUp: the first line, the column kept -- DN's vertical scroll bar set only its minimum.</p>
+<h3 id="textend"><code>TextEnd</code><a class="anchor" href="#textend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TextEnd</span><span class="p">(</span><span class="n">EditorMovement</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+PgDn: the last line, the column kept.</p>
+<h3 id="scrollup"><code>ScrollUp</code><a class="anchor" href="#scrollup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScrollUp</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmScrollUp</code>: ^W, the text one line down under a cursor that stays.</p>
+<h3 id="scrolldown"><code>ScrollDown</code><a class="anchor" href="#scrolldown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScrollDown</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmScrollDn</code>: ^Z.</p>
+<h3 id="newline"><code>NewLine</code><a class="anchor" href="#newline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">NewLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmEnter</code>: Enter, and Ctrl+Enter, which DN kept for it whatever else.</p>
+<h3 id="insertline"><code>InsertLine</code><a class="anchor" href="#insertline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmInsLine</code>: ^N, a line break after the cursor, which stays.</p>
+<h3 id="tabkey"><code>TabKey</code><a class="anchor" href="#tabkey" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabKey</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmTab</code>: Tab, ^I.</p>
+<h3 id="deleteback"><code>DeleteBack</code><a class="anchor" href="#deleteback" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteBack</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDelBackChar</code>: Backspace, ^H.</p>
+<h3 id="deletechar"><code>DeleteChar</code><a class="anchor" href="#deletechar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteChar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDelChar</code>: Del, ^G.</p>
+<h3 id="deletewordleft"><code>DeleteWordLeft</code><a class="anchor" href="#deletewordleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteWordLeft</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDelWordLeft</code>: Ctrl+Backspace.</p>
+<h3 id="deletewordright"><code>DeleteWordRight</code><a class="anchor" href="#deletewordright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteWordRight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDelWordRight</code>: ^T.</p>
+<h3 id="duplicateline"><code>DuplicateLine</code><a class="anchor" href="#duplicateline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DuplicateLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDuplicateLine</code>: F6, Editor &gt; Misc &gt; <em>Duplicate line</em> -- a copy of the
+cursor's line under it, the cursor staying put.</p>
+<h4 id="duplicatelinetitle"><code>DuplicateLine.title</code><a class="anchor" href="#duplicatelinetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Dupe'</span>
+</code></pre>
+<h3 id="deleteline"><code>DeleteLine</code><a class="anchor" href="#deleteline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDeleteLine</code>: ^Y.</p>
+<h3 id="deletetoend"><code>DeleteToEnd</code><a class="anchor" href="#deletetoend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteToEnd</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmDeltoEOLN</code>: ^Q^Y.</p>
+<h3 id="switchinsert"><code>SwitchInsert</code><a class="anchor" href="#switchinsert" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchInsert</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchIns</code>: Ins -- insert and overwrite (DN's ^V is Paste here).</p>
+<h3 id="inserton"><code>InsertOn</code><a class="anchor" href="#inserton" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertOn</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmInsertOn</code>: insert mode, whatever it was.</p>
+<h3 id="insertoff"><code>InsertOff</code><a class="anchor" href="#insertoff" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertOff</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmInsertOff</code>: overwrite mode, whatever it was.</p>
+<h3 id="blockstart"><code>BlockStart</code><a class="anchor" href="#blockstart" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">BlockStart</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmBlockStart</code>: ^K^B -- the block begins at the cursor.</p>
+<h4 id="blockstarttitle"><code>BlockStart.title</code><a class="anchor" href="#blockstarttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Block start'</span>
+</code></pre>
+<h3 id="blockend"><code>BlockEnd</code><a class="anchor" href="#blockend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">BlockEnd</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmBlockEnd</code>: ^K^K -- the block ends at the cursor.</p>
+<h4 id="blockendtitle"><code>BlockEnd.title</code><a class="anchor" href="#blockendtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Block end'</span>
+</code></pre>
+<h3 id="hideblock"><code>HideBlock</code><a class="anchor" href="#hideblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HideBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmHideBlock</code>: ^K^H, Alt+H -- the block hidden, or shown again.</p>
+<h4 id="hideblocktitle"><code>HideBlock.title</code><a class="anchor" href="#hideblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Hide block'</span>
+</code></pre>
+<h3 id="copyblock"><code>CopyBlock</code><a class="anchor" href="#copyblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CopyBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCopyBlock</code>: ^K^C -- a copy of the block at the cursor, marked in its place.</p>
+<h4 id="copyblocktitle"><code>CopyBlock.title</code><a class="anchor" href="#copyblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Copy block'</span>
+</code></pre>
+<h3 id="moveblock"><code>MoveBlock</code><a class="anchor" href="#moveblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveBlock</code>: ^K^V -- the block moved to the cursor.</p>
+<h4 id="moveblocktitle"><code>MoveBlock.title</code><a class="anchor" href="#moveblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Move block'</span>
+</code></pre>
+<h3 id="indentblock"><code>IndentBlock</code><a class="anchor" href="#indentblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">IndentBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmIndentBlock</code>: ^K^I -- every line of the block a column further right.</p>
+<p>With <em>stop</em>, a tab stop's width of columns: Tab in the block, a departure.</p>
+<h4 id="indentblocktitle"><code>IndentBlock.title</code><a class="anchor" href="#indentblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Indent'</span>
+</code></pre>
+<h4 id="indentblockstop"><code>IndentBlock.stop</code><a class="anchor" href="#indentblockstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">stop</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="unindentblock"><code>UnindentBlock</code><a class="anchor" href="#unindentblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnindentBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmUnindentBlock</code>: ^K^U -- every line of the block a column further left, where a blank allows.</p>
+<p>With <em>stop</em>, up to a tab stop's width of columns: Shift+Tab, a departure.</p>
+<h4 id="unindentblocktitle"><code>UnindentBlock.title</code><a class="anchor" href="#unindentblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Unindent'</span>
+</code></pre>
+<h4 id="unindentblockstop"><code>UnindentBlock.stop</code><a class="anchor" href="#unindentblockstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">stop</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="upcaseblock"><code>UpcaseBlock</code><a class="anchor" href="#upcaseblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UpcaseBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmUpcaseBlock</code>: ^K^[ -- the block in upper case.</p>
+<h4 id="upcaseblocktitle"><code>UpcaseBlock.title</code><a class="anchor" href="#upcaseblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Uppercase'</span>
+</code></pre>
+<h3 id="lowcaseblock"><code>LowcaseBlock</code><a class="anchor" href="#lowcaseblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LowcaseBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLowcaseBlock</code>: ^K^] -- the block in lower case.</p>
+<h4 id="lowcaseblocktitle"><code>LowcaseBlock.title</code><a class="anchor" href="#lowcaseblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Lowercase'</span>
+</code></pre>
+<h3 id="capitalizeblock"><code>CapitalizeBlock</code><a class="anchor" href="#capitalizeblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CapitalizeBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCapitalizeBlock</code>: ^K^\ -- each word of the block capitalised.</p>
+<h4 id="capitalizeblocktitle"><code>CapitalizeBlock.title</code><a class="anchor" href="#capitalizeblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Capitalize'</span>
+</code></pre>
+<h3 id="sortblock"><code>SortBlock</code><a class="anchor" href="#sortblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SortBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSortBlock</code>: ^K^S, Alt+T -- the column block's lines sorted by its columns.</p>
+<h4 id="sortblocktitle"><code>SortBlock.title</code><a class="anchor" href="#sortblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Sort'</span>
+</code></pre>
+<h3 id="calcblock"><code>CalcBlock</code><a class="anchor" href="#calcblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CalcBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCalcBlock</code>: Alt+Ins, Block &gt; <em>Calculate sum</em> -- the column block's numbers
+added up, the sum to the clipboard.  (DN's table also gave it ^K^U, which
+<code>cmUnindentBlock</code> had first and its menu shows.)</p>
+<h4 id="calcblocktitle"><code>CalcBlock.title</code><a class="anchor" href="#calcblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Calculate sum'</span>
+</code></pre>
+<h3 id="printblock"><code>PrintBlock</code><a class="anchor" href="#printblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PrintBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmPrintBlock</code>: ^K^P, Shift+F8 -- the block to the printer.</p>
+<h4 id="printblocktitle"><code>PrintBlock.title</code><a class="anchor" href="#printblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Print Block'</span>
+</code></pre>
+<h3 id="bracketpair"><code>BracketPair</code><a class="anchor" href="#bracketpair" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">BracketPair</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmBracketPair</code>: Alt+Left, Alt+Right, ^Q[, ^Q^] -- the cursor to the
+bracket that pairs with the one under it.</p>
+<h4 id="bracketpairtitle"><code>BracketPair.title</code><a class="anchor" href="#bracketpairtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Bracket pair'</span>
+</code></pre>
+<h3 id="startsearch"><code>StartSearch</code><a class="anchor" href="#startsearch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StartSearch</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmStartSearch</code>: F7, ^Q^F, Editor &gt; Search &gt; <em>Find...</em>.</p>
+<h4 id="startsearchtitle"><code>StartSearch.title</code><a class="anchor" href="#startsearchtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Search'</span>
+</code></pre>
+<h3 id="replace"><code>Replace</code><a class="anchor" href="#replace" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Replace</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmReplace</code>: Ctrl+F7, ^Q^A, Editor &gt; Search &gt; <em>Replace...</em>.</p>
+<h4 id="replacetitle"><code>Replace.title</code><a class="anchor" href="#replacetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Replace'</span>
+</code></pre>
+<h3 id="contsearch"><code>ContSearch</code><a class="anchor" href="#contsearch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ContSearch</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmContSearch</code>: Shift+F7, Editor &gt; Search &gt; <em>Search again</em> -- the last search,
+its replacement included, from the cursor.</p>
+<h4 id="contsearchtitle"><code>ContSearch.title</code><a class="anchor" href="#contsearchtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Cont. Search'</span>
+</code></pre>
+<h3 id="reversesearch"><code>ReverseSearch</code><a class="anchor" href="#reversesearch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReverseSearch</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmReverseSearch</code>: Alt+F7, ^Q^R, Editor &gt; Search &gt; <em>Reversed search</em> -- the
+last search once the other way.</p>
+<h4 id="reversesearchtitle"><code>ReverseSearch.title</code><a class="anchor" href="#reversesearchtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Rev. Search'</span>
+</code></pre>
+<h3 id="showfindbar"><code>ShowFindBar</code><a class="anchor" href="#showfindbar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowFindBar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F, Editor &gt; Search &gt; <em>Find bar</em>: the Find bar in the edit area's corner,
+searching as it is typed into.</p>
+<h4 id="showfindbartitle"><code>ShowFindBar.title</code><a class="anchor" href="#showfindbartitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Find bar'</span>
+</code></pre>
+<h3 id="showreplacebar"><code>ShowReplaceBar</code><a class="anchor" href="#showreplacebar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowReplaceBar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+R, Editor &gt; Search &gt; <em>Replace bar</em>: the Find bar with a line for the new text.</p>
+<h4 id="showreplacebartitle"><code>ShowReplaceBar.title</code><a class="anchor" href="#showreplacebartitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Replace bar'</span>
+</code></pre>
+<h3 id="closefindbar"><code>CloseFindBar</code><a class="anchor" href="#closefindbar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CloseFindBar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Esc in the Find bar, or in the editor while it shows: the bar put away.</p>
+<h4 id="closefindbartitle"><code>CloseFindBar.title</code><a class="anchor" href="#closefindbartitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Close Find bar'</span>
+</code></pre>
+<h3 id="findnext"><code>FindNext</code><a class="anchor" href="#findnext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FindNext</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Enter or F3 in the Find bar: the next match, round from the start past the last.</p>
+<h4 id="findnexttitle"><code>FindNext.title</code><a class="anchor" href="#findnexttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Next match'</span>
+</code></pre>
+<h3 id="findprevious"><code>FindPrevious</code><a class="anchor" href="#findprevious" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FindPrevious</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Enter or Shift+F3 in the Find bar: the match before, round from the end.</p>
+<h4 id="findprevioustitle"><code>FindPrevious.title</code><a class="anchor" href="#findprevioustitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Previous match'</span>
+</code></pre>
+<h3 id="switchmatchcase"><code>SwitchMatchCase</code><a class="anchor" href="#switchmatchcase" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchMatchCase</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+C in the Find bar: <em>Match case</em>.</p>
+<h4 id="switchmatchcasetitle"><code>SwitchMatchCase.title</code><a class="anchor" href="#switchmatchcasetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Match case'</span>
+</code></pre>
+<h3 id="switchwholewords"><code>SwitchWholeWords</code><a class="anchor" href="#switchwholewords" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchWholeWords</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+W in the Find bar: <em>Whole words</em>.</p>
+<h4 id="switchwholewordstitle"><code>SwitchWholeWords.title</code><a class="anchor" href="#switchwholewordstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Whole words'</span>
+</code></pre>
+<h3 id="switchregex"><code>SwitchRegex</code><a class="anchor" href="#switchregex" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchRegex</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+R in the Find bar: <em>Regular expression</em>.</p>
+<h4 id="switchregextitle"><code>SwitchRegex.title</code><a class="anchor" href="#switchregextitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Regular expression'</span>
+</code></pre>
+<h3 id="replacematch"><code>ReplaceMatch</code><a class="anchor" href="#replacematch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReplaceMatch</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Enter in the Replace bar's new text: the match found replaced, then the next found.</p>
+<h4 id="replacematchtitle"><code>ReplaceMatch.title</code><a class="anchor" href="#replacematchtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Replace match'</span>
+</code></pre>
+<h3 id="replacematches"><code>ReplaceMatches</code><a class="anchor" href="#replacematches" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReplaceMatches</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Alt+Enter or Alt+A in the Replace bar: every match replaced, one undo step.</p>
+<h4 id="replacematchestitle"><code>ReplaceMatches.title</code><a class="anchor" href="#replacematchestitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Replace all matches'</span>
+</code></pre>
+<h3 id="fjustify"><code>FJustify</code><a class="anchor" href="#fjustify" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FJustify</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmFJustify</code>: Alt+J, ^B^J -- the block one paragraph, justified to the margins.</p>
+<h4 id="fjustifytitle"><code>FJustify.title</code><a class="anchor" href="#fjustifytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Justify'</span>
+</code></pre>
+<h3 id="fright"><code>FRight</code><a class="anchor" href="#fright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FRight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmFRight</code>: Alt+R, ^B^R -- the block one paragraph, against the right margin.</p>
+<h4 id="frighttitle"><code>FRight.title</code><a class="anchor" href="#frighttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Right'</span>
+</code></pre>
+<h3 id="fleft"><code>FLeft</code><a class="anchor" href="#fleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FLeft</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmFLeft</code>: Alt+L, ^B^L -- the block one paragraph, from the left margin.</p>
+<h4 id="flefttitle"><code>FLeft.title</code><a class="anchor" href="#flefttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Left'</span>
+</code></pre>
+<h3 id="fcenter"><code>FCenter</code><a class="anchor" href="#fcenter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FCenter</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmFCenter</code>: Alt+C, ^B^C -- the block one paragraph, centred between the margins.</p>
+<h4 id="fcentertitle"><code>FCenter.title</code><a class="anchor" href="#fcentertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Center'</span>
+</code></pre>
+<h3 id="ljustify"><code>LJustify</code><a class="anchor" href="#ljustify" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LJustify</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLJustify</code>: the cursor's line made the block and justified to the
+margins, as <code>cmFJustify</code> justifies one.  No key in DN: its macros'
+<code>LJustify</code> (<code>MACRO.PAS</code>).</p>
+<h4 id="ljustifytitle"><code>LJustify.title</code><a class="anchor" href="#ljustifytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Justify line'</span>
+</code></pre>
+<h3 id="lright"><code>LRight</code><a class="anchor" href="#lright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LRight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLRight</code>: the cursor's line against the right margin (DN's macros' <code>LRight</code>).</p>
+<h4 id="lrighttitle"><code>LRight.title</code><a class="anchor" href="#lrighttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Line right'</span>
+</code></pre>
+<h3 id="lleft"><code>LLeft</code><a class="anchor" href="#lleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LLeft</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLLeft</code>: the cursor's line from the left margin (DN's macros' <code>LLeft</code>).</p>
+<h4 id="llefttitle"><code>LLeft.title</code><a class="anchor" href="#llefttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Line left'</span>
+</code></pre>
+<h3 id="lcenter"><code>LCenter</code><a class="anchor" href="#lcenter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LCenter</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLCenter</code>: the cursor's line centred between the margins (DN's macros' <code>LCenter</code>).</p>
+<h4 id="lcentertitle"><code>LCenter.title</code><a class="anchor" href="#lcentertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Center line'</span>
+</code></pre>
+<h3 id="switchdrawmode"><code>SwitchDrawMode</code><a class="anchor" href="#switchdrawmode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchDrawMode</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchDrawMode</code>: F4, ^Q^M, Editor &gt; Misc &gt; <em>Line Drawing</em> -- off, single
+lines, double lines, and off again.</p>
+<h4 id="switchdrawmodetitle"><code>SwitchDrawMode.title</code><a class="anchor" href="#switchdrawmodetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Line Drawing'</span>
+</code></pre>
+<h4 id="switchdrawmodekey_title"><code>SwitchDrawMode.key_title</code><a class="anchor" href="#switchdrawmodekey_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key_title</span> <span class="o">=</span> <span class="s1">'Draw'</span>
+</code></pre>
+<h3 id="switchindent"><code>SwitchIndent</code><a class="anchor" href="#switchindent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchIndent</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchIndent</code>: Editor &gt; Options &gt; <em>Autoindent</em> (<code>AutoIndent</code>).</p>
+<h4 id="switchindenttitle"><code>SwitchIndent.title</code><a class="anchor" href="#switchindenttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Autoindent'</span>
+</code></pre>
+<h3 id="indenton"><code>IndentOn</code><a class="anchor" href="#indenton" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">IndentOn</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmIndentOn</code>: autoindent on, whatever it was (macros alone).</p>
+<h3 id="indentoff"><code>IndentOff</code><a class="anchor" href="#indentoff" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">IndentOff</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmIndentOff</code>: autoindent off, whatever it was (macros alone).</p>
+<h3 id="switchback"><code>SwitchBack</code><a class="anchor" href="#switchback" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchBack</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchBack</code>: Editor &gt; Options &gt; <em>Backspace indents</em> (<code>BackIndent</code>).</p>
+<h4 id="switchbacktitle"><code>SwitchBack.title</code><a class="anchor" href="#switchbacktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Backspace indents'</span>
+</code></pre>
+<h3 id="switchtabs"><code>SwitchTabs</code><a class="anchor" href="#switchtabs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchTabs</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; Options &gt; <em>Tab characters</em> (not DN's): Tab writes tab
+characters to each stop, then blanks (<code>FileEditor.insert_tabs</code>).</p>
+<h4 id="switchtabstitle"><code>SwitchTabs.title</code><a class="anchor" href="#switchtabstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Tab characters'</span>
+</code></pre>
+<h3 id="switchlinenumbers"><code>SwitchLineNumbers</code><a class="anchor" href="#switchlinenumbers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchLineNumbers</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; Options &gt; <em>Line numbers</em> (not DN's): the gutter beside the text
+(<code>FileEditor.line_numbers</code>, <code>LineGutter</code>).</p>
+<h4 id="switchlinenumberstitle"><code>SwitchLineNumbers.title</code><a class="anchor" href="#switchlinenumberstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Line numbers'</span>
+</code></pre>
+<h3 id="switchsoftwrap"><code>SwitchSoftWrap</code><a class="anchor" href="#switchsoftwrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchSoftWrap</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; Options &gt; <em>Soft wrap</em> (not DN's): long lines shown wrapped at
+the area's edge, the text unchanged (<code>FileEditor.soft_wrap</code>).</p>
+<h4 id="switchsoftwraptitle"><code>SwitchSoftWrap.title</code><a class="anchor" href="#switchsoftwraptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Soft wrap'</span>
+</code></pre>
+<h3 id="switchfill"><code>SwitchFill</code><a class="anchor" href="#switchfill" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchFill</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchFill</code>: Editor &gt; Options &gt; <em>Optimal fill</em> -- blanks written as tabs
+where they reach a tab stop (<code>OptimalFill</code>).</p>
+<h4 id="switchfilltitle"><code>SwitchFill.title</code><a class="anchor" href="#switchfilltitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Optimal fill'</span>
+</code></pre>
+<h3 id="switchhiline"><code>SwitchHiLine</code><a class="anchor" href="#switchhiline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchHiLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchHiLine</code>: Editor &gt; Options &gt; <em>Current line highlight</em> (<code>HiliteLine</code>).</p>
+<h4 id="switchhilinetitle"><code>SwitchHiLine.title</code><a class="anchor" href="#switchhilinetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Current line highlight'</span>
+</code></pre>
+<h3 id="switchhicolumn"><code>SwitchHiColumn</code><a class="anchor" href="#switchhicolumn" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchHiColumn</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchHiColumn</code>: Editor &gt; Options &gt; <em>Current column highlight</em> (<code>HiliteColumn</code>).</p>
+<h4 id="switchhicolumntitle"><code>SwitchHiColumn.title</code><a class="anchor" href="#switchhicolumntitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Current column highlight'</span>
+</code></pre>
+<h3 id="switchhighlight"><code>SwitchHighLight</code><a class="anchor" href="#switchhighlight" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchHighLight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchHighLight</code>: Editor &gt; Options &gt; <em>Syntax highlight</em> (<code>HiLite</code>).</p>
+<h4 id="switchhighlighttitle"><code>SwitchHighLight.title</code><a class="anchor" href="#switchhighlighttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Syntax highlight'</span>
+</code></pre>
+<h3 id="switchhiddenchars"><code>SwitchHiddenChars</code><a class="anchor" href="#switchhiddenchars" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchHiddenChars</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; Options &gt; <em>Show hidden characters</em>, View &gt; <em>Hidden characters</em>:
+spaces, tabs and each line's own ending drawn faintly -- a departure, DN
+had no such option.</p>
+<h4 id="switchhiddencharstitle"><code>SwitchHiddenChars.title</code><a class="anchor" href="#switchhiddencharstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Hidden characters'</span>
+</code></pre>
+<h3 id="choosefiletype"><code>ChooseFileType</code><a class="anchor" href="#choosefiletype" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChooseFileType</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Shift+H: the <em>File type</em> menu as a box of its own, over the
+editor or the viewer -- a departure, DN had no such menu.</p>
+<h4 id="choosefiletypetitle"><code>ChooseFileType.title</code><a class="anchor" href="#choosefiletypetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'File type'</span>
+</code></pre>
+<h3 id="chooselineending"><code>ChooseLineEnding</code><a class="anchor" href="#chooselineending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChooseLineEnding</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>A click on the bottom frame's line-ending marker: LF, CRLF or CR in a
+box over it, the one chosen made every line's (<a href="#setlineending"><code>SetLineEnding</code></a>).
+A departure, asked for: DN wrote each file in its own <code>CR+LF</code>.</p>
+<h4 id="chooselineendingtitle"><code>ChooseLineEnding.title</code><a class="anchor" href="#chooselineendingtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Line endings'</span>
+</code></pre>
+<h3 id="chooseencoding"><code>ChooseEncoding</code><a class="anchor" href="#chooseencoding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChooseEncoding</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>A click on the bottom frame's encoding marker: <em>Reopen with encoding</em>
+and <em>Save with encoding</em> in a box over it.  A departure, asked for: DN's
+editor knew the screen's code page alone.</p>
+<h4 id="chooseencodingtitle"><code>ChooseEncoding.title</code><a class="anchor" href="#chooseencodingtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Encoding'</span>
+</code></pre>
+<h3 id="setlineending"><code>SetLineEnding</code><a class="anchor" href="#setlineending" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetLineEnding</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; File &gt; <em>Line endings</em>: every line's ending made <em>ending</em>
+(<code>lf</code>, <code>crlf</code>, <code>cr</code>), and the one new lines take -- one undo step.
+Ticked while it is the only one the text has.</p>
+<h4 id="setlineendingending"><code>SetLineEnding.ending</code><a class="anchor" href="#setlineendingending" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ending</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'lf'</span>
+</code></pre>
+<h3 id="reopenwithencoding"><code>ReopenWithEncoding</code><a class="anchor" href="#reopenwithencoding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReopenWithEncoding</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; File &gt; Encoding &gt; <em>Reopen with</em>: the text's bytes read again as
+<em>encoding</em> -- the file is not touched, and a changed text keeps its
+changes.  One undo step; ticked while it is the text's encoding.</p>
+<h4 id="reopenwithencodingencoding"><code>ReopenWithEncoding.encoding</code><a class="anchor" href="#reopenwithencodingencoding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'utf-8'</span>
+</code></pre>
+<h3 id="savewithencoding"><code>SaveWithEncoding</code><a class="anchor" href="#savewithencoding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaveWithEncoding</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; File &gt; Encoding &gt; <em>Save with</em>: the text to be written in
+<em>encoding</em> from the next save on, refused when it has a character the
+encoding cannot write.  One undo step; ticked while it is the text's.</p>
+<h4 id="savewithencodingencoding"><code>SaveWithEncoding.encoding</code><a class="anchor" href="#savewithencodingencoding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">encoding</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'utf-8'</span>
+</code></pre>
+<h3 id="setfiletype"><code>SetFileType</code><a class="anchor" href="#setfiletype" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetFileType</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Editor &gt; <em>File type</em> and View &gt; <em>File type</em>: the language the
+text is coloured as, whatever <code>highlight.ini</code> says -- a lexer name,
+<code>none</code>, or empty for <code>highlight.ini</code>'s choice.  A departure: DN chose
+by mask alone.  Ticked while it is the window's.</p>
+<h4 id="setfiletypefile_type"><code>SetFileType.file_type</code><a class="anchor" href="#setfiletypefile_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="switchbrackets"><code>SwitchBrackets</code><a class="anchor" href="#switchbrackets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchBrackets</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchBrackets</code>: Editor &gt; Options &gt; <em>AutoBrackets</em> -- <code>(</code>, <code>{</code> and <code>[</code>
+typed with their closing partner (<code>AutoBrackets</code>).</p>
+<h4 id="switchbracketstitle"><code>SwitchBrackets.title</code><a class="anchor" href="#switchbracketstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'AutoBrackets'</span>
+</code></pre>
+<h3 id="switchsave"><code>SwitchSave</code><a class="anchor" href="#switchsave" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchSave</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchSave</code>: Editor &gt; Options &gt; <em>Auto wrap</em> -- DN's name for the switch
+that wraps a line typed past the right margin (<code>AutoWrap</code>).</p>
+<h4 id="switchsavetitle"><code>SwitchSave.title</code><a class="anchor" href="#switchsavetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Auto wrap'</span>
+</code></pre>
+<h3 id="switchwrap"><code>SwitchWrap</code><a class="anchor" href="#switchwrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchWrap</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchWrap</code>: Editor &gt; Options &gt; <em>Justify on wrap</em> -- the line a wrap
+leaves behind widened to the margin (<code>AutoJustify</code>).</p>
+<h4 id="switchwraptitle"><code>SwitchWrap.title</code><a class="anchor" href="#switchwraptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Justify on wrap'</span>
+</code></pre>
+<h3 id="setmargins"><code>SetMargins</code><a class="anchor" href="#setmargins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetMargins</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSetMargins</code>: Editor &gt; Paragraph &gt; <em>Margins...</em> -- this editor's margins.</p>
+<h4 id="setmarginstitle"><code>SetMargins.title</code><a class="anchor" href="#setmarginstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Margins'</span>
+</code></pre>
+<h3 id="gotolinenumber"><code>GotoLineNumber</code><a class="anchor" href="#gotolinenumber" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GotoLineNumber</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmGotoLineNumber</code>: Alt+G, Editor &gt; Search &gt; <em>Go to line number...</em>, or a
+click on the info line's line and column -- the cursor to a line asked for.</p>
+<h4 id="gotolinenumbertitle"><code>GotoLineNumber.title</code><a class="anchor" href="#gotolinenumbertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Go to line'</span>
+</code></pre>
+<h3 id="upword"><code>UpWord</code><a class="anchor" href="#upword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UpWord</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmUpWord</code>: Ctrl+[, Editor &gt; Misc &gt; Uppercase &gt; <em>Word</em>.</p>
+<h4 id="upwordtitle"><code>UpWord.title</code><a class="anchor" href="#upwordtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Uppercase word'</span>
+</code></pre>
+<h3 id="lowword"><code>LowWord</code><a class="anchor" href="#lowword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LowWord</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLowWord</code>: Ctrl+], Editor &gt; Misc &gt; Lowercase &gt; <em>Word</em>.</p>
+<h4 id="lowwordtitle"><code>LowWord.title</code><a class="anchor" href="#lowwordtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Lowercase word'</span>
+</code></pre>
+<h3 id="capword"><code>CapWord</code><a class="anchor" href="#capword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CapWord</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCapWord</code>: Ctrl+, Alt+/, Editor &gt; Misc &gt; Capitalize &gt; <em>Word</em>.</p>
+<h4 id="capwordtitle"><code>CapWord.title</code><a class="anchor" href="#capwordtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Capitalize word'</span>
+</code></pre>
+<h3 id="upstring"><code>UpString</code><a class="anchor" href="#upstring" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UpString</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmUpString</code>: Ctrl+Shift+[, Editor &gt; Misc &gt; Uppercase &gt; <em>Line</em>.</p>
+<h4 id="upstringtitle"><code>UpString.title</code><a class="anchor" href="#upstringtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Uppercase line'</span>
+</code></pre>
+<h3 id="lowstring"><code>LowString</code><a class="anchor" href="#lowstring" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LowString</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLowString</code>: Ctrl+Shift+], Editor &gt; Misc &gt; Lowercase &gt; <em>Line</em>.</p>
+<h4 id="lowstringtitle"><code>LowString.title</code><a class="anchor" href="#lowstringtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Lowercase line'</span>
+</code></pre>
+<h3 id="capstring"><code>CapString</code><a class="anchor" href="#capstring" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CapString</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmCapString</code>: Ctrl+Shift+, Editor &gt; Misc &gt; Capitalize &gt; <em>Line</em>.</p>
+<h4 id="capstringtitle"><code>CapString.title</code><a class="anchor" href="#capstringtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Capitalize line'</span>
+</code></pre>
+<h3 id="markword"><code>MarkWord</code><a class="anchor" href="#markword" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MarkWord</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMarkWord</code>: ^K^T -- the word at the cursor, marked.</p>
+<h4 id="markwordtitle"><code>MarkWord.title</code><a class="anchor" href="#markwordtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Mark word'</span>
+</code></pre>
+<h3 id="markline"><code>MarkLine</code><a class="anchor" href="#markline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MarkLine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMarkLine</code>: ^K^L -- the cursor's line, marked.</p>
+<h4 id="marklinetitle"><code>MarkLine.title</code><a class="anchor" href="#marklinetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Mark line'</span>
+</code></pre>
+<h3 id="moveblockstart"><code>MoveBlockStart</code><a class="anchor" href="#moveblockstart" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveBlockStart</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveBlockStart</code>: ^Q^B -- the cursor to the block's start.</p>
+<h4 id="moveblockstarttitle"><code>MoveBlockStart.title</code><a class="anchor" href="#moveblockstarttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Block start'</span>
+</code></pre>
+<h3 id="moveblockend"><code>MoveBlockEnd</code><a class="anchor" href="#moveblockend" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveBlockEnd</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmMoveBlockEnd</code>: ^Q^K -- the cursor to the block's end.</p>
+<h4 id="moveblockendtitle"><code>MoveBlockEnd.title</code><a class="anchor" href="#moveblockendtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Block end'</span>
+</code></pre>
+<h3 id="placemarker"><code>PlaceMarker</code><a class="anchor" href="#placemarker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PlaceMarker</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmPlaceMarker</code>: ^K1 to ^K9 -- the cursor's place kept as marker <em>marker</em>.</p>
+<h4 id="placemarkertitle"><code>PlaceMarker.title</code><a class="anchor" href="#placemarkertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Place marker'</span>
+</code></pre>
+<h4 id="placemarkermarker"><code>PlaceMarker.marker</code><a class="anchor" href="#placemarkermarker" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">marker</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="gotomarker"><code>GotoMarker</code><a class="anchor" href="#gotomarker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GotoMarker</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmGotoMarker</code>: ^Q1 to ^Q9 -- the cursor to marker <em>marker</em>, centred.</p>
+<h4 id="gotomarkertitle"><code>GotoMarker.title</code><a class="anchor" href="#gotomarkertitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Go to marker'</span>
+</code></pre>
+<h4 id="gotomarkermarker"><code>GotoMarker.marker</code><a class="anchor" href="#gotomarkermarker" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">marker</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="selectmacro"><code>SelectMacro</code><a class="anchor" href="#selectmacro" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectMacro</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+J 0: DOS Navigator's <code>cmSelectMacro</code>, whose body was empty --
+the macros <code>macros.ini</code> has for this file's type, in a box, and the one
+chosen played (<code>navigator.lib.config.macros</code>).</p>
+<h4 id="selectmacrotitle"><code>SelectMacro.title</code><a class="anchor" href="#selectmacrotitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Macro'</span>
+</code></pre>
+<h3 id="blockread"><code>BlockRead</code><a class="anchor" href="#blockread" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">BlockRead</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmBlockRead</code>: ^K^R -- Editor &gt; Edit &gt; <em>Paste from...</em>: a file's text at the cursor, marked.</p>
+<h4 id="blockreadtitle"><code>BlockRead.title</code><a class="anchor" href="#blockreadtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Read block'</span>
+</code></pre>
+<h3 id="blockwrite"><code>BlockWrite</code><a class="anchor" href="#blockwrite" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">BlockWrite</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmBlockWrite</code>: ^K^W -- Editor &gt; Edit &gt; <em>Copy to...</em>: the block written to a file.</p>
+<h4 id="blockwritetitle"><code>BlockWrite.title</code><a class="anchor" href="#blockwritetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Write block'</span>
+</code></pre>
+<h3 id="insertdate"><code>InsertDate</code><a class="anchor" href="#insertdate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertDate</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmInsertDate</code>: ^Q^D -- Editor &gt; Misc &gt; <em>Insert date</em>: today's date at the cursor.</p>
+<h4 id="insertdatetitle"><code>InsertDate.title</code><a class="anchor" href="#insertdatetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Insert date'</span>
+</code></pre>
+<h3 id="inserttime"><code>InsertTime</code><a class="anchor" href="#inserttime" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InsertTime</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmInsertTime</code>: ^Q^T -- Editor &gt; Misc &gt; <em>Insert time</em>: the time now at the cursor.</p>
+<h4 id="inserttimetitle"><code>InsertTime.title</code><a class="anchor" href="#inserttimetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Insert time'</span>
+</code></pre>
+<h3 id="switchblock"><code>SwitchBlock</code><a class="anchor" href="#switchblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchBlock</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSwitchBlock</code>: ^B^V, Editor &gt; Options &gt; <em>Vertical blocks</em> -- column blocks
+or stream ones (<code>VertBlock</code>), the block marked kept and read the other way.</p>
+<h4 id="switchblocktitle"><code>SwitchBlock.title</code><a class="anchor" href="#switchblocktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Vertical blocks'</span>
+</code></pre>
+<h4 id="switchblockkey_title"><code>SwitchBlock.key_title</code><a class="anchor" href="#switchblockkey_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key_title</span> <span class="o">=</span> <span class="s1">'Block'</span>
+</code></pre>
+<p>DN's editor status line: <code>&#x27;~F5~ Block&#x27;, kbF5, cmSwitchBlock</code>.</p>
+<h3 id="undo"><code>Undo</code><a class="anchor" href="#undo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Undo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmUndo</code>: Alt+Backspace, ^Q^L.</p>
+<h4 id="undotitle"><code>Undo.title</code><a class="anchor" href="#undotitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Undo'</span>
+</code></pre>
+<h3 id="redo"><code>Redo</code><a class="anchor" href="#redo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Redo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Alt+Backspace, Ctrl+Shift+Z: what undo took back, made again -- a
+departure, DN having had no redo (Borland's IDE had it on these keys).</p>
+<h4 id="redotitle"><code>Redo.title</code><a class="anchor" href="#redotitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Redo'</span>
+</code></pre>
+<h3 id="loadtext"><code>LoadText</code><a class="anchor" href="#loadtext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LoadText</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmLoadText</code>: F3, Editor &gt; File &gt; <em>Open...</em> -- another file into this window.</p>
+<h4 id="loadtexttitle"><code>LoadText.title</code><a class="anchor" href="#loadtexttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Open'</span>
+</code></pre>
+<h3 id="savetextas"><code>SaveTextAs</code><a class="anchor" href="#savetextas" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaveTextAs</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSaveTextAs</code>: Shift+F2, Editor &gt; File &gt; <em>Save as...</em> -- the text under a new name.</p>
+<h4 id="savetextastitle"><code>SaveTextAs.title</code><a class="anchor" href="#savetextastitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Save as'</span>
+</code></pre>
+<h3 id="saveall"><code>SaveAll</code><a class="anchor" href="#saveall" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaveAll</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSaveAll</code>: Ctrl+F2, Editor &gt; File &gt; <em>Save all</em> -- every editor's text saved.</p>
+<h4 id="savealltitle"><code>SaveAll.title</code><a class="anchor" href="#savealltitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Save all'</span>
+</code></pre>
+<h3 id="savetext"><code>SaveText</code><a class="anchor" href="#savetext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SaveText</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmSaveText</code>: F2.</p>
+<h4 id="savetexttitle"><code>SaveText.title</code><a class="anchor" href="#savetexttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Save'</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="edit_window/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/commands.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

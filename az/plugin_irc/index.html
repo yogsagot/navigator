@@ -1,0 +1,1623 @@
+<!doctype html>
+<html lang="az" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRC müştərisi - Navigator</title>
+<meta name="description" content="IRC şəbəkəsinin pəncərəsi: vəziyyəti, hər kanal və hər şəxsi söhbət üçün bir tab, kanalın sətirləri və yanında üzvləri, və yazı sətri [■] IRC: Libera.Chat (me) [↑] Libera.Chat × #navigator × ☼...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/az/plugin_irc/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_irc/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_irc/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_irc/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_irc/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_irc/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_irc/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_irc/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_irc/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_irc/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_irc/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_irc/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_irc/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_irc/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_irc/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_irc/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_irc/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_irc/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_irc/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_irc/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_irc/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_irc/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_irc/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_irc/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_irc/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_irc/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_irc/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_irc/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_irc/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_irc/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_irc/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_irc/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_irc/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_irc/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_irc/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_irc/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_irc/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_irc/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_irc/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_irc/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_irc/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_irc/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_irc/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_irc/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_irc/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_irc/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_irc/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_irc/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_irc/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_irc/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_irc/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_irc/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_irc/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_irc/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_irc/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_irc/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_irc/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_irc/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_irc/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_irc/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_irc/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_irc/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_irc/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_irc/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">IRC müştərisi</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">M</span>ündəricat</a>
+    <a href="../../install/index.html"><span class="hot">Q</span>uraşdırma</a>
+    <a href="../../dev/guides/az/index.html"><span class="hot">B</span>ələdçilər</a>
+    <a href="../../dev/reference/index.html"><span class="hot">A</span>rayış</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_irc/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_irc/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_irc/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_irc/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_irc/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_irc/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_irc/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_irc/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_irc/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_irc/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_irc/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_irc/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_irc/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_irc/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_irc/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_irc/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_irc/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_irc/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_irc/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_irc/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_irc/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_irc/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_irc/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_irc/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_irc/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_irc/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_irc/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_irc/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_irc/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_irc/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_irc/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_irc/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_irc/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_irc/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_irc/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_irc/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_irc/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_irc/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_irc/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_irc/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_irc/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_irc/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_irc/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_irc/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="index.html" lang="az" aria-current="true">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_irc/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_irc/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_irc/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_irc/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_irc/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_irc/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_irc/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_irc/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_irc/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_irc/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_irc/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_irc/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_irc/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_irc/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_irc/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_irc/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_irc/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_irc/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ş</span>rift</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemin eyni enli şrifti</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mündəricat</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mündəricat">
+    <div class="frame">
+      <p class="caption">Mündəricat</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator kömək səhifələri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fayllar və qovluqlar</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panellər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Fayl əməliyyatları</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arxivlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Müqayisə</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Qovluq ağacları</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Diskdən başqa yerlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root kimi işləmək</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Bağlantılar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Əlfəcinlər</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Faylara baxmaq və onları dəyişmək</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Baxış</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redaktor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrolar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator ilə işləmək</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Əmr sətri və konsol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator-un başladılması</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Pəncərələr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialoq pəncərələri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopyalama və yapışdırma</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Parametrlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Düymələr və rənglər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">İstifadəçi menyusu və fayl əlaqələri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Plaginlər</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Alətlər</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulyator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilitlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Oyun</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Kömək haqqında kömək</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Plaginlər</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API müştərisi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Bölünmüş önbaxış</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Dil serverləri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">IRC müştərisi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#irc-p%C9%99nc%C9%99r%C9%99si">IRC pəncərəsi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C5%9F%C9%99b%C9%99k%C9%99l%C9%99r">Şəbəkələr</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#jurnallar">Jurnallar</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#dcc">DCC</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#parametrl%C9%99r">Parametrlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Layihələr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Proses siyahısı</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Qovluq ölçüləri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Xidmətlər</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_encryption/index.html">Şifrələmə</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="az" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">IRC müştərisi</h1>
+<article>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="884" height="564" viewBox="0 0 884 564" class="shot" role="img" aria-label="IRC şəbəkəsinin pəncərəsi: vəziyyəti, hər kanal və hər şəxsi söhbət üçün bir tab, kanalın sətirləri və yanında üzvləri, və yazı sətri" style="--w: 884" preserveAspectRatio="xMinYMin meet"><title>IRC şəbəkəsinin pəncərəsi: vəziyyəti, hər kanal və hər şəxsi söhbət üçün bir tab, kanalın sətirləri və yanında üzvləri, və yazı sətri</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="860" height="20" fill="#555555"/>
+<rect x="0" y="20" width="160" height="20" fill="#555555"/>
+<rect x="160" y="20" width="140" height="20" fill="#5555ff"/>
+<rect x="300" y="20" width="540" height="20" fill="#555555"/>
+<rect x="840" y="20" width="20" height="20" fill="#000000"/>
+<rect x="0" y="40" width="840" height="20" fill="#555555"/>
+<rect x="840" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="840" height="20" fill="#555555"/>
+<rect x="840" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="840" height="20" fill="#555555"/>
+<rect x="840" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="840" height="20" fill="#555555"/>
+<rect x="840" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="840" height="20" fill="#555555"/>
+<rect x="840" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="840" height="20" fill="#555555"/>
+<rect x="840" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="840" height="20" fill="#555555"/>
+<rect x="840" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="840" height="20" fill="#555555"/>
+<rect x="840" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="840" height="20" fill="#555555"/>
+<rect x="840" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="840" height="20" fill="#555555"/>
+<rect x="840" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="840" height="20" fill="#555555"/>
+<rect x="840" y="240" width="20" height="20" fill="#000000"/>
+<rect x="0" y="260" width="840" height="20" fill="#555555"/>
+<rect x="840" y="260" width="20" height="20" fill="#000000"/>
+<rect x="0" y="280" width="840" height="20" fill="#555555"/>
+<rect x="840" y="280" width="20" height="20" fill="#000000"/>
+<rect x="0" y="300" width="840" height="20" fill="#555555"/>
+<rect x="840" y="300" width="20" height="20" fill="#000000"/>
+<rect x="0" y="320" width="840" height="20" fill="#555555"/>
+<rect x="840" y="320" width="20" height="20" fill="#000000"/>
+<rect x="0" y="340" width="840" height="20" fill="#555555"/>
+<rect x="840" y="340" width="20" height="20" fill="#000000"/>
+<rect x="0" y="360" width="840" height="20" fill="#555555"/>
+<rect x="840" y="360" width="20" height="20" fill="#000000"/>
+<rect x="0" y="380" width="840" height="20" fill="#555555"/>
+<rect x="840" y="380" width="20" height="20" fill="#000000"/>
+<rect x="0" y="400" width="840" height="20" fill="#555555"/>
+<rect x="840" y="400" width="20" height="20" fill="#000000"/>
+<rect x="0" y="420" width="840" height="20" fill="#555555"/>
+<rect x="840" y="420" width="20" height="20" fill="#000000"/>
+<rect x="0" y="440" width="840" height="20" fill="#555555"/>
+<rect x="840" y="440" width="20" height="20" fill="#000000"/>
+<rect x="0" y="460" width="840" height="20" fill="#555555"/>
+<rect x="840" y="460" width="20" height="20" fill="#000000"/>
+<rect x="0" y="480" width="50" height="20" fill="#555555"/>
+<rect x="50" y="480" width="780" height="20" fill="#5555ff"/>
+<rect x="830" y="480" width="10" height="20" fill="#555555"/>
+<rect x="840" y="480" width="20" height="20" fill="#000000"/>
+<rect x="0" y="500" width="840" height="20" fill="#555555"/>
+<rect x="840" y="500" width="20" height="20" fill="#000000"/>
+<rect x="0" y="520" width="20" height="20" fill="#555555"/>
+<rect x="20" y="520" width="840" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[■]</text>
+<text x="310" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">IRC:</text>
+<text x="360" y="15" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Libera.Chat</text>
+<text x="480" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">(me)</text>
+<text x="790" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[↑]</text>
+<text x="20" y="35" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#aaaaaa">Libera.Chat</text>
+<text x="140" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">×</text>
+<text x="170" y="35" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#ffffff">#navigator</text>
+<text x="280" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">×</text>
+<text x="310" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">☼</text>
+<text x="320" y="35" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#aaaaaa">#python</text>
+<text x="400" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">×</text>
+<text x="430" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">☼</text>
+<text x="440" y="35" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#aaaaaa">grace</text>
+<text x="500" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">×</text>
+<text x="840" y="35" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">IR</text>
+<text x="10" y="55" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Navigator,</text>
+<text x="120" y="55" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffffff">DOS</text>
+<text x="160" y="55" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Navigator</text>
+<text x="260" y="55" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffffff">for</text>
+<text x="300" y="55" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#ffffff">today&#x27;s</text>
+<text x="380" y="55" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#ffffff">terminals</text>
+<text x="480" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff">--</text>
+<text x="510" y="55" textLength="230" lengthAdjust="spacingAndGlyphs" fill="#ffffff">https://navigatorfm.org</text>
+<text x="840" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">IR</text>
+<text x="10" y="75" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:30</text>
+<text x="70" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">*</text>
+<text x="90" y="75" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">You</text>
+<text x="130" y="75" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">have</text>
+<text x="180" y="75" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">joined</text>
+<text x="250" y="75" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">#navigator</text>
+<text x="660" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">@</text>
+<text x="670" y="75" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">ada</text>
+<text x="840" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">IR</text>
+<text x="10" y="95" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:30</text>
+<text x="70" y="95" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">*</text>
+<text x="90" y="95" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">Topic:</text>
+<text x="160" y="95" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">Navigator,</text>
+<text x="270" y="95" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">DOS</text>
+<text x="310" y="95" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">Navigator</text>
+<text x="410" y="95" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">for</text>
+<text x="450" y="95" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">today&#x27;s</text>
+<text x="530" y="95" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">terminals</text>
+<text x="660" y="95" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">+</text>
+<text x="670" y="95" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">grace</text>
+<text x="840" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">IR</text>
+<text x="90" y="115" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">--</text>
+<text x="120" y="115" textLength="230" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">https://navigatorfm.org</text>
+<text x="670" y="115" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">ken</text>
+<text x="850" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#555555">0</text>
+<text x="10" y="135" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:31</text>
+<text x="70" y="135" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&lt;ada&gt;</text>
+<text x="130" y="135" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">morning</text>
+<text x="210" y="135" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">all</text>
+<text x="670" y="135" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">linus</text>
+<text x="840" y="135" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">3K</text>
+<text x="10" y="155" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:32</text>
+<text x="70" y="155" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#55ff55">&lt;grace&gt;</text>
+<text x="150" y="155" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">has</text>
+<text x="190" y="155" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">anyone</text>
+<text x="260" y="155" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">tried</text>
+<text x="320" y="155" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">the</text>
+<text x="360" y="155" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">IRC</text>
+<text x="400" y="155" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">plugin</text>
+<text x="470" y="155" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">yet?</text>
+<text x="670" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">me</text>
+<text x="840" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">9K</text>
+<text x="10" y="175" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:32</text>
+<text x="70" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#e5b567" font-style="italic">*</text>
+<text x="90" y="175" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ff5555">linus</text>
+<text x="150" y="175" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#e5b567" font-style="italic">raises</text>
+<text x="220" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#e5b567" font-style="italic">a</text>
+<text x="240" y="175" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#e5b567" font-style="italic">hand</text>
+<text x="840" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">8K</text>
+<text x="10" y="195" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:33</text>
+<text x="70" y="195" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8" font-weight="bold">&lt;me&gt;</text>
+<text x="120" y="195" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">it</text>
+<text x="150" y="195" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">keeps</text>
+<text x="210" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">a</text>
+<text x="230" y="195" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">tab</text>
+<text x="270" y="195" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">for</text>
+<text x="310" y="195" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">each</text>
+<text x="360" y="195" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">channel,</text>
+<text x="450" y="195" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">and</text>
+<text x="490" y="195" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">DCC</text>
+<text x="530" y="195" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">sends</text>
+<text x="840" y="195" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">2K</text>
+<text x="120" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">straight</text>
+<text x="210" y="215" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">from</text>
+<text x="260" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">a</text>
+<text x="280" y="215" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">panel</text>
+<text x="10" y="235" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:34</text>
+<text x="70" y="235" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#55ff55">&lt;grace&gt;</text>
+<text x="150" y="235" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">me:</text>
+<text x="190" y="235" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">and</text>
+<text x="230" y="235" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">the</text>
+<text x="270" y="235" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">logs</text>
+<text x="320" y="235" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">come</text>
+<text x="370" y="235" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">back</text>
+<text x="420" y="235" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">when</text>
+<text x="470" y="235" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">you</text>
+<text x="510" y="235" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">join</text>
+<text x="560" y="235" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ffff55" font-weight="bold">again?</text>
+<text x="10" y="255" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:34</text>
+<text x="70" y="255" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8" font-weight="bold">&lt;me&gt;</text>
+<text x="120" y="255" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">the</text>
+<text x="160" y="255" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">last</text>
+<text x="210" y="255" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">lines,</text>
+<text x="280" y="255" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">yes</text>
+<text x="320" y="255" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">--</text>
+<text x="350" y="255" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">they</text>
+<text x="400" y="255" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">are</text>
+<text x="440" y="255" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">plain</text>
+<text x="500" y="255" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">text</text>
+<text x="550" y="255" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">under</text>
+<text x="610" y="255" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">the</text>
+<text x="120" y="275" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">plugin&#x27;s</text>
+<text x="210" y="275" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">data</text>
+<text x="260" y="275" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">directory</text>
+<text x="10" y="295" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:35</text>
+<text x="70" y="295" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">*</text>
+<text x="90" y="295" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">ken</text>
+<text x="130" y="295" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">(ken@unix.example)</text>
+<text x="320" y="295" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">has</text>
+<text x="360" y="295" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">joined</text>
+<text x="10" y="315" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#00aaaa">10:36</text>
+<text x="70" y="315" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&lt;ada&gt;</text>
+<text x="130" y="315" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8" font-weight="bold">nice</text>
+<text x="180" y="315" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">--</text>
+<text x="210" y="315" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">colours</text>
+<text x="290" y="315" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">work</text>
+<text x="340" y="315" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">too:</text>
+<text x="390" y="315" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff5555">red</text>
+<text x="420" y="315" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">,</text>
+<text x="440" y="315" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#5555ff">blue</text>
+<text x="840" y="475" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">59</text>
+<text x="10" y="495" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffffff">me&gt;</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="3" y1="8" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="17" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="17" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="13" y1="8" x2="20" y2="8" stroke="#ffffff"/>
+<line x1="13" y1="12" x2="20" y2="12" stroke="#ffffff"/>
+<line x1="57" y1="8" x2="50" y2="8" stroke="#ffffff"/>
+<line x1="57" y1="12" x2="50" y2="12" stroke="#ffffff"/>
+<line x1="53" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="53" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="67" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="67" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="63" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="63" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="77" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="77" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="73" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="73" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="87" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="87" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="83" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="83" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="97" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="97" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="93" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="93" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="107" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="107" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="103" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="103" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="117" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="117" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="113" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="113" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="127" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="127" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="123" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="123" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="137" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="137" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="133" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="133" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="147" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="147" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="143" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="143" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="157" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="157" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="153" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="153" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="167" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="167" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="163" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="163" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="177" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="177" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="173" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="173" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="187" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="187" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="183" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="183" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="197" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="197" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="193" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="193" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="207" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="207" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="203" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="203" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="217" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="217" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="213" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="213" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="227" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="227" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="223" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="223" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="237" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="237" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="233" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="233" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="247" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="247" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="243" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="243" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="257" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="257" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="253" y1="8" x2="260" y2="8" stroke="#ffffff"/>
+<line x1="253" y1="12" x2="260" y2="12" stroke="#ffffff"/>
+<line x1="267" y1="8" x2="260" y2="8" stroke="#ffffff"/>
+<line x1="267" y1="12" x2="260" y2="12" stroke="#ffffff"/>
+<line x1="263" y1="8" x2="270" y2="8" stroke="#ffffff"/>
+<line x1="263" y1="12" x2="270" y2="12" stroke="#ffffff"/>
+<line x1="277" y1="8" x2="270" y2="8" stroke="#ffffff"/>
+<line x1="277" y1="12" x2="270" y2="12" stroke="#ffffff"/>
+<line x1="273" y1="8" x2="280" y2="8" stroke="#ffffff"/>
+<line x1="273" y1="12" x2="280" y2="12" stroke="#ffffff"/>
+<line x1="287" y1="8" x2="280" y2="8" stroke="#ffffff"/>
+<line x1="287" y1="12" x2="280" y2="12" stroke="#ffffff"/>
+<line x1="283" y1="8" x2="290" y2="8" stroke="#ffffff"/>
+<line x1="283" y1="12" x2="290" y2="12" stroke="#ffffff"/>
+<line x1="297" y1="8" x2="290" y2="8" stroke="#ffffff"/>
+<line x1="297" y1="12" x2="290" y2="12" stroke="#ffffff"/>
+<line x1="293" y1="8" x2="300" y2="8" stroke="#ffffff"/>
+<line x1="293" y1="12" x2="300" y2="12" stroke="#ffffff"/>
+<line x1="537" y1="8" x2="530" y2="8" stroke="#ffffff"/>
+<line x1="537" y1="12" x2="530" y2="12" stroke="#ffffff"/>
+<line x1="533" y1="8" x2="540" y2="8" stroke="#ffffff"/>
+<line x1="533" y1="12" x2="540" y2="12" stroke="#ffffff"/>
+<line x1="547" y1="8" x2="540" y2="8" stroke="#ffffff"/>
+<line x1="547" y1="12" x2="540" y2="12" stroke="#ffffff"/>
+<line x1="543" y1="8" x2="550" y2="8" stroke="#ffffff"/>
+<line x1="543" y1="12" x2="550" y2="12" stroke="#ffffff"/>
+<line x1="557" y1="8" x2="550" y2="8" stroke="#ffffff"/>
+<line x1="557" y1="12" x2="550" y2="12" stroke="#ffffff"/>
+<line x1="553" y1="8" x2="560" y2="8" stroke="#ffffff"/>
+<line x1="553" y1="12" x2="560" y2="12" stroke="#ffffff"/>
+<line x1="567" y1="8" x2="560" y2="8" stroke="#ffffff"/>
+<line x1="567" y1="12" x2="560" y2="12" stroke="#ffffff"/>
+<line x1="563" y1="8" x2="570" y2="8" stroke="#ffffff"/>
+<line x1="563" y1="12" x2="570" y2="12" stroke="#ffffff"/>
+<line x1="577" y1="8" x2="570" y2="8" stroke="#ffffff"/>
+<line x1="577" y1="12" x2="570" y2="12" stroke="#ffffff"/>
+<line x1="573" y1="8" x2="580" y2="8" stroke="#ffffff"/>
+<line x1="573" y1="12" x2="580" y2="12" stroke="#ffffff"/>
+<line x1="587" y1="8" x2="580" y2="8" stroke="#ffffff"/>
+<line x1="587" y1="12" x2="580" y2="12" stroke="#ffffff"/>
+<line x1="583" y1="8" x2="590" y2="8" stroke="#ffffff"/>
+<line x1="583" y1="12" x2="590" y2="12" stroke="#ffffff"/>
+<line x1="597" y1="8" x2="590" y2="8" stroke="#ffffff"/>
+<line x1="597" y1="12" x2="590" y2="12" stroke="#ffffff"/>
+<line x1="593" y1="8" x2="600" y2="8" stroke="#ffffff"/>
+<line x1="593" y1="12" x2="600" y2="12" stroke="#ffffff"/>
+<line x1="607" y1="8" x2="600" y2="8" stroke="#ffffff"/>
+<line x1="607" y1="12" x2="600" y2="12" stroke="#ffffff"/>
+<line x1="603" y1="8" x2="610" y2="8" stroke="#ffffff"/>
+<line x1="603" y1="12" x2="610" y2="12" stroke="#ffffff"/>
+<line x1="617" y1="8" x2="610" y2="8" stroke="#ffffff"/>
+<line x1="617" y1="12" x2="610" y2="12" stroke="#ffffff"/>
+<line x1="613" y1="8" x2="620" y2="8" stroke="#ffffff"/>
+<line x1="613" y1="12" x2="620" y2="12" stroke="#ffffff"/>
+<line x1="627" y1="8" x2="620" y2="8" stroke="#ffffff"/>
+<line x1="627" y1="12" x2="620" y2="12" stroke="#ffffff"/>
+<line x1="623" y1="8" x2="630" y2="8" stroke="#ffffff"/>
+<line x1="623" y1="12" x2="630" y2="12" stroke="#ffffff"/>
+<line x1="637" y1="8" x2="630" y2="8" stroke="#ffffff"/>
+<line x1="637" y1="12" x2="630" y2="12" stroke="#ffffff"/>
+<line x1="633" y1="8" x2="640" y2="8" stroke="#ffffff"/>
+<line x1="633" y1="12" x2="640" y2="12" stroke="#ffffff"/>
+<line x1="647" y1="8" x2="640" y2="8" stroke="#ffffff"/>
+<line x1="647" y1="12" x2="640" y2="12" stroke="#ffffff"/>
+<line x1="643" y1="8" x2="650" y2="8" stroke="#ffffff"/>
+<line x1="643" y1="12" x2="650" y2="12" stroke="#ffffff"/>
+<line x1="657" y1="8" x2="650" y2="8" stroke="#ffffff"/>
+<line x1="657" y1="12" x2="650" y2="12" stroke="#ffffff"/>
+<line x1="653" y1="8" x2="660" y2="8" stroke="#ffffff"/>
+<line x1="653" y1="12" x2="660" y2="12" stroke="#ffffff"/>
+<line x1="667" y1="8" x2="660" y2="8" stroke="#ffffff"/>
+<line x1="667" y1="12" x2="660" y2="12" stroke="#ffffff"/>
+<line x1="663" y1="8" x2="670" y2="8" stroke="#ffffff"/>
+<line x1="663" y1="12" x2="670" y2="12" stroke="#ffffff"/>
+<line x1="677" y1="8" x2="670" y2="8" stroke="#ffffff"/>
+<line x1="677" y1="12" x2="670" y2="12" stroke="#ffffff"/>
+<line x1="673" y1="8" x2="680" y2="8" stroke="#ffffff"/>
+<line x1="673" y1="12" x2="680" y2="12" stroke="#ffffff"/>
+<line x1="687" y1="8" x2="680" y2="8" stroke="#ffffff"/>
+<line x1="687" y1="12" x2="680" y2="12" stroke="#ffffff"/>
+<line x1="683" y1="8" x2="690" y2="8" stroke="#ffffff"/>
+<line x1="683" y1="12" x2="690" y2="12" stroke="#ffffff"/>
+<line x1="697" y1="8" x2="690" y2="8" stroke="#ffffff"/>
+<line x1="697" y1="12" x2="690" y2="12" stroke="#ffffff"/>
+<line x1="693" y1="8" x2="700" y2="8" stroke="#ffffff"/>
+<line x1="693" y1="12" x2="700" y2="12" stroke="#ffffff"/>
+<line x1="707" y1="8" x2="700" y2="8" stroke="#ffffff"/>
+<line x1="707" y1="12" x2="700" y2="12" stroke="#ffffff"/>
+<line x1="703" y1="8" x2="710" y2="8" stroke="#ffffff"/>
+<line x1="703" y1="12" x2="710" y2="12" stroke="#ffffff"/>
+<line x1="717" y1="8" x2="710" y2="8" stroke="#ffffff"/>
+<line x1="717" y1="12" x2="710" y2="12" stroke="#ffffff"/>
+<line x1="713" y1="8" x2="720" y2="8" stroke="#ffffff"/>
+<line x1="713" y1="12" x2="720" y2="12" stroke="#ffffff"/>
+<line x1="727" y1="8" x2="720" y2="8" stroke="#ffffff"/>
+<line x1="727" y1="12" x2="720" y2="12" stroke="#ffffff"/>
+<line x1="723" y1="8" x2="730" y2="8" stroke="#ffffff"/>
+<line x1="723" y1="12" x2="730" y2="12" stroke="#ffffff"/>
+<line x1="737" y1="8" x2="730" y2="8" stroke="#ffffff"/>
+<line x1="737" y1="12" x2="730" y2="12" stroke="#ffffff"/>
+<line x1="733" y1="8" x2="740" y2="8" stroke="#ffffff"/>
+<line x1="733" y1="12" x2="740" y2="12" stroke="#ffffff"/>
+<line x1="747" y1="8" x2="740" y2="8" stroke="#ffffff"/>
+<line x1="747" y1="12" x2="740" y2="12" stroke="#ffffff"/>
+<line x1="743" y1="8" x2="750" y2="8" stroke="#ffffff"/>
+<line x1="743" y1="12" x2="750" y2="12" stroke="#ffffff"/>
+<line x1="757" y1="8" x2="750" y2="8" stroke="#ffffff"/>
+<line x1="757" y1="12" x2="750" y2="12" stroke="#ffffff"/>
+<line x1="753" y1="8" x2="760" y2="8" stroke="#ffffff"/>
+<line x1="753" y1="12" x2="760" y2="12" stroke="#ffffff"/>
+<line x1="767" y1="8" x2="760" y2="8" stroke="#ffffff"/>
+<line x1="767" y1="12" x2="760" y2="12" stroke="#ffffff"/>
+<line x1="763" y1="8" x2="770" y2="8" stroke="#ffffff"/>
+<line x1="763" y1="12" x2="770" y2="12" stroke="#ffffff"/>
+<line x1="777" y1="8" x2="770" y2="8" stroke="#ffffff"/>
+<line x1="777" y1="12" x2="770" y2="12" stroke="#ffffff"/>
+<line x1="773" y1="8" x2="780" y2="8" stroke="#ffffff"/>
+<line x1="773" y1="12" x2="780" y2="12" stroke="#ffffff"/>
+<line x1="787" y1="8" x2="780" y2="8" stroke="#ffffff"/>
+<line x1="787" y1="12" x2="780" y2="12" stroke="#ffffff"/>
+<line x1="783" y1="8" x2="790" y2="8" stroke="#ffffff"/>
+<line x1="783" y1="12" x2="790" y2="12" stroke="#ffffff"/>
+<line x1="827" y1="8" x2="820" y2="8" stroke="#ffffff"/>
+<line x1="827" y1="12" x2="820" y2="12" stroke="#ffffff"/>
+<line x1="823" y1="8" x2="830" y2="8" stroke="#ffffff"/>
+<line x1="823" y1="12" x2="830" y2="12" stroke="#ffffff"/>
+<line x1="833" y1="12" x2="833" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="8" x2="837" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="8" x2="830" y2="8" stroke="#ffffff"/>
+<line x1="833" y1="12" x2="830" y2="12" stroke="#ffffff"/>
+<line x1="845" y1="10" x2="840" y2="10" stroke="#d8d8d8"/>
+<line x1="845" y1="10" x2="850" y2="10" stroke="#d8d8d8"/>
+<line x1="855" y1="10" x2="850" y2="10" stroke="#d8d8d8"/>
+<line x1="855" y1="10" x2="860" y2="10" stroke="#d8d8d8"/>
+<line x1="3" y1="32" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="32" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="28" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="28" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="833" y1="32" x2="833" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="32" x2="837" y2="20" stroke="#ffffff"/>
+<line x1="833" y1="28" x2="833" y2="40" stroke="#ffffff"/>
+<line x1="837" y1="28" x2="837" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="52" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="52" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="48" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="48" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="833" y1="52" x2="833" y2="40" stroke="#ffffff"/>
+<line x1="837" y1="52" x2="837" y2="40" stroke="#ffffff"/>
+<line x1="833" y1="48" x2="833" y2="60" stroke="#ffffff"/>
+<line x1="837" y1="48" x2="837" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="72" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="72" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="68" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="68" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="833" y1="72" x2="833" y2="60" stroke="#ffffff"/>
+<line x1="837" y1="72" x2="837" y2="60" stroke="#ffffff"/>
+<line x1="833" y1="68" x2="833" y2="80" stroke="#ffffff"/>
+<line x1="837" y1="68" x2="837" y2="80" stroke="#ffffff"/>
+<line x1="3" y1="92" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="92" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="3" y1="88" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="88" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="833" y1="92" x2="833" y2="80" stroke="#ffffff"/>
+<line x1="837" y1="92" x2="837" y2="80" stroke="#ffffff"/>
+<line x1="833" y1="88" x2="833" y2="100" stroke="#ffffff"/>
+<line x1="837" y1="88" x2="837" y2="100" stroke="#ffffff"/>
+<line x1="3" y1="112" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="112" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="3" y1="108" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="108" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="833" y1="112" x2="833" y2="100" stroke="#ffffff"/>
+<line x1="837" y1="112" x2="837" y2="100" stroke="#ffffff"/>
+<line x1="833" y1="108" x2="833" y2="120" stroke="#ffffff"/>
+<line x1="837" y1="108" x2="837" y2="120" stroke="#ffffff"/>
+<line x1="3" y1="132" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="132" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="3" y1="128" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="128" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="833" y1="132" x2="833" y2="120" stroke="#ffffff"/>
+<line x1="837" y1="132" x2="837" y2="120" stroke="#ffffff"/>
+<line x1="833" y1="128" x2="833" y2="140" stroke="#ffffff"/>
+<line x1="837" y1="128" x2="837" y2="140" stroke="#ffffff"/>
+<line x1="3" y1="152" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="152" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="3" y1="148" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="148" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="833" y1="152" x2="833" y2="140" stroke="#ffffff"/>
+<line x1="837" y1="152" x2="837" y2="140" stroke="#ffffff"/>
+<line x1="833" y1="148" x2="833" y2="160" stroke="#ffffff"/>
+<line x1="837" y1="148" x2="837" y2="160" stroke="#ffffff"/>
+<line x1="3" y1="172" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="172" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="3" y1="168" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="168" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="833" y1="172" x2="833" y2="160" stroke="#ffffff"/>
+<line x1="837" y1="172" x2="837" y2="160" stroke="#ffffff"/>
+<line x1="833" y1="168" x2="833" y2="180" stroke="#ffffff"/>
+<line x1="837" y1="168" x2="837" y2="180" stroke="#ffffff"/>
+<line x1="3" y1="192" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="192" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="3" y1="188" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="188" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="833" y1="192" x2="833" y2="180" stroke="#ffffff"/>
+<line x1="837" y1="192" x2="837" y2="180" stroke="#ffffff"/>
+<line x1="833" y1="188" x2="833" y2="200" stroke="#ffffff"/>
+<line x1="837" y1="188" x2="837" y2="200" stroke="#ffffff"/>
+<line x1="3" y1="212" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="212" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="3" y1="208" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="208" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="833" y1="212" x2="833" y2="200" stroke="#ffffff"/>
+<line x1="837" y1="212" x2="837" y2="200" stroke="#ffffff"/>
+<line x1="833" y1="208" x2="833" y2="220" stroke="#ffffff"/>
+<line x1="837" y1="208" x2="837" y2="220" stroke="#ffffff"/>
+<line x1="3" y1="232" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="232" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="3" y1="228" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="228" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="833" y1="232" x2="833" y2="220" stroke="#ffffff"/>
+<line x1="837" y1="232" x2="837" y2="220" stroke="#ffffff"/>
+<line x1="833" y1="228" x2="833" y2="240" stroke="#ffffff"/>
+<line x1="837" y1="228" x2="837" y2="240" stroke="#ffffff"/>
+<line x1="3" y1="252" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="252" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="3" y1="248" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="248" x2="7" y2="260" stroke="#ffffff"/>
+<line x1="833" y1="252" x2="833" y2="240" stroke="#ffffff"/>
+<line x1="837" y1="252" x2="837" y2="240" stroke="#ffffff"/>
+<line x1="833" y1="248" x2="833" y2="260" stroke="#ffffff"/>
+<line x1="837" y1="248" x2="837" y2="260" stroke="#ffffff"/>
+<line x1="3" y1="272" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="272" x2="7" y2="260" stroke="#ffffff"/>
+<line x1="3" y1="268" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="268" x2="7" y2="280" stroke="#ffffff"/>
+<line x1="833" y1="272" x2="833" y2="260" stroke="#ffffff"/>
+<line x1="837" y1="272" x2="837" y2="260" stroke="#ffffff"/>
+<line x1="833" y1="268" x2="833" y2="280" stroke="#ffffff"/>
+<line x1="837" y1="268" x2="837" y2="280" stroke="#ffffff"/>
+<line x1="3" y1="292" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="292" x2="7" y2="280" stroke="#ffffff"/>
+<line x1="3" y1="288" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="288" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="833" y1="292" x2="833" y2="280" stroke="#ffffff"/>
+<line x1="837" y1="292" x2="837" y2="280" stroke="#ffffff"/>
+<line x1="833" y1="288" x2="833" y2="300" stroke="#ffffff"/>
+<line x1="837" y1="288" x2="837" y2="300" stroke="#ffffff"/>
+<line x1="3" y1="312" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="312" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="3" y1="308" x2="3" y2="320" stroke="#ffffff"/>
+<line x1="7" y1="308" x2="7" y2="320" stroke="#ffffff"/>
+<line x1="833" y1="312" x2="833" y2="300" stroke="#ffffff"/>
+<line x1="837" y1="312" x2="837" y2="300" stroke="#ffffff"/>
+<line x1="833" y1="308" x2="833" y2="320" stroke="#ffffff"/>
+<line x1="837" y1="308" x2="837" y2="320" stroke="#ffffff"/>
+<line x1="3" y1="332" x2="3" y2="320" stroke="#ffffff"/>
+<line x1="7" y1="332" x2="7" y2="320" stroke="#ffffff"/>
+<line x1="3" y1="328" x2="3" y2="340" stroke="#ffffff"/>
+<line x1="7" y1="328" x2="7" y2="340" stroke="#ffffff"/>
+<line x1="833" y1="332" x2="833" y2="320" stroke="#ffffff"/>
+<line x1="837" y1="332" x2="837" y2="320" stroke="#ffffff"/>
+<line x1="833" y1="328" x2="833" y2="340" stroke="#ffffff"/>
+<line x1="837" y1="328" x2="837" y2="340" stroke="#ffffff"/>
+<line x1="3" y1="352" x2="3" y2="340" stroke="#ffffff"/>
+<line x1="7" y1="352" x2="7" y2="340" stroke="#ffffff"/>
+<line x1="3" y1="348" x2="3" y2="360" stroke="#ffffff"/>
+<line x1="7" y1="348" x2="7" y2="360" stroke="#ffffff"/>
+<line x1="833" y1="352" x2="833" y2="340" stroke="#ffffff"/>
+<line x1="837" y1="352" x2="837" y2="340" stroke="#ffffff"/>
+<line x1="833" y1="348" x2="833" y2="360" stroke="#ffffff"/>
+<line x1="837" y1="348" x2="837" y2="360" stroke="#ffffff"/>
+<line x1="3" y1="372" x2="3" y2="360" stroke="#ffffff"/>
+<line x1="7" y1="372" x2="7" y2="360" stroke="#ffffff"/>
+<line x1="3" y1="368" x2="3" y2="380" stroke="#ffffff"/>
+<line x1="7" y1="368" x2="7" y2="380" stroke="#ffffff"/>
+<line x1="833" y1="372" x2="833" y2="360" stroke="#ffffff"/>
+<line x1="837" y1="372" x2="837" y2="360" stroke="#ffffff"/>
+<line x1="833" y1="368" x2="833" y2="380" stroke="#ffffff"/>
+<line x1="837" y1="368" x2="837" y2="380" stroke="#ffffff"/>
+<line x1="3" y1="392" x2="3" y2="380" stroke="#ffffff"/>
+<line x1="7" y1="392" x2="7" y2="380" stroke="#ffffff"/>
+<line x1="3" y1="388" x2="3" y2="400" stroke="#ffffff"/>
+<line x1="7" y1="388" x2="7" y2="400" stroke="#ffffff"/>
+<line x1="833" y1="392" x2="833" y2="380" stroke="#ffffff"/>
+<line x1="837" y1="392" x2="837" y2="380" stroke="#ffffff"/>
+<line x1="833" y1="388" x2="833" y2="400" stroke="#ffffff"/>
+<line x1="837" y1="388" x2="837" y2="400" stroke="#ffffff"/>
+<line x1="3" y1="412" x2="3" y2="400" stroke="#ffffff"/>
+<line x1="7" y1="412" x2="7" y2="400" stroke="#ffffff"/>
+<line x1="3" y1="408" x2="3" y2="420" stroke="#ffffff"/>
+<line x1="7" y1="408" x2="7" y2="420" stroke="#ffffff"/>
+<line x1="833" y1="412" x2="833" y2="400" stroke="#ffffff"/>
+<line x1="837" y1="412" x2="837" y2="400" stroke="#ffffff"/>
+<line x1="833" y1="408" x2="833" y2="420" stroke="#ffffff"/>
+<line x1="837" y1="408" x2="837" y2="420" stroke="#ffffff"/>
+<line x1="3" y1="432" x2="3" y2="420" stroke="#ffffff"/>
+<line x1="7" y1="432" x2="7" y2="420" stroke="#ffffff"/>
+<line x1="3" y1="428" x2="3" y2="440" stroke="#ffffff"/>
+<line x1="7" y1="428" x2="7" y2="440" stroke="#ffffff"/>
+<line x1="833" y1="432" x2="833" y2="420" stroke="#ffffff"/>
+<line x1="837" y1="432" x2="837" y2="420" stroke="#ffffff"/>
+<line x1="833" y1="428" x2="833" y2="440" stroke="#ffffff"/>
+<line x1="837" y1="428" x2="837" y2="440" stroke="#ffffff"/>
+<line x1="3" y1="452" x2="3" y2="440" stroke="#ffffff"/>
+<line x1="7" y1="452" x2="7" y2="440" stroke="#ffffff"/>
+<line x1="3" y1="448" x2="3" y2="460" stroke="#ffffff"/>
+<line x1="7" y1="448" x2="7" y2="460" stroke="#ffffff"/>
+<line x1="833" y1="452" x2="833" y2="440" stroke="#ffffff"/>
+<line x1="837" y1="452" x2="837" y2="440" stroke="#ffffff"/>
+<line x1="833" y1="448" x2="833" y2="460" stroke="#ffffff"/>
+<line x1="837" y1="448" x2="837" y2="460" stroke="#ffffff"/>
+<line x1="845" y1="450" x2="840" y2="450" stroke="#555555"/>
+<line x1="845" y1="450" x2="850" y2="450" stroke="#555555"/>
+<line x1="855" y1="450" x2="850" y2="450" stroke="#555555"/>
+<line x1="855" y1="450" x2="860" y2="450" stroke="#555555"/>
+<line x1="3" y1="472" x2="3" y2="460" stroke="#ffffff"/>
+<line x1="7" y1="472" x2="7" y2="460" stroke="#ffffff"/>
+<line x1="3" y1="468" x2="3" y2="480" stroke="#ffffff"/>
+<line x1="7" y1="468" x2="7" y2="480" stroke="#ffffff"/>
+<line x1="833" y1="472" x2="833" y2="460" stroke="#ffffff"/>
+<line x1="837" y1="472" x2="837" y2="460" stroke="#ffffff"/>
+<line x1="833" y1="468" x2="833" y2="480" stroke="#ffffff"/>
+<line x1="837" y1="468" x2="837" y2="480" stroke="#ffffff"/>
+<line x1="3" y1="492" x2="3" y2="480" stroke="#ffffff"/>
+<line x1="7" y1="492" x2="7" y2="480" stroke="#ffffff"/>
+<line x1="3" y1="488" x2="3" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="488" x2="7" y2="500" stroke="#ffffff"/>
+<line x1="833" y1="492" x2="833" y2="480" stroke="#ffffff"/>
+<line x1="837" y1="492" x2="837" y2="480" stroke="#ffffff"/>
+<line x1="833" y1="488" x2="833" y2="500" stroke="#ffffff"/>
+<line x1="837" y1="488" x2="837" y2="500" stroke="#ffffff"/>
+<line x1="3" y1="512" x2="3" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="508" x2="7" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="508" x2="10" y2="508" stroke="#ffffff"/>
+<line x1="3" y1="512" x2="10" y2="512" stroke="#ffffff"/>
+<line x1="17" y1="508" x2="10" y2="508" stroke="#ffffff"/>
+<line x1="17" y1="512" x2="10" y2="512" stroke="#ffffff"/>
+<line x1="13" y1="508" x2="20" y2="508" stroke="#ffffff"/>
+<line x1="13" y1="512" x2="20" y2="512" stroke="#ffffff"/>
+<line x1="27" y1="508" x2="20" y2="508" stroke="#ffffff"/>
+<line x1="27" y1="512" x2="20" y2="512" stroke="#ffffff"/>
+<line x1="23" y1="508" x2="30" y2="508" stroke="#ffffff"/>
+<line x1="23" y1="512" x2="30" y2="512" stroke="#ffffff"/>
+<line x1="37" y1="508" x2="30" y2="508" stroke="#ffffff"/>
+<line x1="37" y1="512" x2="30" y2="512" stroke="#ffffff"/>
+<line x1="33" y1="508" x2="40" y2="508" stroke="#ffffff"/>
+<line x1="33" y1="512" x2="40" y2="512" stroke="#ffffff"/>
+<line x1="47" y1="508" x2="40" y2="508" stroke="#ffffff"/>
+<line x1="47" y1="512" x2="40" y2="512" stroke="#ffffff"/>
+<line x1="43" y1="508" x2="50" y2="508" stroke="#ffffff"/>
+<line x1="43" y1="512" x2="50" y2="512" stroke="#ffffff"/>
+<line x1="57" y1="508" x2="50" y2="508" stroke="#ffffff"/>
+<line x1="57" y1="512" x2="50" y2="512" stroke="#ffffff"/>
+<line x1="53" y1="508" x2="60" y2="508" stroke="#ffffff"/>
+<line x1="53" y1="512" x2="60" y2="512" stroke="#ffffff"/>
+<line x1="67" y1="508" x2="60" y2="508" stroke="#ffffff"/>
+<line x1="67" y1="512" x2="60" y2="512" stroke="#ffffff"/>
+<line x1="63" y1="508" x2="70" y2="508" stroke="#ffffff"/>
+<line x1="63" y1="512" x2="70" y2="512" stroke="#ffffff"/>
+<line x1="77" y1="508" x2="70" y2="508" stroke="#ffffff"/>
+<line x1="77" y1="512" x2="70" y2="512" stroke="#ffffff"/>
+<line x1="73" y1="508" x2="80" y2="508" stroke="#ffffff"/>
+<line x1="73" y1="512" x2="80" y2="512" stroke="#ffffff"/>
+<line x1="87" y1="508" x2="80" y2="508" stroke="#ffffff"/>
+<line x1="87" y1="512" x2="80" y2="512" stroke="#ffffff"/>
+<line x1="83" y1="508" x2="90" y2="508" stroke="#ffffff"/>
+<line x1="83" y1="512" x2="90" y2="512" stroke="#ffffff"/>
+<line x1="97" y1="508" x2="90" y2="508" stroke="#ffffff"/>
+<line x1="97" y1="512" x2="90" y2="512" stroke="#ffffff"/>
+<line x1="93" y1="508" x2="100" y2="508" stroke="#ffffff"/>
+<line x1="93" y1="512" x2="100" y2="512" stroke="#ffffff"/>
+<line x1="107" y1="508" x2="100" y2="508" stroke="#ffffff"/>
+<line x1="107" y1="512" x2="100" y2="512" stroke="#ffffff"/>
+<line x1="103" y1="508" x2="110" y2="508" stroke="#ffffff"/>
+<line x1="103" y1="512" x2="110" y2="512" stroke="#ffffff"/>
+<line x1="117" y1="508" x2="110" y2="508" stroke="#ffffff"/>
+<line x1="117" y1="512" x2="110" y2="512" stroke="#ffffff"/>
+<line x1="113" y1="508" x2="120" y2="508" stroke="#ffffff"/>
+<line x1="113" y1="512" x2="120" y2="512" stroke="#ffffff"/>
+<line x1="127" y1="508" x2="120" y2="508" stroke="#ffffff"/>
+<line x1="127" y1="512" x2="120" y2="512" stroke="#ffffff"/>
+<line x1="123" y1="508" x2="130" y2="508" stroke="#ffffff"/>
+<line x1="123" y1="512" x2="130" y2="512" stroke="#ffffff"/>
+<line x1="137" y1="508" x2="130" y2="508" stroke="#ffffff"/>
+<line x1="137" y1="512" x2="130" y2="512" stroke="#ffffff"/>
+<line x1="133" y1="508" x2="140" y2="508" stroke="#ffffff"/>
+<line x1="133" y1="512" x2="140" y2="512" stroke="#ffffff"/>
+<line x1="147" y1="508" x2="140" y2="508" stroke="#ffffff"/>
+<line x1="147" y1="512" x2="140" y2="512" stroke="#ffffff"/>
+<line x1="143" y1="508" x2="150" y2="508" stroke="#ffffff"/>
+<line x1="143" y1="512" x2="150" y2="512" stroke="#ffffff"/>
+<line x1="157" y1="508" x2="150" y2="508" stroke="#ffffff"/>
+<line x1="157" y1="512" x2="150" y2="512" stroke="#ffffff"/>
+<line x1="153" y1="508" x2="160" y2="508" stroke="#ffffff"/>
+<line x1="153" y1="512" x2="160" y2="512" stroke="#ffffff"/>
+<line x1="167" y1="508" x2="160" y2="508" stroke="#ffffff"/>
+<line x1="167" y1="512" x2="160" y2="512" stroke="#ffffff"/>
+<line x1="163" y1="508" x2="170" y2="508" stroke="#ffffff"/>
+<line x1="163" y1="512" x2="170" y2="512" stroke="#ffffff"/>
+<line x1="177" y1="508" x2="170" y2="508" stroke="#ffffff"/>
+<line x1="177" y1="512" x2="170" y2="512" stroke="#ffffff"/>
+<line x1="173" y1="508" x2="180" y2="508" stroke="#ffffff"/>
+<line x1="173" y1="512" x2="180" y2="512" stroke="#ffffff"/>
+<line x1="187" y1="508" x2="180" y2="508" stroke="#ffffff"/>
+<line x1="187" y1="512" x2="180" y2="512" stroke="#ffffff"/>
+<line x1="183" y1="508" x2="190" y2="508" stroke="#ffffff"/>
+<line x1="183" y1="512" x2="190" y2="512" stroke="#ffffff"/>
+<line x1="197" y1="508" x2="190" y2="508" stroke="#ffffff"/>
+<line x1="197" y1="512" x2="190" y2="512" stroke="#ffffff"/>
+<line x1="193" y1="508" x2="200" y2="508" stroke="#ffffff"/>
+<line x1="193" y1="512" x2="200" y2="512" stroke="#ffffff"/>
+<line x1="207" y1="508" x2="200" y2="508" stroke="#ffffff"/>
+<line x1="207" y1="512" x2="200" y2="512" stroke="#ffffff"/>
+<line x1="203" y1="508" x2="210" y2="508" stroke="#ffffff"/>
+<line x1="203" y1="512" x2="210" y2="512" stroke="#ffffff"/>
+<line x1="217" y1="508" x2="210" y2="508" stroke="#ffffff"/>
+<line x1="217" y1="512" x2="210" y2="512" stroke="#ffffff"/>
+<line x1="213" y1="508" x2="220" y2="508" stroke="#ffffff"/>
+<line x1="213" y1="512" x2="220" y2="512" stroke="#ffffff"/>
+<line x1="227" y1="508" x2="220" y2="508" stroke="#ffffff"/>
+<line x1="227" y1="512" x2="220" y2="512" stroke="#ffffff"/>
+<line x1="223" y1="508" x2="230" y2="508" stroke="#ffffff"/>
+<line x1="223" y1="512" x2="230" y2="512" stroke="#ffffff"/>
+<line x1="237" y1="508" x2="230" y2="508" stroke="#ffffff"/>
+<line x1="237" y1="512" x2="230" y2="512" stroke="#ffffff"/>
+<line x1="233" y1="508" x2="240" y2="508" stroke="#ffffff"/>
+<line x1="233" y1="512" x2="240" y2="512" stroke="#ffffff"/>
+<line x1="247" y1="508" x2="240" y2="508" stroke="#ffffff"/>
+<line x1="247" y1="512" x2="240" y2="512" stroke="#ffffff"/>
+<line x1="243" y1="508" x2="250" y2="508" stroke="#ffffff"/>
+<line x1="243" y1="512" x2="250" y2="512" stroke="#ffffff"/>
+<line x1="257" y1="508" x2="250" y2="508" stroke="#ffffff"/>
+<line x1="257" y1="512" x2="250" y2="512" stroke="#ffffff"/>
+<line x1="253" y1="508" x2="260" y2="508" stroke="#ffffff"/>
+<line x1="253" y1="512" x2="260" y2="512" stroke="#ffffff"/>
+<line x1="267" y1="508" x2="260" y2="508" stroke="#ffffff"/>
+<line x1="267" y1="512" x2="260" y2="512" stroke="#ffffff"/>
+<line x1="263" y1="508" x2="270" y2="508" stroke="#ffffff"/>
+<line x1="263" y1="512" x2="270" y2="512" stroke="#ffffff"/>
+<line x1="277" y1="508" x2="270" y2="508" stroke="#ffffff"/>
+<line x1="277" y1="512" x2="270" y2="512" stroke="#ffffff"/>
+<line x1="273" y1="508" x2="280" y2="508" stroke="#ffffff"/>
+<line x1="273" y1="512" x2="280" y2="512" stroke="#ffffff"/>
+<line x1="287" y1="508" x2="280" y2="508" stroke="#ffffff"/>
+<line x1="287" y1="512" x2="280" y2="512" stroke="#ffffff"/>
+<line x1="283" y1="508" x2="290" y2="508" stroke="#ffffff"/>
+<line x1="283" y1="512" x2="290" y2="512" stroke="#ffffff"/>
+<line x1="297" y1="508" x2="290" y2="508" stroke="#ffffff"/>
+<line x1="297" y1="512" x2="290" y2="512" stroke="#ffffff"/>
+<line x1="293" y1="508" x2="300" y2="508" stroke="#ffffff"/>
+<line x1="293" y1="512" x2="300" y2="512" stroke="#ffffff"/>
+<line x1="307" y1="508" x2="300" y2="508" stroke="#ffffff"/>
+<line x1="307" y1="512" x2="300" y2="512" stroke="#ffffff"/>
+<line x1="303" y1="508" x2="310" y2="508" stroke="#ffffff"/>
+<line x1="303" y1="512" x2="310" y2="512" stroke="#ffffff"/>
+<line x1="317" y1="508" x2="310" y2="508" stroke="#ffffff"/>
+<line x1="317" y1="512" x2="310" y2="512" stroke="#ffffff"/>
+<line x1="313" y1="508" x2="320" y2="508" stroke="#ffffff"/>
+<line x1="313" y1="512" x2="320" y2="512" stroke="#ffffff"/>
+<line x1="327" y1="508" x2="320" y2="508" stroke="#ffffff"/>
+<line x1="327" y1="512" x2="320" y2="512" stroke="#ffffff"/>
+<line x1="323" y1="508" x2="330" y2="508" stroke="#ffffff"/>
+<line x1="323" y1="512" x2="330" y2="512" stroke="#ffffff"/>
+<line x1="337" y1="508" x2="330" y2="508" stroke="#ffffff"/>
+<line x1="337" y1="512" x2="330" y2="512" stroke="#ffffff"/>
+<line x1="333" y1="508" x2="340" y2="508" stroke="#ffffff"/>
+<line x1="333" y1="512" x2="340" y2="512" stroke="#ffffff"/>
+<line x1="347" y1="508" x2="340" y2="508" stroke="#ffffff"/>
+<line x1="347" y1="512" x2="340" y2="512" stroke="#ffffff"/>
+<line x1="343" y1="508" x2="350" y2="508" stroke="#ffffff"/>
+<line x1="343" y1="512" x2="350" y2="512" stroke="#ffffff"/>
+<line x1="357" y1="508" x2="350" y2="508" stroke="#ffffff"/>
+<line x1="357" y1="512" x2="350" y2="512" stroke="#ffffff"/>
+<line x1="353" y1="508" x2="360" y2="508" stroke="#ffffff"/>
+<line x1="353" y1="512" x2="360" y2="512" stroke="#ffffff"/>
+<line x1="367" y1="508" x2="360" y2="508" stroke="#ffffff"/>
+<line x1="367" y1="512" x2="360" y2="512" stroke="#ffffff"/>
+<line x1="363" y1="508" x2="370" y2="508" stroke="#ffffff"/>
+<line x1="363" y1="512" x2="370" y2="512" stroke="#ffffff"/>
+<line x1="377" y1="508" x2="370" y2="508" stroke="#ffffff"/>
+<line x1="377" y1="512" x2="370" y2="512" stroke="#ffffff"/>
+<line x1="373" y1="508" x2="380" y2="508" stroke="#ffffff"/>
+<line x1="373" y1="512" x2="380" y2="512" stroke="#ffffff"/>
+<line x1="387" y1="508" x2="380" y2="508" stroke="#ffffff"/>
+<line x1="387" y1="512" x2="380" y2="512" stroke="#ffffff"/>
+<line x1="383" y1="508" x2="390" y2="508" stroke="#ffffff"/>
+<line x1="383" y1="512" x2="390" y2="512" stroke="#ffffff"/>
+<line x1="397" y1="508" x2="390" y2="508" stroke="#ffffff"/>
+<line x1="397" y1="512" x2="390" y2="512" stroke="#ffffff"/>
+<line x1="393" y1="508" x2="400" y2="508" stroke="#ffffff"/>
+<line x1="393" y1="512" x2="400" y2="512" stroke="#ffffff"/>
+<line x1="407" y1="508" x2="400" y2="508" stroke="#ffffff"/>
+<line x1="407" y1="512" x2="400" y2="512" stroke="#ffffff"/>
+<line x1="403" y1="508" x2="410" y2="508" stroke="#ffffff"/>
+<line x1="403" y1="512" x2="410" y2="512" stroke="#ffffff"/>
+<line x1="417" y1="508" x2="410" y2="508" stroke="#ffffff"/>
+<line x1="417" y1="512" x2="410" y2="512" stroke="#ffffff"/>
+<line x1="413" y1="508" x2="420" y2="508" stroke="#ffffff"/>
+<line x1="413" y1="512" x2="420" y2="512" stroke="#ffffff"/>
+<line x1="427" y1="508" x2="420" y2="508" stroke="#ffffff"/>
+<line x1="427" y1="512" x2="420" y2="512" stroke="#ffffff"/>
+<line x1="423" y1="508" x2="430" y2="508" stroke="#ffffff"/>
+<line x1="423" y1="512" x2="430" y2="512" stroke="#ffffff"/>
+<line x1="437" y1="508" x2="430" y2="508" stroke="#ffffff"/>
+<line x1="437" y1="512" x2="430" y2="512" stroke="#ffffff"/>
+<line x1="433" y1="508" x2="440" y2="508" stroke="#ffffff"/>
+<line x1="433" y1="512" x2="440" y2="512" stroke="#ffffff"/>
+<line x1="447" y1="508" x2="440" y2="508" stroke="#ffffff"/>
+<line x1="447" y1="512" x2="440" y2="512" stroke="#ffffff"/>
+<line x1="443" y1="508" x2="450" y2="508" stroke="#ffffff"/>
+<line x1="443" y1="512" x2="450" y2="512" stroke="#ffffff"/>
+<line x1="457" y1="508" x2="450" y2="508" stroke="#ffffff"/>
+<line x1="457" y1="512" x2="450" y2="512" stroke="#ffffff"/>
+<line x1="453" y1="508" x2="460" y2="508" stroke="#ffffff"/>
+<line x1="453" y1="512" x2="460" y2="512" stroke="#ffffff"/>
+<line x1="467" y1="508" x2="460" y2="508" stroke="#ffffff"/>
+<line x1="467" y1="512" x2="460" y2="512" stroke="#ffffff"/>
+<line x1="463" y1="508" x2="470" y2="508" stroke="#ffffff"/>
+<line x1="463" y1="512" x2="470" y2="512" stroke="#ffffff"/>
+<line x1="477" y1="508" x2="470" y2="508" stroke="#ffffff"/>
+<line x1="477" y1="512" x2="470" y2="512" stroke="#ffffff"/>
+<line x1="473" y1="508" x2="480" y2="508" stroke="#ffffff"/>
+<line x1="473" y1="512" x2="480" y2="512" stroke="#ffffff"/>
+<line x1="487" y1="508" x2="480" y2="508" stroke="#ffffff"/>
+<line x1="487" y1="512" x2="480" y2="512" stroke="#ffffff"/>
+<line x1="483" y1="508" x2="490" y2="508" stroke="#ffffff"/>
+<line x1="483" y1="512" x2="490" y2="512" stroke="#ffffff"/>
+<line x1="497" y1="508" x2="490" y2="508" stroke="#ffffff"/>
+<line x1="497" y1="512" x2="490" y2="512" stroke="#ffffff"/>
+<line x1="493" y1="508" x2="500" y2="508" stroke="#ffffff"/>
+<line x1="493" y1="512" x2="500" y2="512" stroke="#ffffff"/>
+<line x1="507" y1="508" x2="500" y2="508" stroke="#ffffff"/>
+<line x1="507" y1="512" x2="500" y2="512" stroke="#ffffff"/>
+<line x1="503" y1="508" x2="510" y2="508" stroke="#ffffff"/>
+<line x1="503" y1="512" x2="510" y2="512" stroke="#ffffff"/>
+<line x1="517" y1="508" x2="510" y2="508" stroke="#ffffff"/>
+<line x1="517" y1="512" x2="510" y2="512" stroke="#ffffff"/>
+<line x1="513" y1="508" x2="520" y2="508" stroke="#ffffff"/>
+<line x1="513" y1="512" x2="520" y2="512" stroke="#ffffff"/>
+<line x1="527" y1="508" x2="520" y2="508" stroke="#ffffff"/>
+<line x1="527" y1="512" x2="520" y2="512" stroke="#ffffff"/>
+<line x1="523" y1="508" x2="530" y2="508" stroke="#ffffff"/>
+<line x1="523" y1="512" x2="530" y2="512" stroke="#ffffff"/>
+<line x1="537" y1="508" x2="530" y2="508" stroke="#ffffff"/>
+<line x1="537" y1="512" x2="530" y2="512" stroke="#ffffff"/>
+<line x1="533" y1="508" x2="540" y2="508" stroke="#ffffff"/>
+<line x1="533" y1="512" x2="540" y2="512" stroke="#ffffff"/>
+<line x1="547" y1="508" x2="540" y2="508" stroke="#ffffff"/>
+<line x1="547" y1="512" x2="540" y2="512" stroke="#ffffff"/>
+<line x1="543" y1="508" x2="550" y2="508" stroke="#ffffff"/>
+<line x1="543" y1="512" x2="550" y2="512" stroke="#ffffff"/>
+<line x1="557" y1="508" x2="550" y2="508" stroke="#ffffff"/>
+<line x1="557" y1="512" x2="550" y2="512" stroke="#ffffff"/>
+<line x1="553" y1="508" x2="560" y2="508" stroke="#ffffff"/>
+<line x1="553" y1="512" x2="560" y2="512" stroke="#ffffff"/>
+<line x1="567" y1="508" x2="560" y2="508" stroke="#ffffff"/>
+<line x1="567" y1="512" x2="560" y2="512" stroke="#ffffff"/>
+<line x1="563" y1="508" x2="570" y2="508" stroke="#ffffff"/>
+<line x1="563" y1="512" x2="570" y2="512" stroke="#ffffff"/>
+<line x1="577" y1="508" x2="570" y2="508" stroke="#ffffff"/>
+<line x1="577" y1="512" x2="570" y2="512" stroke="#ffffff"/>
+<line x1="573" y1="508" x2="580" y2="508" stroke="#ffffff"/>
+<line x1="573" y1="512" x2="580" y2="512" stroke="#ffffff"/>
+<line x1="587" y1="508" x2="580" y2="508" stroke="#ffffff"/>
+<line x1="587" y1="512" x2="580" y2="512" stroke="#ffffff"/>
+<line x1="583" y1="508" x2="590" y2="508" stroke="#ffffff"/>
+<line x1="583" y1="512" x2="590" y2="512" stroke="#ffffff"/>
+<line x1="597" y1="508" x2="590" y2="508" stroke="#ffffff"/>
+<line x1="597" y1="512" x2="590" y2="512" stroke="#ffffff"/>
+<line x1="593" y1="508" x2="600" y2="508" stroke="#ffffff"/>
+<line x1="593" y1="512" x2="600" y2="512" stroke="#ffffff"/>
+<line x1="607" y1="508" x2="600" y2="508" stroke="#ffffff"/>
+<line x1="607" y1="512" x2="600" y2="512" stroke="#ffffff"/>
+<line x1="603" y1="508" x2="610" y2="508" stroke="#ffffff"/>
+<line x1="603" y1="512" x2="610" y2="512" stroke="#ffffff"/>
+<line x1="617" y1="508" x2="610" y2="508" stroke="#ffffff"/>
+<line x1="617" y1="512" x2="610" y2="512" stroke="#ffffff"/>
+<line x1="613" y1="508" x2="620" y2="508" stroke="#ffffff"/>
+<line x1="613" y1="512" x2="620" y2="512" stroke="#ffffff"/>
+<line x1="627" y1="508" x2="620" y2="508" stroke="#ffffff"/>
+<line x1="627" y1="512" x2="620" y2="512" stroke="#ffffff"/>
+<line x1="623" y1="508" x2="630" y2="508" stroke="#ffffff"/>
+<line x1="623" y1="512" x2="630" y2="512" stroke="#ffffff"/>
+<line x1="637" y1="508" x2="630" y2="508" stroke="#ffffff"/>
+<line x1="637" y1="512" x2="630" y2="512" stroke="#ffffff"/>
+<line x1="633" y1="508" x2="640" y2="508" stroke="#ffffff"/>
+<line x1="633" y1="512" x2="640" y2="512" stroke="#ffffff"/>
+<line x1="647" y1="508" x2="640" y2="508" stroke="#ffffff"/>
+<line x1="647" y1="512" x2="640" y2="512" stroke="#ffffff"/>
+<line x1="643" y1="508" x2="650" y2="508" stroke="#ffffff"/>
+<line x1="643" y1="512" x2="650" y2="512" stroke="#ffffff"/>
+<line x1="657" y1="508" x2="650" y2="508" stroke="#ffffff"/>
+<line x1="657" y1="512" x2="650" y2="512" stroke="#ffffff"/>
+<line x1="653" y1="508" x2="660" y2="508" stroke="#ffffff"/>
+<line x1="653" y1="512" x2="660" y2="512" stroke="#ffffff"/>
+<line x1="667" y1="508" x2="660" y2="508" stroke="#ffffff"/>
+<line x1="667" y1="512" x2="660" y2="512" stroke="#ffffff"/>
+<line x1="663" y1="508" x2="670" y2="508" stroke="#ffffff"/>
+<line x1="663" y1="512" x2="670" y2="512" stroke="#ffffff"/>
+<line x1="677" y1="508" x2="670" y2="508" stroke="#ffffff"/>
+<line x1="677" y1="512" x2="670" y2="512" stroke="#ffffff"/>
+<line x1="673" y1="508" x2="680" y2="508" stroke="#ffffff"/>
+<line x1="673" y1="512" x2="680" y2="512" stroke="#ffffff"/>
+<line x1="687" y1="508" x2="680" y2="508" stroke="#ffffff"/>
+<line x1="687" y1="512" x2="680" y2="512" stroke="#ffffff"/>
+<line x1="683" y1="508" x2="690" y2="508" stroke="#ffffff"/>
+<line x1="683" y1="512" x2="690" y2="512" stroke="#ffffff"/>
+<line x1="697" y1="508" x2="690" y2="508" stroke="#ffffff"/>
+<line x1="697" y1="512" x2="690" y2="512" stroke="#ffffff"/>
+<line x1="693" y1="508" x2="700" y2="508" stroke="#ffffff"/>
+<line x1="693" y1="512" x2="700" y2="512" stroke="#ffffff"/>
+<line x1="707" y1="508" x2="700" y2="508" stroke="#ffffff"/>
+<line x1="707" y1="512" x2="700" y2="512" stroke="#ffffff"/>
+<line x1="703" y1="508" x2="710" y2="508" stroke="#ffffff"/>
+<line x1="703" y1="512" x2="710" y2="512" stroke="#ffffff"/>
+<line x1="717" y1="508" x2="710" y2="508" stroke="#ffffff"/>
+<line x1="717" y1="512" x2="710" y2="512" stroke="#ffffff"/>
+<line x1="713" y1="508" x2="720" y2="508" stroke="#ffffff"/>
+<line x1="713" y1="512" x2="720" y2="512" stroke="#ffffff"/>
+<line x1="727" y1="508" x2="720" y2="508" stroke="#ffffff"/>
+<line x1="727" y1="512" x2="720" y2="512" stroke="#ffffff"/>
+<line x1="723" y1="508" x2="730" y2="508" stroke="#ffffff"/>
+<line x1="723" y1="512" x2="730" y2="512" stroke="#ffffff"/>
+<line x1="737" y1="508" x2="730" y2="508" stroke="#ffffff"/>
+<line x1="737" y1="512" x2="730" y2="512" stroke="#ffffff"/>
+<line x1="733" y1="508" x2="740" y2="508" stroke="#ffffff"/>
+<line x1="733" y1="512" x2="740" y2="512" stroke="#ffffff"/>
+<line x1="747" y1="508" x2="740" y2="508" stroke="#ffffff"/>
+<line x1="747" y1="512" x2="740" y2="512" stroke="#ffffff"/>
+<line x1="743" y1="508" x2="750" y2="508" stroke="#ffffff"/>
+<line x1="743" y1="512" x2="750" y2="512" stroke="#ffffff"/>
+<line x1="757" y1="508" x2="750" y2="508" stroke="#ffffff"/>
+<line x1="757" y1="512" x2="750" y2="512" stroke="#ffffff"/>
+<line x1="753" y1="508" x2="760" y2="508" stroke="#ffffff"/>
+<line x1="753" y1="512" x2="760" y2="512" stroke="#ffffff"/>
+<line x1="767" y1="508" x2="760" y2="508" stroke="#ffffff"/>
+<line x1="767" y1="512" x2="760" y2="512" stroke="#ffffff"/>
+<line x1="763" y1="508" x2="770" y2="508" stroke="#ffffff"/>
+<line x1="763" y1="512" x2="770" y2="512" stroke="#ffffff"/>
+<line x1="777" y1="508" x2="770" y2="508" stroke="#ffffff"/>
+<line x1="777" y1="512" x2="770" y2="512" stroke="#ffffff"/>
+<line x1="773" y1="508" x2="780" y2="508" stroke="#ffffff"/>
+<line x1="773" y1="512" x2="780" y2="512" stroke="#ffffff"/>
+<line x1="787" y1="508" x2="780" y2="508" stroke="#ffffff"/>
+<line x1="787" y1="512" x2="780" y2="512" stroke="#ffffff"/>
+<line x1="783" y1="508" x2="790" y2="508" stroke="#ffffff"/>
+<line x1="783" y1="512" x2="790" y2="512" stroke="#ffffff"/>
+<line x1="797" y1="508" x2="790" y2="508" stroke="#ffffff"/>
+<line x1="797" y1="512" x2="790" y2="512" stroke="#ffffff"/>
+<line x1="793" y1="508" x2="800" y2="508" stroke="#ffffff"/>
+<line x1="793" y1="512" x2="800" y2="512" stroke="#ffffff"/>
+<line x1="807" y1="508" x2="800" y2="508" stroke="#ffffff"/>
+<line x1="807" y1="512" x2="800" y2="512" stroke="#ffffff"/>
+<line x1="803" y1="508" x2="810" y2="508" stroke="#ffffff"/>
+<line x1="803" y1="512" x2="810" y2="512" stroke="#ffffff"/>
+<line x1="817" y1="508" x2="810" y2="508" stroke="#ffffff"/>
+<line x1="817" y1="512" x2="810" y2="512" stroke="#ffffff"/>
+<line x1="813" y1="508" x2="820" y2="508" stroke="#ffffff"/>
+<line x1="813" y1="512" x2="820" y2="512" stroke="#ffffff"/>
+<line x1="825" y1="510" x2="820" y2="510" stroke="#55ffff"/>
+<line x1="825" y1="510" x2="830" y2="510" stroke="#55ffff"/>
+<line x1="835" y1="510" x2="835" y2="500" stroke="#55ffff"/>
+<line x1="835" y1="510" x2="830" y2="510" stroke="#55ffff"/>
+<line x1="5" y1="530" x2="0" y2="530" stroke="#d8d8d8"/>
+<line x1="5" y1="530" x2="10" y2="530" stroke="#d8d8d8"/>
+<line x1="15" y1="530" x2="10" y2="530" stroke="#d8d8d8"/>
+<line x1="15" y1="530" x2="20" y2="530" stroke="#d8d8d8"/>
+<line x1="25" y1="530" x2="20" y2="530" stroke="#555555"/>
+<line x1="25" y1="530" x2="30" y2="530" stroke="#555555"/>
+<line x1="35" y1="530" x2="30" y2="530" stroke="#555555"/>
+<line x1="35" y1="530" x2="40" y2="530" stroke="#555555"/>
+<line x1="45" y1="530" x2="40" y2="530" stroke="#555555"/>
+<line x1="45" y1="530" x2="50" y2="530" stroke="#555555"/>
+<line x1="55" y1="530" x2="50" y2="530" stroke="#555555"/>
+<line x1="55" y1="530" x2="60" y2="530" stroke="#555555"/>
+<line x1="65" y1="530" x2="60" y2="530" stroke="#555555"/>
+<line x1="65" y1="530" x2="70" y2="530" stroke="#555555"/>
+<line x1="75" y1="530" x2="70" y2="530" stroke="#555555"/>
+<line x1="75" y1="530" x2="80" y2="530" stroke="#555555"/>
+<line x1="85" y1="530" x2="80" y2="530" stroke="#555555"/>
+<line x1="85" y1="530" x2="90" y2="530" stroke="#555555"/>
+<line x1="95" y1="530" x2="90" y2="530" stroke="#555555"/>
+<line x1="95" y1="530" x2="100" y2="530" stroke="#555555"/>
+<line x1="105" y1="530" x2="100" y2="530" stroke="#555555"/>
+<line x1="105" y1="530" x2="110" y2="530" stroke="#555555"/>
+<line x1="115" y1="530" x2="110" y2="530" stroke="#555555"/>
+<line x1="115" y1="530" x2="120" y2="530" stroke="#555555"/>
+<line x1="125" y1="530" x2="120" y2="530" stroke="#555555"/>
+<line x1="125" y1="530" x2="130" y2="530" stroke="#555555"/>
+<line x1="135" y1="530" x2="130" y2="530" stroke="#555555"/>
+<line x1="135" y1="530" x2="140" y2="530" stroke="#555555"/>
+<line x1="145" y1="530" x2="140" y2="530" stroke="#555555"/>
+<line x1="145" y1="530" x2="150" y2="530" stroke="#555555"/>
+<line x1="155" y1="530" x2="150" y2="530" stroke="#555555"/>
+<line x1="155" y1="530" x2="160" y2="530" stroke="#555555"/>
+<line x1="165" y1="530" x2="160" y2="530" stroke="#555555"/>
+<line x1="165" y1="530" x2="170" y2="530" stroke="#555555"/>
+<line x1="175" y1="530" x2="170" y2="530" stroke="#555555"/>
+<line x1="175" y1="530" x2="180" y2="530" stroke="#555555"/>
+<line x1="185" y1="530" x2="180" y2="530" stroke="#555555"/>
+<line x1="185" y1="530" x2="190" y2="530" stroke="#555555"/>
+<line x1="195" y1="530" x2="190" y2="530" stroke="#555555"/>
+<line x1="195" y1="530" x2="200" y2="530" stroke="#555555"/>
+<line x1="205" y1="530" x2="200" y2="530" stroke="#555555"/>
+<line x1="205" y1="530" x2="210" y2="530" stroke="#555555"/>
+<line x1="215" y1="530" x2="210" y2="530" stroke="#555555"/>
+<line x1="215" y1="530" x2="220" y2="530" stroke="#555555"/>
+<line x1="225" y1="530" x2="220" y2="530" stroke="#555555"/>
+<line x1="225" y1="530" x2="230" y2="530" stroke="#555555"/>
+<line x1="235" y1="530" x2="230" y2="530" stroke="#555555"/>
+<line x1="235" y1="530" x2="240" y2="530" stroke="#555555"/>
+<line x1="245" y1="530" x2="240" y2="530" stroke="#555555"/>
+<line x1="245" y1="530" x2="250" y2="530" stroke="#555555"/>
+<line x1="255" y1="530" x2="250" y2="530" stroke="#555555"/>
+<line x1="255" y1="530" x2="260" y2="530" stroke="#555555"/>
+<line x1="265" y1="530" x2="260" y2="530" stroke="#555555"/>
+<line x1="265" y1="530" x2="270" y2="530" stroke="#555555"/>
+<line x1="275" y1="530" x2="270" y2="530" stroke="#555555"/>
+<line x1="275" y1="530" x2="280" y2="530" stroke="#555555"/>
+<line x1="285" y1="530" x2="280" y2="530" stroke="#555555"/>
+<line x1="285" y1="530" x2="290" y2="530" stroke="#555555"/>
+<line x1="295" y1="530" x2="290" y2="530" stroke="#555555"/>
+<line x1="295" y1="530" x2="300" y2="530" stroke="#555555"/>
+<line x1="305" y1="530" x2="300" y2="530" stroke="#555555"/>
+<line x1="305" y1="530" x2="310" y2="530" stroke="#555555"/>
+<line x1="315" y1="530" x2="310" y2="530" stroke="#555555"/>
+<line x1="315" y1="530" x2="320" y2="530" stroke="#555555"/>
+<line x1="325" y1="530" x2="320" y2="530" stroke="#555555"/>
+<line x1="325" y1="530" x2="330" y2="530" stroke="#555555"/>
+<line x1="335" y1="530" x2="330" y2="530" stroke="#555555"/>
+<line x1="335" y1="530" x2="340" y2="530" stroke="#555555"/>
+<line x1="345" y1="530" x2="340" y2="530" stroke="#555555"/>
+<line x1="345" y1="530" x2="350" y2="530" stroke="#555555"/>
+<line x1="355" y1="530" x2="350" y2="530" stroke="#555555"/>
+<line x1="355" y1="530" x2="360" y2="530" stroke="#555555"/>
+<line x1="365" y1="530" x2="360" y2="530" stroke="#555555"/>
+<line x1="365" y1="530" x2="370" y2="530" stroke="#555555"/>
+<line x1="375" y1="530" x2="370" y2="530" stroke="#555555"/>
+<line x1="375" y1="530" x2="380" y2="530" stroke="#555555"/>
+<line x1="385" y1="530" x2="380" y2="530" stroke="#555555"/>
+<line x1="385" y1="530" x2="390" y2="530" stroke="#555555"/>
+<line x1="395" y1="530" x2="390" y2="530" stroke="#555555"/>
+<line x1="395" y1="530" x2="400" y2="530" stroke="#555555"/>
+<line x1="405" y1="530" x2="400" y2="530" stroke="#555555"/>
+<line x1="405" y1="530" x2="410" y2="530" stroke="#555555"/>
+<line x1="415" y1="530" x2="415" y2="520" stroke="#555555"/>
+<line x1="415" y1="530" x2="410" y2="530" stroke="#555555"/>
+<line x1="425" y1="530" x2="425" y2="520" stroke="#555555"/>
+<line x1="425" y1="530" x2="430" y2="530" stroke="#555555"/>
+<line x1="435" y1="530" x2="430" y2="530" stroke="#555555"/>
+<line x1="435" y1="530" x2="440" y2="530" stroke="#555555"/>
+<line x1="445" y1="530" x2="440" y2="530" stroke="#555555"/>
+<line x1="445" y1="530" x2="450" y2="530" stroke="#555555"/>
+<line x1="455" y1="530" x2="450" y2="530" stroke="#555555"/>
+<line x1="455" y1="530" x2="460" y2="530" stroke="#555555"/>
+<line x1="465" y1="530" x2="460" y2="530" stroke="#555555"/>
+<line x1="465" y1="530" x2="470" y2="530" stroke="#555555"/>
+<line x1="475" y1="530" x2="470" y2="530" stroke="#555555"/>
+<line x1="475" y1="530" x2="480" y2="530" stroke="#555555"/>
+<line x1="485" y1="530" x2="480" y2="530" stroke="#555555"/>
+<line x1="485" y1="530" x2="490" y2="530" stroke="#555555"/>
+<line x1="495" y1="530" x2="490" y2="530" stroke="#555555"/>
+<line x1="495" y1="530" x2="500" y2="530" stroke="#555555"/>
+<line x1="505" y1="530" x2="500" y2="530" stroke="#555555"/>
+<line x1="505" y1="530" x2="510" y2="530" stroke="#555555"/>
+<line x1="515" y1="530" x2="510" y2="530" stroke="#555555"/>
+<line x1="515" y1="530" x2="520" y2="530" stroke="#555555"/>
+<line x1="525" y1="530" x2="520" y2="530" stroke="#555555"/>
+<line x1="525" y1="530" x2="530" y2="530" stroke="#555555"/>
+<line x1="535" y1="530" x2="530" y2="530" stroke="#555555"/>
+<line x1="535" y1="530" x2="540" y2="530" stroke="#555555"/>
+<line x1="545" y1="530" x2="540" y2="530" stroke="#555555"/>
+<line x1="545" y1="530" x2="550" y2="530" stroke="#555555"/>
+<line x1="555" y1="530" x2="550" y2="530" stroke="#555555"/>
+<line x1="555" y1="530" x2="560" y2="530" stroke="#555555"/>
+<line x1="565" y1="530" x2="560" y2="530" stroke="#555555"/>
+<line x1="565" y1="530" x2="570" y2="530" stroke="#555555"/>
+<line x1="575" y1="530" x2="570" y2="530" stroke="#555555"/>
+<line x1="575" y1="530" x2="580" y2="530" stroke="#555555"/>
+<line x1="585" y1="530" x2="580" y2="530" stroke="#555555"/>
+<line x1="585" y1="530" x2="590" y2="530" stroke="#555555"/>
+<line x1="595" y1="530" x2="590" y2="530" stroke="#555555"/>
+<line x1="595" y1="530" x2="600" y2="530" stroke="#555555"/>
+<line x1="605" y1="530" x2="600" y2="530" stroke="#555555"/>
+<line x1="605" y1="530" x2="610" y2="530" stroke="#555555"/>
+<line x1="615" y1="530" x2="610" y2="530" stroke="#555555"/>
+<line x1="615" y1="530" x2="620" y2="530" stroke="#555555"/>
+<line x1="625" y1="530" x2="620" y2="530" stroke="#555555"/>
+<line x1="625" y1="530" x2="630" y2="530" stroke="#555555"/>
+<line x1="635" y1="530" x2="630" y2="530" stroke="#555555"/>
+<line x1="635" y1="530" x2="640" y2="530" stroke="#555555"/>
+<line x1="645" y1="530" x2="640" y2="530" stroke="#555555"/>
+<line x1="645" y1="530" x2="650" y2="530" stroke="#555555"/>
+<line x1="655" y1="530" x2="650" y2="530" stroke="#555555"/>
+<line x1="655" y1="530" x2="660" y2="530" stroke="#555555"/>
+<line x1="665" y1="530" x2="660" y2="530" stroke="#555555"/>
+<line x1="665" y1="530" x2="670" y2="530" stroke="#555555"/>
+<line x1="675" y1="530" x2="670" y2="530" stroke="#555555"/>
+<line x1="675" y1="530" x2="680" y2="530" stroke="#555555"/>
+<line x1="685" y1="530" x2="680" y2="530" stroke="#555555"/>
+<line x1="685" y1="530" x2="690" y2="530" stroke="#555555"/>
+<line x1="695" y1="530" x2="690" y2="530" stroke="#555555"/>
+<line x1="695" y1="530" x2="700" y2="530" stroke="#555555"/>
+<line x1="705" y1="530" x2="700" y2="530" stroke="#555555"/>
+<line x1="705" y1="530" x2="710" y2="530" stroke="#555555"/>
+<line x1="715" y1="530" x2="710" y2="530" stroke="#555555"/>
+<line x1="715" y1="530" x2="720" y2="530" stroke="#555555"/>
+<line x1="725" y1="530" x2="720" y2="530" stroke="#555555"/>
+<line x1="725" y1="530" x2="730" y2="530" stroke="#555555"/>
+<line x1="735" y1="530" x2="730" y2="530" stroke="#555555"/>
+<line x1="735" y1="530" x2="740" y2="530" stroke="#555555"/>
+<line x1="745" y1="530" x2="740" y2="530" stroke="#555555"/>
+<line x1="745" y1="530" x2="750" y2="530" stroke="#555555"/>
+<line x1="755" y1="530" x2="750" y2="530" stroke="#555555"/>
+<line x1="755" y1="530" x2="760" y2="530" stroke="#555555"/>
+<line x1="765" y1="530" x2="760" y2="530" stroke="#555555"/>
+<line x1="765" y1="530" x2="770" y2="530" stroke="#555555"/>
+<line x1="775" y1="530" x2="770" y2="530" stroke="#555555"/>
+<line x1="775" y1="530" x2="780" y2="530" stroke="#555555"/>
+<line x1="785" y1="530" x2="780" y2="530" stroke="#555555"/>
+<line x1="785" y1="530" x2="790" y2="530" stroke="#555555"/>
+<line x1="795" y1="530" x2="790" y2="530" stroke="#555555"/>
+<line x1="795" y1="530" x2="800" y2="530" stroke="#555555"/>
+<line x1="805" y1="530" x2="800" y2="530" stroke="#555555"/>
+<line x1="805" y1="530" x2="810" y2="530" stroke="#555555"/>
+<line x1="815" y1="530" x2="810" y2="530" stroke="#555555"/>
+<line x1="815" y1="530" x2="820" y2="530" stroke="#555555"/>
+<line x1="825" y1="530" x2="820" y2="530" stroke="#555555"/>
+<line x1="825" y1="530" x2="830" y2="530" stroke="#555555"/>
+<line x1="835" y1="530" x2="830" y2="530" stroke="#555555"/>
+<line x1="835" y1="530" x2="840" y2="530" stroke="#555555"/>
+<line x1="845" y1="530" x2="840" y2="530" stroke="#555555"/>
+<line x1="845" y1="530" x2="850" y2="530" stroke="#555555"/>
+<line x1="855" y1="530" x2="850" y2="530" stroke="#555555"/>
+<line x1="855" y1="530" x2="860" y2="530" stroke="#555555"/>
+</g>
+</g>
+</svg>
+</p>
+<p>IRC müştərisi IRC-də mIRC kimi danışır: hər şəbəkə üçün bir pəncərə, içində şəbəkənin vəziyyəti üçün bir tab və hər
+kanal və hər şəxsi danışıq (<em>şəxsi söhbət</em>) üçün bir tab. Kanalın üzvləri sətirlərinin yanında sadalanır, aşağıdakı
+sətirdə yazılan isə göstərilən tabda deyilir, <code>/command</code> olduqda isə icra olunur. <em>Utilitlər &gt; Plaginlər &gt; IRC
+müştərisi</em> menyusunda bunlar var:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Nə edir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Qoşul...</em></td>
+<td>Saxlanan şəbəkə və ya yazılan server (<code>irc.example.net</code>, <code>irc.example.net:6667</code>, <code>irc.example.net:+6697</code>), götürüləcək ləqəblə</td>
+</tr>
+<tr>
+<td><em>Şəbəkələr...</em></td>
+<td>Saxlanan şəbəkələr: serverləri, ləqəbləri, parolları və girdikləri kanallar</td>
+</tr>
+<tr>
+<td><em>Ötürmələr</em></td>
+<td>DCC ilə alınan və göndərilən fayllar, hər birinin nə qədər irəlilədiyi və ya necə bitdiyi</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Artıq açıq olan şəbəkə yenidən açılmır, önə gətirilir. Portsuz yazılan serverə 6697-də TLS ilə qoşulur; portun
+qarşısındakı <code>+</code> həmin portda TLS istəyir, 6697 və 7000-də isə həmişə var.</p>
+<h2 id="irc-pəncərəsi">IRC pəncərəsi<a class="anchor" href="#irc-p%C9%99nc%C9%99r%C9%99si" aria-hidden="true">§</a></h2>
+<p>Tablar ən üst sətirdədir: əvvəl şəbəkənin vəziyyəti, sonra kanallar və şəxsi söhbətlər, açıldıqları sıra ilə.
+İçində yeni bir şey olan tab işarələnir; müştərinin artıq içində olmadığı kanal mötərizədə göstərilir. Tabların
+altındakı sətir kanalın mövzusudur, vəziyyət tabında isə server və onun gecikməsi.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Düymə</th>
+<th>Nə edir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Yazılanı deyir və ya <code>/command</code> əmrini icra edir</td>
+</tr>
+<tr>
+<td><kbd>Up</kbd>, <kbd>Down</kbd></td>
+<td>Bu tabda əvvəllər yazılanlar</td>
+</tr>
+<tr>
+<td><kbd>Tab</kbd></td>
+<td>Kursordan əvvəlki sözü tamamlayır: ləqəb (sonuncu danışanlar əvvəl; sətrin əvvəlində ardınca <code>: </code>), <code>#channel</code> və ya <code>/command</code>. Yenidən <kbd>Tab</kbd> növbətini təklif edir</td>
+</tr>
+<tr>
+<td><kbd>PgUp</kbd>, <kbd>PgDn</kbd></td>
+<td>Sətirləri sürüşdürür; yuxarı sürüşdürüləndə gələnlər sağ aşağıda sayılır</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+End</kbd></td>
+<td>Ən yeni sətrə qayıt</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Tab</kbd>, <kbd>Ctrl+Shift+Tab</kbd></td>
+<td>Növbəti tab, əvvəlki</td>
+</tr>
+<tr>
+<td><kbd>Alt+1</kbd>...<kbd>Alt+9</kbd></td>
+<td>Həmin nömrəli tab</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+W</kbd></td>
+<td>Tabı bağlayır: kanaldan çıxılır, şəxsi söhbət unudulur; vəziyyət tabında pəncərə bağlanır</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Hər tab içində yarımçıq yazılanı saxlayır. Pəncərənin <em>IRC</em> menyusunda <em>Kanala gir...</em>, <em>Şəxsi söhbət aç...</em>,
+<em>Ləqəb...</em>, <em>Uzaqda</em>, <em>Kanal siyahısı</em>, tablar, siyahının kursorundakı ləqəb üçün <em>Şəxsi söhbət</em> və <em>Whois ləqəb</em>,
+<em>Yenidən qoşul</em>, <em>Ayrıl</em> və <em>Bağla</em> var; siyahıdakı ləqəb üzərində <kbd>Enter</kbd> onunla şəxsi söhbət açır. Qoşulu pəncərəni
+bağlamaq əvvəl soruşur, sonra çıxış mesajı ilə şəbəkədən çıxır.</p>
+<p><code>/</code> ilə başlamayan sətir taba deyilir. Aşağıdakı əmrlər müştərinin özününküdür; qalanları serverə yazıldığı kimi
+göndərilir (<code>/knock #channel</code> — <code>KNOCK #channel</code> olur), <code>//text</code> isə mətni əyri xətti ilə birlikdə deyir.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Əmr</th>
+<th>Nə edir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/join #channel [key]</code></td>
+<td>Kanala gir (<code>#</code> yazılmaya bilər); vergüllə bir neçəsinə</td>
+</tr>
+<tr>
+<td><code>/part [#channel] [reason]</code></td>
+<td>Kanaldan çıx</td>
+</tr>
+<tr>
+<td><code>/msg nick text</code>, <code>/query nick [text]</code></td>
+<td>Şəxsi olaraq nəsə de; <code>/query</code> onun tabını açır</td>
+</tr>
+<tr>
+<td><code>/me text</code></td>
+<td>Hərəkət: <em>* me əl yelləyir</em></td>
+</tr>
+<tr>
+<td><code>/notice target text</code>, <code>/ctcp nick command</code></td>
+<td>Bildiriş, CTCP sorğusu (<code>VERSION</code>, <code>PING</code>, <code>TIME</code>)</td>
+</tr>
+<tr>
+<td><code>/nick newnick</code></td>
+<td>Ləqəbi dəyiş</td>
+</tr>
+<tr>
+<td><code>/topic [text]</code></td>
+<td>Kanalın mövzusunu göstər və ya təyin et</td>
+</tr>
+<tr>
+<td><code>/kick nick [reason]</code>, <code>/ban nick</code>, <code>/kb nick [reason]</code></td>
+<td>Çıxart, qadağan et (ləqəb <code>nick!*@*</code> edilir), hər ikisi</td>
+</tr>
+<tr>
+<td><code>/op</code>, <code>/deop</code>, <code>/voice</code>, <code>/devoice nick...</code></td>
+<td><code>@</code> və <code>+</code> ver və ya al</td>
+</tr>
+<tr>
+<td><code>/mode [target] modes</code>, <code>/invite nick [#channel]</code></td>
+<td>Rejimlər; dəvət</td>
+</tr>
+<tr>
+<td><code>/whois nick</code>, <code>/names [#channel]</code>, <code>/list [mask]</code></td>
+<td>Kiminsə kim olduğu; kanalda kimlərin olduğu; serverin kanalları</td>
+</tr>
+<tr>
+<td><code>/away [text]</code>, <code>/back</code></td>
+<td>Mesajla uzaqda, və geri</td>
+</tr>
+<tr>
+<td><code>/dcc send nick [file]</code>, <code>/dcc chat nick</code></td>
+<td>Fayl göndərmək, söhbət təklif etmək (aşağıda <em>DCC</em>-yə baxın)</td>
+</tr>
+<tr>
+<td><code>/clear</code>, <code>/close</code></td>
+<td>Tabı boşalt (burada, jurnalını yox); bağla</td>
+</tr>
+<tr>
+<td><code>/quit [reason]</code></td>
+<td>Şəbəkədən çıx; pəncərə qalır</td>
+</tr>
+<tr>
+<td><code>/raw line</code></td>
+<td>Serverə sətri olduğu kimi göndər</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Başqalarının göndərdiyi qalın yazı və rənglər mIRC-in göstərdiyi kimi göstərilir (<em>mIRC rənglərini göstər</em> parametri
+onları söndürür). Göndərmək üçün qalın üçün <code>%B</code>, rəng üçün <code>%C</code> və rəng nömrəsi (<code>%C4red</code>), kursiv üçün <code>%I</code>, altdan
+xətt üçün <code>%U</code>, tərs üçün <code>%R</code>, hamısını bitirmək üçün <code>%O</code> və faiz işarəsi üçün <code>%%</code> yazın: <kbd>Ctrl+B</kbd> və <kbd>Ctrl+K</kbd>
+Navigator-un öz düymələridir.</p>
+<p>Ləqəbi və ya <em>Vurğu sözləri</em> parametrindəki sözlərdən birini çəkən sətir vurğudur: belə rənglənir, tabı işarələnir,
+terminalın zəngi çalır və terminal öndə olmadıqca masaüstü bildirişi bunu deyir. Şəxsi mesaj da vurğu sayılır.</p>
+<h2 id="şəbəkələr">Şəbəkələr<a class="anchor" href="#%C5%9F%C9%99b%C9%99k%C9%99l%C9%99r" aria-hidden="true">§</a></h2>
+<p><em>Şəbəkələr...</em> saxlanan şəbəkələri sadalayır; onlar plaginin verilənlər qovluğundakı <code>networks.toml</code> faylındadır
+(<code>~/.local/share/navigator/plugin-data/irc/</code>). <em>Əlavə et...</em> və <em>Düzəlt...</em> bir şəbəkəni açır:</p>
+<ul>
+<li><em>Serverlər</em>: növbə ilə sınanır, aralarında vergül, <em>Qoşul...</em> qutusunun qəbul etdiyi kimi yazılır.</li>
+<li><em>Ləqəb</em> və <em>Ehtiyat ləqəblər</em>: götürülən ləqəb və o tutulu olanda sınananlar (sonra sonuna <code>_</code> əlavə olunmuş
+ləqəb). Boş qalarsa, ləqəb <em>Ləqəb</em> parametrindəkidir.</li>
+<li><em>İstifadəçi adı</em>, <em>Həqiqi ad</em>: <code>WHOIS</code> əmrinin göstərdikləri.</li>
+<li><em>SASL</em>: hər hansı yerə girməzdən əvvəl şəbəkənin xidmətlərinə daxil olmaq -- <em>Hesab</em> (yoxdursa ləqəb) və onun
+parolu ilə <em>PLAIN</em>, və ya müştərinin <em>Sertifikat</em> faylı ilə <em>EXTERNAL</em> (açarı ilə birlikdə PEM faylı; TLS də onu
+təqdim edir).</li>
+<li><em>Server</em>, <em>SASL</em> və <em>NickServ</em> parolları: masaüstünün açar dəstəsində saxlanır, heç vaxt faylda yox. Açar dəstəsi
+yoxdursa heç nə saxlanmır, SASL və NickServ parolları isə şəbəkəyə qoşularkən soruşulur.</li>
+<li><em>Avtomatik qoşul</em>: qoşulduqdan sonra girilən kanallar, aralarında vergül; açarlı kanal üçün <code>#channel key</code>.</li>
+<li><em>Əmrlər</em>: qoşulduqdan sonra, kanallara girməzdən əvvəl yazılır: <code>/mode me +x; /msg HostServ ON</code>, aralarında <code>;</code>.</li>
+<li><em>NickServ-də tanın</em>: SASL-siz şəbəkə üçün qoşulduqdan sonra NickServ-ə <code>IDENTIFY</code> göndərilir.</li>
+<li><em>Başlanğıcda qoşul</em>: Navigator başlayanda qoşulur (<em>Başlanğıcda qoşul</em> parametri açıq olduqda).</li>
+</ul>
+<p>Qırılan bağlantı hər dəfə uzanan gözləmədən sonra yenidən qurulur və girilmiş kanallara yenidən girilir. İki dəqiqə
+səssiz qalan serverdən orada olub-olmadığı soruşulur; daha iki dəqiqə səssiz qalarsa, tərk edilir və yenidən
+qoşulur. Göndərilənlər serverin tempi ilə çıxır, belə ki uzun yapışdırma flood sayılmır.</p>
+<p><em>Seçimlər &gt; Masaüstünü saxla</em> hər şəbəkənin pəncərəsini və tablarını saxlayır: masaüstünü yükləmək yenidən qoşulur
+və kanallara yenidən girir.</p>
+<h2 id="jurnallar">Jurnallar<a class="anchor" href="#jurnallar" aria-hidden="true">§</a></h2>
+<p>Hər tabın sətirləri plaginin verilənlər qovluğunda <code>logs/NETWORK/TAB/YYYY-MM-DD.log</code> faylına sadə mətn kimi, hər
+sətir bir sətirdə -- <code>12:00:05 &lt;ada&gt; morning all</code> -- yazılır; <kbd>F3</kbd> onu göstərir. Tab yenidən açılanda son sətirləri
+jurnallarından geri oxunur, <em>Jurnaldan sətirlər</em> sətrinin üstündə. <em>Hər tabı jurnala yaz</em> jurnalları söndürür.</p>
+<h2 id="dcc">DCC<a class="anchor" href="#dcc" aria-hidden="true">§</a></h2>
+<p>DCC faylları və söhbətləri serversiz, birbaşa iki müştəri arasında göndərir.</p>
+<ul>
+<li>Təklif olunan fayl adı və ölçüsü ilə soruşulur. Qəbul edilərsə <em>Yükləmə qovluğu</em> qovluğuna gedir -- yoxdursa
+masaüstünün yükləmə qovluğuna, o da yoxdursa plaginin verilənlər qovluğundakı <code>downloads</code> qovluğuna --; orada eyni
+adlı fayl varsa öz adı ilə; orada həmin adda daha qısa fayl varsa, qalanı istənilir.</li>
+<li><code>/dcc send nick file</code>, və ya panelin sağ klik menyusunda fayl üzərində <em>IRC DCC ilə göndər...</em> fayl təklif edir;
+tək <code>/dcc send nick</code> hansını soruşur, əvvəlcə panelin kursorundakı faylı təklif edərək.</li>
+<li><code>/dcc chat nick</code>, və ya təklif olunub qəbul edilən söhbət <code>=nick</code> adlı tab açır; orada yazılan birbaşa qarşı
+tərəfə gedir.</li>
+<li><em>Ötürmələr</em> hər ötürməni sadalayır: alınan (<code>&lt;-</code>) və ya göndərilən (<code>-&gt;</code>), nə qədəri, nə sürətlə, və ya necə
+bitdiyi. <kbd>Del</kbd> kursorun altındakını ləğv edir.</li>
+</ul>
+<p>Marşrutlaşdırıcının arxasında digər müştəri bu müştəriyə çatmalıdır: <em>DCC portları</em> parametrini (<code>5000-5010</code>) qurun
+və onları bu kompüterə yönləndirin, <em>DCC ünvanı</em> parametrini isə xaricdən görünən ünvana təyin edin.</p>
+<h2 id="parametrlər">Parametrlər<a class="anchor" href="#parametrl%C9%99r" aria-hidden="true">§</a></h2>
+<p><em>Seçimlər &gt; Parametrlər &gt; IRC müştərisi</em> səhifəsində standart <em>Ləqəb</em> və <em>Həqiqi ad</em>, <em>Çıxış mesajı</em>, <em>Vurğu
+sözləri</em> (aralarında vergül), hər sətrin vaxtının necə göstərildiyi (<em>Zaman formatı</em>, <code>%H:%M</code> kimi; heç göstərməmək
+üçün boş), hər tabın neçə sətir saxladığı və açarlar var: <em>mIRC rənglərini göstər</em>, <em>Vurğuda zəng</em>, <em>Vurğuda
+bildir</em>, <em>Hər tabı jurnala yaz</em> və <em>Başlanğıcda qoşul</em>; həmçinin DCC-nin <em>Yükləmə qovluğu</em>, <em>DCC portları</em> və <em>DCC
+ünvanı</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Kömək</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Quraşdırma</a>
+<a href="../plugin_httpindex/index.html" data-key="F3" rel="previous"><span class="key">3</span>Əvvəlki</a>
+<a href="../plugin_klondike/index.html" data-key="F4" rel="next"><span class="key">4</span>Növbəti</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/irc/navigator_plugin_irc/docs/az/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Mənbə kodu</a>
+</footer>
+</body>
+</html>

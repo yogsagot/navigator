@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ltg" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lūgreiki - Navigator</title>
+<meta name="description" content="Widget (lūgreiks) ir taisnstyureis kūkā. Jis zeimej sovys šyuņys, var pajimt klaviaturu i sajam peļs nūtykumus, kas ir vārsti iz jū. Vyss, kas ir ekranā, nu paneļa rindys ramis da vysai...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ltg/03-widgets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/03-widgets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/03-widgets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/03-widgets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/03-widgets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/03-widgets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/03-widgets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/03-widgets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/03-widgets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/03-widgets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/03-widgets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/03-widgets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/03-widgets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/03-widgets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/03-widgets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/03-widgets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/03-widgets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/03-widgets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/03-widgets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/03-widgets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/03-widgets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/03-widgets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/03-widgets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/03-widgets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/03-widgets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/03-widgets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/03-widgets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/03-widgets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/03-widgets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/03-widgets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/03-widgets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/03-widgets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/03-widgets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/03-widgets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/03-widgets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/03-widgets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/03-widgets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/03-widgets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/03-widgets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/03-widgets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/03-widgets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/03-widgets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/03-widgets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/03-widgets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/03-widgets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/03-widgets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/03-widgets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/03-widgets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/03-widgets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/03-widgets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/03-widgets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/03-widgets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/03-widgets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/03-widgets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/03-widgets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/03-widgets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/03-widgets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/03-widgets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/03-widgets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/03-widgets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/03-widgets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/03-widgets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/03-widgets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/03-widgets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Lūgreiki</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ltg/index.html"><span class="hot">S</span>aturs</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalešona</a>
+    <a href="index.html"><span class="hot">C</span>eļveži</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>ūkysgruomota</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">V</span>olūda</summary>
+      <ul class="menubox">
+<li><a href="../en/03-widgets.html" lang="en">English</a></li>
+<li><a href="../lv/03-widgets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/03-widgets.html" lang="ru">Русский</a></li>
+<li><a href="../he/03-widgets.html" lang="he">עברית</a></li>
+<li><a href="../ar/03-widgets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/03-widgets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/03-widgets.html" lang="zh">中文</a></li>
+<li><a href="../de/03-widgets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/03-widgets.html" lang="fr">Français</a></li>
+<li><a href="../es/03-widgets.html" lang="es">Español</a></li>
+<li><a href="../pt/03-widgets.html" lang="pt">Português</a></li>
+<li><a href="../it/03-widgets.html" lang="it">Italiano</a></li>
+<li><a href="../ko/03-widgets.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/03-widgets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/03-widgets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/03-widgets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/03-widgets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/03-widgets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/03-widgets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/03-widgets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/03-widgets.html" lang="th">ไทย</a></li>
+<li><a href="../hi/03-widgets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/03-widgets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/03-widgets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/03-widgets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/03-widgets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/03-widgets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/03-widgets.html" lang="ro">Română</a></li>
+<li><a href="../hu/03-widgets.html" lang="hu">Magyar</a></li>
+<li><a href="../el/03-widgets.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/03-widgets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/03-widgets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/03-widgets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/03-widgets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/03-widgets.html" lang="bg">Български</a></li>
+<li><a href="../hr/03-widgets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/03-widgets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/03-widgets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/03-widgets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/03-widgets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/03-widgets.html" lang="ca">Català</a></li>
+<li><a href="../ms/03-widgets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/03-widgets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/03-widgets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/03-widgets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/03-widgets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/03-widgets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/03-widgets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/03-widgets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/03-widgets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/03-widgets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/03-widgets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/03-widgets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/03-widgets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/03-widgets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/03-widgets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/03-widgets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/03-widgets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/03-widgets.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/03-widgets.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/03-widgets.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/03-widgets.html" lang="fa-AF">دری</a></li>
+<li><a href="03-widgets.html" lang="ltg" aria-current="true">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onts</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistēmys vīnplatuma fonts</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Saturs</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Saturs">
+    <div class="frame">
+      <p class="caption">Saturs</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Izstruoduotuojim</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programēšonys ceļveži</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Puorskots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Nūtykumu cikls</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html" aria-current="page">Lūgreiki</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C4%A3eometreja">Ģeometreja</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#zeim%C4%93%C5%A1ona">Zeimēšona</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#k%C5%ABks">Kūks</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#dzeivis-cikls-mounted-i-unmounting">Dzeivis cikls: mounted() i unmounting()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#fokuss">Fokuss</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#taustini-i-pele">Taustini i pele</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#modali-l%C5%ABgreiki-i-puorkluojumi">Modali lūgreiki i puorkluojumi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#kursors">Kursors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktivys vierteibys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Nūtykumi, komandys i tausteni</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stilu lopys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Volūda .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialogi i vadeiklys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Lūgi i izvieļnis</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Lūgreiki nu Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Datubaze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Tulkuojums i teksts nu lobuos iz kreisū</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator vydā</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Spraudņa raksteišona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testēšona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Bibliotekys rūkysgruomota</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ltg" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Lūgreiki</h1>
+<article>
+<p><a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> (lūgreiks) ir taisnstyureis kūkā. Jis zeimej sovys šyuņys, var
+pajimt klaviaturu i sajam peļs nūtykumus, kas ir vārsti iz jū. Vyss, kas ir ekranā, nu paneļa rindys ramis da vysai
+dorbavērsmai, ir lūgreiks.</p>
+<h2 id="ģeometreja">Ģeometreja<a class="anchor" href="#%C4%A3eometreja" aria-hidden="true">§</a></h2>
+<p><code>x</code>, <code>y</code>, <code>width</code> i <code>height</code> ir reaktivi i <strong>relativi pret vacuoku</strong>. Sakne atsarūn ekrana suokumpunktā.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">box</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">"box"</span><span class="p">)</span>
+</code></pre>
+<p>Lītuotne kotrā lelumu maiņā izsauc saknei <a href="../../reference/navkit/widget.html#widgetlayout"><code>layout(width, height)</code></a>.
+Piec nūklusiejuma lūgreiks jem vysu laukumu i nūdūd jū sovim bārnim, apīdams kotru molu, kuram ir pīsaiste. Tuopēc
+<strong>nu Python nūvītuots lūgreiks sovus molus pīsaista</strong>, na pīškiroj, citaižuok pyrmais izkuortuojums jū padora taidu
+lelu kai juo vacuoks:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+
+<span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>            <span class="c1"># fixed rectangle</span>
+<span class="n">overlay</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                    <span class="c1"># follows the parent's size</span>
+<span class="n">status</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="mi">1</span><span class="p">)</span>        <span class="c1"># a size of its own ...</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>  <span class="c1"># ... and insets from the parent's edges</span>
+</code></pre>
+<p><a href="../../reference/navkit/widget.html#widgetpin_rect"><code>pin_rect()</code></a>,
+<a href="../../reference/navkit/widget.html#widgetfill_parent"><code>fill_parent()</code></a> i
+<a href="../../reference/navkit/widget.html#widgetpin_edges"><code>pin_edges()</code></a> ir saīsynuojumi <a href="04-reactive.html">pīsaistem</a>; kotra
+cyta forma ir tovs poša <code>bind()</code>:</p>
+<pre class="code" dir="ltr"><code><span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">3</span><span class="p">)</span>
+</code></pre>
+<p>Īzeimēšonā ģeometreju roksta kai eipašeibys i <code>anchors:</code>, i vysa tei ir pīsaisteita.</p>
+<h2 id="zeimēšona">Zeimēšona<a class="anchor" href="#zeim%C4%93%C5%A1ona" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetrender"><code>render(surface)</code></a> zeimej lūgreiku, a na juo bārnus.
+<a href="../../reference/navkit/screen.html#surface"><code>Surface</code></a> apjam tīši lūgreiku, tuopēc zeimej nu <code>0, 0</code>; nikam uorpus juo
+navar tikt kluot.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">DOUBLE_BOX</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Frame</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"title"</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">charset</span><span class="o">=</span><span class="n">DOUBLE_BOX</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">caption</span> <span class="o">=</span> <span class="s2">" Files "</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">caption</span><span class="p">))</span> <span class="o">//</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">caption</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"title"</span><span class="p">))</span>
+</code></pre>
+<ul>
+<li><a href="../../reference/navkit/screen.html#surfacefill"><code>fill(x, y, w, h, char, style)</code></a> aizpylda taisnstyuri.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_text"><code>draw_text(x, y, text, style, max_width)</code></a> zeimej vīnu
+virkni i atdūd izlītuotuos šyuņys.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_runs"><code>draw_runs(x, y, runs, max_width)</code></a> zeimej vīnu virkni
+vairuokūs stilūs, dūtūs kai puori <code>(text, style)</code>.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_box"><code>draw_box(x, y, w, h, style, charset=, fill=)</code></a> zeimej ramī.</li>
+</ul>
+<p><strong>Zeimej tekstu ar <code>draw_text</code>/<code>draw_runs</code>, nikod pa vīnai šyunai.</strong> Jī izkuorto ivritu i arabu, plotys zeimis i
+kombinejamuos zeimis i atspūguļoj ekranā nu lobuos iz kreisū. Paroksts ar izceltu burtu ir vīns <code>draw_runs</code>
+izsaukums:</p>
+<pre class="code" dir="ltr"><code><span class="n">surface</span><span class="o">.</span><span class="n">draw_runs</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="p">[(</span><span class="s2">"~"</span><span class="p">,</span> <span class="n">normal</span><span class="p">),</span> <span class="p">(</span><span class="s2">"C"</span><span class="p">,</span> <span class="n">hot</span><span class="p">),</span> <span class="p">(</span><span class="s2">"opy"</span><span class="p">,</span> <span class="n">normal</span><span class="p">)])</span>
+</code></pre>
+<p>Krosys nuok nu stilu lopys: <code>self.style</code> lūgreikam, <code>self.part_style(&quot;row&quot;, selected=True)</code> nūsauktai daļai, kuru jis
+zeimej (verīs <a href="06-stylesheets.html">Stilu lopys</a>).
+<a href="../../reference/navkit/widget.html#widgetrender_after"><code>render_after()</code></a> zeimej viers bārnim -- rūtuojumim, kurim
+juobyun viersā.</p>
+<h2 id="kūks">Kūks<a class="anchor" href="#k%C5%ABks" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetadd"><code>add(child)</code></a> pīlīk bārnu i jū atdūd; pādejais bārns ir viersā.
+<a href="../../reference/navkit/widget.html#widgetremove"><code>remove(child)</code></a> atvīnoj jū i vysu, kas ir zam juo. <code>parent</code> i
+<code>children</code> ir tys, kū jī saka.</p>
+<pre class="code" dir="ltr"><code><span class="n">window</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Window</span><span class="p">())</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">raise_child</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>   <span class="c1"># reorder; never remove and re-add to raise</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>
+</code></pre>
+<p>Bārnam vacuoku var nūdūt ari konstruktorā: <code>Label(parent=dialog)</code>.</p>
+<h2 id="dzeivis-cikls-mounted-i-unmounting">Dzeivis cikls: <code>mounted()</code> i <code>unmounting()</code><a class="anchor" href="#dzeivis-cikls-mounted-i-unmounting" aria-hidden="true">§</a></h2>
+<p>Lūgreiks ir <em>montāts</em>, cikom jis ir lītuotnis kūkā
+(<a href="../../reference/navkit/widget.html#widgetis_mounted"><code>is_mounted</code></a>).
+<a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a> tiek izsaukts, kai tik jis pīsavīnoj (vacuoki pyrmī);
+<a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a> -- tīši pyrms juo aizīšonys (bārni pyrmī). Obi ir
+parostys sinhronys metodis.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Clock</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># The application, the stylesheet and the size are all there now.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">call_every</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tick</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Release what the reactive layer does not own: timers, processes, files.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_tick</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>
+</code></pre>
+<p>Efektus ari radej <code>mounted()</code>; <code>remove()</code> jūs nūvuoc (verīs <a href="04-reactive.html">Reaktivys vierteibys</a>).</p>
+<h2 id="fokuss">Fokuss<a class="anchor" href="#fokuss" aria-hidden="true">§</a></h2>
+<p>Taustini īt iz <a href="../../reference/navkit/application.html#applicationfocused"><code>Application.focused</code></a>. Lūgreiks, kuram
+jūs vajag, nūstota <code>can_focus = True</code> i pajam klaviaturu ar <a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a>.
+<a href="../../reference/navkit/app/focus.html#focusfocus_next"><code>focus_next()</code></a> puorīt pa tab kuortu (radzamī, fokusejamī
+lūgreiki kūka kuortā).</p>
+<p>Tausteņs vyspyrms īt iz fokusātū lūgreiku, tod iz kotru juo prīšguoji, cikom kaids apstruoduotuojs atdūd <code>True</code>. Ka
+nikas nav fokusā, jis nūkļaun tikai saknē.</p>
+<pre class="code" dir="ltr"><code><span class="n">field</span> <span class="o">=</span> <span class="n">dialog</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">InputLine</span><span class="p">())</span>
+<span class="n">field</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>        <span class="c1"># InputLine already does this</span>
+<span class="n">field</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>                 <span class="c1"># False if it cannot take focus now</span>
+<span class="k">assert</span> <span class="n">field</span><span class="o">.</span><span class="n">focused</span>          <span class="c1"># computed; also the :focused state in a stylesheet</span>
+</code></pre>
+<p>Nūstota <code>can_focus</code> <code>__init__</code> voi ar īzeimēšonu, nikod kai parostu klasis atributu: tys aizsagtu reaktivū.</p>
+<h2 id="taustini-i-pele">Taustini i pele<a class="anchor" href="#taustini-i-pele" aria-hidden="true">§</a></h2>
+<p><code>on_key</code> sajam <a href="../../reference/navkit/events.html#keyevent"><code>KeyEvent</code></a>: <code>name</code> ir vyss tausteņs (<code>&quot;ctrl+shift+f6&quot;</code>),
+<code>matches()</code> saleidzynoj ar specifikacejom, <code>char</code> ir īraksteitais teksts, <code>is_printable</code> pasoka, voi tū īlikt.</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"ctrl+y"</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">delete_line</span><span class="p">()</span>
+    <span class="k">elif</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">char</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>  <span class="c1"># not ours: let the ancestors have it</span>
+    <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<p><code>on_mouse_click</code> sajam <a href="../../reference/navkit/events.html#mouseclickevent"><code>MouseClickEvent</code></a> <strong>poša lūgreika
+koordinatuos</strong>. Tys ir kotrs peļs ziņuojums, tymā skaitā kusteiba i ritynuošona, tuopēc puorbaud <code>action</code> i
+<code>button</code>. Dubultklikšķs atnuok kai <code>DoubleClickEvent</code> (<code>on_double_click</code>) piec sova nūspīdīņa; īlīkšona -- kai
+<code>PasteEvent</code> (<code>on_paste</code>), kū pīduovoj fokusa ceļam taipat kai tausteni.</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"left"</span> <span class="ow">and</span> <span class="n">event</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"press"</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">y</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_wheel</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">scroll</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span> <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"wheel_up"</span> <span class="k">else</span> <span class="mi">3</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="kc">False</span>
+</code></pre>
+<p>Taustini, pīsaisteiti komandom, ir lobuoks reiks nakai gars <code>on_key</code>; verīs
+<a href="05-events-commands-keys.html">Nūtykumi, komandys i tausteni</a>.</p>
+<h2 id="modali-lūgreiki-i-puorkluojumi">Modali lūgreiki i puorkluojumi<a class="anchor" href="#modali-l%C5%ABgreiki-i-puorkluojumi" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/app/focus.html#focusoverlay"><code>Application.overlay(widget)</code></a> pīlīk lūgreiku kai saknis pādejū
+bārnu, viers vysa cyta. Lūgreiks ar <code>modal = True</code> jem vysu īvodu, cikom jis ir montāts: fokuss palīk juo vydā,
+klikšķi uorpus juo nikur naaizīt, i lītuotnis pošys taustenu tabula pastuoj molā. Kod jū nūjem, fokuss atsagrīž.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Popup</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modal</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Esc closes"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>  <span class="c1"># a modal keeps every key</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Screen</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">):</span>
+            <span class="n">popup</span> <span class="o">=</span> <span class="n">Popup</span><span class="p">()</span>
+            <span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>  <span class="c1"># bound, or it would fill the screen</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">overlay</span><span class="p">(</span><span class="n">popup</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">screen</span> <span class="o">=</span> <span class="n">Screen</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">screen</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="n">screen</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">modals</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">),</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">modals</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span>          <span class="c1"># goes to the popup, not to the screen</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">),</span>          <span class="c1"># back to the screen</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">modals</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">Popup</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">screen</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"f2"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">focused</span> <span class="ow">is</span> <span class="n">screen</span> <span class="ow">and</span> <span class="n">app</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="kc">None</span>
+</code></pre>
+<p>Iz itū ir byuvāti dialogi, lūgi i izvieļnis; navml <code>Dialog.execute()</code> puorkluoj ar sevi i atbiļd, kod aiztaisuos
+(<a href="09-dialogs-and-controls.html">Dialogi i vadeiklys</a>). Dialoga ģeometrejai juobyun pīsaisteitai tuo poša īmesla dēļ
+kai itam izlecūšajam lūgreikam.</p>
+<h2 id="kursors">Kursors<a class="anchor" href="#kursors" aria-hidden="true">§</a></h2>
+<p>Terminala kursors tiek ruodeits tikai tur, kur jū prosa kaids lūgreiks fokusa ceļā.
+<a href="../../reference/navkit/widget.html#widgetcursor_position"><code>cursor_position()</code></a> atdūd <code>(x, y)</code> poša lūgreika
+koordinatuos voi <code>None</code>. Juo forma ir stila eipašeiba <a href="../../reference/navkit/widget.html#widgetcaret"><code>caret</code></a>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Line</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">),</span> <span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">+=</span> <span class="n">event</span><span class="o">.</span><span class="n">char</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">line</span> <span class="o">=</span> <span class="n">Line</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">line</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">line</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="s2">"h"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"i"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"hi"</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">cursor_position</span><span class="p">()</span> <span class="o">==</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ltg/index.html" data-key="F1"><span class="key">1</span>Paleigs</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalešona</a>
+<a href="02-event-loop.html" data-key="F3" rel="previous"><span class="key">3</span>Īprīkšejais</a>
+<a href="04-reactive.html" data-key="F4" rel="next"><span class="key">4</span>Nuokamais</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ltg/03-widgets.md" data-key="F8" rel="noopener"><span class="key">8</span>Pyrmkods</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="sl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiranje in lepljenje v Navigatorju - Navigator</title>
+<meta name="description" content="Kopiranje in lepljenje znotraj terminalskega programa je manj preprosto, kot je videti. Navigator nima lastnega okna, zato ne more neposredno komunicirati z odložiščem vašega namizja, kot to zmore...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiranje in lepljenje v Navigatorju</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">K</span>azalo</a>
+    <a href="../install/index.html"><span class="hot">N</span>amestitev</a>
+    <a href="../dev/guides/sl/index.html"><span class="hot">V</span>odniki</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eferenca</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ezik</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="clipboard.html" lang="sl" aria-current="true">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>isava</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemska pisava s stalno širino</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Kazalo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Kazalo">
+    <div class="frame">
+      <p class="caption">Kazalo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Pomoč za Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Datoteke in mape</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Plošči</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Datotečne operacije</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhivi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Primerjanje</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Drevesa map</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Mesta, ki niso disk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Delo kot root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Povezave</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Zaznamki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ogled datotek in njihovo spreminjanje</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Pregledovalnik</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Urejevalnik</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Delo z Navigatorjem</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Ukazna vrstica in konzola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Zagon Navigatorja</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Pogovorna okna</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopiranje in lepljenje</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hiter-za%C4%8Detek">Hiter začetek</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tipke">Tipke</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mi%C5%A1ka-in-primarni-izbor">Miška in primarni izbor</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lepljenje-v-va%C5%A1em-terminalu">Lepljenje v vašem terminalu</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nastavitev-uporabi-sistemsko-odlo%C5%BEi%C5%A1%C4%8De">Nastavitev »Uporabi sistemsko odložišče«</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#opombe-o-terminalih">Opombe o terminalih</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#brez-orodja-za-odlo%C5%BEi%C5%A1%C4%8De">Brez orodja za odložišče</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#na-oddaljenem-stre%C5%BEniku-prek-ssh">Na oddaljenem strežniku prek ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#odpravljanje-te%C5%BEav">Odpravljanje težav</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#spreminjanje-tipk">Spreminjanje tipk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Nastavitve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tipke in barve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Uporabniški meni in datotečne povezave</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Vtičniki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Orodja</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Orodja</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Igra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Pomoč o pomoči</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Vtičniki</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Jezikovni strežniki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">Odjemalec API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">Odjemalec IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Predogled ob strani</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Seznam procesov</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Storitve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Velikosti map</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Šifriranje</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sl" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiranje in lepljenje v Navigatorju</h1>
+<article>
+<p>Kopiranje in lepljenje znotraj terminalskega programa je manj preprosto, kot je videti. Navigator nima lastnega okna,
+zato ne more neposredno komunicirati z odložiščem vašega namizja, kot to zmore grafični urejevalnik. Do njega pride
+na dva načina:</p>
+<ul>
+<li><strong>Majhno orodje za odložišče</strong>, nameščeno na računalniku (<code>xclip</code> ali <code>xsel</code> na X11, <code>wl-clipboard</code> na Waylandu).
+Navigator preda besedilo orodju, orodje pa ga postavi v odložišče. To je zanesljiva pot.</li>
+<li><strong>Vaš terminal.</strong> Navigator lahko terminal prosi, naj postavi besedilo v odložišče ali ga prebere nazaj. Nekateri
+terminali to storijo, nekateri vas najprej vprašajo, nekateri pa zahtevo povsem prezrejo.</li>
+</ul>
+<p>Poleg tega terminali nekatere tipke obdržijo zase, zato tipka, ki v enem terminalu kopira, v drugem morda nikoli ne
+doseže Navigatorja. Ta vodnik pojasnjuje, kaj deluje kje in kako vse nastaviti, da bo preprosto delovalo.</p>
+<h2 id="hiter-začetek">Hiter začetek<a class="anchor" href="#hiter-za%C4%8Detek" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Namestite orodje za odložišče.</strong> Ugotovite, kakšno namizno sejo uporabljate:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Nato namestite orodje zanjo:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Seja</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> deluje enako kot <code>xclip</code>; potrebujete le enega od njiju.</p>
+</li>
+<li>
+<p><strong>V urejevalniku uporabljajte Ctrl+C, Ctrl+X in Ctrl+V.</strong> Delujejo v vseh doslej preizkušenih terminalih.</p>
+</li>
+<li>
+<p><strong>Če uporabljate Ghostty</strong>, dodajte te vrstice v <code>~/.config/ghostty/config</code> (ali <code>config.ghostty</code>) in znova
+zaženite Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>To je vse, kar večina ljudi potrebuje. Preostanek vodnika so podrobnosti. Navigator poganjate na strežniku prek
+ssh? Glejte <a href="#na-oddaljenem-stre%C5%BEniku-prek-ssh">Na oddaljenem strežniku prek ssh</a>.</p>
+<h2 id="tipke">Tipke<a class="anchor" href="#tipke" aria-hidden="true">§</a></h2>
+<p>Tipke so odvisne od tega, kje v Navigatorju ste.</p>
+<h3 id="v-urejevalniku-f4">V urejevalniku (F4)<a class="anchor" href="#v-urejevalniku-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Za</th>
+<th>Pritisnite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiranje</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins ali Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Izrez</td>
+<td><strong>Ctrl+X</strong>, Shift+Del ali Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Lepljenje</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins ali Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Brisanje označenega bloka brez kopiranja</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Vsi štirje ukazi so tudi na vrhu menija <strong>Urejevalnik</strong> (v menijski vrstici, dokler je urejevalnik aktiven).</p>
+<p>Kopiranje in izrez delujeta na označenem bloku. Blok označite tako, da med premikanjem kazalca držite Shift ali
+vlečete z miško.</p>
+<p>Nabori tipk so trije, ker noben en nabor ne deluje povsod:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> so izvirne tipke DOS Navigatorja. Nekateri terminali Ctrl+Ins in Shift+Ins
+obdržijo zase (glejte <a href="#opombe-o-terminalih">Opombe o terminalih</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> so tipke, ki jih uporablja vsak drug program.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> so rezervni nabor za primer, da vaš terminal ali namizje vzame druga dva.</li>
+</ul>
+<blockquote>
+<p><strong>Prihajate iz DOS Navigatorja?</strong> Njegov urejevalnik je uporabljal Ctrl+C, Ctrl+X in Ctrl+V za Page Down, kazalec
+navzdol in preklop vstavljanja/prepisovanja (tipke WordStar). Navigator jih namesto tega uporablja za odložišče.
+PgDn, Down in Ins še vedno opravljajo ta opravila. Tudi druge tipke WordStar (Ctrl+K..., Ctrl+Q..., Ctrl+E, Ctrl+S
+in tako naprej) privzeto niso vezane; naložite <code>keybindings_wordstar.ini</code> iz Možnosti &gt; Konfiguracija &gt; Bližnjice
+tipkovnice &gt; Naloži, da jih dobite nazaj, ali <code>keybindings_dn151.ini</code>, da dobite tudi DN-jeve Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="v-vnosnih-vrsticah-pogovornih-oken-in-v-ukazni-vrstici">V vnosnih vrsticah pogovornih oken in v ukazni vrstici<a class="anchor" href="#v-vnosnih-vrsticah-pogovornih-oken-in-v-ukazni-vrstici" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Za</th>
+<th>Pritisnite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiranje</td>
+<td>Ctrl+Ins: kopira izbor ali celotno vrstico, če ni nič izbrano. Ctrl+C kopira izbor.</td>
+</tr>
+<tr>
+<td>Izrez</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Lepljenje</td>
+<td>Shift+Ins ali Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Besedilo v vrstici izberete tako, da držite Shift in premikate kazalec ali vlečete z miško.</p>
+<p>V ukazni vrstici pod ploščama <strong>Ctrl+E in Ctrl+X potujeta nazaj in naprej po zgodovini ukazov</strong>, zato Ctrl+X tam ne
+izreže.</p>
+<h3 id="v-konzoli-ctrlo">V konzoli (Ctrl+O)<a class="anchor" href="#v-konzoli-ctrlo" aria-hidden="true">§</a></h3>
+<p>Besedilo izberete z vlečenjem z miško ali z dvojnim klikom na besedo. Nato:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Za</th>
+<th>Pritisnite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiranje</td>
+<td>Ctrl+Ins ali Ctrl+C, ko ne teče noben program</td>
+</tr>
+<tr>
+<td>Lepljenje</td>
+<td>Tipka za lepljenje vašega terminala (običajno Ctrl+Shift+V) ali srednji klik</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ko v konzoli teče program, Ctrl+C prejme ta program (običajno, da se ustavi), kot bi pričakovali. Tudi besedilo, ki
+ga prilepite, gre tudi programu, ki teče.</p>
+<h3 id="drugi-načini-kopiranja">Drugi načini kopiranja<a class="anchor" href="#drugi-na%C4%8Dini-kopiranja" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulator</strong>: gumb <em>Kopiraj</em> (Classic) in <em>Kalkulator &gt; Kopiraj</em> (vsak obraz) postavita rezultat v odložišče.</li>
+<li><strong>Zajem zaslona</strong> (Alt+Shift+Ins): območje premikate in mu spreminjate velikost s puščicami in Shift+puščicami,
+nato pritisnite Enter, da ta del zaslona kopirate kot besedilo -- ali pa območje izvlecite z miško in kopira se,
+ko spustite. Esc ali desni klik zapusti brez kopiranja.</li>
+<li><strong>Vsota stolpca</strong> (Alt+Ins v urejevalniku, z vklopljenimi navpičnimi bloki): sešteje števila v označenem stolpcu in
+postavi vsoto v odložišče.</li>
+</ul>
+<h2 id="miška-in-primarni-izbor">Miška in primarni izbor<a class="anchor" href="#mi%C5%A1ka-in-primarni-izbor" aria-hidden="true">§</a></h2>
+<p>Na Linuxu sta pravzaprav dve odložišči:</p>
+<ul>
+<li><strong>odložišče</strong>, ki ga napolni Kopiraj in prebere Prilepi;</li>
+<li><strong>primarni izbor</strong>, ki se napolni že z izbiro besedila in se prilepi s srednjim gumbom miške.</li>
+</ul>
+<p>Navigator sledi isti konvenciji. Ko v urejevalniku, konzoli ali vnosni vrstici povlečete čez besedilo, postane
+primarni izbor, <strong>srednji klik</strong> pa prilepi primarni izbor. <strong>Dvojni klik</strong> izbere besedo.</p>
+<p>Ker Navigator sam uporablja miško, je terminalova lastna izbira z miško med njegovim delovanjem nedosegljiva. Če jo
+vseeno želite uporabiti (za izbiro besedila po terminalovo ali za njegov meni z desnim klikom), med vlečenjem ali
+klikanjem <strong>držite Shift</strong>. To deluje v večini terminalov.</p>
+<h2 id="lepljenje-v-vašem-terminalu">Lepljenje v vašem terminalu<a class="anchor" href="#lepljenje-v-va%C5%A1em-terminalu" aria-hidden="true">§</a></h2>
+<p>Vaš terminal ima svojo tipko za lepljenje, običajno <strong>Ctrl+Shift+V</strong>, in ukaz Prilepi v svojem meniju. To lepljenje
+opravi terminal: besedilo odložišča namizja natipka v Navigator, kot da bi ga natipkali vi. Deluje ne glede na
+Navigatorjeve nastavitve in ne glede na to, ali je orodje za odložišče nameščeno.</p>
+<p>Zato lahko lepljenje besedila, kopiranega v drugem programu, deluje brez težav, kopiranje <em>iz</em> Navigatorja pa ne: prvo
+smer opravi terminal, drugo Navigator.</p>
+<h2 id="nastavitev-uporabi-sistemsko-odložišče">Nastavitev »Uporabi sistemsko odložišče«<a class="anchor" href="#nastavitev-uporabi-sistemsko-odlo%C5%BEi%C5%A1%C4%8De" aria-hidden="true">§</a></h2>
+<p><strong>Možnosti &gt; Konfiguracija &gt; Nastavitev sistema &gt; Uporabi sistemsko odložišče</strong></p>
+<ul>
+<li><strong>Vklopljeno</strong> (privzeto): Kopiranje postavi besedilo v odložišče vašega namizja, da ga lahko prilepijo drugi
+programi, Lepljenje pa bere odložišče namizja.</li>
+<li><strong>Izklopljeno</strong>: Navigator hrani zasebno odložišče, kot je to delal DOS Navigator. Nič, kar kopirate, ne zapusti
+Navigatorja. Lepljenje v vašem terminalu (Ctrl+Shift+V) še vedno prinese, kar koli je v odložišču namizja.</li>
+</ul>
+<p>Navigator vedno hrani lastno kopijo zadnje kopirane stvari, ne glede na to, kako je to nastavljeno.</p>
+<h2 id="opombe-o-terminalih">Opombe o terminalih<a class="anchor" href="#opombe-o-terminalih" aria-hidden="true">§</a></h2>
+<p>Nekateri terminali obdržijo tipke zase, še preden jih Navigator sploh vidi, in razlikujejo se po tem, ali programu
+dovolijo uporabo odložišča.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Obdrži zase</th>
+<th>Navigatorju dovoli odložišče</th>
+<th>Kaj storiti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiranje: da. Lepljenje: vpraša</td>
+<td>Odvežite tipke (spodaj)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (ni mogoče spremeniti)</td>
+<td>Ne</td>
+<td>Namestite orodje za odložišče; uporabljajte Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm in drugi terminali JetBrains</strong></td>
+<td>–</td>
+<td>Ne</td>
+<td>Namestite orodje za odložišče</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty privzeto uporablja <strong>Ctrl+Ins</strong> za kopiranje lastnega izbora in <strong>Shift+Ins</strong> za lepljenje primarnega
+izbora, zato ti tipki nikoli ne dosežeta Navigatorja. Za pomikanje uporablja tudi Shift+PgUp, Shift+PgDn, Shift+Home
+in Shift+End, ki jih urejevalnik potrebuje za označevanje besedila. Dodajte to v Ghosttyjevo konfiguracijsko
+datoteko in znova zaženite Ghostty (zaprite vsa okna; nov zavihek ne zadošča):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>V samem Ghosttyju lahko še vedno kopirate in lepite s Ctrl+Shift+C in Ctrl+Shift+V.</p>
+<p>Ghostty vpraša za dovoljenje, preden sme program <em>prebrati</em> odložišče. Če nimate nameščenega orodja za odložišče,
+Navigator ne čaka na vaš odgovor in prilepi svojo zadnjo kopijo. Da Navigatorju dovolite branje odložišča brez
+vprašanja, dodajte:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Katere tipke ima Ghostty vezane, vidite z <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Ti terminali so vsi zgrajeni na isti knjižnici (VTE), ki sama obravnava <strong>Ctrl+Ins</strong> (kopiranje) in <strong>Shift+Ins</strong>
+(lepljenje primarnega izbora). Nastavitve, ki bi ti tipki vrnila, ni, zato namesto tega uporabljajte
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (ali Ctrl+Alt+C / X / V).</p>
+<p>Prezrejo tudi zahteve programa po uporabi odložišča, zato je za kopiranje iz Navigatorja <strong>orodje za odložišče
+obvezno</strong>.</p>
+<p>V <strong>xfce4-terminal</strong> odprite še <em>Edit &gt; Preferences &gt; Advanced</em> in vklopite <strong>Disable all menu access keys</strong> in
+<strong>Disable menu shortcut key</strong>. Sicer terminal odpira lastne menije ob Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H in
+F10, ki jih uporablja Navigator. Z odložiščem to nima zveze, a je naslednja stvar, na katero bi naleteli.</p>
+<h3 id="pycharm-in-drugi-jetbrains-ide">PyCharm in drugi JetBrains IDE<a class="anchor" href="#pycharm-in-drugi-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>Vgrajeni terminal prezre zahteve programa po uporabi odložišča, zato namestite orodje za odložišče. Ko je
+<em>Uporabi sistemsko odložišče</em> izklopljeno, kopiranje in lepljenje znotraj Navigatorja deluje brez njega.</p>
+<h2 id="brez-orodja-za-odložišče">Brez orodja za odložišče<a class="anchor" href="#brez-orodja-za-odlo%C5%BEi%C5%A1%C4%8De" aria-hidden="true">§</a></h2>
+<p>Navigator deluje tudi brez nameščenega orodja za odložišče:</p>
+<ul>
+<li>Kopiranje in lepljenje <strong>znotraj Navigatorja</strong> delujeta. Kadar odložišča namizja ni mogoče prebrati, Navigator
+prilepi svojo zadnjo kopijo. Prvič, ko se to zgodi, sporočilo predlaga namestitev orodja za odložišče.</li>
+<li>Kopiranje <strong>iz Navigatorja</strong> v druge programe deluje samo, če terminal zahtevo sprejme (Ghostty jo; xfce4-terminal,
+GNOME Terminal in PyCharm ne).</li>
+<li>Lepljenje <strong>v Navigator</strong> iz drugih programov vedno deluje s tipko za lepljenje vašega terminala (Ctrl+Shift+V).</li>
+</ul>
+<p>Težava je v tem, da Navigatorjevo Lepljenje takrat morda prilepi, kar ste <em>nazadnje kopirali v Navigatorju</em>, ne tistega,
+kar ste od takrat kopirali v drugem programu.</p>
+<h2 id="na-oddaljenem-strežniku-prek-ssh">Na oddaljenem strežniku prek ssh<a class="anchor" href="#na-oddaljenem-stre%C5%BEniku-prek-ssh" aria-hidden="true">§</a></h2>
+<p>Ko poganjate Navigator na drugem računalniku prek ssh, Navigator teče <em>tam</em>, odložišče, ki ga želite, pa je na
+<em>vašem</em> računalniku. Orodje za odložišče na strežniku samo ne more pomagati: strežnik nima namizja, zato <code>xclip</code> tam
+nima kam postaviti besedila. Vrzel je mogoče premostiti na tri načine, uporabite pa jih lahko več hkrati.</p>
+<p><strong>Kopiranje in lepljenje znotraj Navigatorja vedno deluje</strong>, karkoli nastavite. Kadar odložišča na vašem računalniku
+ni mogoče doseči, Navigator prilepi svojo zadnjo kopijo.</p>
+<h3 id="lepljenje-noter-tipka-za-lepljenje-vašega-terminala">Lepljenje noter: tipka za lepljenje vašega terminala<a class="anchor" href="#lepljenje-noter-tipka-za-lepljenje-va%C5%A1ega-terminala" aria-hidden="true">§</a></h3>
+<p>Lepljenje v vašem terminalu (običajno <strong>Ctrl+Shift+V</strong> ali njegov meni) natipka vaše lokalno odložišče v sejo ssh.
+Ne potrebuje nobene nastavitve in je najhitrejši način, da prinesete besedilo z računalnika, saj se ni treba nič
+vračati po njegovo vsebino. Navigatorjeve tipke za lepljenje so potrebne le za besedilo, ki ste ga kopirali znotraj
+Navigatorja.</p>
+<h3 id="kopiranje-ven-vaš-terminal-osc-52">Kopiranje ven: vaš terminal (OSC 52)<a class="anchor" href="#kopiranje-ven-va%C5%A1-terminal-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator prosi vaš lokalni terminal, naj kopirano besedilo postavi v vaše odložišče, z uporabo terminalske
+zmožnosti, imenovane OSC 52. Zahteva potuje po povezavi ssh kot vsak drug izpis, zato na strežniku ne potrebuje
+ničesar. Ali deluje, je odvisno od vašega <strong>lokalnega</strong> terminala:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Kopiranje ven</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Deluje</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Deluje (<code>clipboard_control</code> mora dovoljevati <code>write-clipboard</code>, kot to privzeto dela)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Deluje (<code>osc52</code> v <code>[terminal]</code> ne sme biti <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Ni podprto; uporabite posredovanje X11 (spodaj)</td>
+</tr>
+<tr>
+<td>PyCharm in drugi terminali JetBrains</td>
+<td>Ni podprto</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Da terminal preizkusite brez Navigatorja, zaženite to na strežniku in nato prilepite na svojem računalniku:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Če <code>hello</code> prispe, deluje tudi kopiranje iz Navigatorja. Če ne, vaš terminal OSC 52 prezre.</p>
+<p>OSC 52 lahko odložišče tudi <em>bere</em>, a večina terminalov to zavrne ali vas najprej vpraša, zato za lepljenje noter
+uporabite tipko za lepljenje terminala.</p>
+<h3 id="v-obe-smeri-posredovanje-x11">V obe smeri: posredovanje X11<a class="anchor" href="#v-obe-smeri-posredovanje-x11" aria-hidden="true">§</a></h3>
+<p>ssh lahko prenaša povezave X11 s strežnika nazaj na vaš računalnik. Strežnik tedaj dobi <code>DISPLAY</code>, ki vodi na vaše
+namizje, Navigatorjevo orodje za odložišče na strežniku pa doseže <strong>vaše</strong> odložišče, za kopiranje in lepljenje, ne
+glede na to, kaj podpira vaš terminal.</p>
+<p>Potrebujete:</p>
+<ul>
+<li><strong>Na vašem računalniku</strong>: strežnik X. Vsako namizje X11 ga ima; na Waylandu delo opravi XWayland in odložišče deli
+s programi Wayland.</li>
+<li><strong>Na strežniku</strong>: <code>xclip</code> (ali <code>xsel</code>) in <code>xauth</code> (<code>sudo apt install xclip xauth</code> ali <code>sudo dnf install xclip xorg-x11-xauth</code>) ter <code>X11Forwarding yes</code> v <code>/etc/ssh/sshd_config</code>, kar večina distribucij že nastavi. Preverite z
+<code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Nato se povežite z <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Prvič morda vidite <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. To je neškodljivo: <code>xauth</code> datoteko
+ustvari in sporočila ni več. Da preverite, ali deluje:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Navigator zaženite iz iste seje, z vklopljenim <em>Uporabi sistemsko odložišče</em>. Da se X11 posreduje ob vsaki povezavi s
+tem strežnikom, dodajte to v <code>~/.ssh/config</code> na svojem računalniku:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Dobro je vedeti:</p>
+<ul>
+<li><strong>Varnost.</strong> <code>-Y</code> strežniku zaupa vašo sejo X: program na njem ali kdor koli z root tam lahko, dokler ste
+povezani, bere vaše tipkanje, zaslon in odložišče. Uporabite ga samo s strežniki, ki jim zaupate. Navaden <code>-X</code>
+strežnik omeji, a omejitev lahko tudi programu <code>xclip</code> prepreči branje vašega odložišča, zato lepljenje morda ne bo delovalo.</li>
+<li><strong>Lepljenje ima kratko zakasnitev.</strong> Vsako Navigatorjevo lepljenje zažene <code>xclip</code> na strežniku, ki vaše odložišče
+prenese prek omrežja. Nekaj sto milisekund je prek interneta običajno. Tipka za lepljenje vašega terminala se
+izogne tej poti. Če prenos traja dlje kot 2 sekundi, Navigator obupa in prilepi svojo zadnjo kopijo.</li>
+<li><strong>Kopija lahko izgine ob odjavi.</strong> <code>xclip</code> s strežnika še naprej streže kopirano besedilo, zato ga prilepite
+kam na svojem računalniku, preden se odjavite, če ga potrebujete pozneje.</li>
+</ul>
+<h3 id="v-tmuxu-ali-screenu">V tmuxu ali screenu<a class="anchor" href="#v-tmuxu-ali-screenu" aria-hidden="true">§</a></h3>
+<p>V <strong>tmuxu</strong> naj tmux zahteve za kopiranje OSC 52 posreduje vašemu terminalu, tako da v <code>~/.tmux.conf</code> dodate:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Posredovanje X11 deluje v tmuxu, če je bila seja tmux zagnana iz seje ssh s posredovanjem. Prej ustvarjena seja ali
+znova pripeta iz nove povezave obdrži stari <code>DISPLAY</code>. Tam zaženite <code>export DISPLAY=...</code> z novo vrednostjo ali
+zaženite Navigator v novem oknu tmux.</p>
+<p>Če terminal ob kopiranju izpisuje nesmisel, pot prek terminala izklopite tako, da Navigator zaženete z
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="odpravljanje-težav">Odpravljanje težav<a class="anchor" href="#odpravljanje-te%C5%BEav" aria-hidden="true">§</a></h2>
+<p><strong>Kopiranje ne naredi nič ali besedilo ne prispe v druge programe.</strong>
+Orodje za odložišče ni nameščeno, vaš terminal pa Navigatorjevo zahtevo prezre. Namestite <code>xclip</code> ali <code>wl-clipboard</code>
+(glejte <a href="#hiter-za%C4%8Detek">Hiter začetek</a>).</p>
+<p><strong>Lepljenje prilepi staro besedilo, ne tistega, kar sem pravkar kopiral v drugem programu.</strong>
+Navigator ni mogel prebrati odložišča namizja in je uporabil svojo zadnjo kopijo. Namestite orodje za odložišče. V
+Ghosttyju lahko nastavite tudi <code>clipboard-read = allow</code>. Do takrat uporabljajte tipko za lepljenje svojega terminala
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins prilepi nekaj drugega kot Ctrl+V.</strong>
+Vaš terminal je ujel Shift+Ins in prilepil <em>primarni izbor</em> (zadnje besedilo, ki ste ga kjer koli označili) namesto
+odložišča. V Ghosttyju ga odvežite, kot je prikazano zgoraj. V xfce4-terminal in GNOME Terminal uporabite Ctrl+V.</p>
+<p><strong>Tipka sploh ne naredi ničesar.</strong>
+Vaš terminal ali namizje verjetno obdrži to tipko. Iz izvorne kopije Navigatorja lahko vidite, kaj dejansko prispe:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Pritisnite tipko. Če se ne izpiše nič, jo je terminal obdržal. Za izhod dvakrat pritisnite <code>q</code>. Uporabite drugo od zgoraj
+naštetih tipk ali vežite svojo (naslednji razdelek).</p>
+<p><strong>Prek ssh kopirano besedilo nikoli ne doseže mojega računalnika.</strong>
+Strežnik nima namizja, vaš lokalni terminal pa OSC 52 prezre. Uporabite posredovanje X11 (<code>ssh -Y</code>) ali terminal, ki
+OSC 52 podpira; glejte <a href="#na-oddaljenem-stre%C5%BEniku-prek-ssh">Na oddaljenem strežniku prek ssh</a>.</p>
+<p><strong>Prek ssh lepljenje traja trenutek.</strong>
+S posredovanjem X11 vsako lepljenje prenese vaše odložišče prek omrežja. Za besedilo z vašega računalnika uporabite
+tipko za lepljenje terminala (Ctrl+Shift+V); poti ne potrebuje.</p>
+<p><strong>V enem terminalu deluje, v drugem ne.</strong>
+To je pričakovano. Preverite ta terminal v <a href="#opombe-o-terminalih">Opombah o terminalih</a>.</p>
+<h2 id="spreminjanje-tipk">Spreminjanje tipk<a class="anchor" href="#spreminjanje-tipk" aria-hidden="true">§</a></h2>
+<p>Vsaka tipka je vaša za spreminjanje v <strong>Možnosti &gt; Konfiguracija &gt; Bližnjice tipkovnice</strong> ali v
+<code>~/.config/navigator/keybindings.ini</code>. Ukaz ima lahko več tipk, ločenih z vejicami:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Tipka lahko na istem mestu pripada samo enemu ukazu. Če želite Ctrl+C v urejevalniku dati čemu drugemu, ga najprej
+vzemite ukazu <code>clipboard_copy</code>.</p>
+<p>Navigator datoteko ob prvem zagonu zapiše z vsemi privzetimi vrednostmi in obdrži, kar je tam zapisano. Če je vaša
+datoteka starejša od spremembe privzetih vrednosti, obdrži vaše stare tipke. Izberite ukaz v oknu Bližnjice
+tipkovnice in pritisnite <strong>Privzeto</strong>, da dobite nove.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoč</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Namestitev</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Prejšnja</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Naslednja</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/sl/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Izvorna koda</a>
+</footer>
+</body>
+</html>

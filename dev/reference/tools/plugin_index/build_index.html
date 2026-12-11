@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tools.plugin_index.build_index - Navigator</title>
+<meta name="description" content="Source: tools/plugin_index/build_index.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/tools/plugin_index/build_">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">tools.plugin_index.build_index</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../index.html">tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../apidoc.html">apidoc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../badi.html">badi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../bikram_sambat.html">bikram_sambat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../chinese_calendar.html">chinese_calendar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../fitcheck.html">fitcheck</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../guides.html">guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../help_anchors.html">help_anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../highlight_ini.html">highlight_ini</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../hijri_criteria.html">hijri_criteria</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../keymap_default.html">keymap_default</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../keyprobe.html">keyprobe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../lunisolar.html">lunisolar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../moon.html">moon</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../palconv.html">palconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="index.html">plugin_index</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">    │ └─</span><a class="label" href="build_index.html" aria-current="page">build_index</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../screenshot.html">screenshot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../themegen.html">themegen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../umm_al_qura.html">umm_al_qura</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="../unicode_tables.html">unicode_tables</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    └─</span><a class="label" href="../website/index.html">website</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">tools.plugin_index.build_index</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/tools/plugin_index/build_index.py" rel="noopener" class="external"><code>tools/plugin_index/build_index.py</code></a></p>
+<p>Build the plugin index: <code>plugin-index/entries/*.toml</code> in, <code>index.json</code> (and its signature) out.</p>
+<p><code>.github/workflows/plugin-index.yml</code> runs this through <code>publish-gh-pages.sh</code> beside it, which publishes the
+result on <code>gh-pages</code> under <code>plugins/</code> (<code>plugin-index/README.md</code> says how entries are added and reviewed).
+Run by hand from the repository root:</p>
+<pre class="code" dir="ltr"><code>pip install .                       # Navigator&#x27;s metadata: its requirements, the wheel reader
+python tools/plugin_index/build_index.py --entries plugin-index/entries --out build/plugin-index         [--previous build/plugin-index/index.json] [--sign KEYID]
+</code></pre>
+<p>An entry is one reviewed plugin, merged by a maintainer:</p>
+<pre class="code" dir="ltr"><code># plugin-index/entries/git.toml -- the file&#x27;s name is the plugin&#x27;s id
+source = &quot;pypi:navigator-plugin-git&quot;        # or &quot;github:owner/repo&quot; (its releases&#x27; .whl assets)
+maintainers = [&quot;Ann Author &lt;ann@example.org&gt;&quot;]
+homepage = &quot;https://github.com/ann/navigator-plugin-git&quot;    # else the manifest&#x27;s
+reviewed = &quot;1.2.0&quot;                          # the newest release a maintainer has read; later ones wait
+</code></pre>
+<p>For each release of each entry up to <code>reviewed</code> (all, with <code>reviewed = &quot;*&quot;`) the wheel is fetched and checked -- its `plugin.toml</code> names the
+entry's id and the release's version, the generated <code>*_nml.py</code> of every
+<code>.nml</code> is there and current (<code>navml build --check</code>), it does not
+require Navigator itself -- and its dependencies are locked: for each Python
+version and machine, the exact wheels (address and sha256) pip would install
+beside Navigator's own requirements, found with <code>pip install --dry-run --report`.  A release already in `--previous</code> with the same wheel and
+sha256 is taken from it as it was: nightly runs fetch only what is new.</p>
+<p>A release that fails a check is left out and said in <code>report.txt</code> beside the index;
+the rest of the index is built.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="found"><code>Found</code><a class="anchor" href="#found" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Found</span>
+</code></pre>
+<p>One release of a plugin where its source keeps it.</p>
+<h4 id="foundversion"><code>Found.version</code><a class="anchor" href="#foundversion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">version</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="foundurl"><code>Found.url</code><a class="anchor" href="#foundurl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">url</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="foundsha256"><code>Found.sha256</code><a class="anchor" href="#foundsha256" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sha256</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="foundsize"><code>Found.size</code><a class="anchor" href="#foundsize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="sources"><code>Sources</code><a class="anchor" href="#sources" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Sources</span><span class="p">(</span><span class="n">Protocol</span><span class="p">)</span>
+</code></pre>
+<p>Where a plugin's releases are found and fetched from; <a href="#web"><code>Web</code></a> is the real one.</p>
+<h4 id="sourcesreleases"><code>Sources.releases()</code><a class="anchor" href="#sourcesreleases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">releases</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Found</span><span class="p">]</span>
+</code></pre>
+<p>Every release of <em>source</em> (<code>pypi:NAME</code>, <code>github:OWNER/REPO</code> or <code>repo:PATH</code>).</p>
+<h4 id="sourcesdownload"><code>Sources.download()</code><a class="anchor" href="#sourcesdownload" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">download</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fetch <em>url</em> into the file <em>target</em>.</p>
+<h3 id="locker"><code>Locker</code><a class="anchor" href="#locker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Locker</span><span class="p">(</span><span class="n">Protocol</span><span class="p">)</span>
+</code></pre>
+<p>What works out a wheel's dependencies; <a href="#pip"><code>Pip</code></a> is the real one.</p>
+<h4 id="lockerlock"><code>Locker.lock()</code><a class="anchor" href="#lockerlock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lock</span><span class="p">(</span><span class="n">wheel</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">python</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">platform</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The locked dependencies of <em>wheel</em> for <em>python</em> on <em>platform</em>, or None when they cannot
+be installed.</p>
+<h3 id="web"><code>Web</code><a class="anchor" href="#web" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Web</span>
+</code></pre>
+<p>PyPI's JSON API, GitHub's releases, and <code>repo:PATH</code> -- a plugin kept in
+this repository (<code>plugins/git</code>), whose wheel is built here.</p>
+<p>A <code>repo:</code> plugin has one release, the version its <code>plugin.toml</code> says.  Its
+wheel goes to <em>wheels</em> (the published <code>plugins/wheels/</code>, restored before the
+build) and is named by <a href="#wheel_base"><code>WHEEL_BASE</code></a>, relative to the index.  <strong>A version's wheel is built
+once</strong>: one already in <em>wheels</em> is used as it is, so its sha256 never changes
+under the index's pin.  Beside each, <code>NAME.whl.source</code> keeps the digest of the
+package it was built from; code changed without the version raised is said in
+the report (<code>notes</code>), and the old wheel stays what is published.</p>
+<h4 id="web__init__"><code>Web.__init__()</code><a class="anchor" href="#web__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">root</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'.'</span><span class="p">),</span> <span class="n">wheels</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">WHEEL_BASE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="webreleases"><code>Web.releases()</code><a class="anchor" href="#webreleases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">releases</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Found</span><span class="p">]</span>
+</code></pre>
+<p>The wheels of <em>source</em>: built from this repository for <code>repo:</code>, a PyPI project's
+releases for <code>pypi:</code>, a GitHub repository's published releases for <code>github:</code>.</p>
+<h4 id="webdownload"><code>Web.download()</code><a class="anchor" href="#webdownload" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">download</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fetch <em>url</em> into <em>target</em>, copying a wheel built here instead of downloading it.</p>
+<h3 id="pip"><code>Pip</code><a class="anchor" href="#pip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Pip</span>
+</code></pre>
+<p>Locks with <code>pip install --dry-run --report</code>: what pip would install for
+<em>python</em> on <em>platform</em>, beside Navigator's own requirements (as constraints,
+so a dependency never needs another version of one of them).</p>
+<h4 id="pip__init__"><code>Pip.__init__()</code><a class="anchor" href="#pip__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">requirements</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="piplock"><code>Pip.lock()</code><a class="anchor" href="#piplock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lock</span><span class="p">(</span><span class="n">wheel</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">python</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">platform</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What pip would install beside the wheel (each name, version, URL and SHA-256), leaving
+out the plugin and Navigator's own requirements; None when pip finds no way.</p>
+<h3 id="rejected"><code>Rejected</code><a class="anchor" href="#rejected" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Rejected</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>A release left out of the index: why.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="source_digest"><code>source_digest()</code><a class="anchor" href="#source_digest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">source_digest</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A digest of a plugin package's files (names and contents, <code>__pycache__</code>
+left out): what tells a <code>repo:</code> plugin's code changed under one version.</p>
+<h3 id="navigator_requirements"><code>navigator_requirements()</code><a class="anchor" href="#navigator_requirements" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">navigator_requirements</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Navigator's own requirements, as the installed <code>navigator-fm</code> states them.</p>
+<h3 id="collapse"><code>collapse()</code><a class="anchor" href="#collapse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">collapse</span><span class="p">(</span><span class="n">locks</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>Per Python, one <code>any</code> lock when every machine's is the same list of
+pure-Python wheels -- the common case -- else each machine's.</p>
+<h3 id="sha256_of"><code>sha256_of()</code><a class="anchor" href="#sha256_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sha256_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The SHA-256 of the file at <em>path</em>, in hex.</p>
+<h3 id="check_markup"><code>check_markup()</code><a class="anchor" href="#check_markup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check_markup</span><span class="p">(</span><span class="n">wheel</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every <code>.nml</code> of the wheel with its generated half, current:
+<code>navml build --check</code> on the unpacked package (it compiles markup and
+compares; nothing of the plugin is run).</p>
+<h3 id="examine"><code>examine()</code><a class="anchor" href="#examine" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">examine</span><span class="p">(</span><span class="n">plugin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">found</span><span class="p">:</span> <span class="n">Found</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">manifests</span><span class="o">.</span><span class="n">Manifest</span>
+</code></pre>
+<p><em>path</em>, a release's wheel, checked; its manifest.  <a href="#rejected"><code>Rejected</code></a> when not fit.</p>
+<h3 id="build"><code>build()</code><a class="anchor" href="#build" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">sources</span><span class="p">:</span> <span class="n">Sources</span><span class="p">,</span> <span class="n">locker</span><span class="p">:</span> <span class="n">Locker</span><span class="p">,</span> <span class="n">previous</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">pythons</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="n">PYTHONS</span><span class="p">,</span> <span class="n">platforms</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">PLATFORMS</span><span class="p">),</span> <span class="n">report</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>The index from the entries in <em>entries</em>, as a dict ready for <code>json.dump</code>.</p>
+<h3 id="sign"><code>sign()</code><a class="anchor" href="#sign" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sign</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p><code>PATH.asc</code>, an armoured detached signature by <em>key</em> (a signing
+subkey's long id, as the release workflow's <code>GPG_KEY_ID</code> is).</p>
+<h3 id="main"><code>main()</code><a class="anchor" href="#main" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Build <code>index.json</code> and <code>report.txt</code> into <code>--out</code> from the entries, signing the index
+when given a key.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="schema"><code>SCHEMA</code><a class="anchor" href="#schema" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCHEMA</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<p>The index schema written (<code>navigator.lib.plugins.index.SCHEMA</code>).</p>
+<h3 id="pythons"><code>PYTHONS</code><a class="anchor" href="#pythons" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PYTHONS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'3.12'</span><span class="p">,</span> <span class="s1">'3.13'</span><span class="p">,</span> <span class="s1">'3.14'</span><span class="p">)</span>
+</code></pre>
+<p>The Pythons locked for: those Navigator supports.</p>
+<h3 id="platforms"><code>PLATFORMS</code><a class="anchor" href="#platforms" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLATFORMS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'linux_x86_64'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'manylinux_2_28_x86_64'</span><span class="p">,</span> <span class="s1">'manylinux_2_17_x86_64'</span><span class="p">,</span> <span class="s1">'manylinu...</span>
+</code></pre>
+<p>The machines locked for, and the pip platform tags each takes.</p>
+<h3 id="navigator"><code>NAVIGATOR</code><a class="anchor" href="#navigator" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NAVIGATOR</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'navigator-fm'</span><span class="p">,</span> <span class="s1">'navfm'</span><span class="p">}</span>
+</code></pre>
+<p>Navigator's own distributions: a plugin must not require them.</p>
+<h3 id="wheel_base"><code>WHEEL_BASE</code><a class="anchor" href="#wheel_base" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WHEEL_BASE</span> <span class="o">=</span> <span class="s1">'wheels/'</span>
+</code></pre>
+<p>Where <code>repo:</code> plugins' wheels are, relative to <code>index.json</code>: the client
+resolves it against the address it read the index from, so the index works
+wherever it is served -- navigatorfm.org, GitHub Pages, a mirror on disk.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../screenshot.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/tools/plugin_index/build_index.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

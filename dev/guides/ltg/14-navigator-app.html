@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="ltg" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator vydā - Navigator</title>
+<meta name="description" content="Failu puorvaldnīks ir navkit lītuotne, kuras saknis lūgreiks (widget) ir navml komponents. Itei lopa ruoda, kur kas atsarūn, i īt cauri vysbīžuok taisamuos izmaiņuos: komandai, īstatejumam, failu...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ltg/14-navigator-app.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/14-navigator-app.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/14-navigator-app.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/14-navigator-app.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/14-navigator-app.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/14-navigator-app.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/14-navigator-app.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/14-navigator-app.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/14-navigator-app.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/14-navigator-app.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/14-navigator-app.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/14-navigator-app.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/14-navigator-app.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/14-navigator-app.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/14-navigator-app.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/14-navigator-app.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/14-navigator-app.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/14-navigator-app.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/14-navigator-app.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/14-navigator-app.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/14-navigator-app.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/14-navigator-app.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/14-navigator-app.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/14-navigator-app.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/14-navigator-app.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/14-navigator-app.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/14-navigator-app.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/14-navigator-app.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/14-navigator-app.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/14-navigator-app.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/14-navigator-app.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/14-navigator-app.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/14-navigator-app.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/14-navigator-app.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/14-navigator-app.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/14-navigator-app.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/14-navigator-app.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/14-navigator-app.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/14-navigator-app.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/14-navigator-app.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/14-navigator-app.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/14-navigator-app.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/14-navigator-app.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/14-navigator-app.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/14-navigator-app.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/14-navigator-app.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/14-navigator-app.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/14-navigator-app.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/14-navigator-app.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/14-navigator-app.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/14-navigator-app.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/14-navigator-app.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/14-navigator-app.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/14-navigator-app.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/14-navigator-app.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/14-navigator-app.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/14-navigator-app.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/14-navigator-app.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/14-navigator-app.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/14-navigator-app.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/14-navigator-app.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/14-navigator-app.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/14-navigator-app.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/14-navigator-app.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator vydā</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ltg/index.html"><span class="hot">S</span>aturs</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalešona</a>
+    <a href="index.html"><span class="hot">C</span>eļveži</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>ūkysgruomota</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">V</span>olūda</summary>
+      <ul class="menubox">
+<li><a href="../en/14-navigator-app.html" lang="en">English</a></li>
+<li><a href="../lv/14-navigator-app.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/14-navigator-app.html" lang="ru">Русский</a></li>
+<li><a href="../he/14-navigator-app.html" lang="he">עברית</a></li>
+<li><a href="../ar/14-navigator-app.html" lang="ar">العربية</a></li>
+<li><a href="../ja/14-navigator-app.html" lang="ja">日本語</a></li>
+<li><a href="../zh/14-navigator-app.html" lang="zh">中文</a></li>
+<li><a href="../de/14-navigator-app.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/14-navigator-app.html" lang="fr">Français</a></li>
+<li><a href="../es/14-navigator-app.html" lang="es">Español</a></li>
+<li><a href="../pt/14-navigator-app.html" lang="pt">Português</a></li>
+<li><a href="../it/14-navigator-app.html" lang="it">Italiano</a></li>
+<li><a href="../ko/14-navigator-app.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/14-navigator-app.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/14-navigator-app.html" lang="uk">Українська</a></li>
+<li><a href="../pl/14-navigator-app.html" lang="pl">Polski</a></li>
+<li><a href="../tr/14-navigator-app.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/14-navigator-app.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/14-navigator-app.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/14-navigator-app.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/14-navigator-app.html" lang="th">ไทย</a></li>
+<li><a href="../hi/14-navigator-app.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/14-navigator-app.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/14-navigator-app.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/14-navigator-app.html" lang="ur">اردو</a></li>
+<li><a href="../cs/14-navigator-app.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/14-navigator-app.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/14-navigator-app.html" lang="ro">Română</a></li>
+<li><a href="../hu/14-navigator-app.html" lang="hu">Magyar</a></li>
+<li><a href="../el/14-navigator-app.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/14-navigator-app.html" lang="da">Dansk</a></li>
+<li><a href="../fi/14-navigator-app.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/14-navigator-app.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/14-navigator-app.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/14-navigator-app.html" lang="bg">Български</a></li>
+<li><a href="../hr/14-navigator-app.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/14-navigator-app.html" lang="sr">Српски</a></li>
+<li><a href="../sl/14-navigator-app.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/14-navigator-app.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/14-navigator-app.html" lang="et">Eesti</a></li>
+<li><a href="../ca/14-navigator-app.html" lang="ca">Català</a></li>
+<li><a href="../ms/14-navigator-app.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/14-navigator-app.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/14-navigator-app.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/14-navigator-app.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/14-navigator-app.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/14-navigator-app.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/14-navigator-app.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/14-navigator-app.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/14-navigator-app.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/14-navigator-app.html" lang="gl">Galego</a></li>
+<li><a href="../eu/14-navigator-app.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/14-navigator-app.html" lang="sq">Shqip</a></li>
+<li><a href="../is/14-navigator-app.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/14-navigator-app.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/14-navigator-app.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/14-navigator-app.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/14-navigator-app.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/14-navigator-app.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/14-navigator-app.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/14-navigator-app.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/14-navigator-app.html" lang="fa-AF">دری</a></li>
+<li><a href="14-navigator-app.html" lang="ltg" aria-current="true">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onts</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistēmys vīnplatuma fonts</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Saturs</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Saturs">
+    <div class="frame">
+      <p class="caption">Saturs</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Izstruoduotuojim</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Programēšonys ceļveži</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Puorskots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Nūtykumu cikls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Lūgreiki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Reaktivys vierteibys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Nūtykumi, komandys i tausteni</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Stilu lopys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Volūda .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Komponenti</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Dialogi i vadeiklys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Lūgi i izvieļnis</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Lūgreiki nu Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Datubaze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Tulkuojums i teksts nu lobuos iz kreisū</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html" aria-current="page">Navigator vydā</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kur-kas-atsar%C5%ABn">Kur kas atsarūn</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#palai%C5%A1ona">Palaišona</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#paneli">Paneli</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#komandys">Komandys</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#komandys-p%C4%ABlik%C5%A1ona-nu-suokuma-leidz-golam">Komandys pīlikšona nu suokuma leidz golam</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C4%ABstatejumi">Īstatejumi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#diski-i-location">Diski i Location</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#failu-operacejis-izpi%C4%BCde">Failu operacejis izpiļde</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#modeli-i-datubaze">Modeli i datubaze</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Spraudņa raksteišona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testēšona</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Bibliotekys rūkysgruomota</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ltg" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator vydā</h1>
+<article>
+<p>Failu puorvaldnīks ir navkit lītuotne, kuras saknis lūgreiks (widget) ir navml komponents. Itei lopa ruoda, kur kas
+atsarūn, i īt cauri vysbīžuok taisamuos izmaiņuos: komandai, īstatejumam, failu operacejai.</p>
+<h2 id="kur-kas-atsarūn">Kur kas atsarūn<a class="anchor" href="#kur-kas-atsar%C5%ABn" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ceļš</th>
+<th>Kas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>navigator/__main__.py</code></td>
+<td><code>main()</code>, komandrinda i <a href="../../reference/navigator/__main__.html#navigator"><code>Navigator</code></a>, lītuotne</td>
+</tr>
+<tr>
+<td><code>navigator/widgets/shell/shell/</code></td>
+<td><a href="../../reference/navigator/widgets/shell/shell/shell.html#shell"><code>Shell</code></a>, saknis lūgreiks: konsule, dorbavērsma, izvieļnis josla, komandrinda, taustenu josla</td>
+</tr>
+<tr>
+<td><code>navigator/widgets/manager/manager/</code></td>
+<td><a href="../../reference/navigator/widgets/manager/manager/manager.html#manager"><code>Manager</code></a>, divu paneļu lūgs, sadaleits pīmaisejumūs (mixin) piec funkcejom</td>
+</tr>
+<tr>
+<td><code>navigator/widgets/manager/panel/</code></td>
+<td><a href="../../reference/navigator/widgets/manager/panel/panel.html#panel"><code>Panel</code></a>, vīns failu saroksts</td>
+</tr>
+<tr>
+<td><code>navigator/commands.py</code>, <code>navigator/widgets/*/commands.py</code></td>
+<td>komandys, grupātys kūpā ar lūgreikim, kas jōs apstruodoj</td>
+</tr>
+<tr>
+<td><code>navigator/settings.py</code></td>
+<td><a href="../../reference/navigator/settings.html"><code>SETTINGS</code></a>, kotra <code>navigator.ini</code> sadaļa</td>
+</tr>
+<tr>
+<td><code>navigator/lib/</code></td>
+<td>modeli: diski, failu operacejis, skotuojs, redaktors, konfiguraceja</td>
+</tr>
+<tr>
+<td><code>navigator/models/</code></td>
+<td>datubazis tabulys, kotra sovā modeļa dokumentā</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Nikod naimportej lūgreiku nu <code>navigator.__main__</code>.</strong> Itys moduls jau ir īluodāts kai <code>__main__</code>, i, importejūt jū
+piec nūsaukuma, tīk izveidota ūtra kotrys klasis kopeja. Importej kotru lūgreiku nu juo poša moduļa:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager</span><span class="w"> </span><span class="kn">import</span> <span class="n">Manager</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.panel.panel</span><span class="w"> </span><span class="kn">import</span> <span class="n">Panel</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.shell.shell</span><span class="w"> </span><span class="kn">import</span> <span class="n">Shell</span>
+</code></pre>
+<h2 id="palaišona">Palaišona<a class="anchor" href="#palai%C5%A1ona" aria-hidden="true">§</a></h2>
+<p><code>main()</code> izdora vysu, kas aizskar disku, itaidā kuortā, tod izveidoj lītuotni i palaiž jū:</p>
+<pre class="code" dir="ltr"><code><span class="n">load_settings</span><span class="p">(</span><span class="n">args</span><span class="o">.</span><span class="n">config</span><span class="p">)</span>              <span class="c1"># navigator.ini, written with defaults when missing</span>
+<span class="n">errorlog</span><span class="o">.</span><span class="n">open_log</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>                  <span class="c1"># errors.log beside the database</span>
+<span class="n">seed_associations</span><span class="p">()</span>                     <span class="c1"># extensions.ini, viewers.ini, menu.ini...</span>
+<span class="n">load_keybindings</span><span class="p">()</span>                      <span class="c1"># keybindings.ini over the code's key tables</span>
+<span class="n">open_database</span><span class="p">(</span><span class="n">args</span><span class="o">.</span><span class="n">database</span><span class="p">)</span>            <span class="c1"># navigator.db</span>
+<span class="n">language</span><span class="o">.</span><span class="n">install</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>                   <span class="c1"># the catalogues</span>
+<span class="n">plugins</span> <span class="o">=</span> <span class="n">load_plugins</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>             <span class="c1"># found and registered, not started yet</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="n">scheme</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+<span class="n">app</span><span class="o">.</span><span class="n">plugins</span> <span class="o">=</span> <span class="n">plugins</span>
+<span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</code></pre>
+<p><code>Navigator.__init__</code> naaizskar diska, tuopec tests var jū izveiduot tīši. Tys izveidoj <code>Shell</code>, kas izveidoj
+izvieļnis joslu, dorbavērsmu i pyrmū <code>Manager</code>. <a href="../../reference/navigator/__main__.html#navigatoron_start"><code>Navigator.on_start()</code></a>
+piec tam atjaunoj saglabuotū dorbavērsmu, palaiž taimerus i pādejūs palaiž spraudņus, jūs nagaidūt.</p>
+<p>Nu lītuotnis golvonī objekti ir vīna atributa attuolumā:</p>
+<pre class="code" dir="ltr"><code><span class="n">app</span><span class="o">.</span><span class="n">shell</span>                  <span class="c1"># the Shell (also app.root)</span>
+<span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">desktop</span>          <span class="c1"># the windows</span>
+<span class="n">app</span><span class="o">.</span><span class="n">shell</span><span class="o">.</span><span class="n">menu</span><span class="o">.</span><span class="n">file</span>        <span class="c1"># a menu of the bar, by its id</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span>                <span class="c1"># the first file manager</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">active_panel</span>   <span class="c1"># and .passive_panel, .left, .right</span>
+</code></pre>
+<h2 id="paneli">Paneli<a class="anchor" href="#paneli" aria-hidden="true">§</a></h2>
+<p>Paneļs ruoda vīnu direktoreju. Juo vīta ir <a href="../../reference/navigator/widgets/manager/panel/panel.html#panellocation"><code>Panel.location</code></a>,
+<code>Location</code>, kas der jebkuram diskam; <code>Panel.path</code> ir tys pats kai lokals <code>Path</code> i izraisa izjāmumu jebkurā cytā
+diskā.</p>
+<pre class="code" dir="ltr"><code><span class="n">panel</span> <span class="o">=</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">active_panel</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">location</span>             <span class="c1"># Location: where the listing is</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">items</span>                <span class="c1"># list of DirEntry, ".." first</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">selected</span>             <span class="c1"># the DirEntry under the cursor</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">marked</span>               <span class="c1"># frozenset of tagged names</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">marked_entries</span>       <span class="c1"># the tagged DirEntry objects</span>
+<span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span>   <span class="c1"># tagged entries, else the one at the cursor</span>
+
+<span class="n">panel</span><span class="o">.</span><span class="n">path</span> <span class="o">=</span> <span class="n">some_directory</span>    <span class="c1"># go there (a navigation, not a binding)</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">reload</span><span class="p">()</span>                 <span class="c1"># read the directory again, keeping the cursor</span>
+</code></pre>
+<p>Sarokstu nūlosa pavadīnī. Kodam, kas puorvīto paneli i piec tam lasa <code>items</code>, juosagaida nūlasiešona (testūs ar
+<a href="16-testing.html#gaidie%C5%A1ona-iz-dorbu-pavad%C4%ABn%C4%AB"><code>LISTED</code></a>).</p>
+<h2 id="komandys">Komandys<a class="anchor" href="#komandys" aria-hidden="true">§</a></h2>
+<p>Komanda ir nalela klase, <code>Event</code> apakšklase, nūsaukta piec DN <code>cm*</code> komandys, ja taida beja. Jei nasatur koda;
+apstruoduotuojs ir <code>on_*</code> metode, nūsaukta piec juos snake case pīrokstā, tymā lūgreikā, kas iz jū atbiļd.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MakeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>           <span class="c1"># handled by on_make_directory</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"MkDir"</span>                     <span class="c1"># its caption on the key bar</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Delete</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>                  <span class="c1"># fields make variants: Delete(by_key=True)</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Del"</span>
+    <span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Tausteņs, izvieļnis īraksts, taustenu josla i komandu palete -- vysi izsyuta komandu nu lūgreika, kurs ir fokusā;
+jū izpylda tyvuokais lūgreiks, kuram ir apstruoduotuojs. Komanda, kuru nivīns naapstruodoj, ir palākuota. Mehanismu
+verīs nūdaļā <a href="05-events-commands-keys.html">Nūtykumi, komandys i tausteni</a>.</p>
+<h2 id="komandys-pīlikšona-nu-suokuma-leidz-golam">Komandys pīlikšona nu suokuma leidz golam<a class="anchor" href="#komandys-p%C4%ABlik%C5%A1ona-nu-suokuma-leidz-golam" aria-hidden="true">§</a></h2>
+<p>Pīmārs pīlīk failu puorvaldnīkam <em>Paneļs &gt; Atlasis lelums</em> iz Alt+Z.</p>
+<p><strong>1. Komanda</strong> failā <code>navigator/widgets/manager/commands.py</code> (i juo <code>__all__</code>):</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowSelectionSize</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Panel &gt; Selection size: how many bytes the selection holds."""</span>
+
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Size"</span>
+</code></pre>
+<p><strong>2. Apstruoduotuojs.</strong> Pīmaisejuma metode suoc dorbu i tyuleņ atsagrīž; apstruoduotuojs nikod nagaida dialoga.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span><span class="p">,</span> <span class="n">tr_n</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Totals</span><span class="p">(</span><span class="n">_Base</span><span class="p">):</span>                    <span class="c1"># a Manager mixin, beside manager.py</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">ShowSelectionSize</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">active_panel</span><span class="p">))</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">show_selection_size</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">entries</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span>
+        <span class="n">size</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">size</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">entry</span><span class="o">.</span><span class="n">is_dir</span><span class="p">)</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="n">tr_n</span><span class="p">(</span><span class="s2">"</span><span class="si">{n}</span><span class="s2"> file, </span><span class="si">{size}</span><span class="s2"> bytes"</span><span class="p">,</span> <span class="s2">"</span><span class="si">{n}</span><span class="s2"> files, </span><span class="si">{size}</span><span class="s2"> bytes"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">entries</span><span class="p">),</span> <span class="n">size</span><span class="o">=</span><span class="n">size</span><span class="p">)</span>
+        <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Selection"</span><span class="p">),</span> <span class="n">prompt</span><span class="o">=</span><span class="n">text</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+</code></pre>
+<p>Vīnys rindys kodu var īlikt īzeimēšonys sadaļā <code>commands:</code>, kai tū dora leluokuo daļa <code>manager.nml</code> komandu:
+<code>ShowSelectionSize: root.spawn(root.show_selection_size(root.active_panel))</code>.</p>
+<p><strong>3. Kod jū drīkst izpildeit.</strong> <code>refusal()</code> atdūd īmeslu, kuopec nā, voi <code>&quot;&quot;</code>; izvieļnis īraksts ruoda īmeslu kai
+sovu padūmu.</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">panel</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">active_panel</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">command</span><span class="p">,</span> <span class="n">ShowSelectionSize</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"No file is tagged or at the cursor"</span><span class="p">)</span>
+    <span class="o">...</span>
+</code></pre>
+<p><strong>4. Tausteņs i izvieļnis īraksts</strong> failā <code>manager.nml</code>: rinda sadaļā <code>keys:</code> i īraksts izvieļnē <em>Paneļs</em>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">ShowSelectionSize</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.menu_item</span><span class="w"> </span><span class="kn">import</span> <span class="n">MenuItem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.menu.sub_menu</span><span class="w"> </span><span class="kn">import</span> <span class="n">SubMenu</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="nc">Manager</span><span class="p">(</span><span class="nc">Window</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">alt+z</span><span class="p">:</span><span class="w"> </span><span class="n">ShowSelectionSize</span>
+
+<span class="w">    </span><span class="na">SubMenu</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'~P~anel'</span><span class="p">,</span> <span class="n">after</span><span class="o">=</span><span class="s1">'Utilities'</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">panel_menu</span>
+<span class="w">        </span><span class="na">MenuItem</span><span class="p">:</span><span class="w"> </span><span class="n">text</span><span class="o">=</span><span class="s1">'Selection si~z~e'</span><span class="p">,</span> <span class="n">command</span><span class="o">=</span><span class="n">ShowSelectionSize</span>
+<span class="w">            </span><span class="na">tooltip</span><span class="p">:</span><span class="w"> </span><span class="s2">"How many bytes the tagged files hold"</span>
+</code></pre>
+<p>Īraksts ruoda tausteni, kuru pīsaista tabula; <code>key=&#x27;Alt-Z&#x27;</code> ir viņ komandai, kuru napīsaista nivīna tabula.
+Komanda vysai lītuotnei tuo vītā īt iz <code>Navigator.keys</code> i <code>main_menu.nml</code>.</p>
+<p><strong>5. Puorģenerēšona i puorbaude:</strong></p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator<span class="w">   </span><span class="c1"># the generated halves of manager.nml</span>
+./venv/bin/python<span class="w"> </span>tools/keymap_default.py<span class="w">                  </span><span class="c1"># keybindings_default.ini gains show_selection_size</span>
+./venv/bin/python<span class="w"> </span>tools/i18n.py<span class="w"> </span>extract<span class="w"> </span>lv<span class="w">                 </span><span class="c1"># new captions into a catalogue (each language)</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_keybindings.py<span class="w"> </span>tests/test_nml_build.py
+</code></pre>
+<p>Komandys rinda failā <code>keybindings.ini</code> ir juos klasis nūsaukums snake case pīrokstā, tuopec, puorsaucūt klasi, tīk
+puorsaukta lītuotuoja taustenu pīsaiste.</p>
+<h2 id="īstatejumi">Īstatejumi<a class="anchor" href="#%C4%ABstatejumi" aria-hidden="true">§</a></h2>
+<p>Kotrs īstatejums ir <a href="../../reference/navigator/settings.html#section"><code>Section</code></a> lauks kūpejā <code>SETTINGS</code>. Vierteiba ir
+reaktiva: kods, kas jū nūlosa efektā voi pīsaistē, seko izmaiņom.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.settings</span><span class="w"> </span><span class="kn">import</span> <span class="n">SETTINGS</span>
+
+<span class="k">if</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">file_manager</span><span class="o">.</span><span class="n">beep_after_copy</span><span class="p">:</span>
+    <span class="n">app</span><span class="o">.</span><span class="n">bell</span><span class="p">()</span>
+</code></pre>
+<p>Īzeimēšonā pīsaisti jū: <code>visible: SETTINGS.editor.show_options</code>.</p>
+<p><strong>Jauna pīlikšona</strong> nūzeimoj <a href="../../reference/navigator/settings.html#setting"><code>Setting</code></a> sadaļā kūpā ar kodu, kas jū
+nūlosa. Nūklusiejuma vierteibys tips nūsoka, kai tīk parsēts faila teksts; <code>doc</code> ir komentars failā i padūms
+īstatejumu lopā.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FMSetupData</span><span class="p">(</span><span class="n">Section</span><span class="p">):</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s2">"file_manager"</span>
+    <span class="o">...</span>
+    <span class="n">confirm_symlinks</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"F5 asks before copying a symbolic link"</span><span class="p">)</span>
+    <span class="n">sort_folders</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Setting</span><span class="p">(</span><span class="s2">"first"</span><span class="p">,</span> <span class="n">choices</span><span class="o">=</span><span class="p">(</span><span class="s2">"first"</span><span class="p">,</span> <span class="s2">"mixed"</span><span class="p">),</span> <span class="n">doc</span><span class="o">=</span><span class="s2">"Where directories are listed"</span><span class="p">)</span>
+</code></pre>
+<p>Atzeimes laukam piec tam vajag sovu nūsaukumu lopys grupys korteža golā (<code>BEHAVIOR</code>, <code>DISPLAY</code>) i parakstu itūs
+<code>CheckBoxes</code> <code>items</code> golā īstatejumu lopys <code>.nml</code> failā. Jaunu sadaļu ari pīlīk <code>SECTIONS</code> i anotej klasē
+<code>Settings</code>.</p>
+<p>Maiņa i saglabuošona, kai tū dora īstatejumu dialoga OK:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.settings</span><span class="w"> </span><span class="kn">import</span> <span class="n">SETTINGS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The effect's owner: it lives as long as this object does."""</span>
+
+
+<span class="n">fm</span> <span class="o">=</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">file_manager</span>
+<span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">owner</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">()</span>
+<span class="n">follow</span> <span class="o">=</span> <span class="n">effect</span><span class="p">(</span><span class="n">owner</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">_</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fm</span><span class="o">.</span><span class="n">beep_after_copy</span><span class="p">))</span>
+
+<span class="n">fm</span><span class="o">.</span><span class="n">beep_after_copy</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">settle</span><span class="p">()</span>                                   <span class="c1"># effects run between batches</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]</span>
+
+<span class="n">saved</span> <span class="o">=</span> <span class="n">SETTINGS</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"navigator.ini"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">(),</span> <span class="n">section</span><span class="o">=</span><span class="s2">"file_manager"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="s2">"beep_after_copy = yes"</span> <span class="ow">in</span> <span class="n">saved</span><span class="o">.</span><span class="n">read_text</span><span class="p">()</span>
+
+<span class="n">follow</span><span class="o">.</span><span class="n">dispose</span><span class="p">()</span>
+<span class="n">SETTINGS</span><span class="o">.</span><span class="n">reset</span><span class="p">()</span>
+</code></pre>
+<p><code>save(section=...)</code> nūlosa failu nu jauna i aizstoj viņ itū sadaļu, tuopec ar rūku taiseitī lobuojumi cytur
+saglabojās. Nu lūga, kas saglaboj bīži, lītoj <code>navigator.settings.save_or_say(section, app)</code>, kas par klaidu ziņoj
+vīnreiz.</p>
+<h2 id="diski-i-location">Diski i <code>Location</code><a class="anchor" href="#diski-i-location" aria-hidden="true">§</a></h2>
+<p>Faili var byut diskā, serverī, arhivā voi atmiņā. <a href="../../reference/navigator/lib/drives/location.html#location"><code>Location</code></a>
+pasoka, kur; <a href="../../reference/navigator/lib/drives/base.html#drive">disks</a>, kuru jam atrūn <code>drive_of()</code>, tī lasa i
+roksta. Kods, kuram juostruodoj jebkurā diskā, pījem <code>Location</code> i nikod nasauc jam <code>open()</code> voi <code>os.*</code>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">Location</span><span class="p">,</span> <span class="n">RemoteLocation</span><span class="p">,</span> <span class="n">drive_of</span><span class="p">,</span> <span class="n">mount</span><span class="p">,</span> <span class="n">unmount</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives.memory</span><span class="w"> </span><span class="kn">import</span> <span class="n">MemoryDrive</span>
+
+<span class="n">drive</span> <span class="o">=</span> <span class="n">mount</span><span class="p">(</span><span class="n">MemoryDrive</span><span class="p">(</span><span class="s2">"demo"</span><span class="p">))</span>         <span class="c1"># the in-memory drive the tests use</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">readme</span> <span class="o">=</span> <span class="n">drive</span><span class="o">.</span><span class="n">make</span><span class="p">(</span><span class="s2">"/docs/readme.txt"</span><span class="p">,</span> <span class="s2">"hello"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="nb">str</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"mem://demo/docs/readme.txt"</span>
+    <span class="k">assert</span> <span class="n">Location</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">readme</span><span class="p">))</span> <span class="o">==</span> <span class="n">readme</span>
+    <span class="k">assert</span> <span class="ow">not</span> <span class="n">readme</span><span class="o">.</span><span class="n">is_local</span>
+
+    <span class="n">folder</span> <span class="o">=</span> <span class="n">readme</span><span class="o">.</span><span class="n">parent</span>
+    <span class="k">assert</span> <span class="n">drive_of</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span><span class="o">.</span><span class="n">names</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"readme.txt"</span><span class="p">]</span>
+    <span class="k">with</span> <span class="n">drive_of</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span><span class="o">.</span><span class="n">open_read</span><span class="p">(</span><span class="n">readme</span><span class="p">)</span> <span class="k">as</span> <span class="n">file</span><span class="p">:</span>
+        <span class="k">assert</span> <span class="n">file</span><span class="o">.</span><span class="n">read</span><span class="p">()</span> <span class="o">==</span> <span class="sa">b</span><span class="s2">"hello"</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">readme</span><span class="o">.</span><span class="n">local</span>                      <span class="c1"># a local Path only on the disk</span>
+    <span class="k">except</span> <span class="n">RemoteLocation</span><span class="p">:</span>
+        <span class="k">pass</span>
+
+    <span class="n">here</span> <span class="o">=</span> <span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"/tmp"</span><span class="p">))</span>
+    <span class="k">assert</span> <span class="n">here</span><span class="o">.</span><span class="n">is_local</span> <span class="ow">and</span> <span class="n">here</span><span class="o">.</span><span class="n">local</span> <span class="o">==</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"/tmp"</span><span class="p">)</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">unmount</span><span class="p">(</span><span class="n">drive</span><span class="o">.</span><span class="n">site</span><span class="p">)</span>
+</code></pre>
+<p>Disks pasoka, kū jis spiej; pavaicoj, pyrma pīduovoj komandu:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">DriveGone</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">why_not_writable</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">panel</span><span class="o">.</span><span class="n">drive</span><span class="o">.</span><span class="n">can</span><span class="p">(</span><span class="s2">"write"</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"The drive is read-only"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="n">DriveGone</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"The connection is closed"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="s2">""</span>
+</code></pre>
+<h2 id="failu-operacejis-izpiļde">Failu operacejis izpiļde<a class="anchor" href="#failu-operacejis-izpi%C4%BCde" aria-hidden="true">§</a></h2>
+<p>Vysam, kas maina failus, ir spākā divi nūteikumi:</p>
+<ul>
+<li><strong>Uorpus cikla.</strong> Dorbs nūteik pavadīnī ar <a href="../../reference/navigator/lib/system/progress.html#run_with_progress"><code>run_with_progress()</code></a>,
+kas ruoda progresa lūgu viņ tod, ja tys īt ilgi. Pavadīns i cikls kūpeigi lītoj
+<a href="../../reference/navigator/lib/system/job.html#job"><code>Job</code></a>: vīnkuoršus laukus i apturiešonys karūgu, nikod lūgreiku
+voi reaktivu stuovūkli.</li>
+<li><strong>Cauri <code>file.*</code> uoķim.</strong> Pavaicoj <code>before</code> (spraudņs var atsaceit) i pasoki <code>after</code>, cytaiž apsardzis spraudņs
+tīk apīts. Uoķi ir deklarāti failā <code>navigator/lib/plugins/hooks.py</code>.</li>
+</ul>
+<p><code>Manager</code> metode, kuru palaiž apstruoduotuojs i kas saeisynoj atlasītūs failus leidz nullei:</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">HOOKS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.plugins.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">ask_writes</span><span class="p">,</span> <span class="n">told_writes</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.job</span><span class="w"> </span><span class="kn">import</span> <span class="n">Job</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.progress</span><span class="w"> </span><span class="kn">import</span> <span class="n">run_with_progress</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.editor.loading</span><span class="w"> </span><span class="kn">import</span> <span class="n">progress_box</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">truncate_files</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">paths</span> <span class="o">=</span> <span class="p">[</span><span class="n">panel</span><span class="o">.</span><span class="n">entry_location</span><span class="p">(</span><span class="n">entry</span><span class="p">)</span><span class="o">.</span><span class="n">local</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">selection</span><span class="p">(</span><span class="n">panel</span><span class="p">)]</span>
+    <span class="n">refused</span> <span class="o">=</span> <span class="k">await</span> <span class="n">ask_writes</span><span class="p">([(</span><span class="n">path</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span> <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">],</span> <span class="s2">"truncate"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">refused</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">root</span><span class="o">.</span><span class="n">toast</span><span class="p">(</span><span class="n">refused</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="n">tr</span><span class="p">(</span><span class="s2">"Truncate"</span><span class="p">))</span>
+        <span class="k">return</span>
+
+    <span class="n">job</span> <span class="o">=</span> <span class="n">Job</span><span class="p">()</span>
+    <span class="n">job</span><span class="o">.</span><span class="n">position</span><span class="p">,</span> <span class="n">job</span><span class="o">.</span><span class="n">total</span><span class="p">,</span> <span class="n">job</span><span class="o">.</span><span class="n">cancellable</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">paths</span><span class="p">),</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">work</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">:</span>                    <span class="c1"># on a thread: no widgets here</span>
+        <span class="n">done</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">job</span><span class="o">.</span><span class="n">stopped</span><span class="p">:</span>
+                <span class="k">break</span>
+            <span class="n">os</span><span class="o">.</span><span class="n">truncate</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+            <span class="n">done</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">path</span><span class="p">)</span>
+            <span class="n">job</span><span class="o">.</span><span class="n">position</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="n">done</span>
+
+    <span class="n">done</span> <span class="o">=</span> <span class="k">await</span> <span class="n">run_with_progress</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">,</span> <span class="n">work</span><span class="p">,</span> <span class="n">job</span><span class="p">,</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">progress_box</span><span class="p">(</span><span class="n">job</span><span class="p">,</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"Truncating"</span><span class="p">)))</span>
+    <span class="n">told_writes</span><span class="p">(</span><span class="n">done</span><span class="p">,</span> <span class="s2">"truncate"</span><span class="p">)</span>
+    <span class="n">panel</span><span class="o">.</span><span class="n">reload</span><span class="p">()</span>
+</code></pre>
+<p>Operaceja ar sovu uoķi (kopiešona, dziešona, mkdir, puorsaukšona...) lītoj <code>HOOKS.before(name, **payload)</code> i
+<code>HOOKS.fire(name, **payload)</code> tīši, kai tū dora F7:</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.hooks</span><span class="w"> </span><span class="kn">import</span> <span class="n">HOOKS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.drives</span><span class="w"> </span><span class="kn">import</span> <span class="n">Location</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.file_ops.make_directory</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_directory_in</span>
+
+<span class="n">base</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"."</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">told</span> <span class="o">=</span> <span class="p">[]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">no_tmp</span><span class="p">(</span><span class="n">call</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">call</span><span class="p">[</span><span class="s2">"name"</span><span class="p">]</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"tmp"</span><span class="p">):</span>
+        <span class="n">call</span><span class="o">.</span><span class="n">veto</span><span class="p">(</span><span class="s2">"No tmp directories here"</span><span class="p">)</span>
+
+
+<span class="n">guard</span> <span class="o">=</span> <span class="n">HOOKS</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"file.mkdir"</span><span class="p">,</span> <span class="n">no_tmp</span><span class="p">,</span> <span class="n">phase</span><span class="o">=</span><span class="s2">"before"</span><span class="p">)</span>
+<span class="n">watch</span> <span class="o">=</span> <span class="n">HOOKS</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"file.mkdir"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">call</span><span class="p">:</span> <span class="n">told</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">call</span><span class="p">[</span><span class="s2">"made"</span><span class="p">]))</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">make_directory_in</span><span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s2">"tmp1"</span><span class="p">))</span> <span class="ow">is</span> <span class="kc">None</span>    <span class="c1"># refused</span>
+    <span class="n">made</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">make_directory_in</span><span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s2">"docs/2026"</span><span class="p">))</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">guard</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+    <span class="n">watch</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+<span class="k">assert</span> <span class="ow">not</span> <span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"tmp1"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">made</span><span class="o">.</span><span class="n">made</span> <span class="o">==</span> <span class="p">[</span><span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"docs"</span><span class="p">),</span> <span class="n">Location</span><span class="o">.</span><span class="n">of</span><span class="p">(</span><span class="n">base</span> <span class="o">/</span> <span class="s2">"docs"</span> <span class="o">/</span> <span class="s2">"2026"</span><span class="p">)]</span>
+<span class="k">assert</span> <span class="n">told</span> <span class="o">==</span> <span class="p">[</span><span class="n">made</span><span class="o">.</span><span class="n">made</span><span class="p">]</span>
+</code></pre>
+<p>Dorba izpiļdeituojs, kuram juovaicoj nu sova pavadīna, lītoj <code>navigator.lib.plugins.hooks.asker(job, origin)</code>, kas
+nūdūd vaicuojumu ciklam cauri dorbam. Ilgstūšī kopiešonys i dziešonys dorbi ir pylnīguoki pīmāri:
+<code>navigator/lib/file_ops/filecopy.py</code> i <code>fileerase.py</code>.</p>
+<h2 id="modeli-i-datubaze">Modeli i datubaze<a class="anchor" href="#modeli-i-datubaze" aria-hidden="true">§</a></h2>
+<p>Navigator tabulys ir modeļu dokumenti zam <code>navigator/models/</code>, kotrs sovā direktorejā, taiseiti kai jebkurs
+komponents:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+
+<span class="cs">#: Something Navigator has done once in this database and must not do again.</span>
+<span class="nc">Marker</span><span class="p">(</span><span class="nc">Model</span><span class="p">):</span>
+<span class="w">    </span><span class="na">table</span><span class="p">:</span><span class="w"> </span><span class="s2">"markers"</span>
+<span class="w">    </span><span class="cs">#: What was done, in words.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">name</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span>
+<span class="w">    </span><span class="kd">unique</span><span class="w"> </span><span class="nv">by_name</span><span class="p">:</span><span class="w"> </span><span class="n">name</span>
+</code></pre>
+<p>Lītoj jūs cauri klasei; datubazi attaisa <code>main()</code>, i kotrs tests daboj tukšu <code>:memory:</code> datubazi.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.models.marker</span><span class="w"> </span><span class="kn">import</span> <span class="n">Marker</span>
+
+<span class="k">if</span> <span class="ow">not</span> <span class="n">Marker</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+    <span class="n">seed</span><span class="p">()</span>
+    <span class="n">Marker</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span>
+</code></pre>
+<p>Vaicuojumi ir ātri, tok tei vys tik ir pīkļuve diskam: nu apstruoduotuoja taisi jūs moz, a lelu dorbu -- pavadīnī.
+Nūdaļa <a href="12-database.html">Datubaze</a> apskota modeļus, vaicuojumus i migraceju.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ltg/index.html" data-key="F1"><span class="key">1</span>Paleigs</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalešona</a>
+<a href="13-i18n.html" data-key="F3" rel="previous"><span class="key">3</span>Īprīkšejais</a>
+<a href="15-plugins.html" data-key="F4" rel="next"><span class="key">4</span>Nuokamais</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ltg/14-navigator-app.md" data-key="F8" rel="noopener"><span class="key">8</span>Pyrmkods</a>
+</footer>
+</body>
+</html>

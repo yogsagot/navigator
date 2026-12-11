@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.config.bookmarks - Navigator</title>
+<meta name="description" content="Source: navigator/lib/config/bookmarks.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/config/bookmarks.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.config.bookmarks</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="bookmarks.html" aria-current="page">bookmarks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="country.html">country</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_state.html">desktop_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="directory_settings.html">directory_settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="file_history.html">file_history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="keybindings.html">keybindings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="language.html">language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="macros.html">macros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="openers.html">openers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panel_state.html">panel_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="usermenu.html">usermenu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.config.bookmarks</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/config/bookmarks.py" rel="noopener" class="external"><code>navigator/lib/config/bookmarks.py</code></a></p>
+<p>Bookmarks: the directories Alt+F1, Alt+F2 and Alt+C offer.</p>
+<p><strong>A departure.</strong>  DOS Navigator's <code>cmChangeLeft</code>/<code>cmChangeRight</code> and the
+panel's <code>cmChangeDrive</code> ran <code>SelectDrive</code>: a box of drive letters over the
+panel, the panel's own drive selected, and the letter chosen sent the panel to
+that drive.  A POSIX file system has one root and no letters, so the same box
+lists bookmarked directories instead, and its last entry adds the panel's
+directory to them -- or, if it is one already, removes it.</p>
+<p><strong>The first set is written once</strong>, the first time Navigator opens a database
+without it: the home directory, the desktop folders in it that exist
+(<code>xdg-user-dirs</code>' names where <code>user-dirs.dirs</code> gives them, the English ones
+otherwise), and every directory under <code>/mnt</code> and <code>/media</code>.  A <code>Marker</code>
+row records that it was, so a user who removes every bookmark keeps an empty
+list rather than getting the defaults back.</p>
+<p><strong>The mounts are read again every time the box opens</strong> (<a href="#mounted_places"><code>mounted_places()</code></a>):
+whatever is mounted under <code>/mnt</code>, <code>/media</code> or <code>/run/media/$USER</code> now and
+is not bookmarked is offered below the bookmarks, unstored, as DN's box
+offered the drives there were at the time it opened.</p>
+<p>The rows are <a href="../../models/bookmark/bookmark.html#bookmark"><code>Bookmark</code></a>; a path is stored
+absolute, case and all, as the file histories store theirs.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register_places"><code>register_places()</code><a class="anchor" href="#register_places" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_places</span><span class="p">(</span><span class="n">provider</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]],</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>provider</em> asked each time the Alt+F1/Alt+F2 box opens, <strong>on a thread</strong>
+(so it may look at the disk, never at anything reactive), for places to
+list: <code>[(caption, place)]</code>, the caption a menu's (<code>~X~</code> its hotkey).  Choosing one sends the panel there as a
+bookmark does.  Taken back by <a href="#unregister_places"><code>unregister_places()</code></a>.</p>
+<h3 id="unregister_places"><code>unregister_places()</code><a class="anchor" href="#unregister_places" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unregister_places</span><span class="p">(</span><span class="n">provider</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Take back <em>provider</em>, given to <a href="#register_places"><code>register_places()</code></a>.</p>
+<h3 id="provided_places"><code>provided_places()</code><a class="anchor" href="#provided_places" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">provided_places</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Every provider's places, in order; one that raises is reported and
+gives none.  Blocking: on a thread.</p>
+<h3 id="key_of"><code>key_of()</code><a class="anchor" href="#key_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The name a directory is bookmarked under: absolute, nothing else changed.</p>
+<p>A directory on another drive -- a <a href="../drives/location.html#location"><code>Location</code></a>
+off the disk, or the URL it prints as -- is bookmarked under its URL.</p>
+<h3 id="read_user_dirs"><code>read_user_dirs()</code><a class="anchor" href="#read_user_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_user_dirs</span><span class="p">(</span><span class="n">home</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">config_home</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>What <code>user-dirs.dirs</code> names, as <code>xdg-user-dirs-update</code> writes it.</p>
+<p>Lines are <code>XDG_DESKTOP_DIR=&quot;$HOME/Desktop&quot;</code>: a shell assignment whose
+value is either <code>$HOME/</code> and a relative path or an absolute one.  A file
+that is missing or unreadable names nothing.</p>
+<h3 id="_mount_directories"><code>_mount_directories()</code><a class="anchor" href="#_mount_directories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mount_directories</span><span class="p">(</span><span class="n">mnt</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">media</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">run_media</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>The directories where drives are mounted, mounted or not.</p>
+<p><code>/media/$USER</code> is where udisks mounts a desktop's removable drives
+(<code>/run/media/$USER</code> on Fedora and Arch), so it is the drives under it
+that are offered, not the folder itself; anything else directly in
+<code>/media</code> -- Debian's <code>/media/cdrom</code> -- is offered as it is.</p>
+<h3 id="unescape_mount"><code>unescape_mount()</code><a class="anchor" href="#unescape_mount" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unescape_mount</span><span class="p">(</span><span class="n">field</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A <code>/proc/self/mounts</code> path with its octal escapes (<code>\040</code> for a space) undone.</p>
+<h3 id="mounted_places"><code>mounted_places()</code><a class="anchor" href="#mounted_places" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted_places</span><span class="p">(</span><span class="n">mounts</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/proc/self/mounts'</span><span class="p">),</span> <span class="n">mnt</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/mnt'</span><span class="p">),</span> <span class="n">media</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/media'</span><span class="p">),</span> <span class="n">run_media</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/run/media'</span><span class="p">),</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>What is mounted under <code>/mnt</code>, <code>/media</code> and <code>/run/media/$USER</code> now.</p>
+<p>Read from <em>mounts</em>, so an empty mount point is not offered; a system
+without <code>/proc</code> gets every directory where a drive would be instead,
+as the first set does.  Only direct children count: a drive is mounted
+at <code>/mnt/usb</code>, and what is mounted inside it is the drive's business.</p>
+<h3 id="default_bookmarks"><code>default_bookmarks()</code><a class="anchor" href="#default_bookmarks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">default_bookmarks</span><span class="p">(</span><span class="n">home</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">config_home</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mnt</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/mnt'</span><span class="p">),</span> <span class="n">media</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/media'</span><span class="p">),</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">run_media</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/run/media'</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>The first set, in the order it is offered.</p>
+<p>A desktop folder <code>user-dirs.dirs</code> points at the home directory itself
+is how it says &quot;none&quot;, and is left out; the drives are
+<a href="#_mount_directories"><code>_mount_directories()</code></a>'.</p>
+<h3 id="seed_bookmarks"><code>seed_bookmarks()</code><a class="anchor" href="#seed_bookmarks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">seed_bookmarks</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Write the first set unless it has been written before; True if it was now.</p>
+<h3 id="bookmarks"><code>bookmarks()</code><a class="anchor" href="#bookmarks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bookmarks</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Bookmark</span><span class="p">]</span>
+</code></pre>
+<p>Every bookmark, in the order the box lists them.</p>
+<p>Reading them all refreshes <a href="#bookmarked_paths"><code>bookmarked_paths()</code></a> too, so a bookmark
+another Navigator added shows in the panels once this one's box opens.</p>
+<h3 id="bookmarked_paths"><code>bookmarked_paths()</code><a class="anchor" href="#bookmarked_paths" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bookmarked_paths</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every bookmarked path, as <a href="#key_of"><code>key_of()</code></a> spells it.</p>
+<p>What a panel asks of every directory row it paints, so it is read once
+and kept until this process changes the bookmarks: a query per frame
+would be cheap, a query per row would not.</p>
+<h3 id="find_bookmark"><code>find_bookmark()</code><a class="anchor" href="#find_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bookmark</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The bookmark for <em>path</em>, or None.</p>
+<h3 id="add_bookmark"><code>add_bookmark()</code><a class="anchor" href="#add_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bookmark</span>
+</code></pre>
+<p><em>path</em> bookmarked, after every other; one already bookmarked stays where it is.</p>
+<h3 id="remove_bookmark"><code>remove_bookmark()</code><a class="anchor" href="#remove_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>path</em> no longer bookmarked; False if it was not.</p>
+<h3 id="label_bookmark"><code>label_bookmark()</code><a class="anchor" href="#label_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">label_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Show <em>path</em> as <em>label</em> in the box, or as itself for <code>&quot;&quot;</code>; False if not bookmarked.</p>
+<h3 id="move_bookmark"><code>move_bookmark()</code><a class="anchor" href="#move_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">move_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">by</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>path</em> one place earlier (<em>by</em> -1) or later (+1); False if it cannot go.</p>
+<p>It changes places with its neighbour, the two <code>seq</code> values swapped, so
+the gaps removing leaves behind never matter.</p>
+<h3 id="place_bookmark"><code>place_bookmark()</code><a class="anchor" href="#place_bookmark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">place_bookmark</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">position</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bookmark</span>
+</code></pre>
+<p><em>path</em> bookmarked at <em>position</em>, counted from 1 -- moved there if it was
+bookmarked already, and the ones from there on a place later; past the
+end, it goes last.  Alt+Shift+<em>N</em>, which DN's quick directories were.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="seeded"><code>SEEDED</code><a class="anchor" href="#seeded" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SEEDED</span> <span class="o">=</span> <span class="s1">'bookmarks seeded'</span>
+</code></pre>
+<p>The <code>Marker</code> that says the first set has been written.</p>
+<h3 id="user_dirs"><code>USER_DIRS</code><a class="anchor" href="#user_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">USER_DIRS</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'XDG_DESKTOP_DIR'</span><span class="p">,</span> <span class="s1">'Desktop'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'XDG_DOCUMENTS_DIR'</span><span class="p">,</span> <span class="s1">'Documents'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'XDG_DO...</span>
+</code></pre>
+<p>The desktop folders, in the order they are offered: the <code>XDG_*_DIR</code> name
+<code>user-dirs.dirs</code> gives each, and the folder to look for without one.</p>
+<h3 id="place_providers"><code>PLACE_PROVIDERS</code><a class="anchor" href="#place_providers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLACE_PROVIDERS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]],</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>What plugins add to the Alt+F1 box, below the bookmarks and the mounts:
+<code>(provider, owner)</code>, each <code>provider()</code> answering <code>[(caption, place)]</code>
+-- a place a directory's path or a <code>scheme://</code> URL.</p>
+<h3 id="_known"><code>_known</code><a class="anchor" href="#_known" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_known</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">object</span><span class="p">,</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The connection <a href="#bookmarked_paths"><code>bookmarked_paths()</code></a> was read from, and what it said.
+Held with the connection, not beside it, so a database opened since -- a
+test's fresh one, <code>--database</code> -- is never answered from another's.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="associations.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="country.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/config/bookmarks.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

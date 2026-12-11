@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.dialog.tab_view.tab_view - Navigator</title>
+<meta name="description" content="Source: navml/widgets/dialog/tab_view/tab_view.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/dialog/tab_view/tab_view.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.dialog.tab_view.tab_view</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button/index.html">button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../button_row/index.html">button_row</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../check_boxes/index.html">check_boxes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_field/index.html">choice_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../choice_line/index.html">choice_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../cluster/index.html">cluster</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../color_selector/index.html">color_selector</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../control/index.html">control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_button/index.html">date_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../date_field/index.html">date_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../drop_down/index.html">drop_down</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../field/index.html">field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_dialog/index.html">file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_list/index.html">file_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../group_box/index.html">group_box</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../hex_line/index.html">hex_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../history/index.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../input_line/index.html">input_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../label/index.html">label</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../list_viewer/index.html">list_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_field/index.html">masked_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../masked_line/index.html">masked_line</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../modal/index.html">modal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../radio_buttons/index.html">radio_buttons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../scroll_bar/index.html">scroll_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../static_text/index.html">static_text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../tab_page/index.html">tab_page</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">tab_view</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="tab_view.html" aria-current="page">tab_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_button/index.html">time_button</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../time_field/index.html">time_field</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../tree_view/index.html">tree_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tab_strip/index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.dialog.tab_view.tab_view</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/dialog/tab_view/tab_view.py" rel="noopener" class="external"><code>navml/widgets/dialog/tab_view/tab_view.py</code></a></p>
+<p>Pages behind a row of tabs, one page shown at a time.</p>
+<p>Turbo Vision had no tab control, and DOS Navigator gave every group of
+settings a dialog of its own; this is the library's for a dialog that holds
+several of them.  <strong>Every child is a page</strong>, and the caption on its tab is the
+page's <code>title</code>.</p>
+<p><strong>The tabs are drawn as tabs</strong>: each a box open at the bottom, its caption
+between two bars, standing side by side on a baseline that runs the whole
+width.  The current tab is drawn double and its foot is left open, so it
+reads as raised and joined to the page under it; every other tab is single
+and closed off by the baseline.</p>
+<p><strong>One row, scrolled.</strong>  Tabs that do not all fit get a ← at the left edge and
+a → at the right, each there only while there is a tab out of sight that way;
+a click on one moves the row a tab along, and on top so does a notch of the
+wheel anywhere over the tabs.  Down the left a notch of the wheel is the tab
+above or below instead.  Selecting a tab out of sight (by
+key) brings it into view, which an effect does, so the view follows however
+the tab came to be current -- the scrolling is the view's, not the model's.</p>
+<p><strong>Simple tabs</strong> (<code>side: &quot;simple&quot;</code>) are the row on top without the boxes:
+bare captions, the current one on a background that stands out from the
+dialog's (its own <code>current</code> part, a button's colours), over a single rule
+the whole width.  The rule is a page's first row, as the boxed tabs'
+baseline is, so the strip costs two rows where the boxed one costs three.</p>
+<p><strong>A page's first row is the baseline</strong>, as a dialog's first row is its frame:
+a page lays its controls out from <code>y: 1</code> exactly as the dialog it might once
+have been did, and the row that would have been the frame's is not lost.</p>
+<p><strong>A page that is not current is hidden</strong>, which is the whole of keeping it
+out of the way: a hidden widget is already out of the paint, the tab order
+(<a href="../../../../navkit/widget.html#widgetfocusable"><code>focusable()</code></a>) and the Alt+letter walk
+(<code>controls()</code>).  It is set in
+<code>select()</code> itself rather than by an effect, so the focus can move onto the
+new page in the same call.</p>
+<p><strong>The strip takes the keyboard, last.</strong>  In a dialog's tab order it comes
+after the dialog's own buttons (<code>focus_last</code>), so Tab past Cancel reaches
+it, Left/Right or Up/Down (Home, End) change the tab while it keeps the
+keyboard, and the next Tab goes on into the page chosen.</p>
+<p><strong>A page remembers where the keyboard was on it.</strong>  Coming back to a page by
+Ctrl+PgDn, Ctrl+PgUp or a click, or by Tab from the strip, puts the keyboard
+back on the control that last had it there, as long as it can still take it;
+a page not yet visited starts at its first control.
+From anywhere on a page Ctrl+PgDn and Ctrl+PgUp (or Ctrl+Tab and
+Ctrl+Shift+Tab, where a terminal sends them) change it as well, and so do
+PgDn and PgUp unless the control with the keyboard takes them (a list pages,
+a number steps); a click on a tab selects it.</p>
+<p><strong>A tab's tooltip says what its page holds</strong>: <a href="#tabviewtooltips"><code>TabView.tooltips</code></a>, one a
+page in step with them, as a cluster's are with its items -- the view's, not
+the page's, because a page's own <code>tooltip</code> would show over every blank and
+every control on it.  A tab with none shows its whole caption where the left
+column cut it; the arrows say which way they scroll.  Not Turbo Vision's,
+which had no tabs.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="tabview"><code>TabView</code><a class="anchor" href="#tabview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabView</span><span class="p">(</span><span class="n">Layout</span><span class="p">)</span>
+</code></pre>
+<p>A strip of tabs over the one page it has chosen.</p>
+<h4 id="tabviewcurrent"><code>TabView.current</code><a class="anchor" href="#tabviewcurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The index of the page shown.  Assign it through <a href="#tabviewselect"><code>select()</code></a>, which
+also hides the others and moves the focus.</p>
+<h4 id="tabviewfirst"><code>TabView.first</code><a class="anchor" href="#tabviewfirst" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">first</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The first tab in view while they do not all fit.  The arrows move it;
+<a href="#tabview_reveal"><code>_reveal()</code></a> moves it to bring the current tab into view.</p>
+<h4 id="tabviewside"><code>TabView.side</code><a class="anchor" href="#tabviewside" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">side</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">'top'</span><span class="p">)</span>
+</code></pre>
+<p><code>top</code>: a row of tabs over the page, scrolled sideways.  <code>left</code>: a
+column of them beside it, a tab a row, scrolled up and down.
+<code>simple</code>: a row on top like <code>top</code>'s, but of bare captions, the
+current one on its own background, over a rule on a page's first row.</p>
+<h4 id="tabviewjoins_frame"><code>TabView.joins_frame</code><a class="anchor" href="#tabviewjoins_frame" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">joins_frame</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>The strip's two ends lie on the parent's frame: on top the first and
+last columns, down the left the first and last rows.  The baseline or
+the rule meets the frame there in its tees (<code>╟</code>/<code>╢</code> and <code>╤</code>/<code>╧</code>
+on a double one), and the tabs, the arrows and the pages keep to what
+is between.</p>
+<h4 id="tabviewtooltips"><code>TabView.tooltips</code><a class="anchor" href="#tabviewtooltips" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tooltips</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="n">factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<p>Each tab's tooltip, in step with the pages; <code>&quot;&quot;</code> or missing for none.
+Translated in markup as a cluster's are.</p>
+<h4 id="tabviewborder"><code>TabView.border</code><a class="anchor" href="#tabviewborder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">border</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s1">'single'</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">BOX_CHARSETS</span><span class="p">))</span>
+</code></pre>
+<p>The tabs' boxes and the baseline.</p>
+<h4 id="tabviewparts"><code>TabView.parts</code><a class="anchor" href="#tabviewparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'tab'</span><span class="p">,</span> <span class="s1">'selected'</span><span class="p">,</span> <span class="s1">'arrow'</span><span class="p">,</span> <span class="s1">'current'</span><span class="p">)</span>
+</code></pre>
+<p>A tab's caption, the current one's, and the scrolling arrows; and a
+simple tab's current caption, which no box or mark sets apart.</p>
+<h4 id="tabviewstrip_rows"><code>TabView.strip_rows</code><a class="anchor" href="#tabviewstrip_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">strip_rows</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>The rows above the baseline on top: the tabs' tops and their captions.</p>
+<h4 id="tabviewfocus_last"><code>TabView.focus_last</code><a class="anchor" href="#tabviewfocus_last" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focus_last</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>After the dialog's own buttons in its tab order, as
+<a href="../../../../navkit/widget.html#widgetfocusable"><code>focusable()</code></a> reads it.</p>
+<h4 id="tabviewkeys"><code>TabView.keys</code><a class="anchor" href="#tabviewkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'ctrl+pagedown'</span><span class="p">:</span> <span class="n">NextTab</span><span class="p">,</span> <span class="s1">'ctrl+pageup'</span><span class="p">:</span> <span class="n">PreviousTab</span><span class="p">,</span> <span class="s1">'pagedown'</span><span class="p">:</span> <span class="n">NextTab</span><span class="p">,</span> <span class="s1">'...</span>
+</code></pre>
+<p>PgDn and PgUp too, where the control with the keyboard does not take
+them for itself -- a list pages, a number steps -- as Ctrl+ always do.</p>
+<h4 id="tabview__init__"><code>TabView.__init__()</code><a class="anchor" href="#tabview__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="tabviewkey_hints"><code>TabView.key_hints()</code><a class="anchor" href="#tabviewkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>Ctrl+PgUp/PgDn change pages, which a tab's title cannot say: its
+Alt+letter would be a page control's.  For the key bar, while the
+keyboard is anywhere in here.</p>
+<h4 id="tabviewmounted"><code>TabView.mounted()</code><a class="anchor" href="#tabviewmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="#tabviewremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="#tabviewadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="tabviewremove"><code>TabView.remove()</code><a class="anchor" href="#tabviewremove" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove</span><span class="p">(</span><span class="n">child</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetremove"><code>Widget.remove</code></a>:</em></p>
+<p>Detach <em>child</em>, unmounting it and everything under it first.</p>
+<h4 id="tabviewpage_of"><code>TabView.page_of()</code><a class="anchor" href="#tabviewpage_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">page_of</span><span class="p">(</span><span class="n">widget</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The page <em>widget</em> is on, or None if it is on none of them.</p>
+<h4 id="tabview_remember"><code>TabView._remember()</code><a class="anchor" href="#tabview_remember" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_remember</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Note the control on a page that has the keyboard: an effect on the
+application's focus, which only ever records.</p>
+<h4 id="tabviewadd"><code>TabView.add()</code><a class="anchor" href="#tabviewadd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="n">child</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Widget</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetadd"><code>Widget.add</code></a>:</em></p>
+<p>Add <em>child</em> to this widget and return it.</p>
+<p>A child added to a <em>mounted</em> widget is laid out and mounted at once.
+Without the layout it stays 0x0 until the next terminal resize, so a
+dialog opened at run time paints nothing at all, silently, unless
+every one of its sizes carries a binding.</p>
+<p>A tree still being assembled is left alone, because it has no size to
+cascade yet and <a href="../../../../navkit/application.html#applicationroot"><code>Application.root</code></a> lays the whole of it out when
+it is attached.  That also keeps the cascade where it was: <code>layout</code>
+hands the parent's size to every child that is not bound, so laying
+out earlier than this would overwrite a width a caller had just
+passed to the constructor.</p>
+<h4 id="tabviewpages"><code>TabView.pages</code><a class="anchor" href="#tabviewpages" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">pages</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Widget</span><span class="p">]</span>
+</code></pre>
+<p>The pages, in tab order.</p>
+<h4 id="tabviewindex_of"><code>TabView.index_of()</code><a class="anchor" href="#tabviewindex_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">index_of</span><span class="p">(</span><span class="n">page</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where <em>page</em> is among the pages.</p>
+<h4 id="tabviewselect"><code>TabView.select()</code><a class="anchor" href="#tabviewselect" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">select</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show page <em>index</em> alone, and give the keyboard to the page (see
+<a href="#tabviewenter_page"><code>enter_page()</code></a>) -- unless the strip has it, which keeps it: the
+next Tab goes on into the page.</p>
+<h4 id="tabviewenter_page"><code>TabView.enter_page()</code><a class="anchor" href="#tabviewenter_page" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">enter_page</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Give the keyboard to the current page: to the control that last
+had it there if it still can take it, else to its first.  False if
+the page has nothing to take it.</p>
+<h4 id="tabviewon_select_next"><code>TabView.on_select_next()</code><a class="anchor" href="#tabviewon_select_next" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_select_next</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SelectNext</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Tab from the strip goes into the page, where the keyboard last was
+on it.  Anywhere else -- or with nothing on the page to take it --
+Tab is the dialog's, and it passes on out.</p>
+<h4 id="tabviewon_key"><code>TabView.on_key()</code><a class="anchor" href="#tabviewon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>With the keyboard on the strip: the arrows step through the tabs,
+stopping at the ends, and Home and End go to them.</p>
+<h4 id="tabviewon_next_tab"><code>TabView.on_next_tab()</code><a class="anchor" href="#tabviewon_next_tab" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_next_tab</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">NextTab</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Show the next page.</p>
+<h4 id="tabviewon_previous_tab"><code>TabView.on_previous_tab()</code><a class="anchor" href="#tabviewon_previous_tab" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_previous_tab</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PreviousTab</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Show the previous page.</p>
+<h4 id="tabviewcaptions"><code>TabView.captions()</code><a class="anchor" href="#tabviewcaptions" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">captions</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every page's tab caption: its <code>title</code>, else its number.</p>
+<h4 id="tabview_width"><code>TabView._width()</code><a class="anchor" href="#tabview_width" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_width</span><span class="p">(</span><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>A tab's cells on top: its caption, a blank either side, two bars.</p>
+<h4 id="tabview_size"><code>TabView._size()</code><a class="anchor" href="#tabview_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_size</span><span class="p">(</span><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>A tab's cells along the strip: its width on top; simple, its
+caption between two blanks; down the left, a row.</p>
+<h4 id="tabview_sizes"><code>TabView._sizes()</code><a class="anchor" href="#tabview_sizes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_sizes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Each tab's cells along the strip.</p>
+<h4 id="tabview_framed"><code>TabView._framed()</code><a class="anchor" href="#tabview_framed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_framed</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether this strip's ends lie on its parent's frame.</p>
+<h4 id="tabview_offset"><code>TabView._offset()</code><a class="anchor" href="#tabview_offset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_offset</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where the strip's run begins: past the frame's column or row if
+its ends lie on one.</p>
+<h4 id="tabview_length"><code>TabView._length()</code><a class="anchor" href="#tabview_length" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_length</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The strip's cells along its run: the width on top, the height down
+the left -- less the frame's two columns or rows if it runs over them.</p>
+<h4 id="tabviewcolumn"><code>TabView.column</code><a class="anchor" href="#tabviewcolumn" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">column</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The left strip's width: a mark, a blank, the longest caption and a
+blank, but never more than <a href="#max_column"><code>MAX_COLUMN</code></a> -- a page needs the rest.</p>
+<h4 id="tabviewscrolls"><code>TabView.scrolls</code><a class="anchor" href="#tabviewscrolls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">scrolls</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the tabs are more than the strip holds.</p>
+<h4 id="tabview_start"><code>TabView._start()</code><a class="anchor" href="#tabview_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The first tab in view: <a href="#tabviewfirst"><code>first</code></a>, but never so far on that the
+strip would end short with tabs before it hidden.</p>
+<h4 id="tabviewtabs"><code>TabView.tabs()</code><a class="anchor" href="#tabviewtabs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tabs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>(at, index, caption)</code> for every tab in view, in order; <em>at</em> is
+its column on top, its row down the left.</p>
+<p>Only whole tabs are shown, past the first arrow while the strip
+scrolls; one tab bigger than all the room there is is shown cut
+rather than not at all.</p>
+<h4 id="tabviewcan_scroll"><code>TabView.can_scroll()</code><a class="anchor" href="#tabviewcan_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_scroll</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>Whether there are tabs out of sight before, and after.</p>
+<h4 id="tabviewscroll"><code>TabView.scroll()</code><a class="anchor" href="#tabviewscroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Move the strip <em>delta</em> tabs along, as a click on an arrow does.</p>
+<h4 id="tabview_reveal"><code>TabView._reveal()</code><a class="anchor" href="#tabview_reveal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reveal</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bring the current tab into view: an effect on the size, the side,
+the captions and <a href="#tabviewcurrent"><code>current</code></a>, which writes <a href="#tabviewfirst"><code>first</code></a>.</p>
+<h4 id="tabviewplan"><code>TabView.plan()</code><a class="anchor" href="#tabviewplan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plan</span><span class="p">(</span><span class="n">children</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Widget</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="n">Widget</span><span class="p">,</span> <span class="n">Rect</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="../../layout/layout/layout.html#layoutplan"><code>Layout.plan</code></a>:</em></p>
+<p>The rectangle each of <em>children</em> gets; the one thing a layout says.</p>
+<p><em>children</em> are the visible ones, in order.  A child left out of the
+answer is left alone.</p>
+<h4 id="tabviewin_strip"><code>TabView.in_strip()</code><a class="anchor" href="#tabviewin_strip" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">in_strip</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>x</em>, <em>y</em> is the strip's.  On top that is a tab's top, its
+caption, or its foot on the baseline, which is a page's first row as
+well; a page leaves that row empty, so a click there falls out to
+here.  Down the left it is the column of tabs and the rule beside it,
+but not the frame's rows: a click there is the frame's, to drag by.
+Simple, it is the captions and the rule under them.</p>
+<h4 id="tabviewtooltip_anchor"><code>TabView.tooltip_anchor()</code><a class="anchor" href="#tabviewtooltip_anchor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_anchor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The current page's tab, where the keyboard is while the tabs have it.</p>
+<h4 id="tabviewtab_at"><code>TabView.tab_at()</code><a class="anchor" href="#tabviewtab_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tab_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The index of the tab at <em>x</em>, <em>y</em>, or None.</p>
+<h4 id="tabview_on_arrow"><code>TabView._on_arrow()</code><a class="anchor" href="#tabview_on_arrow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_on_arrow</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>-1 over the arrow back, 1 over the one on, 0 elsewhere -- and over
+an arrow only while it is there.</p>
+<h4 id="tabviewtooltip_at"><code>TabView.tooltip_at()</code><a class="anchor" href="#tabviewtooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The tab's tooltip, its caption where cut, or which way an arrow goes.</p>
+<h4 id="tabviewon_mouse_click"><code>TabView.on_mouse_click()</code><a class="anchor" href="#tabviewon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h4 id="tabviewrender"><code>TabView.render()</code><a class="anchor" href="#tabviewrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../layout/layout/layout.html#layoutrender"><code>Layout.render</code></a>:</em></p>
+<p>Nothing: whatever is behind a layout shows between its children.</p>
+<h4 id="tabview_baseline"><code>TabView._baseline()</code><a class="anchor" href="#tabview_baseline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_baseline</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The line under the tabs the whole width -- into the frame's tees
+if it lies on one.</p>
+<h4 id="tabview_arrows"><code>TabView._arrows()</code><a class="anchor" href="#tabview_arrows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_arrows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The scrolling buttons at the terminal's glyph tier.</p>
+<h4 id="tabview_render_left"><code>TabView._render_left()</code><a class="anchor" href="#tabview_render_left" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_render_left</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A tab a row, a mark before the current one, and the rule beside
+them the whole height -- into the frame's tees if it lies on one.</p>
+<h4 id="tabview_render_simple"><code>TabView._render_simple()</code><a class="anchor" href="#tabview_render_simple" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_render_simple</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The captions side by side on the first row, the current one on
+its own background, and the rule under them on the page's first row.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="sides"><code>SIDES</code><a class="anchor" href="#sides" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SIDES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'top'</span><span class="p">,</span> <span class="s1">'left'</span><span class="p">,</span> <span class="s1">'simple'</span><span class="p">)</span>
+</code></pre>
+<p>Where the tabs go: in a row along the top, a column down the left, or a
+plain row of captions on top.</p>
+<h3 id="arrows"><code>ARROWS</code><a class="anchor" href="#arrows" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ARROWS</span> <span class="o">=</span> <span class="s1">'↑↓←→'</span>
+</code></pre>
+<p>The scrolling buttons, up, down, left and right in a scrollbar's order:
+arrows rather than a scrollbar's triangles, below Unicode its <code>^v&lt;&gt;</code>.</p>
+<h3 id="max_column"><code>MAX_COLUMN</code><a class="anchor" href="#max_column" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MAX_COLUMN</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>The widest the left column of tabs grows; a longer caption is cut.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../time_button/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/dialog/tab_view/tab_view.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

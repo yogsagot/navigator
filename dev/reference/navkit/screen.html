@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.screen - Navigator</title>
+<meta name="description" content="Source: navkit/screen.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/screen.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.screen</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html" aria-current="page">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.screen</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/screen.py" rel="noopener" class="external"><code>navkit/screen.py</code></a></p>
+<p>The screen buffer and the views widgets paint through.</p>
+<p>Widgets never write to the terminal.  They paint cells into a
+<a href="#surface"><code>Surface</code></a>, and once a frame is complete <a href="#render_diff"><code>render_diff()</code></a> compares
+the finished <a href="#screenbuffer"><code>ScreenBuffer</code></a> against the previously flushed one and
+emits only the escape sequences needed to turn one into the other.</p>
+<p>There are two kinds of surface.  <a href="#screenbuffer"><code>ScreenBuffer</code></a> owns a grid of cells;
+a <em>view</em> owns nothing and forwards to another surface, shifting coordinates
+and clipping to a rectangle.  A widget is handed a view of its own area, so
+it paints from <code>0, 0</code> in its own size and physically cannot draw outside
+itself -- no widget needs to know where on the screen it ended up, and none
+can scribble on its neighbours.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="surface"><code>Surface</code><a class="anchor" href="#surface" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Surface</span>
+</code></pre>
+<p>Somewhere a widget can paint, in its own coordinates.</p>
+<p>Subclasses provide <a href="#surfaceget"><code>get()</code></a>, <a href="#surfaceset_cell"><code>set_cell()</code></a> and <a href="#surfacefill"><code>fill()</code></a>; the
+rest is written in terms of those, so it works the same whether the cells
+are really there or the calls are being forwarded to a parent.</p>
+<p>All drawing clips silently against <code>width</code> x <code>height</code>, so a widget may
+paint at negative or oversized coordinates without checking first.</p>
+<h4 id="surfacewidth"><code>Surface.width</code><a class="anchor" href="#surfacewidth" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">width</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The area available, starting at <code>0, 0</code>.</p>
+<h4 id="surfaceheight"><code>Surface.height</code><a class="anchor" href="#surfaceheight" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">height</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="surfacertl"><code>Surface.rtl</code><a class="anchor" href="#surfacertl" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether what is painted here is shown mirrored, the whole screen
+flipped left for right as a right-to-left language reads it.  Text is
+laid out with that in mind (see <a href="#surfacedraw_runs"><code>draw_runs()</code></a>); everything else is
+painted as it would be left to right and mirrored with the screen.</p>
+<h4 id="surfaceget"><code>Surface.get()</code><a class="anchor" href="#surfaceget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Cell</span>
+</code></pre>
+<p>Return the cell at <em>x</em>, <em>y</em>, or a blank cell if out of bounds.</p>
+<h4 id="surfaceset_cell"><code>Surface.set_cell()</code><a class="anchor" href="#surfaceset_cell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_cell</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Paint a single character and return how many cells it consumed.</p>
+<h4 id="surfacefill"><code>Surface.fill()</code><a class="anchor" href="#surfacefill" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">' '</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fill a rectangle with <em>char</em>.</p>
+<h4 id="surfacetouches"><code>Surface.touches()</code><a class="anchor" href="#surfacetouches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">touches</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether painting the rectangle could change anything: False only
+through a <a href="#clip"><code>Clip</code></a> it lies wholly outside, which is how a frame
+repainting a few cells skips the widgets elsewhere.</p>
+<h4 id="surfaceorigin"><code>Surface.origin()</code><a class="anchor" href="#surfaceorigin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">origin</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>Where this surface's <code>0, 0</code> is on the screen.</p>
+<h4 id="surfaceview"><code>Surface.view()</code><a class="anchor" href="#surfaceview" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">view</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Surface</span>
+</code></pre>
+<p>A surface onto the <em>width</em> x <em>height</em> area at <em>x</em>, <em>y</em>.</p>
+<p>Painting through it is offset by <em>x</em>, <em>y</em> and clipped to the
+rectangle, so what the caller sees is a surface of its own.  Views
+nest: taking a view of a view intersects the two clips.  <em>rtl</em>
+overrides the direction a view inherits (see <a href="#surfacertl"><code>rtl</code></a>).</p>
+<h4 id="surfaceblit"><code>Surface.blit()</code><a class="anchor" href="#surfaceblit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blit</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Copy a rectangle of cells out of <em>source</em> and into <em>x</em>, <em>y</em> here.</p>
+<p>The generic implementation, written in terms of <a href="#surfaceget"><code>get()</code></a> and
+<a href="#surfaceset_cell"><code>set_cell()</code></a> so any surface has it; <a href="#screenbuffer"><code>ScreenBuffer</code></a> and
+<a href="#_view"><code>_View</code></a> override it with something that moves whole rows.</p>
+<p>Both edges of a copy can fall in the middle of a double-width
+character.  A cell whose owner was clipped away, and a wide character
+whose trailing half was, both become a blank -- the same bargain
+<a href="#screenbufferset_cell"><code>ScreenBuffer.set_cell()</code></a> makes at the edge of the screen.</p>
+<h4 id="surfacedraw_text"><code>Surface.draw_text()</code><a class="anchor" href="#surfacedraw_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">draw_text</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">,</span> <span class="n">max_width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Paint <em>text</em> starting at <em>x</em>, <em>y</em>; return the cells consumed.</p>
+<h4 id="surfacedraw_runs"><code>Surface.draw_runs()</code><a class="anchor" href="#surfacedraw_runs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">draw_runs</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">runs</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Style</span><span class="p">]],</span> <span class="n">max_width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Paint <em>runs</em>, one piece of text in several styles; return the cells used.</p>
+<p>One call rather than one per run, because the pieces are one string
+to whoever reads it: Hebrew or Arabic in it is ordered as a whole
+(<a href="bidi.html#layout"><code>navkit.bidi.layout()</code></a>), a highlighted letter keeps its style
+wherever its word puts it, and an Arabic letter joins its neighbour
+across the change of colour.  What does not fit in <em>max_width</em> is cut
+off the logical end -- the end a reader reaches last.</p>
+<p>On a right-to-left surface the cells are written in reverse, each
+glyph swapped through <a href="#flip"><code>FLIP</code></a>, so the screen's mirror shows them
+the right way round and the text ends up against the right-hand edge
+of where it was put, which is where right-to-left text starts.</p>
+<h4 id="surfaceplace_image"><code>Surface.place_image()</code><a class="anchor" href="#surfaceplace_image" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">place_image</span><span class="p">(</span><span class="n">picture</span><span class="p">:</span> <span class="n">Picture</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show <em>picture</em> with its top left at <em>x</em>, <em>y</em> (<a href="graphics.html"><code>navkit.graphics</code></a>).</p>
+<p>Its cells are filled with blanks in <em>style</em> -- what shows through a
+transparent picture, and what is left if it cannot be shown -- each
+stamped with the picture's id; the frame writes the picture over them
+once it is composed, if every stamp is still there then.  Painted over
+in part, or clipped by a view, it is not shown at all.</p>
+<h4 id="surface_register"><code>Surface._register()</code><a class="anchor" href="#surface_register" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_register</span><span class="p">(</span><span class="n">picture</span><span class="p">:</span> <span class="n">Picture</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record <em>picture</em> on the frame; nothing to do on a bare surface.</p>
+<h4 id="surfacemirror"><code>Surface.mirror()</code><a class="anchor" href="#surfacemirror" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mirror</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Reverse every row of this surface in place, glyphs through <a href="#flip"><code>FLIP</code></a>.</p>
+<p>A double-width character stays whole, its owner first.  What a whole
+right-to-left screen goes through on its way out, and what a widget
+that keeps left to right inside it (<code>Widget.mirrors</code>) goes through
+first, so the two cancel there.</p>
+<h4 id="surfacedraw_box"><code>Surface.draw_box()</code><a class="anchor" href="#surfacedraw_box" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">draw_box</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">charset</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">SINGLE_BOX</span><span class="p">,</span> <span class="n">fill</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Draw a box frame, optionally filling its interior with <em>fill</em>.</p>
+<p><em>charset</em> is the six characters themselves -- top-left, top-right,
+bottom-left, bottom-right, horizontal, vertical -- and not a name for
+them.  Which set a widget asks for is a question about the stylesheet
+and the terminal's font, and both are answered before this is called;
+see <a href="glyphs.html#charset"><code>navkit.glyphs.charset()</code></a>.</p>
+<h3 id="_view"><code>_View</code><a class="anchor" href="#_view" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_View</span><span class="p">(</span><span class="n">Surface</span><span class="p">)</span>
+</code></pre>
+<p>A shifted, clipped window onto another surface.</p>
+<p>It holds no cells of its own, so handing one to every widget on every
+frame costs an object and nothing else -- there is no second copy of the
+screen to composite afterwards.</p>
+<h4 id="_view__init__"><code>_View.__init__()</code><a class="anchor" href="#_view__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rtl</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<h4 id="_viewtouches"><code>_View.touches()</code><a class="anchor" href="#_viewtouches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">touches</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="#surfacetouches"><code>Surface.touches</code></a>:</em></p>
+<p>Whether painting the rectangle could change anything: False only
+through a <a href="#clip"><code>Clip</code></a> it lies wholly outside, which is how a frame
+repainting a few cells skips the widgets elsewhere.</p>
+<h4 id="_vieworigin"><code>_View.origin()</code><a class="anchor" href="#_vieworigin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">origin</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceorigin"><code>Surface.origin</code></a>:</em></p>
+<p>Where this surface's <code>0, 0</code> is on the screen.</p>
+<h4 id="_viewget"><code>_View.get()</code><a class="anchor" href="#_viewget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Cell</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceget"><code>Surface.get</code></a>:</em></p>
+<p>Return the cell at <em>x</em>, <em>y</em>, or a blank cell if out of bounds.</p>
+<h4 id="_viewset_cell"><code>_View.set_cell()</code><a class="anchor" href="#_viewset_cell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_cell</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceset_cell"><code>Surface.set_cell</code></a>:</em></p>
+<p>Paint a single character and return how many cells it consumed.</p>
+<h4 id="_viewfill"><code>_View.fill()</code><a class="anchor" href="#_viewfill" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">' '</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#surfacefill"><code>Surface.fill</code></a>:</em></p>
+<p>Fill a rectangle with <em>char</em>.</p>
+<h4 id="_viewblit"><code>_View.blit()</code><a class="anchor" href="#_viewblit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blit</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceblit"><code>Surface.blit</code></a>:</em></p>
+<p>Copy a rectangle of cells out of <em>source</em> and into <em>x</em>, <em>y</em> here.</p>
+<p>The generic implementation, written in terms of <a href="#_viewget"><code>get()</code></a> and
+<a href="#_viewset_cell"><code>set_cell()</code></a> so any surface has it; <a href="#screenbuffer"><code>ScreenBuffer</code></a> and
+<a href="#_view"><code>_View</code></a> override it with something that moves whole rows.</p>
+<p>Both edges of a copy can fall in the middle of a double-width
+character.  A cell whose owner was clipped away, and a wide character
+whose trailing half was, both become a blank -- the same bargain
+<a href="#screenbufferset_cell"><code>ScreenBuffer.set_cell()</code></a> makes at the edge of the screen.</p>
+<h3 id="clip"><code>Clip</code><a class="anchor" href="#clip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Clip</span><span class="p">(</span><span class="n">Surface</span><span class="p">)</span>
+</code></pre>
+<p><em>target</em> as it is, with painting kept inside one rectangle of it.</p>
+<p>What a frame that repaints a few cells paints through: it starts from the
+last frame's cells, and painting the whole tree through this changes only
+the rectangle -- while <a href="#cliptouches"><code>touches()</code></a> lets every widget wholly outside it
+be skipped, children and all.  Reading is not clipped: what lies outside
+is the last frame, still true.</p>
+<p>Where clipping could make a cell differ from painting the whole frame --
+a double-width character, or a copy, cut by the rectangle's edge, or a
+picture placed -- it paints nothing more and sets <code>spoiled</code>, and
+the frame is painted whole after all.</p>
+<h4 id="clip__init__"><code>Clip.__init__()</code><a class="anchor" href="#clip__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span>
+</code></pre>
+<h4 id="cliptouches"><code>Clip.touches()</code><a class="anchor" href="#cliptouches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">touches</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="#surfacetouches"><code>Surface.touches</code></a>:</em></p>
+<p>Whether painting the rectangle could change anything: False only
+through a <a href="#clip"><code>Clip</code></a> it lies wholly outside, which is how a frame
+repainting a few cells skips the widgets elsewhere.</p>
+<h4 id="clipget"><code>Clip.get()</code><a class="anchor" href="#clipget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Cell</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceget"><code>Surface.get</code></a>:</em></p>
+<p>Return the cell at <em>x</em>, <em>y</em>, or a blank cell if out of bounds.</p>
+<h4 id="clipset_cell"><code>Clip.set_cell()</code><a class="anchor" href="#clipset_cell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_cell</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceset_cell"><code>Surface.set_cell</code></a>:</em></p>
+<p>Paint a single character and return how many cells it consumed.</p>
+<h4 id="clipfill"><code>Clip.fill()</code><a class="anchor" href="#clipfill" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">' '</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#surfacefill"><code>Surface.fill</code></a>:</em></p>
+<p>Fill a rectangle with <em>char</em>.</p>
+<h4 id="clipblit"><code>Clip.blit()</code><a class="anchor" href="#clipblit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blit</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceblit"><code>Surface.blit</code></a>:</em></p>
+<p>Copy a rectangle of cells out of <em>source</em> and into <em>x</em>, <em>y</em> here.</p>
+<p>The generic implementation, written in terms of <a href="#clipget"><code>get()</code></a> and
+<a href="#clipset_cell"><code>set_cell()</code></a> so any surface has it; <a href="#screenbuffer"><code>ScreenBuffer</code></a> and
+<a href="#_view"><code>_View</code></a> override it with something that moves whole rows.</p>
+<p>Both edges of a copy can fall in the middle of a double-width
+character.  A cell whose owner was clipped away, and a wide character
+whose trailing half was, both become a blank -- the same bargain
+<a href="#screenbufferset_cell"><code>ScreenBuffer.set_cell()</code></a> makes at the edge of the screen.</p>
+<h3 id="screenbuffer"><code>ScreenBuffer</code><a class="anchor" href="#screenbuffer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScreenBuffer</span><span class="p">(</span><span class="n">Surface</span><span class="p">)</span>
+</code></pre>
+<p>A grid of cells: the surface a whole frame is composed in.</p>
+<h4 id="screenbuffer__init__"><code>ScreenBuffer.__init__()</code><a class="anchor" href="#screenbuffer__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span>
+</code></pre>
+<h4 id="screenbufferresize"><code>ScreenBuffer.resize()</code><a class="anchor" href="#screenbufferresize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resize</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Resize the buffer, discarding its contents.</p>
+<h4 id="screenbufferclear"><code>ScreenBuffer.clear()</code><a class="anchor" href="#screenbufferclear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fill the whole buffer with <em>char</em> in <em>style</em>.</p>
+<h4 id="screenbufferinvalidate"><code>ScreenBuffer.invalidate()</code><a class="anchor" href="#screenbufferinvalidate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">invalidate</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make the cells of a rectangle match nothing, so that a diff
+against this buffer writes them all again.</p>
+<h4 id="screenbufferget"><code>ScreenBuffer.get()</code><a class="anchor" href="#screenbufferget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Cell</span>
+</code></pre>
+<p>Return the cell at <em>x</em>, <em>y</em>, or a blank cell if out of bounds.</p>
+<h4 id="screenbufferset_cell"><code>ScreenBuffer.set_cell()</code><a class="anchor" href="#screenbufferset_cell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_cell</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Paint a single character and return how many cells it consumed.</p>
+<h4 id="screenbufferfill"><code>ScreenBuffer.fill()</code><a class="anchor" href="#screenbufferfill" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fill</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">' '</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="o">=</span><span class="n">DEFAULT_STYLE</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fill a rectangle with <em>char</em>.</p>
+<h4 id="screenbufferblit"><code>ScreenBuffer.blit()</code><a class="anchor" href="#screenbufferblit" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">blit</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_x</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">src_y</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="#surfaceblit"><code>Surface.blit</code></a>:</em></p>
+<p>Copy a rectangle of cells out of <em>source</em> and into <em>x</em>, <em>y</em> here.</p>
+<p>The generic implementation, written in terms of <a href="#screenbufferget"><code>get()</code></a> and
+<a href="#screenbufferset_cell"><code>set_cell()</code></a> so any surface has it; <a href="#screenbuffer"><code>ScreenBuffer</code></a> and
+<a href="#_view"><code>_View</code></a> override it with something that moves whole rows.</p>
+<p>Both edges of a copy can fall in the middle of a double-width
+character.  A cell whose owner was clipped away, and a wide character
+whose trailing half was, both become a blank -- the same bargain
+<a href="#screenbufferset_cell"><code>ScreenBuffer.set_cell()</code></a> makes at the edge of the screen.</p>
+<h4 id="screenbufferrestyle"><code>ScreenBuffer.restyle()</code><a class="anchor" href="#screenbufferrestyle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restyle</span><span class="p">(</span><span class="n">transform</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Style</span><span class="p">],</span> <span class="n">Style</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Replace every cell's style with <code>transform(style)</code>, keeping its character.</p>
+<p><em>transform</em> is called once per distinct style rather than once per
+cell, since a frame holds a few dozen styles over thousands of cells.
+Those are told apart by identity, not by value: hashing a style is a
+Python-level walk over its fields, and doing that for every cell was
+most of what this cost.  The entry keeps the style alive, so its id
+cannot be reused by a style made later in the same pass.</p>
+<h4 id="screenbuffermirrored"><code>ScreenBuffer.mirrored()</code><a class="anchor" href="#screenbuffermirrored" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mirrored</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">ScreenBuffer</span>
+</code></pre>
+<p>A copy of this buffer reversed left for right (<a href="#surfacemirror"><code>Surface.mirror()</code></a>).</p>
+<p>Done on the rows directly: it runs over the whole screen every frame
+of a right-to-left session.</p>
+<h4 id="screenbuffercopy_from"><code>ScreenBuffer.copy_from()</code><a class="anchor" href="#screenbuffercopy_from" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_from</span><span class="p">(</span><span class="n">other</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Make this buffer an independent copy of <em>other</em>.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="char_width"><code>char_width()</code><a class="anchor" href="#char_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">char_width</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Return how many terminal cells <em>char</em> occupies (0, 1 or 2).</p>
+<p>A cell may hold a base and the marks combined onto it (<code>◌́</code>), which
+measures as its base does.</p>
+<h3 id="_regional"><code>_regional()</code><a class="anchor" href="#_regional" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_regional</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>char</em> is a Regional Indicator letter, half of a flag.</p>
+<h3 id="is_flag"><code>is_flag()</code><a class="anchor" href="#is_flag" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_flag</span><span class="p">(</span><span class="n">cell</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>cell</em> is a flag: two Regional Indicators, <code>🇱🇻</code>.</p>
+<p>Each half measures one cell, but a terminal that knows the pair draws
+one emoji two cells wide over both.  So the pair is kept in one cell,
+the way a wide character is, and a diff can never rewrite half of it
+and leave the other half drawn as a letter.</p>
+<h3 id="_fitting"><code>_fitting()</code><a class="anchor" href="#_fitting" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fitting</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>How much of <em>text</em>, from the start, fits in <em>limit</em> cells: whole
+cells, a letter never parted from the marks on it.</p>
+<h3 id="_blit_bounds"><code>_blit_bounds()</code><a class="anchor" href="#_blit_bounds" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blit_bounds</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="n">Surface</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">src_x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">src_y</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The source-relative rectangle a blit actually has to walk.</p>
+<p>Clipped against both surfaces at once, so neither the loop nor the row
+copy below it ever visits a cell that one of the two would throw away.</p>
+<h3 id="for_words"><code>for_words()</code><a class="anchor" href="#for_words" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">for_words</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScreenBuffer</span>
+</code></pre>
+<p><em>buffer</em> as kitty must be sent it (<code>TerminalInfo.bidi</code> <code>&quot;words&quot;</code>).</p>
+<p>kitty draws some glyphs reversed, whatever order they arrive in, while
+each cell keeps its own colours.  A run of cells -- unbroken by a space, a
+box-drawing or block character, or a change of weight or slant; a change
+of colour does not break one -- that starts with an Arabic letter is
+drawn reversed to its end, brackets mirrored, Latin and digits after the
+Arabic included.  Hebrew is reversed a stretch of Hebrew letters at a
+time, whatever is around it.  Navigator has already put every glyph where
+it belongs (<a href="bidi.html"><code>navkit.bidi</code></a>), so those glyphs are sent reversed,
+each cell's style left where it is, for kitty to put back.  Found by
+writing runs to kitty and reading back what it drew; nothing documents it.</p>
+<h3 id="_reverse_glyphs"><code>_reverse_glyphs()</code><a class="anchor" href="#_reverse_glyphs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reverse_glyphs</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Cell</span><span class="p">],</span> <span class="n">start</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">end</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Reverse the glyphs of <em>row</em> from <em>start</em> to <em>end</em>, mirrored, keeping its styles.</p>
+<h3 id="render_diff"><code>render_diff()</code><a class="anchor" href="#render_diff" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render_diff</span><span class="p">(</span><span class="n">previous</span><span class="p">:</span> <span class="n">ScreenBuffer</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">current</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Return the escape sequences turning <em>previous</em> into <em>current</em>.</p>
+<p>Passing <code>None</code> -- or a buffer of a different size, as happens right after
+a resize -- forces a full repaint.</p>
+<p><em>info</em> is where a colour the terminal cannot name is quantised to one it
+can: this is the last place a <a href="style.html#style"><code>Style</code></a> exists before it
+becomes bytes, so it is the only place that decision belongs.  <code>None</code>
+means emit what the styles say, which is what a caller rendering to a
+string rather than to a tty wants.</p>
+<p>Most frames change a handful of rows, so each row is first compared whole:
+one list comparison in C rules out a row that nobody touched, and only the
+survivors are walked cell by cell.  On a large terminal that is the
+difference between the diff costing more than the render and costing
+almost nothing.</p>
+<h3 id="hyperlink"><code>hyperlink()</code><a class="anchor" href="#hyperlink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hyperlink</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>OSC 8: the cells written next link to <em>url</em>, or to nothing.</p>
+<p>The URL is written as given apart from the control characters, which
+would end the sequence early and leave the rest of it on the screen.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="single_box"><code>SINGLE_BOX</code><a class="anchor" href="#single_box" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SINGLE_BOX</span> <span class="o">=</span> <span class="n">glyphs</span><span class="o">.</span><span class="n">SINGLE_BOX</span>
+</code></pre>
+<p>Re-exported so that a caller already holding a <code>Surface</code> need not reach
+for another module to name the commonest two.  They live in
+<a href="glyphs.html"><code>navkit.glyphs</code></a> with the rest of the vocabulary, because deciding
+<em>which</em> set to draw is a question about the terminal and this module is
+deliberately innocent of those.</p>
+<h3 id="double_box"><code>DOUBLE_BOX</code><a class="anchor" href="#double_box" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DOUBLE_BOX</span> <span class="o">=</span> <span class="n">glyphs</span><span class="o">.</span><span class="n">DOUBLE_BOX</span>
+</code></pre>
+<h3 id="_flip_pairs"><code>_FLIP_PAIRS</code><a class="anchor" href="#_flip_pairs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_FLIP_PAIRS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'┌┐'</span><span class="p">,</span> <span class="s1">'└┘'</span><span class="p">,</span> <span class="s1">'├┤'</span><span class="p">,</span> <span class="s1">'╔╗'</span><span class="p">,</span> <span class="s1">'╚╝'</span><span class="p">,</span> <span class="s1">'╠╣'</span><span class="p">,</span> <span class="s1">'╒╕'</span><span class="p">,</span> <span class="s1">'╘╛'</span><span class="p">,</span> <span class="s1">'╓╖'</span><span class="p">,</span> <span class="s1">'╙╜'</span><span class="p">,</span> <span class="s1">'╞╡'</span><span class="p">,</span> <span class="s1">'╟╢'</span><span class="p">,</span> <span class="s1">'╭╮'</span><span class="o">...</span>
+</code></pre>
+<p>What a right-to-left screen draws in place of each character when it is
+mirrored: corners and junctions, half blocks, pointers and arrows, brackets.
+An involution, which is what <a href="#surfacedraw_runs"><code>Surface.draw_runs()</code></a> relies on -- text it
+writes on a right-to-left surface is swapped through this beforehand, so
+that the mirror puts it back, while a frame drawn cell by cell is mirrored.</p>
+<h3 id="flip"><code>FLIP</code><a class="anchor" href="#flip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FLIP</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="reactive.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="style.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/screen.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

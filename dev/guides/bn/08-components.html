@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>কম্পোনেন্ট - Navigator</title>
+<meta name="description" content="একটি কম্পোনেন্ট হলো একটি উইজেট ক্লাস, যা মার্কআপে, Python-এ বা দুটিতেই লেখা। এই পাতায় আছে অংশ দুটি কীভাবে মেলে, ফাইলগুলো কোথায় থাকে এবং কীভাবে সেগুলো বিল্ড করতে হয়।">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/bn/08-components.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/08-components.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/08-components.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/08-components.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/08-components.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/08-components.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/08-components.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/08-components.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/08-components.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/08-components.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/08-components.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/08-components.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/08-components.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/08-components.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/08-components.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/08-components.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/08-components.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/08-components.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/08-components.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/08-components.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/08-components.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/08-components.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/08-components.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/08-components.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/08-components.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/08-components.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/08-components.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/08-components.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/08-components.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/08-components.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/08-components.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/08-components.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/08-components.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/08-components.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/08-components.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/08-components.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/08-components.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/08-components.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/08-components.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/08-components.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/08-components.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/08-components.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/08-components.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/08-components.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/08-components.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/08-components.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/08-components.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/08-components.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/08-components.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/08-components.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/08-components.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/08-components.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/08-components.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/08-components.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/08-components.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/08-components.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/08-components.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/08-components.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/08-components.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/08-components.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/08-components.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/08-components.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/08-components.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/08-components.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">কম্পোনেন্ট</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../bn/index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../en/08-components.html" lang="en">English</a></li>
+<li><a href="../lv/08-components.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/08-components.html" lang="ru">Русский</a></li>
+<li><a href="../he/08-components.html" lang="he">עברית</a></li>
+<li><a href="../ar/08-components.html" lang="ar">العربية</a></li>
+<li><a href="../ja/08-components.html" lang="ja">日本語</a></li>
+<li><a href="../zh/08-components.html" lang="zh">中文</a></li>
+<li><a href="../de/08-components.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/08-components.html" lang="fr">Français</a></li>
+<li><a href="../es/08-components.html" lang="es">Español</a></li>
+<li><a href="../pt/08-components.html" lang="pt">Português</a></li>
+<li><a href="../it/08-components.html" lang="it">Italiano</a></li>
+<li><a href="../ko/08-components.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/08-components.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/08-components.html" lang="uk">Українська</a></li>
+<li><a href="../pl/08-components.html" lang="pl">Polski</a></li>
+<li><a href="../tr/08-components.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/08-components.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/08-components.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/08-components.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/08-components.html" lang="th">ไทย</a></li>
+<li><a href="../hi/08-components.html" lang="hi">हिन्दी</a></li>
+<li><a href="08-components.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../fa/08-components.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/08-components.html" lang="ur">اردو</a></li>
+<li><a href="../cs/08-components.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/08-components.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/08-components.html" lang="ro">Română</a></li>
+<li><a href="../hu/08-components.html" lang="hu">Magyar</a></li>
+<li><a href="../el/08-components.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/08-components.html" lang="da">Dansk</a></li>
+<li><a href="../fi/08-components.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/08-components.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/08-components.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/08-components.html" lang="bg">Български</a></li>
+<li><a href="../hr/08-components.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/08-components.html" lang="sr">Српски</a></li>
+<li><a href="../sl/08-components.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/08-components.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/08-components.html" lang="et">Eesti</a></li>
+<li><a href="../ca/08-components.html" lang="ca">Català</a></li>
+<li><a href="../ms/08-components.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/08-components.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/08-components.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/08-components.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/08-components.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/08-components.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/08-components.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/08-components.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/08-components.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/08-components.html" lang="gl">Galego</a></li>
+<li><a href="../eu/08-components.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/08-components.html" lang="sq">Shqip</a></li>
+<li><a href="../is/08-components.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/08-components.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/08-components.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/08-components.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/08-components.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/08-components.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/08-components.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/08-components.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/08-components.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/08-components.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">ডেভেলপারদের জন্য</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">প্রোগ্রামিং গাইড</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">সংক্ষিপ্ত পরিচিতি</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">ইভেন্ট লুপ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">রিঅ্যাক্টিভ মান</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">ইভেন্ট, কমান্ড ও কী</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">স্টাইলশিট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml ভাষা</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html" aria-current="page">কম্পোনেন্ট</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B">ফাইলগুলো</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%82%E0%A6%B6">দুটি অংশ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%A1%E0%A6%BF%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0%E0%A6%BF-%E0%A6%93-__init__py">ডিরেক্টরি ও __init__.py</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%A1-%E0%A6%95%E0%A6%B0%E0%A6%BE">বিল্ড করা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AD-%E0%A6%95%E0%A6%B0%E0%A6%BE">একটি কম্পোনেন্ট থেকে ডিরাইভ করা</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%A6%B6%E0%A7%81%E0%A6%A7%E0%A7%81-python-%E0%A6%8F%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F">শুধু Python-এর কম্পোনেন্ট</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%BE">একটি বড় ক্লাসকে মিক্সিনে ভাগ করা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">ডায়ালগ ও কন্ট্রোল</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">উইন্ডো ও মেনু</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python থেকে উইজেট</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">ডেটাবেস</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">অনুবাদ ও ডান থেকে বাঁয়ে লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator-এর ভেতরে</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">প্লাগইন লেখা</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">টেস্টিং</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">লাইব্রেরি রেফারেন্স</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">কম্পোনেন্ট</h1>
+<article>
+<p>একটি কম্পোনেন্ট হলো একটি উইজেট ক্লাস, যা মার্কআপে, Python-এ বা দুটিতেই লেখা। এই পাতায় আছে অংশ দুটি কীভাবে মেলে, ফাইলগুলো কোথায় থাকে এবং কীভাবে সেগুলো বিল্ড করতে হয়।</p>
+<h2 id="ফাইলগুলো">ফাইলগুলো<a class="anchor" href="#%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B" aria-hidden="true">§</a></h2>
+<p><code>navml/widgets/dialog/label/</code>-এ দুটি অংশসহ একটি কম্পোনেন্ট আছে:</p>
+<pre class="code" dir="ltr"><code>label/
+    __init__.py      re-exports Label
+    label.nml        the markup half: declarations and children
+    label.py         the hand-written half: painting, methods, handlers
+    label_nml.py     generated from label.nml -- never edit
+    label.pyi        generated type stub -- never edit
+</code></pre>
+<p><code>from navml.widgets.dialog.label import Label</code> মেশানো ক্লাসটি দেয়। ইমপোর্টের সময় জেনারেট করা ক্লাসটি হাতে লেখা ক্লাসের বেস হয়ে যায়, তাই <code>label.py</code> মার্কআপের ঘোষণা করা প্রতিটি প্রপার্টি ও চাইল্ড দেখতে পায়।</p>
+<p>যে কম্পোনেন্টটি ইমপোর্ট করে, তার কাছে তিনটি রূপই বিনিময়যোগ্য:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>রূপ</th>
+<th>উদাহরণ</th>
+<th>কখন</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>শুধু মার্কআপ</td>
+<td><a href="../../reference/navml/widgets/dialog/field/field.html#field"><code>Field</code></a></td>
+<td>এটি শুধু ঘোষণা করে ও চাইল্ড বসায়</td>
+</tr>
+<tr>
+<td>শুধু Python</td>
+<td><a href="../../reference/navml/widgets/dialog/check_boxes/check_boxes.html#checkboxes"><code>CheckBoxes</code></a></td>
+<td>এটি এমন কিছু ঘোষণা করে না যা মার্কআপ আরও ভালো বলত</td>
+</tr>
+<tr>
+<td>দুটিই</td>
+<td><a href="../../reference/navml/widgets/dialog/label/label.html#label"><code>Label</code></a>, <a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialog"><code>Dialog</code></a></td>
+<td>এর চাইল্ড আছে <em>এবং</em> এটি আঁকে, অথবা এর মেথড দরকার</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="দুটি-অংশ">দুটি অংশ<a class="anchor" href="#%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%82%E0%A6%B6" aria-hidden="true">§</a></h2>
+<p>মার্কআপ অংশ:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">Control</span>
+
+<span class="cs">#: A caption that belongs to the control beside it.</span>
+<span class="nc">Label</span><span class="p">(</span><span class="nc">Control</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The caption, with one ``~A~`` run marking the letter that reaches it.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">text</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="cs">#: ``left``, ``center`` or ``right``.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">align</span><span class="p">:</span><span class="w"> </span><span class="s2">"left"</span>
+</code></pre>
+<p>হাতে লেখা অংশ মার্কআপের মতো একই ক্লাস ও একই বেসের নাম দেয়, কখনো জেনারেট করা ক্লাসের নয়:</p>
+<pre class="code" dir="ltr"><code><span class="c1"># label.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">Control</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Label</span><span class="p">(</span><span class="n">Control</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A caption that belongs to the control beside it."""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>হাতে লেখা <code>__init__</code> প্রথমে <code>super().__init__(**kwargs)</code> ডাকে; এর পরে <code>id</code> থাকা প্রতিটি চাইল্ড বিদ্যমান থাকে।</li>
+<li>একটি কম্পোনেন্টের ঘোষিত প্রপার্টিগুলো কীওয়ার্ড আর্গুমেন্ট হিসেবে আসে: <code>Label(text=&quot;~N~ame&quot;, link=entry)</code>। অজানা কীওয়ার্ড এরর তোলে।</li>
+<li><a href="../../reference/navml/component.html#componentbuilt"><code>Component.built()</code></a> চলে যখন পুরো ট্রি, ডিরাইভ করা ডকুমেন্টের চাইল্ডসহ, তৈরি হয়ে যায়। এমন কাজের জন্য এটি ওভাররাইড করুন যার প্রতিটি চাইল্ড দরকার, কিন্তু অ্যাপ্লিকেশন দরকার নেই।</li>
+<li>মার্কআপের এক্সপ্রেশন যে প্রপার্টি পড়ে, তা মার্কআপে (<code>property</code>) ঘোষণা করতে হবে, শুধু Python-এ নয়।</li>
+</ul>
+<h2 id="ডিরেক্টরি-ও-__init__py">ডিরেক্টরি ও <code>__init__.py</code><a class="anchor" href="#%E0%A6%A1%E0%A6%BF%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0%E0%A6%BF-%E0%A6%93-__init__py" aria-hidden="true">§</a></h2>
+<p>প্রতিটি কম্পোনেন্ট তার মডিউলের নামে একটি ডিরেক্টরি পায়, এবং ফাইলগুলো সেই নাম পুনরাবৃত্তি করে। ডিরেক্টরির <code>__init__.py</code> ক্লাসটিকে রি-এক্সপোর্ট করে:</p>
+<pre class="code" dir="ltr"><code><span class="sd">"""The ``Label`` component."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Label"</span><span class="p">]</span>
+</code></pre>
+<p>কম্পোনেন্টের একটি প্যাকেজ নিজের <code>__init__.py</code>-তে একবার নিজেকে রেজিস্টার করে, যাতে ইমপোর্টের সময় তার মার্কআপ খুঁজে পাওয়া যায়:</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">navml</span>
+
+<span class="n">navml</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="vm">__name__</span><span class="p">)</span>
+</code></pre>
+<p>কম্পোনেন্টগুলো গ্রুপে রাখা হয় (<code>navml/widgets/dialog/</code>, <code>navml/widgets/menu/</code>, <code>navigator/widgets/manager/</code>)। একটি গ্রুপের <code>__init__.py</code>-তে একটি ডকস্ট্রিং থাকে, আর কিছু নয়: একটি কম্পোনেন্ট ইমপোর্ট করলে তার প্রতিবেশীরা ইমপোর্ট হওয়া চলবে না, কারণ একটি ডকুমেন্ট বিল্ড করলে সেটি যে কম্পোনেন্টগুলো ব্যবহার করে সেগুলো ইমপোর্ট হয়।</p>
+<h2 id="বিল্ড-করা">বিল্ড করা<a class="anchor" href="#%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%A1-%E0%A6%95%E0%A6%B0%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>যেকোনো <code>.nml</code> সম্পাদনার পরে আবার জেনারেট করুন। মার্কআপ থাকা প্রতিটি প্যাকেজের নাম দিন:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>--check<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+</code></pre>
+<p><code>--check</code> কিছুই লেখে না এবং কোনো জেনারেট করা ফাইল তার মার্কআপের সঙ্গে আর না মিললে 1 দিয়ে বেরিয়ে যায়। <code>.pyi</code> স্টাব হাতে লেখা অংশের মেথড ও ইমপোর্টও কপি করে, তাই একটি কম্পোনেন্টের <code>.py</code> (বা তার কোনো মিক্সিন) সম্পাদনা করলেও এটি পুরোনো হয়ে যেতে পারে: সেটির পরেও আবার বিল্ড করুন।</p>
+<ul>
+<li>জেনারেট করা ফাইল <code># navml: generated</code> দিয়ে শুরু হয়, এবং শুধু সেই লাইনটি থাকলেই সেটি ওভাররাইট করা হয়।</li>
+<li><code>*_nml.py</code> বা <code>.pyi</code> কখনো হাতে সম্পাদনা করবেন না; পরের বিল্ড সেগুলো প্রতিস্থাপন করে।</li>
+<li>শুধু <code>python -m navml build</code> কেবল ইনস্টল করা <code>navml</code> প্যাকেজটি বিল্ড করে।</li>
+</ul>
+<p>একই বিল্ড একটি ফাংশনও, <a href="../../reference/navml/build.html#build"><code>navml.build.build()</code></a>। এটি একটি অস্থায়ী প্যাকেজে একটি কম্পোনেন্ট বিল্ড করে এবং সেটি ব্যবহার করে:</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">importlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">textwrap</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.build</span><span class="w"> </span><span class="kn">import</span> <span class="n">build</span>
+
+<span class="n">package</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"greeting"</span><span class="p">)</span>
+<span class="n">component</span> <span class="o">=</span> <span class="n">package</span> <span class="o">/</span> <span class="s2">"greeter"</span>
+<span class="n">component</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"import navml</span><span class="se">\n</span><span class="s2">navml.register(__name__)</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"from greeting.greeter.greeter import Greeter</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"greeter.nml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">textwrap</span><span class="o">.</span><span class="n">dedent</span><span class="p">(</span><span class="s2">"""</span><span class="se">\</span>
+<span class="s2">    from navml.widgets.dialog.static_text import StaticText</span>
+
+<span class="s2">    Greeter:</span>
+<span class="s2">        property who: "world"</span>
+
+<span class="s2">        StaticText:</span>
+<span class="s2">            id: line</span>
+<span class="s2">            width: parent.width</span>
+<span class="s2">            text: "Hello, " + root.who</span>
+<span class="s2">"""</span><span class="p">))</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"greeter.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">textwrap</span><span class="o">.</span><span class="n">dedent</span><span class="p">(</span><span class="s2">"""</span><span class="se">\</span>
+<span class="s2">    from navkit.widget import Widget</span>
+
+
+<span class="s2">    class Greeter(Widget):</span>
+<span class="s2">        def shout(self) -&gt; str:</span>
+<span class="s2">            return self.line.text.upper()</span>
+<span class="s2">"""</span><span class="p">))</span>
+
+<span class="n">report</span> <span class="o">=</span> <span class="n">build</span><span class="p">([</span><span class="n">package</span><span class="p">])</span>
+<span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">report</span><span class="o">.</span><span class="n">written</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"greeter.pyi"</span><span class="p">,</span> <span class="s2">"greeter_nml.py"</span><span class="p">]</span>
+
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">greeting.greeter</span><span class="w"> </span><span class="kn">import</span> <span class="n">Greeter</span>
+
+    <span class="n">greeter</span> <span class="o">=</span> <span class="n">Greeter</span><span class="p">(</span><span class="n">who</span><span class="o">=</span><span class="s2">"Ada"</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">greeter</span><span class="o">.</span><span class="n">line</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"Hello, Ada"</span>
+    <span class="n">greeter</span><span class="o">.</span><span class="n">who</span> <span class="o">=</span> <span class="s2">"Grace"</span>
+    <span class="k">assert</span> <span class="n">greeter</span><span class="o">.</span><span class="n">shout</span><span class="p">()</span> <span class="o">==</span> <span class="s2">"HELLO, GRACE"</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">"."</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">[</span><span class="n">m</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span> <span class="k">if</span> <span class="n">m</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"greeting"</span><span class="p">)]:</span>
+        <span class="k">del</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+    <span class="n">importlib</span><span class="o">.</span><span class="n">invalidate_caches</span><span class="p">()</span>
+</code></pre>
+<h2 id="একটি-কম্পোনেন্ট-থেকে-ডিরাইভ-করা">একটি কম্পোনেন্ট থেকে ডিরাইভ করা<a class="anchor" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AD-%E0%A6%95%E0%A6%B0%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>একটি ডকুমেন্ট অন্য একটি কম্পোনেন্ট থেকে যেকোনো ক্লাসের মতোই ডিরাইভ করে। এর নিজের চাইল্ডগুলো বেসের চাইল্ডদের পরে তৈরি হয়, এবং এর প্রপার্টি লাইনগুলো বেসের ঘোষণা করা জিনিস সেট করে:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: F7: make a directory.</span>
+<span class="nc">MkdirDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Make directory"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~D~irectory name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span>
+<span class="w">        </span><span class="na">history_id</span><span class="p">:</span><span class="w"> </span><span class="s2">"mkdir"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># mkdir_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MkdirDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="kc">None</span>
+</code></pre>
+<p><code>modal_width: 52</code> এমন একটি প্রপার্টি অ্যাসাইন করে যা থেকে বেস তার জ্যামিতি বাইন্ড করে। এর বদলে <code>width: 52</code> লিখলে বেসের বাইন্ডিংয়ের ওপর মান অ্যাসাইন হতো এবং এরর উঠত।</p>
+<h2 id="শুধু-python-এর-কম্পোনেন্ট">শুধু Python-এর কম্পোনেন্ট<a class="anchor" href="#%E0%A6%B6%E0%A7%81%E0%A6%A7%E0%A7%81-python-%E0%A6%8F%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F" aria-hidden="true">§</a></h2>
+<p>মার্কআপ ছাড়া একটি কম্পোনেন্ট হলো একটি কম্পোনেন্ট ডিরেক্টরিতে একটি সাধারণ ক্লাস, একই <code>__init__.py</code>-সহ। এটি যেকোনো <code>Widget</code>-এর মতোই কীওয়ার্ড আর্গুমেন্ট নেয়:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Meter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A bar as wide as *value* out of *total*."""</span>
+
+    <span class="n">value</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="mi">1</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">filled</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">//</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">total</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"#"</span> <span class="o">*</span> <span class="n">filled</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<h2 id="একটি-বড়-ক্লাসকে-মিক্সিনে-ভাগ-করা">একটি বড় ক্লাসকে মিক্সিনে ভাগ করা<a class="anchor" href="#%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>একটি ফাইলের জন্য খুব বড় হাতে লেখা অংশ ফিচার অনুযায়ী কম্পোনেন্ট ডিরেক্টরিতে <a href="../../reference/navkit/widget.html#mixin"><code>Mixin</code></a> মডিউলে ভাগ করা হয়। প্রতিটিতে শুধু মেথড থাকে; অবস্থা, <code>keys</code> ও <code>checks</code> ক্লাসেই থাকে।</p>
+<pre class="code" dir="ltr"><code>manager/manager/
+    manager.nml
+    manager.py         class Manager(Copying, Views, Window)
+    copying.py         class Copying(_Base)
+    views.py           class Views(_Base)
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># copying.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">TYPE_CHECKING</span>
+
+<span class="k">if</span> <span class="n">TYPE_CHECKING</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager</span><span class="w"> </span><span class="kn">import</span> <span class="n">Manager</span> <span class="k">as</span> <span class="n">_Base</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Mixin</span> <span class="k">as</span> <span class="n">_Base</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Copying</span><span class="p">(</span><span class="n">_Base</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_copy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">copy_files</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">copy_files</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># manager.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager.copying</span><span class="w"> </span><span class="kn">import</span> <span class="n">Copying</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager.views</span><span class="w"> </span><span class="kn">import</span> <span class="n">Views</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Manager</span><span class="p">(</span><span class="n">Copying</span><span class="p">,</span> <span class="n">Views</span><span class="p">,</span> <span class="n">Window</span><span class="p">):</span>
+    <span class="o">...</span>
+</code></pre>
+<ul>
+<li>বেসগুলোর মধ্যে মিক্সিনগুলো প্রথমে আসে; মার্কআপের বেস আসে সবার শেষে।</li>
+<li>একটি মিক্সিন <code>keys</code>, <code>checks</code>, <code>enables</code> বা কোনো <code>reactive</code>/<code>computed</code> ঘোষণা করতে পারে না; ইমপোর্টের সময় তা বাতিল হয়।</li>
+<li>প্রতিটি <code>on_*</code> মেথড <code>async def</code>, মিক্সিনে যেমন, অন্য সব জায়গাতেও তেমন।</li>
+<li>কয়েকটি মিক্সিনের ভাগ করা হেল্পার একটি পাশের মডিউলে (<code>helpers.py</code>) যায়, ক্লাসের <code>.py</code>-তে নয়, যা একটি ইমপোর্ট চক্র তৈরি করত।</li>
+<li>ভাগ করা শুধু-Python ক্লাস (কোনো <code>.nml</code> নেই) একটি জেনারেট করা <code>&lt;stem&gt;_surface.pyi</code> পায়, যা তার মিক্সিনগুলো <code>TYPE_CHECKING</code>-এর অধীনে <code>_Base</code> হিসেবে ইমপোর্ট করে; <code>navml build</code> এটি লেখে।</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../bn/index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="07-nml-syntax.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="09-dialogs-and-controls.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/bn/08-components.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

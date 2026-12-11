@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.widgets.tab_strip.tab_strip - Navigator</title>
+<meta name="description" content="Source: navml/widgets/tab_strip/tab_strip.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/widgets/tab_strip/tab_strip.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.widgets.tab_strip.tab_strip</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../desktop/index.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../dialog/index.html">dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../layout/index.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../menu/index.html">menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../option_strip/index.html">option_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../progress_bar/index.html">progress_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spacer/index.html">spacer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../spinner/index.html">spinner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="tab_strip.html" aria-current="page">tab_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../timer/index.html">timer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../toast/index.html">toast</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window/index.html">window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_list/index.html">window_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../window_manager/index.html">window_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../window_strip/index.html">window_strip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.widgets.tab_strip.tab_strip</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/widgets/tab_strip/tab_strip.py" rel="noopener" class="external"><code>navml/widgets/tab_strip/tab_strip.py</code></a></p>
+<p>A row of tabs, one a document, each with its own close mark -- a component in Python alone.</p>
+<p>Not Turbo Vision's or DOS Navigator's, which had neither tabs nor more than a
+file a window: what a project's editor window (the projects plugin's <code>ProjectWindow</code>) shows above
+its text.  <a href="../dialog/tab_view/tab_view.html#tabview"><code>TabView</code></a> is a dialog's pages
+and owns them; this owns nothing but its captions, and says what the mouse
+asked for as events, for the window to act on:</p>
+<ul>
+<li>a left press on a tab makes it current (<a href="#tabselected"><code>TabSelected</code></a>), and dragging
+it past half a neighbour swaps the two (<a href="#tabmoved"><code>TabMoved</code></a>), as long as the
+button is held;</li>
+<li>a click on a tab's close mark (<code>×</code>, <code>x</code> in ASCII) asks to close it
+(<a href="#tabclosing"><code>TabClosing</code></a>) -- asks, because the window may have a question first;</li>
+<li>a right click opens a menu of <em>Close</em>, <em>Close all</em> and <em>Close all but this</em>,
+which run <a href="commands.html#closetab"><code>CloseTab</code></a>, <a href="commands.html#closealltabs"><code>CloseAllTabs</code></a> and <a href="commands.html#closeothertabs"><code>CloseOtherTabs</code></a>
+from the strip outward;</li>
+<li>the wheel, and a click on an arrow, scroll a row too long for its width.</li>
+</ul>
+<p>A tab is <code>name ×</code>; an unsaved one (<a href="#tabitemmarked"><code>TabItem.marked</code></a>) puts the
+editor's <code>☼</code> (<code>*</code> in ASCII) before the name.  The row is painted in one
+<a href="../../../navkit/screen.html#surfacedraw_runs"><code>draw_runs()</code></a> call, so Hebrew or Arabic in a name
+is laid out with the rest, and the whole row mirrors on a mirrored screen.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="tabitem"><code>TabItem</code><a class="anchor" href="#tabitem" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabItem</span>
+</code></pre>
+<p>One tab: its caption, whether it is marked unsaved, and its tooltip.</p>
+<h4 id="tabitemcaption"><code>TabItem.caption</code><a class="anchor" href="#tabitemcaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="tabitemmarked"><code>TabItem.marked</code><a class="anchor" href="#tabitemmarked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">marked</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="tabitemtooltip"><code>TabItem.tooltip</code><a class="anchor" href="#tabitemtooltip" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tooltip</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="tabselected"><code>TabSelected</code><a class="anchor" href="#tabselected" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabSelected</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A tab was clicked: it is to be the current one.  Reaches <code>on_tab_selected</code>.</p>
+<h4 id="tabselectedindex"><code>TabSelected.index</code><a class="anchor" href="#tabselectedindex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">index</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="tabclosing"><code>TabClosing</code><a class="anchor" href="#tabclosing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabClosing</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A tab's close mark was clicked.  Reaches <code>on_tab_closing</code>.</p>
+<h4 id="tabclosingindex"><code>TabClosing.index</code><a class="anchor" href="#tabclosingindex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">index</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="tabmoved"><code>TabMoved</code><a class="anchor" href="#tabmoved" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabMoved</span><span class="p">(</span><span class="n">Event</span><span class="p">)</span>
+</code></pre>
+<p>A dragged tab moved from <em>old</em> to <em>new</em>.  Reaches <code>on_tab_moved</code>.</p>
+<h4 id="tabmovedold"><code>TabMoved.old</code><a class="anchor" href="#tabmovedold" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">old</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="tabmovednew"><code>TabMoved.new</code><a class="anchor" href="#tabmovednew" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">new</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="tabstrip"><code>TabStrip</code><a class="anchor" href="#tabstrip" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TabStrip</span><span class="p">(</span><span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>The tabs of a window's documents; the current one <code>:selected</code>.</p>
+<h4 id="tabstripemits"><code>TabStrip.emits</code><a class="anchor" href="#tabstripemits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">TabSelected</span><span class="p">,</span> <span class="n">TabClosing</span><span class="p">,</span> <span class="n">TabMoved</span><span class="p">)</span>
+</code></pre>
+<h4 id="tabstripcontext_focus"><code>TabStrip.context_focus</code><a class="anchor" href="#tabstripcontext_focus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">context_focus</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Opening the menu leaves the keyboard where it was: the text's.</p>
+<h4 id="tabstripitems"><code>TabStrip.items</code><a class="anchor" href="#tabstripitems" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">items</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">TabItem</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+</code></pre>
+<p>The tabs, left to right.  Replace the list to change it.</p>
+<h4 id="tabstripcurrent"><code>TabStrip.current</code><a class="anchor" href="#tabstripcurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">current</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+</code></pre>
+<p>The current tab's index, -1 with none.</p>
+<h4 id="tabstripfirst"><code>TabStrip.first</code><a class="anchor" href="#tabstripfirst" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">first</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The first tab in view, for a row too long for the width.</p>
+<h4 id="tabstripparts"><code>TabStrip.parts</code><a class="anchor" href="#tabstripparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'tab'</span><span class="p">,</span> <span class="s1">'close'</span><span class="p">,</span> <span class="s1">'mark'</span><span class="p">,</span> <span class="s1">'arrow'</span><span class="p">)</span>
+</code></pre>
+<p>A tab, <code>:selected</code> for the current one; its close mark, its unsaved
+mark, and the scrolling arrows.</p>
+<h4 id="tabstrip__init__"><code>TabStrip.__init__()</code><a class="anchor" href="#tabstrip__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="tabstripclose_mark"><code>TabStrip.close_mark()</code><a class="anchor" href="#tabstripclose_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_mark</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The close mark on a tab: <code>×</code>, or <code>x</code> on an ASCII glyphs.</p>
+<h4 id="tabstripunsaved_mark"><code>TabStrip.unsaved_mark()</code><a class="anchor" href="#tabstripunsaved_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unsaved_mark</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The mark before an unsaved tab's caption: <code>☼</code>, or <code>*</code> on an ASCII glyphs.</p>
+<h4 id="tabstrip_text"><code>TabStrip._text()</code><a class="anchor" href="#tabstrip_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_text</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">TabItem</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The caption as the tab shows it, with its unsaved mark.</p>
+<h4 id="tabstripscrolls"><code>TabStrip.scrolls()</code><a class="anchor" href="#tabstripscrolls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scrolls</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the tabs are more than the strip holds.</p>
+<h4 id="tabstrip_start"><code>TabStrip._start()</code><a class="anchor" href="#tabstrip_start" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><a href="#tabstripfirst"><code>first</code></a>, but never so far on that the row would end short
+with tabs before it out of sight.</p>
+<h4 id="tabstriptabs"><code>TabStrip.tabs()</code><a class="anchor" href="#tabstriptabs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tabs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><code>(at, index, text)</code> for every tab in view, left to right.</p>
+<p>Only whole tabs, after the first arrow while the row scrolls -- but a
+tab wider than all the room there is is shown cut rather than not at
+all.</p>
+<h4 id="tabstripcan_scroll"><code>TabStrip.can_scroll()</code><a class="anchor" href="#tabstripcan_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">can_scroll</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>Whether there are tabs out of sight before, and after.</p>
+<h4 id="tabstripscroll"><code>TabStrip.scroll()</code><a class="anchor" href="#tabstripscroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scroll</span><span class="p">(</span><span class="n">delta</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Move the row <em>delta</em> tabs along, as a click on an arrow does.</p>
+<h4 id="tabstripreveal"><code>TabStrip.reveal()</code><a class="anchor" href="#tabstripreveal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">reveal</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Scroll so tab <em>index</em> is in view.</p>
+<h4 id="tabstriptab_at"><code>TabStrip.tab_at()</code><a class="anchor" href="#tabstriptab_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tab_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The tab under column <em>x</em>, or None.</p>
+<h4 id="tabstripclose_mark_at"><code>TabStrip.close_mark_at()</code><a class="anchor" href="#tabstripclose_mark_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close_mark_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The tab whose close mark is under column <em>x</em>, or None.</p>
+<h4 id="tabstrip_on_arrow"><code>TabStrip._on_arrow()</code><a class="anchor" href="#tabstrip_on_arrow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_on_arrow</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>-1 over the arrow back, 1 over the one on, 0 elsewhere.</p>
+<h4 id="tabstriptooltip_at"><code>TabStrip.tooltip_at()</code><a class="anchor" href="#tabstriptooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgettooltip_at"><code>Widget.tooltip_at</code></a>:</em></p>
+<p>The tooltip for <em>x</em>, <em>y</em> in this widget's own coordinates.</p>
+<p><a href="../../../navkit/widget.html#widgettooltip"><code>tooltip</code></a> wherever the point is.  A widget that paints several
+things -- a row of options -- overrides it to say which one is there.</p>
+<h4 id="tabstriprender"><code>TabStrip.render()</code><a class="anchor" href="#tabstriprender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="tabstripon_mouse_click"><code>TabStrip.on_mouse_click()</code><a class="anchor" href="#tabstripon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h4 id="tabstrip_drag_to"><code>TabStrip._drag_to()</code><a class="anchor" href="#tabstrip_drag_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_drag_to</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The held tab, dragged to column <em>x</em>: past half a neighbour, the two swap.</p>
+<h4 id="tabstripprepare_context"><code>TabStrip.prepare_context()</code><a class="anchor" href="#tabstripprepare_context" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">prepare_context</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../menu/context_menu/context_menu.html#contextmenuhostprepare_context"><code>ContextMenuHost.prepare_context</code></a>:</em></p>
+<p>Get ready for a menu asked for at <em>x</em>, <em>y</em>, in this widget's coordinates.</p>
+<p>Called only for a click, before <a href="#tabstripcontext_menu"><code>context_menu()</code></a>.  A list moves
+its cursor to the row clicked, and an editor its caret.  Does nothing
+by default.</p>
+<h4 id="tabstripcontext_point"><code>TabStrip.context_point()</code><a class="anchor" href="#tabstripcontext_point" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_point</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="../menu/context_menu/context_menu.html#contextmenuhostcontext_point"><code>ContextMenuHost.context_point</code></a>:</em></p>
+<p>Where the keyboard opens the box, in this widget's coordinates.</p>
+<p>One row under the caret if the widget shows one, so the box does not
+cover what it acts on.  Otherwise just inside the top-left corner.</p>
+<h4 id="tabstripon_context_menu"><code>TabStrip.on_context_menu()</code><a class="anchor" href="#tabstripon_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_context_menu</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ContextMenuEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../menu/context_menu/context_menu.html#contextmenuhoston_context_menu"><code>ContextMenuHost.on_context_menu</code></a>:</em></p>
+<p>A right click: move to it, then open the menu at the pointer.</p>
+<h4 id="tabstripcontext_menu"><code>TabStrip.context_menu()</code><a class="anchor" href="#tabstripcontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">ContextMenu</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Close</em>, <em>Close all</em>, <em>Close all but this</em>, for the tab clicked
+(the current one, from the keyboard).</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_padding"><code>_PADDING</code><a class="anchor" href="#_padding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PADDING</span> <span class="o">=</span> <span class="mi">4</span>
+</code></pre>
+<p>Cells a tab takes besides its caption: a blank before, then blank, mark, blank.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="commands.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../timer/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/widgets/tab_strip/tab_strip.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

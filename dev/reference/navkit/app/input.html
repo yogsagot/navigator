@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.app.input - Navigator</title>
+<meta name="description" content="Source: navkit/app/input.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/app/input.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.app.input</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="dispatch.html">dispatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="focus.html">focus</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="input.html" aria-current="page">input</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../bidi.html">bidi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../capabilities.html">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.app.input</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/app/input.py" rel="noopener" class="external"><code>navkit/app/input.py</code></a></p>
+<p>Keys and commands -- the key tables, chords, running a command -- and the terminal's input:
+reading it, the escape timeout, asking which pictures it draws, signals.</p>
+<p>A mixin of <a href="../application.html#application"><code>Application</code></a> (<a href="../widget.html#mixin"><code>navkit.widget.Mixin</code></a>):
+methods only; its state, keys and <code>checks</code> are in <code>navkit/application.py</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="input"><code>Input</code><a class="anchor" href="#input" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Input</span><span class="p">(</span><span class="n">_Base</span><span class="p">)</span>
+</code></pre>
+<p>Keys and commands -- the key tables, chords, running a command -- and the terminal's input:</p>
+<h4 id="input_key_tables"><code>Input._key_tables()</code><a class="anchor" href="#input_key_tables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_key_tables</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">commands</span><span class="o">.</span><span class="n">Binding</span><span class="p">]]</span>
+</code></pre>
+<p>The tables a key is looked up in, in the order it is: the
+application's (not past a modal), then the focus path's, nearest first.</p>
+<h4 id="input_deliver_key"><code>Input._deliver_key()</code><a class="anchor" href="#input_deliver_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_deliver_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A key through the chord, the application's table, its own
+<code>on_key</code> and the focus path; whether anything took it.</p>
+<h4 id="input_chord_key"><code>Input._chord_key()</code><a class="anchor" href="#input_chord_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_chord_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A key that begins, continues or ends a chord; False for any other.</p>
+<p>A key completing a chord runs the first binding of it found where a
+key is looked up.  One that neither completes nor continues the chord
+held is swallowed with it -- it was typed as the chord's second key,
+not as text.  Only the tables on the current path count, so Ctrl+K
+is held for an editor's chords and still reaches a program in the
+console.</p>
+<h4 id="input_raw_keys"><code>Input._raw_keys()</code><a class="anchor" href="#input_raw_keys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_raw_keys</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a widget on the focus path takes keys raw just now
+(<a href="../widget.html#widgettakes_raw_keys"><code>Widget.takes_raw_keys()</code></a>), so no chord may begin.</p>
+<h4 id="input_run_key"><code>Input._run_key()</code><a class="anchor" href="#input_run_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_run_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The application's own key table, before the tree and never past a
+modal.</p>
+<h4 id="inputrun_command"><code>Input.run_command()</code><a class="anchor" href="#inputrun_command" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">run_command</span><span class="p">(</span><span class="n">binding</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ask for a command as if its key had been pressed.</p>
+<p>What a key bar button and a menu item call.  False if the command is
+disabled or nobody claimed it.  <em>start</em> asks from a widget other than
+the focus -- a context menu runs its choice from the widget it was
+opened over -- see <a href="../commands.html#origin"><code>navkit.commands.origin()</code></a>.</p>
+<h4 id="inputcommand_enabled"><code>Input.command_enabled()</code><a class="anchor" href="#inputcommand_enabled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_enabled</span><span class="p">(</span><span class="n">binding</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether asking for <em>binding</em>'s command now would run it.</p>
+<p><em>start</em> asks from a widget other than the focus -- see
+<a href="../commands.html#origin"><code>navkit.commands.origin()</code></a>.</p>
+<h4 id="inputcommand_checked"><code>Input.command_checked()</code><a class="anchor" href="#inputcommand_checked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">command_checked</span><span class="p">(</span><span class="n">binding</span><span class="p">:</span> <span class="n">commands</span><span class="o">.</span><span class="n">Binding</span><span class="p">,</span> <span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether <em>binding</em>'s command is a toggle that is on now -- see
+<a href="../commands.html#checked"><code>navkit.commands.checked()</code></a>.</p>
+<h4 id="inputbindings"><code>Input.bindings()</code><a class="anchor" href="#inputbindings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bindings</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="n">Widget</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">commands</span><span class="o">.</span><span class="n">Command</span><span class="p">]</span>
+</code></pre>
+<p>Every key that asks for a command right now -- what a key bar shows.</p>
+<h4 id="inputon_event"><code>Input.on_event()</code><a class="anchor" href="#inputon_event" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_event</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">Event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Handle any event.  Return True to stop it reaching the widgets.</p>
+<h4 id="inputon_key"><code>Input.on_key()</code><a class="anchor" href="#inputon_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A key no chord or key table took, before the focus path is offered it; True keeps it.</p>
+<h4 id="inputon_mouse_click"><code>Input.on_mouse_click()</code><a class="anchor" href="#inputon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A mouse click, before the widgets are offered it; True keeps it.</p>
+<h4 id="inputon_resize"><code>Input.on_resize()</code><a class="anchor" href="#inputon_resize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_resize</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ResizeEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The terminal changed size; a hook for an application subclass.</p>
+<h4 id="inputon_paste"><code>Input.on_paste()</code><a class="anchor" href="#inputon_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_paste</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">PasteEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A paste, before the focused widget is offered it; True keeps it.</p>
+<h4 id="input_schedule_escape_flush"><code>Input._schedule_escape_flush()</code><a class="anchor" href="#input_schedule_escape_flush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_schedule_escape_flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Arm the timer that turns an ambiguous <code>ESC</code> into an escape key.</p>
+<h4 id="input_ask_graphics"><code>Input._ask_graphics()</code><a class="anchor" href="#input_ask_graphics" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ask_graphics</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ask the terminal how it draws pictures, if anything wants to know.</p>
+<p>It is asked when <a href="../capabilities.html#terminalinfoprobe_graphics"><code>TerminalInfo.probe_graphics</code></a> says to, and
+also when <code>NAVKIT_GRAPHICS</code> named a protocol but the tty does not
+know its cell size in pixels, which <code>CSI 16 t</code> may still say.  The
+answers come in as input (<code>_terminal_replied()</code>); the terminal's
+info is updated once the last has, or after
+<a href="../application.html#graphics_answer_timeout"><code>GRAPHICS_ANSWER_TIMEOUT</code></a>.</p>
+<h4 id="input_graphics_answered"><code>Input._graphics_answered()</code><a class="anchor" href="#input_graphics_answered" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_graphics_answered</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The terminal has said all it will: draw pictures its way.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="focus.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="painting.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/app/input.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.elevate - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/elevate.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/elevate.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.elevate</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="diskinfo.html">diskinfo</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="elevate.html" aria-current="page">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gio.html">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="job.html">job</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rootservices/index.html">rootservices</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="subshell.html">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="title.html">title</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="udisks.html">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.elevate</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/elevate.py" rel="noopener" class="external"><code>navigator/lib/system/elevate.py</code></a></p>
+<p>Doing a refused step again as root: <code>sudo</code>, else <code>pkexec</code>.</p>
+<p>A departure -- DOS had no permissions to be refused, so DN never asked.  When
+a step on the disk fails with <code>EACCES</code>/<code>EPERM</code> the file manager and the
+editor offer <em>As root</em>; <a href="#elevation-1"><code>ELEVATION</code></a> then starts
+<a href="roothelper.html"><code>navigator.lib.system.roothelper</code></a> under <code>sudo -S</code> (the password asked in
+Navigator's own box and written to sudo's stdin, never kept) or <code>pkexec</code>
+(polkit's agent asks), and <a href="../drives/root.html#rootdrive"><code>RootDrive</code></a> sends
+it the steps.  It is Navigator's own code that runs as root, so a copy, an
+erase or a save does as root exactly what it does without.</p>
+<p><strong>Everything here blocks</strong>: <a href="#elevationbegin"><code>Elevation.begin()</code></a>, <a href="#elevationanswer"><code>answer()</code></a>
+and <a href="#elevationcall"><code>call()</code></a> run on a thread, never the loop.  The helper is
+kept for <code>[system] root_timeout</code> minutes after its last step -- sudo's own
+timestamp -- or closed at the end of each operation when that is 0, and
+always at exit.  The <code>navigator-elevation</code> skill has the rules.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="asked"><code>Asked</code><a class="anchor" href="#asked" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Asked</span>
+</code></pre>
+<p>Starting the helper wants a password; <em>wrong</em> when one was refused.</p>
+<h4 id="askedprompt"><code>Asked.prompt</code><a class="anchor" href="#askedprompt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">prompt</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="askedwrong"><code>Asked.wrong</code><a class="anchor" href="#askedwrong" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">wrong</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="refused"><code>Refused</code><a class="anchor" href="#refused" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Refused</span>
+</code></pre>
+<p>Starting the helper failed, for <em>reason</em>.</p>
+<h4 id="refusedreason"><code>Refused.reason</code><a class="anchor" href="#refusedreason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reason</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="elevation"><code>Elevation</code><a class="anchor" href="#elevation" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Elevation</span>
+</code></pre>
+<p>The one root helper, started on demand and shared by every step.</p>
+<h4 id="elevation_closing"><code>Elevation._closing</code><a class="anchor" href="#elevation_closing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_closing</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Set by <a href="#elevationclose"><code>close()</code></a> while it waits for the lock: a step that gets
+the lock first refuses rather than goes to the helper.</p>
+<h4 id="elevation__init__"><code>Elevation.__init__()</code><a class="anchor" href="#elevation__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="elevationtool"><code>Elevation.tool()</code><a class="anchor" href="#elevationtool" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tool</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The tool <code>[system] elevate</code> names and is installed, or None.</p>
+<h4 id="elevationavailable"><code>Elevation.available()</code><a class="anchor" href="#elevationavailable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">available</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>As root</em> may be offered: not root already, and a tool to ask.</p>
+<h4 id="elevationrunning"><code>Elevation.running</code><a class="anchor" href="#elevationrunning" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">running</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the root helper is up: started, still running and ready for calls.</p>
+<h4 id="elevationargv"><code>Elevation.argv()</code><a class="anchor" href="#elevationargv" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">argv</span><span class="p">(</span><span class="n">tool</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The command line that starts the root helper through <em>tool</em> (<code>sudo</code> or <code>pkexec</code>), or
+<code>command</code> when a test set one.</p>
+<h4 id="elevationbegin"><code>Elevation.begin()</code><a class="anchor" href="#elevationbegin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">begin</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Asked</span> <span class="o">|</span> <span class="n">Refused</span> <span class="o">|</span> <span class="nb">str</span>
+</code></pre>
+<p>Start the helper: <a href="#ready_state"><code>READY_STATE</code></a>, a password <a href="#asked"><code>Asked</code></a>
+for, or why not.  Already running answers ready.</p>
+<h4 id="elevationanswer"><code>Elevation.answer()</code><a class="anchor" href="#elevationanswer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">answer</span><span class="p">(</span><span class="n">password</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Asked</span> <span class="o">|</span> <span class="n">Refused</span> <span class="o">|</span> <span class="nb">str</span>
+</code></pre>
+<p>Give sudo <em>password</em> (None gives up): what <a href="#elevationbegin"><code>begin()</code></a> answers.</p>
+<h4 id="elevation_wait"><code>Elevation._wait()</code><a class="anchor" href="#elevation_wait" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_wait</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Asked</span> <span class="o">|</span> <span class="n">Refused</span> <span class="o">|</span> <span class="nb">str</span>
+</code></pre>
+<p>Read sudo's talk and the helper's first line until one says what next.</p>
+<h4 id="elevationcall"><code>Elevation.call()</code><a class="anchor" href="#elevationcall" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">call</span><span class="p">(</span><span class="n">op</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">payload</span><span class="p">:</span> <span class="nb">bytes</span><span class="o">=</span><span class="sa">b</span><span class="s1">''</span><span class="p">,</span> <span class="o">**</span><span class="n">args</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>One step as root: its answer, or the <code>OSError</code> it raised there.</p>
+<h4 id="elevationcall_data"><code>Elevation.call_data()</code><a class="anchor" href="#elevationcall_data" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">call_data</span><span class="p">(</span><span class="n">op</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">payload</span><span class="p">:</span> <span class="nb">bytes</span><span class="o">=</span><span class="sa">b</span><span class="s1">''</span><span class="p">,</span> <span class="o">**</span><span class="n">args</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p>One step as root, as <a href="#elevationcall"><code>call()</code></a> is, with the bytes the helper sent back beside its answer.  <code>OSError</code>
+when root access is not open, the helper ended, or the step failed there.</p>
+<h4 id="elevationcall_fd"><code>Elevation.call_fd()</code><a class="anchor" href="#elevationcall_fd" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">call_fd</span><span class="p">(</span><span class="n">op</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">**</span><span class="n">args</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>One step as root that hands a file descriptor back -- a root
+console's pty master: its answer and the descriptor, received with
+<code>SCM_RIGHTS</code> right after the reply (the channel reads nothing
+ahead: <code>buffering=0</code>).</p>
+<h4 id="elevationhold"><code>Elevation.hold()</code><a class="anchor" href="#elevationhold" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hold</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A file stays open through the helper until <a href="#elevationunhold"><code>unhold()</code></a>.</p>
+<h4 id="elevationunhold"><code>Elevation.unhold()</code><a class="anchor" href="#elevationunhold" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unhold</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Let go of a file <a href="#elevationhold"><code>hold()</code></a> kept open.</p>
+<h4 id="elevationrelease"><code>Elevation.release()</code><a class="anchor" href="#elevationrelease" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">release</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>An operation is over: with <code>root_timeout</code> 0, close the helper
+now -- unless a window still holds a file open through it.</p>
+<h4 id="elevationclose"><code>Elevation.close()</code><a class="anchor" href="#elevationclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The helper ended, waiting only for the step under way.</p>
+<p><strong>Steps queued for the lock are turned away, not run first</strong>: a
+tree on <code>root:///</code> asks a directory's children for each row, each
+on its own thread, and the lock is not first come first served --
+quitting waited behind all of them (or more, as they kept coming).</p>
+<p><strong>Nor does it wait for ever on the step under way</strong>: one stuck in the
+helper -- a directory on a network mount that has stopped answering,
+which a tree on <code>root:///</code> probes row by row -- held Alt+X with it.
+After <a href="#step_wait"><code>STEP_WAIT</code></a> the channel is shut under it, so its read ends
+and it lets go; if even that does not free the lock, closing gives up
+waiting and quitting goes on.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_helper_text"><code>_helper_text()</code><a class="anchor" href="#_helper_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_helper_text</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The helper's <em>text</em> in the user's language, where it is one of
+<a href="#helper_texts"><code>HELPER_TEXTS</code></a>; the system's own words (<code>strerror</code>) as they came.</p>
+<h3 id="refused-1"><code>refused()</code><a class="anchor" href="#refused-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refused</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="ne">BaseException</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>error</em> is a refusal <em>As root</em> could get past.</p>
+<h3 id="code_paths"><code>code_paths()</code><a class="anchor" href="#code_paths" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">code_paths</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>What the helper runs as root: the interpreter (the name started and
+what it resolves to), this package, and where its imports come from --
+including a virtualenv's <code>site-packages</code>, whose <code>.pth</code> files run at
+start even under <code>-I</code>.</p>
+<h3 id="untrusted_code"><code>untrusted_code()</code><a class="anchor" href="#untrusted_code" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">untrusted_code</span><span class="p">(</span><span class="n">paths</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The first of <a href="#code_paths"><code>code_paths()</code></a> (or <em>paths</em>) the user could change --
+their own, or writable by group or others -- else None.</p>
+<p>Root then runs what anything working as the user can rewrite: no worse
+than <code>sudo ~/script</code>, and what a checkout or a virtualenv is, so it is
+said in the question rather than refused.  The packaged install is
+root's and says nothing.  A directory is judged by itself, not every file
+in it.</p>
+<h3 id="_user"><code>_user()</code><a class="anchor" href="#_user" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_user</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Who sudo asks the password of: the real user, not <code>$USER</code>.</p>
+<h3 id="_set_dumpable"><code>_set_dumpable()</code><a class="anchor" href="#_set_dumpable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_set_dumpable</span><span class="p">(</span><span class="n">dumpable</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Whether processes of the user's may ptrace this one and open its
+<code>/proc/&lt;pid&gt;</code> files -- refused while the helper is open, so nothing can
+take over the channel to root through them.  Linux only; elsewhere a
+no-op.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="tools"><code>TOOLS</code><a class="anchor" href="#tools" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOOLS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'sudo'</span><span class="p">,</span> <span class="s1">'pkexec'</span><span class="p">)</span>
+</code></pre>
+<p>The tools, in the order <code>auto</code> tries them.</p>
+<h3 id="choices"><code>CHOICES</code><a class="anchor" href="#choices" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHOICES</span> <span class="o">=</span> <span class="n">ELEVATE</span>
+</code></pre>
+<p><code>[system] elevate</code>'s choices, which System Setup's <em>Root access</em> buttons are in order.</p>
+<h3 id="marker"><code>MARKER</code><a class="anchor" href="#marker" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MARKER</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x01</span><span class="s1">navigator-password</span><span class="se">\x01</span><span class="s1">'</span>
+</code></pre>
+<p>What sudo is told to prompt with, so its asking can be told from its talk.</p>
+<h3 id="start_timeout"><code>START_TIMEOUT</code><a class="anchor" href="#start_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">START_TIMEOUT</span> <span class="o">=</span> <span class="mf">120.0</span>
+</code></pre>
+<p>How long starting the helper may take once nothing more is asked.</p>
+<h3 id="refused-2"><code>REFUSED</code><a class="anchor" href="#refused-2" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REFUSED</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="n">errno</span><span class="o">.</span><span class="n">EACCES</span><span class="p">,</span> <span class="n">errno</span><span class="o">.</span><span class="n">EPERM</span><span class="p">})</span>
+</code></pre>
+<p>The errors a step is offered <em>As root</em> for.</p>
+<h3 id="_root"><code>_ROOT</code><a class="anchor" href="#_root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ROOT</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parents</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span>
+</code></pre>
+<p>The helper's program: <code>-I</code> so nothing of the user's environment or
+current directory is imported as root, the package found where this one is.</p>
+<h3 id="helper_texts"><code>HELPER_TEXTS</code><a class="anchor" href="#helper_texts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HELPER_TEXTS</span> <span class="o">=</span> <span class="p">(</span><span class="n">tr_noop</span><span class="p">(</span><span class="s1">'Not an absolute path'</span><span class="p">),</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'Navigator does not signal that pro...</span>
+</code></pre>
+<p>What the root helper says in its own words: it is a process of its own,
+started <code>-I</code> as root with no catalogues, so its messages come back in
+English and are translated here, as they arrive (<code>_helper_text</code>).  Every
+sentence <code>roothelper.py</code> raises is one of these; a test keeps them in step.</p>
+<h3 id="step_wait"><code>STEP_WAIT</code><a class="anchor" href="#step_wait" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STEP_WAIT</span> <span class="o">=</span> <span class="mf">1.0</span>
+</code></pre>
+<p>How long closing waits for the helper step under way before shutting the
+channel under it, and then again for that step to let go (<code>close()</code>).</p>
+<h3 id="ready_state"><code>READY_STATE</code><a class="anchor" href="#ready_state" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READY_STATE</span> <span class="o">=</span> <span class="s1">'ready'</span>
+</code></pre>
+<p>Starting the helper worked.</p>
+<h3 id="_pr_set_dumpable"><code>_PR_SET_DUMPABLE</code><a class="anchor" href="#_pr_set_dumpable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_PR_SET_DUMPABLE</span> <span class="o">=</span> <span class="mi">4</span>
+</code></pre>
+<p><code>prctl</code>'s <code>PR_SET_DUMPABLE</code>.</p>
+<h3 id="elevation-1"><code>ELEVATION</code><a class="anchor" href="#elevation-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ELEVATION</span> <span class="o">=</span> <span class="n">Elevation</span><span class="p">()</span>
+</code></pre>
+<p>The one helper.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="diskinfo.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="environ.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/elevate.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.utilities.calculator - Navigator</title>
+<meta name="description" content="Source: navigator/lib/utilities/calculator.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/utilities/calculator.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.utilities.calculator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="about.html">about</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="calculator.html" aria-current="page">calculator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="scores.html">scores</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="smartpad.html">smartpad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tetris.html">tetris</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="unicode_table.html">unicode_table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.utilities.calculator</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/utilities/calculator.py" rel="noopener" class="external"><code>navigator/lib/utilities/calculator.py</code></a></p>
+<p>Ctrl+F6's calculator: DOS Navigator's <code>CCALC.PAS</code> and the parser in <code>PAR.PAS</code>.</p>
+<p><strong>What it reads.</strong>  Numbers as DN wrote them: <code>12</code>, <code>1.5</code>, <code>.5</code>,
+<code>1E+3</code>; hexadecimal as <code>$FF</code>, <code>0FFh</code> (a digit first) or <code>0x1F</code>;
+binary <code>101b</code> or <code>0b101</code>; octal <code>17o</code>, or any number led by <code>0</code>.
+<code>PI</code>.  The operators <code>+ - * / ^</code> (a power), <code>%</code> (the remainder of two
+whole numbers), <code>&amp; | \</code> (bitwise and, or, xor), <code>~</code> (bitwise not),
+<code>&lt;&lt; &gt;&gt;</code>, the comparisons <code>= == &lt;&gt; &gt;&lt; &lt; &gt; &lt;= =&lt; &gt;= =&gt;</code> and <code>&amp;&amp; || ^^</code>
+(and, or, xor of truths) -- a comparison or a truth is 1 or 0.  The functions
+<code>IF(c, a[, b])</code>, <code>SIN COS TAN TG CTAN CTG COTAN ARCTAN SQR SQRT LN LG EXP SIGN`, and `RAD` (radians to degrees) and `GRAD</code> (degrees to radians),
+DN's names the wrong way round as they were.  Case does not matter; blanks
+are dropped.</p>
+<p><strong>A departure in precedence.</strong>  DN's table (<code>Prior</code>) put <code>^</code> below <code>*</code>
+and <code>/</code>, so <code>2*3^2</code> was 36, and <code>+</code> below <code>-</code>.  Here the order is
+arithmetic's and Python's: <code>|| ^^ &amp;&amp;</code>, the comparisons, <code>|</code>, <code>\</code>,
+<code>&amp;</code>, the shifts, <code>+ -</code>, <code>* / %</code>, a sign or <code>~</code>, and <code>^</code> binding
+tightest, from the right.</p>
+<p><strong>The integer forms</strong> (hexadecimal, binary, octal) are of the whole part, a
+negative one in two's complement; DN's were 32 bits wide and said
+<em>Overflow</em> past them, these are 64 -- a file's size no longer fits in 32.</p>
+<p><strong>Contexts: not DN's.</strong>  The calculator's other modes (Simple, Scientific,
+Programming -- a departure, asked for) read the same language through a
+<a href="#context"><code>Context</code></a>.  <a href="#classic"><code>CLASSIC</code></a>, the default, is DN's calculator exactly.
+Beside DN's names there are <code>ASIN ACOS ATAN SINH COSH TANH ASINH ACOSH ATANH ABS CBRT ROOT(x, n) LOG LOG2 FACT`, a postfix `!`, the constant `E</code> and
+the last answer <code>ANS</code>; the word operators <code>AND OR XOR NAND NOR MOD SHL SHR SAR ROL ROR` (infix) and `NOT` (prefix).  A context&#x27;s `angle</code> is what the
+trigonometric functions take and give, DN's <code>ARCTAN</code> among them.  A
+programmer's context (<code>bits</code> set) works in whole numbers only, <code>/</code>
+truncating, every result wrapped to the word in two's complement; there a bare
+run of digits is read in its <code>radix</code> -- in sixteen, a run of <code>0-9A-F</code>, so
+<code>E</code> is fourteen and <code>101b</code> is hexadecimal; <code>$FF</code> and <code>0x1F</code> still work.</p>
+<p>The tape helpers at the end (<a href="#negate_last"><code>negate_last()</code></a>, <a href="#wrap_last"><code>wrap_last()</code></a> ...) are
+what the button pads do to the expression before the cursor.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="calcerror"><code>CalcError</code><a class="anchor" href="#calcerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CalcError</span><span class="p">(</span><span class="ne">ValueError</span><span class="p">)</span>
+</code></pre>
+<p>What DN's indicator showed as <em>Error</em>.</p>
+<h3 id="context"><code>Context</code><a class="anchor" href="#context" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Context</span>
+</code></pre>
+<p>What an expression is read and worked out in, besides its text.</p>
+<h4 id="contextangle"><code>Context.angle</code><a class="anchor" href="#contextangle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">angle</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'rad'</span>
+</code></pre>
+<p><code>deg</code>, <code>rad</code> or <code>grad</code>: what <code>SIN</code>..<code>TAN</code> take and <code>ASIN</code>..<code>ATAN</code> give.</p>
+<h4 id="contextans"><code>Context.ans</code><a class="anchor" href="#contextans" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ans</span><span class="p">:</span> <span class="s1">'Number | None'</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The value of <code>ANS</code>; None is 0.</p>
+<h4 id="contextradix"><code>Context.radix</code><a class="anchor" href="#contextradix" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">radix</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">10</span>
+</code></pre>
+<p>The base a bare run of digits is read in: 16, 10, 8 or 2.</p>
+<h4 id="contextbits"><code>Context.bits</code><a class="anchor" href="#contextbits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bits</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A programmer's word: whole numbers only, each result wrapped to this many bits.</p>
+<h4 id="contextsigned"><code>Context.signed</code><a class="anchor" href="#contextsigned" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">signed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the word is read as two's complement or unsigned.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="number"><code>number()</code><a class="anchor" href="#number" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">number</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">radix</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Number</span>
+</code></pre>
+<p>One of DN's numbers, as written; a bare run of digits in <em>radix</em>.</p>
+<h3 id="tokens"><code>tokens()</code><a class="anchor" href="#tokens" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tokens</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><em>text</em> as <code>(kind, text)</code> pairs: <code>number</code>, <code>name</code> or <code>op</code>.</p>
+<h3 id="_quotient"><code>_quotient()</code><a class="anchor" href="#_quotient" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_quotient</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="n">Number</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>A programmer's <code>/</code>: the whole quotient, toward zero as C's.</p>
+<h3 id="wrap"><code>wrap()</code><a class="anchor" href="#wrap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">wrap</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">bits</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">signed</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><em>value</em>'s whole part in a word of <em>bits</em>, read as two's complement when <em>signed</em>.</p>
+<h3 id="_operators"><code>_operators()</code><a class="anchor" href="#_operators" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_operators</span><span class="p">(</span><span class="n">context</span><span class="p">:</span> <span class="n">Context</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Number</span><span class="p">,</span> <span class="n">Number</span><span class="p">],</span> <span class="n">Number</span><span class="p">]]]</span>
+</code></pre>
+<p><code>_OPERATORS</code> with the ones a word's width decides, and a programmer's <code>/</code>.</p>
+<h3 id="_exact_trig"><code>_exact_trig()</code><a class="anchor" href="#_exact_trig" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_exact_trig</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">angle</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>SIN, COS or TAN of a whole quarter turn in degrees or grads, exactly:
+<code>SIN(180)</code> is 0, not 1.2E-16, and <code>TAN(90)</code> has no value.</p>
+<h3 id="evaluate"><code>evaluate()</code><a class="anchor" href="#evaluate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">evaluate</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">context</span><span class="p">:</span> <span class="n">Context</span><span class="o">=</span><span class="n">CLASSIC</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Number</span>
+</code></pre>
+<p><em>text</em>'s value in <em>context</em>.  Raises <a href="#calcerror"><code>CalcError</code></a> for anything DN called <em>Error</em>.</p>
+<h3 id="decimal"><code>decimal()</code><a class="anchor" href="#decimal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decimal</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>Str(Value:0:20)</code> without its trailing zeros: fixed, never <code>1e+20</code>.</p>
+<h3 id="radix"><code>radix()</code><a class="anchor" href="#radix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">radix</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bits</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="n">BITS</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The whole part in <em>base</em> (16, 2 or 8), a negative one as <em>bits</em> bits
+of two's complement; None past them -- DN's <em>Overflow</em>.</p>
+<h3 id="exponent"><code>exponent()</code><a class="anchor" href="#exponent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">exponent</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>Str(Value)</code>: Turbo Pascal's own floating form, <code>1.0000000000E+02</code>.</p>
+<h3 id="shown"><code>shown()</code><a class="anchor" href="#shown" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">form</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>value</em> as <em>Copy As</em>'s <em>form</em> puts it on the clipboard; None for an overflow.</p>
+<h3 id="grouped"><code>grouped()</code><a class="anchor" href="#grouped" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">grouped</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">every</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> in groups of <em>every</em> characters from the right: <code>1111 0000</code>.</p>
+<h3 id="in_base"><code>in_base()</code><a class="anchor" href="#in_base" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">in_base</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">radix</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>value</em> written so a context of <em>radix</em> reads it back: its whole part
+with a sign in 16, 8 or 2 (<code>-FF</code>), the decimal form in ten.</p>
+<h3 id="fit"><code>fit()</code><a class="anchor" href="#fit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Number</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>value</em> for a display <em>width</em> cells wide: the decimal form rid of a
+float's last-digit noise (<code>0.1+0.2</code> is 0.3) and rounded to fit, else
+the exponent form.</p>
+<h3 id="_last_operand"><code>_last_operand()</code><a class="anchor" href="#_last_operand" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_last_operand</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Where the operand <em>text</em> ends with starts: a number or name, or a
+bracketed group with the function before it, and any <code>!</code> after;
+<code>len(text)</code> when it ends with none.</p>
+<h3 id="_unary_minus"><code>_unary_minus()</code><a class="anchor" href="#_unary_minus" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unary_minus</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">at</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the <code>-</code> at <em>at</em> is a sign rather than a subtraction.</p>
+<h3 id="negate_last"><code>negate_last()</code><a class="anchor" href="#negate_last" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">negate_last</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>±: the trailing operand with its sign changed, <code>5+3</code> to <code>5+-3</code>,
+and back; a sign started when there is none.</p>
+<h3 id="drop_last_number"><code>drop_last_number()</code><a class="anchor" href="#drop_last_number" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">drop_last_number</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>CE: the trailing operand gone, <code>12+34</code> to <code>12+</code>.</p>
+<h3 id="wrap_last"><code>wrap_last()</code><a class="anchor" href="#wrap_last" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">wrap_last</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">template</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>template</em> (<code>SQRT({})</code>, <code>{}^2</code>) applied to the trailing operand --
+always a number, a name or a bracketed group, so it needs no brackets of
+its own.  With no operand, a function's template is started (<code>SQRT(</code>)
+and any other does nothing.</p>
+<h3 id="percent_last"><code>percent_last()</code><a class="anchor" href="#percent_last" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">percent_last</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>%: the trailing operand as hundredths, <code>50</code> to <code>(50/100)</code>.</p>
+<h3 id="closed"><code>closed()</code><a class="anchor" href="#closed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">closed</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> with the brackets it left open closed, as a pad's <code>=</code> reads it.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="bits"><code>BITS</code><a class="anchor" href="#bits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BITS</span> <span class="o">=</span> <span class="mi">64</span>
+</code></pre>
+<p>How far the integer forms go: two's complement in this many bits.</p>
+<h3 id="number-1"><code>Number</code><a class="anchor" href="#number-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Number</span> <span class="o">=</span> <span class="nb">int</span> <span class="o">|</span> <span class="nb">float</span>
+</code></pre>
+<h3 id="classic"><code>CLASSIC</code><a class="anchor" href="#classic" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLASSIC</span> <span class="o">=</span> <span class="n">Context</span><span class="p">()</span>
+</code></pre>
+<p>DN's calculator: radians, decimal, no word.</p>
+<h3 id="_digits"><code>_DIGITS</code><a class="anchor" href="#_digits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_DIGITS</span> <span class="o">=</span> <span class="p">{</span><span class="mi">16</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[0-9A-F]+'</span><span class="p">),</span> <span class="mi">8</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[0-7]+'</span><span class="p">),</span> <span class="mi">2</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[01]+'</span><span class="p">)}</span>
+</code></pre>
+<p>The digits a bare number may have in each base other than ten.</p>
+<h3 id="word_operators"><code>WORD_OPERATORS</code><a class="anchor" href="#word_operators" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WORD_OPERATORS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'AND'</span><span class="p">,</span> <span class="s1">'OR'</span><span class="p">,</span> <span class="s1">'XOR'</span><span class="p">,</span> <span class="s1">'NAND'</span><span class="p">,</span> <span class="s1">'NOR'</span><span class="p">,</span> <span class="s1">'MOD'</span><span class="p">,</span> <span class="s1">'SHL'</span><span class="p">,</span> <span class="s1">'SHR'</span><span class="p">,</span> <span class="s1">'SAR'</span><span class="p">,</span> <span class="s1">'RO...</span>
+</code></pre>
+<p>Names that are operators, as DN's symbols are, for the programmer's pad.</p>
+<h3 id="_turn"><code>_TURN</code><a class="anchor" href="#_turn" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_TURN</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'deg'</span><span class="p">:</span> <span class="mf">360.0</span><span class="p">,</span> <span class="s1">'rad'</span><span class="p">:</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="s1">'grad'</span><span class="p">:</span> <span class="mf">400.0</span><span class="p">}</span>
+</code></pre>
+<p>A whole turn in each angle unit.</p>
+<h3 id="copy_as"><code>COPY_AS</code><a class="anchor" href="#copy_as" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COPY_AS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'dec'</span><span class="p">,</span> <span class="s1">'hex'</span><span class="p">,</span> <span class="s1">'bin'</span><span class="p">,</span> <span class="s1">'oct'</span><span class="p">,</span> <span class="s1">'exp'</span><span class="p">)</span>
+</code></pre>
+<p><em>Copy As</em>'s five, in the dialog's order.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="about.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="scores.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/utilities/calculator.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

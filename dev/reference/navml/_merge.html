@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml._merge - Navigator</title>
+<meta name="description" content="Source: navml/_merge.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/_merge.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml._merge</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_alias.html">_alias</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_merge.html" aria-current="page">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml._merge</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/_merge.py" rel="noopener" class="external"><code>navml/_merge.py</code></a></p>
+<p>Joining the two halves of a component at import time.</p>
+<p>A component is made of a markup half and a hand-written half, and <strong>either may
+be absent</strong>.  All three shapes reach the same public module name, so nothing
+importing a component can tell which it is looking at:</p>
+<p>======================  ==================================  ==================
+shape                   files in <code>button/</code>                backs <code>button</code>
+======================  ==================================  ==================
+Python only             <code>button.py</code>                       nothing here --
+the stock
+<code>PathFinder</code>
+markup only             <code>button_nml.py</code> (+ <code>.nml</code>,      the generated
+<code>.pyi</code>)                           module, re-homed
+both                    <code>button.py</code> and <code>button_nml.py</code>  <code>button.py</code>,
+with the generated
+class spliced in
+======================  ==================================  ==================</p>
+<p><strong>A component is a directory</strong>, and the files above sit in it beside an
+<code>__init__.py</code> that re-exports the class -- so <code>navml.widgets.dialog.button</code> is a
+package and the component itself is <code>navml.widgets.dialog.button.button</code>.  That is
+this repository's convention rather than a rule of the language: a flat package
+whose modules sit directly in it still works, and the tests build them.</p>
+<p>The merge itself is one line -- <code>cls.__bases__ = (generated,)</code>, or
+<code>(*mixins, generated)</code> when the hand-written class lists
+<a href="../navkit/widget.html#mixin"><code>navkit.widget.Mixin</code></a> classes ahead of its base -- and everything in
+this module exists to reach it safely.  See <em>The two halves of a
+component</em> in <code>navml/DESIGN.md</code> for why it is a rebase rather than a
+namespace merge, and for the measurements behind each check below.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="componenterror"><code>ComponentError</code><a class="anchor" href="#componenterror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ComponentError</span><span class="p">(</span><span class="ne">ImportError</span><span class="p">)</span>
+</code></pre>
+<p>One half of a component disagrees with the other.</p>
+<h3 id="componentfinder"><code>ComponentFinder</code><a class="anchor" href="#componentfinder" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ComponentFinder</span><span class="p">(</span><span class="n">importlib</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">MetaPathFinder</span><span class="p">)</span>
+</code></pre>
+<p>Claims <code>&lt;pkg&gt;.&lt;name&gt;</code> when <code>&lt;name&gt;_nml.py</code> sits beside it.</p>
+<h4 id="componentfinderfind_spec"><code>ComponentFinder.find_spec()</code><a class="anchor" href="#componentfinderfind_spec" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_spec</span><span class="p">(</span><span class="n">fullname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">importlib</span><span class="o">.</span><span class="n">machinery</span><span class="o">.</span><span class="n">ModuleSpec</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A spec for a registered package's component module with a <code>&lt;name&gt;_nml.py</code> beside it:
+both halves through <a href="#rebaseloader"><code>RebaseLoader</code></a>, markup only through <a href="#generatedloader"><code>GeneratedLoader</code></a>;
+None for anything else.</p>
+<h4 id="componentfinderinvalidate_caches"><code>ComponentFinder.invalidate_caches()</code><a class="anchor" href="#componentfinderinvalidate_caches" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">invalidate_caches</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: the finder caches nothing.</p>
+<h3 id="rebaseloader"><code>RebaseLoader</code><a class="anchor" href="#rebaseloader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RebaseLoader</span><span class="p">(</span><span class="n">importlib</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">Loader</span><span class="p">)</span>
+</code></pre>
+<p>The real source loader, plus <code>cls.__bases__ = (generated,)</code>.</p>
+<p>Delegating rather than executing two sources into one namespace is the
+whole point: the module has exactly one source file, so <code>__file__</code>,
+<code>__spec__.origin</code>, <code>get_source</code> and <code>get_code</code> are each about one
+file and each true, and <code>inspect</code>, <code>runpy</code>, <code>pydoc</code>,
+<code>linecache</code>, <code>pdb</code> and coverage all keep working.</p>
+<h4 id="rebaseloader__init__"><code>RebaseLoader.__init__()</code><a class="anchor" href="#rebaseloader__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">inner</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">generated_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span>
+</code></pre>
+<h4 id="rebaseloadercreate_module"><code>RebaseLoader.create_module()</code><a class="anchor" href="#rebaseloadercreate_module" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">create_module</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="n">importlib</span><span class="o">.</span><span class="n">machinery</span><span class="o">.</span><span class="n">ModuleSpec</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ModuleType</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The inner loader's module.</p>
+<h4 id="rebaseloaderexec_module"><code>RebaseLoader.exec_module()</code><a class="anchor" href="#rebaseloaderexec_module" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">exec_module</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">ModuleType</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Run the hand-written module, then splice its component class onto the generated one as
+its base (after any mixins), refusing a missing class or a base that would drop out of the
+MRO.</p>
+<h3 id="generatedloader"><code>GeneratedLoader</code><a class="anchor" href="#generatedloader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GeneratedLoader</span><span class="p">(</span><span class="n">importlib</span><span class="o">.</span><span class="n">abc</span><span class="o">.</span><span class="n">Loader</span><span class="p">)</span>
+</code></pre>
+<p>Publishes a generated module under the component's own name.</p>
+<p>The component exists in one file, so rather than re-executing anything this
+copies the generated module's public names across and re-homes the class
+with <code>__module__</code>.  <code>__file__</code> points at the generated source, which is
+what keeps <code>inspect.getsource()</code> working: it resolves a class through
+<code>sys.modules[cls.__module__].__file__</code>, and that now names the file the
+class really lives in.</p>
+<h4 id="generatedloader__init__"><code>GeneratedLoader.__init__()</code><a class="anchor" href="#generatedloader__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">generated_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span>
+</code></pre>
+<h4 id="generatedloadercreate_module"><code>GeneratedLoader.create_module()</code><a class="anchor" href="#generatedloadercreate_module" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">create_module</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="n">importlib</span><span class="o">.</span><span class="n">machinery</span><span class="o">.</span><span class="n">ModuleSpec</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ModuleType</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>None: the default module.</p>
+<h4 id="generatedloaderexec_module"><code>GeneratedLoader.exec_module()</code><a class="anchor" href="#generatedloaderexec_module" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">exec_module</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">ModuleType</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Copy the generated module's public names (its <code>__all__</code>) and docstring across and
+re-home the component class here.</p>
+<h4 id="generatedloaderget_source"><code>GeneratedLoader.get_source()</code><a class="anchor" href="#generatedloaderget_source" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get_source</span><span class="p">(</span><span class="n">fullname</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Hand back the generated half's source, for <code>linecache</code>.</p>
+<p><code>__file__</code> already names a real path, so this is belt and braces --
+but a loader that can answer is what stops a traceback through a
+markup-only component printing frames with no source line.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register"><code>register()</code><a class="anchor" href="#register" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Say that <em>package</em> may contain components.</p>
+<p>Called from the package's own <code>__init__.py</code>, which importing anything
+inside it is guaranteed to run first -- so there is no window in which a
+component is importable and the finder is not yet installed.  A <code>.pth</code>
+file would not do: those are executed only by <code>site.addsitedir()</code>, and
+the <code>.deb</code>/<code>.rpm</code> tree is mounted on <code>PYTHONPATH</code> rather than being a
+site directory, so it would work for pip and pipx and silently not for the
+native packages.</p>
+<p><strong>It is the widget library that registers, not each component.</strong>
+<code>navml.register(&quot;navml.widgets&quot;)</code> covers <code>navml.widgets.dialog.button</code> and
+everything below it, which is what lets a component directory's
+<code>__init__.py</code> be a re-export and nothing else -- a component has no
+reason to know it is one, which is the same argument that keeps navml's
+mark off the class.</p>
+<h3 id="_registered"><code>_registered()</code><a class="anchor" href="#_registered" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_registered</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>package</em> is registered, or sits inside one that is.</p>
+<p>The walk up the dotted name is what a component directory costs: the
+package a component module lives in is the component's own, and the one
+somebody registered is the library above it.  The finder is consulted for
+<em>every</em> import in the process, so the loop has to stay cheap -- <code>json</code>
+fails on one set lookup, <code>os.path</code> on two.</p>
+<h3 id="install"><code>install()</code><a class="anchor" href="#install" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">install</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Put the finder on <code>sys.meta_path</code>, once.</p>
+<h3 id="_check_bases"><code>_check_bases()</code><a class="anchor" href="#_check_bases" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_check_bases</span><span class="p">(</span><span class="n">handwritten</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">markup</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Refuse a hand-written base the markup half does not descend from.</p>
+<p>CPython will not do this for us: assigning <code>__bases__</code> over an unrelated
+base succeeds and drops it from the MRO without a word, which is the worst
+shape this failure can take.  A loose ancestor is allowed -- <code>Widget</code>
+where the markup says <code>Window</code> -- because the resulting MRO is identical;
+what is refused is a base that would silently disappear.</p>
+<h3 id="_mixins"><code>_mixins()</code><a class="anchor" href="#_mixins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mixins</span><span class="p">(</span><span class="n">handwritten</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The leading bases of <em>handwritten</em> that are mixins (<a href="../navkit/widget.html#mixin"><code>navkit.widget.Mixin</code></a>).</p>
+<p>They keep their place ahead of the generated class, so a method in one
+sits where a method of the hand-written class itself would.  The splice
+replaces only what follows them.  A mixin after the widget base is not
+one of these, and is refused with the other extra bases.</p>
+<h3 id="_rehome"><code>_rehome()</code><a class="anchor" href="#_rehome" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rehome</span><span class="p">(</span><span class="n">component</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">module_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Publish <em>component</em> under <em>module_name</em>, keeping it sourceable.</p>
+<p>Python 3.13 gave every class a <code>__firstlineno__</code>, and <code>inspect</code> now
+reads the class body's line from it rather than by scanning the file --
+but <code>type.__setattr__</code> <em>deletes</em> it when <code>__module__</code> is assigned, on
+the assumption that a re-homed class no longer lives where it was compiled
+(CPython gh-118465).  Here that assumption is wrong: only the name the
+class is published under changes, and <code>__file__</code> still names the file it
+was compiled from.  So put the line number back, or <code>inspect.getsource</code>
+on a markup-only component raises <code>OSError</code> on 3.13 and works on 3.12.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="generated_suffix"><code>GENERATED_SUFFIX</code><a class="anchor" href="#generated_suffix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GENERATED_SUFFIX</span> <span class="o">=</span> <span class="s1">'_nml'</span>
+</code></pre>
+<p>What a generated module's name ends with.  <code>button.nml</code> compiles to
+<code>button_nml.py</code>, and the finder keys on <em>that</em> file rather than on the
+markup: both halves of a component are then ordinary <code>.py</code> files, which
+reach a wheel automatically inside a declared package, so the import path
+never depends on a file a packaging mistake can drop.  The markup ships too,
+but as source to read and rebuild from rather than as a runtime asset.</p>
+<h3 id="component_attr"><code>COMPONENT_ATTR</code><a class="anchor" href="#component_attr" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COMPONENT_ATTR</span> <span class="o">=</span> <span class="s1">'__navml_component__'</span>
+</code></pre>
+<p>The attribute a generated module uses to name the class it declares.  The
+loader looks this up in the hand-written half rather than deriving a class
+name from a file name, so there is no <code>snake_case</code>/<code>CamelCase</code>
+convention to get wrong and a handler module may define helpers freely.</p>
+<h3 id="_registered-1"><code>_REGISTERED</code><a class="anchor" href="#_registered-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_REGISTERED</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+</code></pre>
+<p>Packages that may contain components, filled in by <a href="#register"><code>register()</code></a>.  A
+<em>library</em> is what registers -- <code>navml.widgets</code> -- and everything below it
+is covered, because a component is a directory and so lives one package
+deeper than the library that holds it.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="_alias.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="anchors.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/_merge.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

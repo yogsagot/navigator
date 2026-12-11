@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ne" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>प्लगइनहरू - Navigator</title>
+<meta name="description" content="प्लगइन त्यस्तो कोड हो जुन Navigator का लेखकबाहेक अरू कसैले लेखेको हो, र जसलाई Navigator सुरु हुँदा लोड गर्छ। प्लगइनले आदेश, मेनु वस्तु, विन्डो, सेटिङ, प्यानल स्तम्भ, जडान र संग्रह ढाँचा थप्न सक्छ,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">प्लगइनहरू</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">स</span>ामग्री</a>
+    <a href="../install/index.html"><span class="hot">स</span>्थापना</a>
+    <a href="../dev/guides/ne/index.html"><span class="hot">ग</span>ाइड</a>
+    <a href="../dev/reference/index.html"><span class="hot">स</span>न्दर्भ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">भ</span>ाषा</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="plugins.html" lang="ne" aria-current="true">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">फ</span>न्ट</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> प्रणालीको मोनोस्पेस फन्ट</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ सामग्री</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="सामग्री">
+    <div class="frame">
+      <p class="caption">सामग्री</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फाइल र फोल्डरहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">प्यानलहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">फाइल कार्य</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">संग्रह</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">तुलना</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">फोल्डर रूख</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">डिस्कबाहेकका ठाउँ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">रुटका रूपमा काम गर्ने</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">जडानहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">बुकमार्क</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">फाइल हेर्ने र बदल्ने</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">दर्शक</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">सम्पादक</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">म्याक्रो</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator सँग काम गर्ने</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">आदेश लाइन र कन्सोल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator सुरु गर्ने</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">विन्डोहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">संवाद बाकस</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">प्रतिलिपि र टाँस</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">सेटिङ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">कुञ्जी र रङ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">प्रयोगकर्ता मेनु र फाइल सम्बन्ध</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">प्लगइनहरू</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82%E0%A4%B2%E0%A5%87-%E0%A4%AE%E0%A5%87%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE-%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%81-%E0%A4%A5%E0%A4%AA%E0%A5%8D%E0%A4%9B%E0%A4%A8%E0%A5%8D">प्लगइनहरूले मेनुमा कहाँ थप्छन्</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigator-%E0%A4%95%E0%A4%BE-%E0%A4%86%E0%A4%AB%E0%A5%8D%E0%A4%A8%E0%A5%88-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82">Navigator का आफ्नै प्लगइनहरू</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%AC%E0%A4%BE%E0%A4%95%E0%A4%B8">प्लगइन बाकस</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%85%E0%A4%B8%E0%A4%AB%E0%A4%B2-%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%A6%E0%A4%BE">प्लगइन असफल हुँदा</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A4%B2%E0%A4%97">क्याटलग</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%AB%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A4%AC%E0%A4%BE%E0%A4%9F-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%AA%E0%A4%A8%E0%A4%BE">फाइलबाट स्थापना</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A4%9F">आदेश लाइनबाट</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82-%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%81-%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%9B%E0%A4%A8%E0%A5%8D">प्लगइनहरू कहाँ राखिन्छन्</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">उपकरणहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">क्याल्कुलेटर</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">उपकरणहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">खेल</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">मद्दतबारे मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">प्लगइनहरू</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API क्लाइन्ट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC क्लाइन्ट</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">इन्क्रिप्सन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">परियोजनाहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">प्रक्रिया सूची</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">फोल्डर आकार</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">भाषा सर्भरहरू</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">विभाजित पूर्वावलोकन</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_services/index.html">सेवाहरू</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ne" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">प्लगइनहरू</h1>
+<article>
+<p>प्लगइन त्यस्तो कोड हो जुन Navigator का लेखकबाहेक अरू कसैले लेखेको हो, र जसलाई Navigator सुरु हुँदा लोड गर्छ।
+प्लगइनले आदेश, मेनु वस्तु, विन्डो, सेटिङ, प्यानल स्तम्भ, जडान र संग्रह ढाँचा थप्न सक्छ, वा कुनै कार्य गर्न अस्वीकार
+गर्न सक्छ (उदाहरणका लागि, कुनै प्लगइनले केही फाइल मेटिनबाट रोक्न सक्छ)। प्लगइनहरू DOS Navigator को भाग होइनन्,
+त्यसमा कुनै प्लगइन थिएन।</p>
+<p><strong>प्लगइन तपाईंको अधिकारसहित चल्छ</strong>: तपाईं जे पढ्न र बदल्न सक्नुहुन्छ, त्यो पनि पढ्न र बदल्न सक्छ। प्लगइन
+क्याटलगबाट स्थापना गर्नुहोस्, जसका प्लगइन कसैले पढेका छन्, वा तपाईंले विश्वास गर्ने मानिसहरूबाट।</p>
+<p>प्लगइनमा हुने हरेक परिवर्तन Navigator अर्को पटक सुरु हुँदा लागू हुन्छ। Navigator चलिरहेका बेला कहिल्यै कुनै प्लगइन
+लोड वा अनलोड गर्दैन।</p>
+<h2 id="प्लगइनहरूले-मेनुमा-कहाँ-थप्छन्">प्लगइनहरूले मेनुमा कहाँ थप्छन्<a class="anchor" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82%E0%A4%B2%E0%A5%87-%E0%A4%AE%E0%A5%87%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE-%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%81-%E0%A4%A5%E0%A4%AA%E0%A5%8D%E0%A4%9B%E0%A4%A8%E0%A5%8D" aria-hidden="true">§</a></h2>
+<p>प्लगइनहरूले Navigator का मेनु लामो बनाउँदैनन्। खेल <code>≡ &gt; खेल</code> मा हुन्छ, जसले कुनै खेल प्लगइन स्थापना हुनेबित्तिकै
+<em>खेल</em> वस्तुको ठाउँ लिन्छ, र त्यसमा Navigator को आफ्नै खेल सबैभन्दा पहिले हुन्छ। प्लगइनले अर्को मेनुमा जे थप्छ, त्यो
+त्यस मेनुको <em>प्लगइनहरू</em> उपमेनुमा हुन्छ (<code>उपकरणहरू &gt; प्लगइनहरू</code>, <code>डिस्क &gt; प्लगइनहरू</code>), जसरी दायाँ-क्लिक मेनुमा
+थपेको कुरा त्यस मेनुको <em>प्लगइनहरू</em> उपमेनुमा हुन्छ। हरेक उपमेनु तब मात्र देखिन्छ जब कुनै प्लगइनले त्यसमा केही
+राखेको हुन्छ।</p>
+<p><a href="#navigator-%E0%A4%95%E0%A4%BE-%E0%A4%86%E0%A4%AB%E0%A5%8D%E0%A4%A8%E0%A5%88-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82">Navigator का आफ्नै प्लगइनहरू</a> मध्ये एउटा बन्नुअघि Navigator को भाग रहेको सुविधा
+आफ्नो पुरानै ठाउँमा रहन्छ: <em>फाइल &gt; परियोजनाहरू</em>, <em>फाइल &gt; इन्कोडिङ &gt; इन्क्रिप्सन</em>, <em>सम्पादक &gt; विकल्पहरू &gt; विभाजित पूर्वावलोकन</em>, <em>सम्पादक &gt; भाषा सर्भर</em>, <em>डिस्क &gt; फोल्डर आकारहरू</em>, र
+<em>उपकरणहरू &gt; लिङ्क</em> तथा <em>उपकरणहरू &gt; रिमोट शेल</em> का प्रविष्टिहरू।</p>
+<h2 id="navigator-का-आफ्नै-प्लगइनहरू">Navigator का आफ्नै प्लगइनहरू<a class="anchor" href="#navigator-%E0%A4%95%E0%A4%BE-%E0%A4%86%E0%A4%AB%E0%A5%8D%E0%A4%A8%E0%A5%88-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82" aria-hidden="true">§</a></h2>
+<p>यी प्लगइनहरू पनि Navigator का लेखकहरूले नै लेख्छन्, तर यी Navigator का प्याकेजको भाग होइनन्: तीमध्ये कुनै
+<a href="#%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A4%B2%E0%A4%97">क्याटलग</a> बाट वा <code>nav plugin install ID</code> ले स्थापना गर्नुहोस्। स्थापना भएपछि त्यसको म्यानुअल मद्दतको
+सामग्रीको अन्त्यमा <em>प्लगइनहरू</em> अन्तर्गत सूचीमा आउँछ।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>प्लगइन</th>
+<th>यसले के थप्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP र FTPS सर्भर, Windows र Samba सेयर, Amazon S3 र त्यससँग मिल्ने भण्डारण, र rclone का सबै रिमोट</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Docker र Podman कन्टेनर, adb मार्फत Android उपकरण, Kubernetes पड</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument र अन्य, जसलाई <kbd>F3</kbd> ले पृष्ठका रूपमा देखाउँछ</td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>फाइल &gt; इन्कोडिङ &gt; इन्क्रिप्सन</em>, GnuPG वा age सँग</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>डिस्क &gt; फोल्डर आकारहरू</em>: कुनै फोल्डरमुनि ठाउँ केले ओगटेको छ</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>सम्पादक &gt; विकल्पहरू &gt; विभाजित पूर्वावलोकन</em>: Markdown वा HTML पाठलाई रेन्डर गरेर छेउमै देखाउनुहोस्</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>सम्पादक &gt; भाषा सर्भर</em>: lsp.ini ले तोकेको भाषा सर्भरमा पाठ खोल्नुहोस्</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>उपकरणहरू &gt; प्लगइनहरू &gt; API क्लाइन्ट</em>: Bruno ले जस्तै पठाइने र राखिने HTTP अनुरोधहरू, वातावरण र इतिहाससहित; Postman, OpenAPI र cURL आयात</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>उपकरणहरू &gt; प्लगइनहरू &gt; IRC क्लाइन्ट</em>: mIRC ले जस्तै IRC, हरेक च्यानल र निजी कुराकानीका लागि एउटा ट्याब, लग र DCC फाइल स्थानान्तरणसहित</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>फाइल &gt; परियोजनाहरू</em>: सम्पादकको छेउमा फोल्डरको रूख, त्यसका फाइलहरू ट्याबमा</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>प्रक्रिया सूची र प्रणाली मनिटर; प्रणालीका सेवाहरू</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>git को लग, कमिट र ब्रान्च; git, Mercurial, Subversion र Jujutsu का लागि स्थिति अक्षर</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>बाँकी क्याटलगमा छन्: ब्याकअप, स्न्यापसट, भल्ट, ट्याग, फोटो, सङ्गीत, PDF उपकरण, सङ्गीत प्लेयर, cron काम, वेब सेयर,
+सहायक र खेलहरू।</p>
+<h2 id="प्लगइन-बाकस">प्लगइन बाकस<a class="anchor" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%AC%E0%A4%BE%E0%A4%95%E0%A4%B8" aria-hidden="true">§</a></h2>
+<p><code>विकल्पहरू &gt; प्लगइनहरू</code> ले हरेक प्लगइनलाई त्यसको संस्करण र स्थितिसहित सूचीमा देखाउँछ:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>स्थिति</th>
+<th>यसको अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>चलिरहेको</td>
+<td>लोड भएको छ र काम गरिरहेको छ</td>
+</tr>
+<tr>
+<td>बन्द</td>
+<td>असक्षम; Navigator ले यसलाई लोड गर्दैन</td>
+</tr>
+<tr>
+<td>असफल</td>
+<td>लोड वा सुरु हुँदा यसले त्रुटि दियो, र छोडियो। सूचीमुनिका पङ्क्तिहरूले पहिले कारण बताउँछन्; <a href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%85%E0%A4%B8%E0%A4%AB%E0%A4%B2-%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%A6%E0%A4%BE"><code>किन</code></a> ले पूरा प्रतिवेदन देखाउँछ</td>
+</tr>
+<tr>
+<td>यो Navigator को होइन</td>
+<td>यो Navigator को, वा त्यसको प्लगइन इन्टरफेसको, अर्को संस्करणका लागि लेखिएको हो, र लोड हुँदैन</td>
+</tr>
+<tr>
+<td>पुन: सुरुपछि सक्रिय, पुन: सुरुपछि बन्द, पुन: सुरुपछि हटिन्छ, <em>संस्करण</em> पुन: सुरुपछि</td>
+<td>Navigator फेरि सुरु हुने प्रतीक्षामा रहेको परिवर्तन</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>सूचीमुनिका पङ्क्तिहरू कर्सरमुनिको प्लगइनबारे हुन्: त्यो किन असफल भयो वा छोडियो, यदि त्यसो भएको भए, त्यसपछि
+त्यसको विवरण, वर्ग र ट्याग, त्यसपछि त्यो कहाँबाट आयो: Navigator ले स्थापना गरेको, pip ले स्थापना गरेको, वा
+<code>navigator.ini</code> को छेउमा रहेको <code>plugins/</code> भित्रको फोल्डर।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>बटन</th>
+<th>यसले के गर्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सक्षम, असक्षम</td>
+<td>अर्को सुरुआतदेखि प्लगइन खोल्छ वा बन्द गर्छ। यो <code>navigator.ini</code> मा <code>[plugins]</code> अन्तर्गत लेखिन्छ</td>
+</tr>
+<tr>
+<td>हटाउने</td>
+<td>Navigator ले स्थापना गरेको प्लगइन हटाउँछ, र त्यसका सेटिङ, डाटाबेसमा त्यसका तालिका र त्यसका फाइल पनि हटाउने कि भनेर सोध्छ। pip ले स्थापना गरेको प्लगइन pip ले हटाइन्छ; <code>plugins/</code> मा रहेको चाहिँ त्यसको फोल्डर मेटाएर</td>
+</tr>
+<tr>
+<td>स्थापना</td>
+<td>फाइल वा ठेगानाबाट प्लगइन स्थापना गर्छ (तल हेर्नुहोस्)</td>
+</tr>
+<tr>
+<td>क्याटलग</td>
+<td><a href="#%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A4%B2%E0%A4%97">क्याटलग</a> खोल्छ</td>
+</tr>
+<tr>
+<td>सेटिङहरू</td>
+<td>चलिरहेको प्लगइनको <code>विकल्पहरू &gt; सेटिङहरू</code> मा रहेको पृष्ठ खोल्छ, यदि त्यसको छ भने</td>
+</tr>
+<tr>
+<td>किन</td>
+<td>असफल भएको वा छोडिएको प्लगइनका लागि: <a href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%85%E0%A4%B8%E0%A4%AB%E0%A4%B2-%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%A6%E0%A4%BE">किन</a>, पूरै</td>
+</tr>
+<tr>
+<td>पुन: सुरु</td>
+<td>डेस्कटपका विन्डो राखेर Navigator फेरि सुरु गर्छ, ताकि परिवर्तनहरू लागू होऊन्। बाहिरिँदा जस्तै यसले सुरक्षित नगरिएका पाठ र पृष्ठभूमिका कामबारे सोध्छ</td>
+</tr>
+<tr>
+<td>बन्द</td>
+<td>बाकस बन्द गर्छ। बटनहरूले गरेको काम रहन्छ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="प्लगइन-असफल-हुँदा">प्लगइन असफल हुँदा<a class="anchor" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8-%E0%A4%85%E0%A4%B8%E0%A4%AB%E0%A4%B2-%E0%A4%B9%E0%A5%81%E0%A4%81%E0%A4%A6%E0%A4%BE" aria-hidden="true">§</a></h2>
+<p><code>किन</code> ले एउटा बाकस खोल्छ जसमा प्लगइन असफल हुनुको कारण र त्यसमुनि त्यो प्रतिवेदन हुन्छ जुन Navigator ले
+<code>errors.log</code> मा (आफ्नो डाटाबेसको छेउमा) लेख्यो, जब प्लगइनले आयात, दर्ता वा सुरु हुँदा त्रुटि दियो: त्रुटि र त्यो
+आएका कोडका पङ्क्तिहरू, अन्तिम पङ्क्ति आफैँ त्रुटि। <code>प्रतिलिपि</code> ले कारण र प्रतिवेदन क्लिपबोर्डमा राख्छ, प्लगइनको
+मर्मत गर्ने व्यक्तिलाई पठाउन। आफ्नो कुनै पनि कोड चल्नुअघि नै छोडिएको प्लगइन (त्यसको <code>plugin.toml</code> पढ्न सकिएन,
+वा त्यो अर्को Navigator का लागि हो) को कुनै प्रतिवेदन हुँदैन: कारण मात्र हुन्छ।</p>
+<p>सामान्य कारणहरू:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>कारण</th>
+<th>के गर्ने</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>प्लगइनलाई स्थापना नभएको पुस्तकालय चाहिन्छ। यसलाई क्याटलगबाट फेरि स्थापना गर्नुहोस्, जसले यसलाई चाहिने सबै स्थापना गर्छ, वा पुस्तकालय स्थापना गर्नुहोस्</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>कुनै प्रविष्टि बिन्दुले Python ले भेट्टाउन नसक्ने प्याकेजको नाम लिन्छ: pip ले हटाइएको तर पूरै नहटेको प्लगइन। यसलाई pip ले फेरि स्थापना गर्नुहोस् वा हटाउनुहोस्</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>दुई प्लगइनको id एउटै छ; पहिले भेटिएको लोड हुन्छ र अर्को छोडिन्छ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="क्याटलग">क्याटलग<a class="anchor" href="#%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A4%B2%E0%A4%97" aria-hidden="true">§</a></h2>
+<p><code>क्याटलग</code> ले प्लगइन अनुक्रमणिका पढ्छ, अर्थात् Navigator का मर्मतकर्ताहरूले पढेका प्लगइनहरूको सूची, र तिनलाई स्क्रिनले
+दिएजति ठूलो ग्रिडमा देखाउँछ। <code>खोज्नुहोस्</code> मा टाइप गर्नुहोस् (वा सिधै ग्रिडमा टाइप गर्नुहोस्), अनि नाम, विवरण वा
+ट्यागमा टाइप गरिएका सबै शब्द भएका प्लगइन मात्र रहन्छन्। <code>वर्ग</code> ले एकै प्रकारका प्लगइन राख्छ: फाइल र ड्राइभ, दर्शक
+र कागजात, विकास, प्रणाली, मल्टिमिडिया, उत्पादकत्व, AI, खेल, वा सबै। हरेक पङ्क्तिले देखाउँछ:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>स्तम्भ</th>
+<th>यसले के देखाउँछ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>स्थिति</td>
+<td><em>स्थापित</em>, <em>अद्यावधिक</em> (तपाईंकोभन्दा नयाँ रिलिज आएको छ), <em>उपलब्ध छैन</em> (कुनै रिलिज यो Navigator, Python वा कम्प्युटरलाई मिल्दैन), वा केही पनि होइन: स्थापना गरिएको छैन</td>
+</tr>
+<tr>
+<td>प्लगइन, नाम</td>
+<td>प्लगइनको id र त्यसको नाम</td>
+</tr>
+<tr>
+<td>वर्ग</td>
+<td>यो कस्तो प्रकारको प्लगइन हो (पर्याप्त चौडा स्क्रिनमा; नत्र ग्रिडमुनि देखाइन्छ)</td>
+</tr>
+<tr>
+<td>पछिल्लो</td>
+<td>यो Navigator, Python र कम्प्युटरलाई मिल्ने यसको सबैभन्दा नयाँ रिलिज</td>
+</tr>
+<tr>
+<td>स्थापित</td>
+<td>तपाईंसँग भएको संस्करण, यदि छ भने</td>
+</tr>
+<tr>
+<td>विवरण</td>
+<td>यसले के गर्छ (पर्याप्त चौडा स्क्रिनमा; नत्र ग्रिडमुनि देखाइन्छ)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>स्थापित प्लगइनहरू सूचीको हाइलाइट रङमा, अद्यावधिकहरू गाढा अक्षरमा, र उपलब्ध नभएकाहरू धमिलो कोरिन्छन्। कुनै
+स्तम्भको शीर्षकमा क्लिक गर्दा त्यसअनुसार क्रमबद्ध हुन्छ, फेरि क्लिक गर्दा उल्टो। ग्रिडमाथिको पङ्क्तिले सूचीमा भएका
+प्लगइन, तीमध्ये कति स्थापित छन् र कतिको अद्यावधिक छ भनेर गन्छ। ग्रिडमुनि कर्सरमा रहेको प्लगइनको विवरण, त्यसको
+वर्ग र ट्याग, र त्यसको के स्थापित छ भन्ने हुन्छ।</p>
+<p>त्यसको छेउको बटनले त्यसले के गर्छ भनेर बताउँछ: <code>स्थापना</code> ले सबैभन्दा नयाँ मिल्ने रिलिज स्थापना गर्छ, <code>अद्यावधिक</code> ले
+तपाईंको संस्करणलाई त्यसले बदल्छ, र तपाईंसँग पछिल्लो भएमा त्यसमा <code>स्थापित</code> लेखिन्छ (र केही गर्दैन)। कुनै पङ्क्तिमा
+डबल-क्लिक गर्दा, वा त्यसमा Enter थिच्दा, त्यही हुन्छ। क्याटलग खुलै रहन्छ, त्यसको पङ्क्ति <em>स्थापित</em> बन्छ, ताकि तपाईं
+अर्को प्लगइनमा जान सक्नुहुन्छ। माथिको <code>सबै अद्यावधिक</code> ले अद्यावधिक भएका हरेक प्लगइनलाई एकपछि अर्को गर्दै प्रगति
+पट्टीमुनि अद्यावधिक गर्छ; <code>रद्द</code> स्थापना भइरहेको प्लगइन सकिएपछि रोकिन्छ, र असफल भएको प्लगइन अन्त्यमा भनिन्छ, बाँकी
+भने अद्यावधिक भइरहन्छन्। स्थापना भएको कुरा Navigator को अर्को सुरुआतदेखि चल्छ: क्याटलग बन्द गर्दा प्लगइन बाकसमा
+फर्किन्छ, जहाँ <code>पुन: सुरु</code> ले त्यो गर्छ।</p>
+<p>हरेक प्लगइन र त्यसलाई चाहिने हरेक पुस्तकालय डाउनलोड गरिन्छ र अनुक्रमणिकाले दिएको चेकसमसँग जाँचिन्छ; फरक भएको
+फाइल अस्वीकार गरिन्छ। अनुक्रमणिका हस्ताक्षरित छ, र <code>gpg</code> स्थापना भएमा Navigator ले हस्ताक्षर जाँच्छ। क्याटलगको
+तलको पङ्क्तिले अनुक्रमणिका प्रमाणित भएको छैन भन्दा Navigator ले त्यसलाई जाँच्न सकेन, र सुरक्षित जडान र चेकसममा
+भर पर्छ।</p>
+<h2 id="फाइलबाट-स्थापना">फाइलबाट स्थापना<a class="anchor" href="#%E0%A4%AB%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A4%AC%E0%A4%BE%E0%A4%9F-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%AA%E0%A4%A8%E0%A4%BE" aria-hidden="true">§</a></h2>
+<p><code>स्थापना</code> ले प्लगइनको ह्विल (<code>.whl</code> फाइल), त्यसको प्याकेजको <code>.zip</code>, वा यीमध्ये कुनैको <code>https://</code> ठेगाना माग्छ।
+यसरी स्थापना गरिएको प्लगइन कसैले समीक्षा गरेको हुँदैन, त्यसैले Navigator ले स्थापना गर्नुअघि सोध्छ।</p>
+<h2 id="आदेश-लाइनबाट">आदेश लाइनबाट<a class="anchor" href="#%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A4%9F" aria-hidden="true">§</a></h2>
+<p><code>nav plugin</code> आदेशले Navigator नखोलिकनै यही काम गर्छ:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    हरेक प्लगइन र त्यसको स्थिति
+nav plugin search WORDS            ती शब्द भएका क्याटलगका प्लगइन (--category ID: एकै प्रकारका)
+nav plugin install NAME            क्याटलगबाट एउटा प्लगइन (एउटा रिलिजका लागि NAME==VERSION)
+nav plugin install FILE.whl        फाइल वा https:// ठेगानाबाट एउटा प्लगइन, सोधेपछि
+nav plugin update                  क्याटलगले स्थापना गरेकाका नयाँ रिलिज
+nav plugin disable NAME            र enable
+nav plugin remove NAME             --purge ले त्यसका सेटिङ, तालिका र फाइल पनि हटाउँछ
+nav plugin info NAME               प्लगइनले आफ्नोबारे के भन्छ, र त्यो कहाँ छ
+</code></pre>
+<p><code>nav --no-plugins</code> ले Navigator लाई कुनै प्लगइनबिना सुरु गर्छ, जुन कुनै प्लगइनले Navigator लाई काम गर्न रोक्दा
+सहयोगी हुन्छ।</p>
+<h2 id="प्लगइनहरू-कहाँ-राखिन्छन्">प्लगइनहरू कहाँ राखिन्छन्<a class="anchor" href="#%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%97%E0%A4%87%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%82-%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%81-%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%9B%E0%A4%A8%E0%A5%8D" aria-hidden="true">§</a></h2>
+<p>Navigator ले आफूले स्थापना गरेका प्लगइन <code>~/.local/share/navigator/plugins/</code> मा राख्छ (<code>$XDG_DATA_HOME</code> सेट भएमा
+त्यसमुनि), र प्लगइनका आफ्नै फाइल <code>~/.local/share/navigator/plugin-data/</code> मा। Navigator ले अर्को प्रयोगकर्ताले बदल्न
+सक्ने फोल्डरबाट कुनै प्लगइन लोड गर्दैन। प्लगइनका मद्दत पृष्ठहरू यो मद्दतको सामग्री पृष्ठमा <em>प्लगइनहरू</em> अन्तर्गत
+सूचीमा हुन्छन्।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>मद्दत</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>स्थापना</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>अघिल्लो</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>अर्को</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ne/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>स्रोत कोड</a>
+</footer>
+</body>
+</html>

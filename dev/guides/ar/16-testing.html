@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الاختبار - Navigator</title>
+<meta name="description" content="تشغّل اختبارات Navigator التطبيق الحقيقي بلا شاشة (headless): طرفية وهمية تسجّل ما كان سيُرسم، والأحداث تُرسل إلى الحلقة بدلا من أن تُكتب. كل ما هنا موجود في navigator.testing، الذي يعيد...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ar/16-testing.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/16-testing.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/16-testing.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/16-testing.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/16-testing.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/16-testing.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/16-testing.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/16-testing.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/16-testing.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/16-testing.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/16-testing.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/16-testing.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/16-testing.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/16-testing.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/16-testing.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/16-testing.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/16-testing.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/16-testing.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/16-testing.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/16-testing.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/16-testing.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/16-testing.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/16-testing.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/16-testing.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/16-testing.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/16-testing.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/16-testing.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/16-testing.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/16-testing.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/16-testing.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/16-testing.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/16-testing.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/16-testing.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/16-testing.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/16-testing.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/16-testing.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/16-testing.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/16-testing.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/16-testing.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/16-testing.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/16-testing.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/16-testing.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/16-testing.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/16-testing.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/16-testing.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/16-testing.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/16-testing.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/16-testing.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/16-testing.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/16-testing.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/16-testing.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/16-testing.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/16-testing.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/16-testing.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/16-testing.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/16-testing.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/16-testing.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/16-testing.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/16-testing.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/16-testing.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/16-testing.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/16-testing.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/16-testing.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/16-testing.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">الاختبار</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ar/index.html"><span class="hot">ا</span>لمحتويات</a>
+    <a href="../../../install/index.html"><span class="hot">ا</span>لتثبيت</a>
+    <a href="index.html"><span class="hot">ا</span>لأدلة</a>
+    <a href="../../reference/index.html"><span class="hot">ا</span>لمرجع</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ا</span>للغة</summary>
+      <ul class="menubox">
+<li><a href="../en/16-testing.html" lang="en">English</a></li>
+<li><a href="../lv/16-testing.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/16-testing.html" lang="ru">Русский</a></li>
+<li><a href="../he/16-testing.html" lang="he">עברית</a></li>
+<li><a href="16-testing.html" lang="ar" aria-current="true">العربية</a></li>
+<li><a href="../ja/16-testing.html" lang="ja">日本語</a></li>
+<li><a href="../zh/16-testing.html" lang="zh">中文</a></li>
+<li><a href="../de/16-testing.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/16-testing.html" lang="fr">Français</a></li>
+<li><a href="../es/16-testing.html" lang="es">Español</a></li>
+<li><a href="../pt/16-testing.html" lang="pt">Português</a></li>
+<li><a href="../it/16-testing.html" lang="it">Italiano</a></li>
+<li><a href="../ko/16-testing.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/16-testing.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/16-testing.html" lang="uk">Українська</a></li>
+<li><a href="../pl/16-testing.html" lang="pl">Polski</a></li>
+<li><a href="../tr/16-testing.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/16-testing.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/16-testing.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/16-testing.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/16-testing.html" lang="th">ไทย</a></li>
+<li><a href="../hi/16-testing.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/16-testing.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/16-testing.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/16-testing.html" lang="ur">اردو</a></li>
+<li><a href="../cs/16-testing.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/16-testing.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/16-testing.html" lang="ro">Română</a></li>
+<li><a href="../hu/16-testing.html" lang="hu">Magyar</a></li>
+<li><a href="../el/16-testing.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/16-testing.html" lang="da">Dansk</a></li>
+<li><a href="../fi/16-testing.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/16-testing.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/16-testing.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/16-testing.html" lang="bg">Български</a></li>
+<li><a href="../hr/16-testing.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/16-testing.html" lang="sr">Српски</a></li>
+<li><a href="../sl/16-testing.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/16-testing.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/16-testing.html" lang="et">Eesti</a></li>
+<li><a href="../ca/16-testing.html" lang="ca">Català</a></li>
+<li><a href="../ms/16-testing.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/16-testing.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/16-testing.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/16-testing.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/16-testing.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/16-testing.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/16-testing.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/16-testing.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/16-testing.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/16-testing.html" lang="gl">Galego</a></li>
+<li><a href="../eu/16-testing.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/16-testing.html" lang="sq">Shqip</a></li>
+<li><a href="../is/16-testing.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/16-testing.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/16-testing.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/16-testing.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/16-testing.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/16-testing.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/16-testing.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/16-testing.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/16-testing.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/16-testing.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ا</span>لخط</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> خط النظام الثابت العرض</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ المحتويات</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="المحتويات">
+    <div class="frame">
+      <p class="caption">المحتويات</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">للمطورين</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┤─</span><a class="label" href="index.html">أدلة البرمجة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="01-overview.html">نظرة عامة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="02-event-loop.html">حلقة الأحداث</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="03-widgets.html">الويدجتات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="04-reactive.html">القيم التفاعلية</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="05-events-commands-keys.html">الأحداث والأوامر والمفاتيح</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="06-stylesheets.html">أوراق الأنماط</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="07-nml-syntax.html">لغة .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="08-components.html">المكوّنات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="09-dialogs-and-controls.html">مربعات الحوار وعناصر التحكم</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="10-windows-and-menus.html">النوافذ والقوائم</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="11-widgets-from-python.html">الويدجتات من Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="12-database.html">قاعدة البيانات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="13-i18n.html">الترجمة والنص من اليمين إلى اليسار</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="14-navigator-app.html">داخل Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="15-plugins.html">كتابة إضافة</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="16-testing.html" aria-current="page">الاختبار</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA">تشغيل الاختبارات</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#navigator-%D8%A8%D9%84%D8%A7-%D8%B4%D8%A7%D8%B4%D8%A9">Navigator بلا شاشة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA">الإجراءات</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%AE%D9%8A%D8%B7">انتظار عمل على خيط</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9-%D8%A8%D9%86%D9%81%D8%B3%D9%83">تشغيل الحلقة بنفسك</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%88%D9%8A%D8%AF%D8%AC%D8%AA-%D8%A3%D9%88-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9">اختبار ويدجت أو نموذج مباشرة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85-%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85">الإطارات أم مرات الرسم</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA">قاعدة البيانات في الاختبارات</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%83%D8%B4%D9%81-%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D8%A7%D8%A8%D9%82">كشف حالات التسابق</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┘─</span><a class="label" href="#%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%81%D9%8A%D8%A9-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9">على طرفية حقيقية</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┘─</span><a class="label" href="../../reference/index.html">مرجع المكتبة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ar" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">الاختبار</h1>
+<article>
+<p>تشغّل اختبارات Navigator التطبيق الحقيقي بلا شاشة (headless): طرفية وهمية تسجّل ما كان سيُرسم، والأحداث تُرسل إلى الحلقة بدلا من أن تُكتب. كل ما هنا موجود في <a href="../../reference/navigator/testing.html"><code>navigator.testing</code></a>، الذي يعيد <code>tests/conftest.py</code> تصديره وتستورده الإضافات مباشرة.</p>
+<h2 id="تشغيل-الاختبارات">تشغيل الاختبارات<a class="anchor" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w">                                   </span><span class="c1"># everything (minutes)</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py<span class="w">                 </span><span class="c1"># one file</span>
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py::test_cursor_movement_is_clamped
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-k<span class="w"> </span><span class="s2">"rescan and cursor"</span><span class="w">            </span><span class="c1"># by name</span>
+</code></pre>
+<p><code>pytest | tail</code> يخرج بالحالة 0 مهما كانت النتيجة: اقرأ سطر الملخص.</p>
+<h2 id="navigator-بلا-شاشة">Navigator بلا شاشة<a class="anchor" href="#navigator-%D8%A8%D9%84%D8%A7-%D8%B4%D8%A7%D8%B4%D8%A9" aria-hidden="true">§</a></h2>
+<p>ابنِ <code>Navigator</code> مع <a href="../../reference/navigator/testing.html#faketerminal"><code>FakeTerminal</code></a> وسلّمه إلى <a href="../../reference/navigator/testing.html#run_app"><code>run_app()</code></a> مع قائمة من الإجراءات. <code>run_app</code> تبدأ الحلقة، وتطبّق الإجراءات بالترتيب، ثم تُنهي التطبيق وتعود.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"listing"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">files</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"a.txt"</span><span class="p">,</span> <span class="s2">"b.txt"</span><span class="p">,</span> <span class="s2">"c.txt"</span><span class="p">):</span>
+    <span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="n">name</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>        <span class="c1"># settings, database, XDG dirs: all throwaway</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">files</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">25</span><span class="p">))</span>
+    <span class="n">seen</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+        <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">),</span>  <span class="c1"># the directory is read</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"end"</span><span class="p">),</span>
+        <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"insert"</span><span class="p">),</span>                     <span class="c1"># tag it</span>
+        <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">cursor</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">selected</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">marked</span><span class="o">=</span><span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">marked</span><span class="p">),</span>
+    <span class="p">])</span>
+
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">{</span><span class="s2">"cursor"</span><span class="p">:</span> <span class="s2">"c.txt"</span><span class="p">,</span> <span class="s2">"marked"</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">"c.txt"</span><span class="p">})}</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">is_running</span> <span class="ow">and</span> <span class="n">app</span><span class="o">.</span><span class="n">terminal</span><span class="o">.</span><span class="n">frames</span>
+</code></pre>
+<p>داخل مجموعة اختبارات Navigator نفسها، تقوم المثبِّتات (fixtures) التلقائية في <code>tests/conftest.py</code> مسبقا بما يفعله <code>Sandbox</code> (قاعدة بيانات <code>:memory:</code> فارغة، وإعدادات افتراضية، ومجلدات XDG تحت <code>tmp_path</code>، ولا مشتركين في الخطافات)، فلا يحتاج الاختبار هناك إلا إلى بناء التطبيق:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">conftest</span><span class="w"> </span><span class="kn">import</span> <span class="n">LISTED</span><span class="p">,</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_ctrl_h_hides_dot_files</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">):</span>
+    <span class="p">(</span><span class="n">tmp_path</span> <span class="o">/</span> <span class="s2">".hidden"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">tmp_path</span><span class="p">,</span> <span class="n">tmp_path</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">))</span>
+    <span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="n">LISTED</span><span class="p">,</span>
+                  <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">)])</span>
+    <span class="k">assert</span> <span class="s2">".hidden"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">seen</span>
+</code></pre>
+<h2 id="الإجراءات">الإجراءات<a class="anchor" href="#%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA" aria-hidden="true">§</a></h2>
+<p>كل إجراء واحد مما يلي:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>الإجراء</th>
+<th>ما تفعله <code>run_app</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Event</code> (<code>KeyEvent(&quot;f5&quot;)</code>, <code>KeyEvent(&quot;a&quot;, &quot;a&quot;)</code>, <code>PasteEvent(&quot;text&quot;)</code>, <code>MouseClickEvent(3, 4, &quot;left&quot;)</code>)</td>
+<td>ترسله، ثم تنتظر حتى يُعالَج ويُرسم</td>
+</tr>
+<tr>
+<td>دالة قابلة للاستدعاء تأخذ التطبيق</td>
+<td>تستدعيها على الحلقة، ثم تنتظر بالطريقة نفسها</td>
+</tr>
+<tr>
+<td><a href="../../reference/navigator/testing.html#until"><code>Until</code></a><code>(predicate, timeout=2.0)</code></td>
+<td>تنتظر حتى يتحقق <code>predicate(app)</code>؛ ويفشل الاختبار بعد انقضاء المهلة</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>تُسمّى المفاتيح كما في جداول المفاتيح: <code>KeyEvent(&quot;f8&quot;)</code>، <code>KeyEvent(&quot;h&quot;, ctrl=True)</code>، <code>KeyEvent(&quot;x&quot;, alt=True)</code>. والحرف المكتوب يحتاج إلى نصه: <code>KeyEvent(&quot;n&quot;, &quot;n&quot;)</code>.</p>
+<p>الأحداث المرسلة من دالة واحدة تقع في دفعة واحدة، وبهذا يُختبر مبدأ &quot;إطار واحد لكل دفعة&quot;. والاستثناء في إجراء يُفشل الاختبار بذلك الاستثناء. و<code>run_app</code> تعيد ما أُعطي لـ <code>app.exit(result)</code>.</p>
+<h2 id="انتظار-عمل-على-خيط">انتظار عمل على خيط<a class="anchor" href="#%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%AE%D9%8A%D8%B7" aria-hidden="true">§</a></h2>
+<p><code>run_app</code> تنتظر الأحداث المرسلة، لا العمل الذي اكتفى الحدث ببدئه: قراءة ملف، أو نسخ، أو حوار أطلقه معالج. انتظر النتيجة بـ <code>Until</code>، لا بعدد مُخمَّن من الخطوات الفارغة أبدا.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">IDLE</span><span class="p">,</span> <span class="n">LISTED</span><span class="p">,</span> <span class="n">Until</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f7"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">),</span>          <span class="c1"># a box a handler spawned is up</span>
+    <span class="n">PasteEvent</span><span class="p">(</span><span class="s2">"reports"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">),</span>
+    <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="p">(</span><span class="n">place</span> <span class="o">/</span> <span class="s2">"reports"</span><span class="p">)</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()),</span> <span class="c1"># the result itself</span>
+    <span class="n">IDLE</span><span class="p">,</span>                                          <span class="c1"># every spawned task finished (a save, a copy)</span>
+    <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">reload</span><span class="p">(),</span>
+    <span class="n">LISTED</span><span class="p">,</span>                                        <span class="c1"># no panel has a directory read in flight</span>
+    <span class="k">lambda</span> <span class="n">a</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">a</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">),</span>
+<span class="p">])</span>
+</code></pre>
+<ul>
+<li><a href="../../reference/navigator/testing.html#idle"><code>IDLE</code></a>: انتهت كل مهمة بدأها <code>spawn</code>. لا يصلح لحوار تُرك مفتوحا، فهو لا ينتهي من تلقاء نفسه.</li>
+<li><a href="../../reference/navigator/testing.html#listed"><code>LISTED</code></a>: وصلت قائمة كل لوحة. استعمله بعد نقل لوحة، أو إعادة ترتيبها، أو ملئها بنتائج بحث.</li>
+<li><code>app.modal</code> هو الحوار الذي في الأعلى، أو None.</li>
+</ul>
+<h2 id="تشغيل-الحلقة-بنفسك">تشغيل الحلقة بنفسك<a class="anchor" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9-%D8%A8%D9%86%D9%81%D8%B3%D9%83" aria-hidden="true">§</a></h2>
+<p>لمحادثة أطول مع التطبيق، شغّل <code>run_async()</code> في coroutine خاص بك وانتظر بـ <a href="../../reference/navigator/testing.html#started"><code>started()</code></a> و<a href="../../reference/navigator/testing.html#wait_until"><code>wait_until()</code></a> و<a href="../../reference/navigator/testing.html#handled"><code>handled()</code></a>:</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span><span class="p">,</span> <span class="n">PasteEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.__main__</span><span class="w"> </span><span class="kn">import</span> <span class="n">Navigator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">started</span><span class="p">,</span> <span class="n">wait_until</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"made"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="n">files</span><span class="o">.</span><span class="n">mkdir</span><span class="p">()</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">app</span> <span class="o">=</span> <span class="n">Navigator</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">files</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">25</span><span class="p">))</span>
+    <span class="n">task</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">create_task</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">run_async</span><span class="p">())</span>
+    <span class="k">await</span> <span class="n">started</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="p">)</span>           <span class="c1"># running, painted, the panel listed</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f7"</span><span class="p">))</span>             <span class="c1"># Make directory</span>
+        <span class="k">await</span> <span class="n">wait_until</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">app</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">PasteEvent</span><span class="p">(</span><span class="s2">"reports"</span><span class="p">))</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">))</span>
+        <span class="k">await</span> <span class="n">wait_until</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="s2">"reports"</span> <span class="ow">in</span> <span class="p">[</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">app</span><span class="o">.</span><span class="n">manager</span><span class="o">.</span><span class="n">left</span><span class="o">.</span><span class="n">items</span><span class="p">])</span>
+    <span class="k">finally</span><span class="p">:</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+        <span class="k">await</span> <span class="n">task</span>
+
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>
+    <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+
+<span class="k">assert</span> <span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"reports"</span><span class="p">)</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()</span>
+</code></pre>
+<p><code>handled(app)</code> تنتظر حتى يُعالَج كل حدث مرسل ويُرسم: وهذا ما يُنتظر حين يُفترض بالمفتاح ألا يغيّر شيئا مرئيا.</p>
+<h2 id="اختبار-ويدجت-أو-نموذج-مباشرة">اختبار ويدجت أو نموذج مباشرة<a class="anchor" href="#%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%88%D9%8A%D8%AF%D8%AC%D8%AA-%D8%A3%D9%88-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9" aria-hidden="true">§</a></h2>
+<p>بلا حلقة عاملة، لا شيء يفرّغ طابور التأثيرات التفاعلية. فالاختبار الذي يغيّر نموذج ويدجت مباشرة يستدعي <a href="../../reference/navigator/testing.html#settle"><code>settle()</code></a> بين الفعل والتحقق، كما تفعل الحلقة بين الدفعات:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">()</span>
+<span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">effect</span><span class="p">(</span><span class="n">counter</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">c</span><span class="p">:</span> <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">value</span><span class="p">))</span>   <span class="c1"># runs once now</span>
+
+<span class="n">counter</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span>                                 <span class="c1"># queued, not run yet</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+</code></pre>
+<p>تبدأ تأثيرات الويدجت في <code>mounted()</code>، فلا بد أن يكون في شجرة حية أولا: اجعله جذر <code>Application</code> على طرفية وهمية.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.appearance.scheme</span><span class="w"> </span><span class="kn">import</span> <span class="n">default_scheme</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Sandbox</span><span class="p">,</span> <span class="n">settle</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.panel.panel</span><span class="w"> </span><span class="kn">import</span> <span class="n">Panel</span>
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"panel"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
+<span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"sub"</span><span class="p">)</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">files</span> <span class="o">/</span> <span class="s2">"a.txt"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"a"</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="n">Sandbox</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"home"</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()):</span>
+    <span class="n">panel</span> <span class="o">=</span> <span class="n">Panel</span><span class="p">(</span><span class="n">files</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+    <span class="n">panel</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">default_scheme</span><span class="p">()</span>
+    <span class="n">Application</span><span class="p">(</span><span class="n">panel</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>   <span class="c1"># mounted: its effects run</span>
+    <span class="n">settle</span><span class="p">()</span>
+    <span class="k">assert</span> <span class="p">[</span><span class="n">entry</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">panel</span><span class="o">.</span><span class="n">items</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">".."</span><span class="p">,</span> <span class="s2">"sub"</span><span class="p">,</span> <span class="s2">"a.txt"</span><span class="p">]</span>
+
+    <span class="n">panel</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="mi">99</span>
+    <span class="n">settle</span><span class="p">()</span>                                            <span class="c1"># the panel clamps it in an effect</span>
+    <span class="k">assert</span> <span class="n">panel</span><span class="o">.</span><span class="n">selected</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s2">"a.txt"</span>
+</code></pre>
+<p>الاختبارات التي تمر عبر <code>run_app</code> لا تحتاج إلى <code>settle()</code> أبدا. ولاستدعاء معالج غير متزامن واحد مباشرة، <code>awaited(coro)</code> تشغّله حتى يكتمل.</p>
+<h2 id="الإطارات-أم-مرات-الرسم">الإطارات أم مرات الرسم<a class="anchor" href="#%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85-%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85" aria-hidden="true">§</a></h2>
+<p><code>FakeTerminal.frames</code> يحصل على مدخل واحد لكل تفريغ (flush) كتب شيئا؛ و<code>FakeTerminal.painted</code> هو كلها مجموعة معا. وعدّاد الرسم الخاص بالويدجت هو عدد تمريرات الرسم. والتمريرة التي لا تغيّر أي خلية لا تكتب شيئا، فيختلف العددان: تحقق من الذي تقصده.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pad</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">renders</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>                 <span class="c1"># asks for a repaint that paints the same cells</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">renders</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">"#"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">burst</span><span class="p">(</span><span class="n">app</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="s2">"abc"</span><span class="p">:</span>                     <span class="c1"># three events, one batch</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">key</span><span class="p">))</span>
+
+
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">pad</span> <span class="o">=</span> <span class="n">Pad</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">pad</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">),</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">burst</span><span class="p">])</span>
+
+<span class="k">assert</span> <span class="n">pad</span><span class="o">.</span><span class="n">renders</span> <span class="o">==</span> <span class="mi">3</span>                   <span class="c1"># the first paint, after "x", after the batch</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>          <span class="c1"># only the first changed anything</span>
+<span class="k">assert</span> <span class="s2">"#"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">painted</span>
+</code></pre>
+<p><code>FakeTerminal</code> يسجّل أيضا ما يطلبه التطبيق من الطرفية: <code>bells</code>، <code>clipboard</code>، <code>notifications</code>، <code>title</code>.</p>
+<h2 id="قاعدة-البيانات-في-الاختبارات">قاعدة البيانات في الاختبارات<a class="anchor" href="#%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA" aria-hidden="true">§</a></h2>
+<p>كل اختبار يحصل على قاعدة بيانات <code>:memory:</code> فارغة (المثبِّت <code>_fresh_database</code>؛ و<code>Sandbox</code> يفعل الشيء نفسه). وتُستعمل النماذج كما في التطبيق، عبر صنفها:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.config.bookmarks</span><span class="w"> </span><span class="kn">import</span> <span class="n">seed_bookmarks</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.models.marker</span><span class="w"> </span><span class="kn">import</span> <span class="n">Marker</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">test_seeding_happens_once</span><span class="p">():</span>
+    <span class="n">seed_bookmarks</span><span class="p">()</span>
+    <span class="n">seed_bookmarks</span><span class="p">()</span>
+    <span class="k">assert</span> <span class="n">Marker</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"bookmarks seeded"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<p>لا شيء يكتبه اختبار يصل إلى <code>~/.local/state/navigator/navigator.db</code>؛ فـ <code>main()</code> وحدها تفتح ملفا.</p>
+<h2 id="كشف-حالات-التسابق">كشف حالات التسابق<a class="anchor" href="#%D9%83%D8%B4%D9%81-%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D8%A7%D8%A8%D9%82" aria-hidden="true">§</a></h2>
+<p>متغيرا بيئة يجعلان توقيت الخيوط عدائيا، فيفشل الاختبار الذي يعتمد على الحظ في كل مرة بدلا من مرة في كل مئة تشغيل:</p>
+<pre class="code" dir="ltr"><code><span class="nv">NAVIGATOR_SLOW_THREADS</span><span class="o">=</span><span class="m">0</span>.05<span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_editor.py
+<span class="nv">NAVIGATOR_SLOW_THREADS</span><span class="o">=</span><span class="m">0</span>.05<span class="w"> </span><span class="nv">NAVIGATOR_SLOW_SCANS</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_nav.py
+</code></pre>
+<ul>
+<li><code>NAVIGATOR_SLOW_THREADS=SECONDS</code> يؤخّر كل ما يُرسل إلى مجمّع خيوط (<code>asyncio.to_thread</code>، <code>Background</code>) وكل خيط من خيوط navkit أو navml أو Navigator. شغّله بعد كتابة اختبار يفتح شيئا أو يقرؤه أو يحفظه أو يسرده.</li>
+<li><code>NAVIGATOR_SLOW_SCANS=1</code> يضيف قراءات اللوحات للمجلدات. والاختبار الذي لا يفشل إلا معه يحتاج إلى <code>LISTED</code>.</li>
+</ul>
+<h2 id="على-طرفية-حقيقية">على طرفية حقيقية<a class="anchor" href="#%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%81%D9%8A%D8%A9-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9" aria-hidden="true">§</a></h2>
+<p>ما لا تستطيع الطرفية الوهمية إظهاره (الوضع الخام، وتسلسلات الهروب المرسلة فعلا، و<code>SIGWINCH</code>) يُختبر بتشغيل <code>python -m navigator</code> على pty. والملف <code>tests/test_pty_end_to_end.py</code> يفعل ذلك، ويُتخطّى ما لم يُطلب:</p>
+<pre class="code" dir="ltr"><code><span class="nv">NAVIGATOR_PTY_TESTS</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests/test_pty_end_to_end.py
+</code></pre>
+<p>النمط: التفرّع (fork) على pty، وضبط حجمه، وكتابة بايتات المفاتيح، وقراءة ما يعود وتمريره إلى <code>pyte</code>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">fcntl</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pty</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">struct</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">termios</span>
+
+<span class="n">pid</span><span class="p">,</span> <span class="n">fd</span> <span class="o">=</span> <span class="n">pty</span><span class="o">.</span><span class="n">fork</span><span class="p">()</span>
+<span class="k">if</span> <span class="n">pid</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>                                       <span class="c1"># the child: the pty is its tty</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">execvp</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="p">[</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="s2">"-m"</span><span class="p">,</span> <span class="s2">"navigator"</span><span class="p">,</span> <span class="s2">"--database"</span><span class="p">,</span> <span class="s2">"/tmp/t.db"</span><span class="p">,</span>
+                               <span class="s2">"--config"</span><span class="p">,</span> <span class="s2">"/tmp/t.ini"</span><span class="p">,</span> <span class="s2">"--on-error"</span><span class="p">,</span> <span class="s2">"crash"</span><span class="p">])</span>
+<span class="n">fcntl</span><span class="o">.</span><span class="n">ioctl</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="n">termios</span><span class="o">.</span><span class="n">TIOCSWINSZ</span><span class="p">,</span> <span class="n">struct</span><span class="o">.</span><span class="n">pack</span><span class="p">(</span><span class="s2">"HHHH"</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>  <span class="c1"># rows, columns</span>
+<span class="n">os</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="sa">b</span><span class="s2">"</span><span class="se">\x1b</span><span class="s2">x"</span><span class="p">)</span>                             <span class="c1"># Alt+X</span>
+<span class="n">output</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="mi">65536</span><span class="p">)</span>                        <span class="c1"># what it painted</span>
+</code></pre>
+<p>أعطِ العملية الابنة <code>--database</code> و<code>--config</code> خاصين بها، وبيئة يشير فيها <code>HOME</code> و<code>XDG_*</code> إلى مجلد مؤقت، كي لا تمس شيئا من ملفاتك.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ar/index.html" data-key="F1"><span class="key">1</span>مساعدة</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>التثبيت</a>
+<a href="15-plugins.html" data-key="F3" rel="previous"><span class="key">3</span>السابق</a>
+<a href="17-editor-extensions.html" data-key="F4" rel="next"><span class="key">4</span>التالي</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ar/16-testing.md" data-key="F8" rel="noopener"><span class="key">8</span>الشيفرة المصدرية</a>
+</footer>
+</body>
+</html>

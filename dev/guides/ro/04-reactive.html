@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ro" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valori reactive - Navigator</title>
+<meta name="description" content="Un atribut reactiv arată ca un atribut obișnuit, dar ține minte cine l-a citit. Schimbați-l și tot ce este derivat din el devine depășit; widgeturile care l-au desenat se redesenează. Totul se...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ro/04-reactive.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/04-reactive.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/04-reactive.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/04-reactive.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/04-reactive.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/04-reactive.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/04-reactive.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/04-reactive.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/04-reactive.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/04-reactive.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/04-reactive.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/04-reactive.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/04-reactive.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/04-reactive.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/04-reactive.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/04-reactive.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/04-reactive.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/04-reactive.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/04-reactive.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/04-reactive.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/04-reactive.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/04-reactive.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/04-reactive.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/04-reactive.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/04-reactive.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/04-reactive.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/04-reactive.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/04-reactive.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/04-reactive.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/04-reactive.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/04-reactive.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/04-reactive.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/04-reactive.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/04-reactive.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/04-reactive.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/04-reactive.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/04-reactive.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/04-reactive.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/04-reactive.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/04-reactive.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/04-reactive.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/04-reactive.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/04-reactive.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/04-reactive.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/04-reactive.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/04-reactive.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/04-reactive.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/04-reactive.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/04-reactive.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/04-reactive.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/04-reactive.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/04-reactive.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/04-reactive.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/04-reactive.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/04-reactive.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/04-reactive.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/04-reactive.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/04-reactive.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/04-reactive.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/04-reactive.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/04-reactive.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/04-reactive.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/04-reactive.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/04-reactive.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Valori reactive</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ro/index.html"><span class="hot">C</span>uprins</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstalare</a>
+    <a href="index.html"><span class="hot">G</span>hiduri</a>
+    <a href="../../reference/index.html"><span class="hot">R</span>eferință</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>imbă</summary>
+      <ul class="menubox">
+<li><a href="../en/04-reactive.html" lang="en">English</a></li>
+<li><a href="../lv/04-reactive.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/04-reactive.html" lang="ru">Русский</a></li>
+<li><a href="../he/04-reactive.html" lang="he">עברית</a></li>
+<li><a href="../ar/04-reactive.html" lang="ar">العربية</a></li>
+<li><a href="../ja/04-reactive.html" lang="ja">日本語</a></li>
+<li><a href="../zh/04-reactive.html" lang="zh">中文</a></li>
+<li><a href="../de/04-reactive.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/04-reactive.html" lang="fr">Français</a></li>
+<li><a href="../es/04-reactive.html" lang="es">Español</a></li>
+<li><a href="../pt/04-reactive.html" lang="pt">Português</a></li>
+<li><a href="../it/04-reactive.html" lang="it">Italiano</a></li>
+<li><a href="../ko/04-reactive.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/04-reactive.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/04-reactive.html" lang="uk">Українська</a></li>
+<li><a href="../pl/04-reactive.html" lang="pl">Polski</a></li>
+<li><a href="../tr/04-reactive.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/04-reactive.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/04-reactive.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/04-reactive.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/04-reactive.html" lang="th">ไทย</a></li>
+<li><a href="../hi/04-reactive.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/04-reactive.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/04-reactive.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/04-reactive.html" lang="ur">اردو</a></li>
+<li><a href="../cs/04-reactive.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/04-reactive.html" lang="sv">Svenska</a></li>
+<li><a href="04-reactive.html" lang="ro" aria-current="true">Română</a></li>
+<li><a href="../hu/04-reactive.html" lang="hu">Magyar</a></li>
+<li><a href="../el/04-reactive.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/04-reactive.html" lang="da">Dansk</a></li>
+<li><a href="../fi/04-reactive.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/04-reactive.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/04-reactive.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/04-reactive.html" lang="bg">Български</a></li>
+<li><a href="../hr/04-reactive.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/04-reactive.html" lang="sr">Српски</a></li>
+<li><a href="../sl/04-reactive.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/04-reactive.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/04-reactive.html" lang="et">Eesti</a></li>
+<li><a href="../ca/04-reactive.html" lang="ca">Català</a></li>
+<li><a href="../ms/04-reactive.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/04-reactive.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/04-reactive.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/04-reactive.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/04-reactive.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/04-reactive.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/04-reactive.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/04-reactive.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/04-reactive.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/04-reactive.html" lang="gl">Galego</a></li>
+<li><a href="../eu/04-reactive.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/04-reactive.html" lang="sq">Shqip</a></li>
+<li><a href="../is/04-reactive.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/04-reactive.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/04-reactive.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/04-reactive.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/04-reactive.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/04-reactive.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/04-reactive.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/04-reactive.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/04-reactive.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/04-reactive.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fontul monospațiat al sistemului</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Cuprins</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Cuprins">
+    <div class="frame">
+      <p class="caption">Cuprins</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Dezvoltatori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Ghiduri de programare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Prezentare generală</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Bucla de evenimente</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widgeturi</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html" aria-current="page">Valori reactive</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#reactive-%C8%99i-computed">reactive și computed</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#colec%C8%9Biile-trebuie-%C3%AEnlocuite">Colecțiile trebuie înlocuite</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#o-valoare-calculat%C4%83-nu-poate-scrie">O valoare calculată nu poate scrie</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#leg%C4%83ri">Legări</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#efecte">Efecte</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#testarea-f%C4%83r%C4%83-aplica%C8%9Bie">Testarea fără aplicație</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Evenimente, comenzi și taste</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">Foi de stil</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Limbajul .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Componente</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Casete de dialog și controale</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Ferestre și meniuri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widgeturi din Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Baza de date</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Traducere și text de la dreapta la stânga</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator pe dinăuntru</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Scrierea unui plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Testare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Referința bibliotecii</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ro" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Valori reactive</h1>
+<article>
+<p>Un atribut reactiv arată ca un atribut obișnuit, dar ține minte cine l-a citit. Schimbați-l și tot ce este derivat
+din el devine depășit; widgeturile care l-au desenat se redesenează. Totul se află în
+<a href="../../reference/navkit/reactive.html"><code>navkit.reactive</code></a>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Declarație</th>
+<th>Ce este</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../reference/navkit/reactive.html#reactive"><code>reactive(default)</code></a></td>
+<td>o sursă: o valoare pe care o atribuiți</td>
+</tr>
+<tr>
+<td><a href="../../reference/navkit/reactive.html#computed"><code>computed</code></a></td>
+<td>o valoare derivată din altele, recalculată când este citită după ce acestea se schimbă</td>
+</tr>
+<tr>
+<td><a href="../../reference/navkit/reactive.html#bind"><code>bind(expression)</code></a></td>
+<td>un atribut reactiv al <em>unei singure instanțe</em> care urmează o expresie</td>
+</tr>
+<tr>
+<td><a href="../../reference/navkit/reactive.html#effect"><code>effect(obj, function)</code></a></td>
+<td>un efect secundar rulat din nou după ce intrările sale se schimbă</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="reactive-și-computed"><code>reactive</code> și <code>computed</code><a class="anchor" href="#reactive-%C8%99i-computed" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">computed</span><span class="p">,</span> <span class="n">reactive</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Selection</span><span class="p">:</span>
+    <span class="n">names</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+    <span class="n">cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="nd">@computed</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">current</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">names</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">cursor</span><span class="p">]</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">names</span> <span class="k">else</span> <span class="kc">None</span>
+
+
+<span class="n">selection</span> <span class="o">=</span> <span class="n">Selection</span><span class="p">()</span>
+<span class="n">selection</span><span class="o">.</span><span class="n">names</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"a.txt"</span><span class="p">,</span> <span class="s2">"b.txt"</span><span class="p">)</span>
+<span class="n">selection</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">selection</span><span class="o">.</span><span class="n">current</span> <span class="o">==</span> <span class="s2">"b.txt"</span>  <span class="c1"># recomputed on read, once</span>
+</code></pre>
+<p>Orice obiect cu un <code>__dict__</code> le poate purta; pe un <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a>, o schimbare
+a oricărui atribut reactiv cere o redesenare. Dați o valoare implicită mutabilă cu <code>factory=</code>:
+<code>entries: list = reactive(factory=list)</code>.</p>
+<p><strong>O scriere este verificată față de adnotare.</strong> <code>count: int = reactive(0)</code> refuză un <code>str</code> cu
+<a href="../../reference/navkit/reactive.html#reactivetypeerror"><code>ReactiveTypeError</code></a> (un <code>TypeError</code>). Adnotați cu <code>Any</code> sau
+nu adnotați deloc ca să săriți verificarea.</p>
+<h2 id="colecțiile-trebuie-înlocuite">Colecțiile trebuie înlocuite<a class="anchor" href="#colec%C8%9Biile-trebuie-%C3%AEnlocuite" aria-hidden="true">§</a></h2>
+<p>O schimbare este observată când atributului i se atribuie o valoare <em>diferită</em>. Modificarea pe loc a unei liste și
+atribuirea ei înapoi nu schimbă nimic.</p>
+<pre class="code" dir="ltr"><code><span class="n">panel</span><span class="o">.</span><span class="n">entries</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">entry</span><span class="p">)</span>               <span class="c1"># nobody is told</span>
+<span class="n">panel</span><span class="o">.</span><span class="n">entries</span> <span class="o">=</span> <span class="n">panel</span><span class="o">.</span><span class="n">entries</span>             <span class="c1"># still nobody: the same object</span>
+
+<span class="n">panel</span><span class="o">.</span><span class="n">entries</span> <span class="o">=</span> <span class="p">[</span><span class="o">*</span><span class="n">panel</span><span class="o">.</span><span class="n">entries</span><span class="p">,</span> <span class="n">entry</span><span class="p">]</span>   <span class="c1"># a new list: noticed</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">classes</span> <span class="o">=</span> <span class="n">widget</span><span class="o">.</span><span class="n">classes</span> <span class="o">|</span> <span class="p">{</span><span class="s2">"hot"</span><span class="p">}</span> <span class="c1"># frozensets the same way (or add_class())</span>
+</code></pre>
+<h2 id="o-valoare-calculată-nu-poate-scrie">O valoare calculată nu poate scrie<a class="anchor" href="#o-valoare-calculat%C4%83-nu-poate-scrie" aria-hidden="true">§</a></h2>
+<p>O valoare calculată este pură: poate fi rulată din nou oricând, chiar și în mijlocul unei desenări. Atribuirea unui
+atribut reactiv dintr-o valoare calculată ridică <a href="../../reference/navkit/reactive.html#reactiveerror"><code>ReactiveError</code></a>.
+Folosiți un efect pentru asta.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="nd">@computed</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">total</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">status</span> <span class="o">=</span> <span class="s2">"counting"</span>  <span class="c1"># ReactiveError: Panel.total is computed and may not assign Panel.status</span>
+        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">entry</span><span class="o">.</span><span class="n">size</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">entries</span><span class="p">)</span>
+</code></pre>
+<h2 id="legări">Legări<a class="anchor" href="#leg%C4%83ri" aria-hidden="true">§</a></h2>
+<p><code>obj.attr = bind(lambda obj: ...)</code> face ca atributul unei singure instanțe să urmeze o expresie. Expresia primește
+obiectul care deține atributul; rulează leneș și rulează din nou doar când s-a schimbat ceva din ce a citit. În
+asta se compilează expresiile de proprietăți din marcaj.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">ReactiveError</span><span class="p">,</span> <span class="n">bind</span><span class="p">,</span> <span class="n">is_bound</span><span class="p">,</span> <span class="n">reactive</span><span class="p">,</span> <span class="n">unbind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">parent</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">25</span><span class="p">)</span>
+<span class="n">child</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Widget</span><span class="p">())</span>
+<span class="n">child</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">child</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">40</span>
+<span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="k">assert</span> <span class="n">child</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">50</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">child</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>  <span class="c1"># assigning over a live binding raises</span>
+<span class="k">except</span> <span class="n">ReactiveError</span><span class="p">:</span>
+    <span class="k">pass</span>
+
+<span class="n">unbind</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>  <span class="c1"># keeps the last value; now assignable again</span>
+<span class="n">child</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">is_bound</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li><strong>Atribuirea unei valori peste o legare activă ridică o excepție.</strong> Folosiți întâi <code>unbind()</code> sau atribuiți un alt
+<code>bind()</code> ca s-o înlocuiți.</li>
+<li><a href="../../reference/navkit/reactive.html#unbind"><code>unbind()</code></a>, <a href="../../reference/navkit/reactive.html#is_bound"><code>is_bound()</code></a>
+și <a href="../../reference/navkit/reactive.html#peek"><code>peek()</code></a> numesc atributul prin atributul său de clasă
+(<code>Widget.width</code>), nu printr-un șir.</li>
+<li><code>bind()</code> pe un atribut care nu este reactiv este pur și simplu stocat: nimic nu urmează expresia. Reprezentarea sa
+(repr), <code>&lt;unassigned binding ...&gt;</code>, o dă de gol.</li>
+<li>O proprietate a unui widget prin care widgetul însuși navighează, cum este <code>path</code> al unui panou, nu poate fi
+legată: i se atribuie valori pe măsură ce utilizatorul se deplasează. Dați-i în schimb o valoare de pornire.</li>
+</ul>
+<h2 id="efecte">Efecte<a class="anchor" href="#efecte" aria-hidden="true">§</a></h2>
+<p>Un efect rulează o dată imediat (așa află ce citește), apoi din nou după ce se schimbă oricare dintre acele valori.
+Rulează <strong>după lotul de evenimente, înainte de desenare</strong>, niciodată în mijlocul unui handler. Poate atribui, poate
+citi discul printr-un fir de execuție sau orice altceva.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Viewer</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+    <span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># In mounted(), not __init__: remove() disposes a widget's effects.</span>
+        <span class="n">effect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">Viewer</span><span class="o">.</span><span class="n">_retitle</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_retitle</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">title</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"View: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="w"> </span><span class="ow">or</span><span class="w"> </span><span class="s1">'nothing'</span><span class="si">}</span><span class="s2">"</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">path</span> <span class="o">=</span> <span class="s2">"/etc/hosts"</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">viewer</span> <span class="o">=</span> <span class="n">Viewer</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">viewer</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">()),</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">viewer</span><span class="o">.</span><span class="n">title</span> <span class="o">==</span> <span class="s2">"View: /etc/hosts"</span>
+</code></pre>
+<p><strong>Efectele își au locul în <code>mounted()</code></strong> pentru orice widget care poate fi eliminat și pus la loc:
+<a href="../../reference/navkit/widget.html#widgetremove"><code>remove()</code></a> eliberează efectele întregului subarbore, iar un widget
+pus la loc este montat din nou. <code>effect()</code> întoarce un handle a cărui metodă <code>dispose()</code> îl oprește mai devreme.</p>
+<p>Folosiți <a href="../../reference/navkit/reactive.html#peek"><code>peek(obj, Class.attr)</code></a> ca să citiți o valoare în interiorul unui
+efect fără să depindeți de ea, de obicei atributul pe care efectul urmează să-l atribuie.</p>
+<h2 id="testarea-fără-aplicație">Testarea fără aplicație<a class="anchor" href="#testarea-f%C4%83r%C4%83-aplica%C8%9Bie" aria-hidden="true">§</a></h2>
+<p>Fără o buclă care rulează, nimic nu execută efectele aflate în coadă. Un test care schimbă direct un model apelează
+<a href="../../reference/navigator/testing.html#settle"><code>settle()</code></a> înainte de verificări.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Model</span><span class="p">:</span>
+    <span class="n">query</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">Model</span><span class="p">()</span>
+<span class="n">searches</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">effect</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">m</span><span class="p">:</span> <span class="n">searches</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">query</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">query</span> <span class="o">=</span> <span class="s2">"*.py"</span>
+<span class="k">assert</span> <span class="n">searches</span> <span class="o">==</span> <span class="p">[</span><span class="s2">""</span><span class="p">]</span>  <span class="c1"># queued, not run</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">searches</span> <span class="o">==</span> <span class="p">[</span><span class="s2">""</span><span class="p">,</span> <span class="s2">"*.py"</span><span class="p">]</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ro/index.html" data-key="F1"><span class="key">1</span>Ajutor</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Instalare</a>
+<a href="03-widgets.html" data-key="F3" rel="previous"><span class="key">3</span>Anterioara</a>
+<a href="05-events-commands-keys.html" data-key="F4" rel="next"><span class="key">4</span>Următoarea</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ro/04-reactive.md" data-key="F8" rel="noopener"><span class="key">8</span>Cod sursă</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>事件迴圈 - Navigator</title>
+<meta name="description" content="一切都在同一個 asyncio 迴圈上執行，這個迴圈由 Application 擁有。處理常式、副作用、計時器和繪製都輪流在它上面執行；只有磁碟與網路工作會交給執行緒。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh_TW/02-event-loop.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/02-event-loop.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/02-event-loop.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/02-event-loop.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/02-event-loop.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/02-event-loop.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/02-event-loop.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/02-event-loop.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/02-event-loop.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/02-event-loop.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/02-event-loop.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/02-event-loop.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/02-event-loop.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/02-event-loop.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/02-event-loop.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/02-event-loop.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/02-event-loop.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/02-event-loop.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/02-event-loop.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/02-event-loop.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/02-event-loop.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/02-event-loop.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/02-event-loop.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/02-event-loop.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/02-event-loop.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/02-event-loop.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/02-event-loop.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/02-event-loop.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/02-event-loop.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/02-event-loop.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/02-event-loop.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/02-event-loop.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/02-event-loop.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/02-event-loop.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/02-event-loop.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/02-event-loop.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/02-event-loop.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/02-event-loop.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/02-event-loop.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/02-event-loop.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/02-event-loop.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/02-event-loop.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/02-event-loop.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/02-event-loop.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/02-event-loop.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/02-event-loop.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/02-event-loop.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/02-event-loop.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/02-event-loop.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/02-event-loop.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/02-event-loop.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/02-event-loop.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/02-event-loop.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/02-event-loop.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/02-event-loop.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/02-event-loop.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/02-event-loop.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/02-event-loop.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/02-event-loop.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/02-event-loop.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/02-event-loop.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/02-event-loop.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/02-event-loop.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/02-event-loop.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">事件迴圈</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh_TW/index.html"><span class="hot">目</span>錄</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/02-event-loop.html" lang="en">English</a></li>
+<li><a href="../lv/02-event-loop.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/02-event-loop.html" lang="ru">Русский</a></li>
+<li><a href="../he/02-event-loop.html" lang="he">עברית</a></li>
+<li><a href="../ar/02-event-loop.html" lang="ar">العربية</a></li>
+<li><a href="../ja/02-event-loop.html" lang="ja">日本語</a></li>
+<li><a href="../zh/02-event-loop.html" lang="zh">中文</a></li>
+<li><a href="../de/02-event-loop.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/02-event-loop.html" lang="fr">Français</a></li>
+<li><a href="../es/02-event-loop.html" lang="es">Español</a></li>
+<li><a href="../pt/02-event-loop.html" lang="pt">Português</a></li>
+<li><a href="../it/02-event-loop.html" lang="it">Italiano</a></li>
+<li><a href="../ko/02-event-loop.html" lang="ko">한국어</a></li>
+<li><a href="02-event-loop.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../uk/02-event-loop.html" lang="uk">Українська</a></li>
+<li><a href="../pl/02-event-loop.html" lang="pl">Polski</a></li>
+<li><a href="../tr/02-event-loop.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/02-event-loop.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/02-event-loop.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/02-event-loop.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/02-event-loop.html" lang="th">ไทย</a></li>
+<li><a href="../hi/02-event-loop.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/02-event-loop.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/02-event-loop.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/02-event-loop.html" lang="ur">اردو</a></li>
+<li><a href="../cs/02-event-loop.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/02-event-loop.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/02-event-loop.html" lang="ro">Română</a></li>
+<li><a href="../hu/02-event-loop.html" lang="hu">Magyar</a></li>
+<li><a href="../el/02-event-loop.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/02-event-loop.html" lang="da">Dansk</a></li>
+<li><a href="../fi/02-event-loop.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/02-event-loop.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/02-event-loop.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/02-event-loop.html" lang="bg">Български</a></li>
+<li><a href="../hr/02-event-loop.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/02-event-loop.html" lang="sr">Српски</a></li>
+<li><a href="../sl/02-event-loop.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/02-event-loop.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/02-event-loop.html" lang="et">Eesti</a></li>
+<li><a href="../ca/02-event-loop.html" lang="ca">Català</a></li>
+<li><a href="../ms/02-event-loop.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/02-event-loop.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/02-event-loop.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/02-event-loop.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/02-event-loop.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/02-event-loop.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/02-event-loop.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/02-event-loop.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/02-event-loop.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/02-event-loop.html" lang="gl">Galego</a></li>
+<li><a href="../eu/02-event-loop.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/02-event-loop.html" lang="sq">Shqip</a></li>
+<li><a href="../is/02-event-loop.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/02-event-loop.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/02-event-loop.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/02-event-loop.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/02-event-loop.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/02-event-loop.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/02-event-loop.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/02-event-loop.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/02-event-loop.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/02-event-loop.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">開發人員</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">程式設計指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概觀</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html" aria-current="page">事件迴圈</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%95%9F%E5%8B%95%E8%88%87%E5%81%9C%E6%AD%A2">啟動與停止</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%BF%B4%E5%9C%88%E7%9A%84%E4%B8%80%E8%BC%AA">迴圈的一輪</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%8A%95%E9%81%9E%E4%BA%8B%E4%BB%B6">投遞事件</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%99%95%E7%90%86%E5%B8%B8%E5%BC%8F%E6%98%AF-async-def">處理常式是 async def</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%99%95%E7%90%86%E5%B8%B8%E5%BC%8F%E5%95%9F%E5%8B%95%E5%B7%A5%E4%BD%9C%E8%80%8C%E4%B8%8D%E7%AD%89%E5%BE%85%E5%AE%83">處理常式啟動工作，而不等待它</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%A8%88%E6%99%82%E5%99%A8">計時器</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BB%BB%E4%BD%95%E5%8F%AF%E8%83%BD%E7%AD%89%E5%BE%85%E7%A3%81%E7%A2%9F%E7%9A%84%E5%B7%A5%E4%BD%9C%E9%83%BD%E4%B8%8D%E5%9C%A8%E8%BF%B4%E5%9C%88%E4%B8%8A%E5%9F%B7%E8%A1%8C">任何可能等待磁碟的工作都不在迴圈上執行</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E7%99%BC%E7%94%9F%E9%8C%AF%E8%AA%A4%E6%99%82">發生錯誤時</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">反應式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令與按鍵</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">樣式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 語言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">元件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">對話方塊與控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">視窗與選單</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">從 Python 使用控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">資料庫</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻譯與從右到左的文字</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的內部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">撰寫外掛程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">測試</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">程式庫參考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">事件迴圈</h1>
+<article>
+<p>一切都在同一個 asyncio 迴圈上執行，這個迴圈由 <a href="../../reference/navkit/application.html#application"><code>Application</code></a> 擁有。處理常式、副作用、計時器和繪製都輪流在它上面執行；只有磁碟與網路工作會交給執行緒。</p>
+<h2 id="啟動與停止">啟動與停止<a class="anchor" href="#%E5%95%9F%E5%8B%95%E8%88%87%E5%81%9C%E6%AD%A2" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyApp</span><span class="p">(</span><span class="n">Application</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_start</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="o">...</span>  <span class="c1"># the terminal is ready; the first frame has not been painted yet</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_stop</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="o">...</span>  <span class="c1"># the loop has ended; the terminal is not restored yet</span>
+
+
+<span class="n">result</span> <span class="o">=</span> <span class="n">MyApp</span><span class="p">(</span><span class="n">root_widget</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s2">"My app"</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</code></pre>
+<p><a href="../../reference/navkit/application.html#applicationrun"><code>run()</code></a> 會一直阻塞，直到 <a href="../../reference/navkit/application.html#applicationexit"><code>exit(result)</code></a> 被呼叫，然後傳回 <code>result</code>。<a href="../../reference/navkit/application.html#applicationrun_async"><code>run_async()</code></a> 是同一件事的協程版本，供已經擁有迴圈的呼叫端使用。</p>
+<h2 id="迴圈的一輪">迴圈的一輪<a class="anchor" href="#%E8%BF%B4%E5%9C%88%E7%9A%84%E4%B8%80%E8%BC%AA" aria-hidden="true">§</a></h2>
+<p>每一輪會取出<strong>所有已排入佇列的事件</strong>（一個批次），逐一分派，執行它們排入佇列的反應式副作用，然後繪製<strong>一個</strong>畫格。畫格會與上一個畫格比對差異，因此只寫出有變更的儲存格。一次貼上或一次滑鼠拖曳只需重繪一次，而不是每個事件重繪一次。</p>
+<pre class="code" dir="ltr"><code>wait for an event
+  -&gt; dispatch it, and every other event already queued   (handlers run)
+  -&gt; flush reactive effects                              (effects run)
+  -&gt; paint once, if anything asked for it                (render() runs)
+</code></pre>
+<p>控制項以 <a href="../../reference/navkit/widget.html#widgetinvalidate"><code>invalidate()</code></a> 要求重繪；指派它的任一反應式屬性時，會自動替您做這件事。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">keys_seen</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">renders</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">renders</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">keys_seen</span><span class="p">),</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">keys_seen</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>  <span class="c1"># a plain attribute changed, so say so</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">burst</span><span class="p">(</span><span class="n">app</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>  <span class="c1"># posted together: one batch</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">))</span>
+
+
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">counter</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">()),</span> <span class="p">[</span><span class="n">burst</span><span class="p">])</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">keys_seen</span> <span class="o">==</span> <span class="mi">5</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">renders</span> <span class="o">==</span> <span class="mi">2</span>  <span class="c1"># the first frame, then one for the whole batch</span>
+</code></pre>
+<h2 id="投遞事件">投遞事件<a class="anchor" href="#%E6%8A%95%E9%81%9E%E4%BA%8B%E4%BB%B6" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/app/focus.html#focuspost_event"><code>post_event()</code></a> 會將一個事件排入佇列，就像終端機送來的一樣。它會加入目前的批次。從其他執行緒則應改用 <a href="../../reference/navkit/app/focus.html#focuscall_from_thread"><code>call_from_thread()</code></a>。</p>
+<pre class="code" dir="ltr"><code><span class="n">app</span><span class="o">.</span><span class="n">post_event</span><span class="p">(</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f10"</span><span class="p">))</span>
+<span class="n">app</span><span class="o">.</span><span class="n">call_from_thread</span><span class="p">(</span><span class="n">panel</span><span class="o">.</span><span class="n">reload</span><span class="p">)</span>  <span class="c1"># from a watcher thread: runs on the loop, then paints</span>
+</code></pre>
+<h2 id="處理常式是-async-def">處理常式是 <code>async def</code><a class="anchor" href="#%E8%99%95%E7%90%86%E5%B8%B8%E5%BC%8F%E6%98%AF-async-def" aria-hidden="true">§</a></h2>
+<p>每個 <code>on_*</code> 方法都會被 await，因此必須是 <code>async def</code>；一般的 <code>def</code> 在類別建立時就會被拒絕。</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Bad</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>  <span class="c1"># TypeError: Bad.on_key must be `async def`</span>
+        <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<p>無法在呼叫處被 await 的生命週期掛鉤沒有 <code>on_</code> 名稱：<a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a> 和 <a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a> 是一般方法。</p>
+<h2 id="處理常式啟動工作而不等待它">處理常式啟動工作，而不等待它<a class="anchor" href="#%E8%99%95%E7%90%86%E5%B8%B8%E5%BC%8F%E5%95%9F%E5%8B%95%E5%B7%A5%E4%BD%9C%E8%80%8C%E4%B8%8D%E7%AD%89%E5%BE%85%E5%AE%83" aria-hidden="true">§</a></h2>
+<p>迴圈只會在處理常式返回後才繪製。如果處理常式 await 的東西要靠之後的按鍵才能完成（例如對話方塊的回答），它就會卡住迴圈：對話方塊永遠不會被繪製，按鍵也永遠不會送達。這類工作要用 <a href="../../reference/navkit/widget.html#widgetspawn"><code>spawn()</code></a> 啟動，然後返回。</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"f8"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_erase</span><span class="p">())</span>  <span class="c1"># returns at once; the dialog opens in the next frame</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_erase</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">if</span> <span class="k">await</span> <span class="n">ConfirmDialog</span><span class="p">()</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">):</span>  <span class="c1"># fine: not inside a handler</span>
+            <span class="o">...</span>
+</code></pre>
+<p>在處理常式中 await <code>Dialog.execute()</code> 時，它會引發例外，而不是卡住。以 spawn 啟動的任務由應用程式保存，在應用程式停止時取消，任務引發的例外會像處理常式的例外一樣被回報。</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Slow</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">status</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">"idle"</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">status</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">status</span> <span class="o">=</span> <span class="s2">"working"</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_work</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_work</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mf">0.05</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">status</span> <span class="o">=</span> <span class="s2">"done"</span>  <span class="c1"># a reactive write: the next frame shows it</span>
+
+
+<span class="n">widget</span> <span class="o">=</span> <span class="n">Slow</span><span class="p">()</span>
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">widget</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">),</span>
+        <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">widget</span><span class="o">.</span><span class="n">status</span> <span class="o">==</span> <span class="s2">"done"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="s2">"working"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>  <span class="c1"># painted while the task was still asleep</span>
+</code></pre>
+<h2 id="計時器">計時器<a class="anchor" href="#%E8%A8%88%E6%99%82%E5%99%A8" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/application.html#applicationcall_every"><code>call_every(seconds, callback)</code></a> 每隔 <em>seconds</em> 秒 await 一次 <code>async</code> 回呼；<a href="../../reference/navkit/application.html#applicationcall_later"><code>call_later()</code></a> 只執行一次。兩者都會傳回一個可呼叫 <code>cancel()</code> 的 <a href="../../reference/navkit/application.html#repeat"><code>Repeat</code></a>。每次觸發都像事件一樣在一個批次中執行，因此之後會清空副作用並繪製一個畫格。</p>
+<p>控制項的計時器在 <code>mounted()</code> 中啟動，在 <code>unmounting()</code> 中取消：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Ticker</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">ticks</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_repeat</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">call_every</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tick</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_repeat</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_tick</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">ticks</span> <span class="o">+=</span> <span class="mi">1</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">ticks</span><span class="si">}</span><span class="s2"> ticks"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="n">ticker</span> <span class="o">=</span> <span class="n">Ticker</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">ticker</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">()),</span> <span class="p">[</span><span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">ticker</span><span class="o">.</span><span class="n">ticks</span> <span class="o">&gt;=</span> <span class="mi">3</span><span class="p">)])</span>
+</code></pre>
+<h2 id="任何可能等待磁碟的工作都不在迴圈上執行">任何可能等待磁碟的工作都不在迴圈上執行<a class="anchor" href="#%E4%BB%BB%E4%BD%95%E5%8F%AF%E8%83%BD%E7%AD%89%E5%BE%85%E7%A3%81%E7%A2%9F%E7%9A%84%E5%B7%A5%E4%BD%9C%E9%83%BD%E4%B8%8D%E5%9C%A8%E8%BF%B4%E5%9C%88%E4%B8%8A%E5%9F%B7%E8%A1%8C" aria-hidden="true">§</a></h2>
+<p>緩慢的磁碟或失去回應的網路掛載點不得讓畫面凍結。讀取、寫入和列出目錄都交給執行緒；迴圈只接收結果。例外是對使用者剛指名的路徑所做的單一、低成本的系統呼叫。</p>
+<p>控制項的小量讀取請使用 <a href="../../reference/navml/background.html#background"><code>navml.background.Background</code></a>：<code>run(widget, func, *args, done=...)</code> 在執行緒上呼叫 <code>func(*args)</code>，接著在迴圈上呼叫 <code>done(outcome)</code>，並喚醒應用程式以繪出變更。沒有應用程式在執行時，它會立即回應。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.background</span><span class="w"> </span><span class="kn">import</span> <span class="n">Background</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">Until</span><span class="p">,</span> <span class="n">run_app</span>
+
+<span class="n">READS</span> <span class="o">=</span> <span class="n">Background</span><span class="p">(</span><span class="s2">"preview"</span><span class="p">,</span> <span class="n">workers</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Preview</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">path</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">path</span> <span class="o">=</span> <span class="n">path</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>  <span class="c1"># from a handler, an effect or mounted()</span>
+        <span class="n">READS</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">Path</span><span class="o">.</span><span class="n">read_text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="p">,</span> <span class="n">done</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_arrived</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_arrived</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">outcome</span><span class="p">):</span>  <span class="c1"># on the loop</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">outcome</span><span class="o">.</span><span class="n">result</span><span class="p">()</span>
+        <span class="k">except</span> <span class="ne">OSError</span> <span class="k">as</span> <span class="n">error</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">error</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="ow">or</span> <span class="s2">"Reading..."</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="n">Path</span><span class="p">(</span><span class="s2">"notes.txt"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"first line"</span><span class="p">)</span>
+<span class="n">preview</span> <span class="o">=</span> <span class="n">Preview</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">"notes.txt"</span><span class="p">))</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">Application</span><span class="p">(</span><span class="n">preview</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">()),</span>
+        <span class="p">[</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">preview</span><span class="o">.</span><span class="n">load</span><span class="p">(),</span> <span class="n">Until</span><span class="p">(</span><span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">preview</span><span class="o">.</span><span class="n">text</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">preview</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"first line"</span>
+</code></pre>
+<p>執行緒只能接觸一般的值，絕不能接觸反應式屬性或控制項：請把結果交給 <code>done</code>。</p>
+<p>對於帶進度方塊的長時間操作，Navigator 提供 <a href="../../reference/navigator/lib/system/progress.html#run_with_progress"><code>run_with_progress()</code></a>。它在執行緒上執行 <code>func</code>，且只有在工作超過片刻時才開啟方塊；方塊的「取消」會停止 <a href="../../reference/navigator/lib/system/job.html#job"><code>Job</code></a>，由工作者執行緒檢查它。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.job</span><span class="w"> </span><span class="kn">import</span> <span class="n">Job</span><span class="p">,</span> <span class="n">Stopped</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.system.progress</span><span class="w"> </span><span class="kn">import</span> <span class="n">run_with_progress</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.editor.loading</span><span class="w"> </span><span class="kn">import</span> <span class="n">progress_box</span>
+
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_count_lines</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">path</span><span class="p">):</span>  <span class="c1"># spawned from a handler</span>
+    <span class="n">job</span> <span class="o">=</span> <span class="n">Job</span><span class="p">()</span>
+    <span class="n">job</span><span class="o">.</span><span class="n">position</span> <span class="o">=</span> <span class="n">job</span><span class="o">.</span><span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># what progress_box shows; a FileJob keeps them up to date</span>
+    <span class="n">job</span><span class="o">.</span><span class="n">cancellable</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">work</span><span class="p">():</span>
+        <span class="n">count</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">file</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">count</span><span class="p">,</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+                <span class="k">if</span> <span class="n">job</span><span class="o">.</span><span class="n">stopped</span><span class="p">:</span>
+                    <span class="k">raise</span> <span class="n">Stopped</span>
+        <span class="k">return</span> <span class="n">count</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">lines</span> <span class="o">=</span> <span class="k">await</span> <span class="n">run_with_progress</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">,</span> <span class="n">work</span><span class="p">,</span> <span class="n">job</span><span class="p">,</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">progress_box</span><span class="p">(</span><span class="n">job</span><span class="p">,</span> <span class="s2">"Counting"</span><span class="p">))</span>
+    <span class="k">except</span> <span class="n">Stopped</span><span class="p">:</span>
+        <span class="k">return</span>
+    <span class="o">...</span>
+</code></pre>
+<p>在以 spawn 啟動的任務中，不需要方塊時，<code>await asyncio.to_thread(func)</code> 是最簡單的寫法。</p>
+<h2 id="發生錯誤時">發生錯誤時<a class="anchor" href="#%E7%99%BC%E7%94%9F%E9%8C%AF%E8%AA%A4%E6%99%82" aria-hidden="true">§</a></h2>
+<p>處理常式、副作用、計時器、以 spawn 啟動的任務或控制項的 <code>render()</code> 引發的例外，都會交給 <a href="../../reference/navkit/application.html#applicationfail"><code>Application.fail()</code></a>。預設情況下，應用程式會停止，而 <a href="../../reference/navkit/application.html#applicationrun"><code>run()</code></a> 會在終端機還原後重新引發該錯誤。覆寫 <a href="../../reference/navkit/application.html#applicationreport_error"><code>report_error()</code></a> 可以顯示錯誤，並傳回 <code>True</code> 以繼續執行，Navigator 就是這樣搭配它的錯誤方塊。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh_TW/index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="01-overview.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="03-widgets.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh_TW/02-event-loop.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.viewer.quick_viewer.quick_viewer - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/viewer/quick_viewer/quick_viewer.py, quick_viewer.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/viewer/quick_viewer/quick_viewer.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.viewer.quick_viewer.quick_viewer</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_list_dialog/index.html">db_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_search_dialog/index.html">db_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../db_window/index.html">db_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../diff_view/index.html">diff_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../diff_window/index.html">diff_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../file_viewer/index.html">file_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../file_window/index.html">file_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../filter_lines_dialog/index.html">filter_lines_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../goto_dialog/index.html">goto_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../layout_view/index.html">layout_view</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../memo_dialog/index.html">memo_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../query_dialog/index.html">query_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="index.html">quick_viewer</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │     │ └─</span><a class="label" href="quick_viewer.html" aria-current="page">quick_viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../search_progress/index.html">search_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../struct_window/index.html">struct_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../table_format_dialog/index.html">table_format_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     ├─</span><a class="label" href="../viewer_find_dialog/index.html">viewer_find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │     └─</span><a class="label" href="../viewer_host.html">viewer_host</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.viewer.quick_viewer.quick_viewer</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/quick_viewer/quick_viewer.py" rel="noopener" class="external"><code>navigator/widgets/viewer/quick_viewer/quick_viewer.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/quick_viewer/quick_viewer.nml" rel="noopener" class="external"><code>quick_viewer.nml</code></a></p>
+<p>The frame and the following behind <code>quick_viewer.nml</code>.</p>
+<p><strong>It follows the active panel</strong>, as <code>SendLocated</code> made DOS Navigator's do:
+every move of the panel's cursor sends the file under it here, and a file
+already showing is left where it was scrolled to (<code>cmLoadViewFile</code> compared
+the names).  A directory, <code>..</code> or a file that will not open shows nothing,
+which is what <code>ReadFile</code> failing left on DN's screen.</p>
+<p><strong>The file is opened on a thread</strong>, since the cursor moves on every key and a
+file on a dead mount, or one of <code>/proc</code>'s that is read whole, would stop the
+panel with it.  Only the file the cursor is on when an opening lands is shown.</p>
+<p><strong>With the keyboard in here, the keys are the viewer's</strong>, <code>StatusDef hcView</code>'s: F2 wrap, F4 hex and dump, F5 go to, F6 filter, F7 and the
+searches again, Shift+F5 Save as and Shift+F6 the encoding, handled by
+<code>viewer_host</code> as in the F3 window.  A key hcView did not list still reaches
+the panels (a departure; the markup's <code>keys:</code> says why).  While the panel
+has the keyboard, every key is the panel's, as DN's status line was.</p>
+<p><strong>Viewer setup's <em>Hex mode</em> and <em>Wrap lines</em> apply each time Ctrl+Q turns the
+view on</strong> (<a href="#quickviewerfresh"><code>QuickViewer.fresh()</code></a>): <code>ViewInsert</code> made a new
+<code>THFileViewer</code> then, opened by <code>ViOpt</code>, and <code>SwitchView</code> freed it when
+it went.  Moving to another file keeps the mode, as one viewer kept its
+<code>ViewMode</code> across <code>cmLoadViewFile</code>.</p>
+<p><strong>A file the user may not read is shown as root only while root access is
+open already</strong> -- from an <em>As root</em> answered elsewhere, within <code>[system] root_timeout</code> (a departure; <a href="../../../lib/system/elevate.html"><code>navigator.lib.system.elevate</code></a>).  Moving the
+cursor never asks for a password; otherwise it shows nothing, as before.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="quickviewer"><code>QuickViewer</code><a class="anchor" href="#quickviewer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">QuickViewer</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Q: a panel-shaped view of the file under the other panel's cursor.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/quick_viewer/quick_viewer.nml" rel="noopener" class="external"><code>quick_viewer.nml</code></a></p>
+<h4 id="quickviewerhelp_topic"><code>QuickViewer.help_topic</code><a class="anchor" href="#quickviewerhelp_topic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">help_topic</span><span class="p">:</span> <span class="s2">"viewer.md#quick-view"</span>
+</code></pre>
+<p>F1 while the keyboard is in the view (<code>Navigator.help_topic</code>).</p>
+<h4 id="quickviewertitle_margin"><code>QuickViewer.title_margin</code><a class="anchor" href="#quickviewertitle_margin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">title_margin</span><span class="p">:</span> <span class="mi">0</span>
+</code></pre>
+<p>Columns left clear at each end of the top frame for the window's icons,
+as a panel leaves them.</p>
+<h4 id="quickviewerborder"><code>QuickViewer.border</code><a class="anchor" href="#quickviewerborder" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">border</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s1">'single'</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">BOX_CHARSETS</span><span class="p">))</span>
+</code></pre>
+<p>Single while the keyboard is elsewhere, double while it is in here --
+a panel's rule, set in the sheet.</p>
+<h4 id="quickviewerparts"><code>QuickViewer.parts</code><a class="anchor" href="#quickviewerparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'title'</span><span class="p">,)</span>
+</code></pre>
+<p>The file's name across the top frame.</p>
+<h4 id="quickviewer_wanted"><code>QuickViewer._wanted</code><a class="anchor" href="#quickviewer_wanted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_wanted</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The file asked for last; an opening of any other lands on nothing.</p>
+<h4 id="quickviewer_use"><code>QuickViewer._use</code><a class="anchor" href="#quickviewer_use" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_use</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>What was fetched for the file on another drive showing now, if any.</p>
+<h4 id="quickviewer_view_commands"><code>QuickViewer._VIEW_COMMANDS</code><a class="anchor" href="#quickviewer_view_commands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_VIEW_COMMANDS</span> <span class="o">=</span> <span class="p">(</span><span class="n">AddFilter</span><span class="p">,</span> <span class="n">ChooseEncoding</span><span class="p">,</span> <span class="n">ContinueSearch</span><span class="p">,</span> <span class="n">GotoAddress</span><span class="p">,</span> <span class="n">HexMode</span><span class="p">,</span> <span class="n">ReverseSear</span><span class="o">...</span>
+</code></pre>
+<p>The commands that need a file shown.</p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>viewer</code>: <code>FileViewer</code></li>
+<li><code>bar</code>: <code>ScrollBar</code></li>
+<li><code>hbar</code>: <code>ScrollBar</code> -- A departure, asked for, as the F3 window's: DN's quick view had the right bar alone. On the bottom frame, a cell in from each corner, while a row on screen is wider than the view (<code>FileViewer.row_span</code>) -- and, as the right one, while the keyboard is in here.</li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>f2</code></td>
+<td><code>Unwrap</code></td>
+</tr>
+<tr>
+<td><code>f4</code></td>
+<td><code>HexMode</code></td>
+</tr>
+<tr>
+<td><code>f5</code></td>
+<td><code>GotoAddress</code></td>
+</tr>
+<tr>
+<td><code>f6</code></td>
+<td><code>AddFilter</code></td>
+</tr>
+<tr>
+<td><code>f7</code></td>
+<td><code>SearchFor</code></td>
+</tr>
+<tr>
+<td><code>ctrl+f7</code></td>
+<td><code>ReverseSearch</code></td>
+</tr>
+<tr>
+<td><code>shift+f7</code></td>
+<td><code>ContinueSearch</code></td>
+</tr>
+<tr>
+<td><code>ctrl+l</code></td>
+<td><code>SearchAgain</code></td>
+</tr>
+<tr>
+<td><code>ctrl+enter</code></td>
+<td><code>SearchAgain</code></td>
+</tr>
+<tr>
+<td><code>shift+f3</code></td>
+<td><code>SwitchRendered</code></td>
+</tr>
+<tr>
+<td><code>shift+f5</code></td>
+<td><code>SaveViewAs</code></td>
+</tr>
+<tr>
+<td><code>shift+f6</code></td>
+<td><code>ChooseEncoding</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Unwrap</code></td>
+<td><code>root.viewer.toggle_wrap()</code></td>
+</tr>
+<tr>
+<td><code>HexMode</code></td>
+<td><code>root.viewer.cycle_mode()</code></td>
+</tr>
+<tr>
+<td><code>AddFilter</code></td>
+<td><code>root.viewer.cycle_filter()</code></td>
+</tr>
+<tr>
+<td><code>SetViewMode</code></td>
+<td><code>root.viewer.set_mode(event.mode)</code></td>
+</tr>
+<tr>
+<td><code>SetViewFilter</code></td>
+<td><code>root.viewer.set_filter(event.filter)</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="quickviewer__init__"><code>QuickViewer.__init__()</code><a class="anchor" href="#quickviewer__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="quickviewercontext_menu"><code>QuickViewer.context_menu()</code><a class="anchor" href="#quickviewercontext_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">context_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The quick view's right-click menu -- a departure, asked for, as every
+context menu is: the file in the full viewer (the panel's F3, on the
+same file), <em>Markup view</em>, and Ctrl+Q's way back to the panel.</p>
+<h4 id="quickviewerfresh"><code>QuickViewer.fresh()</code><a class="anchor" href="#quickviewerfresh" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">fresh</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Ctrl+Q turned the view on: DN's new <code>THFileViewer</code>, in hex if
+Viewer setup's <em>Hex mode</em> says, wrapped if <em>Wrap lines</em> does
+(<code>ViOpt</code>), with no filter and no code page (<code>UseXLat := Off</code>).
+Whether the markup is rendered is each file's, as it opens.</p>
+<h4 id="quickviewerrefusal"><code>QuickViewer.refusal()</code><a class="anchor" href="#quickviewerrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Nothing shown, nothing to act on; and <em>Save as</em> of a file from
+another drive would write only the first megabyte fetched of it.</p>
+<h4 id="quickviewerchecks"><code>QuickViewer.checks()</code><a class="anchor" href="#quickviewerchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Command</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetchecks"><code>Widget.checks</code></a>:</em></p>
+<p>Whether <em>command</em> is a toggle that is on (True) or off (False) here,
+or None for a command that toggles nothing.  Asked of the same widget
+<a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> is -- see <a href="../../../../navkit/commands.html#checked"><code>navkit.commands.checked()</code></a> -- and a menu
+ticks the entry that is on.  Read it from reactive state, as
+<a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> is read.  A command given to the class from outside
+answers with its own (<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>).</p>
+<h4 id="quickvieweron_goto_address"><code>QuickViewer.on_goto_address()</code><a class="anchor" href="#quickvieweron_goto_address" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_goto_address</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">GotoAddress</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>F5, <code>cmGotoCell</code>: a hex address asked for and gone to
+(<a href="../viewer_host.html#goto_address"><code>goto_address()</code></a>).</p>
+<h4 id="quickvieweron_save_view_as"><code>QuickViewer.on_save_view_as()</code><a class="anchor" href="#quickvieweron_save_view_as" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_save_view_as</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SaveViewAs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+F5: the view saved as another file (<a href="../viewer_host.html#save_as"><code>save_as()</code></a>).</p>
+<h4 id="quickvieweron_choose_encoding"><code>QuickViewer.on_choose_encoding()</code><a class="anchor" href="#quickvieweron_choose_encoding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_choose_encoding</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ChooseEncoding</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+F6: the code page chosen in a box (<a href="../viewer_host.html#choose_encoding"><code>choose_encoding()</code></a>).</p>
+<h4 id="quickvieweron_search_for"><code>QuickViewer.on_search_for()</code><a class="anchor" href="#quickvieweron_search_for" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_search_for</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SearchFor</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>F7: a search asked for and run (<a href="../viewer_host.html#search_for"><code>search_for()</code></a>).</p>
+<h4 id="quickvieweron_continue_search"><code>QuickViewer.on_continue_search()</code><a class="anchor" href="#quickvieweron_continue_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_continue_search</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ContinueSearch</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+F7, <code>cmContinueSearch</code>: the last search again, forwards.</p>
+<h4 id="quickvieweron_search_again"><code>QuickViewer.on_search_again()</code><a class="anchor" href="#quickvieweron_search_again" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_search_again</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SearchAgain</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+L and Ctrl+Enter: the last search again, forwards.</p>
+<h4 id="quickvieweron_reverse_search"><code>QuickViewer.on_reverse_search()</code><a class="anchor" href="#quickvieweron_reverse_search" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_reverse_search</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ReverseSearch</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+F7, <code>cmReverseSearch</code>: the last search again, backwards.</p>
+<h4 id="quickviewershow"><code>QuickViewer.show()</code><a class="anchor" href="#quickviewershow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">show</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show <em>path</em>, unless it is already showing; nothing for anything but a file.</p>
+<p>A <a href="../../../lib/drives/location.html#location"><code>Location</code></a> on another drive has its
+first megabyte fetched (<code>usefile.fetch_head</code>) and that shown.</p>
+<h4 id="quickviewerunmounting"><code>QuickViewer.unmounting()</code><a class="anchor" href="#quickviewerunmounting" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetunmounting"><code>Widget.unmounting</code></a>:</em></p>
+<p>Called before this widget leaves a live tree.</p>
+<p>Still parented, still sized, still reachable when this runs.  Anything
+outside the reactive graph -- a subprocess, an open file, a timer --
+is released here; the effects are navkit's to dispose.  Synchronous
+and eventless, for the reasons <a href="../../../../navkit/widget.html#widgetmounted"><code>mounted()</code></a> gives.</p>
+<h4 id="quickvieweron_bar_scroll"><code>QuickViewer.on_bar_scroll()</code><a class="anchor" href="#quickvieweron_bar_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_bar_scroll</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ScrollEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The scroll bar moved: the view to the offset it names.</p>
+<h4 id="quickvieweron_hbar_scroll"><code>QuickViewer.on_hbar_scroll()</code><a class="anchor" href="#quickvieweron_hbar_scroll" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_hbar_scroll</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ScrollEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>The bottom bar was worked: the column the rows start at.</p>
+<h4 id="quickvieweron_switch_rendered"><code>QuickViewer.on_switch_rendered()</code><a class="anchor" href="#quickvieweron_switch_rendered" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_switch_rendered</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">SwitchRendered</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Shift+F3: a Markdown, reST, HTML or PDF file rendered, or its source, as in F3.</p>
+<h4 id="quickviewertitle_text"><code>QuickViewer.title_text()</code><a class="anchor" href="#quickviewertitle_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">title_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The file's name for the frame, cut with <code>...</code> to the room the frame leaves; empty with no file.</p>
+<h4 id="quickviewerrender"><code>QuickViewer.render()</code><a class="anchor" href="#quickviewerrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_open_head"><code>_open_head()</code><a class="anchor" href="#_open_head" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_open_head</span><span class="p">(</span><span class="n">origin</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">ViewSource</span><span class="p">]</span>
+</code></pre>
+<p>On the opener's thread: <em>origin</em>'s head fetched, and a source on it.</p>
+<h3 id="_discard_later"><code>_discard_later()</code><a class="anchor" href="#_discard_later" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_discard_later</span><span class="p">(</span><span class="n">use</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A fetched head deleted, off the loop where there is one.</p>
+<h3 id="_host"><code>_host()</code><a class="anchor" href="#_host" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_host</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>navigator.widgets.viewer.viewer_host</code>, imported at first use.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="_opener"><code>_OPENER</code><a class="anchor" href="#_opener" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_OPENER</span> <span class="o">=</span> <span class="n">Background</span><span class="p">(</span><span class="s1">'nav-quick'</span><span class="p">,</span> <span class="n">workers</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+</code></pre>
+<p>Where the quick view opens its files.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../search_progress/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/viewer/quick_viewer/quick_viewer.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

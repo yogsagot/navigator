@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.file_ops.uucode - Navigator</title>
+<meta name="description" content="Source: navigator/lib/file_ops/uucode.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/file_ops/uucode.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.file_ops.uucode</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="acl.html">acl</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="advfilter.html">advfilter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="checksum.html">checksum</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="clip.html">clip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dircompare.html">dircompare</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirlength.html">dirlength</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirsync.html">dirsync</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="duplicates.html">duplicates</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileattr.html">fileattr</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filecopy.html">filecopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filediff.html">filediff</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fileerase.html">fileerase</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filefind.html">filefind</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filelink.html">filelink</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="filereplace.html">filereplace</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fsflags.html">fsflags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hardlinks.html">hardlinks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="makelist.html">makelist</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="multirename.html">multirename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panelize.html">panelize</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="splitfile.html">splitfile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="textconv.html">textconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="uncopy.html">uncopy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="undo.html">undo</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="uucode.html" aria-current="page">uucode</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.file_ops.uucode</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/file_ops/uucode.py" rel="noopener" class="external"><code>navigator/lib/file_ops/uucode.py</code></a></p>
+<p>File &gt; Encoding &gt; UU Encode (Ctrl+F7) and UU Decode (Ctrl+F8): DOS Navigator's
+<code>UuEncode</code> and <code>UU_Decode</code> (UUCODE.PAS, UUE2INC.ASM).</p>
+<p><strong>Encoding</strong> writes DN's own flavour of uuencode, transcribed: a file split
+into sections of at most <em>lines per section</em> lines, one output file each --
+<code>NAME.uue</code> alone, else <code>NAME.uu1</code>, <code>NAME.uu2</code> .. <code>NAME.u10</code> ..
+<code>NAME.100</code> -- each under a <code>section N of M of file NAME</code> header; the
+first section after DN's optional prefixes (statistics, <code>filetime</code>, the
+character <code>table</code>) and <code>begin 644 NAME</code>; the last ending in the
+zero-length line and <code>end</code>.  The checksum level adds, cumulatively,
+<code>sum -r/size</code> of the whole input, <code>sum -r/size</code> of each section's lines,
+a check character after each line, and DN's 64-bit <code>crc64</code>.  Lines map
+through <code>UUxlt</code>, in which 0 is a backquote.</p>
+<p><strong>Decoding</strong> reads one file, which may hold several encoded files and their
+sections in any order -- as mail and news delivered them -- and puts each
+file together in the target directory.  It understands what the encoder
+writes: section headers, <code>table</code>, <code>filetime</code>, <code>begin</code>/<code>end</code>, the
+<code>sum -r/size</code> lines (checked), and lines with or without their check
+character; anything else between them is passed over.  Each error found is
+counted, and a file with a severe one is <em>broken</em>: written only with <em>Save
+broken files</em>.</p>
+<p>Departures, each recorded where it is made: names keep their case and their
+length (DN upper-cased them to 8.3); a section's file names keep the case of
+the name given; a blank line ends the data as the backquote does, as other
+encoders wrote it; <code>crc64</code> lines are written but not checked on decoding,
+as DN's decoder never read them either.</p>
+<p>Both touch the file system and run on a thread.  A question -- a file that is
+there already, an error to show -- goes to the job (<a href="../system/job.html#job"><code>navigator.lib.system.job.Job</code></a>).</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="fileexists"><code>FileExists</code><a class="anchor" href="#fileexists" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileExists</span>
+</code></pre>
+<p><code>dlFileExist</code>: <em>path</em> is there already.  Answered <code>&quot;yes&quot;</code>,
+<code>&quot;all&quot;</code>, <code>&quot;no&quot;</code> or <code>&quot;cancel&quot;</code> (None is Cancel).  A Location
+when the file is on another drive.</p>
+<h4 id="fileexistspath"><code>FileExists.path</code><a class="anchor" href="#fileexistspath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Location</span>
+</code></pre>
+<h3 id="decodeerror"><code>DecodeError</code><a class="anchor" href="#decodeerror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DecodeError</span>
+</code></pre>
+<p>One of the decoder's errors, shown with <em>Display error messages</em>.</p>
+<p><em>reason</em> may be a callable giving a template for <em>values</em>, put into
+words when <a href="#decodeerrortext"><code>text</code></a> is read on the loop, where the language is.</p>
+<h4 id="decodeerrorreason"><code>DecodeError.reason</code><a class="anchor" href="#decodeerrorreason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reason</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<h4 id="decodeerrorvalues"><code>DecodeError.values</code><a class="anchor" href="#decodeerrorvalues" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">values</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="decodeerrortext"><code>DecodeError.text</code><a class="anchor" href="#decodeerrortext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><a href="#decodeerrorreason"><code>reason</code></a> in words, its values filled in: read on the loop, where the language is.</p>
+<h3 id="crc64"><code>Crc64</code><a class="anchor" href="#crc64" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Crc64</span>
+</code></pre>
+<p>DN's <code>Crc64</code>: each byte and the low byte of a running count added
+into 64 bits, each add followed by a one-bit rotation left.</p>
+<h4 id="crc64mask"><code>Crc64.MASK</code><a class="anchor" href="#crc64mask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MASK</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">64</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span>
+</code></pre>
+<h4 id="crc64__init__"><code>Crc64.__init__()</code><a class="anchor" href="#crc64__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="crc64update"><code>Crc64.update()</code><a class="anchor" href="#crc64update" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Add <em>data</em> to the sum.</p>
+<h4 id="crc64hex"><code>Crc64.hex()</code><a class="anchor" href="#crc64hex" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The sum as sixteen hexadecimal digits.</p>
+<h3 id="encoderequest"><code>EncodeRequest</code><a class="anchor" href="#encoderequest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EncodeRequest</span>
+</code></pre>
+<p>What <em>UU Encode</em> was answered: the file, where to, and how.</p>
+<h4 id="encoderequestsource"><code>EncodeRequest.source</code><a class="anchor" href="#encoderequestsource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="encoderequesttarget"><code>EncodeRequest.target</code><a class="anchor" href="#encoderequesttarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="encoderequestfile_time"><code>EncodeRequest.file_time</code><a class="anchor" href="#encoderequestfile_time" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">file_time</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="encoderequestmap_table"><code>EncodeRequest.map_table</code><a class="anchor" href="#encoderequestmap_table" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">map_table</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="encoderequeststatistics"><code>EncodeRequest.statistics</code><a class="anchor" href="#encoderequeststatistics" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">statistics</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="encoderequestchecksum"><code>EncodeRequest.checksum</code><a class="anchor" href="#encoderequestchecksum" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">checksum</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'section'</span>
+</code></pre>
+<h4 id="encoderequestlines"><code>EncodeRequest.lines</code><a class="anchor" href="#encoderequestlines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">100</span>
+</code></pre>
+<h4 id="encoderequestcrlf"><code>EncodeRequest.crlf</code><a class="anchor" href="#encoderequestcrlf" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">crlf</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="plan"><code>Plan</code><a class="anchor" href="#plan" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Plan</span>
+</code></pre>
+<p>How a file of <em>size</em> bytes is cut: <code>NumSect</code> + 1 sections, all but
+the last <code>SectSize</code> bytes long.</p>
+<h4 id="plansize"><code>Plan.size</code><a class="anchor" href="#plansize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="plansections"><code>Plan.sections</code><a class="anchor" href="#plansections" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sections</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="plansection_size"><code>Plan.section_size</code><a class="anchor" href="#plansection_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">section_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="planlast_size"><code>Plan.last_size</code><a class="anchor" href="#planlast_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">last_size</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="planlines"><code>Plan.lines</code><a class="anchor" href="#planlines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many encoded lines a full section takes.</p>
+<h4 id="planlast_lines"><code>Plan.last_lines</code><a class="anchor" href="#planlast_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">last_lines</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many encoded lines the last section takes.</p>
+<h3 id="_file"><code>_File</code><a class="anchor" href="#_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_File</span>
+</code></pre>
+<p><code>TFile</code>: one file being put together from its sections.</p>
+<h4 id="_filename"><code>_File.name</code><a class="anchor" href="#_filename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_filesections"><code>_File.sections</code><a class="anchor" href="#_filesections" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sections</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">bytearray</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="_filetotal"><code>_File.total</code><a class="anchor" href="#_filetotal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_fileend_found"><code>_File.end_found</code><a class="anchor" href="#_fileend_found" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">end_found</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="_filefile_time"><code>_File.file_time</code><a class="anchor" href="#_filefile_time" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">file_time</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_filelisted"><code>_File.listed</code><a class="anchor" href="#_filelisted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">listed</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_filebroken"><code>_File.broken</code><a class="anchor" href="#_filebroken" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">broken</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="_fileskip"><code>_File.skip</code><a class="anchor" href="#_fileskip" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">skip</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="decoderesult"><code>DecodeResult</code><a class="anchor" href="#decoderesult" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DecodeResult</span>
+</code></pre>
+<p>How it went: files decoded whole, errors counted, whether there was
+anything to decode at all, and the files written.</p>
+<h4 id="decoderesultdecoded"><code>DecodeResult.decoded</code><a class="anchor" href="#decoderesultdecoded" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">decoded</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="decoderesulterrors"><code>DecodeResult.errors</code><a class="anchor" href="#decoderesulterrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">errors</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="decoderesultfound"><code>DecodeResult.found</code><a class="anchor" href="#decoderesultfound" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">found</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="decoderesultwritten"><code>DecodeResult.written</code><a class="anchor" href="#decoderesultwritten" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">written</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h3 id="_decoder"><code>_Decoder</code><a class="anchor" href="#_decoder" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Decoder</span>
+</code></pre>
+<p>The state <code>UU_Decode</code> carried from line to line.</p>
+<h4 id="_decoder__init__"><code>_Decoder.__init__()</code><a class="anchor" href="#_decoder__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">out_dir</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Job</span><span class="p">,</span> <span class="n">check_existing</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">display_errors</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">save_broken</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_decodererror"><code>_Decoder.error()</code><a class="anchor" href="#_decodererror" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">error</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">str</span><span class="p">],</span> <span class="n">severe</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="o">**</span><span class="n">values</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Local_Error</code>: counted, shown with <em>Display error messages</em>, and
+a severe one breaks the file it is about.</p>
+<h4 id="_decodercount"><code>_Decoder.count()</code><a class="anchor" href="#_decodercount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">count</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>CalcCRC</code>: the line, and its line end, into the section's sum.</p>
+<h4 id="_decoderclear"><code>_Decoder.clear()</code><a class="anchor" href="#_decoderclear" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">clear</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_decoderopen_file"><code>_Decoder.open_file()</code><a class="anchor" href="#_decoderopen_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_file</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">_File</span>
+</code></pre>
+<p>The file <em>name</em> is being decoded into, asked about the first time
+if it is there already (<code>CheckExist</code>).</p>
+<h4 id="_decoderstart_section"><code>_Decoder.start_section()</code><a class="anchor" href="#_decoderstart_section" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start_section</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="n">_File</span><span class="p">,</span> <span class="n">number</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Lines from here on are <em>record</em>'s section <em>number</em> -- or nobody's,
+for a section already had (<code>DuplicateSection</code>, a warning).</p>
+<h4 id="_decoderend_of_data"><code>_Decoder.end_of_data()</code><a class="anchor" href="#_decoderend_of_data" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">end_of_data</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The zero-length line or <code>end</code>: the file's last section is done.</p>
+<h4 id="_decoderline"><code>_Decoder.line()</code><a class="anchor" href="#_decoderline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">line</span><span class="p">(</span><span class="n">raw</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_decoder_checksum"><code>_Decoder._checksum()</code><a class="anchor" href="#_decoder_checksum" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_checksum</span><span class="p">(</span><span class="n">stripped</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>CheckSum</code>: a section's lines against their listed sum and size,
+or the whole file's listed sum and size kept for the end.</p>
+<h4 id="_decoderfinish"><code>_Decoder.finish()</code><a class="anchor" href="#_decoderfinish" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>FlushLeftSections</code>: every file put together, checked and written
+-- a broken one only with <em>Save broken files</em>.  The plugins are asked
+first (<code>ask_write</code>), of every file that would be written.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="ask_over_encoded"><code>ask_over_encoded()</code><a class="anchor" href="#ask_over_encoded" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ask_over_encoded</span><span class="p">(</span><span class="n">existing</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Location</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Job</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="n">Location</span><span class="p">]</span>
+</code></pre>
+<p>Encoded on another drive: <code>dlFileExist</code> for each section file there
+already, as <a href="#encode"><code>encode()</code></a> asks of the disk -- until <em>All</em>; anything but
+Yes or All abandons the encoding before a section goes up.  Answers the
+files to leave alone: none.</p>
+<h3 id="ask_over_decoded"><code>ask_over_decoded()</code><a class="anchor" href="#ask_over_decoded" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ask_over_decoded</span><span class="p">(</span><span class="n">existing</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Location</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Job</span><span class="p">,</span> <span class="n">check_existing</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="n">Location</span><span class="p">]</span>
+</code></pre>
+<p>Decoded onto another drive: <code>CheckExist</code> for each file there
+already, as <a href="#_decoderopen_file"><code>_Decoder.open_file()</code></a> asks of the disk -- No leaves
+that one alone, Cancel it and every one after.  Answers those left.</p>
+<h3 id="sum_r"><code>sum_r()</code><a class="anchor" href="#sum_r" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sum_r</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">total</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>cCrc</code>: BSD <code>sum -r</code>, sixteen bits rotated right and added to.</p>
+<h3 id="encode_line"><code>encode_line()</code><a class="anchor" href="#encode_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode_line</span><span class="p">(</span><span class="n">chunk</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">check</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>One encoded line: the length, the groups, and with <em>check</em> <code>GetLnCrc</code>'s character.</p>
+<h3 id="decode_line"><code>decode_line()</code><a class="anchor" href="#decode_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode_line</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The bytes of one encoded line, or None if it is not one.</p>
+<p>The standard mapping takes any character from blank to backquote, the
+six bits of <code>ch - 32</code> (so a blank and a backquote are both 0); a
+<code>table</code> line pair gives another.</p>
+<h3 id="dos_time"><code>dos_time()</code><a class="anchor" href="#dos_time" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">dos_time</span><span class="p">(</span><span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>GetFTime</code>'s packed local date and time, as <code>filetime</code> writes it.</p>
+<h3 id="from_dos_time"><code>from_dos_time()</code><a class="anchor" href="#from_dos_time" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_dos_time</span><span class="p">(</span><span class="n">packed</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The time <em>packed</em> stands for, or None for a nonsense one.</p>
+<h3 id="std_date_time"><code>std_date_time()</code><a class="anchor" href="#std_date_time" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">std_date_time</span><span class="p">(</span><span class="n">t</span><span class="p">:</span> <span class="n">time</span><span class="o">.</span><span class="n">struct_time</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>StdDateTime</code>: <code>07-Oct-26 12:34:56</code>.</p>
+<h3 id="_ceil_div"><code>_ceil_div()</code><a class="anchor" href="#_ceil_div" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ceil_div</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>SmartDIV</code>: a division rounded up.</p>
+<h3 id="plan-1"><code>plan()</code><a class="anchor" href="#plan-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plan</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Plan</span>
+</code></pre>
+<p>DN's sectioning: as few sections as <em>lines</em> allows, evened out, the
+last no shorter than half the others (<code>CalcLSsize</code>).</p>
+<h3 id="target_names"><code>target_names()</code><a class="anchor" href="#target_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">target_names</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sections</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">here</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p>Each section's file: the target's name, its extension's first three
+characters and the section's number, then two and the number, then the
+number alone.  A target that names a directory takes the source's name;
+no extension is <code>.uue</code>.</p>
+<h3 id="encode"><code>encode()</code><a class="anchor" href="#encode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">encode</span><span class="p">(</span><span class="n">request</span><span class="p">:</span> <span class="n">EncodeRequest</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Job</span><span class="p">,</span> <span class="n">here</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">now</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">ask_write</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bool</span><span class="p">]],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span>
+</code></pre>
+<p><code>UuEncode</code>: the files written, all of them or none.</p>
+<p><code>OSError</code> for a source that cannot be read or a target that cannot be
+written; <code>ValueError</code> (<a href="#too_small"><code>TOO_SMALL</code></a>) for a source under three
+bytes; <a href="../system/job.html#stopped"><code>Stopped</code></a> if a question was cancelled.
+<em>ask_write(names, exists)</em> -- the plugins' <code>file.write</code>
+(<code>navigator.lib.plugins.hooks.asker</code>) -- is asked once, before a byte is
+written, and raises to refuse.</p>
+<h3 id="_statistics"><code>_statistics()</code><a class="anchor" href="#_statistics" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_statistics</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">cut</span><span class="p">:</span> <span class="n">Plan</span><span class="p">,</span> <span class="n">now</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>InsertStatistics</code>: DN's block, labels right-aligned to 31 columns.</p>
+<h3 id="_ranges"><code>_ranges()</code><a class="anchor" href="#_ranges" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ranges</span><span class="p">(</span><span class="n">numbers</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>SetMiss</code>: <code>1, 3-5</code>.</p>
+<h3 id="decode"><code>decode()</code><a class="anchor" href="#decode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">decode</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">out_dir</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Job</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">check_existing</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">display_errors</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">save_broken</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">ask_write</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">bool</span><span class="p">]],</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DecodeResult</span>
+</code></pre>
+<p><code>UU_Decode</code>: every file <em>source</em> holds, decoded into <em>out_dir</em>.</p>
+<p><code>OSError</code> for a source that cannot be read; <code>Stopped</code> if the job is.
+<em>ask_write(names, exists)</em> -- the plugins' <code>file.write</code> -- is asked once,
+when every file is put together and before any is written, and raises to
+refuse.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="uuxlt"><code>UUXLT</code><a class="anchor" href="#uuxlt" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UUXLT</span> <span class="o">=</span> <span class="s1">'`!"#$%&amp;</span><span class="se">\'</span><span class="s1">()*+,-./0123456789:;&lt;=&gt;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[</span><span class="se">\\</span><span class="s1">]^_'</span>
+</code></pre>
+<p><code>UUxlt</code>: a six-bit value's character.  0 is a backquote, never a blank.</p>
+<h3 id="title"><code>TITLE</code><a class="anchor" href="#title" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TITLE</span> <span class="o">=</span> <span class="s1">'&lt; uuencode by Navigator &gt;'</span>
+</code></pre>
+<p>What DN signed its sections with.</p>
+<h3 id="line_bytes"><code>LINE_BYTES</code><a class="anchor" href="#line_bytes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LINE_BYTES</span> <span class="o">=</span> <span class="mi">45</span>
+</code></pre>
+<p>Bytes on one encoded line.</p>
+<h3 id="crc64_start"><code>CRC64_START</code><a class="anchor" href="#crc64_start" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CRC64_START</span> <span class="o">=</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="nb">bytes</span><span class="p">((</span><span class="mi">137</span><span class="p">,</span> <span class="mi">57</span><span class="p">,</span> <span class="mi">139</span><span class="p">,</span> <span class="mi">122</span><span class="p">,</span> <span class="mi">249</span><span class="p">,</span> <span class="mi">109</span><span class="p">,</span> <span class="mi">97</span><span class="p">,</span> <span class="mi">124</span><span class="p">)),</span> <span class="s1">'little'</span><span class="p">)</span>
+</code></pre>
+<p><code>Clear64</code>'s starting value: eight bytes of <code>Poly64</code>, from its 65th.</p>
+<h3 id="months"><code>MONTHS</code><a class="anchor" href="#months" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MONTHS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Jan'</span><span class="p">,</span> <span class="s1">'Feb'</span><span class="p">,</span> <span class="s1">'Mar'</span><span class="p">,</span> <span class="s1">'Apr'</span><span class="p">,</span> <span class="s1">'May'</span><span class="p">,</span> <span class="s1">'Jun'</span><span class="p">,</span> <span class="s1">'Jul'</span><span class="p">,</span> <span class="s1">'Aug'</span><span class="p">,</span> <span class="s1">'Sep'</span><span class="p">,</span> <span class="s1">'Oct'</span><span class="p">,</span> <span class="s1">'Nov'</span><span class="p">,</span><span class="o">...</span>
+</code></pre>
+<h3 id="checksums"><code>CHECKSUMS</code><a class="anchor" href="#checksums" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHECKSUMS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'none'</span><span class="p">,</span> <span class="s1">'entire'</span><span class="p">,</span> <span class="s1">'section'</span><span class="p">,</span> <span class="s1">'line'</span><span class="p">,</span> <span class="s1">'crc64'</span><span class="p">)</span>
+</code></pre>
+<h3 id="too_small"><code>TOO_SMALL</code><a class="anchor" href="#too_small" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TOO_SMALL</span> <span class="o">=</span> <span class="s1">'The input file is too small to UU-Encode.'</span>
+</code></pre>
+<p><code>dlFileIsSmall</code>.</p>
+<h3 id="no_stuff"><code>NO_STUFF</code><a class="anchor" href="#no_stuff" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_STUFF</span> <span class="o">=</span> <span class="s1">'There is no UUCode stuff in this file'</span>
+</code></pre>
+<p><code>eruuNoStuff</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="undo.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../help/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/file_ops/uucode.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

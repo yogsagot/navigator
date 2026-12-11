@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.drives.sftp - Navigator</title>
+<meta name="description" content="Source: navigator/lib/drives/sftp.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/drives/sftp.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.drives.sftp</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="archive.html">archive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="arctool.html">arctool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="base.html">base</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cpio.html">cpio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="credentials.html">credentials</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="debpkg.html">debpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="execdrive.html">execdrive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="forwards.html">forwards</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gvfs.html">gvfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="listing.html">listing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="local.html">local</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="location.html">location</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="members.html">members</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="pool.html">pool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="profiles.html">profiles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="recent.html">recent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="remote_shell.html">remote_shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="root.html">root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rpmpkg.html">rpmpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sessions.html">sessions</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sftp.html" aria-current="page">sftp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="squashfs.html">squashfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="stream.html">stream</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="usefile.html">usefile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="zstd.html">zstd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.drives.sftp</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/drives/sftp.py" rel="noopener" class="external"><code>navigator/lib/drives/sftp.py</code></a></p>
+<p>A server's files over SSH: the SFTP drive, <code>sftp://user@host:port/path</code>.</p>
+<p>The heir of DN's <code>TLinkDrive</code> (<code>NAVYLINK.PAS</code>), whose other PC was at
+the end of a serial cable: the panel reads a directory there, a copy goes
+across, and <a href="#sftpdriveget_dir"><code>SftpDrive.get_dir()</code></a> is <code>host:/path</code> where DN's said
+<code>LINK:C:\...</code>.  It needs <code>paramiko &lt;https://www.paramiko.org/&gt;</code>_, the
+<code>navigator-fm[sftp]</code> extra; without it <a href="#available"><code>available()</code></a> says so and
+nothing here is imported.</p>
+<p><strong>One SSH connection per site, several SFTP channels on it.</strong>  paramiko's
+<code>SFTPClient</code> is not for two threads at once, and a panel's read should not
+wait behind a copy's megabytes, so each operation checks a channel out of a
+small pool (<a href="#channels"><code>CHANNELS</code></a>) for itself -- a file opened keeps its channel
+until it is closed.  A connection that dropped is made again once, silently,
+with what proved it the first time (kept in memory, never on disk); if that
+fails the drive is lost, and <a href="sessions.html#sessions"><code>SESSIONS</code></a>
+sends its panels home.</p>
+<p>Copies are fast only with paramiko's two tricks: reads <code>prefetch</code> the file
+ahead of the copy, and writes are <em>pipelined</em> -- each request sent without
+waiting for the one before to be answered.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="_connection"><code>_Connection</code><a class="anchor" href="#_connection" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Connection</span>
+</code></pre>
+<p>One SSH connection and its pool of SFTP channels.</p>
+<h4 id="_connection__init__"><code>_Connection.__init__()</code><a class="anchor" href="#_connection__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="n">Answers</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_connectionopen"><code>_Connection.open()</code><a class="anchor" href="#_connectionopen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_connection_login"><code>_Connection._login()</code><a class="anchor" href="#_connection_login" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_login</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="n">Answers</span><span class="p">,</span> <span class="n">sock</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">hop</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>An SSH client logged into <em>config</em>'s host -- the server, or the
+jump host <em>hop</em> on the way to it -- over <em>sock</em>, or raising what the
+user must answer.</p>
+<h4 id="_connection_forward"><code>_Connection._forward()</code><a class="anchor" href="#_connection_forward" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@staticmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_forward</span><span class="p">(</span><span class="n">client</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">via</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">hostname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">port</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A channel from the jump host <em>client</em> is logged into on to
+<em>hostname</em>:<em>port</em>: the socket the next connection is made over.</p>
+<h4 id="_connection_watch"><code>_Connection._watch()</code><a class="anchor" href="#_connection_watch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_watch</span><span class="p">(</span><span class="n">transport</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Wait for <em>transport</em> to end -- paramiko's is a thread -- and then
+make the connection again at once, or say it is lost: a panel on a
+server that went away goes home without waiting to be read.</p>
+<h4 id="_connection_transport_factory"><code>_Connection._transport_factory()</code><a class="anchor" href="#_connection_transport_factory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_transport_factory</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>paramiko's <code>Transport</code>, less one thing: the second factor it asks
+for after a key (<code>auth_interactive_dumb</code>) is asked through
+<code>Answers.interactive</code> -- a box -- not on the terminal's stdin, which
+is Navigator's screen.</p>
+<h4 id="_connection_interactively"><code>_Connection._interactively()</code><a class="anchor" href="#_connection_interactively" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_interactively</span><span class="p">(</span><span class="n">client</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">error</span><span class="p">:</span> <span class="ne">Exception</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>SSH's keyboard-interactive, where the server allows it and something
+is there to answer its prompts (<code>Answers.interactive</code>): its questions
+-- a password, a one-time code -- put to the user as they come.  True
+once logged in; a refusal to answer is <a href="base.html#drivegone"><code>DriveGone</code></a>.</p>
+<h4 id="_connectionalive"><code>_Connection.alive</code><a class="anchor" href="#_connectionalive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">alive</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_connectionclose"><code>_Connection.close()</code><a class="anchor" href="#_connectionclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">meant</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_connectiontake"><code>_Connection.take()</code><a class="anchor" href="#_connectiontake" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">take</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A channel this thread alone may use until <a href="#_connectiongive"><code>give()</code></a> back --
+waiting for one while all are in use, and looking each second (or
+when woken) whether the connection was lost, made again or closed.</p>
+<h4 id="_connection_new_channel"><code>_Connection._new_channel()</code><a class="anchor" href="#_connection_new_channel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_new_channel</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A channel on the transport as it is now -- not as it was when the
+thread began to wait, which a reconnect may have replaced.</p>
+<h4 id="_connectiongive"><code>_Connection.give()</code><a class="anchor" href="#_connectiongive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">give</span><span class="p">(</span><span class="n">channel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">broken</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>channel</em> back in the pool -- unless it is broken, or of a
+connection since made again, which it would never work on.</p>
+<h3 id="_between"><code>_Between</code><a class="anchor" href="#_between" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Between</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>No transport to make a channel on: the connection is between one and the next.</p>
+<h3 id="_refused"><code>_Refused</code><a class="anchor" href="#_refused" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Refused</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>The user would not answer a server's question.</p>
+<h3 id="_askpolicy"><code>_AskPolicy</code><a class="anchor" href="#_askpolicy" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_AskPolicy</span>
+</code></pre>
+<p>paramiko's question about a host key it does not know, put to the user.</p>
+<h4 id="_askpolicy__init__"><code>_AskPolicy.__init__()</code><a class="anchor" href="#_askpolicy__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">hostname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">port</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="n">Answers</span><span class="p">,</span> <span class="n">hop</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_askpolicymissing_host_key"><code>_AskPolicy.missing_host_key()</code><a class="anchor" href="#_askpolicymissing_host_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">missing_host_key</span><span class="p">(</span><span class="n">client</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">hostname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="_heldfile"><code>_HeldFile</code><a class="anchor" href="#_heldfile" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_HeldFile</span>
+</code></pre>
+<p>A file on the server, holding its channel until it is closed.</p>
+<h4 id="_heldfile__init__"><code>_HeldFile.__init__()</code><a class="anchor" href="#_heldfile__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">SftpDrive</span><span class="p">,</span> <span class="n">channel</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">file</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_heldfileread"><code>_HeldFile.read()</code><a class="anchor" href="#_heldfileread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<h4 id="_heldfileseek"><code>_HeldFile.seek()</code><a class="anchor" href="#_heldfileseek" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">seek</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_heldfilewrite"><code>_HeldFile.write()</code><a class="anchor" href="#_heldfilewrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_heldfileflush"><code>_HeldFile.flush()</code><a class="anchor" href="#_heldfileflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_heldfileclose"><code>_HeldFile.close()</code><a class="anchor" href="#_heldfileclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="sftpdrive"><code>SftpDrive</code><a class="anchor" href="#sftpdrive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SftpDrive</span><span class="p">(</span><span class="n">Drive</span><span class="p">)</span>
+</code></pre>
+<p>A server's files, over one SSH connection.</p>
+<h4 id="sftpdriveseekable"><code>SftpDrive.seekable</code><a class="anchor" href="#sftpdriveseekable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">seekable</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="sftpdrivecapabilities"><code>SftpDrive.capabilities</code><a class="anchor" href="#sftpdrivecapabilities" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">capabilities</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">((</span><span class="n">WRITE</span><span class="p">,</span> <span class="n">RENAME</span><span class="p">,</span> <span class="n">SYMLINK</span><span class="p">,</span> <span class="n">CHMOD</span><span class="p">,</span> <span class="n">CHOWN</span><span class="p">))</span>
+</code></pre>
+<h4 id="sftpdrivepolled"><code>SftpDrive.polled</code><a class="anchor" href="#sftpdrivepolled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">polled</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>No server says when a directory changed: <em>Auto refresh</em> looks again.</p>
+<h4 id="sftpdrivesystem_root"><code>SftpDrive.system_root</code><a class="anchor" href="#sftpdrivesystem_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">system_root</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="sftpdrive__init__"><code>SftpDrive.__init__()</code><a class="anchor" href="#sftpdrive__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">connection</span><span class="p">:</span> <span class="n">_Connection</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="sftpdrivelost_reason"><code>SftpDrive.lost_reason</code><a class="anchor" href="#sftpdrivelost_reason" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">lost_reason</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Why the connection went and could not be made again, as the connection keeps it;
+<code>&quot;&quot;</code> while it is up (<code>Drive.lost_reason</code>).</p>
+<h4 id="sftpdrive_failing"><code>SftpDrive._failing()</code><a class="anchor" href="#sftpdrive_failing" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_failing</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>paramiko's failures as <code>OSError</code> -- a dead connection's as
+<a href="base.html#drivegone"><code>DriveGone</code></a>, after telling whoever closes it.</p>
+<h4 id="sftpdrive_lost"><code>SftpDrive._lost()</code><a class="anchor" href="#sftpdrive_lost" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_lost</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Tell whoever closes the drive that it is gone -- on a thread of its
+own, so a listener closing it does not wait on this one's channel.</p>
+<h4 id="sftpdrive_take"><code>SftpDrive._take()</code><a class="anchor" href="#sftpdrive_take" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_take</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A channel; <a href="base.html#drivegone"><code>DriveGone</code></a>, and the drive closed, when the
+connection is gone and will not come back.</p>
+<h4 id="sftpdriveget_dir"><code>SftpDrive.get_dir()</code><a class="anchor" href="#sftpdriveget_dir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get_dir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>SFTP:host:/path</code>: the protocol's sign first, as DN's link drive
+said <code>LINK:</code> and the drive, so a panel never hides what it is reading over.</p>
+<h4 id="sftpdrivescan"><code>SftpDrive.scan()</code><a class="anchor" href="#sftpdrivescan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scan</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">free</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivescan"><code>Drive.scan</code></a>:</em></p>
+<p>A panel's read: the entries, why not, and the free space (or None).</p>
+<h4 id="sftpdrivestat"><code>SftpDrive.stat()</code><a class="anchor" href="#sftpdrivestat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivestat"><code>Drive.stat</code></a>:</em></p>
+<p><em>location</em>'s facts with links followed: an <code>os.stat_result</code> or a <a href="base.html#filestat"><code>FileStat</code></a>.</p>
+<h4 id="sftpdrivelstat"><code>SftpDrive.lstat()</code><a class="anchor" href="#sftpdrivelstat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lstat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivelstat"><code>Drive.lstat</code></a>:</em></p>
+<p><em>location</em>'s own facts, a link not followed; <a href="#sftpdrivestat"><code>stat()</code></a> where the drive has no links.</p>
+<h4 id="sftpdrivechildren"><code>SftpDrive.children()</code><a class="anchor" href="#sftpdrivechildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Child</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechildren"><code>Drive.children</code></a>:</em></p>
+<p><em>location</em>'s entries, each with its <code>lstat</code> or the error that
+stopped it; raises if the directory cannot be listed at all.</p>
+<h4 id="sftpdrivenames"><code>SftpDrive.names()</code><a class="anchor" href="#sftpdrivenames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">names</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivenames"><code>Drive.names</code></a>:</em></p>
+<p>The names in the directory at <em>location</em>, from <a href="#sftpdrivechildren"><code>children()</code></a>.</p>
+<h4 id="sftpdrivereadlink"><code>SftpDrive.readlink()</code><a class="anchor" href="#sftpdrivereadlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivereadlink"><code>Drive.readlink</code></a>:</em></p>
+<p>The target a symbolic link at <em>location</em> names, as written.</p>
+<h4 id="sftpdriverealpath"><code>SftpDrive.realpath()</code><a class="anchor" href="#sftpdriverealpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">realpath</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driverealpath"><code>Drive.realpath</code></a>:</em></p>
+<p><em>location</em> with its links followed, as far as the drive can tell.</p>
+<h4 id="sftpdriveopen_random"><code>SftpDrive.open_random()</code><a class="anchor" href="#sftpdriveopen_random" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_random</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A file held open on a channel of its own, read where asked -- no
+<code>prefetch</code>, which would fetch the whole of it.</p>
+<h4 id="sftpdriveopen_read"><code>SftpDrive.open_read()</code><a class="anchor" href="#sftpdriveopen_read" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_read</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">whole</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_read"><code>Drive.open_read</code></a>:</em></p>
+<p><em>location</em> opened to read its bytes from the start.</p>
+<h4 id="sftpdriveopen_write"><code>SftpDrive.open_write()</code><a class="anchor" href="#sftpdriveopen_write" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_write</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">438</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_write"><code>Drive.open_write</code></a>:</em></p>
+<p><em>location</em> opened to write, created with <em>mode</em> if it is not there.</p>
+<h4 id="sftpdrivemkdir"><code>SftpDrive.mkdir()</code><a class="anchor" href="#sftpdrivemkdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mkdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">511</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivemkdir"><code>Drive.mkdir</code></a>:</em></p>
+<p>A directory made at <em>location</em> with <em>mode</em>; its parent must be there.</p>
+<h4 id="sftpdrivermdir"><code>SftpDrive.rmdir()</code><a class="anchor" href="#sftpdrivermdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rmdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivermdir"><code>Drive.rmdir</code></a>:</em></p>
+<p>The empty directory at <em>location</em> removed.</p>
+<h4 id="sftpdriveunlink"><code>SftpDrive.unlink()</code><a class="anchor" href="#sftpdriveunlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveunlink"><code>Drive.unlink</code></a>:</em></p>
+<p>The file or link at <em>location</em> removed (not a directory).</p>
+<h4 id="sftpdriverename"><code>SftpDrive.rename()</code><a class="anchor" href="#sftpdriverename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rename</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driverename"><code>Drive.rename</code></a>:</em></p>
+<p><code>os.rename</code>: <em>dest</em> must not be a directory that is there.</p>
+<h4 id="sftpdrivereplace"><code>SftpDrive.replace()</code><a class="anchor" href="#sftpdrivereplace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replace</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>posix-rename@openssh.com</code> where the server has it -- one step,
+the old file there until the new one is -- else remove and rename.</p>
+<h4 id="sftpdrivesymlink"><code>SftpDrive.symlink()</code><a class="anchor" href="#sftpdrivesymlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">symlink</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivesymlink"><code>Drive.symlink</code></a>:</em></p>
+<p>A symbolic link made at <em>location</em> naming <em>target</em>.</p>
+<h4 id="sftpdrivechmod"><code>SftpDrive.chmod()</code><a class="anchor" href="#sftpdrivechmod" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chmod</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechmod"><code>Drive.chmod</code></a>:</em></p>
+<p><em>location</em>'s permission bits set to <em>mode</em>.</p>
+<h4 id="sftpdrivechown"><code>SftpDrive.chown()</code><a class="anchor" href="#sftpdrivechown" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chown</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">gid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechown"><code>Drive.chown</code></a>:</em></p>
+<p><em>location</em>'s owner and group set to <em>uid</em> and <em>gid</em>; a link itself when <em>follow</em> is
+false.</p>
+<h4 id="sftpdriveutime"><code>SftpDrive.utime()</code><a class="anchor" href="#sftpdriveutime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">utime</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">atime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mtime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveutime"><code>Drive.utime</code></a>:</em></p>
+<p><em>location</em>'s access and modification times set, in nanoseconds; a link itself when <em>follow</em>
+is false.</p>
+<h4 id="sftpdrivedescribe"><code>SftpDrive.describe()</code><a class="anchor" href="#sftpdrivedescribe" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">describe</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>What the info panel says of the connection: who, where, how.</p>
+<h4 id="sftpdriveclose"><code>SftpDrive.close()</code><a class="anchor" href="#sftpdriveclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveclose"><code>Drive.close</code></a>:</em></p>
+<p>Let go of whatever the drive holds open.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="available"><code>available()</code><a class="anchor" href="#available" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">available</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Why SFTP cannot be used here -- paramiko missing -- or None.</p>
+<h3 id="_owner_of"><code>_owner_of()</code><a class="anchor" href="#_owner_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_owner_of</span><span class="p">(</span><span class="n">attributes</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>user:group</code> from <code>ls -l</code>'s line the server sent, where it sent one.</p>
+<h3 id="_handler"><code>_handler()</code><a class="anchor" href="#_handler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_handler</span><span class="p">(</span><span class="n">ask</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>paramiko's keyboard-interactive handler, over <code>Answers.interactive</code>.</p>
+<h3 id="connect"><code>connect()</code><a class="anchor" href="#connect" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">connect</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">,</span> <span class="n">answers</span><span class="p">:</span> <span class="n">Answers</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SftpDrive</span>
+</code></pre>
+<p><em>site</em> connected: blocks, and raises what the user must answer.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="channels"><code>CHANNELS</code><a class="anchor" href="#channels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CHANNELS</span> <span class="o">=</span> <span class="mi">4</span>
+</code></pre>
+<p>How many SFTP channels one connection may have open at once.</p>
+<h3 id="extra"><code>EXTRA</code><a class="anchor" href="#extra" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">EXTRA</span> <span class="o">=</span> <span class="s1">'navigator-fm[sftp]'</span>
+</code></pre>
+<p>What the drive cannot be without.</p>
+<h3 id="_umask"><code>_UMASK</code><a class="anchor" href="#_umask" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_UMASK</span> <span class="o">=</span> <span class="n">_umask</span><span class="p">()</span>
+</code></pre>
+<p>Read once, on import: a file made on the server is given the local umask,
+as a copy made on the disk would be.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="sessions.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="squashfs.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/drives/sftp.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

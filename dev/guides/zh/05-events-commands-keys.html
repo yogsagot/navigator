@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>事件、命令和按键 - Navigator</title>
+<meta name="description" content="输入向下传到拥有焦点的控件（widget）；控件自己的事件则从它向上传。命令是用户通过按键、菜单或按钮请求的事件，无论键盘焦点在哪里。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh/05-events-commands-keys.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/05-events-commands-keys.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/05-events-commands-keys.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/05-events-commands-keys.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/05-events-commands-keys.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/05-events-commands-keys.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/05-events-commands-keys.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/05-events-commands-keys.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/05-events-commands-keys.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/05-events-commands-keys.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/05-events-commands-keys.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/05-events-commands-keys.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/05-events-commands-keys.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/05-events-commands-keys.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/05-events-commands-keys.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/05-events-commands-keys.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/05-events-commands-keys.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/05-events-commands-keys.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/05-events-commands-keys.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/05-events-commands-keys.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/05-events-commands-keys.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/05-events-commands-keys.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/05-events-commands-keys.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">事件、命令和按键</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh/index.html"><span class="hot">目</span>录</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/05-events-commands-keys.html" lang="en">English</a></li>
+<li><a href="../lv/05-events-commands-keys.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/05-events-commands-keys.html" lang="ru">Русский</a></li>
+<li><a href="../he/05-events-commands-keys.html" lang="he">עברית</a></li>
+<li><a href="../ar/05-events-commands-keys.html" lang="ar">العربية</a></li>
+<li><a href="../ja/05-events-commands-keys.html" lang="ja">日本語</a></li>
+<li><a href="05-events-commands-keys.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../de/05-events-commands-keys.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/05-events-commands-keys.html" lang="fr">Français</a></li>
+<li><a href="../es/05-events-commands-keys.html" lang="es">Español</a></li>
+<li><a href="../pt/05-events-commands-keys.html" lang="pt">Português</a></li>
+<li><a href="../it/05-events-commands-keys.html" lang="it">Italiano</a></li>
+<li><a href="../ko/05-events-commands-keys.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/05-events-commands-keys.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/05-events-commands-keys.html" lang="uk">Українська</a></li>
+<li><a href="../pl/05-events-commands-keys.html" lang="pl">Polski</a></li>
+<li><a href="../tr/05-events-commands-keys.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/05-events-commands-keys.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/05-events-commands-keys.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/05-events-commands-keys.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/05-events-commands-keys.html" lang="th">ไทย</a></li>
+<li><a href="../hi/05-events-commands-keys.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/05-events-commands-keys.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/05-events-commands-keys.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/05-events-commands-keys.html" lang="ur">اردو</a></li>
+<li><a href="../cs/05-events-commands-keys.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/05-events-commands-keys.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/05-events-commands-keys.html" lang="ro">Română</a></li>
+<li><a href="../hu/05-events-commands-keys.html" lang="hu">Magyar</a></li>
+<li><a href="../el/05-events-commands-keys.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/05-events-commands-keys.html" lang="da">Dansk</a></li>
+<li><a href="../fi/05-events-commands-keys.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/05-events-commands-keys.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/05-events-commands-keys.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/05-events-commands-keys.html" lang="bg">Български</a></li>
+<li><a href="../hr/05-events-commands-keys.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/05-events-commands-keys.html" lang="sr">Српски</a></li>
+<li><a href="../sl/05-events-commands-keys.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/05-events-commands-keys.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/05-events-commands-keys.html" lang="et">Eesti</a></li>
+<li><a href="../ca/05-events-commands-keys.html" lang="ca">Català</a></li>
+<li><a href="../ms/05-events-commands-keys.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/05-events-commands-keys.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/05-events-commands-keys.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/05-events-commands-keys.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/05-events-commands-keys.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/05-events-commands-keys.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/05-events-commands-keys.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/05-events-commands-keys.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/05-events-commands-keys.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/05-events-commands-keys.html" lang="gl">Galego</a></li>
+<li><a href="../eu/05-events-commands-keys.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/05-events-commands-keys.html" lang="sq">Shqip</a></li>
+<li><a href="../is/05-events-commands-keys.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/05-events-commands-keys.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/05-events-commands-keys.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/05-events-commands-keys.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/05-events-commands-keys.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/05-events-commands-keys.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/05-events-commands-keys.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/05-events-commands-keys.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/05-events-commands-keys.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/05-events-commands-keys.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">开发者</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">编程指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概述</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件循环</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">响应式值</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html" aria-current="page">事件、命令和按键</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BA%8B%E4%BB%B6%E5%8F%8A%E5%85%B6%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0">事件及其处理函数</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%8F%91%E5%87%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%8B%E4%BB%B6">发出自己的事件</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%91%BD%E4%BB%A4">命令</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%8C%89%E9%94%AE%E8%A1%A8">按键表</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%8C%89%E9%94%AE%E8%A1%A8">应用程序的按键表</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BB%8E%E4%BB%A3%E7%A0%81%E4%B8%AD%E6%89%A7%E8%A1%8C%E5%91%BD%E4%BB%A4">从代码中执行命令</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E6%8C%89%E9%94%AE%E6%A0%8F">按键栏</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">样式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 语言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">组件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">对话框和控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">窗口和菜单</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">从 Python 使用控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">数据库</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻译与从右到左的文本</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的内部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">编写插件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">测试</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">库参考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">事件、命令和按键</h1>
+<article>
+<p>输入向下传到拥有焦点的控件（widget）；控件自己的事件则从它向上传。命令是用户通过按键、菜单或按钮请求的事件，无论键盘焦点在哪里。</p>
+<h2 id="事件及其处理函数">事件及其处理函数<a class="anchor" href="#%E4%BA%8B%E4%BB%B6%E5%8F%8A%E5%85%B6%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/events.html#event"><code>Event</code></a> 是一个冻结（frozen）的 dataclass。它的处理函数名由类名推导而来：去掉 <code>Event</code>，把其余部分转成 snake_case，再加上前缀 <code>on_</code>。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>事件</th>
+<th>处理函数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>KeyEvent</code></td>
+<td><code>on_key</code></td>
+</tr>
+<tr>
+<td><code>MouseClickEvent</code></td>
+<td><code>on_mouse_click</code></td>
+</tr>
+<tr>
+<td><code>DoubleClickEvent</code></td>
+<td><code>on_double_click</code></td>
+</tr>
+<tr>
+<td><code>PasteEvent</code></td>
+<td><code>on_paste</code></td>
+</tr>
+<tr>
+<td><code>ClickEvent</code>（你自己的）</td>
+<td><code>on_click</code></td>
+</tr>
+<tr>
+<td><code>MakeDirectory</code>（一个命令）</td>
+<td><code>on_make_directory</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>每个处理函数都是 <code>async def</code>，处理了事件时返回 <code>True</code>。</p>
+<h2 id="发出自己的事件">发出自己的事件<a class="anchor" href="#%E5%8F%91%E5%87%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%8B%E4%BB%B6" aria-hidden="true">§</a></h2>
+<p>声明事件，把它列入控件的 <code>emits</code>，然后用 <a href="../../reference/navkit/widget.html#widgetemit"><code>emit()</code></a> 发出。事件先到达控件本身，再依次到达每个祖先，最后到达应用程序，在第一个返回 <code>True</code> 的处理函数处停止。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PickedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">):</span>  <span class="c1"># handled by on_picked</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span><span class="p">,</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PickedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">):</span>  <span class="c1"># no fields, so no @dataclass needed</span>
+    <span class="k">pass</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Chooser</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">PickedEvent</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">):</span>
+            <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">PickedEvent</span><span class="p">())</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Window</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">picked</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">chooser</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Chooser</span><span class="p">())</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_picked</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">picked</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">window</span> <span class="o">=</span> <span class="n">Window</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">window</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">())</span>
+<span class="n">window</span><span class="o">.</span><span class="n">chooser</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">window</span><span class="o">.</span><span class="n">picked</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<p>标记按 id 把子控件的事件连接到方法：<code>on_&lt;id&gt;_&lt;event&gt;</code>（参见 <a href="07-nml-syntax.html"><code>.nml</code> 语言</a>）。</p>
+<h2 id="命令">命令<a class="anchor" href="#%E5%91%BD%E4%BB%A4" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/commands.html#command"><code>Command</code></a> 是带有 <code>title</code> 的事件，供菜单和按键栏使用。它从拥有焦点的控件向外发出，所以<strong>由最近的拥有处理函数的控件来执行</strong>，不管按键是谁绑定的。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MakeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Make directory"</span>
+    <span class="n">key_title</span> <span class="o">=</span> <span class="s2">"MkDir"</span>  <span class="c1"># shorter, for the key bar</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GoTo</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>  <span class="c1"># a command with fields is a dataclass</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Go to"</span>
+    <span class="n">line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h2 id="按键表">按键表<a class="anchor" href="#%E6%8C%89%E9%94%AE%E8%A1%A8" aria-hidden="true">§</a></h2>
+<p>控件的 <code>keys</code> 把按键描述映射到命令。当按键到达焦点路径上的某个控件时，先查它的按键表，再交给它的 <code>on_key</code>。按键表沿类层次合并，子类的绑定优先。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Save</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Save"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Editor</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"ctrl+s"</span><span class="p">:</span> <span class="n">Save</span><span class="p">,</span> <span class="s2">"f2"</span><span class="p">:</span> <span class="n">Save</span><span class="p">}</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">saved</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">False</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">command</span><span class="p">,</span> <span class="n">Save</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified</span><span class="p">:</span>
+            <span class="k">return</span> <span class="s2">"Nothing to save"</span>
+        <span class="k">return</span> <span class="s2">""</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_save</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">saved</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">True</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">editor</span> <span class="o">=</span> <span class="n">Editor</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">editor</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">())</span>
+<span class="n">editor</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">editor</span><span class="o">.</span><span class="n">saved</span> <span class="o">==</span> <span class="mi">1</span>  <span class="c1"># the first F2 found Save disabled, so the key fell through</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">Save</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li><strong>按键描述</strong>用小写，修饰键按 <code>ctrl+alt+shift+super</code> 的顺序；空格写作 <code>space</code>，<code>+</code> 写作 <code>plus</code>。组合序列（chord）是用空格分隔的几个按键：<code>&quot;ctrl+k b&quot;</code>。无法匹配任何按键的描述在创建类时就会被拒绝。</li>
+<li><strong>没有人处理的命令是禁用的</strong>，禁用命令的按键会继续传下去，就像没有绑定一样。</li>
+<li><strong>由最近的处理函数决定。</strong> 重写 <a href="../../reference/navkit/widget.html#widgetrefusal"><code>refusal(command)</code></a> 来说明为什么不行（变灰的菜单项或按键栏项会把它显示为提示）；<a href="../../reference/navkit/widget.html#widgetenables"><code>enables()</code></a> 就是 <code>not refusal(...)</code>。</li>
+<li><a href="../../reference/navkit/widget.html#widgetchecks"><code>checks(command)</code></a> 对开关返回 <code>True</code>/<code>False</code>，菜单将其显示为勾号；对其他命令返回 <code>None</code>。</li>
+<li>这些都应从响应式状态读取：菜单和按键栏每一帧都会询问它们。</li>
+</ul>
+<p>在标记中，按键表是根上的 <code>keys:</code> 块：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Cancel</span><span class="p">,</span> <span class="n">Default</span>
+
+<span class="nc">Picker</span><span class="p">(</span><span class="nc">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">Cancel</span>
+<span class="w">        </span><span class="ss">enter</span><span class="p">:</span><span class="w"> </span><span class="n">Default</span>
+</code></pre>
+<h2 id="应用程序的按键表">应用程序的按键表<a class="anchor" href="#%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%8C%89%E9%94%AE%E8%A1%A8" aria-hidden="true">§</a></h2>
+<p><code>Application.keys</code> 先于任何控件被查询，用于必须在任何地方都有效的按键，并且<strong>在有模态窗口时让开</strong>。应用程序自己的 <code>on_key</code> 在这张表之后、控件之前看到按键。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Quit</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Quit"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyApp</span><span class="p">(</span><span class="n">Application</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"alt+x"</span><span class="p">:</span> <span class="n">Quit</span><span class="p">,</span> <span class="s2">"f10"</span><span class="p">:</span> <span class="n">OpenMenu</span><span class="p">}</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_quit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+        <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<h2 id="从代码中执行命令">从代码中执行命令<a class="anchor" href="#%E4%BB%8E%E4%BB%A3%E7%A0%81%E4%B8%AD%E6%89%A7%E8%A1%8C%E5%91%BD%E4%BB%A4" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/app/input.html#inputrun_command"><code>run_command(binding, start=None)</code></a> 请求一个命令，就像按下了它的按键一样；菜单项和按键栏按钮调用的就是它。<a href="../../reference/navkit/app/input.html#inputcommand_enabled"><code>command_enabled()</code></a> 和 <a href="../../reference/navkit/app/input.html#inputcommand_checked"><code>command_checked()</code></a> 回答菜单需要显示的内容。</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"press"</span><span class="p">:</span>
+        <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">run_command</span><span class="p">(</span><span class="n">GoTo</span><span class="p">(</span><span class="n">line</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="kc">False</span>
+</code></pre>
+<h2 id="按键栏">按键栏<a class="anchor" href="#%E6%8C%89%E9%94%AE%E6%A0%8F" aria-hidden="true">§</a></h2>
+<p>Navigator 的按键栏是从绑定中读出来的：<a href="../../reference/navkit/app/input.html#inputbindings"><code>app.bindings()</code></a> 给出从键盘当前所在位置能请求命令的每个按键，最近的在前。<a href="../../reference/navkit/commands.html#key_label"><code>key_label()</code></a> 把按键拼写成显示用的形式，<a href="../../reference/navkit/commands.html#key_for"><code>key_for()</code></a> 找出执行某个命令的按键。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span><span class="p">,</span> <span class="n">key_for</span><span class="p">,</span> <span class="n">key_label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">View</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"View"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Edit</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Edit"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Files</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"f3"</span><span class="p">:</span> <span class="n">View</span><span class="p">,</span> <span class="s2">"f4"</span><span class="p">:</span> <span class="n">Edit</span><span class="p">}</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_view</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Files</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">files</span><span class="p">)</span>
+<span class="n">files</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">files</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="k">assert</span> <span class="p">{</span><span class="n">key</span><span class="p">:</span> <span class="nb">type</span><span class="p">(</span><span class="n">command</span><span class="p">)</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">command</span> <span class="ow">in</span> <span class="n">app</span><span class="o">.</span><span class="n">bindings</span><span class="p">()</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span> <span class="o">==</span> <span class="p">{</span><span class="s2">"f3"</span><span class="p">:</span> <span class="n">View</span><span class="p">,</span> <span class="s2">"f4"</span><span class="p">:</span> <span class="n">Edit</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">View</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">Edit</span><span class="p">)</span>  <span class="c1"># nobody handles Edit</span>
+<span class="k">assert</span> <span class="n">key_label</span><span class="p">(</span><span class="n">key_for</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">View</span><span class="p">))</span> <span class="o">==</span> <span class="s2">"F3"</span>
+</code></pre>
+<p>因此按键栏完整地显示 <em>F3 查看</em>，而 <em>F4 编辑</em> 显示为灰色。控件不通过按键表处理的按键（列表的 Space、某种模式下的方向键）由 <a href="../../reference/navkit/widget.html#widgetkey_hints"><code>key_hints()</code></a> 以 <code>(label, caption)</code> 对的形式提供给按键栏。每个按键提示都属于按键栏，绝不放在窗口的边框上。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh/index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="04-reactive.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="06-stylesheets.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh/05-events-commands-keys.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

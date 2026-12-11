@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.plugins.manifest - Navigator</title>
+<meta name="description" content="Source: navigator/lib/plugins/manifest.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/plugins/manifest.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.plugins.manifest</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="authoring.html">authoring</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cli.html">cli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="index-module.html">index</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="manifest.html" aria-current="page">manifest</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="overview.html">overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="store.html">store</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.plugins.manifest</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/plugins/manifest.py" rel="noopener" class="external"><code>navigator/lib/plugins/manifest.py</code></a></p>
+<p><code>plugin.toml</code>: what a plugin is, read without importing its code.</p>
+<p>Every plugin package has one at its root, beside its <code>__init__.py</code>:</p>
+<pre class="code" dir="ltr"><code>id = &quot;git&quot;                        # [a-z][a-z0-9]*: owns plugin_git, plugin_git_*
+name = &quot;Git status&quot;
+version = &quot;1.2.0&quot;
+api = 1                           # navigator.plugin.API_VERSION it was written for
+navigator = &quot;&gt;=0.3, &lt;0.5&quot;         # the Navigator versions it was tested with
+entry = &quot;navigator_plugin_git:GitPlugin&quot;
+description = &quot;...&quot;
+homepage = &quot;https://...&quot;
+license = &quot;MIT&quot;
+category = &quot;development&quot;          # one of CATEGORIES: where the catalogue lists it
+tags = [&quot;git&quot;, &quot;vcs&quot;, &quot;commit&quot;]   # words the catalogue&#x27;s Find matches (lower case, at most 8)
+
+[data]                            # what removing it with its data deletes
+settings = true                   # [plugin_git*] in navigator.ini
+tables = true                     # plugin_git_* in navigator.db
+keybindings = true                # [plugin_git*] in keybindings.ini
+</code></pre>
+<p>Reading it is all the loader needs to list a plugin, leave out a disabled one
+and refuse one written for another Navigator -- so a plugin that is off never
+runs a line of its own.  Unknown keys are left alone: a newer manifest still
+reads.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="manifesterror"><code>ManifestError</code><a class="anchor" href="#manifesterror" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ManifestError</span><span class="p">(</span><span class="ne">ValueError</span><span class="p">)</span>
+</code></pre>
+<p>A <code>plugin.toml</code> that cannot be used: what is wrong, in one line.</p>
+<h3 id="datapolicy"><code>DataPolicy</code><a class="anchor" href="#datapolicy" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DataPolicy</span>
+</code></pre>
+<p><code>[data]</code>: what <em>Remove with its data</em> deletes, without the plugin's code.</p>
+<h4 id="datapolicysettings"><code>DataPolicy.settings</code><a class="anchor" href="#datapolicysettings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">settings</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="datapolicytables"><code>DataPolicy.tables</code><a class="anchor" href="#datapolicytables" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tables</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="datapolicykeybindings"><code>DataPolicy.keybindings</code><a class="anchor" href="#datapolicykeybindings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keybindings</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h3 id="manifest"><code>Manifest</code><a class="anchor" href="#manifest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Manifest</span>
+</code></pre>
+<p>A plugin's <code>plugin.toml</code> as read: its id, name, version, the plugin API it speaks and its entry point.</p>
+<h4 id="manifestid"><code>Manifest.id</code><a class="anchor" href="#manifestid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">id</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="manifestname"><code>Manifest.name</code><a class="anchor" href="#manifestname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="manifestversion"><code>Manifest.version</code><a class="anchor" href="#manifestversion" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">version</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="manifestapi"><code>Manifest.api</code><a class="anchor" href="#manifestapi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">api</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="manifestentry"><code>Manifest.entry</code><a class="anchor" href="#manifestentry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">entry</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="manifestnavigator"><code>Manifest.navigator</code><a class="anchor" href="#manifestnavigator" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">navigator</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>The Navigator versions it was tested with; empty for any.</p>
+<h4 id="manifestdescription"><code>Manifest.description</code><a class="anchor" href="#manifestdescription" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">description</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="manifesthomepage"><code>Manifest.homepage</code><a class="anchor" href="#manifesthomepage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">homepage</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="manifestlicense"><code>Manifest.license</code><a class="anchor" href="#manifestlicense" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">license</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="manifestdata"><code>Manifest.data</code><a class="anchor" href="#manifestdata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span><span class="p">:</span> <span class="n">DataPolicy</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="n">DataPolicy</span><span class="p">)</span>
+</code></pre>
+<h4 id="manifestcategory"><code>Manifest.category</code><a class="anchor" href="#manifestcategory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">category</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>One of <a href="#categories"><code>CATEGORIES</code></a>, or <code>&quot;&quot;</code> when it names none.</p>
+<h4 id="manifesttags"><code>Manifest.tags</code><a class="anchor" href="#manifesttags" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">tags</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Words to find it by: lower case, at most <a href="#max_tags"><code>MAX_TAGS</code></a>.</p>
+<h4 id="manifestpath"><code>Manifest.path</code><a class="anchor" href="#manifestpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The <code>plugin.toml</code> it was read from; its directory is the package.</p>
+<h4 id="manifestmodule"><code>Manifest.module</code><a class="anchor" href="#manifestmodule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">module</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The module <code>entry</code> names: <code>navigator_plugin_git</code>.</p>
+<h4 id="manifestpackage"><code>Manifest.package</code><a class="anchor" href="#manifestpackage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">package</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The top-level package: the directory the manifest is in.</p>
+<h4 id="manifestroot"><code>Manifest.root</code><a class="anchor" href="#manifestroot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">root</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The package's directory, where its assets are (<code>docs/</code>, <code>styles/</code>...).</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="category_caption"><code>category_caption()</code><a class="anchor" href="#category_caption" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">category_caption</span><span class="p">(</span><span class="n">category</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>category</em>'s caption in the current language; one this Navigator does not know (a newer index's) is
+<em>Other</em>'s, and none is <code>&quot;&quot;</code>.</p>
+<h3 id="kind_line"><code>kind_line()</code><a class="anchor" href="#kind_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">kind_line</span><span class="p">(</span><span class="n">category</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">tags</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The line the catalogue and the Plugins box show under a plugin's description: its category's caption and
+its tags, <code>Development — Tags: git, vcs</code>; <code>&quot;&quot;</code> for neither.</p>
+<h3 id="read"><code>read()</code><a class="anchor" href="#read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Manifest</span>
+</code></pre>
+<p>The manifest at <em>path</em>.  <a href="#manifesterror"><code>ManifestError</code></a> when it cannot be
+read or is not one; <code>OSError</code> is said as such.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Manifest</span>
+</code></pre>
+<p><em>text</em>, a <code>plugin.toml</code>, checked.</p>
+<h3 id="_release"><code>_release()</code><a class="anchor" href="#_release" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_release</span><span class="p">(</span><span class="n">version</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>A version's release numbers: <code>0.3.0rc1</code> is <code>(0, 3, 0)</code>.  Pre- and
+post-release tags are not compared -- the ranges are about which release
+a plugin was tested with, and a <code>packaging</code> library is not at hand
+under the <code>.deb</code>.</p>
+<h3 id="matches"><code>matches()</code><a class="anchor" href="#matches" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="n">spec</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">version</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>version</em> is in <em>spec</em> (<code>&gt;=0.3, &lt;0.5</code>, <code>==0.4.*</code>); every
+clause must hold.  An empty <em>spec</em> is any version.</p>
+<h3 id="compatible"><code>compatible()</code><a class="anchor" href="#compatible" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">compatible</span><span class="p">(</span><span class="n">manifest</span><span class="p">:</span> <span class="n">Manifest</span><span class="p">,</span> <span class="n">version</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">apis</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why <em>manifest</em>'s plugin cannot load in this Navigator, or <code>&quot;&quot;</code>: an
+<code>api</code> it does not speak, or a version outside the plugin's range.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="file"><code>FILE</code><a class="anchor" href="#file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FILE</span> <span class="o">=</span> <span class="s1">'plugin.toml'</span>
+</code></pre>
+<p>The manifest's name, at the root of the plugin's package.</p>
+<h3 id="id"><code>ID</code><a class="anchor" href="#id" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ID</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[a-z][a-z0-9]*</span><span class="se">\\</span><span class="s1">Z'</span><span class="p">)</span>
+</code></pre>
+<p>What an id may be: lower-case letters and digits, a letter first.  No
+<code>_</code>: a plugin owns <code>plugin_&lt;id&gt;</code> and <code>plugin_&lt;id&gt;_&lt;name&gt;</code>, and with
+one, <code>pro</code> would own what <code>pro_x</code> names -- its sections, its tables,
+which removing <code>pro</code> with its data would delete.</p>
+<h3 id="entry"><code>ENTRY</code><a class="anchor" href="#entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ENTRY</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[A-Za-z_]</span><span class="se">\\</span><span class="s1">w*(</span><span class="se">\\</span><span class="s1">.[A-Za-z_]</span><span class="se">\\</span><span class="s1">w*)*:[A-Za-z_]</span><span class="se">\\</span><span class="s1">w*(</span><span class="se">\\</span><span class="s1">.[A-Za-z_]</span><span class="se">\\</span><span class="s1">w*)*...</span>
+</code></pre>
+<p>An <code>entry</code>: <code>package.module:Class</code>.</p>
+<h3 id="categories"><code>CATEGORIES</code><a class="anchor" href="#categories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CATEGORIES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'files'</span><span class="p">:</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'Files and drives'</span><span class="p">),</span> <span class="s1">'viewers'</span><span class="p">:</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'Viewers and docume...</span>
+</code></pre>
+<p>The categories a plugin may name, in the order the catalogue lists them, with their captions (English; shown
+through <code>tr</code>).  A fixed list, so the catalogue groups and filters by it and every language names them.</p>
+<h3 id="tag"><code>TAG</code><a class="anchor" href="#tag" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TAG</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'[a-z0-9][a-z0-9+.-]{0,19}</span><span class="se">\\</span><span class="s1">Z'</span><span class="p">)</span>
+</code></pre>
+<p>A tag: lower-case letters and digits, and <code>+</code>, <code>.</code>, <code>-</code> after the first (<code>c++</code>, <code>id3</code>, <code>k8s</code>).</p>
+<h3 id="max_tags"><code>MAX_TAGS</code><a class="anchor" href="#max_tags" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MAX_TAGS</span> <span class="o">=</span> <span class="mi">8</span>
+</code></pre>
+<p>How many tags a plugin may give.</p>
+<h3 id="clause"><code>CLAUSE</code><a class="anchor" href="#clause" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CLAUSE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">s*(&gt;=|&lt;=|==|!=|&gt;|&lt;)</span><span class="se">\\</span><span class="s1">s*([0-9][0-9A-Za-z.*+-]*)</span><span class="se">\\</span><span class="s1">s*</span><span class="se">\\</span><span class="s1">Z'</span><span class="p">)</span>
+</code></pre>
+<p>One clause of a version range.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index-module.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="overview.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/plugins/manifest.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

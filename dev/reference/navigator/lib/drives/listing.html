@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.drives.listing - Navigator</title>
+<meta name="description" content="Source: navigator/lib/drives/listing.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/drives/listing.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.drives.listing</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="archive.html">archive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="arctool.html">arctool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="base.html">base</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cpio.html">cpio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="credentials.html">credentials</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="debpkg.html">debpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="execdrive.html">execdrive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="forwards.html">forwards</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gvfs.html">gvfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="listing.html" aria-current="page">listing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="local.html">local</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="location.html">location</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="members.html">members</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="pool.html">pool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="profiles.html">profiles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="recent.html">recent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="remote_shell.html">remote_shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="root.html">root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rpmpkg.html">rpmpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sessions.html">sessions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sftp.html">sftp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="squashfs.html">squashfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="stream.html">stream</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="usefile.html">usefile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="zstd.html">zstd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.drives.listing</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/drives/listing.py" rel="noopener" class="external"><code>navigator/lib/drives/listing.py</code></a></p>
+<p>A directory's listing: the entries a panel shows, and how the local disk
+reads them.</p>
+<p>Moved out of the panel widget so that a drive (<a href="index.html"><code>navigator.lib.drives</code></a>)
+can build the same entries without importing a widget: a model may not
+depend on the screen that shows it.  <code>navigator.widgets.manager.panel</code>
+re-exports every name here, so what imported them from there still does.</p>
+<p>Everything below the entry touches nothing but the file system, so a thread
+may run it -- and only a thread does.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="direntry"><code>DirEntry</code><a class="anchor" href="#direntry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DirEntry</span>
+</code></pre>
+<p>One line in a panel: a name, whether it is a directory, its size, its
+permission bits, when it was last modified, who owns it and whether it
+is a symlink.</p>
+<p>A directory's <code>size</code> is 0 until Alt+G counts it (<code>counted</code>, DN's
+<code>Attr or $80</code>): the bytes beneath it, shown in the size column in
+place of <code>DIR</code>.  A re-read makes new entries; the panel carries the
+counts over to them (<code>Panel._keep_counts</code>), and only a change of
+directory forgets them -- a departure, DN's went with the old entries.</p>
+<p><code>mode</code> is the link's <em>target</em>'s, except for a link pointing nowhere,
+where there is no target to describe and it is the link's own.
+<code>link_target</code> is what a link says it points at, as <code>readlink</code> gives
+it, read with the directory so that painting it costs no system call.</p>
+<h4 id="direntry__init__"><code>DirEntry.__init__()</code><a class="anchor" href="#direntry__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">is_dir</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">is_link</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">link_target</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">gid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">nlink</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<h4 id="direntrykey"><code>DirEntry.key</code><a class="anchor" href="#direntrykey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What tags and the cursor know the entry by: its name, or, for one
+from elsewhere, its whole path -- a <em>Find:</em> listing may hold two
+<code>README</code>s.</p>
+<h4 id="direntrypath_in"><code>DirEntry.path_in()</code><a class="anchor" href="#direntrypath_in" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">path_in</span><span class="p">(</span><span class="n">here</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The entry's path, in the panel showing <em>here</em>: a
+<code>Path</code>, or for a <em>here</em> that is a
+<a href="location.html#location"><code>Location</code></a> the entry's location.</p>
+<h4 id="direntryis_executable"><code>DirEntry.is_executable</code><a class="anchor" href="#direntryis_executable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_executable</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A regular file someone may run: DN's <code>ttExec</code>, read off the mode.</p>
+<h4 id="direntrydisplay_size"><code>DirEntry.display_size</code><a class="anchor" href="#direntrydisplay_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_size</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The size column: 8 cells, the bytes under 1 KiB, then 1024-based
+<code>K</code>/<code>M</code>/<code>G</code>/<code>T</code> rounded, as <code>ls -h</code> shows them.</p>
+<p>A departure: DN's <code>FileSizeStr</code> gave every digit with thousands
+separators under 10,000,000, then <code>N,NNNK</code>, in 10-11 cells.  The
+compact column leaves the names their room, and today's files are
+gigabytes, which DN's <code>K</code> would spell in ten digits.  The exact
+bytes are in the <em>Current file</em> line's tooltip (<code>_entry_details</code>).
+A directory not counted is <code>DIR</code> (<code>UP--DIR</code> for <code>..</code>) -- a
+departure, asked for: DN's column said <code>&lt;SUB-DIR&gt;</code>, which <em>Current
+file</em>'s line still does (<a href="#direntryinfo_size"><code>info_size</code></a>); the short word reads
+better in a column of sizes.</p>
+<h4 id="direntrydisplay_packed"><code>DirEntry.display_packed</code><a class="anchor" href="#direntrydisplay_packed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_packed</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The <em>Packed</em> column (DN's <code>PSize</code>): blank where it is not known.</p>
+<h4 id="direntrydisplay_ratio"><code>DirEntry.display_ratio</code><a class="anchor" href="#direntrydisplay_ratio" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_ratio</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The <em>%</em> column: the packed size as a percentage of the original,
+DN's <code>Percent(Size, PSize)</code> -- 100 for an empty file.</p>
+<h4 id="direntrydisplay_links"><code>DirEntry.display_links</code><a class="anchor" href="#direntrydisplay_links" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_links</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The <em>Links</em> column: how many names the file has, <code>ls -l</code>'s
+second column; blank where it is not known, and on <code>..</code>.</p>
+<h4 id="direntrydisplay_attributes"><code>DirEntry.display_attributes</code><a class="anchor" href="#direntrydisplay_attributes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_attributes</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>rwxr-xr-x</code>: <code>ls -l</code>'s permission string, less the type letter.</p>
+<p>DOS Navigator showed the four DOS attributes here; a POSIX file has
+permissions instead, and the type is already the size column's.</p>
+<h4 id="direntrydisplay_owner"><code>DirEntry.display_owner</code><a class="anchor" href="#direntrydisplay_owner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_owner</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>user:group</code>, as <code>ls -l</code> names them, a number where no name is
+known, and blank for an entry that could not be read.</p>
+<p>DOS had no owners, so DN had no such column; this and <em>Links</em>
+(<a href="#direntrydisplay_links"><code>display_links</code></a>) are the detailed mode's two additions beyond
+reading DN's columns for POSIX.</p>
+<h4 id="direntryis_stale_link"><code>DirEntry.is_stale_link</code><a class="anchor" href="#direntryis_stale_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_stale_link</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>A link pointing nowhere: its <code>mode</code> is then the link's own, there
+being no target to describe -- what <code>!</code> and <em>Broken link</em> show.</p>
+<h4 id="direntrytype_mark"><code>DirEntry.type_mark</code><a class="anchor" href="#direntrytype_mark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">type_mark</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Midnight Commander's one-character file type, for the gutter
+without an icon: <code>/</code> directory, <code>*</code> executable, <code>@</code> symlink,
+<code>~</code> symlink to a directory, <code>!</code> stale symlink, <code>=</code> socket, <code>-</code>
+character device, <code>+</code> block device, <code>|</code> FIFO, and a blank for a
+plain file.</p>
+<p>Read off the mode bits rather than <code>os.access</code>, so painting a row
+costs no system call.</p>
+<h4 id="direntrydisplay_date"><code>DirEntry.display_date</code><a class="anchor" href="#direntrydisplay_date" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">display_date</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The modification time in <em>Country support</em>'s format,
+<code>DD-MM-YYYY hh:mm</code> by default (<code>country.stamp</code>).</p>
+<p>A four-digit year -- a departure from DN's <code>YY</code>, which on DOS could
+not reach past 2107 anyway and here would make 1999 and 2099 one.
+Modification, not creation: a DOS directory entry held one date, and
+Linux cannot report a creation time portably.</p>
+<p>Nothing for a <code>..</code> made with no time (an archive's, the Trash's, a
+<em>Find:</em> listing's): its 0 is no date, and was shown as 1970 in the
+machine's time zone.</p>
+<h4 id="direntryinfo_size"><code>DirEntry.info_size</code><a class="anchor" href="#direntryinfo_size" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">info_size</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The size as the <em>Current file</em> info line gives it (DN's
+<code>GetDown</code>): every digit -- a departure, where the column shortens
+it -- or DN's <code>&lt;UP--DIR&gt;</code>/<code>&lt;SUB-DIR&gt;</code> (<code>dlUpDir</code>/<code>dlSubDir</code>),
+brackets and all, for a directory not counted.</p>
+<h3 id="scanjob"><code>ScanJob</code><a class="anchor" href="#scanjob" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScanJob</span>
+</code></pre>
+<p>What stops a read's counting: Esc while it shows <em>Reading directory...</em>,
+or the panel moving on (DN's <code>Abort</code>).</p>
+<h4 id="scanjob__init__"><code>ScanJob.__init__()</code><a class="anchor" href="#scanjob__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="scanjobstop"><code>ScanJob.stop()</code><a class="anchor" href="#scanjobstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Stop the read: <code>stopped</code> set, for the counting to see at its next step.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_extension"><code>_extension()</code><a class="anchor" href="#_extension" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_extension</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <em>Extension</em> sorts by: after the last dot, and none for a dot-file.</p>
+<h3 id="_group_rank"><code>_group_rank()</code><a class="anchor" href="#_group_rank" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_group_rank</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>GetFileType</code>'s number for <em>entry</em>, with no type (0) taken as 100.</p>
+<h3 id="order_entries"><code>order_entries()</code><a class="anchor" href="#order_entries" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">order_entries</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'name'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">executables_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">archives_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">reverse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">]</span>
+</code></pre>
+<p><em>entries</em> in a panel's order: <code>TFilesCollection.Compare</code>.</p>
+<p><code>..</code> comes first whatever the mode.  <em>Name</em>, <em>Extension</em>, <em>Size</em> and
+<em>Time</em> put the directories before the files; size and time go largest
+and newest first.  <em>Owner</em> (Navigator's: DOS had no owners) does too,
+by <code>user:group</code> as the column shows it, then by name; so does
+<em>Attributes</em> (Navigator's too), by the permission bits, fewest first.  <em>Type</em> is DN's <em>Group</em>: directories, executables,
+archives, the custom groups, then the rest, each by name.  Names compare
+stem first, then extension, as DN's <code>NAME    .EXT</code> records did (so
+<code>a.b</code> before <code>a-b.c</code>), without regard to case, as DOS's upper-cased
+ones did, the exact name breaking a tie.</p>
+<p><em>executables_first</em> and <em>archives_first</em> are the panel flags
+(<code>fmiExeFirst</code>, <code>fmiArchivesFirst</code>): among the files, those kinds
+first, except when sorting by size or time, as DN skipped them there.
+<em>Unsorted</em> is the directory's own order, and a departure in leaving the
+two flags out: DN's compare applied them to some pairs and not to
+others, which is no order at all.</p>
+<p><em>reverse</em> turns each mode's own order round -- a departure, DN had no
+descending sort; it came with clicking a column title.  <code>..</code>, the
+directories before the files and the two flags stay where they were:
+only the order within each of those groups turns.  <em>Unsorted</em> ignores it.</p>
+<h3 id="make_entry"><code>make_entry()</code><a class="anchor" href="#make_entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">make_entry</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">os</span><span class="o">.</span><span class="n">DirEntry</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DirEntry</span>
+</code></pre>
+<p><em>item</em> as a <a href="#direntry"><code>DirEntry</code></a>: its target's facts, or a dangling
+link's own, and what a link says it points at.</p>
+<h3 id="entry_at"><code>entry_at()</code><a class="anchor" href="#entry_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entry_at</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">directory</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DirEntry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The entry for <em>path</em> as it is now, or None if it is gone.</p>
+<h3 id="shown_in_listing"><code>shown_in_listing()</code><a class="anchor" href="#shown_in_listing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_in_listing</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">mask</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">filetypes</span><span class="o">.</span><span class="n">ALL_FILES</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a <em>Find:</em> listing shows <em>entry</em>: DN's <code>GetDirectory</code> line --
+not <code>..</code>, a hidden one only when they are shown, and a file only if the
+panel's <em>mask</em> lets it through (a directory always).</p>
+<h3 id="restat_found"><code>restat_found()</code><a class="anchor" href="#restat_found" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">restat_found</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'name'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">executables_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">archives_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">reverse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">mask</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">filetypes</span><span class="o">.</span><span class="n">ALL_FILES</span><span class="p">,</span> <span class="n">dir_length</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>A <em>Find:</em> listing re-read (<code>DosReread</code>): each entry as it is now, the
+gone ones dropped, under a <code>..</code> that leads back.  A thread runs it.</p>
+<p><em>dir_length</em> counts each directory found on the disk into its size, as
+DN's <code>GetDirectory</code> did under <code>fmiDirLen</code> -- never <code>..</code>, no
+directory of the listing's own, nor one on another drive, which a walk
+per directory found would crawl; <em>job</em>'s <code>stopped</code> ends it.</p>
+<h3 id="_count_found"><code>_count_found()</code><a class="anchor" href="#_count_found" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_count_found</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#restat_found"><code>restat_found()</code></a>'s <em>dir_length</em>: each directory on the disk given
+its bytes, until <em>job</em> is stopped.</p>
+<h3 id="_entry_elsewhere"><code>_entry_elsewhere()</code><a class="anchor" href="#_entry_elsewhere" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_entry_elsewhere</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">DirEntry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DirEntry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>A <em>Find:</em> entry on another drive as it is now, or None if it is gone.</p>
+<h3 id="scan_directory"><code>scan_directory()</code><a class="anchor" href="#scan_directory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scan_directory</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'name'</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">executables_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">archives_first</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">reverse</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">mask</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="n">filetypes</span><span class="o">.</span><span class="n">ALL_FILES</span><span class="p">,</span> <span class="n">dir_length</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>path</em>'s entries, <code>..</code> first and in <em>sort</em>'s order
+(<a href="#order_entries"><code>order_entries()</code></a>), and why not if it cannot be read.</p>
+<p>A file <em>mask</em> (<a href="../appearance/filetypes.html#in_filter"><code>navigator.lib.appearance.filetypes.in_filter()</code></a>) leaves out the files
+it does not let through; every directory is listed whatever it says, as
+DN's <code>GetDirectory</code> listed them.</p>
+<p><em>dir_length</em> is the <em>Display</em> box <em>Directory length</em> (<code>fmiDirLen</code>):
+every directory's bytes counted into its size, <code>..</code> standing for the
+one listed, as <code>GetFilesColl</code> called <code>GetDirLen</code> for each.  <em>job</em>'s
+<code>stopped</code> ends the counting -- what is not counted yet stays <code>DIR</code>.</p>
+<p>Touches nothing but the file system, so a thread may run it.</p>
+<h3 id="count_lengths"><code>count_lengths()</code><a class="anchor" href="#count_lengths" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">count_lengths</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="n">job</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Each directory among <em>entries</em> given its bytes (<a href="../file_ops/dirlength.html"><code>navigator.lib.file_ops.dirlength</code></a>),
+<code>..</code> the bytes of <em>path</em> itself; nothing more once <em>job</em> is stopped.</p>
+<h3 id="free_space_of"><code>free_space_of()</code><a class="anchor" href="#free_space_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">free_space_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Free space</em>'s figures, <code>TDrive.GetFreeSpace</code>: the bytes free on the
+file system holding <em>path</em>, and where it is mounted, as DN named the
+drive.  <code>None</code> when it cannot be told.  A thread runs it.</p>
+<h3 id="read_listing"><code>read_listing()</code><a class="anchor" href="#read_listing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_listing</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">free</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">DirEntry</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><a href="#scan_directory"><code>scan_directory()</code></a> and, with <em>free</em>, <a href="#free_space_of"><code>free_space_of()</code></a>: one
+read on the panel's thread.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="kio.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="local.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/drives/listing.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

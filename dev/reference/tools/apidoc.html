@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tools.apidoc - Navigator</title>
+<meta name="description" content="Source: tools/apidoc.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/tools/apidoc.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">tools.apidoc</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="index.html">tools</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="apidoc.html" aria-current="page">apidoc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="badi.html">badi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="bikram_sambat.html">bikram_sambat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="chinese_calendar.html">chinese_calendar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="fitcheck.html">fitcheck</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="guides.html">guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="help_anchors.html">help_anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="highlight_ini.html">highlight_ini</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="hijri_criteria.html">hijri_criteria</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keymap_default.html">keymap_default</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keyprobe.html">keyprobe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="lunisolar.html">lunisolar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="moon.html">moon</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="palconv.html">palconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="plugin_index/index.html">plugin_index</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="screenshot.html">screenshot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="themegen.html">themegen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="umm_al_qura.html">umm_al_qura</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="unicode_tables.html">unicode_tables</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    └─</span><a class="label" href="website/index.html">website</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">tools.apidoc</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/tools/apidoc.py" rel="noopener" class="external"><code>tools/apidoc.py</code></a></p>
+<p>Write the library reference: <code>devdocs/reference/</code>, one Markdown page for
+every module of <code>navkit</code>, <code>navml</code>, <code>navigator</code>, the git plugin and
+<code>tools/</code>, assembled from docstrings, <code>#:</code> comments and the <code>.nml</code>
+markup of each component (the <code>developer-docs</code> skill).</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python tools/apidoc.py            # write it
+./venv/bin/python tools/apidoc.py --check    # exit 1 when stale or a public name is undocumented
+./venv/bin/python tools/apidoc.py --missing [PREFIX]   # list the undocumented public names
+</code></pre>
+<p>Nothing documented is imported: modules are read with <code>ast</code> and markup
+with <a href="../navml/parser.html#parse_file"><code>navml.parser.parse_file()</code></a>, the same rule <code>navml build</code> keeps, so
+a module that needs a missing optional dependency is documented all the same.</p>
+<p>What a page lists: the module's docstring, then its classes (with their
+methods, properties and attributes, and a component's markup declarations),
+functions and data, in source order.  Public names always; a private
+(underscored) one only when it has a docstring or a <code>#:</code> comment.  A method
+without a docstring that overrides a documented one in a base class this
+reference knows shows that one, as <code>inspect.getdoc()</code> would.</p>
+<p>A public module, class, function or method -- or a markup <code>property</code>,
+<code>style_property</code>, <code>alias</code> or <code>field</code> -- with no description is
+<em>missing</em>: <code>--missing</code> lists them, and <code>--check</code> fails on any.  Attributes
+and data are listed whether or not they are described.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="function"><code>Function</code><a class="anchor" href="#function" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Function</span>
+</code></pre>
+<p>A function, method or property, as a page lists it.</p>
+<h4 id="functionname"><code>Function.name</code><a class="anchor" href="#functionname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="functionqualname"><code>Function.qualname</code><a class="anchor" href="#functionqualname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="functionsignature"><code>Function.signature</code><a class="anchor" href="#functionsignature" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">signature</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="functiondoc"><code>Function.doc</code><a class="anchor" href="#functiondoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="functionline"><code>Function.line</code><a class="anchor" href="#functionline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="functionkind"><code>Function.kind</code><a class="anchor" href="#functionkind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="functioninherited"><code>Function.inherited</code><a class="anchor" href="#functioninherited" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">inherited</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="functionpublic"><code>Function.public</code><a class="anchor" href="#functionpublic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">public</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the name carries no leading underscore.</p>
+<h3 id="attribute"><code>Attribute</code><a class="anchor" href="#attribute" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Attribute</span>
+</code></pre>
+<p>A module's data, a class attribute, or one of a component's markup declarations.</p>
+<h4 id="attributename"><code>Attribute.name</code><a class="anchor" href="#attributename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="attributequalname"><code>Attribute.qualname</code><a class="anchor" href="#attributequalname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="attributeannotation"><code>Attribute.annotation</code><a class="anchor" href="#attributeannotation" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">annotation</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="attributevalue"><code>Attribute.value</code><a class="anchor" href="#attributevalue" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">value</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="attributedoc"><code>Attribute.doc</code><a class="anchor" href="#attributedoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="attributeline"><code>Attribute.line</code><a class="anchor" href="#attributeline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="attributekind"><code>Attribute.kind</code><a class="anchor" href="#attributekind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'data'</span>
+</code></pre>
+<h4 id="attributepublic"><code>Attribute.public</code><a class="anchor" href="#attributepublic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">public</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the name carries no leading underscore.</p>
+<h3 id="markup"><code>Markup</code><a class="anchor" href="#markup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Markup</span>
+</code></pre>
+<p>What a component's <code>.nml</code> declares beyond what the Python half says.</p>
+<h4 id="markuppath"><code>Markup.path</code><a class="anchor" href="#markuppath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="markupbase"><code>Markup.base</code><a class="anchor" href="#markupbase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">base</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="markupkeys"><code>Markup.keys</code><a class="anchor" href="#markupkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="markupcommands"><code>Markup.commands</code><a class="anchor" href="#markupcommands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">commands</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="markuphandlers"><code>Markup.handlers</code><a class="anchor" href="#markuphandlers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handlers</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="markupchildren"><code>Markup.children</code><a class="anchor" href="#markupchildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">children</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Attribute</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="markupmodel"><code>Markup.model</code><a class="anchor" href="#markupmodel" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">model</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="class"><code>Class</code><a class="anchor" href="#class" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Class</span>
+</code></pre>
+<p>A class, with its members and, for a component, its markup.</p>
+<h4 id="classname"><code>Class.name</code><a class="anchor" href="#classname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="classqualname"><code>Class.qualname</code><a class="anchor" href="#classqualname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="classbases"><code>Class.bases</code><a class="anchor" href="#classbases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bases</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<h4 id="classdoc"><code>Class.doc</code><a class="anchor" href="#classdoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classline"><code>Class.line</code><a class="anchor" href="#classline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="classmodule"><code>Class.module</code><a class="anchor" href="#classmodule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">module</span><span class="p">:</span> <span class="n">Module</span>
+</code></pre>
+<h4 id="classmethods"><code>Class.methods</code><a class="anchor" href="#classmethods" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">methods</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Function</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="classattributes"><code>Class.attributes</code><a class="anchor" href="#classattributes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">attributes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Attribute</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="classclasses"><code>Class.classes</code><a class="anchor" href="#classclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">classes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Class</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="classmarkup"><code>Class.markup</code><a class="anchor" href="#classmarkup" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">markup</span><span class="p">:</span> <span class="n">Markup</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="classpublic"><code>Class.public</code><a class="anchor" href="#classpublic" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">public</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the name carries no leading underscore.</p>
+<h4 id="classis_mixin"><code>Class.is_mixin</code><a class="anchor" href="#classis_mixin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">is_mixin</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether it is one of a split class's <a href="../navkit/widget.html#mixin"><code>navkit.widget.Mixin</code></a> modules.</p>
+<h3 id="module"><code>Module</code><a class="anchor" href="#module" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Module</span>
+</code></pre>
+<p>A module or package, and the page it gets.</p>
+<h4 id="modulename"><code>Module.name</code><a class="anchor" href="#modulename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="modulepath"><code>Module.path</code><a class="anchor" href="#modulepath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="modulepackage"><code>Module.package</code><a class="anchor" href="#modulepackage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">package</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="moduledoc"><code>Module.doc</code><a class="anchor" href="#moduledoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="moduleclasses"><code>Module.classes</code><a class="anchor" href="#moduleclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">classes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Class</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="modulefunctions"><code>Module.functions</code><a class="anchor" href="#modulefunctions" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">functions</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Function</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="moduledata"><code>Module.data</code><a class="anchor" href="#moduledata" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">data</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Attribute</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="moduleimports"><code>Module.imports</code><a class="anchor" href="#moduleimports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">imports</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="moduleexports"><code>Module.exports</code><a class="anchor" href="#moduleexports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">exports</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="modulemarkup"><code>Module.markup</code><a class="anchor" href="#modulemarkup" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">markup</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="modulesubmodules"><code>Module.submodules</code><a class="anchor" href="#modulesubmodules" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">submodules</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="modulepage"><code>Module.page</code><a class="anchor" href="#modulepage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">page</span><span class="p">:</span> <span class="n">PurePosixPath</span>
+</code></pre>
+<p>Its page under <code>devdocs/reference/</code>: <code>README.md</code> for a package.</p>
+<h4 id="modulesource"><code>Module.source</code><a class="anchor" href="#modulesource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The file it was read from, relative to the repository, or None for a bare directory.</p>
+<h4 id="moduleis_public"><code>Module.is_public()</code><a class="anchor" href="#moduleis_public" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_public</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>name</em> is part of the module's API: no underscore, and in <code>__all__</code> where there is one.</p>
+<h3 id="missing"><code>Missing</code><a class="anchor" href="#missing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Missing</span>
+</code></pre>
+<p>A public name with no description: where it is, and what kind of name it is.</p>
+<h4 id="missingpath"><code>Missing.path</code><a class="anchor" href="#missingpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="missingline"><code>Missing.line</code><a class="anchor" href="#missingline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="missingwhat"><code>Missing.what</code><a class="anchor" href="#missingwhat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">what</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="missingname"><code>Missing.name</code><a class="anchor" href="#missingname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h3 id="target"><code>Target</code><a class="anchor" href="#target" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Target</span>
+</code></pre>
+<p>Where a name is documented: its page, and its heading's anchor (None for the page itself).</p>
+<h4 id="targetpage"><code>Target.page</code><a class="anchor" href="#targetpage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">page</span><span class="p">:</span> <span class="n">PurePosixPath</span>
+</code></pre>
+<h4 id="targetanchor"><code>Target.anchor</code><a class="anchor" href="#targetanchor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">anchor</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="index"><code>Index</code><a class="anchor" href="#index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Index</span>
+</code></pre>
+<p>Every documented name, where its page is, and the anchor its heading has.</p>
+<h4 id="index__init__"><code>Index.__init__()</code><a class="anchor" href="#index__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">modules</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="indexresolve"><code>Index.resolve()</code><a class="anchor" href="#indexresolve" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The qualname <em>name</em> means, written in <em>module</em> (inside <em>cls</em>), or None.</p>
+<h4 id="indexcanonical"><code>Index.canonical()</code><a class="anchor" href="#indexcanonical" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">canonical</span><span class="p">(</span><span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Where <em>qualname</em> is defined, rather than the package that re-exports it.</p>
+<h4 id="index_through_bases"><code>Index._through_bases()</code><a class="anchor" href="#index_through_bases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_through_bases</span><span class="p">(</span><span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Panel.add</code>, found on whichever base of <code>Panel</code> defines <code>add</code>.</p>
+<h4 id="indexbases"><code>Index.bases()</code><a class="anchor" href="#indexbases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">bases</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Class</span><span class="p">]</span>
+</code></pre>
+<p><em>cls</em>'s ancestors this reference knows, depth first, each once.</p>
+<h4 id="indexresolve_class"><code>Index.resolve_class()</code><a class="anchor" href="#indexresolve_class" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve_class</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Class</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The class <em>name</em> (a base as written in <em>module</em>) means, or None when it is not documented here.</p>
+<h3 id="writer"><code>Writer</code><a class="anchor" href="#writer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Writer</span>
+</code></pre>
+<p>One page's Markdown, with the anchors its headings get (GitHub's, as
+Help's <a href="../navigator/lib/viewer/layout.html#slug"><code>navigator.lib.viewer.layout.slug()</code></a> computes them).</p>
+<h4 id="writer__init__"><code>Writer.__init__()</code><a class="anchor" href="#writer__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n">Index</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="writerheading"><code>Writer.heading()</code><a class="anchor" href="#writerheading" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">heading</span><span class="p">(</span><span class="n">level</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">qualname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A heading, recording its anchor for <em>qualname</em>.</p>
+<h4 id="writerpara"><code>Writer.para()</code><a class="anchor" href="#writerpara" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">para</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A paragraph of Markdown, as written.</p>
+<h4 id="writercode"><code>Writer.code()</code><a class="anchor" href="#writercode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">code</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">language</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'python'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A fenced code block.</p>
+<h4 id="writerlink"><code>Writer.link()</code><a class="anchor" href="#writerlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">link</span><span class="p">(</span><span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A link to <em>target</em>'s heading reading <em>label</em>, or <em>label</em> as code when nothing resolves.</p>
+<h4 id="writerinline"><code>Writer.inline()</code><a class="anchor" href="#writerinline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">inline</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>One line's roles, double backticks and stray <code>&lt;</code> as Markdown, code spans left alone.</p>
+<h4 id="writerdoc"><code>Writer.doc()</code><a class="anchor" href="#writerdoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">doc</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A docstring as Markdown: roles resolved, <code>::</code> literal blocks indented as code.</p>
+<h4 id="writertext"><code>Writer.text()</code><a class="anchor" href="#writertext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The page, blank lines collapsed.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_comment_doc"><code>_comment_doc()</code><a class="anchor" href="#_comment_doc" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_comment_doc</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The <code>#:</code> run ending just above <em>line</em> (1-based), or a <code>#:</code> trailing it.</p>
+<h3 id="_flatten"><code>_flatten()</code><a class="anchor" href="#_flatten" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_flatten</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">]</span>
+</code></pre>
+<p><em>body</em>'s statements, with those inside a module-level <code>if</code>/<code>try</code>/<code>with</code> brought up.</p>
+<h3 id="_assign_names"><code>_assign_names()</code><a class="anchor" href="#_assign_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_assign_names</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]]</span>
+</code></pre>
+<p>(name, annotation, value) for each plain name <em>node</em> binds.</p>
+<h3 id="_string_after"><code>_string_after()</code><a class="anchor" href="#_string_after" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_string_after</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">],</span> <span class="n">i</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>An attribute docstring: a bare string statement right after an assignment.</p>
+<h3 id="read_module"><code>read_module()</code><a class="anchor" href="#read_module" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_module</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">package</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Module</span>
+</code></pre>
+<p>The module at <em>path</em>, read with <code>ast</code>.</p>
+<h3 id="read_markup"><code>read_markup()</code><a class="anchor" href="#read_markup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_markup</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Join <em>path</em>'s declarations to the class of <em>module</em> the markup declares,
+making that class when the component has no Python half.</p>
+<h3 id="read_all"><code>read_all()</code><a class="anchor" href="#read_all" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_all</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">]</span>
+</code></pre>
+<p>Every module of every source, packages first in each directory, in path order.</p>
+<h3 id="inherit_docs"><code>inherit_docs()</code><a class="anchor" href="#inherit_docs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">inherit_docs</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n">Index</span><span class="p">,</span> <span class="n">modules</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>An undocumented method shows the docstring of the one it overrides.</p>
+<h3 id="shown_classes"><code>shown_classes()</code><a class="anchor" href="#shown_classes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_classes</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Class</span><span class="p">]</span>
+</code></pre>
+<p>The classes <em>module</em>'s page lists: public ones, and private ones that are described.</p>
+<h3 id="shown_members"><code>shown_members()</code><a class="anchor" href="#shown_members" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_members</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Attribute</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Function</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Class</span><span class="p">]]</span>
+</code></pre>
+<p>The attributes, methods and nested classes <em>cls</em>'s section lists.</p>
+<h3 id="shown_functions"><code>shown_functions()</code><a class="anchor" href="#shown_functions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_functions</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Function</span><span class="p">]</span>
+</code></pre>
+<p>The functions <em>module</em>'s page lists.</p>
+<h3 id="shown_data"><code>shown_data()</code><a class="anchor" href="#shown_data" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shown_data</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Attribute</span><span class="p">]</span>
+</code></pre>
+<p>The data <em>module</em>'s page lists.</p>
+<h3 id="missing-1"><code>missing()</code><a class="anchor" href="#missing-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">missing</span><span class="p">(</span><span class="n">modules</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Missing</span><span class="p">]</span>
+</code></pre>
+<p>Every public name in <em>modules</em> with no description.</p>
+<h3 id="_block_starts"><code>_block_starts()</code><a class="anchor" href="#_block_starts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_block_starts</span><span class="p">(</span><span class="n">out</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether an indented line here starts a literal block rather than
+continuing a list item: only after a paragraph or at the start.</p>
+<h3 id="write_class"><code>write_class()</code><a class="anchor" href="#write_class" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_class</span><span class="p">(</span><span class="n">w</span><span class="p">:</span> <span class="n">Writer</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="n">Class</span><span class="p">,</span> <span class="n">level</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n">Index</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>cls</em>'s section, at heading <em>level</em>: signature, description, mixins' methods, attributes, markup, methods.</p>
+<h3 id="write_module"><code>write_module()</code><a class="anchor" href="#write_module" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_module</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n">Index</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Writer</span>
+</code></pre>
+<p><em>module</em>'s page; with no <em>index</em>, without links (the pass that plans the anchors).</p>
+<h3 id="plan_anchors"><code>plan_anchors()</code><a class="anchor" href="#plan_anchors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plan_anchors</span><span class="p">(</span><span class="n">module</span><span class="p">:</span> <span class="n">Module</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>The anchors <em>module</em>'s page gives its names: the page written once without links.</p>
+<h3 id="write_index"><code>write_index()</code><a class="anchor" href="#write_index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write_index</span><span class="p">(</span><span class="n">modules</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The reference's <code>README.md</code>: each source and its top-level modules.</p>
+<h3 id="build"><code>build()</code><a class="anchor" href="#build" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="n">PurePosixPath</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Module</span><span class="p">]]</span>
+</code></pre>
+<p>Every page's text by its path under the reference, and the modules read.</p>
+<h3 id="main"><code>main()</code><a class="anchor" href="#main" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The command line: write, <code>--check</code> or <code>--missing</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="root"><code>ROOT</code><a class="anchor" href="#root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ROOT</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span>
+</code></pre>
+<h3 id="out"><code>OUT</code><a class="anchor" href="#out" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">OUT</span> <span class="o">=</span> <span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'devdocs'</span> <span class="o">/</span> <span class="s1">'reference'</span>
+</code></pre>
+<h3 id="github"><code>GITHUB</code><a class="anchor" href="#github" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GITHUB</span> <span class="o">=</span> <span class="s1">'https://github.com/yogsagot/navigator/blob/master/'</span>
+</code></pre>
+<h3 id="generated"><code>GENERATED</code><a class="anchor" href="#generated" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GENERATED</span> <span class="o">=</span> <span class="s1">'&lt;!-- Generated by tools/apidoc.py from the source: edit the docstrings, not ...</span>
+</code></pre>
+<h3 id="sources"><code>SOURCES</code><a class="anchor" href="#sources" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SOURCES</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'navkit'</span><span class="p">,</span> <span class="s1">'navkit'</span><span class="p">,</span> <span class="s1">'the application core: loop, terminal, screen, w...</span>
+</code></pre>
+<p>The trees documented: (directory, the dotted name its top level has, what the index calls it).
+<code>tools/</code> is no package, so its modules are named as if it were one.</p>
+<h3 id="skipped_dirs"><code>SKIPPED_DIRS</code><a class="anchor" href="#skipped_dirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SKIPPED_DIRS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'__pycache__'</span><span class="p">,</span> <span class="s1">'tests'</span><span class="p">,</span> <span class="s1">'locales'</span><span class="p">,</span> <span class="s1">'assets'</span><span class="p">,</span> <span class="s1">'styles'</span><span class="p">,</span> <span class="s1">'static'</span><span class="p">,</span> <span class="s1">'pages'</span><span class="p">,</span> <span class="s1">'b...</span>
+</code></pre>
+<p>Directories under a source never documented.</p>
+<h3 id="property_decorators"><code>PROPERTY_DECORATORS</code><a class="anchor" href="#property_decorators" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PROPERTY_DECORATORS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'property'</span><span class="p">,</span> <span class="s1">'cached_property'</span><span class="p">,</span> <span class="s1">'computed'</span><span class="p">,</span> <span class="s1">'functools.cached_property'</span><span class="p">}</span>
+</code></pre>
+<p>Decorators that make a <code>def</code> read as an attribute.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="badi.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/tools/apidoc.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

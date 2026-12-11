@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.config.usermenu - Navigator</title>
+<meta name="description" content="Source: navigator/lib/config/usermenu.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/config/usermenu.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.config.usermenu</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="bookmarks.html">bookmarks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="country.html">country</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_state.html">desktop_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="directory_settings.html">directory_settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="file_history.html">file_history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="keybindings.html">keybindings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="language.html">language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="macros.html">macros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="openers.html">openers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panel_state.html">panel_state</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="usermenu.html" aria-current="page">usermenu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.config.usermenu</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/config/usermenu.py" rel="noopener" class="external"><code>navigator/lib/config/usermenu.py</code></a></p>
+<p>F2's user menu: <code>menu.ini</code>, what was DOS Navigator's <code>dn.mnu</code> (USERMENU.PAS).</p>
+<p><strong>The file</strong> is <code>.ini</code>-shaped, as <code>extensions.ini</code> and its siblings are
+(<a href="associations.html"><code>navigator.lib.config.associations</code></a>), though read line by line here
+since a menu keeps separators, repeated captions and its own order:</p>
+<ul>
+<li><code>Caption = command</code> is an item; indented lines under it are more of its
+commands, up to a blank line or the next item.  <code>Caption =</code> runs nothing.</li>
+<li><code>[Archive]</code> starts a submenu, <code>[Archive/Compress]</code> one inside it --
+ancestors not seen yet are made on the way.  Items before any header are the
+top menu, and <code>[/]</code> goes back to it.  A submenu sits in its parent where
+its header first appears; naming it again goes on adding to it.  A path's
+parts are compared as written, <code>~</code> and all; a submenu left empty is
+dropped.</li>
+<li>A line of only <code>-</code> is a separator.</li>
+<li>A line starting <code>#</code> or <code>;</code> is a comment.</li>
+</ul>
+<p>A caption may mark its letter with <code>~</code>, and one starting <code>F1 </code> .. <code>F12 </code>
+is chosen by that key from anywhere in the menu (<code>CheckFKeys</code>).  In an
+item's commands, <code>&lt;Title</code> titles the box asking for parameters and
+<code>&lt;=text</code> fills it in; either, or a <code>%3</code> .. <code>%9</code>, has the box asked.
+A line of only <code>&lt;|</code> panelizes the item: what it prints becomes the active
+panel's listing, a name a line, rather than being shown in the console (a
+departure, <a href="../file_ops/panelize.html"><code>navigator.lib.file_ops.panelize</code></a>).
+A <code>&lt;&amp;</code> line runs it in a window of its own rather than on the console (a
+departure, <code>TerminalWindow</code>), opened as System Setup's <em>Command windows</em>
+say unless the words after it do: <code>zoomed</code> or <code>normal</code>, <code>modal</code> or
+<code>floating</code> (<code>&lt;&amp; normal modal</code>), and <code>close</code>, which takes the window off
+as soon as the command ends with status 0 rather than keeping its output
+(<code>&lt;&amp; close</code>: an editor, whose last screen is nothing to read).  With a word it does not know it is a
+<code>&lt;Title</code> as before; <code>&lt;|</code> wins over it.  A command line starting <code>&amp;</code>
+does the same as a bare <code>&lt;&amp;</code>, as <code>&amp;</code> does on the command line
+(<code>Run = &amp;./!.!</code>), the <code>&amp;</code> taken off.</p>
+<p><strong>Where it is</strong> (<code>ExecUserMenu</code>): F2 looks for <code>.navigator-menu.ini</code> in
+the active panel's directory and then in each one above it -- the <em>local</em>
+menu -- and uses the <em>global</em> one, <code>menu.ini</code> beside <code>navigator.ini</code>,
+when there is none.  F2 in the box changes between the two, F4 edits the one
+shown.  The global one is written from <code>navigator/assets/menu.ini</code> the first
+time Navigator starts without it.</p>
+<p><strong>The macros</strong> (<code>MakeString</code>), in captions and in what runs: <code>!</code> the
+active panel's file without its extension, <code>.!</code> its extension with the dot,
+<code>!\</code> its directory ending in <code>/</code>, <code>!/</code> the same without the <code>/</code>,
+<code>!:</code> nothing (DN's drive); <code>$</code>, <code>.$</code>, <code>$\</code>, <code>$/</code> and <code>$:</code> the
+passive panel's; <code>!!</code> and <code>$$</code> a <code>!</code> and a <code>$</code>.  So <code>!.!</code> is the
+file's name, and <code>!\!.!</code> its whole path.  What runs also has numbered
+parameters: <code>%1</code> a file listing the active panel's tagged names (or the one
+at the cursor), <code>%2</code> the passive panel's, <code>%3</code> .. <code>%9</code> the words typed
+as parameters, <code>%0</code> the script, <code>%%</code> a <code>%</code>.</p>
+<p>Departures, each for the shell rather than COMMAND.COM:</p>
+<ul>
+<li><strong>What runs is quoted for the shell</strong>: a name with a blank in it is one
+word.  Quotes are added only where a name needs them (<code>shlex.quote</code>), so
+a macro needs none around it -- and one put inside the file's own quotes
+would show them.  Captions are shown as they are.</li>
+<li><strong>Names keep their case</strong>; DN lowered them, as DOS's were all one case.</li>
+<li><strong>The lines run in the console's own shell</strong>, sourced, as though typed:
+they are that shell's language, a <code>cd</code> among them stays, and <code>$</code> has
+to be written <code>$$</code> to reach the shell, as it had in DN.  A command line
+starting <code>;</code> is dropped, as is a blank one.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="side"><code>Side</code><a class="anchor" href="#side" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Side</span>
+</code></pre>
+<p>One panel, as the macros see it: the file at its cursor, and its list.</p>
+<h4 id="sidedirectory"><code>Side.directory</code><a class="anchor" href="#sidedirectory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">directory</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="sidename"><code>Side.name</code><a class="anchor" href="#sidename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="sideextension"><code>Side.extension</code><a class="anchor" href="#sideextension" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">extension</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="sidelist_file"><code>Side.list_file</code><a class="anchor" href="#sidelist_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">list_file</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'-'</span>
+</code></pre>
+<p>The file listing its tagged names, or <code>-</code> without one (DN's).</p>
+<h4 id="sideof"><code>Side.of()</code><a class="anchor" href="#sideof" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">of</span><span class="p">(</span><span class="n">directory</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">list_file</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'-'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">'Side'</span>
+</code></pre>
+<p><em>file_name</em> in <em>directory</em>, split as <code>FSplit</code> split it.</p>
+<h3 id="windowmode"><code>WindowMode</code><a class="anchor" href="#windowmode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WindowMode</span>
+</code></pre>
+<p>How a <code>&lt;&amp;</code> item's window opens; None is System Setup's say.</p>
+<h4 id="windowmodezoomed"><code>WindowMode.zoomed</code><a class="anchor" href="#windowmodezoomed" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">zoomed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="windowmodemodal"><code>WindowMode.modal</code><a class="anchor" href="#windowmodemodal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">modal</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="windowmodecloses"><code>WindowMode.closes</code><a class="anchor" href="#windowmodecloses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">closes</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p><code>close</code>: the window goes as soon as the command ends well (Alt+F4's
+console editors, <a href="../editor/console_editors.html"><code>navigator.lib.editor.console_editors</code></a>).</p>
+<h3 id="commands"><code>Commands</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Commands</span>
+</code></pre>
+<p>An item's lines, and whether and how to ask for parameters first.</p>
+<h4 id="commandslines"><code>Commands.lines</code><a class="anchor" href="#commandslines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<h4 id="commandsasks"><code>Commands.asks</code><a class="anchor" href="#commandsasks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">asks</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="commandstitle"><code>Commands.title</code><a class="anchor" href="#commandstitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="commandsdefault"><code>Commands.default</code><a class="anchor" href="#commandsdefault" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="commandspanelize"><code>Commands.panelize</code><a class="anchor" href="#commandspanelize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">panelize</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>A <code>&lt;|</code> line: the output is the active panel's listing.</p>
+<h4 id="commandswindow"><code>Commands.window</code><a class="anchor" href="#commandswindow" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">window</span><span class="p">:</span> <span class="n">WindowMode</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A <code>&lt;&amp;</code> line: run in a window of its own, opened so.</p>
+<h3 id="entry"><code>Entry</code><a class="anchor" href="#entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Entry</span>
+</code></pre>
+<p>An item, a submenu (with <em>children</em>) or a separator (<em>is_line</em>).</p>
+<h4 id="entrycaption"><code>Entry.caption</code><a class="anchor" href="#entrycaption" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">caption</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="entrycommands"><code>Entry.commands</code><a class="anchor" href="#entrycommands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">commands</span><span class="p">:</span> <span class="n">Commands</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="entrychildren"><code>Entry.children</code><a class="anchor" href="#entrychildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">children</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="s1">'Entry'</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<h4 id="entryis_line"><code>Entry.is_line</code><a class="anchor" href="#entryis_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">is_line</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="entryfkey"><code>Entry.fkey</code><a class="anchor" href="#entryfkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">fkey</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>f5</code> for a caption starting <code>F5 </code>; None without one.</p>
+<h3 id="menu"><code>Menu</code><a class="anchor" href="#menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Menu</span>
+</code></pre>
+<p>A read <code>menu.ini</code>: its items as a tree.</p>
+<h4 id="menupath"><code>Menu.path</code><a class="anchor" href="#menupath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="menuis_global"><code>Menu.is_global</code><a class="anchor" href="#menuis_global" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">is_global</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="menuitems"><code>Menu.items</code><a class="anchor" href="#menuitems" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">items</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span>
+</code></pre>
+<h4 id="menuwalk"><code>Menu.walk()</code><a class="anchor" href="#menuwalk" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">walk</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span>
+</code></pre>
+<p>Every item, depth first, in the file's order.</p>
+<h4 id="menucommands"><code>Menu.commands()</code><a class="anchor" href="#menucommands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">commands</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Entry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Commands</span>
+</code></pre>
+<p>What choosing <em>entry</em> runs.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_split"><code>_split()</code><a class="anchor" href="#_split" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_split</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>FSplit</code>'s name and extension; a dot-file's dot is its name's.</p>
+<h3 id="window_mode"><code>window_mode()</code><a class="anchor" href="#window_mode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">window_mode</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">WindowMode</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>&lt;&amp;</code> and its words as a <a href="#windowmode"><code>WindowMode</code></a>; None if <em>text</em> is not one.</p>
+<h3 id="commands_of"><code>commands_of()</code><a class="anchor" href="#commands_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">commands_of</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Commands</span>
+</code></pre>
+<p>An item's lines as what runs: <code>&lt;Title</code> and <code>&lt;=text</code> taken out for
+the parameters box, <code>;</code> lines and blank ones dropped, and whether a
+<code>%3</code> .. <code>%9</code> among them asks for parameters too; a <code>&lt;|</code> line
+panelizes it, a <code>&lt;&amp;</code> line -- or one starting <code>&amp;</code> -- runs it in a window.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="n">GLOBAL_NAME</span><span class="p">),</span> <span class="n">is_global</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Menu</span>
+</code></pre>
+<p><em>text</em> as a menu, or <code>ValueError</code> naming the line that is neither an
+item, a header, a separator nor a comment.</p>
+<h3 id="_prune"><code>_prune()</code><a class="anchor" href="#_prune" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_prune</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span>
+</code></pre>
+<p><em>entries</em> without the submenus that came to hold no item.</p>
+<h3 id="add_layer"><code>add_layer()</code><a class="anchor" href="#add_layer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_layer</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Items for F2's user menu, in <code>menu.ini</code>'s format -- <em>source</em> the text
+or a <code>Path</code> -- listed after the file's own, under a line.  A layer that
+will not read or parse is reported and left out.  Taken back by
+<a href="#remove_layers"><code>remove_layers()</code></a>.</p>
+<h3 id="remove_layers"><code>remove_layers()</code><a class="anchor" href="#remove_layers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">remove_layers</span><span class="p">(</span><span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Every layer <em>owner</em> added, gone; how many.</p>
+<h3 id="layered"><code>layered()</code><a class="anchor" href="#layered" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">layered</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Menu</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Menu</span>
+</code></pre>
+<p><em>menu</em> with the plugins' items after its own, a line between.
+Touches the disk for a layer given as a <code>Path</code>: on a thread.</p>
+<h3 id="global_menu"><code>global_menu()</code><a class="anchor" href="#global_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">global_menu</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>The global <code>menu.ini</code>: beside <code>navigator.ini</code>.</p>
+<h3 id="local_menu"><code>local_menu()</code><a class="anchor" href="#local_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">local_menu</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The nearest <code>.navigator-menu.ini</code> in <em>start</em> or a directory above it, or None.</p>
+<h3 id="find_menu"><code>find_menu()</code><a class="anchor" href="#find_menu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_menu</span><span class="p">(</span><span class="n">start</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">want_global</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Which menu F2 shows from <em>start</em>: the local one, else the global one.</p>
+<p><code>(path, is_global)</code>, or None when neither exists (<code>dlMNUNotFound</code>).
+Touches the file system: run it on a thread.</p>
+<h3 id="expand"><code>expand()</code><a class="anchor" href="#expand" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">expand</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">active</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="n">passive</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">script</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">quote</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">numbers</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>text</em> with its macros put in: quoted for the shell unless <em>quote</em> is off.</p>
+<p>One pass, so what a macro puts in -- a name with a <code>%</code> or a <code>!</code> in it
+-- is never read as another.  With <em>numbers</em> off, <code>%0</code> to <code>%9</code> are
+left as written: what they stand for exists only once the item runs.</p>
+<h3 id="caption"><code>caption()</code><a class="anchor" href="#caption" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">caption</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Entry</span><span class="p">,</span> <span class="n">active</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="n">passive</span><span class="p">:</span> <span class="n">Side</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the box shows for <em>entry</em>: its macros in, nothing quoted.</p>
+<h3 id="preview"><code>preview()</code><a class="anchor" href="#preview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">preview</span><span class="p">(</span><span class="n">commands</span><span class="p">:</span> <span class="n">Commands</span><span class="p">,</span> <span class="n">active</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="n">passive</span><span class="p">:</span> <span class="n">Side</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What choosing an item will do, as its tooltip in the box says it.</p>
+<p>Its lines with the panels' macros in, quoted as they will run -- the
+script's own <code>%0</code> to <code>%9</code> as written, being files and answers that
+do not exist until it runs -- after a line saying how it runs, where that
+is not plainly in the console.  Not DN's, whose menu showed captions only.</p>
+<h3 id="script_text"><code>script_text()</code><a class="anchor" href="#script_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">script_text</span><span class="p">(</span><span class="n">commands</span><span class="p">:</span> <span class="n">Commands</span><span class="p">,</span> <span class="n">active</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="n">passive</span><span class="p">:</span> <span class="n">Side</span><span class="p">,</span> <span class="n">script</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The script an item runs: its lines with every macro and parameter in.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="global_name"><code>GLOBAL_NAME</code><a class="anchor" href="#global_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GLOBAL_NAME</span> <span class="o">=</span> <span class="s1">'menu.ini'</span>
+</code></pre>
+<p>The global menu's name, beside <code>navigator.ini</code>.</p>
+<h3 id="local_name"><code>LOCAL_NAME</code><a class="anchor" href="#local_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LOCAL_NAME</span> <span class="o">=</span> <span class="s1">'.navigator-menu.ini'</span>
+</code></pre>
+<p>A local menu's name, in a directory the panel shows or one above it.</p>
+<h3 id="_token"><code>_TOKEN</code><a class="anchor" href="#_token" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_TOKEN</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'</span><span class="se">\\</span><span class="s1">$</span><span class="se">\\</span><span class="s1">$|!!|</span><span class="se">\\</span><span class="s1">.!|</span><span class="se">\\</span><span class="s1">.</span><span class="se">\\</span><span class="s1">$|[!$][:</span><span class="se">\\\\</span><span class="s1">/]|[!$]|%[0-9%]'</span><span class="p">)</span>
+</code></pre>
+<p>Every macro and batch parameter, longest first where two share a start.</p>
+<h3 id="_fkey"><code>_FKEY</code><a class="anchor" href="#_fkey" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_FKEY</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'^f(1[0-2]|[1-9]) '</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">IGNORECASE</span><span class="p">)</span>
+</code></pre>
+<p>A caption's function key: <code>F1 </code> .. <code>F12 </code> at its start.</p>
+<h3 id="_line"><code>_LINE</code><a class="anchor" href="#_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_LINE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'-+'</span><span class="p">)</span>
+</code></pre>
+<p>A separator: a line of dashes.</p>
+<h3 id="_window_words"><code>_WINDOW_WORDS</code><a class="anchor" href="#_window_words" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_WINDOW_WORDS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'zoomed'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'zoomed'</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span> <span class="s1">'normal'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'zoomed'</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span> <span class="s1">'modal'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'modal'</span><span class="p">,</span> <span class="o">...</span>
+</code></pre>
+<p>The words a <code>&lt;&amp;</code> line takes, and what each says of the window.</p>
+<h3 id="layers"><code>LAYERS</code><a class="anchor" href="#layers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LAYERS</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+</code></pre>
+<p>What plugins add to F2's menu, whichever file it is read from: <code>(owner, source)`, the text in `menu.ini`&#x27;s own format or a `Path</code> to it.</p>
+<h3 id="preview_lines"><code>PREVIEW_LINES</code><a class="anchor" href="#preview_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PREVIEW_LINES</span> <span class="o">=</span> <span class="mi">12</span>
+</code></pre>
+<p>The most lines <a href="#preview"><code>preview()</code></a> shows of an item's script.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="panel_state.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="../cut.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/config/usermenu.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

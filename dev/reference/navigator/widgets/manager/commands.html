@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.manager.commands - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/manager/commands.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/manager/commands.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.manager.commands</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="advanced_search_dialog/index.html">advanced_search_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="bookmark_label_dialog/index.html">bookmark_label_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="columns_dialog/index.html">columns_dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="commands.html" aria-current="page">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="compare_dialog/index.html">compare_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="compare_progress/index.html">compare_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="delete_bookmark_dialog/index.html">delete_bookmark_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="dir_history_dialog/index.html">dir_history_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="duplicates_dialog/index.html">duplicates_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="fast_rename.html">fast_rename</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="filter_dialog/index.html">filter_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_file_dialog/index.html">find_file_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="find_progress/index.html">find_progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="info_panel/index.html">info_panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="make_list_dialog/index.html">make_list_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="miller/index.html">miller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="panel/index.html">panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="panel_setup_dialog/index.html">panel_setup_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="panelize_dialog/index.html">panelize_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="remember_directory_dialog/index.html">remember_directory_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="select_dialog/index.html">select_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="sync_list/index.html">sync_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="sync_options_dialog/index.html">sync_options_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="sync_window/index.html">sync_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.manager.commands</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/commands.py" rel="noopener" class="external"><code>navigator/widgets/manager/commands.py</code></a></p>
+<p>The file manager's commands: what <code>Manager</code> handles, and DOS Navigator's
+panel keys that nothing handles yet.</p>
+<p>The key bar commands carry DOS Navigator's own captions as their titles --
+the file panel's status line, <code>StatusDef hcFilePanel</code> in <code>DN.DNR</code> --
+because the key bar is where they are read.  A command nobody handles is a
+disabled one, so the key bar shows the unwritten ones in the status line's
+<em>Disabled</em> colour until they exist.  That is the original behaving as it did
+whenever a command was unavailable, not a placeholder look.  <code>Rescan</code> is the
+tree window's Ctrl+R too.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="usermenu"><code>UserMenu</code><a class="anchor" href="#usermenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UserMenu</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F2, Utilities &gt; <em>User menu</em>: <code>cmUserMenu</code>, DN's <code>ExecUserMenu</code> -- the <code>menu.ini</code> box.</p>
+<h4 id="usermenutitle"><code>UserMenu.title</code><a class="anchor" href="#usermenutitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'User'</span>
+</code></pre>
+<h3 id="view"><code>View</code><a class="anchor" href="#view" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">View</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F3: <code>cmFileView</code>, the file at the cursor in a viewer window.</p>
+<h4 id="viewtitle"><code>View.title</code><a class="anchor" href="#viewtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'View'</span>
+</code></pre>
+<h3 id="openwith"><code>OpenWith</code><a class="anchor" href="#openwith" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenWith</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; <em>Open with</em>: the file at the cursor in one of the desktop's
+applications for its type, chosen from a box (<code>gio</code> or KIO).  Not DN's.</p>
+<h4 id="openwithtitle"><code>OpenWith.title</code><a class="anchor" href="#openwithtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Open with'</span>
+</code></pre>
+<h3 id="alternateview"><code>AlternateView</code><a class="anchor" href="#alternateview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AlternateView</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F3, File &gt; Alternate view: DOS Navigator's <code>cmIntFileView</code> --
+the viewer <em>Internal viewer</em> does not pick: <code>viewers.ini</code>'s, or the
+window.</p>
+<h3 id="viewastext"><code>ViewAsText</code><a class="anchor" href="#viewastext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewAsText</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; View &gt; As Text: <code>cmViewText</code>, the viewer opened in text mode.</p>
+<h3 id="viewashex"><code>ViewAsHex</code><a class="anchor" href="#viewashex" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewAsHex</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; View &gt; As Hex: <code>cmViewHex</code>, the viewer opened in hex mode.</p>
+<h3 id="viewasdatabase"><code>ViewAsDataBase</code><a class="anchor" href="#viewasdatabase" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewAsDataBase</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; View &gt; As DataBase: <code>cmViewDBF</code>, the dBase viewer.</p>
+<h3 id="viewasspreadsheet"><code>ViewAsSpreadsheet</code><a class="anchor" href="#viewasspreadsheet" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ViewAsSpreadsheet</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; View &gt; As Spreadsheet: DN's <em>View as Spreadsheet</em>, which opened
+its own <code>.WKZ</code> (<code>TCalcWindow</code>); here a CSV or TSV file in the database
+window, as the dBase and SQLite viewers show theirs -- view-only.</p>
+<h3 id="edit"><code>Edit</code><a class="anchor" href="#edit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Edit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F4: <code>cmEditFile</code>, the file at the cursor in an editor window.</p>
+<h4 id="edittitle"><code>Edit.title</code><a class="anchor" href="#edittitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Edit'</span>
+</code></pre>
+<h3 id="alternateedit"><code>AlternateEdit</code><a class="anchor" href="#alternateedit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AlternateEdit</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F4 (and Ctrl+K, not DN's: many window managers close the terminal
+on Alt+F4), File &gt; Alternate edit: DOS Navigator's <code>cmIntFileEdit</code>, as
+<a href="#alternateview"><code>AlternateView</code></a> for the editor -- but with <em>Internal editor</em> on and
+nothing in <code>editors.ini</code>, a box of the console editors installed, run in
+a window of their own (a departure: DN's was the editor window, F4's).</p>
+<h3 id="copy"><code>Copy</code><a class="anchor" href="#copy" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Copy</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F5: <code>cmCopyFiles</code>, the selection copied after the Copy dialog asks where.</p>
+<h4 id="copytitle"><code>Copy.title</code><a class="anchor" href="#copytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Copy'</span>
+</code></pre>
+<h3 id="renamemove"><code>RenameMove</code><a class="anchor" href="#renamemove" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RenameMove</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F6: <code>cmMoveFiles</code>, the selection renamed or moved: the Copy dialog with <em>Remove source</em> ticked.</p>
+<h4 id="renamemovetitle"><code>RenameMove.title</code><a class="anchor" href="#renamemovetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Ren'</span>
+</code></pre>
+<h3 id="makelink"><code>MakeLink</code><a class="anchor" href="#makelink" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MakeLink</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F5: a symbolic link to each selected entry.  A departure.</p>
+<p>DOS Navigator had no such command -- DOS had no links -- and the key was
+<code>cmPanelLongCopy</code>'s, <em>Split/combine</em>, which spread a file too big for
+one floppy across several and is not ported.</p>
+<h4 id="makelinktitle"><code>MakeLink.title</code><a class="anchor" href="#makelinktitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'SymLnk'</span>
+</code></pre>
+<h3 id="editlinktarget"><code>EditLinkTarget</code><a class="anchor" href="#editlinktarget" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditLinkTarget</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Symlink &gt; Edit link target: what the selected links point at,
+one link's in a line, several changed by one replacement.  A departure,
+as Shift+F5 is: DOS had no links.  Not bound: the key is the user's.</p>
+<h3 id="linkrelative"><code>LinkRelative</code><a class="anchor" href="#linkrelative" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LinkRelative</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Symlink &gt; Make relative: each selected link's absolute target
+rewritten relative to the link's directory, reaching the same file.
+A departure; not bound.</p>
+<h3 id="linkabsolute"><code>LinkAbsolute</code><a class="anchor" href="#linkabsolute" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LinkAbsolute</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Symlink &gt; Make absolute: each selected link's relative target
+rewritten as the absolute path it reaches.  A departure; not bound.</p>
+<h3 id="selectbrokenlinks"><code>SelectBrokenLinks</code><a class="anchor" href="#selectbrokenlinks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectBrokenLinks</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Symlink &gt; Select broken links: tag every link in the panel that
+points nowhere -- the ones the <code>!</code> mark and the <em>Broken link</em> colour
+show.  A departure; not bound.</p>
+<h3 id="selectbadnames"><code>SelectBadNames</code><a class="anchor" href="#selectbadnames" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectBadNames</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Rename tools &gt; Select bad names: tag every name in the panel
+that is not UTF-8, is not in NFC, holds a control character, or differs
+from another only by case (<a href="../../lib/file_ops/multirename.html#faults"><code>navigator.lib.file_ops.multirename.faults()</code></a>,
+<code>case_clashes</code>) -- what Multi-rename's <em>Clean up names</em> fixes.  A
+departure, asked for; not bound.</p>
+<h3 id="showhardlinks"><code>ShowHardLinks</code><a class="anchor" href="#showhardlinks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ShowHardLinks</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Links &gt; Show hard links: every name the file at the cursor has,
+found on its file system (<a href="../../lib/file_ops/hardlinks.html"><code>navigator.lib.file_ops.hardlinks</code></a>) and put
+in the panel as a <em>Links:</em> listing.  A departure, asked for: DOS had no
+hard links.  Not bound.</p>
+<h3 id="changeattributes"><code>ChangeAttributes</code><a class="anchor" href="#changeattributes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeAttributes</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+E: <em>File Attributes</em>, DN's <code>cmSetFAttr</code>, read for Linux.</p>
+<p>The mode bits, owner, group and modification time of the selection -- a
+departure in what it edits, since DN's were the four DOS attributes.
+On the key bar's Alt row, which <code>StatusDef hcFilePanel</code>'s never was --
+and which, at 80 columns, now closes before <em>Exit</em>.</p>
+<h4 id="changeattributestitle"><code>ChangeAttributes.title</code><a class="anchor" href="#changeattributestitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Attr'</span>
+</code></pre>
+<h3 id="makedirectory"><code>MakeDirectory</code><a class="anchor" href="#makedirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MakeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F7: <code>cmPanelMkDir</code>, a new directory in the active panel's, or under the tree's cursor.</p>
+<h4 id="makedirectorytitle"><code>MakeDirectory.title</code><a class="anchor" href="#makedirectorytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'MkDir'</span>
+</code></pre>
+<h3 id="delete"><code>Delete</code><a class="anchor" href="#delete" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Delete</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F8, <code>cmPanelErase</code>: the selection, after the Delete dialog asks.</p>
+<p>Del too, DN's <code>fmoDelErase</code>, on by default, which erased only while
+<code>CmdLine.Str</code> was empty.  <em>by_key</em> is that Del, as it is for
+<a href="#goparent"><code>GoParent</code></a>'s Backspace: with text on the line it steps aside and
+the key deletes a character there.</p>
+<h4 id="deletetitle"><code>Delete.title</code><a class="anchor" href="#deletetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Del'</span>
+</code></pre>
+<h4 id="deleteby_key"><code>Delete.by_key</code><a class="anchor" href="#deleteby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="switchpanel"><code>SwitchPanel</code><a class="anchor" href="#switchpanel" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwitchPanel</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Tab: move the keyboard to the other panel.</p>
+<h3 id="rescan"><code>Rescan</code><a class="anchor" href="#rescan" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Rescan</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+R: read the active panel's directory again.</p>
+<h4 id="rescantitle"><code>Rescan.title</code><a class="anchor" href="#rescantitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Re-read'</span>
+</code></pre>
+<h3 id="changedirectory"><code>ChangeDirectory</code><a class="anchor" href="#changedirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+T: choose a directory from a tree, and send the active panel there.</p>
+<p>DOS Navigator's <code>cmChangeDir</code>, Panel &gt; Change directory.  Untitled, as
+<code>StatusDef hcFilePanel</code> left Alt-T off its Alt row.  <em>search</em> is what a
+panel's quick search had typed when <code>\</code> sent it here: the tree's own
+search starts from it, as DN replayed the letters into the box.</p>
+<h4 id="changedirectorysearch"><code>ChangeDirectory.search</code><a class="anchor" href="#changedirectorysearch" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">search</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h3 id="hideleft"><code>HideLeft</code><a class="anchor" href="#hideleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HideLeft</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F1: hide the left side of the file manager, or show it again.</p>
+<p>DOS Navigator's <code>cmHideLeft</code>, Manager &gt; Show/hide left panel.  Untitled,
+as <code>StatusDef hcFilePanel</code> left Ctrl-F1 off its Ctrl row.</p>
+<h3 id="hideright"><code>HideRight</code><a class="anchor" href="#hideright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HideRight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F2: hide the right side of the file manager, or show it again.</p>
+<p>DOS Navigator's <code>cmHideRight</code>, Manager &gt; Show/hide right panel.</p>
+<h3 id="swappanels"><code>SwapPanels</code><a class="anchor" href="#swappanels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SwapPanels</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+U: the two sides change places.</p>
+<p>DOS Navigator's <code>cmSwapPanels</code>, Manager &gt; Swap panels.</p>
+<h3 id="togglemiller"><code>ToggleMiller</code><a class="anchor" href="#togglemiller" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleMiller</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F12: the file manager's two panels become Miller columns, or back.</p>
+<p>Not DOS Navigator's -- a departure, asked for: Finder's column browser
+(<code>navigator/widgets/manager/miller</code>).  Manager &gt; Miller columns.</p>
+<h3 id="equalizepanels"><code>EqualizePanels</code><a class="anchor" href="#equalizepanels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EqualizePanels</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+=: the passive panel goes to the active panel's directory.</p>
+<p>Not DOS Navigator's -- 1.51 had no such command, a departure; Midnight
+Commander's <kbd>Alt+I</kbd> (<em>Sync panels</em>), on a free key since Alt+I is the
+footer here.  Panel &gt; Other panel &gt; Same directory in other panel.</p>
+<h3 id="hideinactive"><code>HideInactive</code><a class="anchor" href="#hideinactive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HideInactive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+P: hide the side without the keyboard, or show it again.</p>
+<p>DOS Navigator's <code>cmSwitchOther</code>, Manager &gt; Show/hide inactive panel.</p>
+<h3 id="gototreedirectory"><code>GoToTreeDirectory</code><a class="anchor" href="#gototreedirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GoToTreeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>The Ctrl+T tree's right-click <em>Go to directory</em>: what Enter in it does,
+the active panel to the directory at the cursor.  Not bound: Enter is the
+tree's own (<code>TreeView.choose</code>).</p>
+<h4 id="gototreedirectorytitle"><code>GoToTreeDirectory.title</code><a class="anchor" href="#gototreedirectorytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Go to directory'</span>
+</code></pre>
+<h3 id="toggletree"><code>ToggleTree</code><a class="anchor" href="#toggletree" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleTree</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+T: the passive panel becomes a directory tree, or a panel again.</p>
+<p>DOS Navigator's <code>cmDirTree</code>, Manager &gt; Directory tree.</p>
+<h4 id="toggletreetitle"><code>ToggleTree.title</code><a class="anchor" href="#toggletreetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Tree'</span>
+</code></pre>
+<h3 id="sortby"><code>SortBy</code><a class="anchor" href="#sortby" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SortBy</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+B, <code>cmSortBy</code>.</p>
+<h4 id="sortbytitle"><code>SortBy.title</code><a class="anchor" href="#sortbytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Sort'</span>
+</code></pre>
+<h3 id="changedrive"><code>ChangeDrive</code><a class="anchor" href="#changedrive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeDrive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+C, <code>cmChangeDrive</code>: the bookmarks, for the active panel.</p>
+<p>DOS Navigator's drive letters; <code>navigator/lib/config/bookmarks.py</code> has the
+departure.</p>
+<h4 id="changedrivetitle"><code>ChangeDrive.title</code><a class="anchor" href="#changedrivetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Drive'</span>
+</code></pre>
+<h3 id="changeleft"><code>ChangeLeft</code><a class="anchor" href="#changeleft" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeLeft</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F1, <code>cmChangeLeft</code>: the bookmarks, for the left panel.</p>
+<p>Untitled, as <code>StatusDef hcFilePanel</code> left Alt-F1 off its Alt row.
+<em>focus</em>: the keyboard goes to the side changed -- Alt+Shift+F1, as
+<code>ChangeDrvLeft</code> selected it only with Shift held.</p>
+<h4 id="changeleftfocus"><code>ChangeLeft.focus</code><a class="anchor" href="#changeleftfocus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focus</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="changeright"><code>ChangeRight</code><a class="anchor" href="#changeright" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeRight</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F2, <code>cmChangeRight</code>: the bookmarks, for the right panel; <em>focus</em>
+as <a href="#changeleft"><code>ChangeLeft</code></a>'s (Alt+Shift+F2).</p>
+<h4 id="changerightfocus"><code>ChangeRight.focus</code><a class="anchor" href="#changerightfocus" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focus</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="panelsetup"><code>PanelSetup</code><a class="anchor" href="#panelsetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PanelSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+S, <code>cmPanelSetup</code>.</p>
+<h4 id="panelsetuptitle"><code>PanelSetup.title</code><a class="anchor" href="#panelsetuptitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Setup'</span>
+</code></pre>
+<h3 id="rememberdirectory"><code>RememberDirectory</code><a class="anchor" href="#rememberdirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RememberDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Panel &gt; <em>Remember for this directory</em>: the active panel's directory
+keeps the sort order, view, columns and file mask it is shown with -- a
+box asks whether those below do too -- or, ticked, forgets them.</p>
+<p>Not DN's, which remembered nothing per directory
+(<code>navigator/lib/config/directory_settings.py</code>); greyed while File
+Manager Setup's <em>Remember directory settings</em> is <em>Off</em>.</p>
+<h3 id="remembereddirectories"><code>RememberedDirectories</code><a class="anchor" href="#remembereddirectories" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RememberedDirectories</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Panel &gt; <em>Remembered directories</em>: every directory with its own
+settings in a box; Enter goes there, Del forgets one.</p>
+<h3 id="makelist"><code>MakeList</code><a class="anchor" href="#makelist" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MakeList</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+L, <code>cmMakeList</code>.</p>
+<h4 id="makelisttitle"><code>MakeList.title</code><a class="anchor" href="#makelisttitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'List'</span>
+</code></pre>
+<h3 id="fastrename"><code>FastRename</code><a class="anchor" href="#fastrename" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FastRename</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F6, <code>cmFastRename</code>.</p>
+<h4 id="fastrenametitle"><code>FastRename.title</code><a class="anchor" href="#fastrenametitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Ren'</span>
+</code></pre>
+<h3 id="quickrename"><code>QuickRename</code><a class="anchor" href="#quickrename" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">QuickRename</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F6, File &gt; Quick rename: one entry's new name, asked in a box.</p>
+<p>A departure, asked for: Alt+F6's rename without the in-place line, for
+the menu -- and none of F6's <em>Rename/Move</em> (targets, masks, modes).
+Enabled while the selection is one entry.</p>
+<h4 id="quickrenametitle"><code>QuickRename.title</code><a class="anchor" href="#quickrenametitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Ren'</span>
+</code></pre>
+<h3 id="findfile"><code>FindFile</code><a class="anchor" href="#findfile" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FindFile</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+F7, <code>cmFindFile</code>.</p>
+<h4 id="findfiletitle"><code>FindFile.title</code><a class="anchor" href="#findfiletitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Find'</span>
+</code></pre>
+<h3 id="replaceinfiles"><code>ReplaceInFiles</code><a class="anchor" href="#replaceinfiles" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReplaceInFiles</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Shift+F7, File &gt; Replace in files: Find File's search, the text
+replaced in each file found, asked file by file.</p>
+<p>A departure, asked for: DOS Navigator had no such command
+(<a href="../../lib/file_ops/filereplace.html"><code>navigator.lib.file_ops.filereplace</code></a>).  Not Ctrl+Alt+F7, which
+the desktop takes to switch virtual terminals.</p>
+<h4 id="replaceinfilestitle"><code>ReplaceInFiles.title</code><a class="anchor" href="#replaceinfilestitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Repl'</span>
+</code></pre>
+<h3 id="calculator"><code>Calculator</code><a class="anchor" href="#calculator" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Calculator</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F6, <code>cmCalculator</code>.</p>
+<h4 id="calculatortitle"><code>Calculator.title</code><a class="anchor" href="#calculatortitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Calc'</span>
+</code></pre>
+<h3 id="diskinfo"><code>DiskInfo</code><a class="anchor" href="#diskinfo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DiskInfo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+L, <code>cmDiskInfo</code>.</p>
+<h4 id="diskinfotitle"><code>DiskInfo.title</code><a class="anchor" href="#diskinfotitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Info'</span>
+</code></pre>
+<h3 id="quickview"><code>QuickView</code><a class="anchor" href="#quickview" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">QuickView</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Q, <code>cmQuickView</code>.</p>
+<h4 id="quickviewtitle"><code>QuickView.title</code><a class="anchor" href="#quickviewtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Preview'</span>
+</code></pre>
+<h3 id="togglemark"><code>ToggleMark</code><a class="anchor" href="#togglemark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleMark</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Insert: tag the file under the cursor, or untag it, and step down.</p>
+<p>DN handled <code>kbIns</code> in <code>TFilePanel.HandleEvent</code> rather than through a
+command; it is one here so the key lives in a key table like the rest.
+<em>by_key</em> says the Ins key sent it: with text on the command line the key
+is the line's, toggling its overwrite mode (DN's <code>kbIns</code> in
+<code>TCommandLine</code>; DN's panel took Ins first, so there ^V did it).</p>
+<h4 id="togglemarkby_key"><code>ToggleMark.by_key</code><a class="anchor" href="#togglemarkby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="goparent"><code>GoParent</code><a class="anchor" href="#goparent" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GoParent</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+PgUp, <code>_CtrlPgUp</code>: the parent directory, the cursor on the one
+just left.</p>
+<p>Backspace too, DN's <code>kbBack</code> under <code>fmoBackGoesBack</code>, which ran
+<code>_CtrlPgUp</code> when <code>CmdLine.Str</code> was empty or Shift was held
+(<code>ShiftState and 3 &lt;&gt; 0</code>) and otherwise left the key to the command
+line.  <em>by_key</em> is that Backspace, as it is for <a href="#selectgroup"><code>SelectGroup</code></a>:
+with text on the line it steps aside.  Ctrl+PgUp and Shift+Backspace never
+do.  <em>backspace</em> is Shift+Backspace: File Manager Setup's <em>BS upper dir</em>
+gates it as it gates Backspace (<code>fmoBackGoesBack</code>, which DN's Shift test
+sat inside); Ctrl+PgUp alone goes up whatever that says.</p>
+<h4 id="goparentby_key"><code>GoParent.by_key</code><a class="anchor" href="#goparentby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="goparentbackspace"><code>GoParent.backspace</code><a class="anchor" href="#goparentbackspace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">backspace</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="enterwithoutarchive"><code>EnterWithoutArchive</code><a class="anchor" href="#enterwithoutarchive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EnterWithoutArchive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Enter in a panel: Enter on a file without the archive test --
+DN's <code>(Event.KeyCode = kbEnter) and (ShiftState and 3 = 0)</code> before
+<code>ArcViewer</code> -- so an archive (or a disk image) is run or opened as a
+file, never entered.  In a <em>Find:</em> listing, <code>cmChangeInactive</code>.
+Untitled, as no status line captioned it.</p>
+<h3 id="goroot"><code>GoRoot</code><a class="anchor" href="#goroot" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GoRoot</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+, DN's <code>kbCtrlBSlsh</code>: <code>Drive^.ChangeRoot</code> -- the root of
+the drive the panel is on (an archive's own, staying inside it; a <em>Find:</em>
+listing's disk, leaving it), the cursor on the first entry
+(<code>ScrollBar^.SetValue(0)</code>).  Untitled: no status line captioned it.</p>
+<h3 id="gointo"><code>GoInto</code><a class="anchor" href="#gointo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GoInto</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+PgDn, DN's <code>_CtrlPgDn</code>: the counterpart of <a href="#goparent"><code>GoParent</code></a>
+-- into the directory at the cursor, up from <code>..</code>, to a <em>Find:</em>
+listing's entry.  On a file, which DN's left alone, it opens the file as
+an archive whatever its name (<a href="#openarchive"><code>OpenArchive</code></a>, a departure): the
+way into an AppImage, which Enter runs.</p>
+<h3 id="scrollnames"><code>ScrollNames</code><a class="anchor" href="#scrollnames" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ScrollNames</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Left and Right in the simple and the detailed modes: scroll every name
+in the active panel a cell along, so a name cut short can be read to its
+end.  Not DN's -- its names were 8.3 and always fitted.</p>
+<p><em>step</em> is -1 for Left and 1 for Right.  Like Backspace's
+<a href="#goparent"><code>GoParent</code></a>, the key steps aside while the command line has text,
+and it does when there is nothing to scroll that way, so the caret moves.</p>
+<h4 id="scrollnamesstep"><code>ScrollNames.step</code><a class="anchor" href="#scrollnamesstep" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">step</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="moveseparator"><code>MoveSeparator</code><a class="anchor" href="#moveseparator" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MoveSeparator</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Left and Alt+Right: the divider between the two sides a column along.</p>
+<p>DOS Navigator's <code>kbAltLeft</code>/<code>kbAltRight</code> in <code>TDoubleWindow.HandleCommand</code>,
+which moved the <code>TSeparator</code>; no <code>cm*</code> of its own.  <em>step</em> is -1 for
+Left and 1 for Right.  Nothing happens while a side is hidden.</p>
+<h4 id="moveseparatorstep"><code>MoveSeparator.step</code><a class="anchor" href="#moveseparatorstep" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">step</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="selectgroup"><code>SelectGroup</code><a class="anchor" href="#selectgroup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectGroup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Gray <code>+</code>, <code>cmPanelSelect</code>: tag every file a mask matches.</p>
+<p><em>invert</em> is Shift held, which opened DN's dialog with <em>Except mask</em>
+already ticked (<code>SelectFiles</code>'s <code>XORs</code>).  <em>by_key</em> says the Gray key
+sent it rather than the menu: the key is also a character, and with text
+on the command line it types there instead (a departure -- DN's panel
+always took it).</p>
+<h4 id="selectgroupinvert"><code>SelectGroup.invert</code><a class="anchor" href="#selectgroupinvert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">invert</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="selectgroupby_key"><code>SelectGroup.by_key</code><a class="anchor" href="#selectgroupby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="selectsimilar"><code>SelectSimilar</code><a class="anchor" href="#selectsimilar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectSimilar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt/Ctrl + Gray <code>+</code>: tag every entry like the one at the cursor --
+DN's <code>SelectExt</code> and <code>SelecType</code>; <a href="#unselectsimilar"><code>UnselectSimilar</code></a> is Gray <code>-</code>.</p>
+<p><em>by</em> is <code>&quot;name&quot;</code> (Alt+Gray±, <code>SelectExt(S, 1, 8)</code>: the same name, any
+extension; <em>invert</em>, Alt+Shift, a different one), <code>&quot;type&quot;</code> (Ctrl+Gray±,
+<code>SelecType</code>: the same highlight group, a directory's every directory)
+or <code>&quot;extension&quot;</code> (Ctrl+Shift+Gray±, <code>SelectExt(S, 10, 3)</code>).
+Directories count, as DN's <code>Sel</code> passed none over; <code>..</code> never does.
+Untitled: no status line captioned them.</p>
+<h4 id="selectsimilarby"><code>SelectSimilar.by</code><a class="anchor" href="#selectsimilarby" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'name'</span>
+</code></pre>
+<h4 id="selectsimilarinvert"><code>SelectSimilar.invert</code><a class="anchor" href="#selectsimilarinvert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">invert</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="unselectsimilar"><code>UnselectSimilar</code><a class="anchor" href="#unselectsimilar" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnselectSimilar</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt/Ctrl + Gray <code>-</code>: untag every entry like the one at the cursor;
+the fields are <a href="#selectsimilar"><code>SelectSimilar</code></a>'s.</p>
+<h4 id="unselectsimilarby"><code>UnselectSimilar.by</code><a class="anchor" href="#unselectsimilarby" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'name'</span>
+</code></pre>
+<h4 id="unselectsimilarinvert"><code>UnselectSimilar.invert</code><a class="anchor" href="#unselectsimilarinvert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">invert</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="unselectgroup"><code>UnselectGroup</code><a class="anchor" href="#unselectgroup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnselectGroup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Gray <code>-</code>, <code>cmPanelUnselect</code>: untag everything a mask matches.</p>
+<p>The fields are <a href="#selectgroup"><code>SelectGroup</code></a>'s.</p>
+<h4 id="unselectgroupinvert"><code>UnselectGroup.invert</code><a class="anchor" href="#unselectgroupinvert" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">invert</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="unselectgroupby_key"><code>UnselectGroup.by_key</code><a class="anchor" href="#unselectgroupby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="invertselection"><code>InvertSelection</code><a class="anchor" href="#invertselection" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InvertSelection</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Gray <code>*</code>, <code>cmPanelInvertSel</code>: tag what is untagged, and untag the rest.</p>
+<p><em>directories</em> is Ctrl held (<code>kbCtrlGAst</code>), which took directories in
+too; the plain key and the menu leave them as they are.  <em>by_key</em> is
+<a href="#selectgroup"><code>SelectGroup</code></a>'s.</p>
+<h4 id="invertselectiondirectories"><code>InvertSelection.directories</code><a class="anchor" href="#invertselectiondirectories" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">directories</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="invertselectionby_key"><code>InvertSelection.by_key</code><a class="anchor" href="#invertselectionby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="selectall"><code>SelectAll</code><a class="anchor" href="#selectall" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SelectAll</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+A: tag every file and directory in the panel, <code>..</code> aside.</p>
+<p>A departure, asked for: DN had none, Ctrl+Gray <code>*</code> inverting the
+directories too being the nearest -- which untags what was tagged, and
+a terminal without the kitty protocol may not send it at all.</p>
+<h3 id="toggleshowmode"><code>ToggleShowMode</code><a class="anchor" href="#toggleshowmode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleShowMode</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Y, <code>cmToggleShowMode</code>.</p>
+<h4 id="toggleshowmodetitle"><code>ToggleShowMode.title</code><a class="anchor" href="#toggleshowmodetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Show'</span>
+</code></pre>
+<h3 id="countlength"><code>CountLength</code><a class="anchor" href="#countlength" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CountLength</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+G: the bytes under the directory at the cursor and the tagged ones.</p>
+<p>DOS Navigator's <code>cmCountLen</code>, Panel &gt; Count directory length.</p>
+<h3 id="uuencode"><code>UuEncode</code><a class="anchor" href="#uuencode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UuEncode</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F7, File &gt; Encoding &gt; UU Encode: the file at the cursor, UU-encoded.</p>
+<p>DOS Navigator's <code>cmUUEncodeFile</code> (<code>UuEncode</code>, UUCODE.PAS).</p>
+<h3 id="uudecode"><code>UuDecode</code><a class="anchor" href="#uudecode" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UuDecode</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+F8, File &gt; Encoding &gt; UU Decode: the files UU-encoded in the file at the cursor.</p>
+<p>DOS Navigator's <code>cmUUDecodeFile</code> (<code>UuDecode</code>, UUCODE.PAS).</p>
+<h3 id="splitcombine"><code>SplitCombine</code><a class="anchor" href="#splitcombine" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SplitCombine</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Split/combine: the file at the cursor cut into <code>NAME.001</code>,
+<code>NAME.002</code> ... of a given size -- or, on a part or the set's
+<code>NAME.crc</code>, the set put back together.</p>
+<p>DOS Navigator's <code>cmPanelLongCopy</code> (<code>LongCopy</code>, FBB.PAS).  <strong>Departures</strong>
+(<a href="../../lib/file_ops/splitfile.html"><code>navigator.lib.file_ops.splitfile</code></a>): by a size asked for, not where
+a floppy filled; <code>.001</code> parts and Total Commander's <code>.crc</code>, not <code>.D01</code>
+with a header; and not bound -- DN's Shift+F5 is <em>Create symlink</em>'s -- so
+the key is the user's to give.</p>
+<h3 id="calculatechecksums"><code>CalculateChecksums</code><a class="anchor" href="#calculatechecksums" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CalculateChecksums</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Encoding &gt; Checksums &gt; Calculate: the tagged files' digests, in one list or
+a list beside each (<a href="../../lib/file_ops/checksum.html"><code>navigator.lib.file_ops.checksum</code></a>).</p>
+<p><strong>A departure</strong>, asked for: DOS Navigator had no checksums, so there is
+no <code>cm*</code> to name it after.  Not bound: the key is the user's to give.</p>
+<h3 id="verifychecksums"><code>VerifyChecksums</code><a class="anchor" href="#verifychecksums" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">VerifyChecksums</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Encoding &gt; Checksums &gt; Verify: the files the tagged lists -- or the one at
+the cursor -- name, hashed again and checked.</p>
+<p><strong>A departure</strong>, asked for, as <a href="#calculatechecksums"><code>CalculateChecksums</code></a> is.  Not bound.</p>
+<h3 id="converttext"><code>ConvertText</code><a class="anchor" href="#converttext" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ConvertText</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Encoding &gt; Convert text: the tagged text files -- a tagged
+directory's to the bottom, or the one at the cursor -- written again in
+another encoding and with other line endings, each in place
+(<a href="../../lib/file_ops/textconv.html"><code>navigator.lib.file_ops.textconv</code></a>).</p>
+<p><strong>A departure</strong>, asked for: DOS Navigator converted text only through the
+viewer's <code>*.XLT</code> tables, so there is no <code>cm*</code> to name it after.  Not
+bound: the key is the user's to give.</p>
+<h3 id="dirhistory"><code>DirHistory</code><a class="anchor" href="#dirhistory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DirHistory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Backspace, Panel &gt; History of directories: where the panels have been.</p>
+<p>DOS Navigator's <code>cmDirHistory</code> (<code>DirHistoryMenu</code>).</p>
+<h3 id="jumptodirectory"><code>JumpToDirectory</code><a class="anchor" href="#jumptodirectory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">JumpToDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+J, Panel &gt; Jump to directory: zoxide's directories and the panels'
+history, searched by fzf on the console; the active panel goes to the one
+chosen.  Not DOS Navigator's (a departure, asked for).</p>
+<h3 id="listofdirs"><code>ListOfDirs</code><a class="anchor" href="#listofdirs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ListOfDirs</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Shift+0, Panel &gt; Quick dirs: the bookmarks box for the active panel.</p>
+<p>DOS Navigator's <code>cmListOfDirs</code> (<code>DoQuickChange</code>), which listed its
+quick directories; they are the bookmarks here.</p>
+<h3 id="quickchange"><code>QuickChange</code><a class="anchor" href="#quickchange" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">QuickChange</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+1 .. Alt+9: the active panel to bookmark <em>slot</em>, no box.</p>
+<p>DOS Navigator's <code>cmQuickChange1</code> .. <code>cmQuickChange9</code>.</p>
+<h4 id="quickchangeslot"><code>QuickChange.slot</code><a class="anchor" href="#quickchangeslot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">slot</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="storequickdir"><code>StoreQuickDir</code><a class="anchor" href="#storequickdir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StoreQuickDir</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Shift+1 .. Alt+Shift+9: the active panel's directory bookmarked at
+place <em>slot</em>, asked first (<code>dlPromptForQDir</code>).</p>
+<h4 id="storequickdirslot"><code>StoreQuickDir.slot</code><a class="anchor" href="#storequickdirslot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">slot</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span>
+</code></pre>
+<h3 id="advancedfilter"><code>AdvancedFilter</code><a class="anchor" href="#advancedfilter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AdvancedFilter</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+Del, Panel &gt; Selection &gt; Advanced filter: show or hide files by extension.</p>
+<p>DOS Navigator's <code>cmAdvFilter</code> (<code>CM_AdvancedFilter</code>).</p>
+<h3 id="setupcolumns"><code>SetupColumns</code><a class="anchor" href="#setupcolumns" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetupColumns</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+K, Panel &gt; Setup columns: which columns the panel shows.</p>
+<p>DOS Navigator's <code>cmSetupColumns</code> (<code>CM_SetShowParms</code>).</p>
+<h3 id="dirbranch"><code>DirBranch</code><a class="anchor" href="#dirbranch" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DirBranch</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Panel &gt; Directory Branch: every file below the directory, in one listing.</p>
+<p>DOS Navigator's <code>cmDirBranch</code> (<code>CM_Branch</code>, <code>OpenDirectory</code>).  Its
+Ctrl+H is Navigator's hidden-files key, so it has the menu alone.</p>
+<h3 id="readfilelist"><code>ReadFileList</code><a class="anchor" href="#readfilelist" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ReadFileList</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+V, Panel &gt; Read file list: the list file at the cursor as a listing.</p>
+<p>DOS Navigator's <code>cmPanelMakeList</code> (<code>TFindDrive.InitList</code>).</p>
+<h3 id="panelize"><code>Panelize</code><a class="anchor" href="#panelize" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Panelize</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+O, Panel &gt; Panelize command: what a command prints, as a listing.</p>
+<p>A departure: Midnight Commander's <em>External panelize</em>; DOS Navigator had
+no command of its own for it (<a href="../../lib/file_ops/panelize.html"><code>navigator.lib.file_ops.panelize</code></a>).</p>
+<h3 id="findduplicates"><code>FindDuplicates</code><a class="anchor" href="#findduplicates" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FindDuplicates</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Panel &gt; Find duplicates: identical files below the panel's directory, as a listing.</p>
+<p>A departure, asked for: DOS Navigator had no such command
+(<a href="../../lib/file_ops/duplicates.html"><code>navigator.lib.file_ops.duplicates</code></a>).</p>
+<h3 id="multirename"><code>MultiRename</code><a class="anchor" href="#multirename" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MultiRename</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+A, File &gt; Multi-rename: the tagged files renamed by a pattern.</p>
+<p>A departure: Total Commander's <em>Multi-Rename Tool</em> (its Ctrl+M is Enter
+in a terminal); DOS Navigator's group rename was F6's <code>*</code>/<code>?</code> mask
+(<a href="../../lib/file_ops/multirename.html"><code>navigator.lib.file_ops.multirename</code></a>).</p>
+<h3 id="undo"><code>Undo</code><a class="anchor" href="#undo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Undo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+Z, File &gt; Undo: the session's newest move, rename, delete to the
+Trash or new directory taken back (<a href="../../lib/file_ops/undo.html"><code>navigator.lib.file_ops.undo</code></a>).</p>
+<p>Not DOS Navigator's, which had no undo outside its editors.  <em>by_key</em> is
+Ctrl+Z, which steps aside while the command line has text.</p>
+<h4 id="undoby_key"><code>Undo.by_key</code><a class="anchor" href="#undoby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="restoretrash"><code>RestoreTrash</code><a class="anchor" href="#restoretrash" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">RestoreTrash</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Restore from Trash: what is selected in the Trash put back where it came from.</p>
+<p>Not DOS Navigator's: its undelete was the <em>Reanimator</em>
+(<a href="../../lib/drives/trash.html"><code>navigator.lib.drives.trash</code></a>).</p>
+<h3 id="changeinactive"><code>ChangeInactive</code><a class="anchor" href="#changeinactive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ChangeInactive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+Enter in a <em>Find:</em> listing: the other panel goes to the file.</p>
+<p>DOS Navigator's <code>cmChangeInactive</code>, <code>cmFindGotoFile</code> sent to the
+passive panel.</p>
+<h4 id="changeinactivetitle"><code>ChangeInactive.title</code><a class="anchor" href="#changeinactivetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Show in other panel'</span>
+</code></pre>
+<h3 id="gotofile"><code>GoToFile</code><a class="anchor" href="#gotofile" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">GoToFile</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Enter in a <em>Find:</em> listing, as a command for the right-click menu: the
+found file's own directory, the cursor on it -- DN's <code>GotoFile</code>.  Not
+bound: Enter is the panel's own (<code>Panel.choose</code>).</p>
+<h4 id="gotofiletitle"><code>GoToFile.title</code><a class="anchor" href="#gotofiletitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Go to file'</span>
+</code></pre>
+<h3 id="comparedir"><code>CompareDir</code><a class="anchor" href="#comparedir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CompareDir</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Panel &gt; Compare directories: tag what each panel has that the other
+lacks or has older.</p>
+<p>DOS Navigator's <code>cmCompareDir</code>.  Its Ctrl+C is not bound: that key is
+kept for copying to the clipboard.</p>
+<h3 id="difffiles"><code>DiffFiles</code><a class="anchor" href="#difffiles" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DiffFiles</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Compare files: two files side by side, line against line.</p>
+<p><strong>A departure</strong>: DOS Navigator compared files only to tell whether they
+were the same (<code>CompareFiles</code>, behind <em>Compare directories</em>), so the
+name is not its.  Not bound: the key is the user's to give.</p>
+<h4 id="difffilestitle"><code>DiffFiles.title</code><a class="anchor" href="#difffilestitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Compare'</span>
+</code></pre>
+<h3 id="setsyncaction"><code>SetSyncAction</code><a class="anchor" href="#setsyncaction" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetSyncAction</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>In the <em>Synchronize</em> window, what is done with the row under the
+cursor: <code>right</code> or <code>left</code> (copied that way), <code>skip</code>, <code>delete</code>, or
+<code>default</code> for what its status suggests.  Total Commander's keys, as the
+window is its.</p>
+<h4 id="setsyncactionaction"><code>SetSyncAction.action</code><a class="anchor" href="#setsyncactionaction" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">action</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'default'</span>
+</code></pre>
+<h3 id="setallsyncactions"><code>SetAllSyncActions</code><a class="anchor" href="#setallsyncactions" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SetAllSyncActions</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>In the <em>Synchronize</em> window, every row that allows it copied one way:
+<code>right</code> or <code>left</code>; <code>default</code> gives each its own back.</p>
+<h4 id="setallsyncactionsaction"><code>SetAllSyncActions.action</code><a class="anchor" href="#setallsyncactionsaction" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">action</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'default'</span>
+</code></pre>
+<h3 id="synchronize"><code>Synchronize</code><a class="anchor" href="#synchronize" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Synchronize</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>F5 in the <em>Synchronize</em> window: do what its rows say.</p>
+<h4 id="synchronizetitle"><code>Synchronize.title</code><a class="anchor" href="#synchronizetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Sync'</span>
+</code></pre>
+<h3 id="togglesyncshow"><code>ToggleSyncShow</code><a class="anchor" href="#togglesyncshow" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleSyncShow</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>In the <em>Synchronize</em> window, one of the <em>Show</em> boxes ticked or cleared:
+<code>group</code> is its bit -- 0 on the left alone, 1 on the right alone, 2
+different, 3 identical (<code>dirsync.SHOW_GROUPS</code>).  What is not shown is
+not synchronized either.</p>
+<h4 id="togglesyncshowgroup"><code>ToggleSyncShow.group</code><a class="anchor" href="#togglesyncshowgroup" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">group</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h3 id="syncsetup"><code>SyncSetup</code><a class="anchor" href="#syncsetup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SyncSetup</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>The <em>Synchronize</em> window's <em>Options</em>: the file mask, how near two
+times are the same, and <em>Asymmetric</em> -- then both trees compared again.</p>
+<h3 id="togglehidden"><code>ToggleHidden</code><a class="anchor" href="#togglehidden" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleHidden</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+H: show or hide the active panel's dot-files.</p>
+<p>DOS Navigator's nearest is <code>ossShowHidden</code>, a system option for every
+panel; this is per panel, as Ctrl+Y's show mode is, and the key is ours.
+It was DN's <em>Directory Branch</em>, which does not exist yet and so gave it
+up.  A legacy terminal sends Ctrl+H as the byte 0x08, which reaches this
+only where the tty says Backspace is 0x7F -- xfce4-terminal, GNOME
+Terminal, xterm -- and is Backspace anywhere else, where the menu is the
+way in.</p>
+<h4 id="togglehiddentitle"><code>ToggleHidden.title</code><a class="anchor" href="#togglehiddentitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Hidden'</span>
+</code></pre>
+<h3 id="toggleinfolines"><code>ToggleInfoLines</code><a class="anchor" href="#toggleinfolines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ToggleInfoLines</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Alt+I: show or hide the active panel's footer -- the <em>Info divider</em>
+and the <em>Totals</em> and <em>Free space</em> lines under the listing.</p>
+<p>Ours, per panel as Ctrl+H is: DN changed them only through the
+<em>Display</em> boxes of Panel Options and New Manager defaults.  The key was
+DN's second (uncaptioned) <code>cmDiskInfo</code>, the information panel's, which
+Ctrl+L still is -- taken for this, a departure.  No title,
+so the Alt key bar keeps its room for the keys DN put there.</p>
+<h3 id="archivefiles"><code>ArchiveFiles</code><a class="anchor" href="#archivefiles" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ArchiveFiles</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F1, <code>cmPanelArcFiles</code>: File &gt; Archive &gt; <em>Create archive...</em>, DN's
+<em>Copy to archive</em>.</p>
+<h4 id="archivefilestitle"><code>ArchiveFiles.title</code><a class="anchor" href="#archivefilestitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Arc'</span>
+</code></pre>
+<h3 id="extractarchive"><code>ExtractArchive</code><a class="anchor" href="#extractarchive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExtractArchive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F2, <code>cmExtractArchive</code>: the archives at the cursor or tagged,
+outside them, extracted -- the <em>Extract files</em> box asking where.</p>
+<h4 id="extractarchivetitle"><code>ExtractArchive.title</code><a class="anchor" href="#extractarchivetitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Ext'</span>
+</code></pre>
+<h3 id="extractto"><code>ExtractTo</code><a class="anchor" href="#extractto" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExtractTo</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmExtractTo</code>: in an archive, what is tagged (or at the cursor)
+extracted through the <em>Extract files</em> box.</p>
+<p>DN put it on F4 in an archive panel's key bar (<code>hcArchives</code>); here F4
+stays Edit, which works in an archive, and this is Panel &gt; <em>Extract
+to</em>: a recorded departure.</p>
+<h3 id="arctest"><code>ArcTest</code><a class="anchor" href="#arctest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ArcTest</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p><code>cmArcTest</code>: in an archive, what is tagged (or the whole archive,
+at <code>..</code>) read through and its checks made.</p>
+<p>DN's F6 in an archive panel; here Panel &gt; <em>Test archive</em>, F6 staying
+Rename/Move -- the same departure as <a href="#extractto"><code>ExtractTo</code></a>.</p>
+<h3 id="openarchive"><code>OpenArchive</code><a class="anchor" href="#openarchive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">OpenArchive</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>File &gt; Archive &gt; <em>Open archive</em>: the file at the cursor opened as an
+archive whatever its name -- an AppImage, which Enter runs, a static
+library's <code>.a</code> -- what Ctrl+PgDn (<a href="#gointo"><code>GoInto</code></a>) does on a file.
+Not DN's: its archives were known by signature, Enter trying every file.</p>
+<h3 id="mountimage"><code>MountImage</code><a class="anchor" href="#mountimage" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">MountImage</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Disk &gt; <em>Mount image</em>: the <code>.iso</code>/<code>.img</code> at the cursor mounted and
+opened, as Enter does (<em>ENTER mounts disc images</em> on or off).  Not DN's,
+which had no loop devices (<a href="../../lib/system/udisks.html#attach_image"><code>navigator.lib.system.udisks.attach_image()</code></a>).</p>
+<h3 id="unmountimage"><code>UnmountImage</code><a class="anchor" href="#unmountimage" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UnmountImage</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>The panel's right-click <em>Unmount image</em>: the disk image the panel is
+in (or at the cursor, mounted) unmounted and its loop device detached,
+the panels inside it first taken back to the image file.  Not DN's,
+which had no loop devices (<a href="../../lib/system/udisks.html#image_at"><code>navigator.lib.system.udisks.image_at()</code></a>).</p>
+<h3 id="editnamed"><code>EditNamed</code><a class="anchor" href="#editnamed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EditNamed</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F4, <code>cmXEditFile</code>: edit a file whose name is asked for.</p>
+<h4 id="editnamedtitle"><code>EditNamed.title</code><a class="anchor" href="#editnamedtitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Edit...'</span>
+</code></pre>
+<h3 id="deletesingle"><code>DeleteSingle</code><a class="anchor" href="#deletesingle" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">DeleteSingle</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Shift+F8, <code>cmSingleDel</code>: the file under the cursor, not the selection.</p>
+<p>Shift+Del too, the File menu's key for it.  <em>by_key</em> is that Shift+Del,
+which steps aside while the command line has text, where it cuts.</p>
+<h4 id="deletesingletitle"><code>DeleteSingle.title</code><a class="anchor" href="#deletesingletitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span> <span class="o">=</span> <span class="s1">'Del'</span>
+</code></pre>
+<h4 id="deletesingleby_key"><code>DeleteSingle.by_key</code><a class="anchor" href="#deletesingleby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="putinclipboard"><code>PutInClipboard</code><a class="anchor" href="#putinclipboard" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PutInClipboard</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+C, Ctrl+Ins: the selection's paths on the clipboard, and the
+entries kept to be copied by a paste (<a href="../../lib/file_ops/clip.html"><code>navigator.lib.file_ops.clip</code></a>).</p>
+<p>Ctrl+Ins is DOS Navigator's own, <code>_CtrlIns</code> posting
+<code>cmPutInClipboard</code>, which put the names there and kept nothing.
+<em>by_key</em>: with text on the command line it steps aside, and the key is
+the line's, as Del is.</p>
+<h4 id="putinclipboardby_key"><code>PutInClipboard.by_key</code><a class="anchor" href="#putinclipboardby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="cuttoclipboard"><code>CutToClipboard</code><a class="anchor" href="#cuttoclipboard" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CutToClipboard</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+X, Ctrl+Del: as <a href="#putinclipboard"><code>PutInClipboard</code></a>, to be moved.  A departure:
+DN's panel Ctrl+Del took the entries off the listing, which was never
+ported.  With text on the line Ctrl+X walks the command history as before.</p>
+<h4 id="cuttoclipboardby_key"><code>CutToClipboard.by_key</code><a class="anchor" href="#cuttoclipboardby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="pastefromclipboard"><code>PasteFromClipboard</code><a class="anchor" href="#pastefromclipboard" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PasteFromClipboard</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Ctrl+V, Shift+Ins: the clipped entries into the active panel's
+directory, through F5's or F6's dialog.  A departure, named after
+<code>cmGetFromClipboard</code>.  Without a clip, or with text on the line, the key
+pastes text on the command line as before.</p>
+<h4 id="pastefromclipboardby_key"><code>PasteFromClipboard.by_key</code><a class="anchor" href="#pastefromclipboardby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="clearclipboard"><code>ClearClipboard</code><a class="anchor" href="#clearclipboard" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClearClipboard</span><span class="p">(</span><span class="n">Command</span><span class="p">)</span>
+</code></pre>
+<p>Esc while files wait to be pasted: forget them.  Otherwise Esc is what
+it was -- clearing the line, or <em>ESC for user screen</em>.</p>
+<h4 id="clearclipboardby_key"><code>ClearClipboard.by_key</code><a class="anchor" href="#clearclipboardby_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">by_key</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="columns_dialog/columns_dialog.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="compare_dialog/index.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/manager/commands.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

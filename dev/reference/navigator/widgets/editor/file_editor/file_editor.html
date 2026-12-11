@@ -1,0 +1,1984 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.editor.file_editor.file_editor - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/editor/file_editor/file_editor.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/editor/file_editor/file_editor.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.editor.file_editor.file_editor</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../edit_window/index.html">edit_window</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../external.html">external</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="block.html">block</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="cursor.html">cursor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="drawing.html">drawing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="edits.html">edits</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="extending.html">extending</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="file_editor.html" aria-current="page">file_editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="helpers.html">helpers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="line_format.html">line_format</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="mouse.html">mouse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="painting.html">painting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="search.html">search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="switches.html">switches</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../file_type_menu.html">file_type_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_bar/index.html">find_bar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../find_dialog/index.html">find_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../format_menu.html">format_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../goto_line_dialog/index.html">goto_line_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../loading.html">loading</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../margins_dialog/index.html">margins_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../option_items.html">option_items</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../panes.html">panes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../replace_query/index.html">replace_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.editor.file_editor.file_editor</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/editor/file_editor/file_editor.py" rel="noopener" class="external"><code>navigator/widgets/editor/file_editor/file_editor.py</code></a></p>
+<p>F4's text: DOS Navigator's <code>TFileEditor</code>, editing what <code>navigator.lib.editor</code> holds.</p>
+<p><strong>Written in Python alone</strong>, as <code>FileViewer</code> is: everything it shows is
+painted, and the window around it, <code>EditWindow</code>, is the half with markup.</p>
+<p><strong>Its state is the cursor, the view and one counter.</strong>  <code>line</code> and <code>col</code>
+are the cursor -- a line, and a <em>column</em> on screen, which a movement keeps
+within the line's text (a departure: DN's could stand anywhere past the end;
+drawing lines and marking a column block still can, both needing the room)
+-- and <code>top</code> and <code>left</code> are the first line and column shown.  The text itself is a great deal of mutable state that
+changes together, so <code>revision</code> stands in for all of it, the way
+<code>Console.revision</code> stands for a console's screen: every edit bumps it, and
+everything painted from the text reads it.</p>
+<p><strong>Every key is a command</strong>, bound in <a href="#fileeditorkeys"><code>FileEditor.keys</code></a> from <code>DN.DNR</code>'s
+<code>EDITOR COMMANDS</code> table and handled here under DN's own name.  The table
+is the editor's rather than the window's because DN's was too: <code>LoadCommands</code>
+filled <code>TFileEditor</code>'s, and the window's status line only captioned some.
+What is left to <code>on_key()</code> is what the table could not name -- a
+printable character.</p>
+<p><strong>The methods are split by feature into mixins</strong> (<code>navkit.widget.Mixin</code>),
+one module each beside this one -- <code>cursor</code>, <code>block</code>, <code>edits</code>,
+<code>search</code>, <code>painting</code> and the rest -- with the module-level helpers they
+share in <code>helpers</code>.  What stays here is the state, the keys, the file and
+<code>checks</code>/<code>refusal</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="fileeditor"><code>FileEditor</code><a class="anchor" href="#fileeditor" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FileEditor</span><span class="p">(</span><span class="n">Cursor</span><span class="p">,</span> <span class="n">Block</span><span class="p">,</span> <span class="n">Drawing</span><span class="p">,</span> <span class="n">Switches</span><span class="p">,</span> <span class="n">Edits</span><span class="p">,</span> <span class="n">LineFormat</span><span class="p">,</span> <span class="n">Mouse</span><span class="p">,</span> <span class="n">Search</span><span class="p">,</span> <span class="n">Painting</span><span class="p">,</span> <span class="n">Extending</span><span class="p">,</span> <span class="n">ContextMenuHost</span><span class="p">,</span> <span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p>The inside of an editor window: a text, its cursor, and the keys that edit it.</p>
+<p><strong>Methods from its mixins</strong> (each documented on the mixin's page):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Mixin</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="cursor.html#cursor_index"><code>_index()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The cursor as a string index, and the blanks it lies past the end.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_go"><code>_go()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Put the cursor on <em>pos</em>, a string index, and bring it into view.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_free"><code>_free</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Whether a movement may leave the cursor past a line's end: drawing lines and marking a column block need the cells there.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_move_to"><code>_move_to()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>A movement to <em>line</em>, <em>col</em>: the column held to the line's end unless <a href="cursor.html#cursor_free"><code>_free</code></a>.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_move_rows"><code>_move_rows()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Soft wrapped, Up/Down and the like: <em>count</em> rows on, aiming for the screen column the run of them started from, so a short row on the way does not lose it.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_move_vertically"><code>_move_vertically()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Up/Down and the like: to <em>line</em>, aiming for the column the run of them started from, so a short line on the way does not lose it.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_follow"><code>_follow()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Scroll so the cursor is on screen: DN's <code>ScrollTo</code>.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorsettle_modes"><code>settle_modes()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Soft wrap gives way to column blocks: a rectangle is columns of lines as written, and over wrapped rows it would be ragged pieces.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_rows"><code>_rows()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Line <em>number</em>'s rows, each its columns <code>(start, stop)</code>: the whole line, unwrapped.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_row_layout"><code>_row_layout()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Row <em>row</em> of line <em>number</em> as it is painted: its cells, their order when Hebrew or Arabic changes it -- each row ordered on its own, as the bidi algorithm orders after breaking lines -- how far in it sits (a right-to-left line's rows right-aligned), the line's column it starts at, and whether it is the line's last.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_locate"><code>_locate()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The row <em>col</em> of <em>line</em> is on, and the screen column it is painted at.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_column_at"><code>_column_at()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The column of <em>line</em> painted at screen column <em>x</em> on its row <em>row</em>.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_step_rows"><code>_step_rows()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The row <em>count</em> rows on from row <em>row</em> of <em>line</em> (back, when negative), held to the text's first and last rows.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_rows_from"><code>_rows_from()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>How many rows there are from row <em>row</em> of <em>line</em> to the text's end, counted no further than <em>limit</em>.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_row_offset"><code>_row_offset()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>How many rows below the view's first row <em>line</em>'s <em>row</em> is (above, negative), told exactly within the screen and as &quot;beyond&quot; outside it.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_follow_rows"><code>_follow_rows()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><a href="cursor.html#cursor_follow"><code>_follow()</code></a> soft wrapped: the cursor's row kept on screen, rows at a time, and never a sideways scroll.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_scroll_view"><code>_scroll_view()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The view <em>count</em> rows down (up, negative): lines unwrapped.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorvisible_rows"><code>visible_rows()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Each screen row's line and which of its rows it is, top first -- what <a href="#linegutter"><code>LineGutter</code></a> numbers (a line's first row alone).</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorcell_at"><code>cell_at()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The text's line and column painted at <em>x</em>, <em>y</em> of the area.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorcursor_cell"><code>cursor_cell()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Where the cursor is painted in the area -- off it, outside.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorlayout"><code>layout()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>A new size: the cursor kept on screen -- but not on the first, from nothing, which would undo a view put back (<code>EditWindow._put_place</code>) that the cursor is off: one scrolled with the wheel, which moves no cursor, and left so.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_moved"><code>_moved()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>A movement ends the typing run an undo would take back together.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_step_visually"><code>_step_visually()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Left (<em>step</em> -1) or Right (+1) by where the columns are painted, on a line Hebrew or Arabic reorders; False on any other line, which the column-by-column movement below serves as it always has.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_painted_here"><code>_painted_here()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>The cursor's line as cells, their painted order (None when the line reads as written), the cell of that order the cursor is on -- past the text, as many cells past it as the cursor's column is, to the left of a right-to-left line -- and how far in the line is painted.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_word_visually"><code>_word_visually()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Ctrl+Left (<em>step</em> -1) or Ctrl+Right (+1) by where words are painted, on a line Hebrew or Arabic reorders; False on any other line.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_move_left"><code>on_move_left()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>One column left; over a tab or a wide character, to its start.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_move_right"><code>on_move_right()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>One column right; at the line's end to the next line, or on past it while drawing lines or marking a column block.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_move_up"><code>on_move_up()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>One line up, the column kept; soft wrapped, one painted row.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_move_down"><code>on_move_down()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>One line down, the column kept; soft wrapped, one painted row.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_line_start"><code>on_line_start()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Home: the line's first column.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_line_end"><code>on_line_end()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmEnd</code>: after the last character that is not a blank.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_page_up"><code>on_page_up()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmPgUp</code>: the view and the cursor a screenful up.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_page_down"><code>on_page_down()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmPgDn</code>: the view and the cursor a screenful down, the view no further than leaves the last line at the bottom.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_screen_top"><code>on_screen_top()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmCtrlHome</code> (Ctrl+Home): the cursor to the view's top row, the column kept.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_screen_bottom"><code>on_screen_bottom()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmCtrlEnd</code> (Ctrl+End): the cursor to the view's bottom row, the column kept.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_text_start"><code>on_text_start()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Ctrl+PgUp: the first line, the column kept -- DN's scroll bar took <code>kbCtrlPgUp</code> and set <code>Min</code> alone (<code>VIEWS.PAS:2350</code>).</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_text_end"><code>on_text_end()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>Ctrl+PgDn: the last line, the column kept (<code>kbCtrlPgDn</code>, <code>Max</code>).</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_scroll_up"><code>on_scroll_up()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmScrollUp</code>: the view a line up; the cursor moves only to stay on it.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_scroll_down"><code>on_scroll_down()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmScrollDn</code>: the view a line down; the cursor moves only to stay on it.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_word_left"><code>_word_left()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>DN's <code>WordLeft</code>: to the start of this word or the one before.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursor_word_right"><code>_word_right()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td>DN's <code>WordRight</code>: to the start of the next word.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_word_left"><code>on_word_left()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmWordLeft</code>: to the start of this word or the one before (<a href="cursor.html#cursor_word_left"><code>_word_left()</code></a>); on a reordered right-to-left line, by where the words are painted.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursoron_word_right"><code>on_word_right()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>cmWordRight</code>: to the start of the next word (<a href="cursor.html#cursor_word_right"><code>_word_right()</code></a>); on a reordered right-to-left line, by where the words are painted.</td>
+</tr>
+<tr>
+<td><a href="cursor.html#cursorgo_to_line"><code>go_to_line()</code></a></td>
+<td><a href="cursor.html#cursor"><code>Cursor</code></a></td>
+<td><code>ScrollTo(Delta.X, I-1)</code>: line <em>number</em>, counted from 1, at the same column; past the end, the last line.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_mark_pos"><code>_mark_pos()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The cursor as a place a block can end at: past a line's end, its end.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_here"><code>_here()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The cursor as an end of the kind of block in force.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockmarked"><code>marked</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Whether a block is marked, shown or hidden.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockhas_block"><code>has_block</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>DN's <code>BlockVisible and ValidBlock</code>: a block marked and shown, to act on.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_set_block"><code>_set_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Mark from <em>anchor</em> to <em>here</em>; nothing, if the two enclose nothing.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockrectangle"><code>rectangle</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The column block as <code>(top, left, bottom, right)</code>: lines inclusive, columns end-exclusive.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_follow_edit"><code>_follow_edit()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>An edit made: the block's ends move with the text around them.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_rect_spans"><code>_rect_spans()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>What of line <em>number</em> is painted in columns <em>left</em> to <em>right</em> (end exclusive): the stretches of its text, in order, and how many columns of it there are.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_line_spans"><code>_line_spans()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The stretches of line <em>number</em> the block holds, as string indices, whatever its kind; None for a line outside it.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_painted_column"><code>_painted_column()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Where the character at <em>pos</em> is painted: a column block's corners are.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_column_pieces"><code>_column_pieces()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Each line's part of the column block, padded out to its width.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_block_runs"><code>_block_runs()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The stream block as the stretches of the text it holds, in order.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_block_raw"><code>_block_raw()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The stream block's text, in the file's own line breaks.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockblock_text"><code>block_text</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>What the block holds, its line breaks plain <code>\n</code>: what a copy hands out.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_take_block"><code>_take_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Delete the block inside an open group; the cursor to where it began.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_copy_block"><code>_copy_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Hand the block to the clipboard; a column block is remembered as one.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_ordered_ends"><code>_ordered_ends()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The block's start and end in the kind in force: places, or corner cells.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_mark_end"><code>_mark_end()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>^K B (<em>first</em>) or ^K K: one end of the block at the cursor.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_block_start"><code>on_block_start()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmBlockStart</code> (^K^B): the block's start at the cursor (<a href="block.html#block_mark_end"><code>_mark_end()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_block_end"><code>on_block_end()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmBlockEnd</code> (^K^K): the block's end at the cursor (<a href="block.html#block_mark_end"><code>_mark_end()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_hide_block"><code>on_hide_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmHideBlock</code>: <code>BlockVisible := not BlockVisible</code>.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_mark_word"><code>on_mark_word()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmMarkWord</code>: the word at the cursor marked as the block, whatever was marked before dropped.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_mark_line"><code>on_mark_line()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The cursor's line, its break included; as a column block, its width.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_move_block_start"><code>on_move_block_start()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmMoveBlockStart</code>: the cursor to the block's start (its corner, for a column block).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_move_block_end"><code>on_move_block_end()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmMoveBlockEnd</code>: the cursor to the block's end (its corner, for a column block).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_copy_block"><code>on_copy_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>^K C: the block's text again at the cursor, and the copy marked.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_move_block"><code>on_move_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>^K V: the block taken out and put in at the cursor, still marked.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_block_lines"><code>_block_lines()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The lines the block touches; a stream block ending at a line's start does not touch that line.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_indent_block"><code>on_indent_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>^K I (<code>IndentBlock</code>, <code>EDITOR.PAS:299</code>): a blank at column 0 of every line of the block, an empty one too, whatever kind of block it is; a column block's corners stay where they were, as DN put <code>Mark</code> back.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_painted_insert"><code>_painted_insert()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Where in line <em>number</em> <em>blanks</em> go so that they are painted at column <em>left</em>, what was painted there pushed along to the right; None on a line that reads as written (the column is the text's, as ever) or past its painted end.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_blank_at"><code>_blank_at()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Whether line <em>number</em> has a blank at column <em>left</em> that an unindent can take.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_text_column"><code>_text_column()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The text's column of what line <em>number</em> paints at column <em>painted</em>: a column block's left edge, for an unindent -- the cell left of it on a right-to-left line, where an indent put its blank (_painted_insert).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_unindent_block"><code>on_unindent_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>^K U (<code>UnIndentBlock</code>, <code>EDITOR.PAS:280</code>): column 0 out of every line of the block, whatever kind of block it is -- or nothing at all unless every line with text starts with a blank.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_word_span"><code>_word_span()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>ChangeBlockCase</code>'s widening (<code>EDITOR.PAS:741-752</code>): <em>i</em> back to its word's start when it stands in a word, <em>j</em> on to its word's end unless it is a line's start.</td>
+</tr>
+<tr>
+<td><a href="block.html#block_recase"><code>_recase()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The block's text through <em>change</em>, widened to whole words as <code>ChangeBlockCase</code> did: a stream block keeps the widened extent, a column block its corners (<code>ChangeVertBlockCase</code> put <code>Mark</code> back).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_sort_block"><code>on_sort_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>SortBlock</code> (<code>EDITOR.PAS</code>): the lines the column block spans, ordered by what stands in its columns.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_calc_block"><code>on_calc_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>CalcBlock</code> (<code>EDITOR.PAS</code>): the numbers in the column block's columns, added up and put on the clipboard (<code>cmPutInClipboard</code>), the text untouched -- the sum is pasted where it is wanted.</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_upcase_block"><code>on_upcase_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmUpcaseBlock</code>: the block's text in upper case (<a href="block.html#block_recase"><code>_recase()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_lowcase_block"><code>on_lowcase_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmLowcaseBlock</code>: the block's text in lower case (<a href="block.html#block_recase"><code>_recase()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_capitalize_block"><code>on_capitalize_block()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmCapitalizeBlock</code>: each word of the block capitalised (<a href="block.html#block_recase"><code>_recase()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#block_recase_here"><code>_recase_here()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>The case of the word at the cursor, or of the whole <em>line</em>: DN's <code>cmUpWord</code> ..</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_up_word"><code>on_up_word()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmUpWord</code>: the word at the cursor in upper case (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_low_word"><code>on_low_word()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmLowWord</code>: the word at the cursor in lower case (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_cap_word"><code>on_cap_word()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmCapWord</code>: the word at the cursor capitalised (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_up_string"><code>on_up_string()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmUpString</code>: the cursor's line in upper case (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_low_string"><code>on_low_string()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmLowString</code>: the cursor's line in lower case (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockon_cap_string"><code>on_cap_string()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td><code>cmCapString</code>: each word of the cursor's line capitalised (<a href="block.html#block_recase_here"><code>_recase_here()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="block.html#blockblock_indicator"><code>block_indicator()</code></a></td>
+<td><a href="block.html#block"><code>Block</code></a></td>
+<td>Where <code>(↔)</code>/<code>(↕)</code> stands in <a href="#fileeditorinfo_text"><code>info_text</code></a>, end exclusive: what a click switches -- <code>TInfoLine</code>'s ``Length(S)+7 ..</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingbracket_pair"><code>bracket_pair()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td>Where the bracket under the cursor is answered, or None.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingon_bracket_pair"><code>on_bracket_pair()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmBracketPair</code>: the cursor to the bracket's pair, if it has one.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingon_switch_draw_mode"><code>on_switch_draw_mode()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmSwitchDrawMode</code>: off, single, double, off; the pen lifted.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawing_run_key"><code>_run_key()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td>While drawing, the arrows (and ^E ^D ^X ^S) are <code>DrawLine</code>'s before any command they are bound to: a key table hands a command on without the Shift or Ctrl that decide here between drawing, erasing and moving.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawing_cell"><code>_cell()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td>The character in a cell, a blank past a line's end or outside the text.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawing_put"><code>_put()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><em>char</em> into a cell, the line padded out to it with blanks if short.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingdraw_line"><code>draw_line()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>DrawLine</code>: draw, erase or only move one cell <em>direction</em> (0 up, 1 right, 2 down, 3 left).</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingon_select_macro"><code>on_select_macro()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmSelectMacro</code>: <a href="drawing.html#drawingselect_macro"><code>select_macro()</code></a> started.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingselect_macro"><code>select_macro()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmSelectMacro</code>: this file's macros (<code>macros.ini</code>) in a box, and the one chosen played -- a departure, DN's was empty.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingon_place_marker"><code>on_place_marker()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmPlaceMarker</code>: the cursor's place, kept.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingon_goto_marker"><code>on_goto_marker()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><code>cmGotoMarker</code>: the cursor to a marker that is set, in the middle of the window (<code>Pos := Delta - Size div 2</code>, then <code>CenterScreen</code>).</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingmarkers_text"><code>markers_text()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td>The markers as the edit history keeps them: <code>line:col</code> nine times, empty where unset.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingrestore_markers"><code>restore_markers()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><a href="drawing.html#drawingmarkers_text"><code>markers_text()</code></a>'s form read back; anything unreadable is unset.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingblock_place"><code>block_place()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td>The block as the edit history keeps it, DN's <code>fBlockStart</code>/<code>fBlockEnd</code>: <code>line:col-line:col</code> for a stream block, <code>|</code> before a column block's two corners, empty for none.</td>
+</tr>
+<tr>
+<td><a href="drawing.html#drawingrestore_block_place"><code>restore_block_place()</code></a></td>
+<td><a href="drawing.html#drawing"><code>Drawing</code></a></td>
+<td><a href="drawing.html#drawingblock_place"><code>block_place()</code></a>'s form read back, and hidden again if it was.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switchesblock_file_text"><code>block_file_text()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>The block as ^K W writes it: DN's <code>BlockWrite</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switchesblock_lines"><code>block_lines()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>The block line by line, DN's <code>GetSelection</code>: a stream block's lines from its start to its end, a column block's columns of each line, unpadded.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switchesread_block"><code>read_block()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>^K R's text at the cursor: DN's <code>BlockRead</code>, which turned column blocks off (<code>VertBlock := Off</code>) and marked what it put in (<code>InsertBlock</code>).</td>
+</tr>
+<tr>
+<td><a href="switches.html#switches_insert_now"><code>_insert_now()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>The date or the time in <em>Country support</em>'s format (a custom date included; the time with its seconds, DN's <code>Time (H:M:S)</code>), inserted at the cursor, never typed over what is there even in overwrite, and the block left alone, as <code>InsertDateTime</code> left it.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_insert_date"><code>on_insert_date()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmInsertDate</code>: today's date inserted at the cursor (<a href="switches.html#switches_insert_now"><code>_insert_now()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_insert_time"><code>on_insert_time()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmInsertTime</code>: the time, with seconds, inserted at the cursor (<a href="switches.html#switches_insert_now"><code>_insert_now()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_indent"><code>on_switch_indent()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchIndent</code>: <code>AutoIndent := not AutoIndent</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_indent_on"><code>on_indent_on()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmIndentOn</code>: <code>AutoIndent := On</code> -- a macro's, set whatever it was.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_indent_off"><code>on_indent_off()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmIndentOff</code>: <code>AutoIndent := Off</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_back"><code>on_switch_back()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchBack</code>: <code>BackIndent := not BackIndent</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_hi_line"><code>on_switch_hi_line()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchHiLine</code>: <code>HiliteLine := not HiliteLine</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_hi_column"><code>on_switch_hi_column()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchHiColumn</code>: <code>HiliteColumn := not HiliteColumn</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_high_light"><code>on_switch_high_light()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchHighLight</code>: <code>HiLite := not HiLite</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_hidden_chars"><code>on_switch_hidden_chars()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>Editor &gt; Options &gt; <em>Show hidden characters</em>: a departure.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_soft_wrap"><code>on_switch_soft_wrap()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><em>Soft wrap</em> (not DN's): long lines on as many rows as they need, or back to one row a line and sideways scrolling.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_line_numbers"><code>on_switch_line_numbers()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><em>Line numbers</em> (not DN's): the gutter shown or hidden for this editor.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_tabs"><code>on_switch_tabs()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><em>Tab characters</em> (not DN's): <code>insert_tabs</code> switched for this editor.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_fill"><code>on_switch_fill()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchFill</code>: <code>OptimalFill := not OptimalFill</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_brackets"><code>on_switch_brackets()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchBrackets</code>: <code>AutoBrackets := not AutoBrackets</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_save"><code>on_switch_save()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchSave</code>: <code>AutoWrap := not AutoWrap</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_wrap"><code>on_switch_wrap()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchWrap</code>: <code>AutoJustify := not AutoJustify</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_block"><code>on_switch_block()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchBlock</code>: <code>VertBlock := not VertBlock</code>.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_clipboard_copy"><code>on_clipboard_copy()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmCopy</code>: the block put on the clipboard.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_clipboard_cut"><code>on_clipboard_cut()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmCut</code>: the block put on the clipboard and deleted.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_clear"><code>on_clear()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmClear</code>: the block deleted, the clipboard untouched.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_clipboard_paste"><code>on_clipboard_paste()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td>Ask for the clipboard; it arrives as a paste, which <a href="edits.html#editson_paste"><code>on_paste()</code></a> types.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_switch_insert"><code>on_switch_insert()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmSwitchIns</code> (Insert): insert and overwrite mode swapped.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_insert_on"><code>on_insert_on()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmInsertOn</code>: <code>InsertMode := On</code> -- a macro's, set whatever it was.</td>
+</tr>
+<tr>
+<td><a href="switches.html#switcheson_insert_off"><code>on_insert_off()</code></a></td>
+<td><a href="switches.html#switches"><code>Switches</code></a></td>
+<td><code>cmInsertOff</code>: <code>InsertMode := Off</code>.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_overwrites_blocks"><code>_overwrites_blocks()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>DN's <code>EdOpt and (ebfPbl + ebfObl) = ebfObl</code>: <em>Overwrite blocks</em> on and <em>Persistent blocks</em> off, the one pair under which an edit takes the block.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_cursor_in_block"><code>_cursor_in_block()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Whether the cursor stands in the shown block, either end included.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_takes_block"><code>_takes_block()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Whether an edit at the cursor replaces the block instead.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_block_off"><code>_block_off()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>BlockOff</code>: with <em>Persistent blocks</em> off the block goes; on, it stays.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_begin_typed"><code>_begin_typed()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>_begin()</code> what is typed or pasted: <code>InputChar</code>'s and <code>PasteBlock</code>'s <code>DeleteBlock</code> under <a href="edits.html#edits_overwrites_blocks"><code>_overwrites_blocks()</code></a>, then <code>BlockOff</code>.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_deleting_block"><code>_deleting_block()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Del's <code>DeleteBlock</code> under <a href="edits.html#edits_takes_block"><code>_takes_block()</code></a>: the block alone.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_pad"><code>_pad()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>The cursor as a place in the text, blanks written up to it first.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editstype_text"><code>type_text()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Characters typed at the cursor, inserted or over what is there.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_bracket_pair"><code>_bracket_pair()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>The pair <em>AutoBrackets</em> types for <em>text</em>, or None.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_wrap"><code>_wrap()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>SplitString</code>: the cursor's line split at the margin, an undo step of its own.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editsinsert_text"><code>insert_text()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>A paste: line breaks become the file's own, the cursor after what went in.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_insert_rectangle"><code>_insert_rectangle()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Each piece at the cursor's column, one line under another.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_put_rectangle"><code>_put_rectangle()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><a href="edits.html#edits_insert_rectangle"><code>_insert_rectangle()</code></a>'s edits, inside a group the caller opened.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_new_line"><code>on_new_line()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeEnter</code>.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_split_line"><code>_split_line()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeEnter</code>'s split at the cursor, inside a group the caller opened (see <a href="edits.html#editson_new_line"><code>on_new_line()</code></a>): the column the moved part's text starts in.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_duplicate_line"><code>on_duplicate_line()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmDuplicateLine</code>: <code>FileLines^.AtInsert(LastY+1, GetLine(LastY))</code>, one undo step.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_insert_line"><code>on_insert_line()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmInsLine</code>: <code>BlockOff</code>, then <code>MakeEnter</code> with the cursor put back.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_tab_key"><code>on_tab_key()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>DoTab</code>: blanks to under the next word of the line above (<a href="../../../lib/editor/columns.html#smart_tab"><code>smart_tab()</code></a>) -- or, on the first line or past the end of the one above, <code>MakeTab</code>'s next stop; over them, not in, in overwrite.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_overwrite_tab"><code>_overwrite_tab()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>InsertSpace</code> in overwrite: each column crossed inside the text made a blank -- a character crossed becomes as many blanks as it is wide, so the columns after it stay -- and past the end the cursor just goes on, nothing written, as DN's <code>Inc(LastX)</code> left it (the next character typed pads to it).</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_tab_stop"><code>_tab_stop()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>Where Tab takes the cursor: under the line above as <code>DoTab</code> reads it, else the next multiple of the tab size (<code>MakeTab</code>).</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_unindent"><code>_unindent()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeBack</code>'s <code>BackIndent</code>: back to the indent of a line above.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_back"><code>on_delete_back()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeBack</code>: the character before the cursor, or the line break.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_overwrite_back"><code>_overwrite_back()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeBack</code> in overwrite: at column 0 nothing -- no join -- and otherwise the character before the cursor made blanks as wide as it (<code>udReplaceChar</code>), the cursor a column left.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_char"><code>on_delete_char()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeDel</code>: the character under the cursor, or join the next line.</td>
+</tr>
+<tr>
+<td><a href="edits.html#edits_join_next"><code>_join_next()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>MakeDel</code> at a line's end: the next line joined on, blanks written up to the cursor first.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_word_left"><code>on_delete_word_left()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmDelWordLeft</code> (<code>MICROED.PAS:3160</code>): blanks, then the word before them, on this line alone.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_word_right"><code>on_delete_word_right()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmDelWordRight</code>: the word and the blanks after it, or the line break.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_line"><code>on_delete_line()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmDeleteLine</code> (DN's <code>DeleteLine</code>, <code>MICROED.PAS:2389</code>): the line and its break, the cursor to its start; the last line is only emptied.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_delete_to_end"><code>on_delete_to_end()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmDeltoEOLN</code> (^Q^Y): the cursor's line deleted from the cursor to its end, as one undo step.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_undo"><code>on_undo()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td><code>cmUndo</code>: the last edit taken back, the cursor where it was made.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_redo"><code>on_redo()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>The cursor where the group redone ended, as other editors leave it.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_select_all"><code>on_select_all()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>The whole text as the block -- a departure: DN's editor had no <em>Select all</em>, and the context menu offers it as every editor's does.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_key"><code>on_key()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>A printable key typed at the cursor (<a href="edits.html#editstype_text"><code>type_text()</code></a>), and told to the text's extensions (a language server's trigger); Esc puts away the Find bar while its matches are lit.</td>
+</tr>
+<tr>
+<td><a href="edits.html#editson_paste"><code>on_paste()</code></a></td>
+<td><a href="edits.html#edits"><code>Edits</code></a></td>
+<td>A bracketed paste inserted at the cursor (<a href="edits.html#editsinsert_text"><code>insert_text()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformaton_set_line_ending"><code>on_set_line_ending()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>Every line's ending made the one asked for, and new lines' too: one undo step, nothing done when the text has it already.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformaton_reopen_with_encoding"><code>on_reopen_with_encoding()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td><em>Reopen with encoding</em>: <a href="line_format.html#lineformatreopen_with_encoding"><code>reopen_with_encoding()</code></a> started with <em>event</em>'s encoding.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformaton_save_with_encoding"><code>on_save_with_encoding()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td><em>Save with encoding</em>: <a href="line_format.html#lineformatsave_with_encoding"><code>save_with_encoding()</code></a> started with <em>event</em>'s encoding.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformatreopen_with_encoding"><code>reopen_with_encoding()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>The text's bytes read again as <em>encoding</em>, on a thread: the file is not touched, so a changed text keeps its changes, and an unchanged one stays unchanged.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformatsave_with_encoding"><code>save_with_encoding()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>The text to be written in <em>encoding</em> from the next save on; one undo step.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformatnext_line_ending"><code>next_line_ending()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>What a left click on the line-ending marker makes the text: the next of LF, CRLF and CR after the one it has -- or, with more than one, the one most of its lines have (<code>Document.newline</code>).</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformatending_indicator"><code>ending_indicator()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>Where the line ending stands in <a href="#fileeditorformat_text"><code>format_text</code></a>, end exclusive.</td>
+</tr>
+<tr>
+<td><a href="line_format.html#lineformatencoding_indicator"><code>encoding_indicator()</code></a></td>
+<td><a href="line_format.html#lineformat"><code>LineFormat</code></a></td>
+<td>Where the encoding stands in <a href="#fileeditorformat_text"><code>format_text</code></a>, end exclusive.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mousecontext_menu"><code>context_menu()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The Editor menu's first group, the block's most used, and Save.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouseprepare_context"><code>prepare_context()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>A right click with a block marked keeps the block and the cursor, wherever it is -- on the block or off it -- so Cut, Copy and Clear act on the block (asked for: off it, it used to be dropped as a left click drops it, and the three were greyed).</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouseon_mouse_click"><code>on_mouse_click()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The wheel scrolls, the middle button pastes the primary selection, the right opens the context menu (a drag, DN's column ruler), and the left places the cursor and marks: Shift or Ctrl extends the block, a drag marks, a double-click marks a word.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_right_button"><code>_right_button()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The right button: a click is the context menu, a drag DN's column ruler.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouseunmounting"><code>unmounting()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>Puts the ruler away before the editor leaves the screen.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_point"><code>_point()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The cursor to the cell under <em>event</em>, held inside the text's rows.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_mark_lines"><code>_mark_lines()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>A Ctrl+drag: lines <em>first</em> to <em>last</em>, either way round, whole -- the break after the last included, as <code>LineMarking</code>'s release rounded it.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_copy_primary"><code>_copy_primary()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>A block marked by the mouse is the primary selection, as a drag elsewhere is.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouseon_double_click"><code>on_double_click()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The word under the pointer, marked: the run between two <code>BREAK_CHARS</code>.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_word_at"><code>_word_at()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>The word <em>at</em> lies in, <code>(start, stop)</code>; <em>at</em> twice when it is on none.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_dn_word"><code>_dn_word()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td><code>cmMarkWord</code>'s word (<code>MICROED.PAS:2933</code>), <code>(start, stop)</code>, or None.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_mark_word"><code>_mark_word()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td><code>cmMarkWord</code>: <a href="mouse.html#mouse_dn_word"><code>_dn_word()</code></a> marked, the cursor at its start; False on none.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_mark_span"><code>_mark_span()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>Mark from <em>start</em> to <em>stop</em>, as the kind of block in force.</td>
+</tr>
+<tr>
+<td><a href="mouse.html#mouse_mark_words_to"><code>_mark_words_to()</code></a></td>
+<td><a href="mouse.html#mouse"><code>Mouse</code></a></td>
+<td>A drag after a double-click: from the word it marked to the whole word under the pointer, the cursor on the end that moves.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchword_at_cursor"><code>word_at_cursor()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>StartSearch</code>'s first guess: the word the cursor is on, or nothing.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchsearch_seed"><code>search_seed()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>What the Find bar starts with, and the place it searches from: a block within one line, else the word at the cursor, either from its start; neither, nothing from the cursor.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchplace_cursor"><code>place_cursor()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The cursor put on <em>pos</em>, a place in the text, and brought into view.</td>
+</tr>
+<tr>
+<td><a href="search.html#search_search_bounds"><code>_search_bounds()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The part of line <em>number</em> the block covers, as indices -- <em>Selected text</em>: from its first stretch's start to its last's end; <a href="search.html#searchfind"><code>find()</code></a> passes over a match that is not wholly inside one stretch.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchfind"><code>find()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The next match of <em>data</em> from <em>at</em>: the whole text, or the block's part of it.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchshow_found"><code>show_found()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The cursor after the match -- before it, searching backward -- and the match lit (<code>SearchActive</code>) until the cursor or the text moves.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchfound_on_display"><code>found_on_display()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>SearchOnDisplay</code>: the match still lit, if the cursor and text are as it left them.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchreplacement"><code>replacement()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>What <em>found</em> is replaced by, a line break in it this text's own.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchreplace_found"><code>replace_found()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>One replacement, an undo step of its own as DN's <code>udReplace</code>; where it ends.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchreplace_all"><code>replace_all()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The Find bar's <em>All</em>: every match of <em>data</em> replaced, in one undo step (a departure: DN's <em>Change all</em> made each its own); how many.</td>
+</tr>
+<tr>
+<td><a href="search.html#search_window_marks"><code>_window_marks()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><a href="../../../lib/editor/search.html#window_matches"><code>search.window_matches()</code></a> for the lines on screen, kept until the text, the view or the query changes -- never the whole text a frame.</td>
+</tr>
+<tr>
+<td><a href="search.html#search_found_columns"><code>_found_columns()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td>The columns of line <em>number</em> the match lit covers -- a match reaching across lines (the Find bar's) on each of them, the break's cell too where it goes on past a line's end, as a stream block's does.</td>
+</tr>
+<tr>
+<td><a href="search.html#searchformat_block"><code>format_block()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>FormatBlock</code>: the stream block's whole lines as one paragraph, laid out between this editor's margins (<a href="../../../lib/editor/paragraph.html"><code>navigator.lib.editor.paragraph</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_f_justify"><code>on_f_justify()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmFJustify</code>: the block formatted as one justified paragraph (<a href="search.html#searchformat_block"><code>format_block()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_f_right"><code>on_f_right()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmFRight</code>: the block formatted as one paragraph flush right (<a href="search.html#searchformat_block"><code>format_block()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_f_left"><code>on_f_left()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmFLeft</code>: the block formatted as one paragraph flush left (<a href="search.html#searchformat_block"><code>format_block()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_f_center"><code>on_f_center()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmFCenter</code>: the block formatted as one centred paragraph (<a href="search.html#searchformat_block"><code>format_block()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchformat_line"><code>format_line()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmLJustify</code>/<code>cmLRight</code>/<code>cmLLeft</code>/<code>cmLCenter</code>: the cursor's line made the block, shown, and formatted as the block is (<code>EDITOR.PAS</code>: <code>Mark.A.X := 0; Mark.B.X := Length(GetLine(...)); BlockVisible := On; FormatBlock</code>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_l_justify"><code>on_l_justify()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmLJustify</code>: the cursor's line justified (<a href="search.html#searchformat_line"><code>format_line()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_l_right"><code>on_l_right()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmLRight</code>: the cursor's line flush right (<a href="search.html#searchformat_line"><code>format_line()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_l_left"><code>on_l_left()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmLLeft</code>: the cursor's line flush left (<a href="search.html#searchformat_line"><code>format_line()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="search.html#searchon_l_center"><code>on_l_center()</code></a></td>
+<td><a href="search.html#search"><code>Search</code></a></td>
+<td><code>cmLCenter</code>: the cursor's line centred (<a href="search.html#searchformat_line"><code>format_line()</code></a>).</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingplace_indicator"><code>place_indicator()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Where <code>line:column</code> stands in <a href="#fileeditorinfo_text"><code>info_text</code></a>, end exclusive: what a click asks <em>Goto Line</em> of -- <code>TInfoLine</code>'s <code>2 &lt; X &lt; Length(S)</code>.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingcode_indicator"><code>code_indicator()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Where <code>[nnn]</code> stands in <a href="#fileeditorinfo_text"><code>info_text</code></a>, end exclusive: what a click asks <em>ASCII Chart</em> of -- <code>TInfoLine</code>'s <code>Length(S) &lt; X &lt;= Length(S)+5</code>.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingstamp"><code>stamp()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>SmartPad's <code>InsertInfo</code>: <em>line</em> after the text's end, an empty line under it, and the cursor there.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingrehighlight"><code>rehighlight()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Forget every token and lex again at the next paint: a new text, a new name (Save as), or <code>highlight.ini</code> saved.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_follow_tokens"><code>_follow_tokens()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>An edit made: the tokens move with their text, and everything from the edited line on is to be lexed again.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_tokens"><code>_tokens()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The spans to paint lines up to <em>bottom</em> with, or None for plain text; lexing is asked for when they are not all known.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_lexed_text"><code>_lexed_text()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The thread's answer: the lines before any edit made meanwhile are taken.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingcursor_position"><code>cursor_position()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Where the terminal's cursor stands (<a href="cursor.html#cursorcursor_cell"><code>cursor_cell()</code></a>), or None when it is outside the area.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_laid"><code>_laid()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Line <em>number</em> as it is painted (<a href="helpers.html#_laid_line"><code>_laid_line()</code></a>): its cells, their reading order when Hebrew or Arabic in them changes it, and how far in its first painted cell sits -- right-aligned, a right-to-left line.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_visual_column"><code>_visual_column()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>Where the text's <em>column</em> on line <em>number</em> is painted, before scrolling.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_logical_column"><code>_logical_column()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The text's column painted at <em>x</em> (before scrolling) on line <em>number</em>: left of a right-to-left line, past its end; right of it, its start.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_block_picked"><code>_block_picked()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>For a block the cursor marked (<a href="#fileeditor_painted_block"><code>_painted_block</code></a>): the indices of line <em>number</em> it holds and whether it holds the line's break; None for any other block, or none.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_block_columns"><code>_block_columns()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The columns line <em>number</em> has in the block, end exclusive, or None.</td>
+</tr>
+<tr>
+<td><a href="painting.html#painting_painted_rows"><code>_painted_rows()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The rows on screen, top first: each <code>(line, cells, order, shift, base, last)</code> -- the line's number, the cells shown (<code>_laid_line</code>'s row), their painted order or None, how far in the first sits, the line's column the cells start at, and whether the row is the line's last, where what is past its text is painted.</td>
+</tr>
+<tr>
+<td><a href="painting.html#paintingrender"><code>render()</code></a></td>
+<td><a href="painting.html#painting"><code>Painting</code></a></td>
+<td>The text, the block and the match lit -- and, as DN's <code>Draw</code> had them, the cursor's line in <em>Current line</em> (a block or match on it in <em>Current line selected</em>) and its column on every row in <em>Current column</em>, laid last.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingmounted"><code>mounted()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>Gives the text its extensions (<a href="extending.html#extendingfollow_extensions"><code>follow_extensions()</code></a>) once the editor is on the desktop.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingfollow_extensions"><code>follow_extensions()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>Each registered extension made for the text or dropped from it, as its <code>wants</code> and the text's name now say.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingleave_extensions"><code>leave_extensions()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>This view leaves its text: the last view to leave it drops its extensions.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingextension"><code>extension()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The text's extension registered as <em>name</em>, or None.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingview_state"><code>view_state()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>What extension <em>name</em> keeps for this view (not its text, which the extension itself is for): <code>make()</code> the first time it is asked.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingmarks"><code>marks</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>What the text's extensions say about places in it now, in the text's order.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingmarks_on"><code>marks_on()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The marks that touch line <em>line</em>.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingmark_at"><code>mark_at()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The worst mark at index <em>index</em> of line <em>line</em>, or None.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingmark_text"><code>mark_text()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td><code>12:5 message (source)</code>: a mark as its tooltip says it.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingtooltip_at"><code>tooltip_at()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>At the cursor, the last text <a href="extending.html#extendingshow_beside"><code>show_beside()</code></a> put there; over a mark, what it says.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingshow_beside"><code>show_beside()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td><em>text</em> (a string, or <code>navkit.tooltip.Markup</code>) beside the cursor as its tooltip, until the cursor moves or the text changes.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingbeside_here"><code>beside_here()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>What <a href="extending.html#extendingshow_beside"><code>show_beside()</code></a> last put beside the cursor, while the cursor and the text are where it was put; else &quot;&quot;.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingsay"><code>say()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td><em>text</em> said in passing (a toast), the text keeping the keyboard.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingposition"><code>position()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>Where the cursor is, as a place in the text.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingcolumn_of"><code>column_of()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The screen column <em>pos</em> is drawn at on its line.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendinggo_to"><code>go_to()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The cursor to <em>pos</em>, held within the text -- and the keyboard here, unless <em>focus</em> is false.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingselection"><code>selection()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The stream block, start to end, while one is marked and shown; None otherwise (and for a column block).</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingcursor_screen"><code>cursor_screen()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The cursor's cell on the screen: where a box beside it goes.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingreplace"><code>replace()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>Each <code>(start, end, text)</code> in <em>edits</em> made -- every place read against the text as it stands now -- as one undo step: from the last back, two at one place in the order given, each text's line breaks made the file's own.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingeditor_for"><code>editor_for()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>The editor on <em>path</em>: this one, one already open (brought to the front), or one opened now; None when it cannot be -- said.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingopen_editors"><code>open_editors()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>This editor and every other on the desktop.</td>
+</tr>
+<tr>
+<td><a href="extending.html#extendingbring_forward"><code>bring_forward()</code></a></td>
+<td><a href="extending.html#extending"><code>Extending</code></a></td>
+<td>This editor's window to the front, and the keyboard here.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="fileeditormirrors"><code>FileEditor.mirrors</code><a class="anchor" href="#fileeditormirrors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mirrors</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Kept left to right on a right-to-left screen (<code>Widget.mirrors</code>):
+the file's own text, edited left to right.</p>
+<h4 id="fileeditorparts"><code>FileEditor.parts</code><a class="anchor" href="#fileeditorparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'selected'</span><span class="p">,</span> <span class="s1">'token'</span><span class="p">,</span> <span class="s1">'current_line'</span><span class="p">,</span> <span class="s1">'current_line_selected'</span><span class="p">,</span> <span class="s1">'current_colum...</span>
+</code></pre>
+<p><code>CFileEditor</code>'s ten colours, by what they paint.  Its comments,
+symbols, strings and numbers -- and comments on the current line --
+are all <code>token</code>, told apart by the token's classes and the
+<code>current_line</code> state (<a href="../../../lib/highlight/index.html"><code>navigator.lib.highlight</code></a>).</p>
+<h4 id="fileeditorkeys"><code>FileEditor.keys</code><a class="anchor" href="#fileeditorkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'left'</span><span class="p">:</span> <span class="n">MoveLeft</span><span class="p">,</span> <span class="s1">'shift+left'</span><span class="p">:</span> <span class="n">MoveLeft</span><span class="p">(</span><span class="n">extend</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="s1">'right'</span><span class="p">:</span> <span class="n">MoveRight</span><span class="p">,</span> <span class="s1">'...</span>
+</code></pre>
+<p><code>EDITOR COMMANDS</code>, the keys that need no second one.  A binding with
+Shift is the same movement dragging a block along.</p>
+<p><strong>A departure, asked for:</strong> DN's table was WordStar's as much as Turbo
+Vision's -- the Ctrl+E/S/D/X diamond, Ctrl+A/F words, Ctrl+R/C pages,
+Ctrl+W/Z scrolling, Ctrl+G and Ctrl+T deleting, and the two-key Ctrl+K,
+Ctrl+Q and Ctrl+B commands.  Those keys are the ones every editor since
+uses to save, find and undo, so they are not bound by default; the
+shipped <code>keybindings_wordstar.ini</code> (and <code>keybindings_dn151.ini</code>, DN's
+own to the key) puts them back, from Options &gt; Configuration &gt; Key
+bindings &gt; Load.  <a href="helpers.html#wordstar"><code>WORDSTAR</code></a> keeps those keys as DN had them.</p>
+<h4 id="fileeditorkeyless_commands"><code>FileEditor.keyless_commands</code><a class="anchor" href="#fileeditorkeyless_commands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keyless_commands</span> <span class="o">=</span> <span class="p">(</span><span class="o">*</span><span class="n">WORDSTAR</span><span class="o">.</span><span class="n">values</span><span class="p">(),</span> <span class="n">LJustify</span><span class="p">,</span> <span class="n">LRight</span><span class="p">,</span> <span class="n">LLeft</span><span class="p">,</span> <span class="n">LCenter</span><span class="p">)</span>
+</code></pre>
+<p>Every command <a href="helpers.html#wordstar"><code>WORDSTAR</code></a> binds, those no key above reaches among
+them, listed so Key bindings -- and the WordStar presets -- can still
+bind them, under the names they had (<code>unindent_block</code> beside
+<code>unindent_block_stop</code>).  Most are on the Editor menu as well.
+DN's <code>cmL*</code> had no key in any table, only its macros' names: listed so
+Key bindings offers them, bound by no preset.</p>
+<h4 id="fileeditoredits_text"><code>FileEditor.edits_text</code><a class="anchor" href="#fileeditoredits_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">edits_text</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>What typing reaches: the command line's Enter, Home, End and Tab step
+aside while this holds the keyboard.  See <code>Shell.enables</code>.</p>
+<h4 id="fileeditorpath"><code>FileEditor.path</code><a class="anchor" href="#fileeditorpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The file, or None for a text never saved.</p>
+<h4 id="fileeditorrevision"><code>FileEditor.revision</code><a class="anchor" href="#fileeditorrevision" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">revision</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>One counter standing for the whole text.</p>
+<h4 id="fileeditorhighlight_query"><code>FileEditor.highlight_query</code><a class="anchor" href="#fileeditorhighlight_query" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">highlight_query</span><span class="p">:</span> <span class="n">SearchData</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>What the Find bar searches for, every match of it on screen painted as
+<code>FileEditor::match</code> -- the one found as <code>::selected</code> -- or None.  A
+departure, with the bar.  Replaced, never changed in place.</p>
+<h4 id="fileeditorline"><code>FileEditor.line</code><a class="anchor" href="#fileeditorline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The cursor: a line, and a column on screen.</p>
+<h4 id="fileeditorcol"><code>FileEditor.col</code><a class="anchor" href="#fileeditorcol" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">col</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileeditortop"><code>FileEditor.top</code><a class="anchor" href="#fileeditortop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">top</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>The first line and column shown.</p>
+<h4 id="fileeditorleft"><code>FileEditor.left</code><a class="anchor" href="#fileeditorleft" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">left</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileeditoroverwrite"><code>FileEditor.overwrite</code><a class="anchor" href="#fileeditoroverwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Overwrite rather than insert: the <code>:overwrite</code> state, which gives the
+caret DN's <code>BlockCursor</code>.</p>
+<h4 id="fileeditorvertical_blocks"><code>FileEditor.vertical_blocks</code><a class="anchor" href="#fileeditorvertical_blocks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">vertical_blocks</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Column blocks rather than stream ones: DN's <code>VertBlock</code>.</p>
+<h4 id="fileeditorautowrap"><code>FileEditor.autowrap</code><a class="anchor" href="#fileeditorautowrap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">autowrap</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>AutoWrap</code>: a line typed past the right margin wraps; <code>AutoJustify</code>:
+the line it leaves is widened to the margin.  Seeded from the Editor
+setup, switched for this editor alone from Editor &gt; Options.</p>
+<h4 id="fileeditorjustify_on_wrap"><code>FileEditor.justify_on_wrap</code><a class="anchor" href="#fileeditorjustify_on_wrap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">justify_on_wrap</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileeditorauto_brackets"><code>FileEditor.auto_brackets</code><a class="anchor" href="#fileeditorauto_brackets" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">auto_brackets</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>AutoBrackets</code>: an opening bracket typed with its partner after it.</p>
+<h4 id="fileeditoroptimal_fill"><code>FileEditor.optimal_fill</code><a class="anchor" href="#fileeditoroptimal_fill" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">optimal_fill</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>OptimalFill</code>: runs of blanks written to the file as tabs where they
+end on a tab stop (<code>columns.optimal_fill</code>); the text here keeps its
+blanks.  Seeded from the Editor setup, switched by Editor &gt; Options.</p>
+<h4 id="fileeditorhighlight_line"><code>FileEditor.highlight_line</code><a class="anchor" href="#fileeditorhighlight_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">highlight_line</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>HiliteLine</code>: the cursor's line in <em>Current line</em>; <code>HiliteColumn</code>:
+its column, on every row, in <em>Current column</em>.  Seeded from the Editor
+setup, switched by Editor &gt; Options.</p>
+<h4 id="fileeditorhighlight_column"><code>FileEditor.highlight_column</code><a class="anchor" href="#fileeditorhighlight_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">highlight_column</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileeditorsyntax_highlight"><code>FileEditor.syntax_highlight</code><a class="anchor" href="#fileeditorsyntax_highlight" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">syntax_highlight</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p><code>HiLite</code>: the text coloured by syntax (<a href="../../../lib/highlight/index.html"><code>navigator.lib.highlight</code></a>).
+Seeded from the setting, switched by Editor &gt; Options.</p>
+<h4 id="fileeditorfile_type"><code>FileEditor.file_type</code><a class="anchor" href="#fileeditorfile_type" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">file_type</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+</code></pre>
+<p><em>File type</em>: the lexer chosen from the menu, <code>none</code>, or empty for
+<code>highlight.ini</code>'s choice (<a href="../../../lib/highlight/index.html#lexer_for"><code>navigator.lib.highlight.lexer_for()</code></a>).</p>
+<h4 id="fileeditorauto_indent"><code>FileEditor.auto_indent</code><a class="anchor" href="#fileeditorauto_indent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">auto_indent</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p><code>AutoIndent</code>: Enter indents the new line; <code>BackIndent</code>: Backspace on
+a line's first character goes back to an indent above.  Seeded from the
+Editor setup, switched for this editor alone from Editor &gt; Options.</p>
+<h4 id="fileeditorback_indent"><code>FileEditor.back_indent</code><a class="anchor" href="#fileeditorback_indent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">back_indent</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<h4 id="fileeditorinsert_tabs"><code>FileEditor.insert_tabs</code><a class="anchor" href="#fileeditorinsert_tabs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">insert_tabs</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><em>Tab characters</em> (not DN's): Tab, Backspace's unindent and a stream
+block's Tab write tab characters to each stop, then blanks
+(<a href="../../../lib/editor/columns.html#fill"><code>fill()</code></a>).  Seeded from
+<code>[editor] insert_tabs</code>, set per file by <code>highlight.ini</code>, switched by
+Editor &gt; Options.</p>
+<h4 id="fileeditorline_numbers"><code>FileEditor.line_numbers</code><a class="anchor" href="#fileeditorline_numbers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line_numbers</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><em>Line numbers</em> (not DN's): the window shows a <a href="#linegutter"><code>LineGutter</code></a>
+beside this editor.  Seeded from <code>[editor] line_numbers</code>, set per file
+by <code>highlight.ini</code>, switched by Editor &gt; Options.</p>
+<h4 id="fileeditorsoft_wrap"><code>FileEditor.soft_wrap</code><a class="anchor" href="#fileeditorsoft_wrap" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">soft_wrap</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><em>Soft wrap</em> (not DN's, whose <em>Auto wrap</em> put real breaks in the text):
+a line too wide for the area is shown on as many rows as it needs, the
+text unchanged (<a href="../../../lib/editor/softwrap.html"><code>navigator.lib.editor.softwrap</code></a>).  No sideways
+scrolling meanwhile, and never with column blocks.  Seeded from
+<code>[editor] soft_wrap</code>, set per file by <code>highlight.ini</code>, switched by
+Editor &gt; Options.</p>
+<h4 id="fileeditortop_row"><code>FileEditor.top_row</code><a class="anchor" href="#fileeditortop_row" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">top_row</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Soft wrapped, which of line <a href="#fileeditortop"><code>top</code></a>'s rows is the first on screen.</p>
+<h4 id="fileeditormarks_seen"><code>FileEditor.marks_seen</code><a class="anchor" href="#fileeditormarks_seen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">marks_seen</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p>Bumped each time an extension of the text (not DN's,
+<a href="../../../lib/editor/extensions.html"><code>navigator.lib.editor.extensions</code></a>) says what it shows changed --
+its marks, mostly: what repaints the views of the text.</p>
+<h4 id="fileeditorshow_hidden"><code>FileEditor.show_hidden</code><a class="anchor" href="#fileeditorshow_hidden" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p>Spaces, tabs and each line's ending drawn faintly (<a href="../../../lib/viewer/index.html#hidden_marks"><code>HIDDEN_MARKS</code></a>):
+a departure, DN had no such option.  Seeded from <code>[editor] show_hidden</code>.</p>
+<h4 id="fileeditorlexer_name"><code>FileEditor.lexer_name</code><a class="anchor" href="#fileeditorlexer_name" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">lexer_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The name of the lexer colouring the text, &quot;&quot; for none, None until the
+lexing thread has said: what the option strip shows as the file type.</p>
+<h4 id="fileeditordraw_mode"><code>FileEditor.draw_mode</code><a class="anchor" href="#fileeditordraw_mode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">draw_mode</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</code></pre>
+<p><code>DrawMode</code>: 0 off, 1 single lines, 2 double.  While on, the arrows
+draw (with Shift), erase (with Ctrl) or only move (<code>_draw_key()</code>).</p>
+<h4 id="fileeditorblock"><code>FileEditor.block</code><a class="anchor" href="#fileeditorblock" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">block</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The marked stream block, its start before its end, or None: from one
+place in the text to another.  It stays when the cursor moves, as
+DN's <em>Persistent blocks</em> kept it, and follows the edits made around it
+(<a href="block.html#block_follow_edit"><code>_follow_edit()</code></a>).</p>
+<h4 id="fileeditor_painted_block"><code>FileEditor._painted_block</code><a class="anchor" href="#fileeditor_painted_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_painted_block</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="#fileeditorblock"><code>block</code></a> while it is the one the cursor marked (Shift+movement, a
+drag, ^K B and ^K K), the very tuple: its ends are then read as painted
+cells and it holds what lies between them on screen, which on a line
+Hebrew or Arabic reorders is not one stretch of the text
+(<a href="block.html#block_block_runs"><code>_block_runs()</code></a>).  A block a command puts in -- ^K C's copy, ^K R's
+read -- is the stretch it is.  A departure: DN knew no reordered line.</p>
+<h4 id="fileeditor_runs_cache"><code>FileEditor._runs_cache</code><a class="anchor" href="#fileeditor_runs_cache" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">_runs_cache</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Pos</span><span class="p">,</span> <span class="n">Pos</span><span class="p">]]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p><a href="block.html#block_block_runs"><code>_block_runs()</code></a>'s last answer and what it was for.</p>
+<h4 id="fileeditorcolumn_block"><code>FileEditor.column_block</code><a class="anchor" href="#fileeditorcolumn_block" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">column_block</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The marked column block, or None: two opposite corners as screen
+cells <code>(line, col)</code>, the one marking started from first.  Columns,
+not string indices, because a rectangle runs past short lines' ends
+and across tabs; <a href="block.html#blockrectangle"><code>rectangle</code></a> is what it covers.  Only one of the
+two blocks is ever marked, the one <a href="#fileeditorvertical_blocks"><code>vertical_blocks</code></a> says.</p>
+<h4 id="fileeditorblock_hidden"><code>FileEditor.block_hidden</code><a class="anchor" href="#fileeditorblock_hidden" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">block_hidden</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>not BlockVisible</code>: the block marked but hidden by ^K H / Alt+H.  It is
+neither painted nor acted on, follows the edits all the same, and shows
+again at a second ^K H or as soon as anything marks.</p>
+<h4 id="fileeditorruler"><code>FileEditor.ruler</code><a class="anchor" href="#fileeditorruler" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">ruler</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<p><code>RulerVisible</code>: DN's column ruler, shown on the cursor's row while
+the right button drags (<a href="mouse.html#mouse_right_button"><code>_right_button()</code></a>).</p>
+<h4 id="fileeditormask_keys"><code>FileEditor.MASK_KEYS</code><a class="anchor" href="#fileeditormask_keys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">MASK_KEYS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'syntax_highlight'</span><span class="p">:</span> <span class="s1">'syntax_highlight'</span><span class="p">,</span> <span class="s1">'auto_indent'</span><span class="p">:</span> <span class="s1">'auto_indent'</span><span class="p">,</span> <span class="s1">'auto_...</span>
+</code></pre>
+<p><code>highlight.ini</code>'s key for each editor attribute it may set
+(<a href="../../../lib/highlight/index.html#editor_keys"><code>navigator.lib.highlight.EDITOR_KEYS</code></a>), the margins aside.</p>
+<h4 id="fileeditorview_state"><code>FileEditor.VIEW_STATE</code><a class="anchor" href="#fileeditorview_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">VIEW_STATE</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'path'</span><span class="p">,</span> <span class="s1">'tab_size'</span><span class="p">,</span> <span class="s1">'margins'</span><span class="p">,</span> <span class="s1">'forced_ending'</span><span class="p">,</span> <span class="s1">'file_type'</span><span class="p">,</span> <span class="s1">'overwrite'</span><span class="p">,</span> <span class="s1">'v...</span>
+</code></pre>
+<p>What a new view takes over from the one it is opened from, besides the
+text: where it is, and every mode.</p>
+<h4 id="fileeditorparked_state"><code>FileEditor.PARKED_STATE</code><a class="anchor" href="#fileeditorparked_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">PARKED_STATE</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'line'</span><span class="p">,</span> <span class="s1">'col'</span><span class="p">,</span> <span class="s1">'top'</span><span class="p">,</span> <span class="s1">'top_row'</span><span class="p">,</span> <span class="s1">'left'</span><span class="p">,</span> <span class="s1">'block'</span><span class="p">,</span> <span class="s1">'column_block'</span><span class="p">,</span> <span class="s1">'block_hid...</span>
+</code></pre>
+<p>What <a href="#fileeditorpark"><code>park()</code></a> keeps of a text besides <a href="#fileeditorview_state"><code>VIEW_STATE</code></a>: where the
+cursor and the view are, the block and the markers.</p>
+<h4 id="fileeditor__init__"><code>FileEditor.__init__()</code><a class="anchor" href="#fileeditor__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="fileeditoropen"><code>FileEditor.open()</code><a class="anchor" href="#fileeditoropen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">new</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Edit <em>path</em> from its start.  Raises <code>OSError</code> if it cannot be read.</p>
+<p>With <em>new</em>, a file that does not exist is an empty text that saving
+will create -- Shift+F4's <em>Edit new file</em>.  A text with no line break
+to follow, new or not, breaks lines as the Editor setup's <em>Line
+divisor</em> says.</p>
+<h4 id="fileeditoruse_document"><code>FileEditor.use_document()</code><a class="anchor" href="#fileeditoruse_document" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">use_document</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">document</span><span class="p">:</span> <span class="n">Document</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Edit <em>document</em>, already read from <em>path</em>, from its start.</p>
+<p>What <a href="#fileeditoropen"><code>open()</code></a> does once the file is read -- for a caller that read
+it on a thread (<code>navigator.widgets.editor.loading</code>).  DN's
+<code>LoadFile</code> (<code>MICROED.PAS:1197</code>): insert mode, line drawing off and
+the pen lifted, whatever the text before had (<code>InsertMode := On</code>,
+<code>DrawMode := 0</code>, <code>LastDir := -1</code>).</p>
+<h4 id="fileeditorapply_defaults"><code>FileEditor.apply_defaults()</code><a class="anchor" href="#fileeditorapply_defaults" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply_defaults</span><span class="p">(</span><span class="n">document</span><span class="p">:</span> <span class="n">Document</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>InitHighLight</code> at the end of <code>LoadFile</code>: what <code>highlight.ini</code>'s
+masks say for this file (<code>document.defaults</code>, read with it) over
+what the editor has.  A key they do not name keeps its value, as DN's
+did; the edit history, restored after, wins over both.</p>
+<p><code>line_ending</code> is DN's <code>ForcedCRLF</code>, reset on every load: every line
+is <em>written</em> with it (<a href="#fileeditorsnapshot"><code>snapshot()</code></a>), and new lines take it, but the
+text is not changed by opening it.</p>
+<h4 id="fileeditorlock_file"><code>FileEditor.lock_file()</code><a class="anchor" href="#fileeditorlock_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lock_file</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>LockFile</code>: hold <a href="#fileeditorpath"><code>path</code></a> against other programs, if the
+Editor setup's <em>Lock edited files</em> says so -- read now, as DN read
+<code>EditorDefaults</code> each time.  Whatever was held before is let go.</p>
+<h4 id="fileeditorunlock_file"><code>FileEditor.unlock_file()</code><a class="anchor" href="#fileeditorunlock_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unlock_file</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>UnLockFile</code>: let other programs at the file again.</p>
+<h4 id="fileeditor_leave_buffer"><code>FileEditor._leave_buffer()</code><a class="anchor" href="#fileeditor_leave_buffer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leave_buffer</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Stop showing the text this editor shows: its other views, if it has
+any, keep it.</p>
+<h4 id="fileeditorsiblings"><code>FileEditor.siblings()</code><a class="anchor" href="#fileeditorsiblings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">siblings</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">FileEditor</span><span class="p">]</span>
+</code></pre>
+<p>The other editors showing this text (Window &gt; <em>New view</em>).</p>
+<h4 id="fileeditor_edit_here"><code>FileEditor._edit_here()</code><a class="anchor" href="#fileeditor_edit_here" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_edit_here</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>About to edit: this view is the one editing, and every other view's
+cursor is taken as a place in the text before anything changes -- the
+edits are heard after they are made, when its column no longer says
+where it was (<a href="block.html#block_follow_edit"><code>_follow_edit()</code></a>).</p>
+<h4 id="fileeditorshare"><code>FileEditor.share()</code><a class="anchor" href="#fileeditorshare" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">share</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">FileEditor</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Window &gt; <em>New view</em> (not DN's): show <em>source</em>'s text -- its buffer,
+so one undo history and one save -- from where <em>source</em> is, with its
+modes, and a cursor, a block and markers of its own from here on.</p>
+<h4 id="fileeditorpark"><code>FileEditor.park()</code><a class="anchor" href="#fileeditorpark" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">park</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span>
+</code></pre>
+<p>Stop showing this text without letting it go: a project's tab
+switched away from (the projects plugin's <code>ProjectWindow</code>, a departure).</p>
+<p>Answers everything <a href="#fileeditorresume"><code>resume()</code></a> needs to show it again as it was --
+the buffer (so its undo and save point), the view's state and modes,
+the markers and the file lock, which stays held while the tab is open.</p>
+<h4 id="fileeditorresume"><code>FileEditor.resume()</code><a class="anchor" href="#fileeditorresume" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resume</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Show a text <a href="#fileeditorpark"><code>park()</code></a> put away, exactly as it was then.</p>
+<h4 id="fileeditorsave"><code>FileEditor.save()</code><a class="anchor" href="#fileeditorsave" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">save</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Write the text to <a href="#fileeditorpath"><code>path</code></a>, here and now.  Raises <code>OSError</code>.</p>
+<p>The window writes on a thread instead (<code>EditWindow._write</code>), through
+<a href="#fileeditorsnapshot"><code>snapshot()</code></a> and <a href="#fileeditorsaved"><code>saved()</code></a>.</p>
+<h4 id="fileeditorsnapshot"><code>FileEditor.snapshot()</code><a class="anchor" href="#fileeditorsnapshot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">snapshot</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">object</span><span class="p">]</span>
+</code></pre>
+<p>The text as it is now, for a thread to write: lines, endings, and
+the point <a href="#fileeditorsaved"><code>saved()</code></a> is to be given once it is written.</p>
+<p>Copies of the two lists, which edits change in place; the strings in
+them never change, so the copies are the text whatever is typed next.</p>
+<h4 id="fileeditorfilled"><code>FileEditor.filled()</code><a class="anchor" href="#fileeditorfilled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">filled</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>lines</em> as they are written: through <code>CompressString</code> with <em>Optimal fill</em>
+on, a copy as they stand without.</p>
+<h4 id="fileeditorsaved"><code>FileEditor.saved()</code><a class="anchor" href="#fileeditorsaved" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">saved</span><span class="p">(</span><span class="n">point</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The text as <a href="#fileeditorsnapshot"><code>snapshot()</code></a> took it is on disk now -- in every view of it.</p>
+<h4 id="fileeditormodified"><code>FileEditor.modified</code><a class="anchor" href="#fileeditormodified" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">modified</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the text differs from what was last read or saved.</p>
+<h4 id="fileeditordocument"><code>FileEditor.document</code><a class="anchor" href="#fileeditordocument" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">document</span><span class="p">:</span> <span class="n">Document</span>
+</code></pre>
+<p>The edited <code>Document</code>, the buffer's.</p>
+<h4 id="fileeditorline_count"><code>FileEditor.line_count</code><a class="anchor" href="#fileeditorline_count" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">line_count</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>The number of lines in the text.</p>
+<h4 id="fileeditoroverflows"><code>FileEditor.overflows</code><a class="anchor" href="#fileeditoroverflows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether there are more lines than the area shows, or it is scrolled
+down from the first: what shows the right frame's bar.</p>
+<h4 id="fileeditorrow_span"><code>FileEditor.row_span</code><a class="anchor" href="#fileeditorrow_span" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">row_span</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many columns the widest line on screen takes -- or the cursor's
+column, past a line's end -- what the bottom bar's range is.</p>
+<h4 id="fileeditoroverflows_across"><code>FileEditor.overflows_across</code><a class="anchor" href="#fileeditoroverflows_across" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">overflows_across</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a line on screen is wider than the area, or it is scrolled
+sideways: what shows the bottom frame's bar.</p>
+<h4 id="fileeditorrefusal"><code>FileEditor.refusal()</code><a class="anchor" href="#fileeditorrefusal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrefusal"><code>Widget.refusal</code></a>:</em></p>
+<p>Why this widget will not run <em>command</em> now, translated -- <code>&quot;&quot;</code>
+when it will.  <a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> is <code>not refusal(...)</code>, so a widget
+overriding this rather than <a href="../../../../navkit/widget.html#widgetenables"><code>enables()</code></a> cannot grey a command out
+without saying why: a greyed menu item, key bar button or option shows
+the reason as its tooltip (<a href="../../../../navkit/commands.html#disabled_reason"><code>navkit.commands.disabled_reason()</code></a>).</p>
+<p>A command given to the class from outside
+(<a href="../../../../navkit/commands.html#extend_class"><code>navkit.commands.extend_class()</code></a>) answers with its own refusal
+here, for an override that ends in <code>super().refusal(command)</code>.</p>
+<h4 id="fileeditorchecks"><code>FileEditor.checks()</code><a class="anchor" href="#fileeditorchecks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">checks</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Editor &gt; Options ticks <em>Vertical blocks</em>, <em>Auto wrap</em>, <em>Justify on wrap</em> and
+<em>AutoBrackets</em> while they are on (<code>SetM</code>).</p>
+<h4 id="fileeditorformat_text"><code>FileEditor.format_text</code><a class="anchor" href="#fileeditorformat_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">format_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The bottom frame's markers: the line ending and the encoding,
+<code>[LF]═[UTF-8]</code>, bracketed as the option strip's items are, a frame
+cell between -- a departure, asked for (<code>FormatMarks</code>).</p>
+<h4 id="fileeditorinfo_text"><code>FileEditor.info_text</code><a class="anchor" href="#fileeditorinfo_text" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">info_text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>TInfoLine</code>: modified mark, line:column, the code under the cursor, block mode, a pending chord.</p>
+<p><code>☼══12:34 [065] (↔)</code>.  The code is the character's own number, which
+was a byte in DN and is a code point here -- three digits until it
+needs more -- and a byte that was not UTF-8 gives the byte.</p>
+<h3 id="linegutter"><code>LineGutter</code><a class="anchor" href="#linegutter" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LineGutter</span><span class="p">(</span><span class="n">Widget</span><span class="p">)</span>
+</code></pre>
+<p><em>Line numbers</em> (not DN's, which numbered no lines): each row's line
+number beside the editor's text, the cursor's in <code>::current</code>.</p>
+<p>A widget of its own beside <a href="#fileeditor"><code>FileEditor</code></a>, which the window narrows
+by its width, so nothing inside the editor learns of an offset.  It keeps
+the default <code>mirrors</code>: on a right-to-left screen it lands on the right
+of the text, where its right-aligned lines start, its blank against them
+and its digits still read left to right.  A click on a number takes the
+cursor to that line's start.  Soft wrapped, a line's first row alone is
+numbered (<a href="cursor.html#cursorvisible_rows"><code>FileEditor.visible_rows()</code></a>), the rows it runs on blank.</p>
+<h4 id="linegutterparts"><code>LineGutter.parts</code><a class="anchor" href="#linegutterparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'current'</span><span class="p">,</span> <span class="s1">'error'</span><span class="p">,</span> <span class="s1">'warning'</span><span class="p">,</span> <span class="s1">'note'</span><span class="p">)</span>
+</code></pre>
+<p><code>current</code> the cursor's line; <code>error</code>, <code>warning</code> and <code>note</code> the
+worst of the text's marks on a line (not DN's: an extension's -- the
+language server's problems), in the blank before the text.</p>
+<h4 id="lineguttertarget"><code>LineGutter.target</code><a class="anchor" href="#lineguttertarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">target</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+</code></pre>
+<p>The editor whose lines are numbered.  Not <code>editor</code>: in the window's
+markup that name is the editor's id, and binding it to itself cycles.</p>
+<h4 id="linegutterrender"><code>LineGutter.render()</code><a class="anchor" href="#linegutterrender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="linegutteron_mouse_click"><code>LineGutter.on_mouse_click()</code><a class="anchor" href="#linegutteron_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h3 id="infoline"><code>InfoLine</code><a class="anchor" href="#infoline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">InfoLine</span><span class="p">(</span><span class="n">StaticText</span><span class="p">)</span>
+</code></pre>
+<p><code>TInfoLine</code>: the editor's line over the bottom frame, and what a click on it asks.</p>
+<p>DN gave it three places to click: the line and column (<code>cmGotoLineNumber</code>),
+the character's code (<code>cmSpecChar</code>, <em>ASCII Chart</em>) and the block indicator
+(<code>cmSwitchBlock</code>).  A press anywhere on the line is the line's, as
+<code>ClearEvent</code> made it, so it never reaches the frame beneath.</p>
+<p>A departure: under <em>Vertical blocks</em> the block indicator <code>(↕)</code> is painted
+as <code>InfoLine::column_block</code> (reversed), since the mode is kept per file and DN's
+plain arrow was easy to miss.</p>
+<h4 id="infolineparts"><code>InfoLine.parts</code><a class="anchor" href="#infolineparts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="o">*</span><span class="n">StaticText</span><span class="o">.</span><span class="n">parts</span><span class="p">,</span> <span class="s1">'column_block'</span><span class="p">)</span>
+</code></pre>
+<h4 id="infolinerender"><code>InfoLine.render()</code><a class="anchor" href="#infolinerender" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetrender"><code>Widget.render</code></a>:</em></p>
+<p>Paint this widget -- but not its children -- into <em>surface</em>.</p>
+<p><em>surface</em> covers exactly this widget, so paint from <code>0, 0</code>; there is
+no need to add <a href="../../../../navkit/widget.html#widgetx"><code>x</code></a> and <a href="../../../../navkit/widget.html#widgety"><code>y</code></a>, and no way to reach a sibling.</p>
+<h4 id="infolinetooltip_at"><code>InfoLine.tooltip_at()</code><a class="anchor" href="#infolinetooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a click on each place does, with its key; elsewhere the whole
+name of the file, which the title may have cut.</p>
+<h4 id="infolineon_mouse_click"><code>InfoLine.on_mouse_click()</code><a class="anchor" href="#infolineon_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h3 id="formatmarks"><code>FormatMarks</code><a class="anchor" href="#formatmarks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FormatMarks</span><span class="p">(</span><span class="n">StaticText</span><span class="p">)</span>
+</code></pre>
+<p>The line ending and the encoding over the bottom frame, after the info
+line: <code>[LF]═[UTF-8]</code> -- a departure, asked for: DN wrote every text in
+<code>CR+LF</code> and the screen's code page, so it had nothing to show.</p>
+<p>A left press on the line ending makes it the next of LF, CRLF and CR
+(<code>FileEditor.next_line_ending</code>) and a right press asks for its box
+(<a href="../commands.html#chooselineending"><code>ChooseLineEnding</code></a>); either press on the encoding asks for its box
+(<code>ChooseEncoding</code>).  The window opens a box over the marker.  Every
+press on the line is the line's, as on the info line.</p>
+<h4 id="formatmarkstooltip_at"><code>FormatMarks.tooltip_at()</code><a class="anchor" href="#formatmarkstooltip_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">tooltip_at</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgettooltip_at"><code>Widget.tooltip_at</code></a>:</em></p>
+<p>The tooltip for <em>x</em>, <em>y</em> in this widget's own coordinates.</p>
+<p><a href="../../../../navkit/widget.html#widgettooltip"><code>tooltip</code></a> wherever the point is.  A widget that paints several
+things -- a row of options -- overrides it to say which one is there.</p>
+<h4 id="formatmarkson_mouse_click"><code>FormatMarks.on_mouse_click()</code><a class="anchor" href="#formatmarkson_mouse_click" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">MouseClickEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgeton_mouse_click"><code>Widget.on_mouse_click</code></a>:</em></p>
+<p>Handle a mouse action.  Return True to stop it propagating.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="gutter_width"><code>gutter_width()</code><a class="anchor" href="#gutter_width" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">gutter_width</span><span class="p">(</span><span class="n">line_count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The columns <a href="#linegutter"><code>LineGutter</code></a> takes for <em>line_count</em> lines: the
+digits of the last number, two at least so a text reaching its tenth line
+does not move, and a blank before the text.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="extending.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="helpers.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/editor/file_editor/file_editor.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

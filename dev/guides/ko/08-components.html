@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컴포넌트 - Navigator</title>
+<meta name="description" content="컴포넌트는 마크업이나 Python, 또는 둘 다로 작성한 위젯 클래스 하나입니다. 이 페이지에서는 두 절반이 어떻게 맞물리는지, 파일을 어디에 두는지, 어떻게 빌드하는지를 다룹니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ko/08-components.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/08-components.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/08-components.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/08-components.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/08-components.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/08-components.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/08-components.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/08-components.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/08-components.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/08-components.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/08-components.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/08-components.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/08-components.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/08-components.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/08-components.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/08-components.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/08-components.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/08-components.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/08-components.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/08-components.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/08-components.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/08-components.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/08-components.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/08-components.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/08-components.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/08-components.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/08-components.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/08-components.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/08-components.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/08-components.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/08-components.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/08-components.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/08-components.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/08-components.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/08-components.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/08-components.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/08-components.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/08-components.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/08-components.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/08-components.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/08-components.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/08-components.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/08-components.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/08-components.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/08-components.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/08-components.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/08-components.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/08-components.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/08-components.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/08-components.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/08-components.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/08-components.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/08-components.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/08-components.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/08-components.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/08-components.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/08-components.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/08-components.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/08-components.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/08-components.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/08-components.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/08-components.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/08-components.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/08-components.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">컴포넌트</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ko/index.html"><span class="hot">목</span>차</a>
+    <a href="../../../install/index.html"><span class="hot">설</span>치</a>
+    <a href="index.html"><span class="hot">가</span>이드</a>
+    <a href="../../reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/08-components.html" lang="en">English</a></li>
+<li><a href="../lv/08-components.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/08-components.html" lang="ru">Русский</a></li>
+<li><a href="../he/08-components.html" lang="he">עברית</a></li>
+<li><a href="../ar/08-components.html" lang="ar">العربية</a></li>
+<li><a href="../ja/08-components.html" lang="ja">日本語</a></li>
+<li><a href="../zh/08-components.html" lang="zh">中文</a></li>
+<li><a href="../de/08-components.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/08-components.html" lang="fr">Français</a></li>
+<li><a href="../es/08-components.html" lang="es">Español</a></li>
+<li><a href="../pt/08-components.html" lang="pt">Português</a></li>
+<li><a href="../it/08-components.html" lang="it">Italiano</a></li>
+<li><a href="08-components.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/08-components.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/08-components.html" lang="uk">Українська</a></li>
+<li><a href="../pl/08-components.html" lang="pl">Polski</a></li>
+<li><a href="../tr/08-components.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/08-components.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/08-components.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/08-components.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/08-components.html" lang="th">ไทย</a></li>
+<li><a href="../hi/08-components.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/08-components.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/08-components.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/08-components.html" lang="ur">اردو</a></li>
+<li><a href="../cs/08-components.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/08-components.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/08-components.html" lang="ro">Română</a></li>
+<li><a href="../hu/08-components.html" lang="hu">Magyar</a></li>
+<li><a href="../el/08-components.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/08-components.html" lang="da">Dansk</a></li>
+<li><a href="../fi/08-components.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/08-components.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/08-components.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/08-components.html" lang="bg">Български</a></li>
+<li><a href="../hr/08-components.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/08-components.html" lang="sr">Српски</a></li>
+<li><a href="../sl/08-components.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/08-components.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/08-components.html" lang="et">Eesti</a></li>
+<li><a href="../ca/08-components.html" lang="ca">Català</a></li>
+<li><a href="../ms/08-components.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/08-components.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/08-components.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/08-components.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/08-components.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/08-components.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/08-components.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/08-components.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/08-components.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/08-components.html" lang="gl">Galego</a></li>
+<li><a href="../eu/08-components.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/08-components.html" lang="sq">Shqip</a></li>
+<li><a href="../is/08-components.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/08-components.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/08-components.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/08-components.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/08-components.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/08-components.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/08-components.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/08-components.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/08-components.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/08-components.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">개발자용</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">프로그래밍 가이드</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">개요</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">이벤트 루프</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">위젯</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">반응형 값</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">이벤트, 명령, 키</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">스타일시트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 언어</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html" aria-current="page">컴포넌트</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%ED%8C%8C%EC%9D%BC">파일</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%91%90-%EC%A0%88%EB%B0%98">두 절반</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC%EC%99%80-__init__py">디렉터리와 __init__.py</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EB%B9%8C%EB%93%9C">빌드</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90%EC%84%9C-%ED%8C%8C%EC%83%9D%ED%95%98%EA%B8%B0">컴포넌트에서 파생하기</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#python%EB%A7%8C%EC%9C%BC%EB%A1%9C-%EB%90%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">Python만으로 된 컴포넌트</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%ED%81%B0-%ED%81%B4%EB%9E%98%EC%8A%A4%EB%A5%BC-%EB%AF%B9%EC%8A%A4%EC%9D%B8%EC%9C%BC%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">큰 클래스를 믹스인으로 나누기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">대화 상자와 컨트롤</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">창과 메뉴</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Python에서 위젯 다루기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">데이터베이스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">번역과 오른쪽에서 왼쪽으로 쓰는 텍스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator의 내부</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">플러그인 작성하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">테스트</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">라이브러리 레퍼런스</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">컴포넌트</h1>
+<article>
+<p>컴포넌트는 마크업이나 Python, 또는 둘 다로 작성한 위젯 클래스 하나입니다. 이 페이지에서는 두 절반이 어떻게 맞물리는지, 파일을 어디에 두는지, 어떻게 빌드하는지를 다룹니다.</p>
+<h2 id="파일">파일<a class="anchor" href="#%ED%8C%8C%EC%9D%BC" aria-hidden="true">§</a></h2>
+<p><code>navml/widgets/dialog/label/</code>에는 두 절반을 모두 가진 컴포넌트가 있습니다.</p>
+<pre class="code" dir="ltr"><code>label/
+    __init__.py      re-exports Label
+    label.nml        the markup half: declarations and children
+    label.py         the hand-written half: painting, methods, handlers
+    label_nml.py     generated from label.nml -- never edit
+    label.pyi        generated type stub -- never edit
+</code></pre>
+<p><code>from navml.widgets.dialog.label import Label</code>은 병합된 클래스를 줍니다. 임포트할 때 생성된 클래스가 직접 작성한 클래스의 기반 클래스가 되므로, <code>label.py</code>는 마크업이 선언하는 모든 프로퍼티와 자식을 볼 수 있습니다.</p>
+<p>컴포넌트를 임포트하는 쪽에서 보면 세 가지 형태는 서로 바꿔 쓸 수 있습니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>형태</th>
+<th>예</th>
+<th>언제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>마크업만</td>
+<td><a href="../../reference/navml/widgets/dialog/field/field.html#field"><code>Field</code></a></td>
+<td>선언하고 자식을 배치하기만 할 때</td>
+</tr>
+<tr>
+<td>Python만</td>
+<td><a href="../../reference/navml/widgets/dialog/check_boxes/check_boxes.html#checkboxes"><code>CheckBoxes</code></a></td>
+<td>마크업이 더 잘 표현할 선언이 없을 때</td>
+</tr>
+<tr>
+<td>둘 다</td>
+<td><a href="../../reference/navml/widgets/dialog/label/label.html#label"><code>Label</code></a>, <a href="../../reference/navml/widgets/dialog/dialog/dialog.html#dialog"><code>Dialog</code></a></td>
+<td>자식이 있으면서 <em>동시에</em> 그리기도 하거나 메서드가 필요할 때</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="두-절반">두 절반<a class="anchor" href="#%EB%91%90-%EC%A0%88%EB%B0%98" aria-hidden="true">§</a></h2>
+<p>마크업 절반:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">Control</span>
+
+<span class="cs">#: A caption that belongs to the control beside it.</span>
+<span class="nc">Label</span><span class="p">(</span><span class="nc">Control</span><span class="p">):</span>
+<span class="w">    </span><span class="cs">#: The caption, with one ``~A~`` run marking the letter that reaches it.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">text</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+
+<span class="w">    </span><span class="cs">#: ``left``, ``center`` or ``right``.</span>
+<span class="w">    </span><span class="kd">property</span><span class="w"> </span><span class="nv">align</span><span class="p">:</span><span class="w"> </span><span class="s2">"left"</span>
+</code></pre>
+<p>직접 작성한 절반은 마크업과 같은 클래스 이름과 같은 기반 클래스를 지정하며, 생성된 클래스는 절대 지정하지 않습니다.</p>
+<pre class="code" dir="ltr"><code><span class="c1"># label.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.control</span><span class="w"> </span><span class="kn">import</span> <span class="n">Control</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Label</span><span class="p">(</span><span class="n">Control</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A caption that belongs to the control beside it."""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li>직접 작성한 <code>__init__</code>은 먼저 <code>super().__init__(**kwargs)</code>를 호출합니다. 그 뒤에는 <code>id</code>가 있는 모든 자식이 존재합니다.</li>
+<li>컴포넌트가 선언한 프로퍼티는 키워드 인자로 들어옵니다: <code>Label(text=&quot;~N~ame&quot;, link=entry)</code>. 알 수 없는 키워드는 예외를 발생시킵니다.</li>
+<li><a href="../../reference/navml/component.html#componentbuilt"><code>Component.built()</code></a>는 파생 문서의 자식까지 포함해 트리 전체가 존재하게 된 뒤 한 번 실행됩니다. 모든 자식이 필요하지만 애플리케이션은 필요 없는 작업이라면 이것을 오버라이드하십시오.</li>
+<li>마크업의 식이 읽는 프로퍼티는 Python에서만이 아니라 마크업에서(<code>property</code>로) 선언해야 합니다.</li>
+</ul>
+<h2 id="디렉터리와-__init__py">디렉터리와 <code>__init__.py</code><a class="anchor" href="#%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC%EC%99%80-__init__py" aria-hidden="true">§</a></h2>
+<p>모든 컴포넌트는 모듈 이름을 딴 디렉터리를 가지며, 파일들도 그 이름을 되풀이합니다. 디렉터리의 <code>__init__.py</code>는 클래스를 다시 내보냅니다(re-export).</p>
+<pre class="code" dir="ltr"><code><span class="sd">"""The ``Label`` component."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Label"</span><span class="p">]</span>
+</code></pre>
+<p>컴포넌트 패키지는 자신의 <code>__init__.py</code>에서 한 번 자신을 등록하며, 그래야 임포트할 때 그 마크업을 찾을 수 있습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">navml</span>
+
+<span class="n">navml</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="vm">__name__</span><span class="p">)</span>
+</code></pre>
+<p>컴포넌트는 그룹으로 묶입니다(<code>navml/widgets/dialog/</code>, <code>navml/widgets/menu/</code>, <code>navigator/widgets/manager/</code>). 그룹의 <code>__init__.py</code>에는 docstring만 두고 다른 것은 두지 않습니다. 문서를 빌드하면 그 문서가 쓰는 컴포넌트를 임포트하므로, 컴포넌트 하나를 임포트할 때 이웃 컴포넌트까지 임포트되어서는 안 되기 때문입니다.</p>
+<h2 id="빌드">빌드<a class="anchor" href="#%EB%B9%8C%EB%93%9C" aria-hidden="true">§</a></h2>
+<p><code>.nml</code>을 수정한 뒤에는 다시 생성하십시오. 마크업이 있는 패키지를 모두 지정합니다.</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>--check<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+</code></pre>
+<p><code>--check</code>는 아무것도 쓰지 않으며, 생성된 파일이 더 이상 마크업과 일치하지 않으면 1로 종료합니다. <code>.pyi</code> 스텁은 직접 작성한 절반의 메서드와 임포트도 복사하므로, 컴포넌트의 <code>.py</code>(또는 그 믹스인 하나)를 수정해도 스텁이 낡을 수 있습니다. 그 뒤에도 다시 빌드하십시오.</p>
+<ul>
+<li>생성된 파일은 <code># navml: generated</code>로 시작하며, 그렇게 시작하는 파일만 덮어씁니다.</li>
+<li><code>*_nml.py</code>나 <code>.pyi</code>를 절대 직접 수정하지 마십시오. 다음 빌드가 이것들을 바꿔 놓습니다.</li>
+<li>인자 없는 <code>python -m navml build</code>는 설치된 <code>navml</code> 패키지만 빌드합니다.</li>
+</ul>
+<p>같은 빌드는 함수 <a href="../../reference/navml/build.html#build"><code>navml.build.build()</code></a>이기도 합니다. 다음은 일회용 패키지에 컴포넌트를 빌드하고 사용하는 예입니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">importlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">textwrap</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.build</span><span class="w"> </span><span class="kn">import</span> <span class="n">build</span>
+
+<span class="n">package</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"greeting"</span><span class="p">)</span>
+<span class="n">component</span> <span class="o">=</span> <span class="n">package</span> <span class="o">/</span> <span class="s2">"greeter"</span>
+<span class="n">component</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"import navml</span><span class="se">\n</span><span class="s2">navml.register(__name__)</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"from greeting.greeter.greeter import Greeter</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"greeter.nml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">textwrap</span><span class="o">.</span><span class="n">dedent</span><span class="p">(</span><span class="s2">"""</span><span class="se">\</span>
+<span class="s2">    from navml.widgets.dialog.static_text import StaticText</span>
+
+<span class="s2">    Greeter:</span>
+<span class="s2">        property who: "world"</span>
+
+<span class="s2">        StaticText:</span>
+<span class="s2">            id: line</span>
+<span class="s2">            width: parent.width</span>
+<span class="s2">            text: "Hello, " + root.who</span>
+<span class="s2">"""</span><span class="p">))</span>
+<span class="p">(</span><span class="n">component</span> <span class="o">/</span> <span class="s2">"greeter.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">textwrap</span><span class="o">.</span><span class="n">dedent</span><span class="p">(</span><span class="s2">"""</span><span class="se">\</span>
+<span class="s2">    from navkit.widget import Widget</span>
+
+
+<span class="s2">    class Greeter(Widget):</span>
+<span class="s2">        def shout(self) -&gt; str:</span>
+<span class="s2">            return self.line.text.upper()</span>
+<span class="s2">"""</span><span class="p">))</span>
+
+<span class="n">report</span> <span class="o">=</span> <span class="n">build</span><span class="p">([</span><span class="n">package</span><span class="p">])</span>
+<span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">report</span><span class="o">.</span><span class="n">written</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"greeter.pyi"</span><span class="p">,</span> <span class="s2">"greeter_nml.py"</span><span class="p">]</span>
+
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">greeting.greeter</span><span class="w"> </span><span class="kn">import</span> <span class="n">Greeter</span>
+
+    <span class="n">greeter</span> <span class="o">=</span> <span class="n">Greeter</span><span class="p">(</span><span class="n">who</span><span class="o">=</span><span class="s2">"Ada"</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">greeter</span><span class="o">.</span><span class="n">line</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"Hello, Ada"</span>
+    <span class="n">greeter</span><span class="o">.</span><span class="n">who</span> <span class="o">=</span> <span class="s2">"Grace"</span>
+    <span class="k">assert</span> <span class="n">greeter</span><span class="o">.</span><span class="n">shout</span><span class="p">()</span> <span class="o">==</span> <span class="s2">"HELLO, GRACE"</span>
+<span class="k">finally</span><span class="p">:</span>
+    <span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">"."</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">[</span><span class="n">m</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span> <span class="k">if</span> <span class="n">m</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"greeting"</span><span class="p">)]:</span>
+        <span class="k">del</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+    <span class="n">importlib</span><span class="o">.</span><span class="n">invalidate_caches</span><span class="p">()</span>
+</code></pre>
+<h2 id="컴포넌트에서-파생하기">컴포넌트에서 파생하기<a class="anchor" href="#%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90%EC%84%9C-%ED%8C%8C%EC%83%9D%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>문서는 다른 컴포넌트에서 여느 클래스처럼 파생합니다. 문서 자신의 자식은 기반 클래스의 자식 다음에 만들어지며, 그 프로퍼티 줄은 기반 클래스가 선언한 것을 설정합니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.field</span><span class="w"> </span><span class="kn">import</span> <span class="n">Field</span>
+
+<span class="cs">#: F7: make a directory.</span>
+<span class="nc">MkdirDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">52</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Make directory"</span>
+
+<span class="w">    </span><span class="nc">Field</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">entry</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">label_text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~D~irectory name"</span>
+<span class="w">        </span><span class="na">label_width</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span>
+<span class="w">        </span><span class="na">history_id</span><span class="p">:</span><span class="w"> </span><span class="s2">"mkdir"</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># mkdir_dialog.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MkdirDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">entry</span><span class="o">.</span><span class="n">value</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="kc">None</span>
+</code></pre>
+<p><code>modal_width: 52</code>는 기반 클래스가 자신의 지오메트리를 바인딩하는 근거가 되는 프로퍼티에 대입합니다. 대신 <code>width: 52</code>라고 쓰면 기반 클래스의 바인딩 위에 대입하게 되어 예외가 발생합니다.</p>
+<h2 id="python만으로-된-컴포넌트">Python만으로 된 컴포넌트<a class="anchor" href="#python%EB%A7%8C%EC%9C%BC%EB%A1%9C-%EB%90%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8" aria-hidden="true">§</a></h2>
+<p>마크업이 없는 컴포넌트는 컴포넌트 디렉터리에 있는 평범한 클래스이며, <code>__init__.py</code>도 같습니다. 여느 <code>Widget</code>처럼 키워드 인자를 받습니다.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Meter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A bar as wide as *value* out of *total*."""</span>
+
+    <span class="n">value</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">total</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="mi">1</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">filled</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">//</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">total</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"#"</span> <span class="o">*</span> <span class="n">filled</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<h2 id="큰-클래스를-믹스인으로-나누기">큰 클래스를 믹스인으로 나누기<a class="anchor" href="#%ED%81%B0-%ED%81%B4%EB%9E%98%EC%8A%A4%EB%A5%BC-%EB%AF%B9%EC%8A%A4%EC%9D%B8%EC%9C%BC%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0" aria-hidden="true">§</a></h2>
+<p>한 파일에 담기에 너무 큰 직접 작성한 절반은 기능별로 컴포넌트 디렉터리 안의 <a href="../../reference/navkit/widget.html#mixin"><code>Mixin</code></a> 모듈들로 나눕니다. 각 모듈은 메서드만 담고, 상태와 <code>keys</code>, <code>checks</code>는 클래스에 남습니다.</p>
+<pre class="code" dir="ltr"><code>manager/manager/
+    manager.nml
+    manager.py         class Manager(Copying, Views, Window)
+    copying.py         class Copying(_Base)
+    views.py           class Views(_Base)
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># copying.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">TYPE_CHECKING</span>
+
+<span class="k">if</span> <span class="n">TYPE_CHECKING</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager</span><span class="w"> </span><span class="kn">import</span> <span class="n">Manager</span> <span class="k">as</span> <span class="n">_Base</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Mixin</span> <span class="k">as</span> <span class="n">_Base</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Copying</span><span class="p">(</span><span class="n">_Base</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_copy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">copy_files</span><span class="p">())</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">copy_files</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="o">...</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="c1"># manager.py</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.window</span><span class="w"> </span><span class="kn">import</span> <span class="n">Window</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager.copying</span><span class="w"> </span><span class="kn">import</span> <span class="n">Copying</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.widgets.manager.manager.views</span><span class="w"> </span><span class="kn">import</span> <span class="n">Views</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Manager</span><span class="p">(</span><span class="n">Copying</span><span class="p">,</span> <span class="n">Views</span><span class="p">,</span> <span class="n">Window</span><span class="p">):</span>
+    <span class="o">...</span>
+</code></pre>
+<ul>
+<li>기반 클래스 목록에서 믹스인이 먼저 오고, 마크업의 기반 클래스가 마지막에 옵니다.</li>
+<li>믹스인은 <code>keys</code>, <code>checks</code>, <code>enables</code>나 어떤 <code>reactive</code>/<code>computed</code>도 선언할 수 없습니다. 그러면 임포트할 때 거부됩니다.</li>
+<li>모든 <code>on_*</code> 메서드는 다른 곳에서와 마찬가지로 믹스인에서도 <code>async def</code>입니다.</li>
+<li>여러 믹스인이 함께 쓰는 헬퍼는 형제 모듈(<code>helpers.py</code>)에 둡니다. 클래스의 <code>.py</code>에 두면 임포트 순환이 생깁니다.</li>
+<li>믹스인으로 나눈 Python만으로 된 클래스(<code>.nml</code> 없음)는 생성된 <code>&lt;stem&gt;_surface.pyi</code>를 가지며, 그 믹스인들은 <code>TYPE_CHECKING</code> 아래에서 이것을 <code>_Base</code>로 임포트합니다. <code>navml build</code>가 이 파일을 씁니다.</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ko/index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="07-nml-syntax.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="09-dialogs-and-controls.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ko/08-components.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

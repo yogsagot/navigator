@@ -1,0 +1,1814 @@
+<!doctype html>
+<html lang="mn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API клиент - Navigator</title>
+<meta name="description" content="API клиент дэх хүсэлт: арга ба URL, орчин, хүсэлтийн хуудсууд, буцаж ирсэн JSON [■] Create user -- create-user.bru [↑] А рга POST ↓ U RL {{baseUrl}}/v1/users?notify=true ↓ ▶ И лгээх ◀ ЭШ О рчин...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/mn/plugin_api/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_api/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_api/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_api/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_api/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_api/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_api/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_api/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_api/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_api/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_api/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_api/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_api/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_api/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_api/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_api/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_api/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_api/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_api/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_api/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_api/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_api/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_api/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_api/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_api/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_api/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_api/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_api/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_api/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_api/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_api/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_api/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_api/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_api/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_api/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_api/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_api/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_api/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_api/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_api/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_api/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_api/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_api/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_api/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_api/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_api/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_api/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_api/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_api/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_api/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_api/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_api/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_api/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_api/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_api/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_api/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_api/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_api/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_api/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_api/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_api/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_api/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_api/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_api/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">API клиент</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">А</span>гуулга</a>
+    <a href="../../install/index.html"><span class="hot">С</span>уулгах</a>
+    <a href="../../dev/guides/mn/index.html"><span class="hot">Г</span>арын авлага</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Л</span>авлах</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Х</span>эл</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_api/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_api/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_api/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_api/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_api/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_api/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_api/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_api/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_api/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_api/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_api/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_api/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_api/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_api/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_api/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_api/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_api/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_api/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_api/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_api/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_api/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_api/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_api/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_api/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_api/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_api/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_api/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_api/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_api/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_api/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_api/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_api/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_api/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_api/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_api/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_api/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_api/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_api/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_api/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_api/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_api/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_api/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_api/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_api/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_api/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_api/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_api/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_api/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_api/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_api/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_api/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_api/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_api/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_api/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_api/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_api/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_api/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_api/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="index.html" lang="mn" aria-current="true">Монгол</a></li>
+<li><a href="../../ku/plugin_api/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_api/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_api/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_api/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системийн тогтмол өргөнтэй фонт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Агуулга</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Агуулга">
+    <div class="frame">
+      <p class="caption">Агуулга</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator тусламж</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файл ба хавтас</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Самбарууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Файлын үйлдлүүд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Архивууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Харьцуулах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Хавтасны мод</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Дискнээс өөр газрууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root-ээр ажиллах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Холболтууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Хавчуурга</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файл харах ба өөрчлөх</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Харагч</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Засварлагч</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макро</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator-той ажиллах</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Тушаалын мөр ба консол</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator эхлүүлэх</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Цонх</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Харилцах цонх</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Хуулах ба буулгах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Тохиргоо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Товч ба өнгө</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Хэрэглэгчийн цэс ба файлын холбоо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагинууд</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Хэрэгслүүд</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Тооны машин</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Хэрэгсэл</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Тоглоом</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Тусламжийн тухай</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Плагинууд</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">API клиент</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%85%D2%AF%D1%81%D1%8D%D0%BB%D1%82%D0%B8%D0%B9%D0%BD-%D1%86%D0%BE%D0%BD%D1%85">Хүсэлтийн цонх</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%85%D1%83%D0%B2%D1%8C%D1%81%D0%B0%D0%B3%D1%87-%D0%B1%D0%B0-%D0%BE%D1%80%D1%87%D0%B8%D0%BD">Хувьсагч ба орчин</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%82%D2%AF%D2%AF%D1%85">Түүх</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%81%D0%B0%D0%BC%D0%B1%D0%B0%D1%80%D1%82">Самбарт</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D1%82%D0%BE%D1%85%D0%B8%D1%80%D0%B3%D0%BE%D0%BE">Тохиргоо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC клиент</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Процессын жагсаалт</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Төслүүд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Хавтасны хэмжээ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Хуваасан урьдчилан харах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Хэлний серверүүд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Шифрлэлт</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_services/index.html">Үйлчилгээ</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="mn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">API клиент</h1>
+<article>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="884" height="564" viewBox="0 0 884 564" class="shot" role="img" aria-label="API клиент дэх хүсэлт: арга ба URL, орчин, хүсэлтийн хуудсууд, буцаж ирсэн JSON" style="--w: 884" preserveAspectRatio="xMinYMin meet"><title>API клиент дэх хүсэлт: арга ба URL, орчин, хүсэлтийн хуудсууд, буцаж ирсэн JSON</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="860" height="20" fill="#555555"/>
+<rect x="0" y="20" width="20" height="20" fill="#555555"/>
+<rect x="20" y="20" width="40" height="20" fill="#aaaaaa"/>
+<rect x="60" y="20" width="120" height="20" fill="#555555"/>
+<rect x="180" y="20" width="10" height="20" fill="#aaaaaa"/>
+<rect x="190" y="20" width="10" height="20" fill="#5555ff"/>
+<rect x="200" y="20" width="10" height="20" fill="#aaaaaa"/>
+<rect x="210" y="20" width="10" height="20" fill="#555555"/>
+<rect x="220" y="20" width="30" height="20" fill="#aaaaaa"/>
+<rect x="250" y="20" width="10" height="20" fill="#555555"/>
+<rect x="260" y="20" width="420" height="20" fill="#5555ff"/>
+<rect x="680" y="20" width="10" height="20" fill="#aaaaaa"/>
+<rect x="690" y="20" width="10" height="20" fill="#5555ff"/>
+<rect x="700" y="20" width="10" height="20" fill="#aaaaaa"/>
+<rect x="710" y="20" width="100" height="20" fill="#555555"/>
+<rect x="810" y="20" width="10" height="20" fill="#aaaaaa"/>
+<rect x="820" y="20" width="20" height="20" fill="#555555"/>
+<rect x="840" y="20" width="20" height="20" fill="#000000"/>
+<rect x="0" y="40" width="20" height="20" fill="#555555"/>
+<rect x="20" y="40" width="50" height="20" fill="#aaaaaa"/>
+<rect x="70" y="40" width="340" height="20" fill="#555555"/>
+<rect x="410" y="40" width="10" height="20" fill="#aaaaaa"/>
+<rect x="420" y="40" width="10" height="20" fill="#5555ff"/>
+<rect x="430" y="40" width="10" height="20" fill="#aaaaaa"/>
+<rect x="440" y="40" width="20" height="20" fill="#555555"/>
+<rect x="460" y="40" width="140" height="20" fill="#aaaaaa"/>
+<rect x="600" y="40" width="120" height="20" fill="#555555"/>
+<rect x="720" y="40" width="100" height="20" fill="#aaaaaa"/>
+<rect x="820" y="40" width="20" height="20" fill="#555555"/>
+<rect x="840" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="840" height="20" fill="#555555"/>
+<rect x="840" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="110" height="20" fill="#555555"/>
+<rect x="110" y="80" width="720" height="20" fill="#aaaaaa"/>
+<rect x="830" y="80" width="10" height="20" fill="#555555"/>
+<rect x="840" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="10" height="20" fill="#555555"/>
+<rect x="10" y="100" width="590" height="20" fill="#aaaaaa"/>
+<rect x="600" y="100" width="100" height="20" fill="#555555"/>
+<rect x="700" y="100" width="20" height="20" fill="#aaaaaa"/>
+<rect x="720" y="100" width="100" height="20" fill="#555555"/>
+<rect x="820" y="100" width="10" height="20" fill="#aaaaaa"/>
+<rect x="830" y="100" width="10" height="20" fill="#555555"/>
+<rect x="840" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="10" height="20" fill="#555555"/>
+<rect x="10" y="120" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="120" width="10" height="20" fill="#555555"/>
+<rect x="600" y="120" width="110" height="20" fill="#aaaaaa"/>
+<rect x="710" y="120" width="10" height="20" fill="#555555"/>
+<rect x="720" y="120" width="110" height="20" fill="#aaaaaa"/>
+<rect x="830" y="120" width="10" height="20" fill="#555555"/>
+<rect x="840" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="10" height="20" fill="#555555"/>
+<rect x="10" y="140" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="140" width="110" height="20" fill="#555555"/>
+<rect x="700" y="140" width="10" height="20" fill="#aaaaaa"/>
+<rect x="710" y="140" width="110" height="20" fill="#555555"/>
+<rect x="820" y="140" width="10" height="20" fill="#aaaaaa"/>
+<rect x="830" y="140" width="10" height="20" fill="#555555"/>
+<rect x="840" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="10" height="20" fill="#555555"/>
+<rect x="10" y="160" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="160" width="10" height="20" fill="#555555"/>
+<rect x="600" y="160" width="110" height="20" fill="#aaaaaa"/>
+<rect x="710" y="160" width="10" height="20" fill="#555555"/>
+<rect x="720" y="160" width="110" height="20" fill="#aaaaaa"/>
+<rect x="830" y="160" width="10" height="20" fill="#555555"/>
+<rect x="840" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="10" height="20" fill="#555555"/>
+<rect x="10" y="180" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="180" width="250" height="20" fill="#555555"/>
+<rect x="840" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="10" height="20" fill="#555555"/>
+<rect x="10" y="200" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="200" width="250" height="20" fill="#555555"/>
+<rect x="840" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="10" height="20" fill="#555555"/>
+<rect x="10" y="220" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="220" width="250" height="20" fill="#555555"/>
+<rect x="840" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="10" height="20" fill="#555555"/>
+<rect x="10" y="240" width="580" height="20" fill="#aaaaaa"/>
+<rect x="590" y="240" width="250" height="20" fill="#555555"/>
+<rect x="840" y="240" width="20" height="20" fill="#000000"/>
+<rect x="0" y="260" width="20" height="20" fill="#555555"/>
+<rect x="20" y="260" width="270" height="20" fill="#aaaaaa"/>
+<rect x="290" y="260" width="550" height="20" fill="#555555"/>
+<rect x="840" y="260" width="20" height="20" fill="#000000"/>
+<rect x="0" y="280" width="80" height="20" fill="#555555"/>
+<rect x="80" y="280" width="750" height="20" fill="#aaaaaa"/>
+<rect x="830" y="280" width="10" height="20" fill="#555555"/>
+<rect x="840" y="280" width="20" height="20" fill="#000000"/>
+<rect x="0" y="300" width="840" height="20" fill="#555555"/>
+<rect x="840" y="300" width="20" height="20" fill="#000000"/>
+<rect x="0" y="320" width="840" height="20" fill="#555555"/>
+<rect x="840" y="320" width="20" height="20" fill="#000000"/>
+<rect x="0" y="340" width="840" height="20" fill="#555555"/>
+<rect x="840" y="340" width="20" height="20" fill="#000000"/>
+<rect x="0" y="360" width="840" height="20" fill="#555555"/>
+<rect x="840" y="360" width="20" height="20" fill="#000000"/>
+<rect x="0" y="380" width="840" height="20" fill="#555555"/>
+<rect x="840" y="380" width="20" height="20" fill="#000000"/>
+<rect x="0" y="400" width="840" height="20" fill="#555555"/>
+<rect x="840" y="400" width="20" height="20" fill="#000000"/>
+<rect x="0" y="420" width="840" height="20" fill="#555555"/>
+<rect x="840" y="420" width="20" height="20" fill="#000000"/>
+<rect x="0" y="440" width="840" height="20" fill="#555555"/>
+<rect x="840" y="440" width="20" height="20" fill="#000000"/>
+<rect x="0" y="460" width="840" height="20" fill="#555555"/>
+<rect x="840" y="460" width="20" height="20" fill="#000000"/>
+<rect x="0" y="480" width="840" height="20" fill="#555555"/>
+<rect x="840" y="480" width="20" height="20" fill="#000000"/>
+<rect x="0" y="500" width="840" height="20" fill="#555555"/>
+<rect x="840" y="500" width="20" height="20" fill="#000000"/>
+<rect x="0" y="520" width="20" height="20" fill="#555555"/>
+<rect x="20" y="520" width="840" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[■]</text>
+<text x="270" y="15" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Create</text>
+<text x="340" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">user</text>
+<text x="390" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff">--</text>
+<text x="420" y="15" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#ffffff">create-user.bru</text>
+<text x="790" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[↑]</text>
+<text x="20" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">А</text>
+<text x="30" y="35" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">рга</text>
+<text x="110" y="35" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">POST</text>
+<text x="190" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">↓</text>
+<text x="220" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">U</text>
+<text x="230" y="35" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff">RL</text>
+<text x="270" y="35" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#ffffff">{{baseUrl}}/v1/users?notify=true</text>
+<text x="690" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">↓</text>
+<text x="720" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">▶</text>
+<text x="730" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">И</text>
+<text x="740" y="35" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#55ffff">лгээх</text>
+<text x="800" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">◀</text>
+<text x="840" y="35" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">ЭШ</text>
+<text x="20" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">О</text>
+<text x="30" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">рчин</text>
+<text x="160" y="55" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Local</text>
+<text x="420" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">↓</text>
+<text x="460" y="55" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">Not</text>
+<text x="500" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">set:</text>
+<text x="550" y="55" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">token</text>
+<text x="840" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">АС</text>
+<text x="840" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">АС</text>
+<text x="20" y="95" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Параметр</text>
+<text x="120" y="95" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Толгой</text>
+<text x="200" y="95" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Агуулга</text>
+<text x="290" y="95" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">Нэвтрэлт</text>
+<text x="390" y="95" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">Хувьсагч</text>
+<text x="840" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">АС</text>
+<text x="620" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Н</text>
+<text x="630" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">э</text>
+<text x="640" y="115" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ffffff">мэх</text>
+<text x="740" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">З</text>
+<text x="750" y="115" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">асах</text>
+<text x="850" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#555555">0</text>
+<text x="20" y="135" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#ffffff">notify:</text>
+<text x="100" y="135" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">true</text>
+<text x="840" y="135" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">3K</text>
+<text x="620" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">У</text>
+<text x="630" y="155" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ffffff">стгах</text>
+<text x="740" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">С</text>
+<text x="750" y="155" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">олих</text>
+<text x="840" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">9K</text>
+<text x="840" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">8K</text>
+<text x="840" y="195" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">2K</text>
+<text x="20" y="275" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">201</text>
+<text x="60" y="275" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Created</text>
+<text x="140" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">·</text>
+<text x="160" y="275" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">42</text>
+<text x="190" y="275" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">ms</text>
+<text x="220" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">·</text>
+<text x="240" y="275" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">120</text>
+<text x="280" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">B</text>
+<text x="20" y="295" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Хариу</text>
+<text x="90" y="295" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Хариуны</text>
+<text x="170" y="295" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">толгой</text>
+<text x="10" y="315" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">{</text>
+<text x="30" y="335" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">&quot;id&quot;</text>
+<text x="70" y="335" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">:</text>
+<text x="90" y="335" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#55ffff">1042</text>
+<text x="130" y="335" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">,</text>
+<text x="30" y="355" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">&quot;name&quot;</text>
+<text x="90" y="355" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">:</text>
+<text x="110" y="355" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&quot;Ada</text>
+<text x="160" y="355" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#e5b567">Lovelace&quot;</text>
+<text x="250" y="355" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">,</text>
+<text x="30" y="375" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">&quot;email&quot;</text>
+<text x="100" y="375" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">:</text>
+<text x="120" y="375" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&quot;ada@example.com&quot;</text>
+<text x="290" y="375" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">,</text>
+<text x="30" y="395" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">&quot;created&quot;</text>
+<text x="120" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">:</text>
+<text x="140" y="395" textLength="220" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&quot;2026-12-11T10:34:05Z&quot;</text>
+<text x="360" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">,</text>
+<text x="30" y="415" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">&quot;roles&quot;</text>
+<text x="100" y="415" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">:</text>
+<text x="120" y="415" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">[</text>
+<text x="50" y="435" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#e5b567">&quot;editor&quot;</text>
+<text x="30" y="455" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">]</text>
+<text x="10" y="475" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">}</text>
+<text x="840" y="475" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">59</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="3" y1="8" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="17" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="17" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="13" y1="8" x2="20" y2="8" stroke="#ffffff"/>
+<line x1="13" y1="12" x2="20" y2="12" stroke="#ffffff"/>
+<line x1="57" y1="8" x2="50" y2="8" stroke="#ffffff"/>
+<line x1="57" y1="12" x2="50" y2="12" stroke="#ffffff"/>
+<line x1="53" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="53" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="67" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="67" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="63" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="63" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="77" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="77" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="73" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="73" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="87" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="87" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="83" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="83" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="97" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="97" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="93" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="93" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="107" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="107" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="103" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="103" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="117" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="117" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="113" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="113" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="127" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="127" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="123" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="123" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="137" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="137" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="133" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="133" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="147" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="147" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="143" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="143" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="157" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="157" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="153" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="153" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="167" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="167" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="163" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="163" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="177" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="177" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="173" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="173" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="187" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="187" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="183" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="183" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="197" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="197" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="193" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="193" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="207" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="207" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="203" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="203" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="217" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="217" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="213" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="213" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="227" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="227" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="223" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="223" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="237" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="237" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="233" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="233" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="247" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="247" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="243" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="243" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="257" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="257" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="253" y1="8" x2="260" y2="8" stroke="#ffffff"/>
+<line x1="253" y1="12" x2="260" y2="12" stroke="#ffffff"/>
+<line x1="587" y1="8" x2="580" y2="8" stroke="#ffffff"/>
+<line x1="587" y1="12" x2="580" y2="12" stroke="#ffffff"/>
+<line x1="583" y1="8" x2="590" y2="8" stroke="#ffffff"/>
+<line x1="583" y1="12" x2="590" y2="12" stroke="#ffffff"/>
+<line x1="597" y1="8" x2="590" y2="8" stroke="#ffffff"/>
+<line x1="597" y1="12" x2="590" y2="12" stroke="#ffffff"/>
+<line x1="593" y1="8" x2="600" y2="8" stroke="#ffffff"/>
+<line x1="593" y1="12" x2="600" y2="12" stroke="#ffffff"/>
+<line x1="607" y1="8" x2="600" y2="8" stroke="#ffffff"/>
+<line x1="607" y1="12" x2="600" y2="12" stroke="#ffffff"/>
+<line x1="603" y1="8" x2="610" y2="8" stroke="#ffffff"/>
+<line x1="603" y1="12" x2="610" y2="12" stroke="#ffffff"/>
+<line x1="617" y1="8" x2="610" y2="8" stroke="#ffffff"/>
+<line x1="617" y1="12" x2="610" y2="12" stroke="#ffffff"/>
+<line x1="613" y1="8" x2="620" y2="8" stroke="#ffffff"/>
+<line x1="613" y1="12" x2="620" y2="12" stroke="#ffffff"/>
+<line x1="627" y1="8" x2="620" y2="8" stroke="#ffffff"/>
+<line x1="627" y1="12" x2="620" y2="12" stroke="#ffffff"/>
+<line x1="623" y1="8" x2="630" y2="8" stroke="#ffffff"/>
+<line x1="623" y1="12" x2="630" y2="12" stroke="#ffffff"/>
+<line x1="637" y1="8" x2="630" y2="8" stroke="#ffffff"/>
+<line x1="637" y1="12" x2="630" y2="12" stroke="#ffffff"/>
+<line x1="633" y1="8" x2="640" y2="8" stroke="#ffffff"/>
+<line x1="633" y1="12" x2="640" y2="12" stroke="#ffffff"/>
+<line x1="647" y1="8" x2="640" y2="8" stroke="#ffffff"/>
+<line x1="647" y1="12" x2="640" y2="12" stroke="#ffffff"/>
+<line x1="643" y1="8" x2="650" y2="8" stroke="#ffffff"/>
+<line x1="643" y1="12" x2="650" y2="12" stroke="#ffffff"/>
+<line x1="657" y1="8" x2="650" y2="8" stroke="#ffffff"/>
+<line x1="657" y1="12" x2="650" y2="12" stroke="#ffffff"/>
+<line x1="653" y1="8" x2="660" y2="8" stroke="#ffffff"/>
+<line x1="653" y1="12" x2="660" y2="12" stroke="#ffffff"/>
+<line x1="667" y1="8" x2="660" y2="8" stroke="#ffffff"/>
+<line x1="667" y1="12" x2="660" y2="12" stroke="#ffffff"/>
+<line x1="663" y1="8" x2="670" y2="8" stroke="#ffffff"/>
+<line x1="663" y1="12" x2="670" y2="12" stroke="#ffffff"/>
+<line x1="677" y1="8" x2="670" y2="8" stroke="#ffffff"/>
+<line x1="677" y1="12" x2="670" y2="12" stroke="#ffffff"/>
+<line x1="673" y1="8" x2="680" y2="8" stroke="#ffffff"/>
+<line x1="673" y1="12" x2="680" y2="12" stroke="#ffffff"/>
+<line x1="687" y1="8" x2="680" y2="8" stroke="#ffffff"/>
+<line x1="687" y1="12" x2="680" y2="12" stroke="#ffffff"/>
+<line x1="683" y1="8" x2="690" y2="8" stroke="#ffffff"/>
+<line x1="683" y1="12" x2="690" y2="12" stroke="#ffffff"/>
+<line x1="697" y1="8" x2="690" y2="8" stroke="#ffffff"/>
+<line x1="697" y1="12" x2="690" y2="12" stroke="#ffffff"/>
+<line x1="693" y1="8" x2="700" y2="8" stroke="#ffffff"/>
+<line x1="693" y1="12" x2="700" y2="12" stroke="#ffffff"/>
+<line x1="707" y1="8" x2="700" y2="8" stroke="#ffffff"/>
+<line x1="707" y1="12" x2="700" y2="12" stroke="#ffffff"/>
+<line x1="703" y1="8" x2="710" y2="8" stroke="#ffffff"/>
+<line x1="703" y1="12" x2="710" y2="12" stroke="#ffffff"/>
+<line x1="717" y1="8" x2="710" y2="8" stroke="#ffffff"/>
+<line x1="717" y1="12" x2="710" y2="12" stroke="#ffffff"/>
+<line x1="713" y1="8" x2="720" y2="8" stroke="#ffffff"/>
+<line x1="713" y1="12" x2="720" y2="12" stroke="#ffffff"/>
+<line x1="727" y1="8" x2="720" y2="8" stroke="#ffffff"/>
+<line x1="727" y1="12" x2="720" y2="12" stroke="#ffffff"/>
+<line x1="723" y1="8" x2="730" y2="8" stroke="#ffffff"/>
+<line x1="723" y1="12" x2="730" y2="12" stroke="#ffffff"/>
+<line x1="737" y1="8" x2="730" y2="8" stroke="#ffffff"/>
+<line x1="737" y1="12" x2="730" y2="12" stroke="#ffffff"/>
+<line x1="733" y1="8" x2="740" y2="8" stroke="#ffffff"/>
+<line x1="733" y1="12" x2="740" y2="12" stroke="#ffffff"/>
+<line x1="747" y1="8" x2="740" y2="8" stroke="#ffffff"/>
+<line x1="747" y1="12" x2="740" y2="12" stroke="#ffffff"/>
+<line x1="743" y1="8" x2="750" y2="8" stroke="#ffffff"/>
+<line x1="743" y1="12" x2="750" y2="12" stroke="#ffffff"/>
+<line x1="757" y1="8" x2="750" y2="8" stroke="#ffffff"/>
+<line x1="757" y1="12" x2="750" y2="12" stroke="#ffffff"/>
+<line x1="753" y1="8" x2="760" y2="8" stroke="#ffffff"/>
+<line x1="753" y1="12" x2="760" y2="12" stroke="#ffffff"/>
+<line x1="767" y1="8" x2="760" y2="8" stroke="#ffffff"/>
+<line x1="767" y1="12" x2="760" y2="12" stroke="#ffffff"/>
+<line x1="763" y1="8" x2="770" y2="8" stroke="#ffffff"/>
+<line x1="763" y1="12" x2="770" y2="12" stroke="#ffffff"/>
+<line x1="777" y1="8" x2="770" y2="8" stroke="#ffffff"/>
+<line x1="777" y1="12" x2="770" y2="12" stroke="#ffffff"/>
+<line x1="773" y1="8" x2="780" y2="8" stroke="#ffffff"/>
+<line x1="773" y1="12" x2="780" y2="12" stroke="#ffffff"/>
+<line x1="787" y1="8" x2="780" y2="8" stroke="#ffffff"/>
+<line x1="787" y1="12" x2="780" y2="12" stroke="#ffffff"/>
+<line x1="783" y1="8" x2="790" y2="8" stroke="#ffffff"/>
+<line x1="783" y1="12" x2="790" y2="12" stroke="#ffffff"/>
+<line x1="827" y1="8" x2="820" y2="8" stroke="#ffffff"/>
+<line x1="827" y1="12" x2="820" y2="12" stroke="#ffffff"/>
+<line x1="823" y1="8" x2="830" y2="8" stroke="#ffffff"/>
+<line x1="823" y1="12" x2="830" y2="12" stroke="#ffffff"/>
+<line x1="833" y1="12" x2="833" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="8" x2="837" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="8" x2="830" y2="8" stroke="#ffffff"/>
+<line x1="833" y1="12" x2="830" y2="12" stroke="#ffffff"/>
+<line x1="845" y1="10" x2="840" y2="10" stroke="#d8d8d8"/>
+<line x1="845" y1="10" x2="850" y2="10" stroke="#d8d8d8"/>
+<line x1="855" y1="10" x2="850" y2="10" stroke="#d8d8d8"/>
+<line x1="855" y1="10" x2="860" y2="10" stroke="#d8d8d8"/>
+<line x1="3" y1="32" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="32" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="28" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="28" x2="7" y2="40" stroke="#ffffff"/>
+<rect x="185" y="20" width="5" height="20" fill="#5555ff"/>
+<rect x="200" y="20" width="5" height="20" fill="#5555ff"/>
+<rect x="685" y="20" width="5" height="20" fill="#5555ff"/>
+<rect x="700" y="20" width="5" height="20" fill="#5555ff"/>
+<rect x="810" y="30" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="32" x2="833" y2="20" stroke="#ffffff"/>
+<line x1="837" y1="32" x2="837" y2="20" stroke="#ffffff"/>
+<line x1="833" y1="28" x2="833" y2="40" stroke="#ffffff"/>
+<line x1="837" y1="28" x2="837" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="52" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="52" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="48" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="48" x2="7" y2="60" stroke="#ffffff"/>
+<rect x="415" y="40" width="5" height="20" fill="#5555ff"/>
+<rect x="430" y="40" width="5" height="20" fill="#5555ff"/>
+<rect x="730" y="40" width="10" height="10" fill="#000000"/>
+<rect x="740" y="40" width="10" height="10" fill="#000000"/>
+<rect x="750" y="40" width="10" height="10" fill="#000000"/>
+<rect x="760" y="40" width="10" height="10" fill="#000000"/>
+<rect x="770" y="40" width="10" height="10" fill="#000000"/>
+<rect x="780" y="40" width="10" height="10" fill="#000000"/>
+<rect x="790" y="40" width="10" height="10" fill="#000000"/>
+<rect x="800" y="40" width="10" height="10" fill="#000000"/>
+<rect x="810" y="40" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="52" x2="833" y2="40" stroke="#ffffff"/>
+<line x1="837" y1="52" x2="837" y2="40" stroke="#ffffff"/>
+<line x1="833" y1="48" x2="833" y2="60" stroke="#ffffff"/>
+<line x1="837" y1="48" x2="837" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="72" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="72" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="68" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="68" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="833" y1="72" x2="833" y2="60" stroke="#ffffff"/>
+<line x1="837" y1="72" x2="837" y2="60" stroke="#ffffff"/>
+<line x1="833" y1="68" x2="833" y2="80" stroke="#ffffff"/>
+<line x1="837" y1="68" x2="837" y2="80" stroke="#ffffff"/>
+<line x1="3" y1="92" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="92" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="3" y1="88" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="88" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="833" y1="92" x2="833" y2="80" stroke="#ffffff"/>
+<line x1="837" y1="92" x2="837" y2="80" stroke="#ffffff"/>
+<line x1="833" y1="88" x2="833" y2="100" stroke="#ffffff"/>
+<line x1="837" y1="88" x2="837" y2="100" stroke="#ffffff"/>
+<line x1="3" y1="112" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="112" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="3" y1="108" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="108" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="15" y1="110" x2="15" y2="120" stroke="#ffffff"/>
+<line x1="15" y1="110" x2="20" y2="110" stroke="#ffffff"/>
+<line x1="25" y1="110" x2="20" y2="110" stroke="#ffffff"/>
+<line x1="25" y1="110" x2="30" y2="110" stroke="#ffffff"/>
+<line x1="35" y1="110" x2="30" y2="110" stroke="#ffffff"/>
+<line x1="35" y1="110" x2="40" y2="110" stroke="#ffffff"/>
+<line x1="45" y1="110" x2="40" y2="110" stroke="#ffffff"/>
+<line x1="45" y1="110" x2="50" y2="110" stroke="#ffffff"/>
+<line x1="55" y1="110" x2="50" y2="110" stroke="#ffffff"/>
+<line x1="55" y1="110" x2="60" y2="110" stroke="#ffffff"/>
+<line x1="65" y1="110" x2="60" y2="110" stroke="#ffffff"/>
+<line x1="65" y1="110" x2="70" y2="110" stroke="#ffffff"/>
+<line x1="75" y1="110" x2="70" y2="110" stroke="#ffffff"/>
+<line x1="75" y1="110" x2="80" y2="110" stroke="#ffffff"/>
+<line x1="85" y1="110" x2="80" y2="110" stroke="#ffffff"/>
+<line x1="85" y1="110" x2="90" y2="110" stroke="#ffffff"/>
+<line x1="95" y1="110" x2="90" y2="110" stroke="#ffffff"/>
+<line x1="95" y1="110" x2="100" y2="110" stroke="#ffffff"/>
+<line x1="105" y1="110" x2="100" y2="110" stroke="#ffffff"/>
+<line x1="105" y1="110" x2="110" y2="110" stroke="#ffffff"/>
+<line x1="115" y1="110" x2="110" y2="110" stroke="#ffffff"/>
+<line x1="115" y1="110" x2="120" y2="110" stroke="#ffffff"/>
+<line x1="125" y1="110" x2="120" y2="110" stroke="#ffffff"/>
+<line x1="125" y1="110" x2="130" y2="110" stroke="#ffffff"/>
+<line x1="135" y1="110" x2="130" y2="110" stroke="#ffffff"/>
+<line x1="135" y1="110" x2="140" y2="110" stroke="#ffffff"/>
+<line x1="145" y1="110" x2="140" y2="110" stroke="#ffffff"/>
+<line x1="145" y1="110" x2="150" y2="110" stroke="#ffffff"/>
+<line x1="155" y1="110" x2="150" y2="110" stroke="#ffffff"/>
+<line x1="155" y1="110" x2="160" y2="110" stroke="#ffffff"/>
+<line x1="165" y1="110" x2="160" y2="110" stroke="#ffffff"/>
+<line x1="165" y1="110" x2="170" y2="110" stroke="#ffffff"/>
+<line x1="175" y1="110" x2="170" y2="110" stroke="#ffffff"/>
+<line x1="175" y1="110" x2="180" y2="110" stroke="#ffffff"/>
+<line x1="185" y1="110" x2="180" y2="110" stroke="#ffffff"/>
+<line x1="185" y1="110" x2="190" y2="110" stroke="#ffffff"/>
+<line x1="195" y1="110" x2="190" y2="110" stroke="#ffffff"/>
+<line x1="195" y1="110" x2="200" y2="110" stroke="#ffffff"/>
+<line x1="205" y1="110" x2="200" y2="110" stroke="#ffffff"/>
+<line x1="205" y1="110" x2="210" y2="110" stroke="#ffffff"/>
+<line x1="215" y1="110" x2="210" y2="110" stroke="#ffffff"/>
+<line x1="215" y1="110" x2="220" y2="110" stroke="#ffffff"/>
+<line x1="225" y1="110" x2="220" y2="110" stroke="#ffffff"/>
+<line x1="225" y1="110" x2="230" y2="110" stroke="#ffffff"/>
+<line x1="235" y1="110" x2="230" y2="110" stroke="#ffffff"/>
+<line x1="235" y1="110" x2="240" y2="110" stroke="#ffffff"/>
+<line x1="245" y1="110" x2="240" y2="110" stroke="#ffffff"/>
+<line x1="245" y1="110" x2="250" y2="110" stroke="#ffffff"/>
+<line x1="255" y1="110" x2="250" y2="110" stroke="#ffffff"/>
+<line x1="255" y1="110" x2="260" y2="110" stroke="#ffffff"/>
+<line x1="265" y1="110" x2="260" y2="110" stroke="#ffffff"/>
+<line x1="265" y1="110" x2="270" y2="110" stroke="#ffffff"/>
+<line x1="275" y1="110" x2="270" y2="110" stroke="#ffffff"/>
+<line x1="275" y1="110" x2="280" y2="110" stroke="#ffffff"/>
+<line x1="285" y1="110" x2="280" y2="110" stroke="#ffffff"/>
+<line x1="285" y1="110" x2="290" y2="110" stroke="#ffffff"/>
+<line x1="295" y1="110" x2="290" y2="110" stroke="#ffffff"/>
+<line x1="295" y1="110" x2="300" y2="110" stroke="#ffffff"/>
+<line x1="305" y1="110" x2="300" y2="110" stroke="#ffffff"/>
+<line x1="305" y1="110" x2="310" y2="110" stroke="#ffffff"/>
+<line x1="315" y1="110" x2="310" y2="110" stroke="#ffffff"/>
+<line x1="315" y1="110" x2="320" y2="110" stroke="#ffffff"/>
+<line x1="325" y1="110" x2="320" y2="110" stroke="#ffffff"/>
+<line x1="325" y1="110" x2="330" y2="110" stroke="#ffffff"/>
+<line x1="335" y1="110" x2="330" y2="110" stroke="#ffffff"/>
+<line x1="335" y1="110" x2="340" y2="110" stroke="#ffffff"/>
+<line x1="345" y1="110" x2="340" y2="110" stroke="#ffffff"/>
+<line x1="345" y1="110" x2="350" y2="110" stroke="#ffffff"/>
+<line x1="355" y1="110" x2="350" y2="110" stroke="#ffffff"/>
+<line x1="355" y1="110" x2="360" y2="110" stroke="#ffffff"/>
+<line x1="365" y1="110" x2="360" y2="110" stroke="#ffffff"/>
+<line x1="365" y1="110" x2="370" y2="110" stroke="#ffffff"/>
+<line x1="375" y1="110" x2="370" y2="110" stroke="#ffffff"/>
+<line x1="375" y1="110" x2="380" y2="110" stroke="#ffffff"/>
+<line x1="385" y1="110" x2="380" y2="110" stroke="#ffffff"/>
+<line x1="385" y1="110" x2="390" y2="110" stroke="#ffffff"/>
+<line x1="395" y1="110" x2="390" y2="110" stroke="#ffffff"/>
+<line x1="395" y1="110" x2="400" y2="110" stroke="#ffffff"/>
+<line x1="405" y1="110" x2="400" y2="110" stroke="#ffffff"/>
+<line x1="405" y1="110" x2="410" y2="110" stroke="#ffffff"/>
+<line x1="415" y1="110" x2="410" y2="110" stroke="#ffffff"/>
+<line x1="415" y1="110" x2="420" y2="110" stroke="#ffffff"/>
+<line x1="425" y1="110" x2="420" y2="110" stroke="#ffffff"/>
+<line x1="425" y1="110" x2="430" y2="110" stroke="#ffffff"/>
+<line x1="435" y1="110" x2="430" y2="110" stroke="#ffffff"/>
+<line x1="435" y1="110" x2="440" y2="110" stroke="#ffffff"/>
+<line x1="445" y1="110" x2="440" y2="110" stroke="#ffffff"/>
+<line x1="445" y1="110" x2="450" y2="110" stroke="#ffffff"/>
+<line x1="455" y1="110" x2="450" y2="110" stroke="#ffffff"/>
+<line x1="455" y1="110" x2="460" y2="110" stroke="#ffffff"/>
+<line x1="465" y1="110" x2="460" y2="110" stroke="#ffffff"/>
+<line x1="465" y1="110" x2="470" y2="110" stroke="#ffffff"/>
+<line x1="475" y1="110" x2="470" y2="110" stroke="#ffffff"/>
+<line x1="475" y1="110" x2="480" y2="110" stroke="#ffffff"/>
+<line x1="485" y1="110" x2="480" y2="110" stroke="#ffffff"/>
+<line x1="485" y1="110" x2="490" y2="110" stroke="#ffffff"/>
+<line x1="495" y1="110" x2="490" y2="110" stroke="#ffffff"/>
+<line x1="495" y1="110" x2="500" y2="110" stroke="#ffffff"/>
+<line x1="505" y1="110" x2="500" y2="110" stroke="#ffffff"/>
+<line x1="505" y1="110" x2="510" y2="110" stroke="#ffffff"/>
+<line x1="515" y1="110" x2="510" y2="110" stroke="#ffffff"/>
+<line x1="515" y1="110" x2="520" y2="110" stroke="#ffffff"/>
+<line x1="525" y1="110" x2="520" y2="110" stroke="#ffffff"/>
+<line x1="525" y1="110" x2="530" y2="110" stroke="#ffffff"/>
+<line x1="535" y1="110" x2="530" y2="110" stroke="#ffffff"/>
+<line x1="535" y1="110" x2="540" y2="110" stroke="#ffffff"/>
+<line x1="545" y1="110" x2="540" y2="110" stroke="#ffffff"/>
+<line x1="545" y1="110" x2="550" y2="110" stroke="#ffffff"/>
+<line x1="555" y1="110" x2="550" y2="110" stroke="#ffffff"/>
+<line x1="555" y1="110" x2="560" y2="110" stroke="#ffffff"/>
+<line x1="565" y1="110" x2="560" y2="110" stroke="#ffffff"/>
+<line x1="565" y1="110" x2="570" y2="110" stroke="#ffffff"/>
+<line x1="575" y1="110" x2="570" y2="110" stroke="#ffffff"/>
+<line x1="575" y1="110" x2="580" y2="110" stroke="#ffffff"/>
+<line x1="585" y1="110" x2="585" y2="120" stroke="#ffffff"/>
+<line x1="585" y1="110" x2="580" y2="110" stroke="#ffffff"/>
+<line x1="595" y1="110" x2="590" y2="110" stroke="#ffffff"/>
+<line x1="595" y1="110" x2="600" y2="110" stroke="#ffffff"/>
+<rect x="700" y="110" width="10" height="10" fill="#000000"/>
+<line x1="715" y1="110" x2="710" y2="110" stroke="#ffffff"/>
+<line x1="715" y1="110" x2="720" y2="110" stroke="#ffffff"/>
+<rect x="820" y="110" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="112" x2="833" y2="100" stroke="#ffffff"/>
+<line x1="837" y1="112" x2="837" y2="100" stroke="#ffffff"/>
+<line x1="833" y1="108" x2="833" y2="120" stroke="#ffffff"/>
+<line x1="837" y1="108" x2="837" y2="120" stroke="#ffffff"/>
+<line x1="3" y1="132" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="132" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="3" y1="128" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="128" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="15" y1="130" x2="15" y2="120" stroke="#ffffff"/>
+<line x1="15" y1="130" x2="15" y2="140" stroke="#ffffff"/>
+<line x1="585" y1="130" x2="585" y2="120" stroke="#ffffff"/>
+<line x1="585" y1="130" x2="585" y2="140" stroke="#ffffff"/>
+<rect x="610" y="120" width="10" height="10" fill="#000000"/>
+<rect x="620" y="120" width="10" height="10" fill="#000000"/>
+<rect x="630" y="120" width="10" height="10" fill="#000000"/>
+<rect x="640" y="120" width="10" height="10" fill="#000000"/>
+<rect x="650" y="120" width="10" height="10" fill="#000000"/>
+<rect x="660" y="120" width="10" height="10" fill="#000000"/>
+<rect x="670" y="120" width="10" height="10" fill="#000000"/>
+<rect x="680" y="120" width="10" height="10" fill="#000000"/>
+<rect x="690" y="120" width="10" height="10" fill="#000000"/>
+<rect x="700" y="120" width="10" height="10" fill="#000000"/>
+<rect x="730" y="120" width="10" height="10" fill="#000000"/>
+<rect x="740" y="120" width="10" height="10" fill="#000000"/>
+<rect x="750" y="120" width="10" height="10" fill="#000000"/>
+<rect x="760" y="120" width="10" height="10" fill="#000000"/>
+<rect x="770" y="120" width="10" height="10" fill="#000000"/>
+<rect x="780" y="120" width="10" height="10" fill="#000000"/>
+<rect x="790" y="120" width="10" height="10" fill="#000000"/>
+<rect x="800" y="120" width="10" height="10" fill="#000000"/>
+<rect x="810" y="120" width="10" height="10" fill="#000000"/>
+<rect x="820" y="120" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="132" x2="833" y2="120" stroke="#ffffff"/>
+<line x1="837" y1="132" x2="837" y2="120" stroke="#ffffff"/>
+<line x1="833" y1="128" x2="833" y2="140" stroke="#ffffff"/>
+<line x1="837" y1="128" x2="837" y2="140" stroke="#ffffff"/>
+<line x1="3" y1="152" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="152" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="3" y1="148" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="148" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="15" y1="150" x2="15" y2="140" stroke="#ffffff"/>
+<line x1="15" y1="150" x2="15" y2="160" stroke="#ffffff"/>
+<line x1="585" y1="150" x2="585" y2="140" stroke="#ffffff"/>
+<line x1="585" y1="150" x2="585" y2="160" stroke="#ffffff"/>
+<rect x="700" y="150" width="10" height="10" fill="#000000"/>
+<rect x="820" y="150" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="152" x2="833" y2="140" stroke="#ffffff"/>
+<line x1="837" y1="152" x2="837" y2="140" stroke="#ffffff"/>
+<line x1="833" y1="148" x2="833" y2="160" stroke="#ffffff"/>
+<line x1="837" y1="148" x2="837" y2="160" stroke="#ffffff"/>
+<line x1="3" y1="172" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="172" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="3" y1="168" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="168" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="15" y1="170" x2="15" y2="160" stroke="#ffffff"/>
+<line x1="15" y1="170" x2="15" y2="180" stroke="#ffffff"/>
+<line x1="585" y1="170" x2="585" y2="160" stroke="#ffffff"/>
+<line x1="585" y1="170" x2="585" y2="180" stroke="#ffffff"/>
+<rect x="610" y="160" width="10" height="10" fill="#000000"/>
+<rect x="620" y="160" width="10" height="10" fill="#000000"/>
+<rect x="630" y="160" width="10" height="10" fill="#000000"/>
+<rect x="640" y="160" width="10" height="10" fill="#000000"/>
+<rect x="650" y="160" width="10" height="10" fill="#000000"/>
+<rect x="660" y="160" width="10" height="10" fill="#000000"/>
+<rect x="670" y="160" width="10" height="10" fill="#000000"/>
+<rect x="680" y="160" width="10" height="10" fill="#000000"/>
+<rect x="690" y="160" width="10" height="10" fill="#000000"/>
+<rect x="700" y="160" width="10" height="10" fill="#000000"/>
+<rect x="730" y="160" width="10" height="10" fill="#000000"/>
+<rect x="740" y="160" width="10" height="10" fill="#000000"/>
+<rect x="750" y="160" width="10" height="10" fill="#000000"/>
+<rect x="760" y="160" width="10" height="10" fill="#000000"/>
+<rect x="770" y="160" width="10" height="10" fill="#000000"/>
+<rect x="780" y="160" width="10" height="10" fill="#000000"/>
+<rect x="790" y="160" width="10" height="10" fill="#000000"/>
+<rect x="800" y="160" width="10" height="10" fill="#000000"/>
+<rect x="810" y="160" width="10" height="10" fill="#000000"/>
+<rect x="820" y="160" width="10" height="10" fill="#000000"/>
+<line x1="833" y1="172" x2="833" y2="160" stroke="#ffffff"/>
+<line x1="837" y1="172" x2="837" y2="160" stroke="#ffffff"/>
+<line x1="833" y1="168" x2="833" y2="180" stroke="#ffffff"/>
+<line x1="837" y1="168" x2="837" y2="180" stroke="#ffffff"/>
+<line x1="3" y1="192" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="192" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="3" y1="188" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="188" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="15" y1="190" x2="15" y2="180" stroke="#ffffff"/>
+<line x1="15" y1="190" x2="15" y2="200" stroke="#ffffff"/>
+<line x1="585" y1="190" x2="585" y2="180" stroke="#ffffff"/>
+<line x1="585" y1="190" x2="585" y2="200" stroke="#ffffff"/>
+<line x1="833" y1="192" x2="833" y2="180" stroke="#ffffff"/>
+<line x1="837" y1="192" x2="837" y2="180" stroke="#ffffff"/>
+<line x1="833" y1="188" x2="833" y2="200" stroke="#ffffff"/>
+<line x1="837" y1="188" x2="837" y2="200" stroke="#ffffff"/>
+<line x1="3" y1="212" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="212" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="3" y1="208" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="208" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="15" y1="210" x2="15" y2="200" stroke="#ffffff"/>
+<line x1="15" y1="210" x2="15" y2="220" stroke="#ffffff"/>
+<line x1="585" y1="210" x2="585" y2="200" stroke="#ffffff"/>
+<line x1="585" y1="210" x2="585" y2="220" stroke="#ffffff"/>
+<line x1="833" y1="212" x2="833" y2="200" stroke="#ffffff"/>
+<line x1="837" y1="212" x2="837" y2="200" stroke="#ffffff"/>
+<line x1="833" y1="208" x2="833" y2="220" stroke="#ffffff"/>
+<line x1="837" y1="208" x2="837" y2="220" stroke="#ffffff"/>
+<line x1="3" y1="232" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="232" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="3" y1="228" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="228" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="15" y1="230" x2="15" y2="220" stroke="#ffffff"/>
+<line x1="15" y1="230" x2="15" y2="240" stroke="#ffffff"/>
+<line x1="585" y1="230" x2="585" y2="220" stroke="#ffffff"/>
+<line x1="585" y1="230" x2="585" y2="240" stroke="#ffffff"/>
+<line x1="833" y1="232" x2="833" y2="220" stroke="#ffffff"/>
+<line x1="837" y1="232" x2="837" y2="220" stroke="#ffffff"/>
+<line x1="833" y1="228" x2="833" y2="240" stroke="#ffffff"/>
+<line x1="837" y1="228" x2="837" y2="240" stroke="#ffffff"/>
+<line x1="3" y1="252" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="252" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="3" y1="248" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="248" x2="7" y2="260" stroke="#ffffff"/>
+<line x1="15" y1="250" x2="15" y2="240" stroke="#ffffff"/>
+<line x1="15" y1="250" x2="20" y2="250" stroke="#ffffff"/>
+<line x1="25" y1="250" x2="20" y2="250" stroke="#ffffff"/>
+<line x1="25" y1="250" x2="30" y2="250" stroke="#ffffff"/>
+<line x1="35" y1="250" x2="30" y2="250" stroke="#ffffff"/>
+<line x1="35" y1="250" x2="40" y2="250" stroke="#ffffff"/>
+<line x1="45" y1="250" x2="40" y2="250" stroke="#ffffff"/>
+<line x1="45" y1="250" x2="50" y2="250" stroke="#ffffff"/>
+<line x1="55" y1="250" x2="50" y2="250" stroke="#ffffff"/>
+<line x1="55" y1="250" x2="60" y2="250" stroke="#ffffff"/>
+<line x1="65" y1="250" x2="60" y2="250" stroke="#ffffff"/>
+<line x1="65" y1="250" x2="70" y2="250" stroke="#ffffff"/>
+<line x1="75" y1="250" x2="70" y2="250" stroke="#ffffff"/>
+<line x1="75" y1="250" x2="80" y2="250" stroke="#ffffff"/>
+<line x1="85" y1="250" x2="80" y2="250" stroke="#ffffff"/>
+<line x1="85" y1="250" x2="90" y2="250" stroke="#ffffff"/>
+<line x1="95" y1="250" x2="90" y2="250" stroke="#ffffff"/>
+<line x1="95" y1="250" x2="100" y2="250" stroke="#ffffff"/>
+<line x1="105" y1="250" x2="100" y2="250" stroke="#ffffff"/>
+<line x1="105" y1="250" x2="110" y2="250" stroke="#ffffff"/>
+<line x1="115" y1="250" x2="110" y2="250" stroke="#ffffff"/>
+<line x1="115" y1="250" x2="120" y2="250" stroke="#ffffff"/>
+<line x1="125" y1="250" x2="120" y2="250" stroke="#ffffff"/>
+<line x1="125" y1="250" x2="130" y2="250" stroke="#ffffff"/>
+<line x1="135" y1="250" x2="130" y2="250" stroke="#ffffff"/>
+<line x1="135" y1="250" x2="140" y2="250" stroke="#ffffff"/>
+<line x1="145" y1="250" x2="140" y2="250" stroke="#ffffff"/>
+<line x1="145" y1="250" x2="150" y2="250" stroke="#ffffff"/>
+<line x1="155" y1="250" x2="150" y2="250" stroke="#ffffff"/>
+<line x1="155" y1="250" x2="160" y2="250" stroke="#ffffff"/>
+<line x1="165" y1="250" x2="160" y2="250" stroke="#ffffff"/>
+<line x1="165" y1="250" x2="170" y2="250" stroke="#ffffff"/>
+<line x1="175" y1="250" x2="170" y2="250" stroke="#ffffff"/>
+<line x1="175" y1="250" x2="180" y2="250" stroke="#ffffff"/>
+<line x1="185" y1="250" x2="180" y2="250" stroke="#ffffff"/>
+<line x1="185" y1="250" x2="190" y2="250" stroke="#ffffff"/>
+<line x1="195" y1="250" x2="190" y2="250" stroke="#ffffff"/>
+<line x1="195" y1="250" x2="200" y2="250" stroke="#ffffff"/>
+<line x1="205" y1="250" x2="200" y2="250" stroke="#ffffff"/>
+<line x1="205" y1="250" x2="210" y2="250" stroke="#ffffff"/>
+<line x1="215" y1="250" x2="210" y2="250" stroke="#ffffff"/>
+<line x1="215" y1="250" x2="220" y2="250" stroke="#ffffff"/>
+<line x1="225" y1="250" x2="220" y2="250" stroke="#ffffff"/>
+<line x1="225" y1="250" x2="230" y2="250" stroke="#ffffff"/>
+<line x1="235" y1="250" x2="230" y2="250" stroke="#ffffff"/>
+<line x1="235" y1="250" x2="240" y2="250" stroke="#ffffff"/>
+<line x1="245" y1="250" x2="240" y2="250" stroke="#ffffff"/>
+<line x1="245" y1="250" x2="250" y2="250" stroke="#ffffff"/>
+<line x1="255" y1="250" x2="250" y2="250" stroke="#ffffff"/>
+<line x1="255" y1="250" x2="260" y2="250" stroke="#ffffff"/>
+<line x1="265" y1="250" x2="260" y2="250" stroke="#ffffff"/>
+<line x1="265" y1="250" x2="270" y2="250" stroke="#ffffff"/>
+<line x1="275" y1="250" x2="270" y2="250" stroke="#ffffff"/>
+<line x1="275" y1="250" x2="280" y2="250" stroke="#ffffff"/>
+<line x1="285" y1="250" x2="280" y2="250" stroke="#ffffff"/>
+<line x1="285" y1="250" x2="290" y2="250" stroke="#ffffff"/>
+<line x1="295" y1="250" x2="290" y2="250" stroke="#ffffff"/>
+<line x1="295" y1="250" x2="300" y2="250" stroke="#ffffff"/>
+<line x1="305" y1="250" x2="300" y2="250" stroke="#ffffff"/>
+<line x1="305" y1="250" x2="310" y2="250" stroke="#ffffff"/>
+<line x1="315" y1="250" x2="310" y2="250" stroke="#ffffff"/>
+<line x1="315" y1="250" x2="320" y2="250" stroke="#ffffff"/>
+<line x1="325" y1="250" x2="320" y2="250" stroke="#ffffff"/>
+<line x1="325" y1="250" x2="330" y2="250" stroke="#ffffff"/>
+<line x1="335" y1="250" x2="330" y2="250" stroke="#ffffff"/>
+<line x1="335" y1="250" x2="340" y2="250" stroke="#ffffff"/>
+<line x1="345" y1="250" x2="340" y2="250" stroke="#ffffff"/>
+<line x1="345" y1="250" x2="350" y2="250" stroke="#ffffff"/>
+<line x1="355" y1="250" x2="350" y2="250" stroke="#ffffff"/>
+<line x1="355" y1="250" x2="360" y2="250" stroke="#ffffff"/>
+<line x1="365" y1="250" x2="360" y2="250" stroke="#ffffff"/>
+<line x1="365" y1="250" x2="370" y2="250" stroke="#ffffff"/>
+<line x1="375" y1="250" x2="370" y2="250" stroke="#ffffff"/>
+<line x1="375" y1="250" x2="380" y2="250" stroke="#ffffff"/>
+<line x1="385" y1="250" x2="380" y2="250" stroke="#ffffff"/>
+<line x1="385" y1="250" x2="390" y2="250" stroke="#ffffff"/>
+<line x1="395" y1="250" x2="390" y2="250" stroke="#ffffff"/>
+<line x1="395" y1="250" x2="400" y2="250" stroke="#ffffff"/>
+<line x1="405" y1="250" x2="400" y2="250" stroke="#ffffff"/>
+<line x1="405" y1="250" x2="410" y2="250" stroke="#ffffff"/>
+<line x1="415" y1="250" x2="410" y2="250" stroke="#ffffff"/>
+<line x1="415" y1="250" x2="420" y2="250" stroke="#ffffff"/>
+<line x1="425" y1="250" x2="420" y2="250" stroke="#ffffff"/>
+<line x1="425" y1="250" x2="430" y2="250" stroke="#ffffff"/>
+<line x1="435" y1="250" x2="430" y2="250" stroke="#ffffff"/>
+<line x1="435" y1="250" x2="440" y2="250" stroke="#ffffff"/>
+<line x1="445" y1="250" x2="440" y2="250" stroke="#ffffff"/>
+<line x1="445" y1="250" x2="450" y2="250" stroke="#ffffff"/>
+<line x1="455" y1="250" x2="450" y2="250" stroke="#ffffff"/>
+<line x1="455" y1="250" x2="460" y2="250" stroke="#ffffff"/>
+<line x1="465" y1="250" x2="460" y2="250" stroke="#ffffff"/>
+<line x1="465" y1="250" x2="470" y2="250" stroke="#ffffff"/>
+<line x1="475" y1="250" x2="470" y2="250" stroke="#ffffff"/>
+<line x1="475" y1="250" x2="480" y2="250" stroke="#ffffff"/>
+<line x1="485" y1="250" x2="480" y2="250" stroke="#ffffff"/>
+<line x1="485" y1="250" x2="490" y2="250" stroke="#ffffff"/>
+<line x1="495" y1="250" x2="490" y2="250" stroke="#ffffff"/>
+<line x1="495" y1="250" x2="500" y2="250" stroke="#ffffff"/>
+<line x1="505" y1="250" x2="500" y2="250" stroke="#ffffff"/>
+<line x1="505" y1="250" x2="510" y2="250" stroke="#ffffff"/>
+<line x1="515" y1="250" x2="510" y2="250" stroke="#ffffff"/>
+<line x1="515" y1="250" x2="520" y2="250" stroke="#ffffff"/>
+<line x1="525" y1="250" x2="520" y2="250" stroke="#ffffff"/>
+<line x1="525" y1="250" x2="530" y2="250" stroke="#ffffff"/>
+<line x1="535" y1="250" x2="530" y2="250" stroke="#ffffff"/>
+<line x1="535" y1="250" x2="540" y2="250" stroke="#ffffff"/>
+<line x1="545" y1="250" x2="540" y2="250" stroke="#ffffff"/>
+<line x1="545" y1="250" x2="550" y2="250" stroke="#ffffff"/>
+<line x1="555" y1="250" x2="550" y2="250" stroke="#ffffff"/>
+<line x1="555" y1="250" x2="560" y2="250" stroke="#ffffff"/>
+<line x1="565" y1="250" x2="560" y2="250" stroke="#ffffff"/>
+<line x1="565" y1="250" x2="570" y2="250" stroke="#ffffff"/>
+<line x1="575" y1="250" x2="570" y2="250" stroke="#ffffff"/>
+<line x1="575" y1="250" x2="580" y2="250" stroke="#ffffff"/>
+<line x1="585" y1="250" x2="585" y2="240" stroke="#ffffff"/>
+<line x1="585" y1="250" x2="580" y2="250" stroke="#ffffff"/>
+<line x1="833" y1="252" x2="833" y2="240" stroke="#ffffff"/>
+<line x1="837" y1="252" x2="837" y2="240" stroke="#ffffff"/>
+<line x1="833" y1="248" x2="833" y2="260" stroke="#ffffff"/>
+<line x1="837" y1="248" x2="837" y2="260" stroke="#ffffff"/>
+<line x1="3" y1="272" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="272" x2="7" y2="260" stroke="#ffffff"/>
+<line x1="3" y1="268" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="268" x2="7" y2="280" stroke="#ffffff"/>
+<line x1="833" y1="272" x2="833" y2="260" stroke="#ffffff"/>
+<line x1="837" y1="272" x2="837" y2="260" stroke="#ffffff"/>
+<line x1="833" y1="268" x2="833" y2="280" stroke="#ffffff"/>
+<line x1="837" y1="268" x2="837" y2="280" stroke="#ffffff"/>
+<line x1="3" y1="292" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="292" x2="7" y2="280" stroke="#ffffff"/>
+<line x1="3" y1="288" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="288" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="833" y1="292" x2="833" y2="280" stroke="#ffffff"/>
+<line x1="837" y1="292" x2="837" y2="280" stroke="#ffffff"/>
+<line x1="833" y1="288" x2="833" y2="300" stroke="#ffffff"/>
+<line x1="837" y1="288" x2="837" y2="300" stroke="#ffffff"/>
+<line x1="3" y1="312" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="312" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="3" y1="308" x2="3" y2="320" stroke="#ffffff"/>
+<line x1="7" y1="308" x2="7" y2="320" stroke="#ffffff"/>
+<line x1="833" y1="312" x2="833" y2="300" stroke="#ffffff"/>
+<line x1="837" y1="312" x2="837" y2="300" stroke="#ffffff"/>
+<line x1="833" y1="308" x2="833" y2="320" stroke="#ffffff"/>
+<line x1="837" y1="308" x2="837" y2="320" stroke="#ffffff"/>
+<line x1="3" y1="332" x2="3" y2="320" stroke="#ffffff"/>
+<line x1="7" y1="332" x2="7" y2="320" stroke="#ffffff"/>
+<line x1="3" y1="328" x2="3" y2="340" stroke="#ffffff"/>
+<line x1="7" y1="328" x2="7" y2="340" stroke="#ffffff"/>
+<line x1="833" y1="332" x2="833" y2="320" stroke="#ffffff"/>
+<line x1="837" y1="332" x2="837" y2="320" stroke="#ffffff"/>
+<line x1="833" y1="328" x2="833" y2="340" stroke="#ffffff"/>
+<line x1="837" y1="328" x2="837" y2="340" stroke="#ffffff"/>
+<line x1="3" y1="352" x2="3" y2="340" stroke="#ffffff"/>
+<line x1="7" y1="352" x2="7" y2="340" stroke="#ffffff"/>
+<line x1="3" y1="348" x2="3" y2="360" stroke="#ffffff"/>
+<line x1="7" y1="348" x2="7" y2="360" stroke="#ffffff"/>
+<line x1="833" y1="352" x2="833" y2="340" stroke="#ffffff"/>
+<line x1="837" y1="352" x2="837" y2="340" stroke="#ffffff"/>
+<line x1="833" y1="348" x2="833" y2="360" stroke="#ffffff"/>
+<line x1="837" y1="348" x2="837" y2="360" stroke="#ffffff"/>
+<line x1="3" y1="372" x2="3" y2="360" stroke="#ffffff"/>
+<line x1="7" y1="372" x2="7" y2="360" stroke="#ffffff"/>
+<line x1="3" y1="368" x2="3" y2="380" stroke="#ffffff"/>
+<line x1="7" y1="368" x2="7" y2="380" stroke="#ffffff"/>
+<line x1="833" y1="372" x2="833" y2="360" stroke="#ffffff"/>
+<line x1="837" y1="372" x2="837" y2="360" stroke="#ffffff"/>
+<line x1="833" y1="368" x2="833" y2="380" stroke="#ffffff"/>
+<line x1="837" y1="368" x2="837" y2="380" stroke="#ffffff"/>
+<line x1="3" y1="392" x2="3" y2="380" stroke="#ffffff"/>
+<line x1="7" y1="392" x2="7" y2="380" stroke="#ffffff"/>
+<line x1="3" y1="388" x2="3" y2="400" stroke="#ffffff"/>
+<line x1="7" y1="388" x2="7" y2="400" stroke="#ffffff"/>
+<line x1="833" y1="392" x2="833" y2="380" stroke="#ffffff"/>
+<line x1="837" y1="392" x2="837" y2="380" stroke="#ffffff"/>
+<line x1="833" y1="388" x2="833" y2="400" stroke="#ffffff"/>
+<line x1="837" y1="388" x2="837" y2="400" stroke="#ffffff"/>
+<line x1="3" y1="412" x2="3" y2="400" stroke="#ffffff"/>
+<line x1="7" y1="412" x2="7" y2="400" stroke="#ffffff"/>
+<line x1="3" y1="408" x2="3" y2="420" stroke="#ffffff"/>
+<line x1="7" y1="408" x2="7" y2="420" stroke="#ffffff"/>
+<line x1="833" y1="412" x2="833" y2="400" stroke="#ffffff"/>
+<line x1="837" y1="412" x2="837" y2="400" stroke="#ffffff"/>
+<line x1="833" y1="408" x2="833" y2="420" stroke="#ffffff"/>
+<line x1="837" y1="408" x2="837" y2="420" stroke="#ffffff"/>
+<line x1="3" y1="432" x2="3" y2="420" stroke="#ffffff"/>
+<line x1="7" y1="432" x2="7" y2="420" stroke="#ffffff"/>
+<line x1="3" y1="428" x2="3" y2="440" stroke="#ffffff"/>
+<line x1="7" y1="428" x2="7" y2="440" stroke="#ffffff"/>
+<line x1="833" y1="432" x2="833" y2="420" stroke="#ffffff"/>
+<line x1="837" y1="432" x2="837" y2="420" stroke="#ffffff"/>
+<line x1="833" y1="428" x2="833" y2="440" stroke="#ffffff"/>
+<line x1="837" y1="428" x2="837" y2="440" stroke="#ffffff"/>
+<line x1="3" y1="452" x2="3" y2="440" stroke="#ffffff"/>
+<line x1="7" y1="452" x2="7" y2="440" stroke="#ffffff"/>
+<line x1="3" y1="448" x2="3" y2="460" stroke="#ffffff"/>
+<line x1="7" y1="448" x2="7" y2="460" stroke="#ffffff"/>
+<line x1="833" y1="452" x2="833" y2="440" stroke="#ffffff"/>
+<line x1="837" y1="452" x2="837" y2="440" stroke="#ffffff"/>
+<line x1="833" y1="448" x2="833" y2="460" stroke="#ffffff"/>
+<line x1="837" y1="448" x2="837" y2="460" stroke="#ffffff"/>
+<line x1="845" y1="450" x2="840" y2="450" stroke="#555555"/>
+<line x1="845" y1="450" x2="850" y2="450" stroke="#555555"/>
+<line x1="855" y1="450" x2="850" y2="450" stroke="#555555"/>
+<line x1="855" y1="450" x2="860" y2="450" stroke="#555555"/>
+<line x1="3" y1="472" x2="3" y2="460" stroke="#ffffff"/>
+<line x1="7" y1="472" x2="7" y2="460" stroke="#ffffff"/>
+<line x1="3" y1="468" x2="3" y2="480" stroke="#ffffff"/>
+<line x1="7" y1="468" x2="7" y2="480" stroke="#ffffff"/>
+<line x1="833" y1="472" x2="833" y2="460" stroke="#ffffff"/>
+<line x1="837" y1="472" x2="837" y2="460" stroke="#ffffff"/>
+<line x1="833" y1="468" x2="833" y2="480" stroke="#ffffff"/>
+<line x1="837" y1="468" x2="837" y2="480" stroke="#ffffff"/>
+<line x1="3" y1="492" x2="3" y2="480" stroke="#ffffff"/>
+<line x1="7" y1="492" x2="7" y2="480" stroke="#ffffff"/>
+<line x1="3" y1="488" x2="3" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="488" x2="7" y2="500" stroke="#ffffff"/>
+<line x1="833" y1="492" x2="833" y2="480" stroke="#ffffff"/>
+<line x1="837" y1="492" x2="837" y2="480" stroke="#ffffff"/>
+<line x1="833" y1="488" x2="833" y2="500" stroke="#ffffff"/>
+<line x1="837" y1="488" x2="837" y2="500" stroke="#ffffff"/>
+<line x1="3" y1="512" x2="3" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="508" x2="7" y2="500" stroke="#ffffff"/>
+<line x1="7" y1="508" x2="10" y2="508" stroke="#ffffff"/>
+<line x1="3" y1="512" x2="10" y2="512" stroke="#ffffff"/>
+<line x1="17" y1="508" x2="10" y2="508" stroke="#ffffff"/>
+<line x1="17" y1="512" x2="10" y2="512" stroke="#ffffff"/>
+<line x1="13" y1="508" x2="20" y2="508" stroke="#ffffff"/>
+<line x1="13" y1="512" x2="20" y2="512" stroke="#ffffff"/>
+<line x1="27" y1="508" x2="20" y2="508" stroke="#ffffff"/>
+<line x1="27" y1="512" x2="20" y2="512" stroke="#ffffff"/>
+<line x1="23" y1="508" x2="30" y2="508" stroke="#ffffff"/>
+<line x1="23" y1="512" x2="30" y2="512" stroke="#ffffff"/>
+<line x1="37" y1="508" x2="30" y2="508" stroke="#ffffff"/>
+<line x1="37" y1="512" x2="30" y2="512" stroke="#ffffff"/>
+<line x1="33" y1="508" x2="40" y2="508" stroke="#ffffff"/>
+<line x1="33" y1="512" x2="40" y2="512" stroke="#ffffff"/>
+<line x1="47" y1="508" x2="40" y2="508" stroke="#ffffff"/>
+<line x1="47" y1="512" x2="40" y2="512" stroke="#ffffff"/>
+<line x1="43" y1="508" x2="50" y2="508" stroke="#ffffff"/>
+<line x1="43" y1="512" x2="50" y2="512" stroke="#ffffff"/>
+<line x1="57" y1="508" x2="50" y2="508" stroke="#ffffff"/>
+<line x1="57" y1="512" x2="50" y2="512" stroke="#ffffff"/>
+<line x1="53" y1="508" x2="60" y2="508" stroke="#ffffff"/>
+<line x1="53" y1="512" x2="60" y2="512" stroke="#ffffff"/>
+<line x1="67" y1="508" x2="60" y2="508" stroke="#ffffff"/>
+<line x1="67" y1="512" x2="60" y2="512" stroke="#ffffff"/>
+<line x1="63" y1="508" x2="70" y2="508" stroke="#ffffff"/>
+<line x1="63" y1="512" x2="70" y2="512" stroke="#ffffff"/>
+<line x1="77" y1="508" x2="70" y2="508" stroke="#ffffff"/>
+<line x1="77" y1="512" x2="70" y2="512" stroke="#ffffff"/>
+<line x1="73" y1="508" x2="80" y2="508" stroke="#ffffff"/>
+<line x1="73" y1="512" x2="80" y2="512" stroke="#ffffff"/>
+<line x1="87" y1="508" x2="80" y2="508" stroke="#ffffff"/>
+<line x1="87" y1="512" x2="80" y2="512" stroke="#ffffff"/>
+<line x1="83" y1="508" x2="90" y2="508" stroke="#ffffff"/>
+<line x1="83" y1="512" x2="90" y2="512" stroke="#ffffff"/>
+<line x1="97" y1="508" x2="90" y2="508" stroke="#ffffff"/>
+<line x1="97" y1="512" x2="90" y2="512" stroke="#ffffff"/>
+<line x1="93" y1="508" x2="100" y2="508" stroke="#ffffff"/>
+<line x1="93" y1="512" x2="100" y2="512" stroke="#ffffff"/>
+<line x1="107" y1="508" x2="100" y2="508" stroke="#ffffff"/>
+<line x1="107" y1="512" x2="100" y2="512" stroke="#ffffff"/>
+<line x1="103" y1="508" x2="110" y2="508" stroke="#ffffff"/>
+<line x1="103" y1="512" x2="110" y2="512" stroke="#ffffff"/>
+<line x1="117" y1="508" x2="110" y2="508" stroke="#ffffff"/>
+<line x1="117" y1="512" x2="110" y2="512" stroke="#ffffff"/>
+<line x1="113" y1="508" x2="120" y2="508" stroke="#ffffff"/>
+<line x1="113" y1="512" x2="120" y2="512" stroke="#ffffff"/>
+<line x1="127" y1="508" x2="120" y2="508" stroke="#ffffff"/>
+<line x1="127" y1="512" x2="120" y2="512" stroke="#ffffff"/>
+<line x1="123" y1="508" x2="130" y2="508" stroke="#ffffff"/>
+<line x1="123" y1="512" x2="130" y2="512" stroke="#ffffff"/>
+<line x1="137" y1="508" x2="130" y2="508" stroke="#ffffff"/>
+<line x1="137" y1="512" x2="130" y2="512" stroke="#ffffff"/>
+<line x1="133" y1="508" x2="140" y2="508" stroke="#ffffff"/>
+<line x1="133" y1="512" x2="140" y2="512" stroke="#ffffff"/>
+<line x1="147" y1="508" x2="140" y2="508" stroke="#ffffff"/>
+<line x1="147" y1="512" x2="140" y2="512" stroke="#ffffff"/>
+<line x1="143" y1="508" x2="150" y2="508" stroke="#ffffff"/>
+<line x1="143" y1="512" x2="150" y2="512" stroke="#ffffff"/>
+<line x1="157" y1="508" x2="150" y2="508" stroke="#ffffff"/>
+<line x1="157" y1="512" x2="150" y2="512" stroke="#ffffff"/>
+<line x1="153" y1="508" x2="160" y2="508" stroke="#ffffff"/>
+<line x1="153" y1="512" x2="160" y2="512" stroke="#ffffff"/>
+<line x1="167" y1="508" x2="160" y2="508" stroke="#ffffff"/>
+<line x1="167" y1="512" x2="160" y2="512" stroke="#ffffff"/>
+<line x1="163" y1="508" x2="170" y2="508" stroke="#ffffff"/>
+<line x1="163" y1="512" x2="170" y2="512" stroke="#ffffff"/>
+<line x1="177" y1="508" x2="170" y2="508" stroke="#ffffff"/>
+<line x1="177" y1="512" x2="170" y2="512" stroke="#ffffff"/>
+<line x1="173" y1="508" x2="180" y2="508" stroke="#ffffff"/>
+<line x1="173" y1="512" x2="180" y2="512" stroke="#ffffff"/>
+<line x1="187" y1="508" x2="180" y2="508" stroke="#ffffff"/>
+<line x1="187" y1="512" x2="180" y2="512" stroke="#ffffff"/>
+<line x1="183" y1="508" x2="190" y2="508" stroke="#ffffff"/>
+<line x1="183" y1="512" x2="190" y2="512" stroke="#ffffff"/>
+<line x1="197" y1="508" x2="190" y2="508" stroke="#ffffff"/>
+<line x1="197" y1="512" x2="190" y2="512" stroke="#ffffff"/>
+<line x1="193" y1="508" x2="200" y2="508" stroke="#ffffff"/>
+<line x1="193" y1="512" x2="200" y2="512" stroke="#ffffff"/>
+<line x1="207" y1="508" x2="200" y2="508" stroke="#ffffff"/>
+<line x1="207" y1="512" x2="200" y2="512" stroke="#ffffff"/>
+<line x1="203" y1="508" x2="210" y2="508" stroke="#ffffff"/>
+<line x1="203" y1="512" x2="210" y2="512" stroke="#ffffff"/>
+<line x1="217" y1="508" x2="210" y2="508" stroke="#ffffff"/>
+<line x1="217" y1="512" x2="210" y2="512" stroke="#ffffff"/>
+<line x1="213" y1="508" x2="220" y2="508" stroke="#ffffff"/>
+<line x1="213" y1="512" x2="220" y2="512" stroke="#ffffff"/>
+<line x1="227" y1="508" x2="220" y2="508" stroke="#ffffff"/>
+<line x1="227" y1="512" x2="220" y2="512" stroke="#ffffff"/>
+<line x1="223" y1="508" x2="230" y2="508" stroke="#ffffff"/>
+<line x1="223" y1="512" x2="230" y2="512" stroke="#ffffff"/>
+<line x1="237" y1="508" x2="230" y2="508" stroke="#ffffff"/>
+<line x1="237" y1="512" x2="230" y2="512" stroke="#ffffff"/>
+<line x1="233" y1="508" x2="240" y2="508" stroke="#ffffff"/>
+<line x1="233" y1="512" x2="240" y2="512" stroke="#ffffff"/>
+<line x1="247" y1="508" x2="240" y2="508" stroke="#ffffff"/>
+<line x1="247" y1="512" x2="240" y2="512" stroke="#ffffff"/>
+<line x1="243" y1="508" x2="250" y2="508" stroke="#ffffff"/>
+<line x1="243" y1="512" x2="250" y2="512" stroke="#ffffff"/>
+<line x1="257" y1="508" x2="250" y2="508" stroke="#ffffff"/>
+<line x1="257" y1="512" x2="250" y2="512" stroke="#ffffff"/>
+<line x1="253" y1="508" x2="260" y2="508" stroke="#ffffff"/>
+<line x1="253" y1="512" x2="260" y2="512" stroke="#ffffff"/>
+<line x1="267" y1="508" x2="260" y2="508" stroke="#ffffff"/>
+<line x1="267" y1="512" x2="260" y2="512" stroke="#ffffff"/>
+<line x1="263" y1="508" x2="270" y2="508" stroke="#ffffff"/>
+<line x1="263" y1="512" x2="270" y2="512" stroke="#ffffff"/>
+<line x1="277" y1="508" x2="270" y2="508" stroke="#ffffff"/>
+<line x1="277" y1="512" x2="270" y2="512" stroke="#ffffff"/>
+<line x1="273" y1="508" x2="280" y2="508" stroke="#ffffff"/>
+<line x1="273" y1="512" x2="280" y2="512" stroke="#ffffff"/>
+<line x1="287" y1="508" x2="280" y2="508" stroke="#ffffff"/>
+<line x1="287" y1="512" x2="280" y2="512" stroke="#ffffff"/>
+<line x1="283" y1="508" x2="290" y2="508" stroke="#ffffff"/>
+<line x1="283" y1="512" x2="290" y2="512" stroke="#ffffff"/>
+<line x1="297" y1="508" x2="290" y2="508" stroke="#ffffff"/>
+<line x1="297" y1="512" x2="290" y2="512" stroke="#ffffff"/>
+<line x1="293" y1="508" x2="300" y2="508" stroke="#ffffff"/>
+<line x1="293" y1="512" x2="300" y2="512" stroke="#ffffff"/>
+<line x1="307" y1="508" x2="300" y2="508" stroke="#ffffff"/>
+<line x1="307" y1="512" x2="300" y2="512" stroke="#ffffff"/>
+<line x1="303" y1="508" x2="310" y2="508" stroke="#ffffff"/>
+<line x1="303" y1="512" x2="310" y2="512" stroke="#ffffff"/>
+<line x1="317" y1="508" x2="310" y2="508" stroke="#ffffff"/>
+<line x1="317" y1="512" x2="310" y2="512" stroke="#ffffff"/>
+<line x1="313" y1="508" x2="320" y2="508" stroke="#ffffff"/>
+<line x1="313" y1="512" x2="320" y2="512" stroke="#ffffff"/>
+<line x1="327" y1="508" x2="320" y2="508" stroke="#ffffff"/>
+<line x1="327" y1="512" x2="320" y2="512" stroke="#ffffff"/>
+<line x1="323" y1="508" x2="330" y2="508" stroke="#ffffff"/>
+<line x1="323" y1="512" x2="330" y2="512" stroke="#ffffff"/>
+<line x1="337" y1="508" x2="330" y2="508" stroke="#ffffff"/>
+<line x1="337" y1="512" x2="330" y2="512" stroke="#ffffff"/>
+<line x1="333" y1="508" x2="340" y2="508" stroke="#ffffff"/>
+<line x1="333" y1="512" x2="340" y2="512" stroke="#ffffff"/>
+<line x1="347" y1="508" x2="340" y2="508" stroke="#ffffff"/>
+<line x1="347" y1="512" x2="340" y2="512" stroke="#ffffff"/>
+<line x1="343" y1="508" x2="350" y2="508" stroke="#ffffff"/>
+<line x1="343" y1="512" x2="350" y2="512" stroke="#ffffff"/>
+<line x1="357" y1="508" x2="350" y2="508" stroke="#ffffff"/>
+<line x1="357" y1="512" x2="350" y2="512" stroke="#ffffff"/>
+<line x1="353" y1="508" x2="360" y2="508" stroke="#ffffff"/>
+<line x1="353" y1="512" x2="360" y2="512" stroke="#ffffff"/>
+<line x1="367" y1="508" x2="360" y2="508" stroke="#ffffff"/>
+<line x1="367" y1="512" x2="360" y2="512" stroke="#ffffff"/>
+<line x1="363" y1="508" x2="370" y2="508" stroke="#ffffff"/>
+<line x1="363" y1="512" x2="370" y2="512" stroke="#ffffff"/>
+<line x1="377" y1="508" x2="370" y2="508" stroke="#ffffff"/>
+<line x1="377" y1="512" x2="370" y2="512" stroke="#ffffff"/>
+<line x1="373" y1="508" x2="380" y2="508" stroke="#ffffff"/>
+<line x1="373" y1="512" x2="380" y2="512" stroke="#ffffff"/>
+<line x1="387" y1="508" x2="380" y2="508" stroke="#ffffff"/>
+<line x1="387" y1="512" x2="380" y2="512" stroke="#ffffff"/>
+<line x1="383" y1="508" x2="390" y2="508" stroke="#ffffff"/>
+<line x1="383" y1="512" x2="390" y2="512" stroke="#ffffff"/>
+<line x1="397" y1="508" x2="390" y2="508" stroke="#ffffff"/>
+<line x1="397" y1="512" x2="390" y2="512" stroke="#ffffff"/>
+<line x1="393" y1="508" x2="400" y2="508" stroke="#ffffff"/>
+<line x1="393" y1="512" x2="400" y2="512" stroke="#ffffff"/>
+<line x1="407" y1="508" x2="400" y2="508" stroke="#ffffff"/>
+<line x1="407" y1="512" x2="400" y2="512" stroke="#ffffff"/>
+<line x1="403" y1="508" x2="410" y2="508" stroke="#ffffff"/>
+<line x1="403" y1="512" x2="410" y2="512" stroke="#ffffff"/>
+<line x1="417" y1="508" x2="410" y2="508" stroke="#ffffff"/>
+<line x1="417" y1="512" x2="410" y2="512" stroke="#ffffff"/>
+<line x1="413" y1="508" x2="420" y2="508" stroke="#ffffff"/>
+<line x1="413" y1="512" x2="420" y2="512" stroke="#ffffff"/>
+<line x1="427" y1="508" x2="420" y2="508" stroke="#ffffff"/>
+<line x1="427" y1="512" x2="420" y2="512" stroke="#ffffff"/>
+<line x1="423" y1="508" x2="430" y2="508" stroke="#ffffff"/>
+<line x1="423" y1="512" x2="430" y2="512" stroke="#ffffff"/>
+<line x1="437" y1="508" x2="430" y2="508" stroke="#ffffff"/>
+<line x1="437" y1="512" x2="430" y2="512" stroke="#ffffff"/>
+<line x1="433" y1="508" x2="440" y2="508" stroke="#ffffff"/>
+<line x1="433" y1="512" x2="440" y2="512" stroke="#ffffff"/>
+<line x1="447" y1="508" x2="440" y2="508" stroke="#ffffff"/>
+<line x1="447" y1="512" x2="440" y2="512" stroke="#ffffff"/>
+<line x1="443" y1="508" x2="450" y2="508" stroke="#ffffff"/>
+<line x1="443" y1="512" x2="450" y2="512" stroke="#ffffff"/>
+<line x1="457" y1="508" x2="450" y2="508" stroke="#ffffff"/>
+<line x1="457" y1="512" x2="450" y2="512" stroke="#ffffff"/>
+<line x1="453" y1="508" x2="460" y2="508" stroke="#ffffff"/>
+<line x1="453" y1="512" x2="460" y2="512" stroke="#ffffff"/>
+<line x1="467" y1="508" x2="460" y2="508" stroke="#ffffff"/>
+<line x1="467" y1="512" x2="460" y2="512" stroke="#ffffff"/>
+<line x1="463" y1="508" x2="470" y2="508" stroke="#ffffff"/>
+<line x1="463" y1="512" x2="470" y2="512" stroke="#ffffff"/>
+<line x1="477" y1="508" x2="470" y2="508" stroke="#ffffff"/>
+<line x1="477" y1="512" x2="470" y2="512" stroke="#ffffff"/>
+<line x1="473" y1="508" x2="480" y2="508" stroke="#ffffff"/>
+<line x1="473" y1="512" x2="480" y2="512" stroke="#ffffff"/>
+<line x1="487" y1="508" x2="480" y2="508" stroke="#ffffff"/>
+<line x1="487" y1="512" x2="480" y2="512" stroke="#ffffff"/>
+<line x1="483" y1="508" x2="490" y2="508" stroke="#ffffff"/>
+<line x1="483" y1="512" x2="490" y2="512" stroke="#ffffff"/>
+<line x1="497" y1="508" x2="490" y2="508" stroke="#ffffff"/>
+<line x1="497" y1="512" x2="490" y2="512" stroke="#ffffff"/>
+<line x1="493" y1="508" x2="500" y2="508" stroke="#ffffff"/>
+<line x1="493" y1="512" x2="500" y2="512" stroke="#ffffff"/>
+<line x1="507" y1="508" x2="500" y2="508" stroke="#ffffff"/>
+<line x1="507" y1="512" x2="500" y2="512" stroke="#ffffff"/>
+<line x1="503" y1="508" x2="510" y2="508" stroke="#ffffff"/>
+<line x1="503" y1="512" x2="510" y2="512" stroke="#ffffff"/>
+<line x1="517" y1="508" x2="510" y2="508" stroke="#ffffff"/>
+<line x1="517" y1="512" x2="510" y2="512" stroke="#ffffff"/>
+<line x1="513" y1="508" x2="520" y2="508" stroke="#ffffff"/>
+<line x1="513" y1="512" x2="520" y2="512" stroke="#ffffff"/>
+<line x1="527" y1="508" x2="520" y2="508" stroke="#ffffff"/>
+<line x1="527" y1="512" x2="520" y2="512" stroke="#ffffff"/>
+<line x1="523" y1="508" x2="530" y2="508" stroke="#ffffff"/>
+<line x1="523" y1="512" x2="530" y2="512" stroke="#ffffff"/>
+<line x1="537" y1="508" x2="530" y2="508" stroke="#ffffff"/>
+<line x1="537" y1="512" x2="530" y2="512" stroke="#ffffff"/>
+<line x1="533" y1="508" x2="540" y2="508" stroke="#ffffff"/>
+<line x1="533" y1="512" x2="540" y2="512" stroke="#ffffff"/>
+<line x1="547" y1="508" x2="540" y2="508" stroke="#ffffff"/>
+<line x1="547" y1="512" x2="540" y2="512" stroke="#ffffff"/>
+<line x1="543" y1="508" x2="550" y2="508" stroke="#ffffff"/>
+<line x1="543" y1="512" x2="550" y2="512" stroke="#ffffff"/>
+<line x1="557" y1="508" x2="550" y2="508" stroke="#ffffff"/>
+<line x1="557" y1="512" x2="550" y2="512" stroke="#ffffff"/>
+<line x1="553" y1="508" x2="560" y2="508" stroke="#ffffff"/>
+<line x1="553" y1="512" x2="560" y2="512" stroke="#ffffff"/>
+<line x1="567" y1="508" x2="560" y2="508" stroke="#ffffff"/>
+<line x1="567" y1="512" x2="560" y2="512" stroke="#ffffff"/>
+<line x1="563" y1="508" x2="570" y2="508" stroke="#ffffff"/>
+<line x1="563" y1="512" x2="570" y2="512" stroke="#ffffff"/>
+<line x1="577" y1="508" x2="570" y2="508" stroke="#ffffff"/>
+<line x1="577" y1="512" x2="570" y2="512" stroke="#ffffff"/>
+<line x1="573" y1="508" x2="580" y2="508" stroke="#ffffff"/>
+<line x1="573" y1="512" x2="580" y2="512" stroke="#ffffff"/>
+<line x1="587" y1="508" x2="580" y2="508" stroke="#ffffff"/>
+<line x1="587" y1="512" x2="580" y2="512" stroke="#ffffff"/>
+<line x1="583" y1="508" x2="590" y2="508" stroke="#ffffff"/>
+<line x1="583" y1="512" x2="590" y2="512" stroke="#ffffff"/>
+<line x1="597" y1="508" x2="590" y2="508" stroke="#ffffff"/>
+<line x1="597" y1="512" x2="590" y2="512" stroke="#ffffff"/>
+<line x1="593" y1="508" x2="600" y2="508" stroke="#ffffff"/>
+<line x1="593" y1="512" x2="600" y2="512" stroke="#ffffff"/>
+<line x1="607" y1="508" x2="600" y2="508" stroke="#ffffff"/>
+<line x1="607" y1="512" x2="600" y2="512" stroke="#ffffff"/>
+<line x1="603" y1="508" x2="610" y2="508" stroke="#ffffff"/>
+<line x1="603" y1="512" x2="610" y2="512" stroke="#ffffff"/>
+<line x1="617" y1="508" x2="610" y2="508" stroke="#ffffff"/>
+<line x1="617" y1="512" x2="610" y2="512" stroke="#ffffff"/>
+<line x1="613" y1="508" x2="620" y2="508" stroke="#ffffff"/>
+<line x1="613" y1="512" x2="620" y2="512" stroke="#ffffff"/>
+<line x1="627" y1="508" x2="620" y2="508" stroke="#ffffff"/>
+<line x1="627" y1="512" x2="620" y2="512" stroke="#ffffff"/>
+<line x1="623" y1="508" x2="630" y2="508" stroke="#ffffff"/>
+<line x1="623" y1="512" x2="630" y2="512" stroke="#ffffff"/>
+<line x1="637" y1="508" x2="630" y2="508" stroke="#ffffff"/>
+<line x1="637" y1="512" x2="630" y2="512" stroke="#ffffff"/>
+<line x1="633" y1="508" x2="640" y2="508" stroke="#ffffff"/>
+<line x1="633" y1="512" x2="640" y2="512" stroke="#ffffff"/>
+<line x1="647" y1="508" x2="640" y2="508" stroke="#ffffff"/>
+<line x1="647" y1="512" x2="640" y2="512" stroke="#ffffff"/>
+<line x1="643" y1="508" x2="650" y2="508" stroke="#ffffff"/>
+<line x1="643" y1="512" x2="650" y2="512" stroke="#ffffff"/>
+<line x1="657" y1="508" x2="650" y2="508" stroke="#ffffff"/>
+<line x1="657" y1="512" x2="650" y2="512" stroke="#ffffff"/>
+<line x1="653" y1="508" x2="660" y2="508" stroke="#ffffff"/>
+<line x1="653" y1="512" x2="660" y2="512" stroke="#ffffff"/>
+<line x1="667" y1="508" x2="660" y2="508" stroke="#ffffff"/>
+<line x1="667" y1="512" x2="660" y2="512" stroke="#ffffff"/>
+<line x1="663" y1="508" x2="670" y2="508" stroke="#ffffff"/>
+<line x1="663" y1="512" x2="670" y2="512" stroke="#ffffff"/>
+<line x1="677" y1="508" x2="670" y2="508" stroke="#ffffff"/>
+<line x1="677" y1="512" x2="670" y2="512" stroke="#ffffff"/>
+<line x1="673" y1="508" x2="680" y2="508" stroke="#ffffff"/>
+<line x1="673" y1="512" x2="680" y2="512" stroke="#ffffff"/>
+<line x1="687" y1="508" x2="680" y2="508" stroke="#ffffff"/>
+<line x1="687" y1="512" x2="680" y2="512" stroke="#ffffff"/>
+<line x1="683" y1="508" x2="690" y2="508" stroke="#ffffff"/>
+<line x1="683" y1="512" x2="690" y2="512" stroke="#ffffff"/>
+<line x1="697" y1="508" x2="690" y2="508" stroke="#ffffff"/>
+<line x1="697" y1="512" x2="690" y2="512" stroke="#ffffff"/>
+<line x1="693" y1="508" x2="700" y2="508" stroke="#ffffff"/>
+<line x1="693" y1="512" x2="700" y2="512" stroke="#ffffff"/>
+<line x1="707" y1="508" x2="700" y2="508" stroke="#ffffff"/>
+<line x1="707" y1="512" x2="700" y2="512" stroke="#ffffff"/>
+<line x1="703" y1="508" x2="710" y2="508" stroke="#ffffff"/>
+<line x1="703" y1="512" x2="710" y2="512" stroke="#ffffff"/>
+<line x1="717" y1="508" x2="710" y2="508" stroke="#ffffff"/>
+<line x1="717" y1="512" x2="710" y2="512" stroke="#ffffff"/>
+<line x1="713" y1="508" x2="720" y2="508" stroke="#ffffff"/>
+<line x1="713" y1="512" x2="720" y2="512" stroke="#ffffff"/>
+<line x1="727" y1="508" x2="720" y2="508" stroke="#ffffff"/>
+<line x1="727" y1="512" x2="720" y2="512" stroke="#ffffff"/>
+<line x1="723" y1="508" x2="730" y2="508" stroke="#ffffff"/>
+<line x1="723" y1="512" x2="730" y2="512" stroke="#ffffff"/>
+<line x1="737" y1="508" x2="730" y2="508" stroke="#ffffff"/>
+<line x1="737" y1="512" x2="730" y2="512" stroke="#ffffff"/>
+<line x1="733" y1="508" x2="740" y2="508" stroke="#ffffff"/>
+<line x1="733" y1="512" x2="740" y2="512" stroke="#ffffff"/>
+<line x1="747" y1="508" x2="740" y2="508" stroke="#ffffff"/>
+<line x1="747" y1="512" x2="740" y2="512" stroke="#ffffff"/>
+<line x1="743" y1="508" x2="750" y2="508" stroke="#ffffff"/>
+<line x1="743" y1="512" x2="750" y2="512" stroke="#ffffff"/>
+<line x1="757" y1="508" x2="750" y2="508" stroke="#ffffff"/>
+<line x1="757" y1="512" x2="750" y2="512" stroke="#ffffff"/>
+<line x1="753" y1="508" x2="760" y2="508" stroke="#ffffff"/>
+<line x1="753" y1="512" x2="760" y2="512" stroke="#ffffff"/>
+<line x1="767" y1="508" x2="760" y2="508" stroke="#ffffff"/>
+<line x1="767" y1="512" x2="760" y2="512" stroke="#ffffff"/>
+<line x1="763" y1="508" x2="770" y2="508" stroke="#ffffff"/>
+<line x1="763" y1="512" x2="770" y2="512" stroke="#ffffff"/>
+<line x1="777" y1="508" x2="770" y2="508" stroke="#ffffff"/>
+<line x1="777" y1="512" x2="770" y2="512" stroke="#ffffff"/>
+<line x1="773" y1="508" x2="780" y2="508" stroke="#ffffff"/>
+<line x1="773" y1="512" x2="780" y2="512" stroke="#ffffff"/>
+<line x1="787" y1="508" x2="780" y2="508" stroke="#ffffff"/>
+<line x1="787" y1="512" x2="780" y2="512" stroke="#ffffff"/>
+<line x1="783" y1="508" x2="790" y2="508" stroke="#ffffff"/>
+<line x1="783" y1="512" x2="790" y2="512" stroke="#ffffff"/>
+<line x1="797" y1="508" x2="790" y2="508" stroke="#ffffff"/>
+<line x1="797" y1="512" x2="790" y2="512" stroke="#ffffff"/>
+<line x1="793" y1="508" x2="800" y2="508" stroke="#ffffff"/>
+<line x1="793" y1="512" x2="800" y2="512" stroke="#ffffff"/>
+<line x1="807" y1="508" x2="800" y2="508" stroke="#ffffff"/>
+<line x1="807" y1="512" x2="800" y2="512" stroke="#ffffff"/>
+<line x1="803" y1="508" x2="810" y2="508" stroke="#ffffff"/>
+<line x1="803" y1="512" x2="810" y2="512" stroke="#ffffff"/>
+<line x1="817" y1="508" x2="810" y2="508" stroke="#ffffff"/>
+<line x1="817" y1="512" x2="810" y2="512" stroke="#ffffff"/>
+<line x1="813" y1="508" x2="820" y2="508" stroke="#ffffff"/>
+<line x1="813" y1="512" x2="820" y2="512" stroke="#ffffff"/>
+<line x1="825" y1="510" x2="820" y2="510" stroke="#55ffff"/>
+<line x1="825" y1="510" x2="830" y2="510" stroke="#55ffff"/>
+<line x1="835" y1="510" x2="835" y2="500" stroke="#55ffff"/>
+<line x1="835" y1="510" x2="830" y2="510" stroke="#55ffff"/>
+<line x1="5" y1="530" x2="0" y2="530" stroke="#d8d8d8"/>
+<line x1="5" y1="530" x2="10" y2="530" stroke="#d8d8d8"/>
+<line x1="15" y1="530" x2="10" y2="530" stroke="#d8d8d8"/>
+<line x1="15" y1="530" x2="20" y2="530" stroke="#d8d8d8"/>
+<line x1="25" y1="530" x2="20" y2="530" stroke="#555555"/>
+<line x1="25" y1="530" x2="30" y2="530" stroke="#555555"/>
+<line x1="35" y1="530" x2="30" y2="530" stroke="#555555"/>
+<line x1="35" y1="530" x2="40" y2="530" stroke="#555555"/>
+<line x1="45" y1="530" x2="40" y2="530" stroke="#555555"/>
+<line x1="45" y1="530" x2="50" y2="530" stroke="#555555"/>
+<line x1="55" y1="530" x2="50" y2="530" stroke="#555555"/>
+<line x1="55" y1="530" x2="60" y2="530" stroke="#555555"/>
+<line x1="65" y1="530" x2="60" y2="530" stroke="#555555"/>
+<line x1="65" y1="530" x2="70" y2="530" stroke="#555555"/>
+<line x1="75" y1="530" x2="70" y2="530" stroke="#555555"/>
+<line x1="75" y1="530" x2="80" y2="530" stroke="#555555"/>
+<line x1="85" y1="530" x2="80" y2="530" stroke="#555555"/>
+<line x1="85" y1="530" x2="90" y2="530" stroke="#555555"/>
+<line x1="95" y1="530" x2="90" y2="530" stroke="#555555"/>
+<line x1="95" y1="530" x2="100" y2="530" stroke="#555555"/>
+<line x1="105" y1="530" x2="100" y2="530" stroke="#555555"/>
+<line x1="105" y1="530" x2="110" y2="530" stroke="#555555"/>
+<line x1="115" y1="530" x2="110" y2="530" stroke="#555555"/>
+<line x1="115" y1="530" x2="120" y2="530" stroke="#555555"/>
+<line x1="125" y1="530" x2="120" y2="530" stroke="#555555"/>
+<line x1="125" y1="530" x2="130" y2="530" stroke="#555555"/>
+<line x1="135" y1="530" x2="130" y2="530" stroke="#555555"/>
+<line x1="135" y1="530" x2="140" y2="530" stroke="#555555"/>
+<line x1="145" y1="530" x2="140" y2="530" stroke="#555555"/>
+<line x1="145" y1="530" x2="150" y2="530" stroke="#555555"/>
+<line x1="155" y1="530" x2="150" y2="530" stroke="#555555"/>
+<line x1="155" y1="530" x2="160" y2="530" stroke="#555555"/>
+<line x1="165" y1="530" x2="160" y2="530" stroke="#555555"/>
+<line x1="165" y1="530" x2="170" y2="530" stroke="#555555"/>
+<line x1="175" y1="530" x2="170" y2="530" stroke="#555555"/>
+<line x1="175" y1="530" x2="180" y2="530" stroke="#555555"/>
+<line x1="185" y1="530" x2="180" y2="530" stroke="#555555"/>
+<line x1="185" y1="530" x2="190" y2="530" stroke="#555555"/>
+<line x1="195" y1="530" x2="190" y2="530" stroke="#555555"/>
+<line x1="195" y1="530" x2="200" y2="530" stroke="#555555"/>
+<line x1="205" y1="530" x2="200" y2="530" stroke="#555555"/>
+<line x1="205" y1="530" x2="210" y2="530" stroke="#555555"/>
+<line x1="215" y1="530" x2="210" y2="530" stroke="#555555"/>
+<line x1="215" y1="530" x2="220" y2="530" stroke="#555555"/>
+<line x1="225" y1="530" x2="220" y2="530" stroke="#555555"/>
+<line x1="225" y1="530" x2="230" y2="530" stroke="#555555"/>
+<line x1="235" y1="530" x2="230" y2="530" stroke="#555555"/>
+<line x1="235" y1="530" x2="240" y2="530" stroke="#555555"/>
+<line x1="245" y1="530" x2="240" y2="530" stroke="#555555"/>
+<line x1="245" y1="530" x2="250" y2="530" stroke="#555555"/>
+<line x1="255" y1="530" x2="250" y2="530" stroke="#555555"/>
+<line x1="255" y1="530" x2="260" y2="530" stroke="#555555"/>
+<line x1="265" y1="530" x2="260" y2="530" stroke="#555555"/>
+<line x1="265" y1="530" x2="270" y2="530" stroke="#555555"/>
+<line x1="275" y1="530" x2="270" y2="530" stroke="#555555"/>
+<line x1="275" y1="530" x2="280" y2="530" stroke="#555555"/>
+<line x1="285" y1="530" x2="280" y2="530" stroke="#555555"/>
+<line x1="285" y1="530" x2="290" y2="530" stroke="#555555"/>
+<line x1="295" y1="530" x2="290" y2="530" stroke="#555555"/>
+<line x1="295" y1="530" x2="300" y2="530" stroke="#555555"/>
+<line x1="305" y1="530" x2="300" y2="530" stroke="#555555"/>
+<line x1="305" y1="530" x2="310" y2="530" stroke="#555555"/>
+<line x1="315" y1="530" x2="310" y2="530" stroke="#555555"/>
+<line x1="315" y1="530" x2="320" y2="530" stroke="#555555"/>
+<line x1="325" y1="530" x2="320" y2="530" stroke="#555555"/>
+<line x1="325" y1="530" x2="330" y2="530" stroke="#555555"/>
+<line x1="335" y1="530" x2="330" y2="530" stroke="#555555"/>
+<line x1="335" y1="530" x2="340" y2="530" stroke="#555555"/>
+<line x1="345" y1="530" x2="340" y2="530" stroke="#555555"/>
+<line x1="345" y1="530" x2="350" y2="530" stroke="#555555"/>
+<line x1="355" y1="530" x2="350" y2="530" stroke="#555555"/>
+<line x1="355" y1="530" x2="360" y2="530" stroke="#555555"/>
+<line x1="365" y1="530" x2="360" y2="530" stroke="#555555"/>
+<line x1="365" y1="530" x2="370" y2="530" stroke="#555555"/>
+<line x1="375" y1="530" x2="370" y2="530" stroke="#555555"/>
+<line x1="375" y1="530" x2="380" y2="530" stroke="#555555"/>
+<line x1="385" y1="530" x2="380" y2="530" stroke="#555555"/>
+<line x1="385" y1="530" x2="390" y2="530" stroke="#555555"/>
+<line x1="395" y1="530" x2="390" y2="530" stroke="#555555"/>
+<line x1="395" y1="530" x2="400" y2="530" stroke="#555555"/>
+<line x1="405" y1="530" x2="400" y2="530" stroke="#555555"/>
+<line x1="405" y1="530" x2="410" y2="530" stroke="#555555"/>
+<line x1="415" y1="530" x2="415" y2="520" stroke="#555555"/>
+<line x1="415" y1="530" x2="410" y2="530" stroke="#555555"/>
+<line x1="425" y1="530" x2="425" y2="520" stroke="#555555"/>
+<line x1="425" y1="530" x2="430" y2="530" stroke="#555555"/>
+<line x1="435" y1="530" x2="430" y2="530" stroke="#555555"/>
+<line x1="435" y1="530" x2="440" y2="530" stroke="#555555"/>
+<line x1="445" y1="530" x2="440" y2="530" stroke="#555555"/>
+<line x1="445" y1="530" x2="450" y2="530" stroke="#555555"/>
+<line x1="455" y1="530" x2="450" y2="530" stroke="#555555"/>
+<line x1="455" y1="530" x2="460" y2="530" stroke="#555555"/>
+<line x1="465" y1="530" x2="460" y2="530" stroke="#555555"/>
+<line x1="465" y1="530" x2="470" y2="530" stroke="#555555"/>
+<line x1="475" y1="530" x2="470" y2="530" stroke="#555555"/>
+<line x1="475" y1="530" x2="480" y2="530" stroke="#555555"/>
+<line x1="485" y1="530" x2="480" y2="530" stroke="#555555"/>
+<line x1="485" y1="530" x2="490" y2="530" stroke="#555555"/>
+<line x1="495" y1="530" x2="490" y2="530" stroke="#555555"/>
+<line x1="495" y1="530" x2="500" y2="530" stroke="#555555"/>
+<line x1="505" y1="530" x2="500" y2="530" stroke="#555555"/>
+<line x1="505" y1="530" x2="510" y2="530" stroke="#555555"/>
+<line x1="515" y1="530" x2="510" y2="530" stroke="#555555"/>
+<line x1="515" y1="530" x2="520" y2="530" stroke="#555555"/>
+<line x1="525" y1="530" x2="520" y2="530" stroke="#555555"/>
+<line x1="525" y1="530" x2="530" y2="530" stroke="#555555"/>
+<line x1="535" y1="530" x2="530" y2="530" stroke="#555555"/>
+<line x1="535" y1="530" x2="540" y2="530" stroke="#555555"/>
+<line x1="545" y1="530" x2="540" y2="530" stroke="#555555"/>
+<line x1="545" y1="530" x2="550" y2="530" stroke="#555555"/>
+<line x1="555" y1="530" x2="550" y2="530" stroke="#555555"/>
+<line x1="555" y1="530" x2="560" y2="530" stroke="#555555"/>
+<line x1="565" y1="530" x2="560" y2="530" stroke="#555555"/>
+<line x1="565" y1="530" x2="570" y2="530" stroke="#555555"/>
+<line x1="575" y1="530" x2="570" y2="530" stroke="#555555"/>
+<line x1="575" y1="530" x2="580" y2="530" stroke="#555555"/>
+<line x1="585" y1="530" x2="580" y2="530" stroke="#555555"/>
+<line x1="585" y1="530" x2="590" y2="530" stroke="#555555"/>
+<line x1="595" y1="530" x2="590" y2="530" stroke="#555555"/>
+<line x1="595" y1="530" x2="600" y2="530" stroke="#555555"/>
+<line x1="605" y1="530" x2="600" y2="530" stroke="#555555"/>
+<line x1="605" y1="530" x2="610" y2="530" stroke="#555555"/>
+<line x1="615" y1="530" x2="610" y2="530" stroke="#555555"/>
+<line x1="615" y1="530" x2="620" y2="530" stroke="#555555"/>
+<line x1="625" y1="530" x2="620" y2="530" stroke="#555555"/>
+<line x1="625" y1="530" x2="630" y2="530" stroke="#555555"/>
+<line x1="635" y1="530" x2="630" y2="530" stroke="#555555"/>
+<line x1="635" y1="530" x2="640" y2="530" stroke="#555555"/>
+<line x1="645" y1="530" x2="640" y2="530" stroke="#555555"/>
+<line x1="645" y1="530" x2="650" y2="530" stroke="#555555"/>
+<line x1="655" y1="530" x2="650" y2="530" stroke="#555555"/>
+<line x1="655" y1="530" x2="660" y2="530" stroke="#555555"/>
+<line x1="665" y1="530" x2="660" y2="530" stroke="#555555"/>
+<line x1="665" y1="530" x2="670" y2="530" stroke="#555555"/>
+<line x1="675" y1="530" x2="670" y2="530" stroke="#555555"/>
+<line x1="675" y1="530" x2="680" y2="530" stroke="#555555"/>
+<line x1="685" y1="530" x2="680" y2="530" stroke="#555555"/>
+<line x1="685" y1="530" x2="690" y2="530" stroke="#555555"/>
+<line x1="695" y1="530" x2="690" y2="530" stroke="#555555"/>
+<line x1="695" y1="530" x2="700" y2="530" stroke="#555555"/>
+<line x1="705" y1="530" x2="700" y2="530" stroke="#555555"/>
+<line x1="705" y1="530" x2="710" y2="530" stroke="#555555"/>
+<line x1="715" y1="530" x2="710" y2="530" stroke="#555555"/>
+<line x1="715" y1="530" x2="720" y2="530" stroke="#555555"/>
+<line x1="725" y1="530" x2="720" y2="530" stroke="#555555"/>
+<line x1="725" y1="530" x2="730" y2="530" stroke="#555555"/>
+<line x1="735" y1="530" x2="730" y2="530" stroke="#555555"/>
+<line x1="735" y1="530" x2="740" y2="530" stroke="#555555"/>
+<line x1="745" y1="530" x2="740" y2="530" stroke="#555555"/>
+<line x1="745" y1="530" x2="750" y2="530" stroke="#555555"/>
+<line x1="755" y1="530" x2="750" y2="530" stroke="#555555"/>
+<line x1="755" y1="530" x2="760" y2="530" stroke="#555555"/>
+<line x1="765" y1="530" x2="760" y2="530" stroke="#555555"/>
+<line x1="765" y1="530" x2="770" y2="530" stroke="#555555"/>
+<line x1="775" y1="530" x2="770" y2="530" stroke="#555555"/>
+<line x1="775" y1="530" x2="780" y2="530" stroke="#555555"/>
+<line x1="785" y1="530" x2="780" y2="530" stroke="#555555"/>
+<line x1="785" y1="530" x2="790" y2="530" stroke="#555555"/>
+<line x1="795" y1="530" x2="790" y2="530" stroke="#555555"/>
+<line x1="795" y1="530" x2="800" y2="530" stroke="#555555"/>
+<line x1="805" y1="530" x2="800" y2="530" stroke="#555555"/>
+<line x1="805" y1="530" x2="810" y2="530" stroke="#555555"/>
+<line x1="815" y1="530" x2="810" y2="530" stroke="#555555"/>
+<line x1="815" y1="530" x2="820" y2="530" stroke="#555555"/>
+<line x1="825" y1="530" x2="820" y2="530" stroke="#555555"/>
+<line x1="825" y1="530" x2="830" y2="530" stroke="#555555"/>
+<line x1="835" y1="530" x2="830" y2="530" stroke="#555555"/>
+<line x1="835" y1="530" x2="840" y2="530" stroke="#555555"/>
+<line x1="845" y1="530" x2="840" y2="530" stroke="#555555"/>
+<line x1="845" y1="530" x2="850" y2="530" stroke="#555555"/>
+<line x1="855" y1="530" x2="850" y2="530" stroke="#555555"/>
+<line x1="855" y1="530" x2="860" y2="530" stroke="#555555"/>
+</g>
+</g>
+</svg>
+</p>
+<p>API клиент нь Postman, Bruno-гийн адил HTTP хүсэлт илгээж, буцаж ирснийг харуулна. Хүсэлтүүдийг Bruno-тэй ижил
+хадгална: <strong>цуглуулга</strong> гэдэг нь <code>bruno.json</code> файлтай хавтас, хүсэлт бүр түүн доторх <code>.bru</code> текст файл юм. Тиймээс
+цуглуулгыг самбарт үзэж, git-д хадгалж, Bruno-оор ч нээж болно.</p>
+<p><code>.bru</code> файл дээр <kbd>Enter</kbd> дарахад хүсэлт өөрийн цонхонд нээгдэнэ. Бусад нь <em>Хэрэгсэл &gt; Плагинууд &gt; API клиент</em>-д байна:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Бичлэг</th>
+<th>Юу хийх вэ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Шинэ хүсэлт...</em></td>
+<td>Самбарын хавтаст шинэ хүсэлт, нэрийг нь цонхонд оруулна. Ямар ч цуглуулгад ороогүй хавтсыг цуглуулга болгоно</td>
+</tr>
+<tr>
+<td><em>cURL импортлох...</em></td>
+<td>Буулгасан <code>curl</code> тушаалыг шинэ хүсэлт болгон нээнэ</td>
+</tr>
+<tr>
+<td><em>Postman импортлох...</em></td>
+<td>Postman цуглуулгыг (v2.1) самбарын хавтасны шинэ хавтаст цуглуулга болгоно</td>
+</tr>
+<tr>
+<td><em>OpenAPI импортлох...</em></td>
+<td>OpenAPI 3 баримтыг (JSON эсвэл YAML) цуглуулга болгоно: үйлдэл бүрт хүсэлт, шошго бүрт хавтас, сервер бүрт орчин</td>
+</tr>
+<tr>
+<td><em>Орчнууд...</em></td>
+<td>Самбарын байгаа цуглуулгын орчнууд</td>
+</tr>
+<tr>
+<td><em>Түүх...</em></td>
+<td>Илгээсэн зүйлс, хамгийн шинэ нь эхэндээ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="хүсэлтийн-цонх">Хүсэлтийн цонх<a class="anchor" href="#%D1%85%D2%AF%D1%81%D1%8D%D0%BB%D1%82%D0%B8%D0%B9%D0%BD-%D1%86%D0%BE%D0%BD%D1%85" aria-hidden="true">§</a></h2>
+<p>Дээд мөрөнд арга, URL болон <em>Илгээх</em> байна; доорх мөрөнд хүсэлтийн <code>{{variables}}</code>-ыг бөглөх <strong>орчин</strong> байна.
+Тэдгээрийн доор хүсэлтийн хуудсууд байна:</p>
+<ul>
+<li><em>Параметр</em>: асуулга. URL-ыг дагаж өөрчлөгдөх ба URL ч мөн түүнийг дагана.</li>
+<li><em>Толгой</em>: хүсэлтийн өөрийн толгойнууд. Хавтсууд болон цуглуулгын толгойнууд (<code>folder.bru</code>, <code>collection.bru</code>)
+илгээх үед нэмэгдэх ба хүсэлтийн өөрийнх нь давуу эрхтэй.</li>
+<li><em>Агуулга</em>: төрөл нь -- байхгүй, JSON, текст, XML, URL-кодлосон маягт эсвэл multipart маягт -- ба текст нь
+засварлагчид, эсвэл талбарууд нь. Утга нь <code>@file(path)</code> бол multipart талбар тэр файлыг илгээнэ.</li>
+<li><em>Нэвтрэлт</em>: байхгүй, <em>inherit</em> (хавтасных эсвэл цуглуулгынх), Basic, Bearer, толгой эсвэл асуулга дахь API
+түлхүүр, эсвэл OAuth2 client credentials -- токеныг нэг удаа авч, хугацаа нь дуустал хадгална.</li>
+<li><em>Хувьсагч</em>: хүсэлтийн өөрийн хувьсагчид.</li>
+</ul>
+<p>Мөрүүдтэй хуудсанд <kbd>Ins</kbd> мөр нэмж, <kbd>Enter</kbd> засварлаж, <kbd>Del</kbd> устгаж, <kbd>Space</kbd> түүнийг илгээх ба хадгалагдсан
+боловч илгээхгүй хоёрын хооронд сэлгэнэ -- жагсаалтын хажуугийн товчлууруудтай адил.</p>
+<p>Хуудсуудын доор буцаж ирсэн зүйл байна: төлөв, зарцуулсан хугацаа ба хэмжээ, дараа нь агуулга -- JSON догол мөртэй,
+өнгөтэй, Markdown ба HTML нь <kbd>F3</kbd> харуулдаг шиг -- болон толгойнууд. Юу ч тохируулаагүй хувьсагчийн нэр орчны хажууд
+гарах ба бичигдсэн хэвээрээ илгээгдэнэ.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Товч</th>
+<th>Юу хийх вэ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Хүсэлтийг илгээх. <em>Хүсэлт &gt; Зогсоох</em> үүнийг зогсооно</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>Хүсэлтийг <code>.bru</code> файлд нь хадгалах. Хэзээ ч хадгалагдаагүй хүсэлт нэр асууна</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Хариуны агуулгыг харагчийн цонхонд</td>
+</tr>
+<tr>
+<td><kbd>Shift+F3</kbd></td>
+<td>JSON агуулгыг <kbd>F3</kbd>-ын өгөгдлийн мод хэлбэрээр</td>
+</tr>
+<tr>
+<td><kbd>Shift+F2</kbd></td>
+<td>Хариуны агуулгыг файлд хадгалах</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Хүсэлт &gt; cURL болгон хуулах</em> нь хүсэлтийг <code>curl</code> тушаал болгон санах ойд тавина -- хувьсагчдыг нь бөглөж,
+нэвтрэлтийг нь нэмсэн байдлаар. Хадгалахад цонхонд харагдахгүй зүйлс ч хадгалагдана: Bruno-д үүсгэсэн цуглуулга
+скрипт, тестүүдээ хадгалах ба API клиент тэдгээрийг ажиллуулахгүй.</p>
+<h2 id="хувьсагч-ба-орчин">Хувьсагч ба орчин<a class="anchor" href="#%D1%85%D1%83%D0%B2%D1%8C%D1%81%D0%B0%D0%B3%D1%87-%D0%B1%D0%B0-%D0%BE%D1%80%D1%87%D0%B8%D0%BD" aria-hidden="true">§</a></h2>
+<p>URL, толгой, талбар эсвэл агуулга дахь <code>{{name}}</code> хүсэлт илгээх үед дараахаас үүнийг тохируулсан эхнийхээс бөглөгдөнө:
+хүсэлтийн өөрийн хувьсагчид, хавтсуудынх (хамгийн ойрынх нь эхэндээ), сонгосон орчин, дараа нь цуглуулгын өөрийнх.
+<code>{{process.env.NAME}}</code> нь <code>bruno.json</code>-ын хажуу дахь <code>.env</code> файлыг, дараа нь Navigator-ын өөрийн орчныг уншина.</p>
+<p><em>Орчнууд...</em> нь цуглуулгын орчнууд (<code>environments/NAME.bru</code>) болон тус бүрийн хувьсагчдыг жагсаана. <em>Нууц</em> гэж
+тэмдэглэсэн хувьсагч утгаа файлд биш, ширээний түлхүүрийн санд хадгална: файлд зөвхөн нэр нь бичигдэх тул
+цуглуулгыг нууц үг, токенгүйгээр хуваалцаж болно. Түлхүүрийн сан байхгүй бол нууц утгыг ижил нэрээр <code>.env</code> файлд
+бичнэ үү.</p>
+<h2 id="түүх">Түүх<a class="anchor" href="#%D1%82%D2%AF%D2%AF%D1%85" aria-hidden="true">§</a></h2>
+<p>Илгээсэн хүсэлт бүр хүлээн авсан хариутайгаа хадгалагдана. <em>Түүх...</em> тэдгээрийг жагсаана; шүүлтүүр нь бичсэн
+текстийг агуулсан мөрүүдийг л үлдээнэ. <kbd>Enter</kbd> хүсэлтийг илгээсэн хэвээр нь, хадгалаагүй, хариутай нь нээнэ; <kbd>F3</kbd>
+хариуг харуулна; <kbd>Del</kbd> бичлэгийг устгана. <em>Сонголтууд &gt; Тохиргоо</em>-ны <em>Эхлэл</em> хуудсан дээрх <em>Түүх цэвэрлэх</em> нь Navigator-ын өөрийн түүхийн адил үүнийг эхлэх бүрд хоослоно.</p>
+<h2 id="самбарт">Самбарт<a class="anchor" href="#%D1%81%D0%B0%D0%BC%D0%B1%D0%B0%D1%80%D1%82" aria-hidden="true">§</a></h2>
+<p><em>Арга</em> багана, <em>Багана тохируулах</em>-д тэмдэглэгдсэн бол хүсэлт бүрийн аргыг нэрийн хажууд харуулна. <code>.bru</code> файл
+дээр баруун товшиход <em>API клиентэд нээх</em> болон <em>cURL болгон хуулах</em> (хүсэлтийг бичигдсэн хэвээр нь) гарна.</p>
+<h2 id="тохиргоо">Тохиргоо<a class="anchor" href="#%D1%82%D0%BE%D1%85%D0%B8%D1%80%D0%B3%D0%BE%D0%BE" aria-hidden="true">§</a></h2>
+<p><em>Сонголтууд &gt; Тохиргоо &gt; API клиент</em>-д хүлээх хугацаа, чиглүүлэлтийг дагах эсэх, гэрчилгээ шалгах эсэх, уншиж авах
+хамгийн их хариуны агуулга, түүх хэдэн хүсэлт хадгалах, <code>.bru</code> файл дээрх <kbd>Enter</kbd> түүнийг энд нээх эсэх байна.
+Плагинд <code>httpx</code> хэрэгтэй; түүнгүйгээр юу ч илгээгдэхгүй бөгөөд хүсэлтийн цонх юу суулгахыг хэлнэ.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Тусламж</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Суулгах</a>
+<a href="../plugin_s3/index.html" data-key="F3" rel="previous"><span class="key">3</span>Өмнөх</a>
+<a href="../plugin_assistant/index.html" data-key="F4" rel="next"><span class="key">4</span>Дараах</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/api/navigator_plugin_api/docs/mn/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Эх код</a>
+</footer>
+</body>
+</html>

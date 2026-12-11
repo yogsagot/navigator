@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="et" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lisamoodulid - Navigator</title>
+<meta name="description" content="Lisamoodul on kood, mille on kirjutanud keegi teine kui Navigatori autorid ja mille Navigator käivitudes laadib. Lisamoodul võib lisada käske, menüükirjeid, aknaid, seadeid, paneeli veerge,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Lisamoodulid</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>isukord</a>
+    <a href="../install/index.html"><span class="hot">P</span>aigaldus</a>
+    <a href="../dev/guides/et/index.html"><span class="hot">J</span>uhendid</a>
+    <a href="../dev/reference/index.html"><span class="hot">T</span>eatmik</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>eel</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="plugins.html" lang="et" aria-current="true">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Süsteemi püsilaiusega font</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisukord</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisukord">
+    <div class="frame">
+      <p class="caption">Sisukord</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigatori abi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failid ja kataloogid</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneelid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Failitoimingud</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhiivid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Võrdlemine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Kataloogipuud</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Kohad peale ketta</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Töö rootina</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Ühendused</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Järjehoidjad</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failide vaatamine ja muutmine</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Vaatur</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrod</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigatoriga töötamine</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Käsurida ja konsool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigatori käivitamine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Aknad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialoogiaknad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopeerimine ja kleepimine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Seaded</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klahvid ja värvid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Kasutajamenüü ja failiseosed</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Lisamoodulid</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#kuhu-lisamoodulid-men%C3%BC%C3%BCdes-lisavad">Kuhu lisamoodulid menüüdes lisavad</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigatori-enda-lisamoodulid">Navigatori enda lisamoodulid</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#pluginate-aken">Pluginate aken</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#kui-lisamoodul-eba%C3%B5nnestub">Kui lisamoodul ebaõnnestub</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#kataloog">Kataloog</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#paigaldamine-failist">Paigaldamine failist</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#k%C3%A4surealt">Käsurealt</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#kus-lisamooduleid-hoitakse">Kus lisamooduleid hoitakse</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Tööriistad</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulaator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Tööriistad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Mäng</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Abi abist</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Lisamoodulid</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Jagatud eelvaade</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Kataloogide suurused</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Keeleserverid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Krüpteerimine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projektid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Protsesside loend</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Teenused</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="et" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Lisamoodulid</h1>
+<article>
+<p>Lisamoodul on kood, mille on kirjutanud keegi teine kui Navigatori autorid ja mille Navigator käivitudes laadib.
+Lisamoodul võib lisada käske, menüükirjeid, aknaid, seadeid, paneeli veerge, ühendusi ja arhiivivorminguid või mõne
+toimingu tagasi lükata (lisamoodul võib näiteks takistada teatud failide kustutamist). Lisamoodulid ei ole DOS
+Navigatori osa, sellel neid polnud.</p>
+<p><strong>Lisamoodul töötab teie õigustega</strong>: see saab lugeda ja muuta kõike, mida teie saate. Paigaldage lisamooduleid
+kataloogist, mille lisamooduleid on keegi lugenud, või inimestelt, keda usaldate.</p>
+<p>Iga lisamoodulite muudatus jõustub, kui Navigator järgmine kord käivitub. Navigator ei laadi ega eemalda töötamise ajal
+kunagi ühtegi lisamoodulit.</p>
+<h2 id="kuhu-lisamoodulid-menüüdes-lisavad">Kuhu lisamoodulid menüüdes lisavad<a class="anchor" href="#kuhu-lisamoodulid-men%C3%BC%C3%BCdes-lisavad" aria-hidden="true">§</a></h2>
+<p>Lisamoodulid ei tee Navigatori menüüsid pikemaks. Mäng on kohas <code>≡ &gt; Mängud</code>, mis võtab <em>Mängu</em> koha üle kohe, kui
+mõni mängu lisamoodul on paigaldatud, ja Navigatori enda mäng on esimene. See, mida lisamoodul mõnda teise menüüsse
+lisab, on selle menüü alammenüüs <em>Pluginad</em> (<code>Tööriistad &gt; Pluginad</code>, <code>Ketas &gt; Pluginad</code>), nagu ka see, mida ta
+paremklõpsu menüüsse lisab, on selle menüü alammenüüs <em>Pluginad</em>. Kumbki ilmub ainult siis, kui mõni lisamoodul on
+sinna midagi pannud.</p>
+<p>Funktsioon, mis oli Navigatori osa enne, kui sellest sai üks <a href="#navigatori-enda-lisamoodulid">Navigatori enda lisamoodulitest</a>, säilitab oma
+vana koha: <em>Fail &gt; Projektid</em>, <em>Fail &gt; Kodeering &gt; Krüpteerimine</em>, <em>Redigeeri &gt; Valikud &gt; Jagatud eelvaade</em>, <em>Redigeeri &gt; Keeleserver</em>, <em>Ketas &gt; Kataloogide suurused</em> ning menüüde
+<em>Tööriistad &gt; Ühendus</em> ja <em>Tööriistad &gt; Kaugkest</em> kirjed.</p>
+<h2 id="navigatori-enda-lisamoodulid">Navigatori enda lisamoodulid<a class="anchor" href="#navigatori-enda-lisamoodulid" aria-hidden="true">§</a></h2>
+<p>Ka neid lisamooduleid kirjutavad Navigatori autorid, kuid need ei kuulu Navigatori pakettidesse: paigaldage mõni
+<a href="#kataloog">kataloogist</a> või käsuga <code>nav plugin install ID</code>. Pärast paigaldamist on selle juhend kirjas jaotises
+<em>Pluginad</em> abi sisukorra lõpus.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lisamoodul</th>
+<th>Mida see lisab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP- ja FTPS-serverid, Windowsi ja Samba ühiskaustad, Amazon S3 ja ühilduvad salvestid ning iga rclone'i kaugkoha</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Dockeri ja Podmani konteinerid, Android-seadmed adb kaudu, Kubernetese podid</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument ja teised, mida <kbd>F3</kbd> näitab lehena</td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Fail &gt; Kodeering &gt; Krüpteerimine</em>, GnuPG või age abil</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Ketas &gt; Kataloogide suurused</em>: mis kataloogi all ruumi võtab</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Redigeeri &gt; Valikud &gt; Jagatud eelvaade</em>: Näita Markdown- või HTML-teksti renderdatuna enda kõrval</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Redigeeri &gt; Keeleserver</em>: Ava tekst keeleserveris, mille lsp.ini sellele määrab</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Tööriistad &gt; Pluginad &gt; API klient</em>: HTTP-päringud, mida saadetakse ja hoitakse nagu Brunos, keskkondade ja ajalooga; Postmani, OpenAPI ja cURL-i import</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Tööriistad &gt; Pluginad &gt; IRC klient</em>: IRC nii, nagu mIRC seda räägib, kaart igale kanalile ja privaatvestlusele, logide ja DCC-failiülekannetega</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Fail &gt; Projektid</em>: kausta puu redaktori kõrval, selle failid sakkidel</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>Protsesside loend ja süsteemimonitor; süsteemi teenused</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>giti logi, kommitid ja harud; olekutähed giti, Mercuriali, Subversioni ja Jujutsu jaoks</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ülejäänud loetleb kataloog: varukoopiad, hetktõmmised, seifid, sildid, fotod, muusika, PDF-tööriistad, muusikamängija,
+cron-tööd, veebijagamine, assistent ja mängud.</p>
+<h2 id="pluginate-aken">Pluginate aken<a class="anchor" href="#pluginate-aken" aria-hidden="true">§</a></h2>
+<p><code>Valikud &gt; Pluginad</code> loetleb iga lisamooduli koos selle versiooni ja olekuga:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Olek</th>
+<th>Mida see tähendab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Töötavad</td>
+<td>Laaditud ja töös</td>
+</tr>
+<tr>
+<td>Väljas</td>
+<td>Keelatud; Navigator ei laadi seda</td>
+</tr>
+<tr>
+<td>Ebaõnnestus</td>
+<td>See tekitas laadimisel või käivitamisel vea ja jäeti välja. Loendi all olevad read ütlevad esmalt, miks; <a href="#kui-lisamoodul-eba%C3%B5nnestub"><code>Miks</code></a> näitab kogu aruannet</td>
+</tr>
+<tr>
+<td>Teise Navigatori jaoks</td>
+<td>See on kirjutatud Navigatori või selle lisamooduliliidese teise versiooni jaoks ja seda ei laadita</td>
+</tr>
+<tr>
+<td>Sees taaskäivitusel, Väljas taaskäivitusel, Eemaldub taaskäivitusel, <em>versioon</em> taaskäivitusel</td>
+<td>Muudatus, mis ootab Navigatori uut käivitumist</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Loendi all olevad read käivad kursori all oleva lisamooduli kohta: miks see ebaõnnestus või välja jäeti, kui nii läks,
+seejärel selle kirjeldus, kategooria ja sildid, seejärel selle päritolu: Navigatori paigaldatud, pipiga paigaldatud
+või kataloog <code>plugins/</code> faili <code>navigator.ini</code> kõrval.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nupp</th>
+<th>Mida see teeb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luba, Keela</td>
+<td>Lülitab lisamooduli järgmisest käivitusest sisse või välja. See kirjutatakse faili <code>navigator.ini</code> jaotisse <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Eemalda</td>
+<td>Eemaldab Navigatori paigaldatud lisamooduli ja küsib, kas eemaldada ka selle seaded, selle tabelid andmebaasis ja selle failid. Pipiga paigaldatud lisamoodul eemaldatakse pipiga; kataloogis <code>plugins/</code> olev selle kataloogi kustutamisega</td>
+</tr>
+<tr>
+<td>Paigalda</td>
+<td>Paigaldab lisamooduli failist või aadressilt (vt allpool)</td>
+</tr>
+<tr>
+<td>Kataloog</td>
+<td>Avab <a href="#kataloog">kataloogi</a></td>
+</tr>
+<tr>
+<td>Seaded</td>
+<td>Avab lisamooduli lehe menüüs <code>Valikud &gt; Seaded</code>, töötava lisamooduli puhul, millel see on</td>
+</tr>
+<tr>
+<td>Miks</td>
+<td>Ebaõnnestunud või välja jäetud lisamooduli puhul: <a href="#kui-lisamoodul-eba%C3%B5nnestub">miks</a>, täielikult</td>
+</tr>
+<tr>
+<td>Taaskäivita</td>
+<td>Käivitab Navigatori uuesti, hoides töölaual olevad aknad alles, et muudatused jõustuksid. Salvestamata tekstide ja taustatöö kohta küsib see samamoodi nagu väljumisel</td>
+</tr>
+<tr>
+<td>Sulge</td>
+<td>Sulgeb akna. Nuppude tehtu jääb kehtima</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="kui-lisamoodul-ebaõnnestub">Kui lisamoodul ebaõnnestub<a class="anchor" href="#kui-lisamoodul-eba%C3%B5nnestub" aria-hidden="true">§</a></h2>
+<p><code>Miks</code> avab akna, kus on põhjus, miks lisamoodul ebaõnnestus, ja selle all aruanne, mille Navigator kirjutas faili
+<code>errors.log</code> (oma andmebaasi kõrvale), kui lisamoodul tekitas impordi, registreerimise või käivitamise ajal vea: viga
+ja koodiread, kust see tuli, viimane rida on viga ise. <code>Kopeeri</code> paneb põhjuse ja aruande lõikelauale, et saata need
+lisamooduli hooldajale. Lisamoodulil, mis jäeti välja enne, kui ükski selle kood käivitus (selle <code>plugin.toml</code> ei
+olnud loetav või see on teise Navigatori jaoks), aruannet pole: põhjus on kõik, mis on.</p>
+<p>Sagedased põhjused:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Põhjus</th>
+<th>Mida teha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>Lisamoodul vajab teeki, mis pole paigaldatud. Paigaldage see uuesti kataloogist, mis paigaldab vajaliku, või paigaldage teek</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Sisenemispunkt nimetab paketti, mida Python ei leia: pipiga eemaldatud, kuid mitte täielikult eemaldatud lisamoodul. Paigaldage see uuesti või eemaldage pipiga</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>Kahel lisamoodulil on sama ID; esimesena leitu laaditakse ja teine jäetakse välja</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="kataloog">Kataloog<a class="anchor" href="#kataloog" aria-hidden="true">§</a></h2>
+<p><code>Kataloog</code> loeb lisamoodulite indeksit, Navigatori hooldajate loetud lisamoodulite loendit, ja näitab neid nii suures
+ruudustikus, kui ekraan lubab. Tippige väljale <code>Otsi</code> (või tippige lihtsalt ruudustikus), et alles jätta lisamoodulid,
+mille nimes, kirjelduses või siltides on iga tipitud sõna. <code>Kategooria</code> jätab alles ühe liigi omad: failid ja kettad,
+vaaturid ja dokumendid, arendus, süsteem, multimeedia, tootlikkus, TI, mängud või kõik. Iga rida näitab:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veerg</th>
+<th>Mida see näitab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Olek</td>
+<td><em>Paigaldatud</em>, <em>Uuendus</em> (ilmunud on teie omast uuem väljalase), <em>Pole saadaval</em> (ükski väljalase ei sobi sellele Navigatorile, Pythonile või arvutile) või mitte midagi: pole paigaldatud</td>
+</tr>
+<tr>
+<td>Lisamoodul, Nimi</td>
+<td>Lisamooduli ID ja nimi</td>
+</tr>
+<tr>
+<td>Kategooria</td>
+<td>Mis liiki lisamoodul see on (piisavalt laial ekraanil; muidu näidatakse seda ruudustiku all)</td>
+</tr>
+<tr>
+<td>Uusim</td>
+<td>Selle uusim väljalase, mis sobib sellele Navigatorile, Pythonile ja arvutile</td>
+</tr>
+<tr>
+<td>Paigaldatud</td>
+<td>Teie versioon, kui see on olemas</td>
+</tr>
+<tr>
+<td>Kirjeldus</td>
+<td>Mida see teeb (piisavalt laial ekraanil; muidu näidatakse seda ruudustiku all)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Paigaldatud lisamoodulid joonistatakse loendi esiletõstuvärviga, uuendused paksus kirjas ja saadamatud kahvatult.
+Klõpsake veeru pealkirjal, et selle järgi sortida, ja uuesti, et järjekord ümber pöörata. Ruudustiku kohal olev rida
+loendab loetletud lisamoodulid, mitu on paigaldatud ja mitmel on uuendus. Ruudustiku all on kursori all oleva
+lisamooduli kirjeldus, kategooria ja sildid ning see, mis sellest on paigaldatud.</p>
+<p>Kõrval olev nupp ütleb, mida see teeb: <code>Paigalda</code> paigaldab uusima sobiva väljalaske, <code>Uuenda</code> asendab sellega teie
+versiooni ja sellel on kiri <code>Paigaldatud</code> (ning see ei tee midagi), kui teil on uusim. Topeltklõps real või Enter
+sellel teeb sama. Kataloog jääb avatuks ja selle rida muutub olekusse <em>Paigaldatud</em>, nii et saate minna järgmise
+lisamooduli juurde. Üleval olev <code>Uuenda kõik</code> uuendab iga lisamooduli, millel on uuendus, ükshaaval edenemisriba all;
+<code>Loobu</code> peatub, kui parasjagu paigaldatav lisamoodul on valmis, ja ebaõnnestunud lisamoodul nimetatakse lõpus, samal
+ajal kui ülejäänud ikkagi uuendatakse. Paigaldatu töötab alates Navigatori järgmisest käivitusest: kataloogi
+sulgemine viib tagasi Pluginate aknasse, kus <code>Taaskäivita</code> selle ära teeb.</p>
+<p>Iga lisamoodul ja iga teek, mida see vajab, laaditakse alla ja kontrollitakse indeksis antud kontrollsumma vastu;
+erinev fail lükatakse tagasi. Indeks on allkirjastatud ja Navigator kontrollib allkirja, kui <code>gpg</code> on paigaldatud. Kui
+kataloogi alumine rida ütleb, et indeks pole kinnitatud, ei saanud Navigator seda kontrollida ning tugineb turvalisele
+ühendusele ja kontrollsummadele.</p>
+<h2 id="paigaldamine-failist">Paigaldamine failist<a class="anchor" href="#paigaldamine-failist" aria-hidden="true">§</a></h2>
+<p><code>Paigalda</code> küsib lisamooduli wheeli (<code>.whl</code>-faili), selle paketi <code>.zip</code>-faili või kumbagi <code>https://</code>-aadressi. Nii
+paigaldatud lisamoodulit pole keegi üle vaadanud, seega küsib Navigator enne paigaldamist.</p>
+<h2 id="käsurealt">Käsurealt<a class="anchor" href="#k%C3%A4surealt" aria-hidden="true">§</a></h2>
+<p>Käsk <code>nav plugin</code> teeb sama ilma Navigatori avamata:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    iga lisamoodul ja selle olek
+nav plugin search WORDS            kataloogi lisamoodulid nende sõnadega (--category ID: ühte liiki)
+nav plugin install NAME            lisamoodul kataloogist (NAME==VERSION ühe väljalaske jaoks)
+nav plugin install FILE.whl        lisamoodul failist või https://-aadressilt, pärast küsimist
+nav plugin update                  uuemad väljalasked sellest, mida kataloog paigaldas
+nav plugin disable NAME            ja enable
+nav plugin remove NAME             --purge eemaldab ka selle seaded, tabelid ja failid
+nav plugin info NAME               mida lisamoodul enda kohta ütleb ja kus see asub
+</code></pre>
+<p><code>nav --no-plugins</code> käivitab Navigatori ilma ühegi lisamoodulita, mis aitab, kui mõni lisamoodul takistab Navigatoril
+töötamast.</p>
+<h2 id="kus-lisamooduleid-hoitakse">Kus lisamooduleid hoitakse<a class="anchor" href="#kus-lisamooduleid-hoitakse" aria-hidden="true">§</a></h2>
+<p>Navigator hoiab enda paigaldatud lisamooduleid kataloogis <code>~/.local/share/navigator/plugins/</code> (kataloogis
+<code>$XDG_DATA_HOME</code>, kui see on määratud) ja lisamooduli enda faile kataloogis <code>~/.local/share/navigator/plugin-data/</code>.
+Navigator ei laadi ühtegi lisamoodulit kataloogist, mida mõni teine kasutaja saab muuta. Lisamooduli abilehed on
+loetletud selle abi sisukorralehel jaotises <em>Pluginad</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Abi</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Paigaldus</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Eelmine</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Järgmine</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/et/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Lähtekood</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.sibling - Navigator</title>
+<meta name="description" content="Source: navml/sibling.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/sibling.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.sibling</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="nepali_data.html">nepali_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="parser.html">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="resolve.html">resolve</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="sibling.html" aria-current="page">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.sibling</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/sibling.py" rel="noopener" class="external"><code>navml/sibling.py</code></a></p>
+<p>Reading the hand-written half without importing it.</p>
+<p>Four of the generator's checks are about the <code>.py</code> beside a document -- that a
+composed <code>on_&lt;id&gt;_&lt;event&gt;</code> names an id the markup still declares, that a
+markup handler does not land on a method the class already implements, that a
+handler body awaits what is actually <code>async def</code>, and that an event is not
+declared in both halves.  All four are answered here, by <code>ast.parse()</code>, and
+<strong>none of them by importing the file</strong>.</p>
+<p>That is not thrift.  The generated half has to stay a pure function of the
+markup: if it were built from what the <code>.py</code> happens to contain, deleting a
+method would rewrite <code>dialog_nml.py</code> and <code>navml build --check</code> would report
+drift for an edit made somewhere else entirely.  Parsing lets the <em>checks</em> see
+that file while the <em>emitter</em> never does.  Importing it would also be a cycle --
+<code>dialog.py</code> is the module whose class the generated one is about to become the
+base of.</p>
+<p>A class split into mixins (<code>class Manager(Copying, Erasing, Window)</code>,
+<a href="../navkit/widget.html#mixin"><code>navkit.widget.Mixin</code></a>) is read with them: a leading base imported from
+a module in the same directory is read the same way, and its methods and
+imports are folded into the class's own, the class's winning.  So the checks
+see a method wherever it was moved to, and the stub lists it.</p>
+<p>What is read is deliberately shallow: module-level classes, their methods and
+whether each is <code>async def</code>, the class-body <code>name: T = reactive(...)</code> lines,
+and the <code>emits</code> tuple.  A name is a name here, never a resolved object, so
+everything this module answers is a question about <em>spelling</em> -- which is all
+the checks that use it ask.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="method"><code>Method</code><a class="anchor" href="#method" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Method</span>
+</code></pre>
+<p>One <code>def</code> in a class body, as a stub would write it.</p>
+<p><em>signature</em> is the parameter list with every default already replaced by
+<code>...</code>, which is what a <code>.pyi</code> spells, and <em>returns</em> the return
+annotation as written.  Both are text: this module resolves nothing.</p>
+<h4 id="methodname"><code>Method.name</code><a class="anchor" href="#methodname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="methodline"><code>Method.line</code><a class="anchor" href="#methodline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="methodis_async"><code>Method.is_async</code><a class="anchor" href="#methodis_async" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">is_async</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="methodsignature"><code>Method.signature</code><a class="anchor" href="#methodsignature" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">signature</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'self'</span>
+</code></pre>
+<h4 id="methodreturns"><code>Method.returns</code><a class="anchor" href="#methodreturns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">returns</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="methoddecorators"><code>Method.decorators</code><a class="anchor" href="#methoddecorators" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">decorators</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Each decorator as written, so a stub can say what one made of the
+<code>def</code> -- <code>@computed</code> and <code>@property</code> both turn one into an
+attribute, and a stub that still called it a method would be wrong.</p>
+<h4 id="methodorigin"><code>Method.origin</code><a class="anchor" href="#methodorigin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">origin</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The file the <code>def</code> is in, where that is a mixin's rather than the
+component's own -- for a message to point at the right one.</p>
+<h4 id="methodsetter"><code>Method.setter</code><a class="anchor" href="#methodsetter" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">setter</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A property's setter's parameter list, as <a href="#methodsignature"><code>signature</code></a> spells one.</p>
+<h3 id="siblingclass"><code>SiblingClass</code><a class="anchor" href="#siblingclass" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">SiblingClass</span>
+</code></pre>
+<p>One module-level class, as far as spelling goes.</p>
+<h4 id="siblingclassname"><code>SiblingClass.name</code><a class="anchor" href="#siblingclassname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="siblingclassline"><code>SiblingClass.line</code><a class="anchor" href="#siblingclassline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="siblingclassbases"><code>SiblingClass.bases</code><a class="anchor" href="#siblingclassbases" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bases</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Each base exactly as written -- <code>Widget</code>, <code>navkit.widget.Widget</code>.</p>
+<h4 id="siblingclassmethods"><code>SiblingClass.methods</code><a class="anchor" href="#siblingclassmethods" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">methods</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Method</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="siblingclassreactive"><code>SiblingClass.reactive</code><a class="anchor" href="#siblingclassreactive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reactive</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p><code>name: T = reactive(...)</code> in the class body, mapped to its line.</p>
+<h4 id="siblingclassannotations"><code>SiblingClass.annotations</code><a class="anchor" href="#siblingclassannotations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">annotations</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Every annotated class-body name, mapped to the annotation as written.</p>
+<h4 id="siblingclassassigned"><code>SiblingClass.assigned</code><a class="anchor" href="#siblingclassassigned" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">assigned</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>Every class-body name assigned without an annotation.</p>
+<h4 id="siblingclassemits"><code>SiblingClass.emits</code><a class="anchor" href="#siblingclassemits" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">emits</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>The names in <code>emits = (ClickEvent,)</code>, as written.</p>
+<h4 id="siblingclassinstance"><code>SiblingClass.instance</code><a class="anchor" href="#siblingclassinstance" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">instance</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>What a method assigns as <code>self.name = ...</code>, mapped to its annotation
+where one says (<code>self.name: T = ...</code>), else <code>&quot;&quot;</code> -- the instance
+attributes a type checker reads off the class, which a stub has to say.</p>
+<h3 id="sibling"><code>Sibling</code><a class="anchor" href="#sibling" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Sibling</span>
+</code></pre>
+<p>The hand-written half of a component, read rather than imported.</p>
+<h4 id="siblingpath"><code>Sibling.path</code><a class="anchor" href="#siblingpath" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path</span><span class="p">:</span> <span class="n">Path</span>
+</code></pre>
+<h4 id="siblingimports"><code>Sibling.imports</code><a class="anchor" href="#siblingimports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">imports</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Every name the module's import block binds, mapped to its line.</p>
+<h4 id="siblingimport_lines"><code>Sibling.import_lines</code><a class="anchor" href="#siblingimport_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">import_lines</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<p>The import lines themselves, for a stub that has to resolve what the
+hand-written signatures were annotated with.</p>
+<h4 id="siblingclasses"><code>Sibling.classes</code><a class="anchor" href="#siblingclasses" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">classes</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">SiblingClass</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<h4 id="siblingsources"><code>Sibling.sources</code><a class="anchor" href="#siblingsources" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">sources</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>Where each name the import block binds comes from, as <code>(level, module, name)</code> -- to tell a mixin's import of a name from a clash.</p>
+<h4 id="siblingmixins"><code>Sibling.mixins</code><a class="anchor" href="#siblingmixins" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mixins</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Path</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+</code></pre>
+<p>The mixins read into a class, by class name, each with the file it is
+in.  Their imports are this module's too, for the stub; the import
+lines naming the mixins themselves are not, the stub having no use
+for them.</p>
+<h4 id="siblingrebound"><code>Sibling.rebound</code><a class="anchor" href="#siblingrebound" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rebound</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">set</span><span class="p">)</span>
+</code></pre>
+<p>Names two imports bind to different things: the later one wins at run
+time, so a mixin imported under a name the module already used shadows
+that name everywhere else in it.</p>
+<h4 id="siblingfilename"><code>Sibling.filename</code><a class="anchor" href="#siblingfilename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The hand-written file's name.</p>
+<h4 id="siblingcomponent"><code>Sibling.component()</code><a class="anchor" href="#siblingcomponent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">component</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SiblingClass</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The class the generated half will become the base of.</p>
+<h4 id="siblingread"><code>Sibling.read()</code><a class="anchor" href="#siblingread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Sibling</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Read <em>path</em>, or <code>None</code> where there is no hand-written half.</p>
+<p>A component is markup alone, Python alone, or both, so the absence of
+this file is one of the three shapes rather than a failure.  A
+<code>SyntaxError</code> is left to propagate naming the <code>.py</code>: it is
+Python's complaint about a Python file, and dressing it as a markup
+error would point at the wrong document.</p>
+<h4 id="sibling_mixin_file"><code>Sibling._mixin_file()</code><a class="anchor" href="#sibling_mixin_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_mixin_file</span><span class="p">(</span><span class="n">base</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The file and class name of a base imported from a module of this
+source tree -- beside this one, or anywhere under the same top-level
+package (<code>navkit.app.focus</code> for <code>navkit/application.py</code>).</p>
+<h4 id="sibling_with_mixins"><code>Sibling._with_mixins()</code><a class="anchor" href="#sibling_with_mixins" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_with_mixins</span><span class="p">(</span><span class="n">declared</span><span class="p">:</span> <span class="n">SiblingClass</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SiblingClass</span>
+</code></pre>
+<p><em>declared</em> with the methods and class-level names of the mixins it
+lists folded in -- a constant moved out with the methods using it is
+still the class's.</p>
+<h4 id="sibling_take_imports"><code>Sibling._take_imports()</code><a class="anchor" href="#sibling_take_imports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_take_imports</span><span class="p">(</span><span class="n">other</span><span class="p">:</span> <span class="n">Sibling</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fold a mixin module's imports into this one's, refusing a name the
+two bind to different things -- the stub could only say one.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_with_type_checking"><code>_with_type_checking()</code><a class="anchor" href="#_with_type_checking" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_with_type_checking</span><span class="p">(</span><span class="n">body</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">stmt</span><span class="p">]</span>
+</code></pre>
+<p><em>body</em>, with the imports of an <code>if TYPE_CHECKING:</code> block in place of
+it -- they are what annotations name, so a stub needs them -- less a
+mixin's <code>_Base</code>, which is the stub's own class.</p>
+<h3 id="_is_mixin"><code>_is_mixin()</code><a class="anchor" href="#_is_mixin" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_mixin</span><span class="p">(</span><span class="n">declared</span><span class="p">:</span> <span class="n">SiblingClass</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>A class shaped as a mixin is: based on <code>Mixin</code>, or on the <code>_Base</code>
+that is <code>Mixin</code> at run time and the class's surface to a type checker.
+Read by spelling, as everything here is; a real base imported from the
+same tree (<code>ContextMenuHost</code>) is not folded in.</p>
+<h3 id="_read_instance"><code>_read_instance()</code><a class="anchor" href="#_read_instance" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_instance</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">ast</span><span class="o">.</span><span class="n">ClassDef</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every <code>self.name</code> a method of <em>node</em> assigns, first annotation winning.</p>
+<h3 id="_signature"><code>_signature()</code><a class="anchor" href="#_signature" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_signature</span><span class="p">(</span><span class="n">arguments</span><span class="p">:</span> <span class="n">ast</span><span class="o">.</span><span class="n">arguments</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The parameter list as a stub spells it: every default is <code>...</code>.</p>
+<p>A <code>.pyi</code> records that a parameter <em>has</em> a default, never what it is, so
+the values are replaced rather than copied -- which also keeps a default
+that calls something out of a file nothing executes.</p>
+<h3 id="_read_reactive"><code>_read_reactive()</code><a class="anchor" href="#_read_reactive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_reactive</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">targets</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">Name</span><span class="p">],</span> <span class="n">value</span><span class="p">:</span> <span class="n">ast</span><span class="o">.</span><span class="n">expr</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Record <code>name: T = reactive(...)</code>, by the spelling of the call.</p>
+<h3 id="_read_emits"><code>_read_emits()</code><a class="anchor" href="#_read_emits" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_emits</span><span class="p">(</span><span class="n">targets</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">Name</span><span class="p">],</span> <span class="n">value</span><span class="p">:</span> <span class="n">ast</span><span class="o">.</span><span class="n">expr</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The names in <code>emits = (ClickEvent,)</code>, or an empty tuple.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="resolve.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="states.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/sibling.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

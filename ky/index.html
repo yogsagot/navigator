@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="ky" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator жардамы - Navigator</title>
+<meta name="description" content="Navigator - заманбап терминалдар үчүн DOS Navigator эки панелдүү файл менеджеринин кайра жаралышы. Бул барактар анын колдонмосу: ошол эле файлдарды F1 Navigator ичинде көрсөтөт.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ky/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator жардамы</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">М</span>азмуну</a>
+    <a href="../install/index.html"><span class="hot">О</span>рнотуу</a>
+    <a href="../dev/guides/ky/index.html"><span class="hot">К</span>олдонмолор</a>
+    <a href="../dev/reference/index.html"><span class="hot">М</span>аалымдама</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Т</span>ил</summary>
+      <ul class="menubox">
+<li><a href="../en/index.html" lang="en">English</a></li>
+<li><a href="../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../he/index.html" lang="he">עברית</a></li>
+<li><a href="../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../es/index.html" lang="es">Español</a></li>
+<li><a href="../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="index.html" lang="ky" aria-current="true">Кыргызча</a></li>
+<li><a href="../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">А</span>рип</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Тутумдун туурасы бирдей арибин</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Мазмуну</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Мазмуну">
+    <div class="frame">
+      <p class="caption">Мазмуну</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root selected"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html" aria-current="page">Navigator жардамы</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файлдар жана папкалар</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Панелдер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Файл операциялары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Архивдер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Салыштыруу</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Папкалар дарактары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Дисктен башка жерлер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root катары иштөө</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Байланыштар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Кыстармалар</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файлдарды көрүү жана өзгөртүү</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Көрүүчү</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Редактор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Макростор</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator менен иштөө</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Буйрук сабы жана консоль</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator&#x27;ды баштоо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Терезелер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Диалог терезелери</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Көчүрүү жана коюу</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Жөндөөлөр</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Баскычтар жана түстөр</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Колдонуучу менюсу жана файл байланыштары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Плагиндер</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Куралдар</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Калькулятор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Утилиталар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Оюн</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Жардам жөнүндө жардам</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Плагиндер</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API кардары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC кардары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Бөлүнгөн алдын ала көрүү</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Долбоорлор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Кызматтар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Папкалардын өлчөмү</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Процесстер тизмеси</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Тил серверлери</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Шифрлөө</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ky" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator жардамы</h1>
+<article>
+<p>Navigator - заманбап терминалдар үчүн DOS Navigator эки панелдүү файл менеджеринин кайра жаралышы. Бул барактар анын
+колдонмосу: ошол эле файлдарды <kbd>F1</kbd> Navigator ичинде көрсөтөт.</p>
+<h2 id="баштоо">Баштоо<a class="anchor" href="#%D0%B1%D0%B0%D1%88%D1%82%D0%BE%D0%BE" aria-hidden="true">§</a></h2>
+<p>Экранда үстүндө меню тилкеси, эки файл <a href="panels.html">панели</a>, алардын астында <a href="console.html">буйрук сабы</a> жана эң
+төмөнкү сапта функция баскычтары эмне кылаарын айткан баскыч тилкеси бар. Муну билдирген терминалда <code>Alt</code>, <code>Ctrl</code> же
+<code>Shift</code> кармалганда ал баскыч менен эмне болору көрүнөт.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Баскыч</th>
+<th>Эмне кылат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd></td>
+<td>Панелдердин ортосунда которот</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Папкага кирет, же файлды ачат</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd>, <kbd>F4</kbd></td>
+<td>Файлды <a href="viewer.html">көрөт</a> же <a href="editor.html">түзөтөт</a></td>
+</tr>
+<tr>
+<td><kbd>F5</kbd>, <kbd>F6</kbd></td>
+<td><a href="file-operations.html#%D0%BA%D3%A9%D1%87%D2%AF%D1%80%D2%AF%D2%AF-%D0%B6%D0%B0%D0%BD%D0%B0-%D0%B6%D1%8B%D0%BB%D0%B4%D1%8B%D1%80%D1%83%D1%83">Көчүрөт, же атын өзгөртүп жылдырат</a></td>
+</tr>
+<tr>
+<td><kbd>F7</kbd></td>
+<td>Папка түзөт</td>
+</tr>
+<tr>
+<td><kbd>F8</kbd></td>
+<td>Өчүрөт</td>
+</tr>
+<tr>
+<td><kbd>F10</kbd></td>
+<td>Менюну ачат</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+O</kbd></td>
+<td>Терезелердин артындагы <a href="console.html">консолду</a> көрсөтөт</td>
+</tr>
+<tr>
+<td><kbd>Alt+X</kbd></td>
+<td>Чыгат</td>
+</tr>
+<tr>
+<td><kbd>F1</kbd></td>
+<td>Сиз кылып жаткан иш боюнча жардам; караңыз: <a href="help.html">Жардам жөнүндө жардам</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ар бир буйрук менюларда, баскычы жанында турат. <kbd>Alt+Shift+P</kbd> буйруктун атынын бир бөлүгүн терип аны табат.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="504" height="524" viewBox="0 0 504 524" class="shot" role="img" aria-label="Меню тилкесинин астында ачылган Файл менюсу, ар бир буйрук баскычы менен" style="--w: 504" preserveAspectRatio="xMinYMin meet"><title>Меню тилкесинин астында ачылган Файл менюсу, ар бир буйрук баскычы менен</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="40" height="20" fill="#aaaaaa"/>
+<rect x="40" y="0" width="60" height="20" fill="#00aa00"/>
+<rect x="100" y="0" width="380" height="20" fill="#aaaaaa"/>
+<rect x="0" y="20" width="30" height="20" fill="#555555"/>
+<rect x="30" y="20" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="20" width="20" height="20" fill="#555555"/>
+<rect x="0" y="40" width="30" height="20" fill="#555555"/>
+<rect x="30" y="40" width="20" height="20" fill="#aaaaaa"/>
+<rect x="50" y="40" width="390" height="20" fill="#00aa00"/>
+<rect x="440" y="40" width="20" height="20" fill="#aaaaaa"/>
+<rect x="460" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="30" height="20" fill="#555555"/>
+<rect x="30" y="60" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="30" height="20" fill="#555555"/>
+<rect x="30" y="80" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="30" height="20" fill="#555555"/>
+<rect x="30" y="100" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="30" height="20" fill="#555555"/>
+<rect x="30" y="120" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="30" height="20" fill="#555555"/>
+<rect x="30" y="140" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="30" height="20" fill="#555555"/>
+<rect x="30" y="160" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="30" height="20" fill="#555555"/>
+<rect x="30" y="180" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="30" height="20" fill="#555555"/>
+<rect x="30" y="200" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="30" height="20" fill="#555555"/>
+<rect x="30" y="220" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="30" height="20" fill="#555555"/>
+<rect x="30" y="240" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="240" width="20" height="20" fill="#000000"/>
+<rect x="0" y="260" width="30" height="20" fill="#555555"/>
+<rect x="30" y="260" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="260" width="20" height="20" fill="#000000"/>
+<rect x="0" y="280" width="30" height="20" fill="#555555"/>
+<rect x="30" y="280" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="280" width="20" height="20" fill="#000000"/>
+<rect x="0" y="300" width="30" height="20" fill="#555555"/>
+<rect x="30" y="300" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="300" width="20" height="20" fill="#000000"/>
+<rect x="0" y="320" width="30" height="20" fill="#555555"/>
+<rect x="30" y="320" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="320" width="20" height="20" fill="#000000"/>
+<rect x="0" y="340" width="30" height="20" fill="#555555"/>
+<rect x="30" y="340" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="340" width="20" height="20" fill="#000000"/>
+<rect x="0" y="360" width="30" height="20" fill="#555555"/>
+<rect x="30" y="360" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="360" width="20" height="20" fill="#000000"/>
+<rect x="0" y="380" width="30" height="20" fill="#555555"/>
+<rect x="30" y="380" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="380" width="20" height="20" fill="#000000"/>
+<rect x="0" y="400" width="30" height="20" fill="#555555"/>
+<rect x="30" y="400" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="400" width="20" height="20" fill="#000000"/>
+<rect x="0" y="420" width="30" height="20" fill="#555555"/>
+<rect x="30" y="420" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="420" width="20" height="20" fill="#000000"/>
+<rect x="0" y="440" width="30" height="20" fill="#555555"/>
+<rect x="30" y="440" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="440" width="20" height="20" fill="#000000"/>
+<rect x="0" y="460" width="30" height="20" fill="#555555"/>
+<rect x="30" y="460" width="430" height="20" fill="#aaaaaa"/>
+<rect x="460" y="460" width="20" height="20" fill="#000000"/>
+<rect x="0" y="480" width="50" height="20" fill="#555555"/>
+<rect x="50" y="480" width="430" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">≡</text>
+<text x="50" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">Ф</text>
+<text x="60" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">айл</text>
+<text x="110" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">Д</text>
+<text x="120" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">иск</text>
+<text x="170" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">У</text>
+<text x="180" y="15" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">тилиталар</text>
+<text x="290" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">П</text>
+<text x="300" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">а</text>
+<text x="310" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">нель</text>
+<text x="370" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">М</text>
+<text x="380" y="15" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">енеджер</text>
+<text x="470" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">П</text>
+<text x="20" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">[</text>
+<text x="10" y="55" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/b</text>
+<text x="60" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">К</text>
+<text x="70" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">өрүү</text>
+<text x="420" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="10" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/d</text>
+<text x="60" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">Т</text>
+<text x="70" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">ү</text>
+<text x="80" y="75" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">зөтүү</text>
+<text x="420" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="460" y="75" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">ga</text>
+<text x="10" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/s</text>
+<text x="60" y="95" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">М</text>
+<text x="70" y="95" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">енен</text>
+<text x="120" y="95" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">ачуу...</text>
+<text x="460" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">it</text>
+<text x="10" y="115" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ffffff" font-weight="bold">/t</text>
+<text x="60" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">И</text>
+<text x="70" y="115" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">здөө...</text>
+<text x="370" y="115" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-F7</text>
+<text x="460" y="115" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#555555">l</text>
+<text x="20" y="135" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">.</text>
+<text x="60" y="135" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">Файлдарда</text>
+<text x="160" y="135" textLength="130" lengthAdjust="spacingAndGlyphs" fill="#000000">алмаштыруу...</text>
+<text x="310" y="135" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-Shift-F7</text>
+<text x="460" y="135" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">it</text>
+<text x="20" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#87afff">c</text>
+<text x="60" y="155" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Көчү</text>
+<text x="100" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">р</text>
+<text x="110" y="155" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">үү...</text>
+<text x="410" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F5</text>
+<text x="460" y="155" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">py</text>
+<text x="20" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">L</text>
+<text x="60" y="175" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">Атын</text>
+<text x="110" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">ө</text>
+<text x="120" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">з</text>
+<text x="130" y="175" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#000000">гөртүү/жылдыруу...</text>
+<text x="410" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F6</text>
+<text x="460" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">ol</text>
+<text x="20" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">M</text>
+<text x="60" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">А</text>
+<text x="70" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">т</text>
+<text x="90" y="195" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">өзгөртүү</text>
+<text x="180" y="195" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">куралдары</text>
+<text x="420" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="460" y="195" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">en</text>
+<text x="20" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">n</text>
+<text x="60" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">Ф</text>
+<text x="70" y="215" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">айл</text>
+<text x="110" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">аракетин</text>
+<text x="200" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">кайтаруу</text>
+<text x="370" y="215" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Ctrl-Z</text>
+<text x="460" y="215" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">et</text>
+<text x="20" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">p</text>
+<text x="60" y="235" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">Ар</text>
+<text x="80" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">х</text>
+<text x="90" y="235" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">ив</text>
+<text x="420" y="235" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="20" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#e5b567">R</text>
+<text x="60" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">Ш</text>
+<text x="70" y="255" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">илтемелер</text>
+<text x="420" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="20" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#d8d8d8">s</text>
+<text x="60" y="275" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">Бөлүү/</text>
+<text x="120" y="275" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">б</text>
+<text x="130" y="275" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">ириктирүү...</text>
+<text x="60" y="295" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#000000">Файлдарды</text>
+<text x="160" y="295" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">с</text>
+<text x="170" y="295" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">алыштыруу...</text>
+<text x="60" y="315" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Басып</text>
+<text x="120" y="315" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">ч</text>
+<text x="130" y="315" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">ыгаруу</text>
+<text x="360" y="315" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Ctrl-F9</text>
+<text x="60" y="335" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">П</text>
+<text x="70" y="335" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">апка</text>
+<text x="120" y="335" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">түзүү</text>
+<text x="410" y="335" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F7</text>
+<text x="60" y="355" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">Ө</text>
+<text x="70" y="355" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">чүрүү</text>
+<text x="410" y="355" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">F8</text>
+<text x="60" y="375" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">Фа</text>
+<text x="80" y="375" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">й</text>
+<text x="90" y="375" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">лдын</text>
+<text x="140" y="375" textLength="140" lengthAdjust="spacingAndGlyphs" fill="#000000">атрибуттары...</text>
+<text x="380" y="375" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-E</text>
+<text x="60" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">К</text>
+<text x="70" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">о</text>
+<text x="80" y="395" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">ддоо</text>
+<text x="420" y="395" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="60" y="415" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">Бир</text>
+<text x="100" y="415" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">файлды</text>
+<text x="170" y="415" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">өчүрүү</text>
+<text x="350" y="415" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">Shift-F8</text>
+<text x="60" y="435" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">O</text>
+<text x="70" y="435" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">S</text>
+<text x="90" y="435" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#000000">буйругун</text>
+<text x="180" y="435" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">аткаруу</text>
+<text x="60" y="455" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">Чыг</text>
+<text x="90" y="455" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">у</text>
+<text x="100" y="455" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">у</text>
+<text x="380" y="455" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">Alt-X</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="5" y1="30" x2="5" y2="40" stroke="#d8d8d8"/>
+<line x1="5" y1="30" x2="10" y2="30" stroke="#d8d8d8"/>
+<line x1="15" y1="30" x2="10" y2="30" stroke="#d8d8d8"/>
+<line x1="15" y1="30" x2="20" y2="30" stroke="#d8d8d8"/>
+<line x1="45" y1="30" x2="45" y2="40" stroke="#000000"/>
+<line x1="45" y1="30" x2="50" y2="30" stroke="#000000"/>
+<line x1="55" y1="30" x2="50" y2="30" stroke="#000000"/>
+<line x1="55" y1="30" x2="60" y2="30" stroke="#000000"/>
+<line x1="65" y1="30" x2="60" y2="30" stroke="#000000"/>
+<line x1="65" y1="30" x2="70" y2="30" stroke="#000000"/>
+<line x1="75" y1="30" x2="70" y2="30" stroke="#000000"/>
+<line x1="75" y1="30" x2="80" y2="30" stroke="#000000"/>
+<line x1="85" y1="30" x2="80" y2="30" stroke="#000000"/>
+<line x1="85" y1="30" x2="90" y2="30" stroke="#000000"/>
+<line x1="95" y1="30" x2="90" y2="30" stroke="#000000"/>
+<line x1="95" y1="30" x2="100" y2="30" stroke="#000000"/>
+<line x1="105" y1="30" x2="100" y2="30" stroke="#000000"/>
+<line x1="105" y1="30" x2="110" y2="30" stroke="#000000"/>
+<line x1="115" y1="30" x2="110" y2="30" stroke="#000000"/>
+<line x1="115" y1="30" x2="120" y2="30" stroke="#000000"/>
+<line x1="125" y1="30" x2="120" y2="30" stroke="#000000"/>
+<line x1="125" y1="30" x2="130" y2="30" stroke="#000000"/>
+<line x1="135" y1="30" x2="130" y2="30" stroke="#000000"/>
+<line x1="135" y1="30" x2="140" y2="30" stroke="#000000"/>
+<line x1="145" y1="30" x2="140" y2="30" stroke="#000000"/>
+<line x1="145" y1="30" x2="150" y2="30" stroke="#000000"/>
+<line x1="155" y1="30" x2="150" y2="30" stroke="#000000"/>
+<line x1="155" y1="30" x2="160" y2="30" stroke="#000000"/>
+<line x1="165" y1="30" x2="160" y2="30" stroke="#000000"/>
+<line x1="165" y1="30" x2="170" y2="30" stroke="#000000"/>
+<line x1="175" y1="30" x2="170" y2="30" stroke="#000000"/>
+<line x1="175" y1="30" x2="180" y2="30" stroke="#000000"/>
+<line x1="185" y1="30" x2="180" y2="30" stroke="#000000"/>
+<line x1="185" y1="30" x2="190" y2="30" stroke="#000000"/>
+<line x1="195" y1="30" x2="190" y2="30" stroke="#000000"/>
+<line x1="195" y1="30" x2="200" y2="30" stroke="#000000"/>
+<line x1="205" y1="30" x2="200" y2="30" stroke="#000000"/>
+<line x1="205" y1="30" x2="210" y2="30" stroke="#000000"/>
+<line x1="215" y1="30" x2="210" y2="30" stroke="#000000"/>
+<line x1="215" y1="30" x2="220" y2="30" stroke="#000000"/>
+<line x1="225" y1="30" x2="220" y2="30" stroke="#000000"/>
+<line x1="225" y1="30" x2="230" y2="30" stroke="#000000"/>
+<line x1="235" y1="30" x2="230" y2="30" stroke="#000000"/>
+<line x1="235" y1="30" x2="240" y2="30" stroke="#000000"/>
+<line x1="245" y1="30" x2="240" y2="30" stroke="#000000"/>
+<line x1="245" y1="30" x2="250" y2="30" stroke="#000000"/>
+<line x1="255" y1="30" x2="250" y2="30" stroke="#000000"/>
+<line x1="255" y1="30" x2="260" y2="30" stroke="#000000"/>
+<line x1="265" y1="30" x2="260" y2="30" stroke="#000000"/>
+<line x1="265" y1="30" x2="270" y2="30" stroke="#000000"/>
+<line x1="275" y1="30" x2="270" y2="30" stroke="#000000"/>
+<line x1="275" y1="30" x2="280" y2="30" stroke="#000000"/>
+<line x1="285" y1="30" x2="280" y2="30" stroke="#000000"/>
+<line x1="285" y1="30" x2="290" y2="30" stroke="#000000"/>
+<line x1="295" y1="30" x2="290" y2="30" stroke="#000000"/>
+<line x1="295" y1="30" x2="300" y2="30" stroke="#000000"/>
+<line x1="305" y1="30" x2="300" y2="30" stroke="#000000"/>
+<line x1="305" y1="30" x2="310" y2="30" stroke="#000000"/>
+<line x1="315" y1="30" x2="310" y2="30" stroke="#000000"/>
+<line x1="315" y1="30" x2="320" y2="30" stroke="#000000"/>
+<line x1="325" y1="30" x2="320" y2="30" stroke="#000000"/>
+<line x1="325" y1="30" x2="330" y2="30" stroke="#000000"/>
+<line x1="335" y1="30" x2="330" y2="30" stroke="#000000"/>
+<line x1="335" y1="30" x2="340" y2="30" stroke="#000000"/>
+<line x1="345" y1="30" x2="340" y2="30" stroke="#000000"/>
+<line x1="345" y1="30" x2="350" y2="30" stroke="#000000"/>
+<line x1="355" y1="30" x2="350" y2="30" stroke="#000000"/>
+<line x1="355" y1="30" x2="360" y2="30" stroke="#000000"/>
+<line x1="365" y1="30" x2="360" y2="30" stroke="#000000"/>
+<line x1="365" y1="30" x2="370" y2="30" stroke="#000000"/>
+<line x1="375" y1="30" x2="370" y2="30" stroke="#000000"/>
+<line x1="375" y1="30" x2="380" y2="30" stroke="#000000"/>
+<line x1="385" y1="30" x2="380" y2="30" stroke="#000000"/>
+<line x1="385" y1="30" x2="390" y2="30" stroke="#000000"/>
+<line x1="395" y1="30" x2="390" y2="30" stroke="#000000"/>
+<line x1="395" y1="30" x2="400" y2="30" stroke="#000000"/>
+<line x1="405" y1="30" x2="400" y2="30" stroke="#000000"/>
+<line x1="405" y1="30" x2="410" y2="30" stroke="#000000"/>
+<line x1="415" y1="30" x2="410" y2="30" stroke="#000000"/>
+<line x1="415" y1="30" x2="420" y2="30" stroke="#000000"/>
+<line x1="425" y1="30" x2="420" y2="30" stroke="#000000"/>
+<line x1="425" y1="30" x2="430" y2="30" stroke="#000000"/>
+<line x1="435" y1="30" x2="430" y2="30" stroke="#000000"/>
+<line x1="435" y1="30" x2="440" y2="30" stroke="#000000"/>
+<line x1="445" y1="30" x2="445" y2="40" stroke="#000000"/>
+<line x1="445" y1="30" x2="440" y2="30" stroke="#000000"/>
+<line x1="465" y1="30" x2="460" y2="30" stroke="#d8d8d8"/>
+<line x1="465" y1="30" x2="470" y2="30" stroke="#d8d8d8"/>
+<line x1="475" y1="30" x2="470" y2="30" stroke="#d8d8d8"/>
+<line x1="475" y1="30" x2="480" y2="30" stroke="#d8d8d8"/>
+<line x1="5" y1="50" x2="5" y2="40" stroke="#d8d8d8"/>
+<line x1="5" y1="50" x2="5" y2="60" stroke="#d8d8d8"/>
+<line x1="45" y1="50" x2="45" y2="40" stroke="#000000"/>
+<line x1="45" y1="50" x2="45" y2="60" stroke="#000000"/>
+<line x1="445" y1="50" x2="445" y2="40" stroke="#000000"/>
+<line x1="445" y1="50" x2="445" y2="60" stroke="#000000"/>
+<line x1="5" y1="70" x2="5" y2="60" stroke="#d8d8d8"/>
+<line x1="5" y1="70" x2="5" y2="80" stroke="#d8d8d8"/>
+<line x1="45" y1="70" x2="45" y2="60" stroke="#000000"/>
+<line x1="45" y1="70" x2="45" y2="80" stroke="#000000"/>
+<line x1="445" y1="70" x2="445" y2="60" stroke="#000000"/>
+<line x1="445" y1="70" x2="445" y2="80" stroke="#000000"/>
+<line x1="5" y1="90" x2="5" y2="80" stroke="#d8d8d8"/>
+<line x1="5" y1="90" x2="5" y2="100" stroke="#d8d8d8"/>
+<line x1="45" y1="90" x2="45" y2="80" stroke="#000000"/>
+<line x1="45" y1="90" x2="45" y2="100" stroke="#000000"/>
+<line x1="445" y1="90" x2="445" y2="80" stroke="#000000"/>
+<line x1="445" y1="90" x2="445" y2="100" stroke="#000000"/>
+<line x1="5" y1="110" x2="5" y2="100" stroke="#d8d8d8"/>
+<line x1="5" y1="110" x2="5" y2="120" stroke="#d8d8d8"/>
+<line x1="45" y1="110" x2="45" y2="100" stroke="#000000"/>
+<line x1="45" y1="110" x2="45" y2="120" stroke="#000000"/>
+<line x1="445" y1="110" x2="445" y2="100" stroke="#000000"/>
+<line x1="445" y1="110" x2="445" y2="120" stroke="#000000"/>
+<line x1="5" y1="130" x2="5" y2="120" stroke="#d8d8d8"/>
+<line x1="5" y1="130" x2="5" y2="140" stroke="#d8d8d8"/>
+<line x1="45" y1="130" x2="45" y2="120" stroke="#000000"/>
+<line x1="45" y1="130" x2="45" y2="140" stroke="#000000"/>
+<line x1="445" y1="130" x2="445" y2="120" stroke="#000000"/>
+<line x1="445" y1="130" x2="445" y2="140" stroke="#000000"/>
+<line x1="5" y1="150" x2="5" y2="140" stroke="#d8d8d8"/>
+<line x1="5" y1="150" x2="5" y2="160" stroke="#d8d8d8"/>
+<line x1="45" y1="150" x2="45" y2="140" stroke="#000000"/>
+<line x1="45" y1="150" x2="45" y2="160" stroke="#000000"/>
+<line x1="445" y1="150" x2="445" y2="140" stroke="#000000"/>
+<line x1="445" y1="150" x2="445" y2="160" stroke="#000000"/>
+<line x1="5" y1="170" x2="5" y2="160" stroke="#d8d8d8"/>
+<line x1="5" y1="170" x2="5" y2="180" stroke="#d8d8d8"/>
+<line x1="45" y1="170" x2="45" y2="160" stroke="#000000"/>
+<line x1="45" y1="170" x2="45" y2="180" stroke="#000000"/>
+<line x1="445" y1="170" x2="445" y2="160" stroke="#000000"/>
+<line x1="445" y1="170" x2="445" y2="180" stroke="#000000"/>
+<line x1="5" y1="190" x2="5" y2="180" stroke="#d8d8d8"/>
+<line x1="5" y1="190" x2="5" y2="200" stroke="#d8d8d8"/>
+<line x1="45" y1="190" x2="45" y2="180" stroke="#000000"/>
+<line x1="45" y1="190" x2="45" y2="200" stroke="#000000"/>
+<line x1="445" y1="190" x2="445" y2="180" stroke="#000000"/>
+<line x1="445" y1="190" x2="445" y2="200" stroke="#000000"/>
+<line x1="5" y1="210" x2="5" y2="200" stroke="#d8d8d8"/>
+<line x1="5" y1="210" x2="5" y2="220" stroke="#d8d8d8"/>
+<line x1="45" y1="210" x2="45" y2="200" stroke="#000000"/>
+<line x1="45" y1="210" x2="45" y2="220" stroke="#000000"/>
+<line x1="445" y1="210" x2="445" y2="200" stroke="#000000"/>
+<line x1="445" y1="210" x2="445" y2="220" stroke="#000000"/>
+<line x1="5" y1="230" x2="5" y2="220" stroke="#d8d8d8"/>
+<line x1="5" y1="230" x2="5" y2="240" stroke="#d8d8d8"/>
+<line x1="45" y1="230" x2="45" y2="220" stroke="#000000"/>
+<line x1="45" y1="230" x2="45" y2="240" stroke="#000000"/>
+<line x1="445" y1="230" x2="445" y2="220" stroke="#000000"/>
+<line x1="445" y1="230" x2="445" y2="240" stroke="#000000"/>
+<line x1="5" y1="250" x2="5" y2="240" stroke="#d8d8d8"/>
+<line x1="5" y1="250" x2="5" y2="260" stroke="#d8d8d8"/>
+<line x1="45" y1="250" x2="45" y2="240" stroke="#000000"/>
+<line x1="45" y1="250" x2="45" y2="260" stroke="#000000"/>
+<line x1="445" y1="250" x2="445" y2="240" stroke="#000000"/>
+<line x1="445" y1="250" x2="445" y2="260" stroke="#000000"/>
+<line x1="5" y1="270" x2="5" y2="260" stroke="#d8d8d8"/>
+<line x1="5" y1="270" x2="5" y2="280" stroke="#d8d8d8"/>
+<line x1="45" y1="270" x2="45" y2="260" stroke="#000000"/>
+<line x1="45" y1="270" x2="45" y2="280" stroke="#000000"/>
+<line x1="445" y1="270" x2="445" y2="260" stroke="#000000"/>
+<line x1="445" y1="270" x2="445" y2="280" stroke="#000000"/>
+<line x1="5" y1="290" x2="5" y2="280" stroke="#d8d8d8"/>
+<line x1="5" y1="290" x2="5" y2="300" stroke="#d8d8d8"/>
+<line x1="45" y1="290" x2="45" y2="280" stroke="#000000"/>
+<line x1="45" y1="290" x2="45" y2="300" stroke="#000000"/>
+<line x1="445" y1="290" x2="445" y2="280" stroke="#000000"/>
+<line x1="445" y1="290" x2="445" y2="300" stroke="#000000"/>
+<line x1="5" y1="310" x2="5" y2="300" stroke="#d8d8d8"/>
+<line x1="5" y1="310" x2="5" y2="320" stroke="#d8d8d8"/>
+<line x1="45" y1="310" x2="45" y2="300" stroke="#000000"/>
+<line x1="45" y1="310" x2="45" y2="320" stroke="#000000"/>
+<line x1="445" y1="310" x2="445" y2="300" stroke="#000000"/>
+<line x1="445" y1="310" x2="445" y2="320" stroke="#000000"/>
+<line x1="5" y1="330" x2="5" y2="320" stroke="#d8d8d8"/>
+<line x1="5" y1="330" x2="5" y2="340" stroke="#d8d8d8"/>
+<line x1="45" y1="330" x2="45" y2="320" stroke="#000000"/>
+<line x1="45" y1="330" x2="45" y2="340" stroke="#000000"/>
+<line x1="445" y1="330" x2="445" y2="320" stroke="#000000"/>
+<line x1="445" y1="330" x2="445" y2="340" stroke="#000000"/>
+<line x1="5" y1="350" x2="5" y2="340" stroke="#d8d8d8"/>
+<line x1="5" y1="350" x2="5" y2="360" stroke="#d8d8d8"/>
+<line x1="45" y1="350" x2="45" y2="340" stroke="#000000"/>
+<line x1="45" y1="350" x2="45" y2="360" stroke="#000000"/>
+<line x1="445" y1="350" x2="445" y2="340" stroke="#000000"/>
+<line x1="445" y1="350" x2="445" y2="360" stroke="#000000"/>
+<line x1="5" y1="370" x2="5" y2="360" stroke="#d8d8d8"/>
+<line x1="5" y1="370" x2="5" y2="380" stroke="#d8d8d8"/>
+<line x1="45" y1="370" x2="45" y2="360" stroke="#000000"/>
+<line x1="45" y1="370" x2="45" y2="380" stroke="#000000"/>
+<line x1="445" y1="370" x2="445" y2="360" stroke="#000000"/>
+<line x1="445" y1="370" x2="445" y2="380" stroke="#000000"/>
+<line x1="5" y1="390" x2="5" y2="380" stroke="#d8d8d8"/>
+<line x1="5" y1="390" x2="5" y2="400" stroke="#d8d8d8"/>
+<line x1="45" y1="390" x2="45" y2="380" stroke="#000000"/>
+<line x1="45" y1="390" x2="45" y2="400" stroke="#000000"/>
+<line x1="445" y1="390" x2="445" y2="380" stroke="#000000"/>
+<line x1="445" y1="390" x2="445" y2="400" stroke="#000000"/>
+<line x1="5" y1="410" x2="5" y2="400" stroke="#d8d8d8"/>
+<line x1="5" y1="410" x2="5" y2="420" stroke="#d8d8d8"/>
+<line x1="45" y1="410" x2="45" y2="400" stroke="#000000"/>
+<line x1="45" y1="410" x2="45" y2="420" stroke="#000000"/>
+<line x1="445" y1="410" x2="445" y2="400" stroke="#000000"/>
+<line x1="445" y1="410" x2="445" y2="420" stroke="#000000"/>
+<line x1="5" y1="430" x2="5" y2="420" stroke="#d8d8d8"/>
+<line x1="5" y1="430" x2="5" y2="440" stroke="#d8d8d8"/>
+<line x1="45" y1="430" x2="45" y2="420" stroke="#000000"/>
+<line x1="45" y1="430" x2="45" y2="440" stroke="#000000"/>
+<line x1="445" y1="430" x2="445" y2="420" stroke="#000000"/>
+<line x1="445" y1="430" x2="445" y2="440" stroke="#000000"/>
+<line x1="5" y1="450" x2="5" y2="440" stroke="#d8d8d8"/>
+<line x1="5" y1="450" x2="5" y2="460" stroke="#d8d8d8"/>
+<line x1="45" y1="450" x2="45" y2="440" stroke="#000000"/>
+<line x1="45" y1="450" x2="45" y2="460" stroke="#000000"/>
+<line x1="445" y1="450" x2="445" y2="440" stroke="#000000"/>
+<line x1="445" y1="450" x2="445" y2="460" stroke="#000000"/>
+<line x1="5" y1="470" x2="5" y2="460" stroke="#d8d8d8"/>
+<line x1="5" y1="470" x2="5" y2="480" stroke="#d8d8d8"/>
+<line x1="45" y1="470" x2="45" y2="460" stroke="#000000"/>
+<line x1="45" y1="470" x2="50" y2="470" stroke="#000000"/>
+<line x1="55" y1="470" x2="50" y2="470" stroke="#000000"/>
+<line x1="55" y1="470" x2="60" y2="470" stroke="#000000"/>
+<line x1="65" y1="470" x2="60" y2="470" stroke="#000000"/>
+<line x1="65" y1="470" x2="70" y2="470" stroke="#000000"/>
+<line x1="75" y1="470" x2="70" y2="470" stroke="#000000"/>
+<line x1="75" y1="470" x2="80" y2="470" stroke="#000000"/>
+<line x1="85" y1="470" x2="80" y2="470" stroke="#000000"/>
+<line x1="85" y1="470" x2="90" y2="470" stroke="#000000"/>
+<line x1="95" y1="470" x2="90" y2="470" stroke="#000000"/>
+<line x1="95" y1="470" x2="100" y2="470" stroke="#000000"/>
+<line x1="105" y1="470" x2="100" y2="470" stroke="#000000"/>
+<line x1="105" y1="470" x2="110" y2="470" stroke="#000000"/>
+<line x1="115" y1="470" x2="110" y2="470" stroke="#000000"/>
+<line x1="115" y1="470" x2="120" y2="470" stroke="#000000"/>
+<line x1="125" y1="470" x2="120" y2="470" stroke="#000000"/>
+<line x1="125" y1="470" x2="130" y2="470" stroke="#000000"/>
+<line x1="135" y1="470" x2="130" y2="470" stroke="#000000"/>
+<line x1="135" y1="470" x2="140" y2="470" stroke="#000000"/>
+<line x1="145" y1="470" x2="140" y2="470" stroke="#000000"/>
+<line x1="145" y1="470" x2="150" y2="470" stroke="#000000"/>
+<line x1="155" y1="470" x2="150" y2="470" stroke="#000000"/>
+<line x1="155" y1="470" x2="160" y2="470" stroke="#000000"/>
+<line x1="165" y1="470" x2="160" y2="470" stroke="#000000"/>
+<line x1="165" y1="470" x2="170" y2="470" stroke="#000000"/>
+<line x1="175" y1="470" x2="170" y2="470" stroke="#000000"/>
+<line x1="175" y1="470" x2="180" y2="470" stroke="#000000"/>
+<line x1="185" y1="470" x2="180" y2="470" stroke="#000000"/>
+<line x1="185" y1="470" x2="190" y2="470" stroke="#000000"/>
+<line x1="195" y1="470" x2="190" y2="470" stroke="#000000"/>
+<line x1="195" y1="470" x2="200" y2="470" stroke="#000000"/>
+<line x1="205" y1="470" x2="200" y2="470" stroke="#000000"/>
+<line x1="205" y1="470" x2="210" y2="470" stroke="#000000"/>
+<line x1="215" y1="470" x2="210" y2="470" stroke="#000000"/>
+<line x1="215" y1="470" x2="220" y2="470" stroke="#000000"/>
+<line x1="225" y1="470" x2="220" y2="470" stroke="#000000"/>
+<line x1="225" y1="470" x2="230" y2="470" stroke="#000000"/>
+<line x1="235" y1="470" x2="230" y2="470" stroke="#000000"/>
+<line x1="235" y1="470" x2="240" y2="470" stroke="#000000"/>
+<line x1="245" y1="470" x2="240" y2="470" stroke="#000000"/>
+<line x1="245" y1="470" x2="250" y2="470" stroke="#000000"/>
+<line x1="255" y1="470" x2="250" y2="470" stroke="#000000"/>
+<line x1="255" y1="470" x2="260" y2="470" stroke="#000000"/>
+<line x1="265" y1="470" x2="260" y2="470" stroke="#000000"/>
+<line x1="265" y1="470" x2="270" y2="470" stroke="#000000"/>
+<line x1="275" y1="470" x2="270" y2="470" stroke="#000000"/>
+<line x1="275" y1="470" x2="280" y2="470" stroke="#000000"/>
+<line x1="285" y1="470" x2="280" y2="470" stroke="#000000"/>
+<line x1="285" y1="470" x2="290" y2="470" stroke="#000000"/>
+<line x1="295" y1="470" x2="290" y2="470" stroke="#000000"/>
+<line x1="295" y1="470" x2="300" y2="470" stroke="#000000"/>
+<line x1="305" y1="470" x2="300" y2="470" stroke="#000000"/>
+<line x1="305" y1="470" x2="310" y2="470" stroke="#000000"/>
+<line x1="315" y1="470" x2="310" y2="470" stroke="#000000"/>
+<line x1="315" y1="470" x2="320" y2="470" stroke="#000000"/>
+<line x1="325" y1="470" x2="320" y2="470" stroke="#000000"/>
+<line x1="325" y1="470" x2="330" y2="470" stroke="#000000"/>
+<line x1="335" y1="470" x2="330" y2="470" stroke="#000000"/>
+<line x1="335" y1="470" x2="340" y2="470" stroke="#000000"/>
+<line x1="345" y1="470" x2="340" y2="470" stroke="#000000"/>
+<line x1="345" y1="470" x2="350" y2="470" stroke="#000000"/>
+<line x1="355" y1="470" x2="350" y2="470" stroke="#000000"/>
+<line x1="355" y1="470" x2="360" y2="470" stroke="#000000"/>
+<line x1="365" y1="470" x2="360" y2="470" stroke="#000000"/>
+<line x1="365" y1="470" x2="370" y2="470" stroke="#000000"/>
+<line x1="375" y1="470" x2="370" y2="470" stroke="#000000"/>
+<line x1="375" y1="470" x2="380" y2="470" stroke="#000000"/>
+<line x1="385" y1="470" x2="380" y2="470" stroke="#000000"/>
+<line x1="385" y1="470" x2="390" y2="470" stroke="#000000"/>
+<line x1="395" y1="470" x2="390" y2="470" stroke="#000000"/>
+<line x1="395" y1="470" x2="400" y2="470" stroke="#000000"/>
+<line x1="405" y1="470" x2="400" y2="470" stroke="#000000"/>
+<line x1="405" y1="470" x2="410" y2="470" stroke="#000000"/>
+<line x1="415" y1="470" x2="410" y2="470" stroke="#000000"/>
+<line x1="415" y1="470" x2="420" y2="470" stroke="#000000"/>
+<line x1="425" y1="470" x2="420" y2="470" stroke="#000000"/>
+<line x1="425" y1="470" x2="430" y2="470" stroke="#000000"/>
+<line x1="435" y1="470" x2="430" y2="470" stroke="#000000"/>
+<line x1="435" y1="470" x2="440" y2="470" stroke="#000000"/>
+<line x1="445" y1="470" x2="445" y2="460" stroke="#000000"/>
+<line x1="445" y1="470" x2="440" y2="470" stroke="#000000"/>
+<line x1="5" y1="490" x2="5" y2="480" stroke="#d8d8d8"/>
+<line x1="5" y1="490" x2="5" y2="500" stroke="#d8d8d8"/>
+<line x1="395" y1="490" x2="395" y2="480" stroke="#555555"/>
+<line x1="395" y1="490" x2="395" y2="500" stroke="#555555"/>
+<line x1="405" y1="490" x2="405" y2="480" stroke="#555555"/>
+<line x1="405" y1="490" x2="405" y2="500" stroke="#555555"/>
+</g>
+</g>
+</svg>
+</p>
+<h2 id="мазмуну">Мазмуну<a class="anchor" href="#%D0%BC%D0%B0%D0%B7%D0%BC%D1%83%D0%BD%D1%83" aria-hidden="true">§</a></h2>
+<p>Файлдар жана папкалар:</p>
+<ul>
+<li><a href="panels.html">Панелдер</a>: кыймылдоо, көрүнүштөр, иргөө, белгилөө, маалымат панели, тилкелер, чыпка, файлдарды жана
+кайталанмаларды издөө, тизме файлдары</li>
+<li><a href="file-operations.html">Файл операциялары</a>: көчүрүү жана жылдыруу, атын өзгөртүү, өчүрүү, кайтаруу, атрибуттар,
+шилтемелер, бөлүү жана бириктирүү, UU, текшерүү суммалары, текстти конвертациялоо, башка тиркемеде ачуу,
+басып чыгаруу</li>
+<li><a href="archives.html">Архивдер</a>: форматтар, ачуу, текшерүү, архив түзүү жана андан чыгаруу</li>
+<li><a href="compare.html">Салыштыруу</a>: папкалар, Синхрондоо терезеси, эки файл</li>
+<li><a href="trees.html">Папкалар дарактары</a>: панелдин жанындагы дарак, папканы алмаштыруу, дарак терезеси</li>
+<li><a href="drives.html">Дисктен башка жерлер</a>: архивдер, серверлер, контейнерлер, томдор, диск сүрөттөрү, Себет</li>
+<li><a href="as-root.html">root катары иштөө</a>: уруксатыңыз жок нерсени кылуу жана root кирүүсү</li>
+<li><a href="connections.html">Байланыштар</a>: байланыштар башкаргычы, сырсөздөр, хост ачкычтары, порт багыттоолору, сакталган
+байланыштар</li>
+<li><a href="bookmarks.html">Кыстармалар</a>: тизме жана анын баскычтары</li>
+</ul>
+<p>Файлдарды көрүү жана өзгөртүү:</p>
+<ul>
+<li><a href="viewer.html">Көрүүчү</a>: анын баскычтары, файлды ачуу, беттер, PDF жана сүрөттөр, издөө, саптарды чыпкалоо,
+маалымат дарагы, таблицалар</li>
+<li><a href="editor.html">Редактор</a>: анын баскычтары, файлды ачуу, блоктор, издөө жана алмаштыруу, сапка өтүү, талаалар,
+синтаксисти бөлүп көрсөтүү</li>
+<li><a href="macros.html">Макростор</a>: жазылган баскычтар жана редактордун макростору</li>
+</ul>
+<p>Navigator менен иштөө:</p>
+<ul>
+<li><a href="console.html">Буйрук сабы жана консоль</a>: буйруктарды иштетүү, буйрук терезелери, тарыхтар</li>
+<li><a href="command-line.html">Navigator'ды баштоо</a>: <code>nav</code> буйругунун параметрлери</li>
+<li><a href="windows.html">Терезелер</a>: терезелердин ортосунда өтүү, бир текстти эки көрүнүштө көрүү, фондогу иштер, иш тактаны
+сактоо, терезелер тизмеси, буйруктар палитрасы</li>
+<li><a href="dialogs.html">Диалог терезелери</a>: алардын баскычтары жана файл тандоо</li>
+<li><a href="clipboard.html">Көчүрүү жана коюу</a>: баскычтар, алмашуу буфери куралдары жана ар бир терминал аларды эмне кылат</li>
+<li><a href="settings.html">Жөндөөлөр</a>: Параметрлер &gt; Жөндөөлөрдүн ар бир барагы</li>
+<li><a href="customizing.html">Баскычтар жана түстөр</a>: баскычтарды байлоо, теманын түстөрү</li>
+<li><a href="user-menu.html">Колдонуучу менюсу жана файл байланыштары</a></li>
+<li><a href="plugins.html">Плагиндер</a>: аларды күйгүзүү, учуруу, орнотуу жана өчүрүү, каталог, <code>nav plugin</code></li>
+</ul>
+<p>Куралдар:</p>
+<ul>
+<li>
+<p><a href="calculator.html">Калькулятор</a>: анын төрт түрү, туюнтмалар жана баскычтар</p>
+</li>
+<li>
+<p><a href="utilities.html">Утилиталар</a>: чөйрө өзгөрмөлөрү, система
+маалыматы, жылнаама, символдор таблицасы, SmartPad, система менюсу</p>
+</li>
+<li>
+<p><a href="game.html">Оюн</a>: анын баскычтары, Он мыкты, анын жөндөөсү</p>
+</li>
+<li>
+<p><a href="help.html">Жардам жөнүндө жардам</a>: сиз турган жердеги жардам жана бул терезенин баскычтары</p>
+</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Жардам</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Орнотуу</a>
+<a href="panels.html" data-key="F4" rel="next"><span class="key">4</span>Кийинки</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ky/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Баштапкы код</a>
+</footer>
+</body>
+</html>

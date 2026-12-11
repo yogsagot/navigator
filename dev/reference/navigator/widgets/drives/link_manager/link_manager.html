@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.widgets.drives.link_manager.link_manager - Navigator</title>
+<meta name="description" content="Source: navigator/widgets/drives/link_manager/link_manager.py, link_manager.nml">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/widgets/drives/link_manager/link_manager.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../../assets/site.css">
+<script src="../../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.widgets.drives.link_manager.link_manager</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../lib/index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../about_dialog/index.html">about_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../archive_finish.html">archive_finish</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../archives.html">archives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../connect_dialog/index.html">connect_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../desktop_link.html">desktop_link</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../disk_image.html">disk_image</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../forwards_dialog/index.html">forwards_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../host_key_query/index.html">host_key_query</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="index.html">link_manager</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │   │ │ ├─</span><a class="label" href="link_manager.html" aria-current="page">link_manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ │ └─</span><a class="label" href="saved_list.html">saved_list</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../links_dialog/index.html">links_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ ├─</span><a class="label" href="../password_dialog/index.html">password_dialog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   │ └─</span><a class="label" href="../use_file.html">use_file</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../encoding_menu.html">encoding_menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../game/index.html">game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../manager/index.html">manager</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../setup/index.html">setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../shell/index.html">shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   ├─</span><a class="label" href="../../tree/index.html">tree</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │   └─</span><a class="label" href="../../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.widgets.drives.link_manager.link_manager</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/link_manager.py" rel="noopener" class="external"><code>navigator/widgets/drives/link_manager/link_manager.py</code></a>, <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/link_manager.nml" rel="noopener" class="external"><code>link_manager.nml</code></a></p>
+<p>The handlers behind <code>link_manager.nml</code>: one protocol's connections kept,
+and the one to connect to.</p>
+<p>The box is given one protocol family's kept connections (its schemes'
+profiles, read on a thread by the caller, <a href="#entries_for"><code>entries_for()</code></a>).  Two states,
+after FileZilla's Site Manager: with nothing chosen
+(<code>LinkManagerDialog.chosen</code> None) the lines are a one-off connection,
+kept by nothing; with a connection chosen they <em>are</em> that connection,
+<em>changed</em> once they differ from it, and kept by <em>Save</em>.  <em>New</em> makes a
+connection at once -- empty, under a placeholder name ready to be typed over,
+or from the one-off lines -- and <em>Delete</em> takes one away; each writes on a
+thread through <a href="../../../lib/drives/profiles.html"><code>navigator.lib.drives.profiles</code></a> and reads the list back.
+Leaving a changed connection asks whether to save it.  <em>Connect</em> answers a
+<a href="../connect_dialog/connect_dialog.html#connectrequest"><code>ConnectRequest</code></a>, Cancel None.</p>
+<p>What differs between protocols is <a href="#families"><code>FAMILIES</code></a>' and <a href="#linkmanagerdialog_dress"><code>LinkManagerDialog._dress()</code></a>'s:
+the schemes listed, the captions and GVfs/KIO's single URI line.  A plugin's
+protocol says the rest through its <code>sessions.LinkForm</code>: a TLS box (FTP's
+<code>ftps</code>, S3's <code>s3+http</code>), the share or bucket as the directory's first
+name, the host to start from, a button (rclone's <em>Configure...</em>).</p>
+<p>A <em>live</em> family -- a plugin's (rclone's remotes, the containers plugin's
+Docker, Podman and Android) -- lists below its kept connections what is
+there now: the remotes configured, the containers running, read on a thread when the box
+opens and again on Ctrl+R.  Choosing one of those fills the lines as a
+one-off, which <em>New</em> keeps and <em>Connect</em> goes to; nothing else touches them
+(<a href="#linkmanagerdialog_live_at"><code>LinkManagerDialog._live_at()</code></a>).</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="family"><code>Family</code><a class="anchor" href="#family" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Family</span>
+</code></pre>
+<p>One protocol's manager: what it lists and how its lines read.</p>
+<h4 id="familykey"><code>Family.key</code><a class="anchor" href="#familykey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The family's name, its menu item's scheme: <code>sftp</code>, <code>gvfs</code> or a
+plugin's.</p>
+<h4 id="familyschemes"><code>Family.schemes</code><a class="anchor" href="#familyschemes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">schemes</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<p>The schemes it lists and writes; GVfs/KIO's are the backend's (<a href="#schemes_of"><code>schemes_of()</code></a>).</p>
+<h4 id="familysecure"><code>Family.secure</code><a class="anchor" href="#familysecure" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">secure</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The scheme with the TLS box ticked and unticked, for a family that has one.</p>
+<h4 id="familyrooted"><code>Family.rooted</code><a class="anchor" href="#familyrooted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">rooted</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>The first name of the directory is the share or the bucket: a leading <code>/</code>.</p>
+<h4 id="familyhistory"><code>Family.history</code><a class="anchor" href="#familyhistory" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">history</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>What its lines' histories are called: <code>{prefix}_name</code>, <code>{prefix}_host</code>...</p>
+<h4 id="familylive"><code>Family.live</code><a class="anchor" href="#familylive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">live</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>What is there now is listed under the kept connections (<a href="#live_targets"><code>live_targets()</code></a>).</p>
+<h4 id="familyform"><code>Family.form</code><a class="anchor" href="#familyform" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">form</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A plugin's protocol's <code>sessions.LinkForm</code>: its lines' captions, the host to start from.</p>
+<h3 id="linkmanagerdialog"><code>LinkManagerDialog</code><a class="anchor" href="#linkmanagerdialog" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">LinkManagerDialog</span><span class="p">(</span><span class="n">Dialog</span><span class="p">)</span>
+</code></pre>
+<p>Utilities &gt; <em>SSH link</em>, <em>GVfs/KIO link</em>, a plugin's protocol and
+<em>Remote shell</em>: one protocol's connection manager.</p>
+<p>Markup: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/link_manager.nml" rel="noopener" class="external"><code>link_manager.nml</code></a></p>
+<p><strong>Children with an id</strong> (attributes of the instance):</p>
+<ul>
+<li><code>links_caption</code>: <code>Label</code></li>
+<li><code>links</code>: <code>SavedList</code></li>
+<li><code>label</code>: <code>Field</code></li>
+<li><code>uri</code>: <code>Field</code> -- GVfs/KIO's one line, in place of Host, Login, Port and Directory.</li>
+<li><code>host</code>: <code>Field</code></li>
+<li><code>user</code>: <code>Field</code></li>
+<li><code>port</code>: <code>Field</code></li>
+<li><code>directory</code>: <code>Field</code></li>
+<li><code>options</code>: <code>Field</code> -- SSH's: words added to Remote shell's <code>ssh</code> -- <code>-A -J jump</code> -- after <code>[remote] ssh_options</code>. Not SSH link's panel: paramiko reads <code>~/.ssh/config</code>, and no flags.</li>
+<li><code>forwards_button</code>: <code>Button</code> -- SSH's: the connection's port forwards (<code>-L</code>/<code>-R</code>/<code>-D</code>), edited in <code>ForwardsDialog</code>; opened with the panel's connection and passed to Remote shell's <code>ssh</code>. Its caption counts them.</li>
+<li><code>copy_key</code>: <code>Button</code> -- SSH's: <code>ssh-copy-id</code> -- a public key put on the server, so the next connection asks no password.</li>
+<li><code>configure</code>: <code>Button</code> -- rclone's: <code>rclone config</code> in a window, which sets remotes up.</li>
+<li><code>secure</code>: <code>CheckBoxes</code> -- A plugin's <code>LinkForm</code>'s: the connection under TLS -- FTP's <code>ftps://</code>, S3's <code>s3://</code>.</li>
+<li><code>missing</code>: <code>StaticText</code> -- Why a connection cannot be made, the state (one-off, changed), or what a button just did.</li>
+<li><code>create</code>: <code>Button</code></li>
+<li><code>save</code>: <code>Button</code></li>
+<li><code>delete</code>: <code>Button</code></li>
+<li><code>connect</code>: <code>Button</code></li>
+<li><code>abandon</code>: <code>Button</code></li>
+</ul>
+<p><strong>Keys</strong> (its <code>keys:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>insert</code></td>
+<td><code>NewLinkEntry</code></td>
+</tr>
+<tr>
+<td><code>f2</code></td>
+<td><code>SaveLinkEntry</code></td>
+</tr>
+<tr>
+<td><code>delete</code></td>
+<td><code>DeleteLinkEntry</code></td>
+</tr>
+<tr>
+<td><code>ctrl+r</code></td>
+<td><code>ReadLiveLinks</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Commands</strong> (its <code>commands:</code> table):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NewLinkEntry</code></td>
+<td><code>root.spawn(root.new_link())</code></td>
+</tr>
+<tr>
+<td><code>SaveLinkEntry</code></td>
+<td><code>root.spawn(root.save_link())</code></td>
+</tr>
+<tr>
+<td><code>DeleteLinkEntry</code></td>
+<td><code>root.spawn(root.delete_link())</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 id="linkmanagerdialog__init__"><code>LinkManagerDialog.__init__()</code><a class="anchor" href="#linkmanagerdialog__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">entries</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'sftp'</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'panel'</span><span class="p">,</span> <span class="n">missing</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>entries</em> are <em>family</em>'s kept connections (<a href="#entries_for"><code>entries_for()</code></a>).
+<em>mode</em> is what <em>Connect</em> is for: <code>&quot;panel&quot;</code> sends the panel there,
+<code>&quot;shell&quot;</code> opens a shell there (<code>ssh</code>, which needs no paramiko,
+<code>docker exec</code>, <code>adb shell</code>) -- so <em>missing</em> (why the protocol
+cannot be used) stops <em>Connect</em> only in <code>&quot;panel&quot;</code>.  The box opens
+on a one-off: nothing is taken from where the panel is.</p>
+<h4 id="linkmanagerdialogmounted"><code>LinkManagerDialog.mounted()</code><a class="anchor" href="#linkmanagerdialogmounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetmounted"><code>Widget.mounted</code></a>:</em></p>
+<p>Called once this widget is part of a live tree.</p>
+<p>The place for anything that needs an application, a stylesheet or a
+size: the geometry is settled and <a href="../../../../navkit/widget.html#widgetapplication"><code>application</code></a> answers.  It is
+also <strong>where effects belong</strong> for a widget that can be removed and put
+back, because <a href="../../../../navkit/widget.html#widgetremove"><code>remove()</code></a> disposes them on the way out -- see
+<a href="../../../../navkit/reactive.html#dispose_effects"><code>navkit.reactive.dispose_effects()</code></a>.  A widget that is built once
+and never detached may keep declaring them in <code>__init__</code>.</p>
+<p><strong>Not an <code>on_*</code> handler, and synchronous</strong>, which is forced rather
+than chosen: every handler is <code>async def</code>, and this runs from
+<a href="../../../../navkit/widget.html#widgetadd"><code>add()</code></a>, which runs from <code>__init__</code> when a widget is constructed
+with a parent -- and a constructor cannot await.  It takes no event
+for the same reason it is not called <code>on_mount</code>: nothing is being
+dispatched, the tree is telling a widget where it now is.</p>
+<h4 id="linkmanagerdialog_dress"><code>LinkManagerDialog._dress()</code><a class="anchor" href="#linkmanagerdialog_dress" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_dress</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The protocol's title, captions, histories and TLS box.</p>
+<h4 id="linkmanagerdialog_blank"><code>LinkManagerDialog._blank()</code><a class="anchor" href="#linkmanagerdialog_blank" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_blank</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Entry</span>
+</code></pre>
+<p>The lines of a connection not yet written: a plugin's host to
+start from (S3's endpoint), and the TLS box ticked where a plugin's
+protocol has one -- what <code>ConnectDialog</code> started from.</p>
+<h4 id="linkmanagerdialogkey_hints"><code>LinkManagerDialog.key_hints()</code><a class="anchor" href="#linkmanagerdialogkey_hints" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">key_hints</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navkit/widget.html#widgetkey_hints"><code>Widget.key_hints</code></a>:</em></p>
+<p>The keys this widget takes that no key table names, as
+<code>(label, caption)</code> pairs already spelled for show and translated --
+<code>(&quot;Space&quot;, &quot;Keep&quot;)</code>, <code>(&quot;F2&quot;, &quot;Edit&quot;)</code> -- for whatever shows key
+hints: Navigator's key bar, which asks every widget from the focus out.
+A key a table binds shows by itself and needs none.  Read state here
+as <a href="../../../../navml/widgets/dialog/dialog/dialog.html#dialogenables"><code>enables()</code></a> does: a hint can come and go with a mode.</p>
+<h4 id="linkmanagerdialog_values"><code>LinkManagerDialog._values()</code><a class="anchor" href="#linkmanagerdialog_values" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_values</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Every line, the TLS box and the URI: what <em>changed</em> compares.</p>
+<h4 id="linkmanagerdialogchanged"><code>LinkManagerDialog.changed</code><a class="anchor" href="#linkmanagerdialogchanged" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">changed</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>The lines are a chosen connection's, and differ from it.</p>
+<h4 id="linkmanagerdialog_follow_lines"><code>LinkManagerDialog._follow_lines()</code><a class="anchor" href="#linkmanagerdialog_follow_lines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_lines</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every keystroke in a line: the state shown again (an effect).</p>
+<p>The values are read first, every run, whatever the state: an
+effect depends only on what its last run read, and a run that
+short-circuited past them would never run again.</p>
+<h4 id="linkmanagerdialog_show_state"><code>LinkManagerDialog._show_state()</code><a class="anchor" href="#linkmanagerdialog_show_state" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_show_state</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Save</em> and <em>Delete</em>, the changed row's <code>*</code> and the line under the
+lines, from the state.</p>
+<h4 id="linkmanagerdialog_rows"><code>LinkManagerDialog._rows()</code><a class="anchor" href="#linkmanagerdialog_rows" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_rows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The list's rows: the kept connections, then -- a live family's --
+a heading and what is there now.</p>
+<h4 id="linkmanagerdialog_live_at"><code>LinkManagerDialog._live_at()</code><a class="anchor" href="#linkmanagerdialog_live_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_live_at</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Entry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The live target on row <em>index</em>, or None (a kept one, the heading).</p>
+<h4 id="linkmanagerdialogon_read_live_links"><code>LinkManagerDialog.on_read_live_links()</code><a class="anchor" href="#linkmanagerdialogon_read_live_links" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_read_live_links</span><span class="p">(</span><span class="n">event</span><span class="p">:</span> <span class="n">ReadLiveLinks</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Ctrl+R: read the live targets again, for a family that has them.</p>
+<h4 id="linkmanagerdialogread_live"><code>LinkManagerDialog.read_live()</code><a class="anchor" href="#linkmanagerdialogread_live" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">read_live</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What is there now, read on a thread into the list's live part.</p>
+<h4 id="linkmanagerdialog_follow_cursor"><code>LinkManagerDialog._follow_cursor()</code><a class="anchor" href="#linkmanagerdialog_follow_cursor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_follow_cursor</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The cursor moved onto a row: that connection chosen (an effect).</p>
+<h4 id="linkmanagerdialog_choose"><code>LinkManagerDialog._choose()</code><a class="anchor" href="#linkmanagerdialog_choose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_choose</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Row <em>index</em> chosen -- by the cursor, a click or Space.  Leaving a
+changed connection asks first; the cursor stays on it meanwhile.
+A live row fills the lines as a one-off; the heading does nothing.</p>
+<h4 id="linkmanagerdialog_activate"><code>LinkManagerDialog._activate()</code><a class="anchor" href="#linkmanagerdialog_activate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_activate</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A row double-clicked: <em>Connect</em> to it -- once its first click has
+made it the chosen one.  While leaving a changed connection is still
+being asked about, it is not, and the double click does nothing more.</p>
+<h4 id="linkmanagerdialog_fill_live"><code>LinkManagerDialog._fill_live()</code><a class="anchor" href="#linkmanagerdialog_fill_live" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fill_live</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Live row <em>index</em>'s lines, a one-off: <em>New</em> keeps it.</p>
+<h4 id="linkmanagerdialog_unchoose"><code>LinkManagerDialog._unchoose()</code><a class="anchor" href="#linkmanagerdialog_unchoose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unchoose</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Back to a one-off: nothing chosen, the lines as the box opens.</p>
+<h4 id="linkmanagerdialog_entry"><code>LinkManagerDialog._entry()</code><a class="anchor" href="#linkmanagerdialog_entry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_entry</span><span class="p">(</span><span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Entry</span>
+</code></pre>
+<p>What the lines say, as a connection, host or none -- named by
+<em>Name</em>, else <em>fallback</em>, else the host.</p>
+<p>A user or port written into the Host line (<code>user@host:port</code>) wins
+over the Login and Port lines.  The TLS box picks the scheme; a
+rooted form's directory starts with its share or bucket; GVfs/KIO's
+URI is all of it.</p>
+<h4 id="linkmanagerdialog_uri_entry"><code>LinkManagerDialog._uri_entry()</code><a class="anchor" href="#linkmanagerdialog_uri_entry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_uri_entry</span><span class="p">(</span><span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Entry</span>
+</code></pre>
+<p>GVfs/KIO's line as a connection: no scheme for an empty or local one.</p>
+<h4 id="linkmanagerdialogproblem"><code>LinkManagerDialog.problem()</code><a class="anchor" href="#linkmanagerdialogproblem" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">problem</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Why the lines cannot be connected to or kept: no host, or a URI
+nothing reaches -- else <code>&quot;&quot;</code>.</p>
+<h4 id="linkmanagerdialog_first_line"><code>LinkManagerDialog._first_line()</code><a class="anchor" href="#linkmanagerdialog_first_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_first_line</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>The line a problem sends the keyboard to.</p>
+<h4 id="linkmanagerdialoglines"><code>LinkManagerDialog.lines()</code><a class="anchor" href="#linkmanagerdialoglines" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lines</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Entry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>What the lines say, as a connection, or None when it cannot be one.</p>
+<h4 id="linkmanagerdialog_reread"><code>LinkManagerDialog._reread()</code><a class="anchor" href="#linkmanagerdialog_reread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_reread</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The list read back from the database, <em>name</em> chosen (None: nothing).</p>
+<h4 id="linkmanagerdialog_settle"><code>LinkManagerDialog._settle()</code><a class="anchor" href="#linkmanagerdialog_settle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_settle</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Leaving the chosen connection: if it is changed, <em>Save changes?</em> --
+Yes saves, No puts the lines back, Cancel stays.  False to stay.</p>
+<h4 id="linkmanagerdialogaccept"><code>LinkManagerDialog.accept()</code><a class="anchor" href="#linkmanagerdialogaccept" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">accept</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">ConnectRequest</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/dialog/dialog/dialog.html#dialogaccept"><code>Dialog.accept</code></a>:</em></p>
+<p>What OK means.  <code>True</code> unless a derived dialog says otherwise.</p>
+<h4 id="linkmanagerdialogconnect_to"><code>LinkManagerDialog.connect_to()</code><a class="anchor" href="#linkmanagerdialogconnect_to" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">connect_to</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Connect</em>: the lines answered, a changed connection settled first.</p>
+<h4 id="linkmanagerdialogmust_ask"><code>LinkManagerDialog.must_ask()</code><a class="anchor" href="#linkmanagerdialogmust_ask" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">must_ask</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Esc and the close icon ask about a changed connection.</p>
+<h4 id="linkmanagerdialogask_to_close"><code>LinkManagerDialog.ask_to_close()</code><a class="anchor" href="#linkmanagerdialogask_to_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">ask_to_close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Documented on <a href="../../../../navml/widgets/dialog/dialog/dialog.html#dialogask_to_close"><code>Dialog.ask_to_close</code></a>:</em></p>
+<p>Say whether the dialog may be dismissed; asked only when <a href="#linkmanagerdialogmust_ask"><code>must_ask()</code></a>.</p>
+<p>A dialog may be shown from here: <a href="../../../../navml/widgets/dialog/dialog/dialog.html#dialogrequest_close"><code>request_close()</code></a> starts this as
+a task rather than awaiting it inside a handler.</p>
+<h4 id="linkmanagerdialognew_link"><code>LinkManagerDialog.new_link()</code><a class="anchor" href="#linkmanagerdialognew_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">new_link</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>New</em>: a connection made and kept at once, chosen, its name ready
+to be typed over -- the one-off lines, if a host is typed there, else
+an empty one under a placeholder name.</p>
+<h4 id="linkmanagerdialogsave_link"><code>LinkManagerDialog.save_link()</code><a class="anchor" href="#linkmanagerdialogsave_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">save_link</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><em>Save</em>: the chosen connection made what the lines say, renamed in
+its place.  A name another connection has is refused.  True once kept.</p>
+<h4 id="linkmanagerdialog_set_forwards"><code>LinkManagerDialog._set_forwards()</code><a class="anchor" href="#linkmanagerdialog_set_forwards" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_set_forwards</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The lines' forwards made <em>text</em>, the button counting them.</p>
+<h4 id="linkmanagerdialogedit_forwards"><code>LinkManagerDialog.edit_forwards()</code><a class="anchor" href="#linkmanagerdialogedit_forwards" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">edit_forwards</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Forwards...</em>: the lines' forwards edited in their own box; a
+chosen connection is then <em>changed</em> until saved.</p>
+<h4 id="linkmanagerdialogconfigure_remotes"><code>LinkManagerDialog.configure_remotes()</code><a class="anchor" href="#linkmanagerdialogconfigure_remotes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">configure_remotes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A plugin protocol's button (<code>LinkForm.button</code>; rclone's
+<em>Configure...</em>): the box answers a request for its <code>pressed</code>, which
+the caller runs -- a command window is the desktop's, under every
+dialog -- a changed connection settled first.</p>
+<h4 id="linkmanagerdialogcopy_key_to_server"><code>LinkManagerDialog.copy_key_to_server()</code><a class="anchor" href="#linkmanagerdialogcopy_key_to_server" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">copy_key_to_server</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Copy key...</em>: which public key -- the only one, one chosen, or
+one to make when <code>~/.ssh</code> has none -- and the box answers a
+request for <code>ssh-copy-id</code> to put it on the lines' server, which
+the caller runs in a command window (a dialog cannot have one over
+it: windows are the desktop's, under every dialog).  Needs no
+paramiko; a changed connection is settled first, as for <em>Connect</em>.</p>
+<h4 id="linkmanagerdialog_choose_key"><code>LinkManagerDialog._choose_key()</code><a class="anchor" href="#linkmanagerdialog_choose_key" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_choose_key</span><span class="p">(</span><span class="n">keys</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>One of several public keys, from a menu under <em>Copy key</em>.</p>
+<h4 id="linkmanagerdialogdelete_link"><code>LinkManagerDialog.delete_link()</code><a class="anchor" href="#linkmanagerdialogdelete_link" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">delete_link</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The chosen connection gone, once asked; the lines then empty, a
+one-off, as the box opens.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="add_family"><code>add_family()</code><a class="anchor" href="#add_family" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_family</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">live</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">form</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Family</span>
+</code></pre>
+<p>A plugin's protocol's manager (<code>sessions.register_scheme(manager=True)</code>):
+the generic one -- host, login, port, directory -- listing and writing the
+<em>scheme</em>'s saved links, its lines' histories its own.  With <em>live</em> --
+<code>live() -&gt; [(caption, Entry)]</code> -- a live family, as Docker's is: what is
+there now listed under them (<a href="#live_targets"><code>live_targets()</code></a>).  With <em>form</em> -- a
+<code>sessions.LinkForm</code> -- its TLS box, rooted directory and captions.
+Taken away by <code>remove_family()</code>.</p>
+<h3 id="live_targets"><code>live_targets()</code><a class="anchor" href="#live_targets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">live_targets</span><span class="p">(</span><span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Entry</span><span class="p">]]</span>
+</code></pre>
+<p>What <em>family</em> can connect to now -- the containers running, the
+devices attached -- each as its row's caption and the lines it fills.
+On a thread: it asks the engine.  Raises <code>OSError</code> with its words.</p>
+<h3 id="family_of"><code>family_of()</code><a class="anchor" href="#family_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">family_of</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The family a scheme's connections are kept in: a plugin's <em>plain</em> scheme (<code>ftp</code>) its TLS one's.</p>
+<h3 id="schemes_of"><code>schemes_of()</code><a class="anchor" href="#schemes_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">schemes_of</span><span class="p">(</span><span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The schemes <em>family</em> lists: GVfs/KIO's those the desktop's backend
+reaches that are not Navigator's own (<code>sftp://</code> is SSH link's).</p>
+<h3 id="entries_for"><code>entries_for()</code><a class="anchor" href="#entries_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entries_for</span><span class="p">(</span><span class="n">family</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span>
+</code></pre>
+<p><em>family</em>'s kept connections, in the user's order -- on a thread, it reads the database.</p>
+<h3 id="sftp_entries"><code>sftp_entries()</code><a class="anchor" href="#sftp_entries" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sftp_entries</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Entry</span><span class="p">]</span>
+</code></pre>
+<p>The kept SSH connections (<a href="#entries_for"><code>entries_for()</code></a> <code>&quot;sftp&quot;</code>).</p>
+<h3 id="uri_of"><code>uri_of()</code><a class="anchor" href="#uri_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">uri_of</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Entry</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>entry</em> as GVfs/KIO's line writes it: <code>mtp://Phone/DCIM</code>.</p>
+<h3 id="unique_name"><code>unique_name()</code><a class="anchor" href="#unique_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unique_name</span><span class="p">(</span><span class="n">base</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">taken</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>base</em>, or <code>base 2</code>, <code>base 3</code>... -- the first not in <em>taken</em>.</p>
+<h3 id="location_of"><code>location_of()</code><a class="anchor" href="#location_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">location_of</span><span class="p">(</span><span class="n">request</span><span class="p">:</span> <span class="n">ConnectRequest</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Location</span>
+</code></pre>
+<p>Where <em>request</em> opens: its directory, or the home directory there.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="families"><code>FAMILIES</code><a class="anchor" href="#families" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FAMILIES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Family</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'sftp'</span><span class="p">:</span> <span class="n">Family</span><span class="p">(</span><span class="s1">'sftp'</span><span class="p">,</span> <span class="p">(</span><span class="s1">'sftp'</span><span class="p">,),</span> <span class="n">history</span><span class="o">=</span><span class="s1">'ssh'</span><span class="p">),</span> <span class="s1">'gvfs'</span><span class="p">:</span> <span class="n">Family</span><span class="p">(</span><span class="s1">'gvfs'</span><span class="p">,</span> <span class="n">his</span><span class="o">...</span>
+</code></pre>
+<p>Every family, by its key.</p>
+<h3 id="live_providers"><code>LIVE_PROVIDERS</code><a class="anchor" href="#live_providers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LIVE_PROVIDERS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre>
+<p>A plugin family's live list, by its key (<code>register_scheme(live=)</code>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="saved_list.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/widgets/drives/link_manager/link_manager.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

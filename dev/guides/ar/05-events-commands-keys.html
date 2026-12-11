@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأحداث والأوامر والمفاتيح - Navigator</title>
+<meta name="description" content="ينزل الإدخال إلى الويدجت (عنصر واجهة) الذي يملك التركيز، وتصعد أحداث الويدجت نفسه منه إلى الأعلى. الأمر حدث يطلبه المستخدم، بمفتاح أو من القائمة أو بزر، أينما كانت لوحة المفاتيح.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ar/05-events-commands-keys.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/05-events-commands-keys.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/05-events-commands-keys.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/05-events-commands-keys.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/05-events-commands-keys.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/05-events-commands-keys.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/05-events-commands-keys.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/05-events-commands-keys.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/05-events-commands-keys.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/05-events-commands-keys.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/05-events-commands-keys.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/05-events-commands-keys.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/05-events-commands-keys.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/05-events-commands-keys.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/05-events-commands-keys.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/05-events-commands-keys.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/05-events-commands-keys.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/05-events-commands-keys.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/05-events-commands-keys.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/05-events-commands-keys.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/05-events-commands-keys.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/05-events-commands-keys.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/05-events-commands-keys.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/05-events-commands-keys.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/05-events-commands-keys.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/05-events-commands-keys.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/05-events-commands-keys.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/05-events-commands-keys.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/05-events-commands-keys.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/05-events-commands-keys.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">الأحداث والأوامر والمفاتيح</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../ar/index.html"><span class="hot">ا</span>لمحتويات</a>
+    <a href="../../../install/index.html"><span class="hot">ا</span>لتثبيت</a>
+    <a href="index.html"><span class="hot">ا</span>لأدلة</a>
+    <a href="../../reference/index.html"><span class="hot">ا</span>لمرجع</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ا</span>للغة</summary>
+      <ul class="menubox">
+<li><a href="../en/05-events-commands-keys.html" lang="en">English</a></li>
+<li><a href="../lv/05-events-commands-keys.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/05-events-commands-keys.html" lang="ru">Русский</a></li>
+<li><a href="../he/05-events-commands-keys.html" lang="he">עברית</a></li>
+<li><a href="05-events-commands-keys.html" lang="ar" aria-current="true">العربية</a></li>
+<li><a href="../ja/05-events-commands-keys.html" lang="ja">日本語</a></li>
+<li><a href="../zh/05-events-commands-keys.html" lang="zh">中文</a></li>
+<li><a href="../de/05-events-commands-keys.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/05-events-commands-keys.html" lang="fr">Français</a></li>
+<li><a href="../es/05-events-commands-keys.html" lang="es">Español</a></li>
+<li><a href="../pt/05-events-commands-keys.html" lang="pt">Português</a></li>
+<li><a href="../it/05-events-commands-keys.html" lang="it">Italiano</a></li>
+<li><a href="../ko/05-events-commands-keys.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/05-events-commands-keys.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/05-events-commands-keys.html" lang="uk">Українська</a></li>
+<li><a href="../pl/05-events-commands-keys.html" lang="pl">Polski</a></li>
+<li><a href="../tr/05-events-commands-keys.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/05-events-commands-keys.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/05-events-commands-keys.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/05-events-commands-keys.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/05-events-commands-keys.html" lang="th">ไทย</a></li>
+<li><a href="../hi/05-events-commands-keys.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/05-events-commands-keys.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/05-events-commands-keys.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/05-events-commands-keys.html" lang="ur">اردو</a></li>
+<li><a href="../cs/05-events-commands-keys.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/05-events-commands-keys.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/05-events-commands-keys.html" lang="ro">Română</a></li>
+<li><a href="../hu/05-events-commands-keys.html" lang="hu">Magyar</a></li>
+<li><a href="../el/05-events-commands-keys.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/05-events-commands-keys.html" lang="da">Dansk</a></li>
+<li><a href="../fi/05-events-commands-keys.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/05-events-commands-keys.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/05-events-commands-keys.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/05-events-commands-keys.html" lang="bg">Български</a></li>
+<li><a href="../hr/05-events-commands-keys.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/05-events-commands-keys.html" lang="sr">Српски</a></li>
+<li><a href="../sl/05-events-commands-keys.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/05-events-commands-keys.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/05-events-commands-keys.html" lang="et">Eesti</a></li>
+<li><a href="../ca/05-events-commands-keys.html" lang="ca">Català</a></li>
+<li><a href="../ms/05-events-commands-keys.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/05-events-commands-keys.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/05-events-commands-keys.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/05-events-commands-keys.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/05-events-commands-keys.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/05-events-commands-keys.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/05-events-commands-keys.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/05-events-commands-keys.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/05-events-commands-keys.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/05-events-commands-keys.html" lang="gl">Galego</a></li>
+<li><a href="../eu/05-events-commands-keys.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/05-events-commands-keys.html" lang="sq">Shqip</a></li>
+<li><a href="../is/05-events-commands-keys.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/05-events-commands-keys.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/05-events-commands-keys.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/05-events-commands-keys.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/05-events-commands-keys.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/05-events-commands-keys.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/05-events-commands-keys.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/05-events-commands-keys.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/05-events-commands-keys.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/05-events-commands-keys.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ا</span>لخط</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> خط النظام الثابت العرض</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ المحتويات</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="المحتويات">
+    <div class="frame">
+      <p class="caption">المحتويات</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">للمطورين</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┤─</span><a class="label" href="index.html">أدلة البرمجة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="01-overview.html">نظرة عامة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="02-event-loop.html">حلقة الأحداث</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="03-widgets.html">الويدجتات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="04-reactive.html">القيم التفاعلية</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="05-events-commands-keys.html" aria-current="page">الأحداث والأوامر والمفاتيح</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D9%88%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A7%D8%AA%D9%87%D8%A7">الأحداث ومعالجاتها</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB%D9%83-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9">إطلاق أحداثك الخاصة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%85%D8%B1">الأوامر</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD">جداول المفاتيح</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82">جدول التطبيق</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A3%D9%85%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D9%81%D8%B1%D8%A9">تشغيل أمر من الشيفرة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┘─</span><a class="label" href="#%D8%B4%D8%B1%D9%8A%D8%B7-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD">شريط المفاتيح</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="06-stylesheets.html">أوراق الأنماط</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="07-nml-syntax.html">لغة .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="08-components.html">المكوّنات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="09-dialogs-and-controls.html">مربعات الحوار وعناصر التحكم</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="10-windows-and-menus.html">النوافذ والقوائم</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="11-widgets-from-python.html">الويدجتات من Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="12-database.html">قاعدة البيانات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="13-i18n.html">الترجمة والنص من اليمين إلى اليسار</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="14-navigator-app.html">داخل Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="15-plugins.html">كتابة إضافة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="16-testing.html">الاختبار</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┘─</span><a class="label" href="../../reference/index.html">مرجع المكتبة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ar" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">الأحداث والأوامر والمفاتيح</h1>
+<article>
+<p>ينزل الإدخال إلى الويدجت (عنصر واجهة) الذي يملك التركيز، وتصعد أحداث الويدجت نفسه منه إلى الأعلى. الأمر حدث يطلبه المستخدم، بمفتاح أو من القائمة أو بزر، أينما كانت لوحة المفاتيح.</p>
+<h2 id="الأحداث-ومعالجاتها">الأحداث ومعالجاتها<a class="anchor" href="#%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D9%88%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A7%D8%AA%D9%87%D8%A7" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/events.html#event"><code>Event</code></a> هو dataclass مجمَّد (frozen). يُشتق اسم معالجه من اسم الصنف: احذف <code>Event</code>، وحوّل الباقي إلى snake_case، وأضف <code>on_</code> في أوله.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>الحدث</th>
+<th>المعالج</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>KeyEvent</code></td>
+<td><code>on_key</code></td>
+</tr>
+<tr>
+<td><code>MouseClickEvent</code></td>
+<td><code>on_mouse_click</code></td>
+</tr>
+<tr>
+<td><code>DoubleClickEvent</code></td>
+<td><code>on_double_click</code></td>
+</tr>
+<tr>
+<td><code>PasteEvent</code></td>
+<td><code>on_paste</code></td>
+</tr>
+<tr>
+<td><code>ClickEvent</code> (حدثك أنت)</td>
+<td><code>on_click</code></td>
+</tr>
+<tr>
+<td><code>MakeDirectory</code> (أمر)</td>
+<td><code>on_make_directory</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>كل معالج هو <code>async def</code> ويعيد <code>True</code> حين يكون قد تولّى الحدث.</p>
+<h2 id="إطلاق-أحداثك-الخاصة">إطلاق أحداثك الخاصة<a class="anchor" href="#%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB%D9%83-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9" aria-hidden="true">§</a></h2>
+<p>صرّح عن الحدث، وأدرجه في <code>emits</code> الخاص بالويدجت، ثم أطلقه بـ <a href="../../reference/navkit/widget.html#widgetemit"><code>emit()</code></a>. يذهب الحدث إلى الويدجت نفسه، ثم إلى كل سلف من أسلافه، ثم إلى التطبيق، ويتوقف عند أول معالج يعيد <code>True</code>.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PickedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">):</span>  <span class="c1"># handled by on_picked</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span><span class="p">,</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">PickedEvent</span><span class="p">(</span><span class="n">Event</span><span class="p">):</span>  <span class="c1"># no fields, so no @dataclass needed</span>
+    <span class="k">pass</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Chooser</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">emits</span> <span class="o">=</span> <span class="p">(</span><span class="n">PickedEvent</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">):</span>
+            <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">emit</span><span class="p">(</span><span class="n">PickedEvent</span><span class="p">())</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Window</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">picked</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">chooser</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Chooser</span><span class="p">())</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_picked</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">picked</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">window</span> <span class="o">=</span> <span class="n">Window</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">window</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">())</span>
+<span class="n">window</span><span class="o">.</span><span class="n">chooser</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"enter"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">window</span><span class="o">.</span><span class="n">picked</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre>
+<p>يربط الترميز حدث ويدجت ابن بتابع (method) عبر معرّفه: <code>on_&lt;id&gt;_&lt;event&gt;</code> (انظر <a href="07-nml-syntax.html">لغة <code>.nml</code></a>).</p>
+<h2 id="الأوامر">الأوامر<a class="anchor" href="#%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%85%D8%B1" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/commands.html#command"><code>Command</code></a> حدث له <code>title</code> من أجل القوائم وشريط المفاتيح. يُطلق من الويدجت الذي يملك التركيز نحو الخارج، لذا <strong>ينفّذه أقرب ويدجت يملك المعالج</strong>، أيًّا كان من ربط المفتاح.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MakeDirectory</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Make directory"</span>
+    <span class="n">key_title</span> <span class="o">=</span> <span class="s2">"MkDir"</span>  <span class="c1"># shorter, for the key bar</span>
+
+
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">slots</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GoTo</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>  <span class="c1"># a command with fields is a dataclass</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Go to"</span>
+    <span class="n">line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h2 id="جداول-المفاتيح">جداول المفاتيح<a class="anchor" href="#%D8%AC%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD" aria-hidden="true">§</a></h2>
+<p>يربط <code>keys</code> في الويدجت مواصفات المفاتيح بالأوامر. حين يصل مفتاح إلى ويدجت على مسار التركيز، يُبحث في جدوله قبل <code>on_key</code> الخاص به. تندمج الجداول نزولًا في تسلسل الأصناف، ويغلب ربط الصنف الفرعي.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Save</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Save"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Editor</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"ctrl+s"</span><span class="p">:</span> <span class="n">Save</span><span class="p">,</span> <span class="s2">"f2"</span><span class="p">:</span> <span class="n">Save</span><span class="p">}</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">saved</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">False</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">refusal</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">command</span><span class="p">,</span> <span class="n">Save</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified</span><span class="p">:</span>
+            <span class="k">return</span> <span class="s2">"Nothing to save"</span>
+        <span class="k">return</span> <span class="s2">""</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_save</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">saved</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">modified</span> <span class="o">=</span> <span class="kc">True</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">editor</span> <span class="o">=</span> <span class="n">Editor</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">editor</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">())</span>
+<span class="n">editor</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">ctrl</span><span class="o">=</span><span class="kc">True</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">editor</span><span class="o">.</span><span class="n">saved</span> <span class="o">==</span> <span class="mi">1</span>  <span class="c1"># the first F2 found Save disabled, so the key fell through</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">Save</span><span class="p">)</span>
+</code></pre>
+<ul>
+<li><strong>مواصفات المفاتيح</strong> بأحرف صغيرة، والمعدِّلات بالترتيب <code>ctrl+alt+shift+super</code>؛ المسافة تُكتب <code>space</code>، و<code>+</code> تُكتب <code>plus</code>. التسلسل (chord) مفاتيح يفصل بينها فراغ: <code>&quot;ctrl+k b&quot;</code>. المواصفة التي لا يمكن أن تطابق مفتاحًا تُرفض عند إنشاء الصنف.</li>
+<li><strong>الأمر الذي لا يعالجه أحد يكون معطّلًا</strong>، ومفتاح الأمر المعطّل يمرّ كأنه غير مربوط.</li>
+<li><strong>أقرب معالج هو الذي يقرّر.</strong> أعد تعريف <a href="../../reference/navkit/widget.html#widgetrefusal"><code>refusal(command)</code></a> لتقول لماذا لا (عنصر القائمة أو عنصر شريط المفاتيح الرمادي يعرضه تلميحًا)؛ و<a href="../../reference/navkit/widget.html#widgetenables"><code>enables()</code></a> هو <code>not refusal(...)</code>.</li>
+<li>يعيد <a href="../../reference/navkit/widget.html#widgetchecks"><code>checks(command)</code></a> القيمة <code>True</code>/<code>False</code> لأمر تبديل، فتعرضه القائمة بعلامة اختيار؛ و<code>None</code> لأي شيء آخر.</li>
+<li>اقرأ هذه من حالة تفاعلية: القوائم وشريط المفاتيح يسألونها في كل إطار.</li>
+</ul>
+<p>في الترميز يكون الجدول كتلة <code>keys:</code> على الجذر:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Cancel</span><span class="p">,</span> <span class="n">Default</span>
+
+<span class="nc">Picker</span><span class="p">(</span><span class="nc">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="k">keys</span><span class="p">:</span>
+<span class="w">        </span><span class="ss">escape</span><span class="p">:</span><span class="w"> </span><span class="n">Cancel</span>
+<span class="w">        </span><span class="ss">enter</span><span class="p">:</span><span class="w"> </span><span class="n">Default</span>
+</code></pre>
+<h2 id="جدول-التطبيق">جدول التطبيق<a class="anchor" href="#%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82" aria-hidden="true">§</a></h2>
+<p>يُستشار <code>Application.keys</code> قبل أي ويدجت، للمفاتيح التي يجب أن تعمل في كل مكان، و<strong>يتنحّى ما دامت نافذة مشروطة (modal) مفتوحة</strong>. يرى <code>on_key</code> الخاص بالتطبيق المفتاح بعد ذلك الجدول وقبل الويدجتات.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Quit</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Quit"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyApp</span><span class="p">(</span><span class="n">Application</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"alt+x"</span><span class="p">:</span> <span class="n">Quit</span><span class="p">,</span> <span class="s2">"f10"</span><span class="p">:</span> <span class="n">OpenMenu</span><span class="p">}</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_quit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">exit</span><span class="p">()</span>
+        <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<h2 id="تشغيل-أمر-من-الشيفرة">تشغيل أمر من الشيفرة<a class="anchor" href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A3%D9%85%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D9%81%D8%B1%D8%A9" aria-hidden="true">§</a></h2>
+<p>يطلب <a href="../../reference/navkit/app/input.html#inputrun_command"><code>run_command(binding, start=None)</code></a> أمرًا كأن مفتاحه ضُغط؛ وعناصر القوائم وأزرار شريط المفاتيح تستدعيه. ويجيب <a href="../../reference/navkit/app/input.html#inputcommand_enabled"><code>command_enabled()</code></a> و<a href="../../reference/navkit/app/input.html#inputcommand_checked"><code>command_checked()</code></a> عمّا تحتاج القائمة إلى عرضه.</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"press"</span><span class="p">:</span>
+        <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">run_command</span><span class="p">(</span><span class="n">GoTo</span><span class="p">(</span><span class="n">line</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="kc">False</span>
+</code></pre>
+<h2 id="شريط-المفاتيح">شريط المفاتيح<a class="anchor" href="#%D8%B4%D8%B1%D9%8A%D8%B7-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD" aria-hidden="true">§</a></h2>
+<p>يُقرأ شريط مفاتيح Navigator من الروابط: <a href="../../reference/navkit/app/input.html#inputbindings"><code>app.bindings()</code></a> هو كل مفتاح يطلب أمرًا من حيث توجد لوحة المفاتيح الآن، الأقرب أولًا. يكتب <a href="../../reference/navkit/commands.html#key_label"><code>key_label()</code></a> المفتاح للعرض، ويجد <a href="../../reference/navkit/commands.html#key_for"><code>key_for()</code></a> المفتاح الذي يشغّل أمرًا.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.commands</span><span class="w"> </span><span class="kn">import</span> <span class="n">Command</span><span class="p">,</span> <span class="n">key_for</span><span class="p">,</span> <span class="n">key_label</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">View</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"View"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Edit</span><span class="p">(</span><span class="n">Command</span><span class="p">):</span>
+    <span class="n">title</span> <span class="o">=</span> <span class="s2">"Edit"</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Files</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"f3"</span><span class="p">:</span> <span class="n">View</span><span class="p">,</span> <span class="s2">"f4"</span><span class="p">:</span> <span class="n">Edit</span><span class="p">}</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_view</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">command</span><span class="p">):</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">files</span> <span class="o">=</span> <span class="n">Files</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">files</span><span class="p">)</span>
+<span class="n">files</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">files</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="k">assert</span> <span class="p">{</span><span class="n">key</span><span class="p">:</span> <span class="nb">type</span><span class="p">(</span><span class="n">command</span><span class="p">)</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">command</span> <span class="ow">in</span> <span class="n">app</span><span class="o">.</span><span class="n">bindings</span><span class="p">()</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span> <span class="o">==</span> <span class="p">{</span><span class="s2">"f3"</span><span class="p">:</span> <span class="n">View</span><span class="p">,</span> <span class="s2">"f4"</span><span class="p">:</span> <span class="n">Edit</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">View</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">app</span><span class="o">.</span><span class="n">command_enabled</span><span class="p">(</span><span class="n">Edit</span><span class="p">)</span>  <span class="c1"># nobody handles Edit</span>
+<span class="k">assert</span> <span class="n">key_label</span><span class="p">(</span><span class="n">key_for</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">View</span><span class="p">))</span> <span class="o">==</span> <span class="s2">"F3"</span>
+</code></pre>
+<p>لذا يعرض شريط المفاتيح <em>F3 View</em> كاملًا و<em>F4 Edit</em> رماديًا. أما المفاتيح التي يأخذها ويدجت دون جدول (مفتاح Space في قائمة، والأسهم في وضع ما) فتُعرض على شريط المفاتيح عبر <a href="../../reference/navkit/widget.html#widgetkey_hints"><code>key_hints()</code></a> أزواجًا <code>(label, caption)</code>. كل تلميح مفتاح مكانه شريط المفاتيح، لا إطار النافذة أبدًا.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../ar/index.html" data-key="F1"><span class="key">1</span>مساعدة</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>التثبيت</a>
+<a href="04-reactive.html" data-key="F3" rel="previous"><span class="key">3</span>السابق</a>
+<a href="06-stylesheets.html" data-key="F4" rel="next"><span class="key">4</span>التالي</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ar/05-events-commands-keys.md" data-key="F8" rel="noopener"><span class="key">8</span>الشيفرة المصدرية</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="mk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приклучоци - Navigator</title>
+<meta name="description" content="Приклучок е код што го напишал некој друг, а не авторите на Navigator, и што Navigator го вчитува кога се стартува. Приклучокот може да додава команди, ставки во менијата, прозорци, поставки,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Приклучоци</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">С</span>одржина</a>
+    <a href="../install/index.html"><span class="hot">И</span>нсталација</a>
+    <a href="../dev/guides/mk/index.html"><span class="hot">У</span>патства</a>
+    <a href="../dev/reference/index.html"><span class="hot">Р</span>еференца</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Ј</span>азик</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="plugins.html" lang="mk" aria-current="true">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системскиот моноширок фонт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Содржина</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Содржина">
+    <div class="frame">
+      <p class="caption">Содржина</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Помош за Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Датотеки и папки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Панели</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Операции со датотеки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Архиви</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Споредување</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Дрва на папки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Места различни од дискот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Работа како root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Врски</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Обележувачи</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Гледање и менување датотеки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Прегледувачот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Уредувачот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Макроа</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Работа со Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Командната линија и конзолата</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Стартување на Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Прозорци</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Дијалози</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Копирање и лепење</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Поставки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Тастери и бои</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Корисничкото мени и придружувањата на датотеки</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Приклучоци</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%BA%D0%B0%D0%B4%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D0%B0%D1%82-%D0%B2%D0%BE-%D0%BC%D0%B5%D0%BD%D0%B8%D1%98%D0%B0%D1%82%D0%B0">Каде приклучоците додаваат во менијата</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D1%81%D0%BE%D0%BF%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8-%D0%BD%D0%B0-navigator">Сопствените приклучоци на Navigator</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80%D0%B5%D1%86%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8">Прозорецот за приклучоци</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%BA%D0%BE%D0%B3%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D0%BA-%D1%9C%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D0%B6%D0%B5">Кога приклучок ќе откаже</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D1%82">Каталогот</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%B8%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BE%D0%B4-%D0%B4%D0%B0%D1%82%D0%BE%D1%82%D0%B5%D0%BA%D0%B0">Инсталирање од датотека</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%D0%BE%D0%B4-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D0%BB%D0%B8%D0%BD%D0%B8%D1%98%D0%B0">Од командната линија</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#%D0%BA%D0%B0%D0%B4%D0%B5-%D1%81%D0%B5-%D1%87%D1%83%D0%B2%D0%B0%D0%B0%D1%82-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8%D1%82%D0%B5">Каде се чуваат приклучоците</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Алатки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Калкулаторот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Алатки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Играта</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Помош за помошта</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Приклучоци</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API клиент</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC клиент</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Големини на папки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Листа на процеси</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Поделен преглед</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Проекти</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Сервиси</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Шифрирање</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_lsp/index.html">Јазични сервери</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="mk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Приклучоци</h1>
+<article>
+<p>Приклучок е код што го напишал некој друг, а не авторите на Navigator, и што Navigator го вчитува кога се стартува.
+Приклучокот може да додава команди, ставки во менијата, прозорци, поставки, колони во панелите, врски и формати на
+архиви, или да одбие операција (приклучок може, на пример, да не дозволи бришење на одредени датотеки).
+Приклучоците не се дел од DOS Navigator, кој немаше такви.</p>
+<p><strong>Приклучокот работи со вашите права</strong>: може да чита и менува сè што можете и вие. Инсталирајте приклучоци од
+каталогот, чии приклучоци некој ги прочитал, или од луѓе на кои им верувате.</p>
+<p>Секоја промена на приклучоците стапува на сила кога Navigator ќе се стартува следниот пат. Navigator никогаш не
+вчитува ниту исфрла приклучок додека работи.</p>
+<h2 id="каде-приклучоците-додаваат-во-менијата">Каде приклучоците додаваат во менијата<a class="anchor" href="#%D0%BA%D0%B0%D0%B4%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8%D1%82%D0%B5-%D0%B4%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D0%B0%D1%82-%D0%B2%D0%BE-%D0%BC%D0%B5%D0%BD%D0%B8%D1%98%D0%B0%D1%82%D0%B0" aria-hidden="true">§</a></h2>
+<p>Приклучоците не ги издолжуваат менијата на Navigator. Играта е во <code>≡ &gt; Игри</code>, што го зазема местото на <em>Игра</em> штом
+ќе се инсталира приклучок со игра, со сопствената игра на Navigator прва. Она што приклучок го додава во друго мени
+е во подменито <em>Приклучоци</em> на тоа мени (<code>Алатки &gt; Приклучоци</code>, <code>Диск &gt; Приклучоци</code>), исто како што она што го
+додава во мени со десен клик е во подменито <em>Приклучоци</em> на тоа мени. Секое се појавува само кога некој приклучок
+ќе стави нешто во него.</p>
+<p>Функција што била дел од Navigator пред да стане еден од <a href="#%D1%81%D0%BE%D0%BF%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8-%D0%BD%D0%B0-navigator">сопствените приклучоци на
+Navigator</a> го задржува старото место: <em>Датотека &gt; Проекти</em>, <em>Датотека &gt;
+Кодирање &gt; Шифрирање</em>, <em>Уредувач &gt; Опции &gt; Поделен преглед</em>, <em>Уредувач &gt; Јазичен сервер</em>, <em>Диск &gt; Големини на папки</em> и ставките на <em>Алатки &gt; Врска</em> и <em>Алатки &gt; Оддалечена школка</em>.</p>
+<h2 id="сопствените-приклучоци-на-navigator">Сопствените приклучоци на Navigator<a class="anchor" href="#%D1%81%D0%BE%D0%BF%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8-%D0%BD%D0%B0-navigator" aria-hidden="true">§</a></h2>
+<p>Авторите на Navigator ги пишуваат и овие приклучоци, но тие не се дел од пакетите на Navigator: инсталирајте некој
+од <a href="#%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D1%82">каталогот</a> или со <code>nav plugin install ID</code>. Откако ќе се инсталира, неговиот прирачник е наведен под
+<em>Приклучоци</em> на крајот од содржината на помошта.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Приклучок</th>
+<th>Што додава</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP и FTPS сервери, споделувања на Windows и Samba, Amazon S3 и компатибилни складишта, и секое оддалечено складиште што го има rclone</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Контејнери на Docker и Podman, уреди со Android преку adb, подови на Kubernetes</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument и други, прикажани како страница со <kbd>F3</kbd></td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Датотека &gt; Кодирање &gt; Шифрирање</em>, со GnuPG или age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Диск &gt; Големини на папки</em>: што зазема простор под една папка</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Уредувач &gt; Опции &gt; Поделен преглед</em>: Прикажи Markdown или HTML текст обработен покрај самиот себе</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Уредувач &gt; Јазичен сервер</em>: Отвори го текстот на јазичниот сервер што lsp.ini го наведува за него</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Алатки &gt; Приклучоци &gt; API клиент</em>: HTTP барања испратени и чувани како што ги чува Bruno, со околини и историја; увоз од Postman, OpenAPI и cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Алатки &gt; Приклучоци &gt; IRC клиент</em>: IRC како што го зборува mIRC, јазичок за секој канал и приватен разговор, со дневници и DCC пренос на датотеки</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Датотека &gt; Проекти</em>: дрвото на една папка покрај уредникот, нејзините датотеки во јазичиња</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>Листата на процеси и мониторот на системот; услугите на системот</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>Дневникот, комитите и гранките на git; букви за состојба за git, Mercurial, Subversion и Jujutsu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Каталогот ги наведува останатите: резервни копии, снимки на состојба, сефови, ознаки, фотографии, музика, алатки
+за PDF, музички плеер, задачи на cron, споделување преку веб, асистент и игри.</p>
+<h2 id="прозорецот-за-приклучоци">Прозорецот за приклучоци<a class="anchor" href="#%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80%D0%B5%D1%86%D0%BE%D1%82-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8" aria-hidden="true">§</a></h2>
+<p><code>Опции &gt; Приклучоци</code> го наведува секој приклучок, со неговата верзија и состојба:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Состојба</th>
+<th>Што значи</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Работи</td>
+<td>Вчитан и работи</td>
+</tr>
+<tr>
+<td>Исклучено</td>
+<td>Оневозможен; Navigator не го вчитува</td>
+</tr>
+<tr>
+<td>Неуспешно</td>
+<td>Предизвикал грешка при вчитување или стартување и е изоставен. Редовите под листата прво кажуваат зошто; <a href="#%D0%BA%D0%BE%D0%B3%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D0%BA-%D1%9C%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D0%B6%D0%B5"><code>Зошто</code></a> го покажува целиот извештај</td>
+</tr>
+<tr>
+<td>Не е за овој Navigator</td>
+<td>Напишан е за друга верзија на Navigator или на неговиот интерфејс за приклучоци и не се вчитува</td>
+</tr>
+<tr>
+<td>Вклучен по рестарт, Исклучен по рестарт, Отстранет по рестарт, <em>верзија</em> по рестарт</td>
+<td>Промена што чека Navigator повторно да се стартува</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Редовите под листата се за приклучокот под курсорот: зошто откажал или е изоставен, ако е така, потоа неговиот
+опис, категоријата и ознаките, потоа од каде доаѓа: инсталиран од Navigator, инсталиран со pip или папка во
+<code>plugins/</code> покрај <code>navigator.ini</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Копче</th>
+<th>Што прави</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Овозможи, Оневозможи</td>
+<td>Го вклучува или исклучува приклучокот од следното стартување. Се запишува во <code>navigator.ini</code>, под <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Отстрани</td>
+<td>Отстранува приклучок што го инсталирал Navigator и прашува дали да ги отстрани и неговите поставки, неговите табели во базата на податоци и неговите датотеки. Приклучок инсталиран со pip се отстранува со pip; оној во <code>plugins/</code> со бришење на неговата папка</td>
+</tr>
+<tr>
+<td>Инсталирај</td>
+<td>Инсталира приклучок од датотека или адреса (видете подолу)</td>
+</tr>
+<tr>
+<td>Каталог</td>
+<td>Го отвора <a href="#%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D1%82">каталогот</a></td>
+</tr>
+<tr>
+<td>Поставки</td>
+<td>Ја отвора страницата на приклучокот во <code>Опции &gt; Поставки</code>, за приклучок што работи и има таква</td>
+</tr>
+<tr>
+<td>Зошто</td>
+<td>За приклучок што откажал или е изоставен: <a href="#%D0%BA%D0%BE%D0%B3%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D0%BA-%D1%9C%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D0%B6%D0%B5">зошто</a>, во целост</td>
+</tr>
+<tr>
+<td>Рестартирај</td>
+<td>Го стартува Navigator повторно, задржувајќи ги прозорците на работната површина, за промените да стапат на сила. Прашува за незачувани текстови и работа во позадина исто како при излегување</td>
+</tr>
+<tr>
+<td>Затвори</td>
+<td>Го затвора прозорецот. Она што го направиле копчињата се задржува</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="кога-приклучок-ќе-откаже">Кога приклучок ќе откаже<a class="anchor" href="#%D0%BA%D0%BE%D0%B3%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D0%BA-%D1%9C%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D0%B6%D0%B5" aria-hidden="true">§</a></h2>
+<p><code>Зошто</code> отвора прозорец со причината поради која приклучокот откажал и, под неа, извештајот што Navigator го
+запишал во <code>errors.log</code> (покрај неговата база на податоци) кога приклучокот предизвикал грешка додека се увезувал,
+регистрирал или стартувал: грешката и редовите код од кои дошла, а последниот ред е самата грешка. <code>Копирај</code> ги
+става причината и извештајот во таблата со исечоци, за да ги испратите на тој што го одржува приклучокот. Приклучок
+изоставен пред да се изврши било кој дел од неговиот код (неговиот <code>plugin.toml</code> не можел да се прочита, или е за
+друг Navigator) нема извештај: причината е сè што има.</p>
+<p>Чести причини:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Причина</th>
+<th>Што да направите</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>На приклучокот му треба библиотека што не е инсталирана. Инсталирајте го повторно од каталогот, кој инсталира сè што му треба, или инсталирајте ја библиотеката</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Влезна точка именува пакет што Python не може да го најде: приклучок отстранет со pip, но не целосно. Инсталирајте го повторно или отстранете го со pip</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>Два приклучока имаат ист id; се вчитува првиот пронајден, а другиот се изоставува</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="каталогот">Каталогот<a class="anchor" href="#%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D1%82" aria-hidden="true">§</a></h2>
+<p><code>Каталог</code> го чита индексот на приклучоци, листата на приклучоци што ги прочитале одржувачите на Navigator, и ги
+прикажува во мрежа голема колку што дозволува екранот. Пишувајте во <code>Најди</code> (или само пишувајте во мрежата) за да
+останат приклучоците што ги имаат сите напишани зборови во името, описот или ознаките. <code>Категорија</code> ги задржува
+оние од еден вид: датотеки и уреди, прегледувачи и документи, развој, систем, мултимедија, продуктивност, ВИ, игри,
+или сите. Секој ред покажува:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Колона</th>
+<th>Што покажува</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Состојба</td>
+<td><em>Инсталирано</em>, <em>Ажурирање</em> (излезено е издание поново од вашето), <em>Недостапно</em> (ниедно издание не одговара на овој Navigator, Python или компјутер), или ништо: не е инсталиран</td>
+</tr>
+<tr>
+<td>Приклучок, Име</td>
+<td>id на приклучокот и неговото име</td>
+</tr>
+<tr>
+<td>Категорија</td>
+<td>Каков вид приклучок е (на доволно широк екран; инаку се прикажува под мрежата)</td>
+</tr>
+<tr>
+<td>Најнова</td>
+<td>Неговото најново издание што одговара на овој Navigator, Python и компјутер</td>
+</tr>
+<tr>
+<td>Инсталирано</td>
+<td>Верзијата што ја имате, ако ја имате</td>
+</tr>
+<tr>
+<td>Опис</td>
+<td>Што прави (на доволно широк екран; инаку се прикажува под мрежата)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Инсталираните приклучоци се цртаат во бојата на истакнување на листата, ажурирањата задебелено, а недостапните
+бледо. Кликнете на насловот на колона за да подредите по неа, и повторно за обратен редослед. Редот над мрежата ги
+брои наведените приклучоци, колку се инсталирани и колку имаат ажурирање. Под мрежата е описот на приклучокот под
+курсорот, неговата категорија и ознаки, и што е инсталирано од него.</p>
+<p>Копчето до неа кажува што ќе направи: <code>Инсталирај</code> го инсталира најновото соодветно издание, <code>Ажурирање</code> ја заменува
+вашата верзија со него, а пишува <code>Инсталирано</code> (и не прави ништо) кога ја имате најновата. Двоен клик на ред, или
+Enter на него, го прави истото. Каталогот останува отворен, а неговиот ред станува <em>Инсталирано</em>, па можете да
+продолжите со следниот приклучок. <code>Ажурирај сè</code>, горе, го ажурира секој приклучок што има ажурирање, еден по друг
+под лента за напредок; <code>Откажи</code> запира штом ќе заврши приклучокот што се инсталира, а приклучок што ќе откаже се
+наведува на крајот додека останатите сепак се ажурираат. Она што е инсталирано работи од следното стартување на
+Navigator: затворањето на каталогот враќа во прозорецот за приклучоци, каде што <code>Рестартирај</code> го прави тоа.</p>
+<p>Секој приклучок и секоја библиотека што му треба се преземаат и проверуваат според контролниот збир што го дава
+индексот; датотека што се разликува се одбива. Индексот е потпишан, и Navigator го проверува потписот кога е
+инсталиран <code>gpg</code>. Кога редот на дното од каталогот кажува дека индексот не е проверен, Navigator не можел да го
+провери и се потпира на безбедната врска и контролните збирови.</p>
+<h2 id="инсталирање-од-датотека">Инсталирање од датотека<a class="anchor" href="#%D0%B8%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BE%D0%B4-%D0%B4%D0%B0%D1%82%D0%BE%D1%82%D0%B5%D0%BA%D0%B0" aria-hidden="true">§</a></h2>
+<p><code>Инсталирај</code> бара wheel на приклучок (датотека <code>.whl</code>), <code>.zip</code> од неговиот пакет, или адреса <code>https://</code> на некое од
+нив. Никој не го прегледал приклучокот инсталиран на овој начин, па Navigator прашува пред да го инсталира.</p>
+<h2 id="од-командната-линија">Од командната линија<a class="anchor" href="#%D0%BE%D0%B4-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D0%BB%D0%B8%D0%BD%D0%B8%D1%98%D0%B0" aria-hidden="true">§</a></h2>
+<p>Командата <code>nav plugin</code> го прави истото без да го отвора Navigator:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    секој приклучок и неговата состојба
+nav plugin search WORDS            приклучоците од каталогот со тие зборови (--category ID: од еден вид)
+nav plugin install NAME            приклучок од каталогот (NAME==VERSION за едно издание)
+nav plugin install FILE.whl        приклучок од датотека или адреса https://, по прашање
+nav plugin update                  понови изданија на она што го инсталирал каталогот
+nav plugin disable NAME            и enable
+nav plugin remove NAME             --purge ги отстранува и неговите поставки, табели и датотеки
+nav plugin info NAME               што кажува приклучокот за себе, и каде е
+</code></pre>
+<p><code>nav --no-plugins</code> го стартува Navigator без ниеден приклучок, што помага кога приклучок го спречува Navigator да
+работи.</p>
+<h2 id="каде-се-чуваат-приклучоците">Каде се чуваат приклучоците<a class="anchor" href="#%D0%BA%D0%B0%D0%B4%D0%B5-%D1%81%D0%B5-%D1%87%D1%83%D0%B2%D0%B0%D0%B0%D1%82-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%83%D1%87%D0%BE%D1%86%D0%B8%D1%82%D0%B5" aria-hidden="true">§</a></h2>
+<p>Navigator ги чува приклучоците што ги инсталира во <code>~/.local/share/navigator/plugins/</code> (под <code>$XDG_DATA_HOME</code> кога
+таа е поставена), а сопствените датотеки на приклучокот во <code>~/.local/share/navigator/plugin-data/</code>. Navigator не
+вчитува приклучок од папка што друг корисник може да ја менува. Страниците за помош на приклучок се наведени на
+страницата со содржината на оваа помош, под <em>Приклучоци</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Помош</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Инсталација</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Претходна</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Следна</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/mk/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Изворен код</a>
+</footer>
+</body>
+</html>

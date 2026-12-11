@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.config.keybindings - Navigator</title>
+<meta name="description" content="Source: navigator/lib/config/keybindings.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/config/keybindings.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.config.keybindings</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="associations.html">associations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="bookmarks.html">bookmarks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="country.html">country</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_state.html">desktop_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="directory_settings.html">directory_settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="file_history.html">file_history</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="keybindings.html" aria-current="page">keybindings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="language.html">language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="macros.html">macros</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="openers.html">openers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="panel_state.html">panel_state</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="usermenu.html">usermenu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.config.keybindings</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/config/keybindings.py" rel="noopener" class="external"><code>navigator/lib/config/keybindings.py</code></a></p>
+<p>The keys, as the user has them: <code>keybindings.ini</code> beside <code>navigator.ini</code>.</p>
+<p>Every key Navigator binds is in a key table, a class's <code>keys</code> (navkit's
+<a href="../../../navkit/commands.html"><code>navkit.commands</code></a>).  This module lists those tables as <em>sections</em> --
+the application's own, the desktop's, the file manager's, the editor's and
+so on -- and reads <code>keybindings.ini</code> over them through
+<a href="../../../navkit/commands.html#override_keys"><code>navkit.commands.override_keys()</code></a>, so a key the user moves is moved
+wherever it is looked up: the key itself, the key bar and the menus.</p>
+<p><strong>A departure.</strong> DOS Navigator 1.51 had no way to change a key short of
+rebuilding it; this is the file and the Options &gt; Configuration &gt; <em>Key
+bindings</em> dialog that edits it, by request.</p>
+<p><strong>The file.</strong> A section per table, <code>[manager]</code>; a line per command the
+table binds, <code>copy = f5</code>, its keys after the <code>=</code> separated by commas, a
+chord's keys by a blank (<code>block_start = ctrl+k b, ctrl+k ctrl+b</code>), and
+nothing after it for a command with no key.  The command's name is its
+class's, in snake case, with what tells its variants apart when a table
+binds more than one of a class (<code>move_left_extend</code>, <code>quick_change_3</code>):
+<a href="#entries"><code>entries()</code></a>.  Only commands a table binds by default have a line, since
+a key table is where a command's place is decided -- the editor's commands
+mean nothing on a panel.</p>
+<p><strong>Reading.</strong> A line that is missing keeps its default (so a command a newer
+Navigator adds arrives bound), and a line that will not do -- an unknown
+name, a key that is not one, two commands on one key -- is a warning, as
+<code>navigator.ini</code>'s are: the line, or for a clash the whole section, keeps
+its default.  Written whole on the first start (<a href="#seed"><code>seed()</code></a>) and by the
+dialog's OK (<a href="#write"><code>write()</code></a>); comments written by hand are not kept.</p>
+<p><strong>Sets.</strong>  The same format, any name, is a set of keys the dialog's <em>Save</em>
+writes and <em>Load</em> reads -- <code>keymaps/</code> beside <code>navigator.ini</code> by default
+-- and Navigator ships four among its assets (<a href="#presets_dir"><code>presets_dir()</code></a>):
+<code>keybindings_wordstar.ini</code>, <code>keybindings_dn151.ini</code> and
+<code>keybindings_emacs.ini</code>, each holding only what differs from the defaults,
+and <code>keybindings_default.ini</code>, every command at its default
+(<code>tools/keymap_default.py</code> writes it).
+A command a table handles but binds no key to by default is still a line,
+when its class lists it in <code>keyless_commands</code> (<a href="#keyless"><code>keyless()</code></a>), so a set
+can bind it: the editor's WordStar commands are.</p>
+<p>The application's own class is passed in rather than imported, since
+<code>navigator.__main__</code> is <code>__main__</code> when Navigator runs and importing it
+by name would make a second <code>Navigator</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="entry"><code>Entry</code><a class="anchor" href="#entry" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Entry</span>
+</code></pre>
+<p>One command a table binds: its name in the file, its title in the
+dialog, the binding a key runs, and the keys it has by default.</p>
+<h4 id="entryname"><code>Entry.name</code><a class="anchor" href="#entryname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="entrytitle"><code>Entry.title</code><a class="anchor" href="#entrytitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="entrybinding"><code>Entry.binding</code><a class="anchor" href="#entrybinding" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">binding</span><span class="p">:</span> <span class="n">Binding</span>
+</code></pre>
+<h4 id="entrydefaults"><code>Entry.defaults</code><a class="anchor" href="#entrydefaults" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">defaults</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h3 id="section"><code>Section</code><a class="anchor" href="#section" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Section</span>
+</code></pre>
+<p>One key table: its name in the file, its title, its class, and the
+class whose keys it is laid over -- the first one in the MRO that is not
+a half of this one (a component's markup and hand-written halves share a
+name) or one of its mixins (<code>navkit.widget.Mixin</code>), so the section is
+everything the component itself binds.</p>
+<h4 id="sectionname"><code>Section.name</code><a class="anchor" href="#sectionname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="sectiontitle"><code>Section.title</code><a class="anchor" href="#sectiontitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="sectioncls"><code>Section.cls</code><a class="anchor" href="#sectioncls" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span>
+</code></pre>
+<h4 id="sectionbase"><code>Section.base</code><a class="anchor" href="#sectionbase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">base</span><span class="p">:</span> <span class="nb">type</span>
+</code></pre>
+<p>The class whose keys this table is laid over: the first in the MRO that is neither a half of
+<a href="#sectioncls"><code>cls</code></a> nor one of its mixins.</p>
+<h4 id="sectionentries"><code>Section.entries</code><a class="anchor" href="#sectionentries" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">entries</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Entry</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Every binding the table's own class makes over <a href="#sectionbase"><code>base</code></a>, keyed or keyless.</p>
+<h4 id="sectionentry"><code>Section.entry()</code><a class="anchor" href="#sectionentry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entry</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Entry</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The entry for the command <em>name</em>, or None.</p>
+<h4 id="sectiondefaults"><code>Section.defaults()</code><a class="anchor" href="#sectiondefaults" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">defaults</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Assignment</span>
+</code></pre>
+<p>Each command's keys as the code binds them.</p>
+<h4 id="sectioncurrent"><code>Section.current()</code><a class="anchor" href="#sectioncurrent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">current</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Assignment</span>
+</code></pre>
+<p>Each command's keys as they are bound now.</p>
+<h4 id="sectioncomplete"><code>Section.complete()</code><a class="anchor" href="#sectioncomplete" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">complete</span><span class="p">(</span><span class="n">assignment</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n">Assignment</span>
+</code></pre>
+<p>Every command's keys: <em>assignment</em>'s where it names the command,
+else the defaults less any key <em>assignment</em> gives another command.</p>
+<p>A file names what was bound when it was written, so a default added
+since -- <code>select_all</code> taking Ctrl+A -- can clash with a key the
+file deliberately put elsewhere (WordStar's Ctrl+A, word left).  The
+file's choice wins and the newcomer goes without that key, rather
+than the clash throwing the whole section back to the defaults.  A
+chord counts as its first key: a default <code>ctrl+k</code> yields to a named
+<code>ctrl+k b</code>, and a default <code>ctrl+k b</code> to a named <code>ctrl+k</code>.</p>
+<h4 id="sectiontable"><code>Section.table()</code><a class="anchor" href="#sectiontable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">table</span><span class="p">(</span><span class="n">assignment</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">]</span>
+</code></pre>
+<p>The key table <em>assignment</em> makes, checked as a class's is
+(<code>KeyTableError</code> for a key bound twice or a chord's start bound
+alone).</p>
+<h4 id="sectionapply"><code>Section.apply()</code><a class="anchor" href="#sectionapply" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply</span><span class="p">(</span><span class="n">assignment</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bind <em>assignment</em>'s keys; the defaults again restore the code's table.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="register_table"><code>register_table()</code><a class="anchor" href="#register_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_table</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Make <em>cls</em>'s key table a section of <code>keybindings.ini</code> and of Options &gt;
+Key bindings, as a plugin's own (the <code>navigator-plugins</code> skill), and
+bind what the file already says of it.  The warnings, one per line that
+will not do.</p>
+<p><em>name</em> begins with <code>plugin_</code> and <em>cls</em> is importable as
+<code>module:Class</code> (a class at the top of its module): <code>ValueError</code>
+for either not, or a name in use.  Undone by <a href="#unregister_table"><code>unregister_table()</code></a>.
+Written to the file whole with the others the next time the dialog saves;
+the section of a plugin absent then is kept as it was (<a href="#write"><code>write()</code></a>).</p>
+<h3 id="unregister_table"><code>unregister_table()</code><a class="anchor" href="#unregister_table" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unregister_table</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>name</em>'s section gone, and its class's keys the code's own again.</p>
+<h3 id="sections"><code>sections()</code><a class="anchor" href="#sections" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sections</span><span class="p">(</span><span class="n">app_class</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">skip</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Section</span><span class="p">]</span>
+</code></pre>
+<p>Every section, the application's own as <em>app_class</em>'s table; those
+named in <em>skip</em> are left out, their classes not imported.</p>
+<h3 id="_suffix"><code>_suffix()</code><a class="anchor" href="#_suffix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_suffix</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="nb">object</span><span class="p">,</span> <span class="n">field</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What a field's value adds to a variant's name: a set flag its field's
+name, a number or a word itself, and nothing for an unset one.</p>
+<h3 id="keyless"><code>keyless()</code><a class="anchor" href="#keyless" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">keyless</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">base</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Binding</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The <code>keyless_commands</code> the classes from <em>cls</em> up to <em>base</em>
+(exclusive) declare: commands they handle that no key runs by default,
+which a section still lists so the user -- or a preset -- can bind them.</p>
+<h3 id="entries"><code>entries()</code><a class="anchor" href="#entries" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">entries</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Binding</span><span class="p">],</span> <span class="n">keyless</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Binding</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Entry</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p><em>table</em>'s commands, one entry each, in the order the table first
+names them, every key that asks for one gathered under it, and then
+each of <em>keyless</em>'s that <em>table</em> does not bind, with no key.</p>
+<p>Two bindings are one command when they make equal commands, so
+<code>StoreQuickDir(slot=1)</code> under two keys is one entry.  A command's name
+is its class's in snake case; when the table binds the class more than
+one way -- or <em>keyless</em> holds another of it -- each variant is told
+apart by the fields that differ between them (<code>MoveLeft(extend=True)</code>
+is <code>move_left_extend</code>, <code>PlaceMarker(3)</code> <code>place_marker_3</code>).</p>
+<h3 id="path"><code>path()</code><a class="anchor" href="#path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">path</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>Where the file lives: beside <code>navigator.ini</code>.</p>
+<h3 id="presets_dir"><code>presets_dir()</code><a class="anchor" href="#presets_dir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">presets_dir</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>The sets Navigator ships: <code>keybindings_wordstar.ini</code> and the rest.</p>
+<h3 id="user_presets_dir"><code>user_presets_dir()</code><a class="anchor" href="#user_presets_dir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">user_presets_dir</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>Where <em>Save</em> puts a set by default, beside <code>navigator.ini</code>.</p>
+<h3 id="format_keys"><code>format_keys()</code><a class="anchor" href="#format_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">format_keys</span><span class="p">(</span><span class="n">keys</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>keys</em> as a line of the file writes them.  A key that would start
+with a comment character after a blank is joined without one.</p>
+<h3 id="parse_keys"><code>parse_keys()</code><a class="anchor" href="#parse_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_keys</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>A line's keys, each in its canonical spelling; <code>ValueError</code> for one
+that is not a key.</p>
+<h3 id="render"><code>render()</code><a class="anchor" href="#render" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Section</span><span class="p">],</span> <span class="n">assignments</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Assignment</span><span class="p">],</span> <span class="n">header</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="n">HEADER</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The whole file: every section, every command, <em>assignments</em>' keys or
+the defaults -- a line that is not its default saying what that is --
+under <em>header</em>'s comment lines.</p>
+<h3 id="read"><code>read()</code><a class="anchor" href="#read" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">file</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">found</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Section</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">parser</span><span class="p">:</span> <span class="n">configparser</span><span class="o">.</span><span class="n">ConfigParser</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">skip</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Assignment</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span>
+</code></pre>
+<p>What <em>file</em> binds, section by section, and a warning per line that
+will not do.  <code>OSError</code> or <code>configparser.Error</code> for a file that
+cannot be read at all.  <em>parser</em> is the file already parsed; the
+sections named in <em>skip</em> are passed over without a word.</p>
+<h3 id="apply"><code>apply()</code><a class="anchor" href="#apply" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">apply</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Section</span><span class="p">],</span> <span class="n">assignments</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Assignment</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Bind every section as <em>assignments</em> say, the rest by default.</p>
+<h3 id="load"><code>load()</code><a class="anchor" href="#load" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">(</span><span class="n">app_class</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">file</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Read the file and bind its keys; the warnings, one per line that
+will not do.  A missing file binds the defaults, and one that cannot be
+read at all is a warning and the defaults too.</p>
+<p>A section whose class is not imported yet is not imported for it
+(<a href="#_unread"><code>_unread()</code></a>): left alone when it binds the shipped defaults, and
+read once its class is imported (navkit's <code>override_keys_later</code>) when
+every line names a command and a key -- the one thing that can still go
+wrong then, keys that clash, keeps the defaults and is written to
+<code>errors.log</code>, the screen being Navigator's by then.</p>
+<h3 id="_read_later"><code>_read_later()</code><a class="anchor" href="#_read_later" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_later</span><span class="p">(</span><span class="n">file</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">parser</span><span class="p">:</span> <span class="n">configparser</span><span class="o">.</span><span class="n">ConfigParser</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span>
+</code></pre>
+<p>What binds section <em>name</em> once its class is imported.</p>
+<h3 id="_unread"><code>_unread()</code><a class="anchor" href="#_unread" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_unread</span><span class="p">(</span><span class="n">parser</span><span class="p">:</span> <span class="n">configparser</span><span class="o">.</span><span class="n">ConfigParser</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]]</span>
+</code></pre>
+<p>The sections that need not be read at the start, whose class is not
+imported yet: those that bind what the shipped default set does, left
+alone -- their class has no override to undo, and its own table is
+already what the file asks for -- and, by name with their title and
+<code>module:Class</code>, those to read once their class is imported, whose
+every line names a command the shipped set has and keys that parse.</p>
+<p>Not reading them is not importing them: most of the tables belong to
+windows nobody has opened yet (the editor, the game), and importing
+every one of them was a sixth of the time before the first frame.</p>
+<h3 id="_lines_readable"><code>_lines_readable()</code><a class="anchor" href="#_lines_readable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_lines_readable</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">shipped</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether every line of section <em>name</em> names a command the shipped set
+has (or one moved to a plugin), with keys that parse: nothing <a href="#read"><code>read()</code></a>
+would warn of but a clash.</p>
+<h3 id="_lines_as_shipped"><code>_lines_as_shipped()</code><a class="anchor" href="#_lines_as_shipped" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_lines_as_shipped</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">lines</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]],</span> <span class="n">shipped</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether a section's <em>lines</em> bind nothing but the shipped defaults.</p>
+<p>A command the file leaves out takes its default (<a href="#sectioncomplete"><code>Section.complete()</code></a>),
+and so does a line still naming a retired default (<a href="#read"><code>read()</code></a>): a file
+written before commands were added binds what the shipped set does, and
+is no reason to import the section's class.  A line the shipped set does
+not have -- a command since removed, a misspelling -- is read as always,
+for its warning.</p>
+<h3 id="seed"><code>seed()</code><a class="anchor" href="#seed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">seed</span><span class="p">(</span><span class="n">app_class</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">file</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Write the file with every default if it is not there.</p>
+<p>True when it was written, False when it was there already; <code>OSError</code>
+when it could not be.  Never overwrites: the file is created exclusively.</p>
+<h3 id="write"><code>write()</code><a class="anchor" href="#write" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">found</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Section</span><span class="p">],</span> <span class="n">assignments</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Assignment</span><span class="p">],</span> <span class="n">file</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>The whole file written with <em>assignments</em>; <code>OSError</code> if it cannot be.</p>
+<p>Touches the disk alone, so a caller on the loop runs it on a thread after
+binding the keys with <a href="#apply"><code>apply()</code></a> -- a file that cannot be written
+then still leaves the session with what was asked for.</p>
+<h3 id="_absent_plugins"><code>_absent_plugins()</code><a class="anchor" href="#_absent_plugins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_absent_plugins</span><span class="p">(</span><span class="n">file</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">written</span><span class="p">:</span> <span class="nb">set</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The <code>plugin_*</code> sections <em>file</em> holds that are not being written --
+a plugin not loaded this time -- as they are, so its keys are there when
+it is back.  <code>&quot;&quot;</code> for none, or for a file that cannot be read.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="file_name"><code>FILE_NAME</code><a class="anchor" href="#file_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FILE_NAME</span> <span class="o">=</span> <span class="s1">'keybindings.ini'</span>
+</code></pre>
+<p>The file's name, in <a href="../../settings.html#config_dir"><code>navigator.settings.config_dir()</code></a>.</p>
+<h3 id="presets_name"><code>PRESETS_NAME</code><a class="anchor" href="#presets_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PRESETS_NAME</span> <span class="o">=</span> <span class="s1">'keymaps'</span>
+</code></pre>
+<p>The directory of key binding sets, shipped and the user's own: what the
+Key bindings dialog's <em>Save</em> writes and <em>Load</em> reads, in
+<a href="../../settings.html#config_dir"><code>navigator.settings.config_dir()</code></a> and among Navigator's assets.</p>
+<h3 id="tables"><code>TABLES</code><a class="anchor" href="#tables" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TABLES</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="s1">'global'</span><span class="p">,</span> <span class="s1">'Global'</span><span class="p">,</span> <span class="kc">None</span><span class="p">),</span> <span class="p">(</span><span class="s1">'desktop'</span><span class="p">,</span> <span class="s1">'Windows'</span><span class="p">,</span> <span class="s1">'navml.widgets.desktop:De...</span>
+</code></pre>
+<p>Each table there is a section for, in the order the dialog lists them:
+the section's name, its title, and its class as <code>module:Class</code> -- None
+for the application's own, which the caller passes.</p>
+<h3 id="plugin_prefix"><code>PLUGIN_PREFIX</code><a class="anchor" href="#plugin_prefix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLUGIN_PREFIX</span> <span class="o">=</span> <span class="s1">'plugin_'</span>
+</code></pre>
+<p>What a plugin's section is called in the file begins with: the file is
+Navigator's, and a plugin that is not there this time must not be a warning.</p>
+<h3 id="assignment"><code>Assignment</code><a class="anchor" href="#assignment" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Assignment</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre>
+<p>What a section's keys are, by command name: <code>{&quot;copy&quot;: (&quot;f5&quot;,)}</code>.</p>
+<h3 id="header"><code>HEADER</code><a class="anchor" href="#header" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HEADER</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Navigator key bindings.'</span><span class="p">,</span> <span class="s2">"One line per command: its keys after the '=', se...</span>
+</code></pre>
+<p>What <a href="#render"><code>render()</code></a> writes above the sections of <code>keybindings.ini</code>.</p>
+<h3 id="moved_to_plugins"><code>MOVED_TO_PLUGINS</code><a class="anchor" href="#moved_to_plugins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOVED_TO_PLUGINS</span><span class="p">:</span> <span class="nb">frozenset</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({(</span><span class="s1">'edit_window'</span><span class="p">,</span> <span class="s1">'switch_preview'</span><span class="p">),</span> <span class="o">*</span><span class="p">((</span><span class="s1">'editor'</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="o">...</span>
+</code></pre>
+<p>Defaults Navigator has since changed: section, command, and the keys it
+had by default before.  The file is written whole on the first start, so
+every command's line names the keys it had then; a line still naming
+exactly a retired default was never the user's choice and is read as no
+line at all -- the command takes today's default, and the key goes to the
+command that has it now.  Without this a default once written could never
+change: Ctrl+F stayed with <code>start_search</code> after it became the Find bar's.
+Commands of Navigator's own tables that became a plugin's: section and
+command.  The file was written whole on the first start, so it still names
+them; such a line is passed over without a word -- the plugin binds the key
+itself, if it is installed -- and the next write leaves it out.</p>
+<h3 id="retired_defaults"><code>RETIRED_DEFAULTS</code><a class="anchor" href="#retired_defaults" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RETIRED_DEFAULTS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="o">...</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{(</span><span class="s1">'editor'</span><span class="p">,</span> <span class="s1">'start_search'</span><span class="p">):</span> <span class="p">((</span><span class="s1">'ctrl+f'</span><span class="p">,),),</span> <span class="p">(</span><span class="s1">'editor'</span><span class="p">,</span> <span class="s1">'replace'</span><span class="p">):</span> <span class="p">((</span><span class="s1">'ctrl+r...</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="file_history.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="language.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/config/keybindings.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

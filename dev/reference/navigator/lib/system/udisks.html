@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.system.udisks - Navigator</title>
+<meta name="description" content="Source: navigator/lib/system/udisks.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/system/udisks.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.system.udisks</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop.html">desktop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="desktop_entry.html">desktop_entry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="dirwatch.html">dirwatch</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="diskinfo.html">diskinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="elevate.html">elevate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="environ.html">environ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="errorlog.html">errorlog</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gio.html">gio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="job.html">job</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="mediainfo.html">mediainfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="printing.html">printing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="programinfo.html">programinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="progress.html">progress</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="roothelper.html">roothelper</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rootservices/index.html">rootservices</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="subshell.html">subshell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sysinfo.html">sysinfo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="tempdir.html">tempdir</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="title.html">title</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="udisks.html" aria-current="page">udisks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="users.html">users</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="volumes.html">volumes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="which.html">which</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.system.udisks</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/udisks.py" rel="noopener" class="external"><code>navigator/lib/system/udisks.py</code></a></p>
+<p>udisks2, through <code>udisksctl</code>: Disk &gt; Volumes where neither GIO nor Solid is.</p>
+<p>Not DOS Navigator's.  <code>gio mount</code> and <code>solid-hardware6</code> both mount
+through udisks2; where neither is installed -- a server over SSH, i3 or sway
+without GVfs, <code>[system] desktop_vfs</code> off -- this asks udisks2 itself, which
+any system with removable media runs, for the same four things:</p>
+<ul>
+<li><a href="#volumes"><code>volumes()</code></a>: <code>udisksctl dump</code>'s file systems, mounted or not;</li>
+<li><a href="#mount_device"><code>mount_device()</code></a> and <a href="#unmount"><code>unmount()</code></a>: <code>udisksctl mount</code>/<code>unmount</code>,
+without root where polkit allows the session, as a desktop does;</li>
+<li><a href="#eject"><code>eject()</code></a>: every file system of the drive unmounted, then an optical
+disc ejected -- <code>udisksctl</code> has no eject, so systemd's <code>busctl</code> asks
+the drive -- or any other drive powered off, safe to pull out; a disk
+image's loop device detached (<code>loop-delete</code>);</li>
+<li><a href="#attach_image"><code>attach_image()</code></a>: Enter on an <code>.iso</code> or <code>.img</code> -- the file set up
+read-only on a loop device (<code>loop-setup -r</code>), every file system on it
+mounted, as GNOME's Disk Image Mounter does; <a href="#image_at"><code>image_at()</code></a> says which
+mounted image a directory is in (the panel's <em>Unmount image</em>), from
+<code>/proc</code> and <code>/sys</code> alone.  Not DOS Navigator's either,
+which had no loop devices.  Whatever udisks was always asked, desktop or
+not: neither GIO's command nor Solid's sets up a loop.</li>
+</ul>
+<p><code>--no-user-interaction</code> makes a polkit refusal (a session that is not the
+seat's active one) an error at once, rather than a wait for an agent that is
+not there.  Only volumes: the desktop's applications, links and trash are
+GIO's or KIO's alone.  <a href="desktop.html#volume_backend"><code>navigator.lib.system.desktop.volume_backend()</code></a>
+says whether this module is asked.  Every call but <a href="#program"><code>program()</code></a> blocks:
+a thread runs it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="udisksvolume"><code>UdisksVolume</code><a class="anchor" href="#udisksvolume" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">UdisksVolume</span>
+</code></pre>
+<p>A file system udisks2 knows of, as <a href="gio.html#giovolume"><code>GioVolume</code></a>
+has it -- the same names, so <a href="volumes.html#merge"><code>navigator.lib.system.volumes.merge()</code></a>
+takes it.  <em>device</em> is what it is mounted and unmounted by, <em>drive</em> the
+object path of the drive it is on (<code>&quot;&quot;</code> for none), <em>loop</em> the object
+path of the user's loop device it is on -- a disk image -- and <em>size</em>
+its size in bytes.</p>
+<h4 id="udisksvolumename"><code>UdisksVolume.name</code><a class="anchor" href="#udisksvolumename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="udisksvolumedevice"><code>UdisksVolume.device</code><a class="anchor" href="#udisksvolumedevice" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">device</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="udisksvolumeuuid"><code>UdisksVolume.uuid</code><a class="anchor" href="#udisksvolumeuuid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uuid</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="udisksvolumelocal"><code>UdisksVolume.local</code><a class="anchor" href="#udisksvolumelocal" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">local</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="udisksvolumedrive"><code>UdisksVolume.drive</code><a class="anchor" href="#udisksvolumedrive" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">drive</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="udisksvolumecan_mount"><code>UdisksVolume.can_mount</code><a class="anchor" href="#udisksvolumecan_mount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_mount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="udisksvolumecan_unmount"><code>UdisksVolume.can_unmount</code><a class="anchor" href="#udisksvolumecan_unmount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_unmount</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="udisksvolumecan_eject"><code>UdisksVolume.can_eject</code><a class="anchor" href="#udisksvolumecan_eject" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">can_eject</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="udisksvolumeloop"><code>UdisksVolume.loop</code><a class="anchor" href="#udisksvolumeloop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">loop</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="udisksvolumesize"><code>UdisksVolume.size</code><a class="anchor" href="#udisksvolumesize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="udisksvolumeuri"><code>UdisksVolume.uri</code><a class="anchor" href="#udisksvolumeuri" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">uri</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>GIO's only: no URI, no activation root.</p>
+<h4 id="udisksvolumeactivation_root"><code>UdisksVolume.activation_root</code><a class="anchor" href="#udisksvolumeactivation_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">activation_root</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<h4 id="udisksvolumemounted"><code>UdisksVolume.mounted</code><a class="anchor" href="#udisksvolumemounted" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">mounted</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether it is mounted: it has a mount point.</p>
+<h4 id="udisksvolumeident"><code>UdisksVolume.ident</code><a class="anchor" href="#udisksvolumeident" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">ident</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What it is mounted by: its device.</p>
+<h4 id="udisksvolumetarget"><code>UdisksVolume.target</code><a class="anchor" href="#udisksvolumetarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What <a href="#unmount"><code>unmount()</code></a> and <a href="#eject"><code>eject()</code></a> are given.</p>
+<h3 id="imagemount"><code>ImageMount</code><a class="anchor" href="#imagemount" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ImageMount</span>
+</code></pre>
+<p>A file system mounted from a disk image: where, from which loop
+device (or partition of one), and the image file behind it.</p>
+<h4 id="imagemountpoint"><code>ImageMount.point</code><a class="anchor" href="#imagemountpoint" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">point</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="imagemountdevice"><code>ImageMount.device</code><a class="anchor" href="#imagemountdevice" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">device</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="imagemountbacking"><code>ImageMount.backing</code><a class="anchor" href="#imagemountbacking" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">backing</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="is_image_name"><code>is_image_name()</code><a class="anchor" href="#is_image_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">is_image_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>name</em> is one <a href="#attach_image"><code>attach_image()</code></a> is for: an <code>.iso</code> or <code>.img</code>.</p>
+<h3 id="program"><code>program()</code><a class="anchor" href="#program" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">program</span><span class="p">(</span><span class="n">which</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">str</span><span class="p">],</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The <code>udisksctl</code> to run, or None.  <code>shutil.which</code> is looked up at
+the call, so that replacing it in a test reaches here.</p>
+<h3 id="_reason"><code>_reason()</code><a class="anchor" href="#_reason" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reason</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fallback</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>udisksctl's or busctl's own words: the last line, less its prefixes.</p>
+<p><code>Error mounting /dev/sdb1: GDBus.Error:org.freedesktop.UDisks2.Error.NotAuthorizedCanObtain: Not authorized</code>
+is <em>Not authorized</em>; <code>Call failed: ...</code> is what follows it.</p>
+<h3 id="run"><code>run()</code><a class="anchor" href="#run" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="n">TIMEOUT</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>argv</em>'s output; <code>OSError</code> with its reason when it fails.  The
+mount table remembered is let go of after it (<a href="#forget_mounts"><code>forget_mounts()</code></a>):
+a mount, an unmount or an eject has just changed it, or may have.</p>
+<h3 id="_value"><code>_value()</code><a class="anchor" href="#_value" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_value</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A value as written, its quotes off; <code>&#x27;/&#x27;</code>, udisks2's <em>no object</em>, is
+<code>&quot;&quot;</code> -- quoted, as an object path is, where the root's mount point is not.</p>
+<h3 id="parse_dump"><code>parse_dump()</code><a class="anchor" href="#parse_dump" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_dump</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]]</span>
+</code></pre>
+<p>Each object <code>udisksctl dump</code> prints, by its path: each interface
+(<code>Block</code>, <code>Filesystem</code>, <code>Drive</code>...) it has, and each property's
+values -- one per line, as <code>MountPoints</code> has several.</p>
+<h3 id="parse_volumes"><code>parse_volumes()</code><a class="anchor" href="#parse_volumes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_volumes</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">UdisksVolume</span><span class="p">]</span>
+</code></pre>
+<p>The file systems in a <code>udisksctl dump</code>: every block used for one
+that udisks2 does not ignore, less the system's own that are not mounted
+(a recovery partition) and loop devices -- snaps' images -- other than
+those user <em>uid</em> (this process's) set up: a disk image Enter mounted.</p>
+<h3 id="_loop_of"><code>_loop_of()</code><a class="anchor" href="#_loop_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_loop_of</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The loop device the block at <em>path</em> is, or is a partition of; <code>&quot;&quot;</code>.</p>
+<h3 id="_users_loop"><code>_users_loop()</code><a class="anchor" href="#_users_loop" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_users_loop</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">loop</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether user <em>uid</em> set the loop device at <em>loop</em> up -- root's, and a
+snap's (set up by no one), are the system's.</p>
+<h3 id="_drive_of"><code>_drive_of()</code><a class="anchor" href="#_drive_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drive_of</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The drive the block at <em>path</em> is on: its own, else its LUKS container's.</p>
+<h3 id="volumes"><code>volumes()</code><a class="anchor" href="#volumes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">volumes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">UdisksVolume</span><span class="p">]</span>
+</code></pre>
+<p>What udisks2 knows of now.</p>
+<h3 id="_find"><code>_find()</code><a class="anchor" href="#_find" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_find</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">known</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">UdisksVolume</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">UdisksVolume</span>
+</code></pre>
+<p>The volume <em>where</em> names -- its device or its mount point -- in <em>known</em>.</p>
+<h3 id="mount_device"><code>mount_device()</code><a class="anchor" href="#mount_device" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mount_device</span><span class="p">(</span><span class="n">volume</span><span class="p">:</span> <span class="n">UdisksVolume</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>volume</em> mounted where udisks2 mounts it, <code>/media/$USER/LABEL</code>.</p>
+<h3 id="unmount"><code>unmount()</code><a class="anchor" href="#unmount" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unmount</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The file system <em>where</em> -- a device or a mount point -- unmounted.</p>
+<h3 id="eject"><code>eject()</code><a class="anchor" href="#eject" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">eject</span><span class="p">(</span><span class="n">where</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The drive <em>where</em> is on made safe to remove: every file system on it
+unmounted, then its disc ejected, or it powered off.  A disk image's
+loop device is detached instead.</p>
+<h3 id="_backed"><code>_backed()</code><a class="anchor" href="#_backed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_backed</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">loop</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the loop device at <em>loop</em> still has an image file behind it.</p>
+<h3 id="_attached"><code>_attached()</code><a class="anchor" href="#_attached" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_attached</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The user's loop device <em>path</em> is set up on already, or <code>&quot;&quot;</code>.</p>
+<h3 id="loop_setup"><code>loop_setup()</code><a class="anchor" href="#loop_setup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">loop_setup</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>path</em> set up read-only on a new loop device: the device, <code>/dev/loopN</code>.</p>
+<h3 id="_probed"><code>_probed()</code><a class="anchor" href="#_probed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_probed</span><span class="p">(</span><span class="n">objects</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]]],</span> <span class="n">loop</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether udev has said what is on the loop device at <em>loop</em>: a file
+system, or a partition table whose partitions are there.</p>
+<h3 id="_set_autoclear"><code>_set_autoclear()</code><a class="anchor" href="#_set_autoclear" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_set_autoclear</span><span class="p">(</span><span class="n">loop</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The loop device at <em>loop</em> detached by the kernel once nothing is
+mounted from it -- Volumes' Unmount, or the desktop's.  Without
+<code>busctl</code> it stays until Eject.</p>
+<h3 id="_backing_file"><code>_backing_file()</code><a class="anchor" href="#_backing_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_backing_file</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The image file behind the loop device (or partition of one) <em>name</em>,
+from sysfs; <code>&quot;&quot;</code> for none.</p>
+<h3 id="forget_mounts"><code>forget_mounts()</code><a class="anchor" href="#forget_mounts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">forget_mounts</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The mount table read again at the next <a href="#image_mounts"><code>image_mounts()</code></a>.</p>
+<h3 id="image_mounts"><code>image_mounts()</code><a class="anchor" href="#image_mounts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">image_mounts</span><span class="p">(</span><span class="n">mounts</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/sys/class/block'</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ImageMount</span><span class="p">]</span>
+</code></pre>
+<p>The file systems mounted from disk images where a desktop mounts
+(<a href="#user_mounts"><code>USER_MOUNTS</code></a>) -- snaps' images under <code>/snap</code> are not.  Read
+from <code>/proc/self/mounts</code> and sysfs only, which never wait on a disk,
+so a menu being built may ask -- and kept <a href="#mounts_ttl"><code>MOUNTS_TTL</code></a> seconds,
+since it asks every frame.  Given <em>mounts</em> (or another <em>block</em>), read
+from those and kept for nobody.</p>
+<h3 id="image_at"><code>image_at()</code><a class="anchor" href="#image_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">image_at</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mounts</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="n">Path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="s1">'/sys/class/block'</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ImageMount</span><span class="p">]</span>
+</code></pre>
+<p>Every mount of the disk image <em>path</em> is in -- or is, an <code>.iso</code>
+mounted -- or <code>[]</code>: what <em>Unmount image</em> unmounts.</p>
+<h3 id="attach_image"><code>attach_image()</code><a class="anchor" href="#attach_image" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">attach_image</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">stop</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">UdisksVolume</span><span class="p">]</span>
+</code></pre>
+<p>The disk image at <em>path</em> set up read-only on a loop device -- the one
+it is on already, if any -- and every file system on it mounted where
+udisks2 mounts, <code>/media/$USER/LABEL</code>: those file systems, mounted.
+<code>OSError</code> with udisksctl's reason, or for an image with none.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="timeout"><code>TIMEOUT</code><a class="anchor" href="#timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TIMEOUT</span> <span class="o">=</span> <span class="mf">15.0</span>
+</code></pre>
+<p>How long a quick question may take.</p>
+<h3 id="mount_timeout"><code>MOUNT_TIMEOUT</code><a class="anchor" href="#mount_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUNT_TIMEOUT</span> <span class="o">=</span> <span class="mf">60.0</span>
+</code></pre>
+<p>How long mounting may take: a disk spinning up, a file system checked.</p>
+<h3 id="no_udisks"><code>NO_UDISKS</code><a class="anchor" href="#no_udisks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_UDISKS</span> <span class="o">=</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'udisksctl (udisks2) is not installed'</span><span class="p">)</span>
+</code></pre>
+<p>What says there is no udisks2 to ask.</p>
+<h3 id="no_busctl"><code>NO_BUSCTL</code><a class="anchor" href="#no_busctl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NO_BUSCTL</span> <span class="o">=</span> <span class="n">tr_noop</span><span class="p">(</span><span class="s1">'busctl (systemd) is not installed, which ejecting a disc needs'</span><span class="p">)</span>
+</code></pre>
+<p>What says an optical disc cannot be ejected.</p>
+<h3 id="root"><code>ROOT</code><a class="anchor" href="#root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ROOT</span> <span class="o">=</span> <span class="s1">'/org/freedesktop/UDisks2/'</span>
+</code></pre>
+<p>Where every udisks2 object path starts; <code>udisksctl -p</code> takes the rest.</p>
+<h3 id="user_mounts"><code>USER_MOUNTS</code><a class="anchor" href="#user_mounts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">USER_MOUNTS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'/media/'</span><span class="p">,</span> <span class="s1">'/run/media/'</span><span class="p">,</span> <span class="s1">'/mnt/'</span><span class="p">)</span>
+</code></pre>
+<p>Where a desktop mounts what the user plugged in, as <code>kio</code> has it.</p>
+<h3 id="image_suffixes"><code>IMAGE_SUFFIXES</code><a class="anchor" href="#image_suffixes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">IMAGE_SUFFIXES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'.iso'</span><span class="p">,</span> <span class="s1">'.img'</span><span class="p">)</span>
+</code></pre>
+<p>The names Enter mounts as a disk image (<a href="#attach_image"><code>attach_image()</code></a>).</p>
+<h3 id="probe_timeout"><code>PROBE_TIMEOUT</code><a class="anchor" href="#probe_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PROBE_TIMEOUT</span> <span class="o">=</span> <span class="mf">3.0</span>
+</code></pre>
+<p>How long a new loop device's file systems may take to be probed by udev.</p>
+<h3 id="probe_interval"><code>PROBE_INTERVAL</code><a class="anchor" href="#probe_interval" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PROBE_INTERVAL</span> <span class="o">=</span> <span class="mf">0.2</span>
+</code></pre>
+<p>How often the dump is read again meanwhile.</p>
+<h3 id="_more"><code>_MORE</code><a class="anchor" href="#_more" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MORE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'^</span><span class="se">\\</span><span class="s1">s{5,}(</span><span class="se">\\</span><span class="s1">S.*?)</span><span class="se">\\</span><span class="s1">s*$'</span><span class="p">)</span>
+</code></pre>
+<p>A value continued on the next line: <code>MountPoints</code>' and <code>Symlinks</code>' second path on.</p>
+<h3 id="_short"><code>_SHORT</code><a class="anchor" href="#_short" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_SHORT</span> <span class="o">=</span> <span class="s1">'org.freedesktop.UDisks2.'</span>
+</code></pre>
+<p>Interface name to its short name in <a href="#parse_dump"><code>parse_dump()</code></a>'s result.</p>
+<h3 id="_deleted"><code>_DELETED</code><a class="anchor" href="#_deleted" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_DELETED</span> <span class="o">=</span> <span class="s1">' (deleted)'</span>
+</code></pre>
+<p>What the kernel adds to a loop device's backing file that has been deleted.</p>
+<h3 id="mounts_ttl"><code>MOUNTS_TTL</code><a class="anchor" href="#mounts_ttl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MOUNTS_TTL</span> <span class="o">=</span> <span class="mf">2.0</span>
+</code></pre>
+<p>How long the system's own mount table, read by <a href="#image_mounts"><code>image_mounts()</code></a>, is
+kept: <em>Unmount image</em>'s menu entry asks it on every frame a menu is open.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="title.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="users.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/system/udisks.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="he" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>העתקה והדבקה ב-Navigator - Navigator</title>
+<meta name="description" content="העתקה והדבקה בתוך תוכנת מסוף פשוטות פחות ממה שהן נראות. ל-Navigator אין חלון משלו, ולכן הוא אינו יכול לדבר ישירות עם לוח הגזירים של שולחן העבודה כמו שעורך גרפי יכול. יש לו שתי דרכים להגיע אליו:">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">העתקה והדבקה ב-Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">ת</span>וכן</a>
+    <a href="../install/index.html"><span class="hot">ה</span>תקנה</a>
+    <a href="../dev/guides/he/index.html"><span class="hot">מ</span>דריכים</a>
+    <a href="../dev/reference/index.html"><span class="hot">ת</span>יעוד</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ש</span>פה</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="clipboard.html" lang="he" aria-current="true">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ג</span>ופן</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> גופן המערכת ברוחב קבוע</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ תוכן</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="תוכן">
+    <div class="frame">
+      <p class="caption">תוכן</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">עזרה ל-Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">קבצים ותיקיות</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="panels.html">לוחות</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="file-operations.html">פעולות על קבצים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="archives.html">ארכיונים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="compare.html">השוואה</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="trees.html">עצי תיקיות</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="drives.html">מקומות שאינם הדיסק</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="as-root.html">עבודה כ-root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="connections.html">חיבורים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="bookmarks.html">סימניות</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">צפייה בקבצים ושינויים</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="viewer.html">המציג</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="editor.html">העורך</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="macros.html">מאקרו</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">עבודה עם Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="console.html">שורת הפקודה והמסוף</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="command-line.html">הפעלת Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="windows.html">חלונות</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="dialogs.html">תיבות דו-שיח</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="clipboard.html" aria-current="page">העתקה והדבקה</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%94%D7%AA%D7%97%D7%9C%D7%94-%D7%9E%D7%94%D7%99%D7%A8%D7%94">התחלה מהירה</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%9E%D7%A7%D7%A9%D7%99%D7%9D">מקשים</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%94%D7%A2%D7%9B%D7%91%D7%A8-%D7%95%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%94-%D7%94%D7%A8%D7%90%D7%A9%D7%99%D7%AA">העכבר והבחירה הראשית</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%94%D7%94%D7%93%D7%91%D7%A7%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%A1%D7%95%D7%A3-%D7%A2%D7%A6%D7%9E%D7%95">ההדבקה של המסוף עצמו</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%94%D7%94%D7%92%D7%93%D7%A8%D7%94-%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%9C%D7%95%D7%97-%D7%94%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA">ההגדרה &quot;שימוש בלוח המערכת&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%A2%D7%9C-%D7%9E%D7%A1%D7%95%D7%A4%D7%99%D7%9D">הערות על מסופים</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%91%D7%9C%D7%99-%D7%9B%D7%9C%D7%99-%D7%9C%D7%95%D7%97-%D7%92%D7%96%D7%99%D7%A8%D7%99%D7%9D">בלי כלי לוח גזירים</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%91%D7%A9%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%97%D7%A7-%D7%93%D7%A8%D7%9A-ssh">בשרת מרוחק דרך ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D7%A4%D7%AA%D7%A8%D7%95%D7%9F-%D7%91%D7%A2%D7%99%D7%95%D7%AA">פתרון בעיות</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┘─</span><a class="label" href="#%D7%A9%D7%99%D7%A0%D7%95%D7%99-%D7%94%D7%9E%D7%A7%D7%A9%D7%99%D7%9D">שינוי המקשים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="settings.html">הגדרות</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="customizing.html">מקשים וצבעים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="user-menu.html">תפריט המשתמש ושיוכי קבצים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="plugins.html">תוספים</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">כלים</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="calculator.html">המחשבון</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="utilities.html">כלים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="game.html">המשחק</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="help.html">עזרה על העזרה</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┘─</span><span class="label">תוספים</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_dirsizes/index.html">גדלי תיקיות</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_encryption/index.html">הצפנה</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_api/index.html">לקוח API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_irc/index.html">לקוח IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_projects/index.html">פרויקטים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_processes/index.html">רשימת תהליכים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_services/index.html">שירותים</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="plugin_lsp/index.html">שרתי שפה</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="plugin_preview/index.html">תצוגה מקדימה מפוצלת</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="he" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">העתקה והדבקה ב-Navigator</h1>
+<article>
+<p>העתקה והדבקה בתוך תוכנת מסוף פשוטות פחות ממה שהן נראות. ל-Navigator אין חלון משלו, ולכן הוא אינו יכול לדבר
+ישירות עם לוח הגזירים של שולחן העבודה כמו שעורך גרפי יכול. יש לו שתי דרכים להגיע אליו:</p>
+<ul>
+<li><strong>כלי לוח גזירים קטן</strong> שמותקן במחשב שלכם (<code>xclip</code> או <code>xsel</code> ב-X11, ‏<code>wl-clipboard</code> ב-Wayland). Navigator מוסר
+את הטקסט לכלי, והכלי שם אותו בלוח הגזירים. זו הדרך האמינה.</li>
+<li><strong>המסוף שלכם.</strong> Navigator יכול לבקש מהמסוף לשים טקסט בלוח הגזירים, או לקרוא אותו בחזרה. יש מסופים שעושים זאת,
+יש ששואלים אתכם קודם, ויש שמתעלמים מהבקשה לגמרי.</li>
+</ul>
+<p>נוסף על כך, מסופים שומרים כמה מקשים לעצמם, כך שמקש שמעתיק במסוף אחד עלול לא להגיע ל-Navigator לעולם במסוף אחר.
+המדריך הזה מסביר מה עובד איפה, ואיך להגדיר את הדברים כך שהכול פשוט יעבוד.</p>
+<h2 id="התחלה-מהירה">התחלה מהירה<a class="anchor" href="#%D7%94%D7%AA%D7%97%D7%9C%D7%94-%D7%9E%D7%94%D7%99%D7%A8%D7%94" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>התקינו כלי לוח גזירים.</strong> בדקו באיזה סוג הפעלה של שולחן עבודה אתם עובדים:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>ואז התקינו את הכלי המתאים לו:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>הפעלה</th>
+<th>Debian, ‏Ubuntu, ‏Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> עובד טוב כמו <code>xclip</code>; צריך רק אחד מהם.</p>
+</li>
+<li>
+<p><strong>בעורך, השתמשו ב-Ctrl+C, ‏Ctrl+X ו-Ctrl+V.</strong> הם עובדים בכל מסוף שנבדק עד כה.</p>
+</li>
+<li>
+<p><strong>אם אתם משתמשים ב-Ghostty</strong>, הוסיפו את השורות האלה ל-<code>~/.config/ghostty/config</code> (או <code>config.ghostty</code>) והפעילו
+את Ghostty מחדש:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>זה כל מה שרוב האנשים צריכים. שאר המדריך הוא הפרטים שמאחורי זה. מריצים את Navigator בשרת דרך ssh? ראו
+<a href="#%D7%91%D7%A9%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%97%D7%A7-%D7%93%D7%A8%D7%9A-ssh">בשרת מרוחק דרך ssh</a>.</p>
+<h2 id="מקשים">מקשים<a class="anchor" href="#%D7%9E%D7%A7%D7%A9%D7%99%D7%9D" aria-hidden="true">§</a></h2>
+<p>המקשים תלויים במקום שבו אתם נמצאים ב-Navigator.</p>
+<h3 id="בעורך-f4">בעורך (F4)<a class="anchor" href="#%D7%91%D7%A2%D7%95%D7%A8%D7%9A-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>כדי</th>
+<th>לחצו</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>להעתיק</td>
+<td><strong>Ctrl+C</strong>, ‏Ctrl+Ins או Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>לגזור</td>
+<td><strong>Ctrl+X</strong>, ‏Shift+Del או Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>להדביק</td>
+<td><strong>Ctrl+V</strong>, ‏Shift+Ins או Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>למחוק את הבלוק המסומן בלי להעתיק אותו</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ארבעתם נמצאים גם בראש התפריט <strong>עורך</strong> (בשורת התפריטים כל עוד עורך פעיל).</p>
+<p>העתקה וגזירה פועלות על הבלוק המסומן. כדי לסמן בלוק, החזיקו Shift תוך כדי הזזת הסמן, או גררו עם העכבר.</p>
+<p>יש שלוש ערכות מקשים כי אין ערכה אחת שעובדת בכל מקום:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> הם המקשים המקוריים של DOS Navigator. יש מסופים ששומרים את Ctrl+Ins
+ו-Shift+Ins לעצמם (ראו <a href="#%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%A2%D7%9C-%D7%9E%D7%A1%D7%95%D7%A4%D7%99%D7%9D">הערות על מסופים</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> הם המקשים שכל תוכנה אחרת משתמשת בהם.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> הם ערכה רזרבית, למקרה שהמסוף או שולחן העבודה שלכם לוקחים את שתי
+האחרות.</li>
+</ul>
+<blockquote>
+<p><strong>מגיעים מ-DOS Navigator?</strong> העורך שלו השתמש ב-Ctrl+C, ‏Ctrl+X ו-Ctrl+V ל-Page Down, לסמן למטה ולמעבר בין הוספה
+לדריסה (מקשי WordStar). Navigator משתמש בהם ללוח הגזירים במקום. PgDn, ‏Down ו-Ins עדיין עושים את התפקידים האלה.
+גם שאר מקשי WordStar ‏(Ctrl+K…, ‏Ctrl+Q…, ‏Ctrl+E, ‏Ctrl+S וכן הלאה) אינם מוקצים כברירת מחדל; טענו את
+<code>keybindings_wordstar.ini</code> דרך אפשרויות &gt; תצורה &gt; קיצורי מקשים &gt; טען כדי לקבל אותם בחזרה, או את
+<code>keybindings_dn151.ini</code> כדי לקבל גם את Ctrl+C/X/V של DN.</p>
+</blockquote>
+<h3 id="בשורות-קלט-של-תיבות-דו-שיח-ובשורת-הפקודה">בשורות קלט של תיבות דו-שיח ובשורת הפקודה<a class="anchor" href="#%D7%91%D7%A9%D7%95%D7%A8%D7%95%D7%AA-%D7%A7%D7%9C%D7%98-%D7%A9%D7%9C-%D7%AA%D7%99%D7%91%D7%95%D7%AA-%D7%93%D7%95-%D7%A9%D7%99%D7%97-%D7%95%D7%91%D7%A9%D7%95%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%95%D7%93%D7%94" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>כדי</th>
+<th>לחצו</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>להעתיק</td>
+<td>Ctrl+Ins: מעתיק את הבחירה, או את כל השורה אם דבר אינו נבחר. Ctrl+C מעתיק בחירה.</td>
+</tr>
+<tr>
+<td>לגזור</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>להדביק</td>
+<td>Shift+Ins או Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>כדי לבחור טקסט בשורה, החזיקו Shift והזיזו את הסמן, או גררו עם העכבר.</p>
+<p>בשורת הפקודה שמתחת ללוחות, <strong>Ctrl+E ו-Ctrl+X הולכים אחורה וקדימה בהיסטוריית הפקודות</strong>, ולכן Ctrl+X אינו גוזר שם.</p>
+<h3 id="במסוף-ctrlo">במסוף (Ctrl+O)<a class="anchor" href="#%D7%91%D7%9E%D7%A1%D7%95%D7%A3-ctrlo" aria-hidden="true">§</a></h3>
+<p>בחרו טקסט בגרירה עם העכבר, או בלחיצה כפולה על מילה. ואז:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>כדי</th>
+<th>לחצו</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>להעתיק</td>
+<td>Ctrl+Ins, או Ctrl+C כשאין תוכנה שרצה</td>
+</tr>
+<tr>
+<td>להדביק</td>
+<td>מקש ההדבקה של המסוף שלכם (בדרך כלל Ctrl+Shift+V), או לחיצה אמצעית</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>כשתוכנה רצה במסוף, Ctrl+C הולך לתוכנה הזו (בדרך כלל כדי לעצור אותה), כצפוי. גם טקסט שמדביקים הולך לתוכנה שרצה.</p>
+<h3 id="דרכים-אחרות-להעתיק">דרכים אחרות להעתיק<a class="anchor" href="#%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%90%D7%97%D7%A8%D7%95%D7%AA-%D7%9C%D7%94%D7%A2%D7%AA%D7%99%D7%A7" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>מחשבון</strong>: הכפתור <em>העתק</em> (קלאסי) ו<em>מחשבון &gt; העתק</em> (בכל הפנים) שמים את התוצאה בלוח הגזירים.</li>
+<li><strong>לוכד המסך</strong> (Alt+Shift+Ins): הזיזו את האזור ושנו את גודלו בחצים וב-Shift+חצים, ואז לחצו Enter כדי להעתיק את
+החלק הזה של המסך כטקסט -- או גררו את האזור עם העכבר, והוא מועתק כשמשחררים. Esc או לחיצה ימנית יוצאים בלי להעתיק.</li>
+<li><strong>סכום עמודה</strong> (Alt+Ins בעורך, כשבלוקים אנכיים מופעלים): מחבר את המספרים שבעמודה המסומנת ושם את הסכום בלוח
+הגזירים.</li>
+</ul>
+<h2 id="העכבר-והבחירה-הראשית">העכבר והבחירה הראשית<a class="anchor" href="#%D7%94%D7%A2%D7%9B%D7%91%D7%A8-%D7%95%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%94-%D7%94%D7%A8%D7%90%D7%A9%D7%99%D7%AA" aria-hidden="true">§</a></h2>
+<p>בלינוקס יש בעצם שני לוחות גזירים:</p>
+<ul>
+<li><strong>לוח הגזירים</strong>, שמתמלא בהעתקה ונקרא בהדבקה;</li>
+<li><strong>הבחירה הראשית</strong> (primary selection), שמתמלאת פשוט בבחירת טקסט ומודבקת בלחצן האמצעי של העכבר.</li>
+</ul>
+<p>Navigator הולך לפי אותה מוסכמה. כשגוררים מעל טקסט בעורך, במסוף או בשורת קלט, הוא הופך לבחירה הראשית, ו<strong>לחיצה
+אמצעית</strong> מדביקה את הבחירה הראשית. <strong>לחיצה כפולה</strong> בוחרת מילה.</p>
+<p>מכיוון ש-Navigator משתמש בעכבר בעצמו, הבחירה בעכבר של המסוף עצמו אינה בהישג יד כל עוד Navigator רץ. כדי להשתמש
+בה בכל זאת (כדי לבחור טקסט בדרך של המסוף, או להגיע לתפריט הלחיצה הימנית שלו), <strong>החזיקו Shift</strong> בזמן הגרירה או
+הלחיצה. זה עובד ברוב המסופים.</p>
+<h2 id="ההדבקה-של-המסוף-עצמו">ההדבקה של המסוף עצמו<a class="anchor" href="#%D7%94%D7%94%D7%93%D7%91%D7%A7%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%A1%D7%95%D7%A3-%D7%A2%D7%A6%D7%9E%D7%95" aria-hidden="true">§</a></h2>
+<p>למסוף שלכם יש מקש הדבקה משלו, בדרך כלל <strong>Ctrl+Shift+V</strong>, ופריט Paste בתפריט שלו. את ההדבקה הזו עושה המסוף: הוא
+מקליד את לוח הגזירים של שולחן העבודה לתוך Navigator כאילו הקלדתם אותו. זה עובד בלי קשר להגדרות של Navigator ובין
+שכלי לוח גזירים מותקן ובין שלא.</p>
+<p>זו הסיבה שהדבקה של טקסט שהועתק בתוכנה אחרת יכולה לעבוד מצוין בזמן שהעתקה <em>מתוך</em> Navigator לא עובדת: הכיוון הראשון
+הוא התפקיד של המסוף, השני של Navigator.</p>
+<h2 id="ההגדרה-שימוש-בלוח-המערכת">ההגדרה &quot;שימוש בלוח המערכת&quot;<a class="anchor" href="#%D7%94%D7%94%D7%92%D7%93%D7%A8%D7%94-%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%9C%D7%95%D7%97-%D7%94%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA" aria-hidden="true">§</a></h2>
+<p><strong>אפשרויות &gt; תצורה &gt; הגדרות מערכת &gt; שימוש בלוח המערכת</strong></p>
+<ul>
+<li><strong>מופעל</strong> (ברירת המחדל): העתקה שמה טקסט בלוח הגזירים של שולחן העבודה, כך שתוכנות אחרות יכולות להדביק אותו,
+והדבקה קוראת את לוח הגזירים של שולחן העבודה.</li>
+<li><strong>כבוי</strong>: Navigator מחזיק לוח גזירים פרטי משלו, כמו ש-DOS Navigator עשה. שום דבר שמעתיקים אינו יוצא מ-Navigator.
+ההדבקה של המסוף עצמו (Ctrl+Shift+V) עדיין מכניסה את מה שיש בלוח הגזירים של שולחן העבודה.</li>
+</ul>
+<p>Navigator תמיד שומר עותק משלו של הדבר האחרון שהעתקתם, לא משנה איך ההגדרה הזו קבועה.</p>
+<h2 id="הערות-על-מסופים">הערות על מסופים<a class="anchor" href="#%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%A2%D7%9C-%D7%9E%D7%A1%D7%95%D7%A4%D7%99%D7%9D" aria-hidden="true">§</a></h2>
+<p>יש מסופים ששומרים מקשים לעצמם עוד לפני ש-Navigator רואה אותם, והם נבדלים בשאלה אם הם מרשים לתוכנה להשתמש בלוח
+הגזירים.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>מסוף</th>
+<th>לוקח לעצמו</th>
+<th>מרשה ל-Navigator להשתמש בלוח הגזירים</th>
+<th>מה לעשות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, ‏Shift+Ins, ‏Shift+PgUp/PgDn/Home/End</td>
+<td>העתקה: כן. הדבקה: שואל אתכם קודם</td>
+<td>בטלו את הקצאת המקשים (להלן)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, ‏GNOME Terminal, ‏Tilix</strong></td>
+<td>Ctrl+Ins, ‏Shift+Ins (אי אפשר לשנות)</td>
+<td>לא</td>
+<td>התקינו כלי לוח גזירים; השתמשו ב-Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm ומסופים אחרים של JetBrains</strong></td>
+<td>–</td>
+<td>לא</td>
+<td>התקינו כלי לוח גזירים</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>כברירת מחדל Ghostty משתמש ב-<strong>Ctrl+Ins</strong> כדי להעתיק את הבחירה שלו וב-<strong>Shift+Ins</strong> כדי להדביק את הבחירה הראשית,
+כך שהמקשים האלה לעולם אינם מגיעים ל-Navigator. הוא גם משתמש ב-Shift+PgUp, ‏Shift+PgDn, ‏Shift+Home ו-Shift+End
+לגלילה, שהעורך צריך לסימון טקסט. הוסיפו את זה לקובץ התצורה של Ghostty והפעילו את Ghostty מחדש (סגרו כל חלון;
+לשונית חדשה אינה מספיקה):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>עדיין אפשר להעתיק ולהדביק ב-Ghostty עצמו עם Ctrl+Shift+C ו-Ctrl+Shift+V.</p>
+<p>Ghostty מבקש רשות לפני שתוכנה רשאית <em>לקרוא</em> את לוח הגזירים. אם אין לכם כלי לוח גזירים מותקן, Navigator אינו מחכה
+לתשובה שלכם ומדביק במקום את העותק האחרון שלו. כדי לתת ל-Navigator לקרוא את לוח הגזירים בלי לשאול, הוסיפו:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>כדי לראות אילו מקשים Ghostty מקצה, הריצו <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, ‏GNOME Terminal, ‏Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>כל המסופים האלה בנויים על אותה ספרייה (VTE), שמטפלת בעצמה ב-<strong>Ctrl+Ins</strong> (העתקה) וב-<strong>Shift+Ins</strong> (הדבקת הבחירה
+הראשית). אין הגדרה שמחזירה את המקשים האלה, ולכן השתמשו במקומם ב-<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (או
+Ctrl+Alt+C / X / V).</p>
+<p>הם גם מתעלמים מבקשות של תוכנה להשתמש בלוח הגזירים, ולכן <strong>נדרש כלי לוח גזירים</strong> כדי להעתיק מתוך Navigator.</p>
+<p>ב-<strong>xfce4-terminal</strong>, פתחו גם את <em>Edit &gt; Preferences &gt; Advanced</em> והפעילו את <strong>Disable all menu access keys</strong>
+ואת <strong>Disable menu shortcut key</strong>. אחרת המסוף פותח את התפריטים שלו ב-Alt+E, ‏Alt+F, ‏Alt+V, ‏Alt+T, ‏Alt+B, ‏Alt+H
+ו-F10, ש-Navigator משתמש בהם. אין לזה קשר ללוח הגזירים, אבל זה הדבר הבא שתיתקלו בו.</p>
+<h3 id="pycharm-וסביבות-פיתוח-אחרות-של-jetbrains">PyCharm וסביבות פיתוח אחרות של JetBrains<a class="anchor" href="#pycharm-%D7%95%D7%A1%D7%91%D7%99%D7%91%D7%95%D7%AA-%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%90%D7%97%D7%A8%D7%95%D7%AA-%D7%A9%D7%9C-jetbrains" aria-hidden="true">§</a></h3>
+<p>המסוף המובנה מתעלם מבקשות של תוכנה להשתמש בלוח הגזירים, ולכן התקינו כלי לוח גזירים. כש<em>שימוש בלוח המערכת</em> כבוי,
+העתקה והדבקה בתוך Navigator עובדות גם בלעדיו.</p>
+<h2 id="בלי-כלי-לוח-גזירים">בלי כלי לוח גזירים<a class="anchor" href="#%D7%91%D7%9C%D7%99-%D7%9B%D7%9C%D7%99-%D7%9C%D7%95%D7%97-%D7%92%D7%96%D7%99%D7%A8%D7%99%D7%9D" aria-hidden="true">§</a></h2>
+<p>Navigator עדיין עובד בלי כלי לוח גזירים מותקן:</p>
+<ul>
+<li>העתקה והדבקה <strong>בתוך Navigator</strong> עובדות. כשאי אפשר לקרוא את לוח הגזירים של שולחן העבודה, Navigator מדביק את
+העותק האחרון שלו. בפעם הראשונה שזה קורה, הודעה מציעה להתקין כלי לוח גזירים.</li>
+<li>העתקה <strong>מתוך Navigator</strong> לתוכנות אחרות עובדת רק אם המסוף שלכם מקבל את הבקשה (Ghostty כן; xfce4-terminal,
+‏GNOME Terminal ו-PyCharm לא).</li>
+<li>הדבקה <strong>לתוך Navigator</strong> מתוכנות אחרות תמיד עובדת עם מקש ההדבקה של המסוף עצמו (Ctrl+Shift+V).</li>
+</ul>
+<p>המלכודת היא שההדבקה של Navigator עלולה אז להדביק את מה <em>שהעתקתם לאחרונה ב-Navigator</em>, ולא את מה שהעתקתם מאז
+בתוכנה אחרת.</p>
+<h2 id="בשרת-מרוחק-דרך-ssh">בשרת מרוחק דרך ssh<a class="anchor" href="#%D7%91%D7%A9%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%97%D7%A7-%D7%93%D7%A8%D7%9A-ssh" aria-hidden="true">§</a></h2>
+<p>כשמריצים את Navigator במחשב אחר דרך ssh, Navigator רץ <em>שם</em>, אבל לוח הגזירים שאתם רוצים נמצא במחשב <em>שלכם</em>. כלי לוח
+גזירים בשרת אינו יכול לעזור לבדו: לשרת אין שולחן עבודה, ולכן ל-<code>xclip</code> שם אין לאן לשים את הטקסט. יש שלוש דרכים
+לגשר על הפער, ואפשר להשתמש ביותר מאחת.</p>
+<p><strong>העתקה והדבקה בתוך Navigator תמיד עובדות</strong>, לא משנה מה הגדרתם. כשאי אפשר להגיע ללוח הגזירים שבמחשב שלכם,
+Navigator מדביק את העותק האחרון שלו.</p>
+<h3 id="הדבקה-פנימה-מקש-ההדבקה-של-המסוף">הדבקה פנימה: מקש ההדבקה של המסוף<a class="anchor" href="#%D7%94%D7%93%D7%91%D7%A7%D7%94-%D7%A4%D7%A0%D7%99%D7%9E%D7%94-%D7%9E%D7%A7%D7%A9-%D7%94%D7%94%D7%93%D7%91%D7%A7%D7%94-%D7%A9%D7%9C-%D7%94%D7%9E%D7%A1%D7%95%D7%A3" aria-hidden="true">§</a></h3>
+<p>ההדבקה של המסוף עצמו (בדרך כלל <strong>Ctrl+Shift+V</strong>, או התפריט שלו) מקלידה את לוח הגזירים המקומי שלכם לתוך הפעלת
+ה-ssh. היא אינה דורשת שום הגדרה והיא הדרך המהירה ביותר להכניס טקסט מהמחשב שלכם, כי שום דבר אינו צריך לנסוע חזרה
+כדי להביא אותו. מקשי ההדבקה של Navigator עצמו נחוצים רק לטקסט שהעתקתם בתוך Navigator.</p>
+<h3 id="העתקה-החוצה-המסוף-שלכם-osc-52">העתקה החוצה: המסוף שלכם (OSC 52)<a class="anchor" href="#%D7%94%D7%A2%D7%AA%D7%A7%D7%94-%D7%94%D7%97%D7%95%D7%A6%D7%94-%D7%94%D7%9E%D7%A1%D7%95%D7%A3-%D7%A9%D7%9C%D7%9B%D7%9D-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator מבקש מהמסוף המקומי שלכם לשים טקסט שהועתק בלוח הגזירים שלכם, בעזרת תכונת מסוף שנקראת OSC 52. הבקשה
+נוסעת בחיבור ה-ssh כמו כל פלט אחר, ולכן היא אינה צריכה דבר בשרת. האם זה עובד תלוי במסוף ה<strong>מקומי</strong> שלכם:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>מסוף</th>
+<th>העתקה החוצה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, ‏WezTerm, ‏foot</td>
+<td>עובד</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>עובד (<code>clipboard_control</code> חייב להרשות <code>write-clipboard</code>, כמו שהוא עושה כברירת מחדל)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>עובד (<code>osc52</code> ב-<code>[terminal]</code> אסור שיהיה <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, ‏GNOME Terminal, ‏Tilix</td>
+<td>לא נתמך; השתמשו בהעברת X11 (להלן)</td>
+</tr>
+<tr>
+<td>PyCharm ומסופים אחרים של JetBrains</td>
+<td>לא נתמך</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>כדי לבדוק את המסוף שלכם בלי Navigator, הריצו את זה בשרת ואז הדביקו במחשב שלכם:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>אם <code>hello</code> מגיע, גם העתקה מתוך Navigator עובדת. אם לא, המסוף שלכם מתעלם מ-OSC 52.</p>
+<p>OSC 52 יכול גם <em>לקרוא</em> את לוח הגזירים, אבל רוב המסופים מסרבים או שואלים אתכם קודם, ולכן להדבקה פנימה השתמשו במקש
+ההדבקה של המסוף.</p>
+<h3 id="לשני-הכיוונים-העברת-x11">לשני הכיוונים: העברת X11<a class="anchor" href="#%D7%9C%D7%A9%D7%A0%D7%99-%D7%94%D7%9B%D7%99%D7%95%D7%95%D7%A0%D7%99%D7%9D-%D7%94%D7%A2%D7%91%D7%A8%D7%AA-x11" aria-hidden="true">§</a></h3>
+<p>ssh יכול להעביר חיבורי X11 מהשרת בחזרה למחשב שלכם. השרת מקבל אז <code>DISPLAY</code> שמוביל לשולחן העבודה שלכם, וכלי לוח
+הגזירים של Navigator בשרת מגיע ללוח הגזירים <strong>שלכם</strong>, להעתקה ולהדבקה, לא משנה מה המסוף שלכם תומך.</p>
+<p>צריך:</p>
+<ul>
+<li><strong>במחשב שלכם</strong>: שרת X. לכל שולחן עבודה של X11 יש אחד; ב-Wayland, ‏XWayland עושה את העבודה ומשתף את לוח הגזירים
+עם תוכנות Wayland.</li>
+<li><strong>בשרת</strong>: <code>xclip</code> (או <code>xsel</code>) ו-<code>xauth</code> (<code>sudo apt install xclip xauth</code>, או <code>sudo dnf install xclip xorg-x11-xauth</code>), ו-<code>X11Forwarding yes</code> ב-<code>/etc/ssh/sshd_config</code>, שרוב ההפצות כבר קובעות. בדקו עם
+<code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>ואז התחברו עם <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>בפעם הראשונה ייתכן שתראו <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. זה לא מזיק: <code>xauth</code> יוצר
+את הקובץ וההודעה לא חוזרת. כדי לבדוק שזה עובד:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>הפעילו את Navigator מאותה הפעלה, כש<em>שימוש בלוח המערכת</em> מופעל. כדי להעביר X11 בכל פעם שמתחברים לשרת הזה, הוסיפו את
+זה ל-<code>~/.ssh/config</code> במחשב שלכם:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>דברים שכדאי לדעת:</p>
+<ul>
+<li><strong>אבטחה.</strong> <code>-Y</code> נותן לשרת אמון בהפעלת ה-X שלכם: תוכנה בו, או כל מי שיש לו root שם, יכולים לקרוא את ההקשות, המסך
+ולוח הגזירים שלכם כל עוד אתם מחוברים. השתמשו בזה רק עם שרתים שאתם סומכים עליהם. <code>-X</code> הפשוט מגביל את השרת, אבל
+ההגבלה עלולה גם למנוע מ-<code>xclip</code> לקרוא את לוח הגזירים שלכם, כך שייתכן שהדבקה לא תעבוד.</li>
+<li><strong>להדבקה יש השהיה קצרה.</strong> כל הדבקה של Navigator מפעילה את <code>xclip</code> בשרת, שמביא את לוח הגזירים שלכם דרך הרשת. כמה
+מאות אלפיות שנייה הן דבר רגיל דרך האינטרנט. מקש ההדבקה של המסוף שלכם חוסך את הנסיעה הלוך ושוב. אם ההבאה לוקחת
+יותר משתי שניות, Navigator מוותר ומדביק את העותק האחרון שלו.</li>
+<li><strong>עותק עלול להיעלם כשמתנתקים.</strong> <code>xclip</code> ממשיך להגיש את הטקסט שהועתק מהשרת, ולכן הדביקו אותו במקום כלשהו במחשב
+שלכם לפני שאתם מתנתקים אם תצטרכו אותו אחר כך.</li>
+</ul>
+<h3 id="בתוך-tmux-או-screen">בתוך tmux או screen<a class="anchor" href="#%D7%91%D7%AA%D7%95%D7%9A-tmux-%D7%90%D7%95-screen" aria-hidden="true">§</a></h3>
+<p>בתוך <strong>tmux</strong>, תנו ל-tmux להעביר את בקשות ההעתקה של OSC 52 למסוף שלכם בהוספת זה ל-<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>העברת X11 עובדת ב-tmux כל עוד הפעלת ה-tmux התחילה מהפעלת ssh עם העברה. הפעלה שנוצרה קודם, או שחוברה מחדש מחיבור
+חדש, שומרת על ה-<code>DISPLAY</code> הישן. הריצו שם <code>export DISPLAY=...</code> עם הערך החדש, או הפעילו את Navigator בחלון tmux חדש.</p>
+<p>אם מסוף מדפיס זבל כשמעתיקים, אפשר לכבות את הדרך דרך המסוף בהפעלת Navigator עם <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="פתרון-בעיות">פתרון בעיות<a class="anchor" href="#%D7%A4%D7%AA%D7%A8%D7%95%D7%9F-%D7%91%D7%A2%D7%99%D7%95%D7%AA" aria-hidden="true">§</a></h2>
+<p><strong>העתקה לא עושה כלום, או שהטקסט לא מגיע לתוכנות אחרות.</strong>
+אין כלי לוח גזירים מותקן, והמסוף שלכם מתעלם מהבקשה של Navigator. התקינו <code>xclip</code> או <code>wl-clipboard</code>
+(ראו <a href="#%D7%94%D7%AA%D7%97%D7%9C%D7%94-%D7%9E%D7%94%D7%99%D7%A8%D7%94">התחלה מהירה</a>).</p>
+<p><strong>הדבקה מדביקה טקסט ישן, לא את מה שהעתקתי עכשיו בתוכנה אחרת.</strong>
+Navigator לא הצליח לקרוא את לוח הגזירים של שולחן העבודה והשתמש בעותק האחרון שלו. התקינו כלי לוח גזירים. ב-Ghostty
+אפשר גם לקבוע <code>clipboard-read = allow</code>. עד אז, השתמשו במקש ההדבקה של המסוף שלכם (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins מדביק משהו שונה מ-Ctrl+V.</strong>
+המסוף שלכם תפס את Shift+Ins והדביק את <em>הבחירה הראשית</em> (הטקסט האחרון שסימנתם במקום כלשהו) במקום את לוח הגזירים.
+ב-Ghostty, בטלו את ההקצאה שלו כמו שמוצג למעלה. ב-xfce4-terminal וב-GNOME Terminal, השתמשו ב-Ctrl+V.</p>
+<p><strong>מקש לא עושה שום דבר.</strong>
+המסוף או שולחן העבודה שלכם כנראה שומרים את המקש הזה. מתוך עותק של קוד המקור של Navigator אפשר לראות מה באמת מגיע:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>לחצו על המקש. אם שום דבר לא מודפס, המסוף שמר אותו. לחצו <code>q</code> פעמיים כדי לצאת. השתמשו במקש אחר מאלה שמופיעים
+למעלה, או הקצו מקש משלכם (הסעיף הבא).</p>
+<p><strong>דרך ssh, טקסט שהועתק לא מגיע למחשב שלי לעולם.</strong>
+לשרת אין שולחן עבודה, והמסוף המקומי שלכם מתעלם מ-OSC 52. השתמשו בהעברת X11 (<code>ssh -Y</code>), או במסוף שתומך ב-OSC 52;
+ראו <a href="#%D7%91%D7%A9%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%97%D7%A7-%D7%93%D7%A8%D7%9A-ssh">בשרת מרוחק דרך ssh</a>.</p>
+<p><strong>דרך ssh, הדבקה לוקחת רגע.</strong>
+עם העברת X11, כל הדבקה מביאה את לוח הגזירים שלכם דרך הרשת. השתמשו במקש ההדבקה של המסוף שלכם (Ctrl+Shift+V) לטקסט
+מהמחשב שלכם; הוא אינו צריך את הנסיעה הלוך ושוב.</p>
+<p><strong>זה עובד במסוף אחד ולא באחר.</strong>
+זה צפוי. בדקו את המסוף הזה ב<a href="#%D7%94%D7%A2%D7%A8%D7%95%D7%AA-%D7%A2%D7%9C-%D7%9E%D7%A1%D7%95%D7%A4%D7%99%D7%9D">הערות על מסופים</a>.</p>
+<h2 id="שינוי-המקשים">שינוי המקשים<a class="anchor" href="#%D7%A9%D7%99%D7%A0%D7%95%D7%99-%D7%94%D7%9E%D7%A7%D7%A9%D7%99%D7%9D" aria-hidden="true">§</a></h2>
+<p>כל מקש אפשר לשנות ב-<strong>אפשרויות &gt; תצורה &gt; קיצורי מקשים</strong>, או ב-<code>~/.config/navigator/keybindings.ini</code>. לפקודה יכולים
+להיות כמה מקשים, מופרדים בפסיקים:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>מקש יכול להשתייך רק לפקודה אחת באותו מקום. כדי לתת את Ctrl+C למשהו אחר בעורך, הסירו אותו קודם מ-<code>clipboard_copy</code>.</p>
+<p>Navigator כותב את הקובץ עם כל ברירות המחדל שלו בהפעלה הראשונה, ושומר את מה שכתוב בו. אם הקובץ שלכם ישן יותר
+משינוי בברירות המחדל, הוא שומר את המקשים הישנים שלכם. בחרו את הפקודה בתיבת קיצורי המקשים ולחצו <strong>מקורי</strong> כדי לקבל
+את החדשים.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>עזרה</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>התקנה</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>הקודם</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>הבא</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/he/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>קוד מקור</a>
+</footer>
+</body>
+</html>

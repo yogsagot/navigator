@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プラグイン - Navigator</title>
+<meta name="description" content="プラグインとは、Navigator の作者以外の人が書いたコードで、Navigator が起動するときに読み込まれます。プラグインは コマンド、メニュー項目、ウィンドウ、設定、パネルの列、接続、アーカイブ形式を追加したり、操作を拒んだりできます (たとえば、特定のファイルが削除されないようにするプラグインもあります)。プラグインは DOS Navigator にはなかったものです。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">プラグイン</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">目</span>次</a>
+    <a href="../install/index.html"><span class="hot">イ</span>ンストール</a>
+    <a href="../dev/guides/ja/index.html"><span class="hot">ガ</span>イド</a>
+    <a href="../dev/reference/index.html"><span class="hot">リ</span>ファレンス</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">言</span>語</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="plugins.html" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/plugins.html" lang="da">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">フ</span>ォント</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> システムの等幅フォント</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目次</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目次">
+    <div class="frame">
+      <p class="caption">目次</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator ヘルプ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルとディレクトリ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">パネル</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">ファイル操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">アーカイブ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">ディレクトリツリー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">ディスク以外の場所</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root としての作業</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">接続</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">ブックマーク</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ファイルを見る、変える</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">ビューア</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">エディタ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">マクロ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator を使う</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">コマンドラインとコンソール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator の起動</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">ウィンドウ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">ダイアログボックス</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">コピーと貼り付け</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">キーと色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">ユーザーメニューとファイルの関連付け</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">プラグイン</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%AB%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B%E5%A0%B4%E6%89%80">プラグインがメニューに追加する場所</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigator-%E8%87%AA%E8%BA%AB%E3%81%AE%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3">Navigator 自身のプラグイン</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9">プラグインのボックス</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D">プラグインが失敗したとき</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E7%9B%AE%E9%8C%B2">目録</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%B0%8E%E5%85%A5">ファイルからの導入</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89">コマンドラインから</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E7%BD%AE%E3%81%8D%E5%A0%B4%E6%89%80">プラグインの置き場所</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ツール</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">電卓</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">ツール</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">ゲーム</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">ヘルプの使い方</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">プラグイン</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC クライアント</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">サービス</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">ディレクトリサイズ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">プロジェクト</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">プロセス一覧</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">分割プレビュー</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">暗号化</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_lsp/index.html">言語サーバー</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ja" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">プラグイン</h1>
+<article>
+<p>プラグインとは、Navigator の作者以外の人が書いたコードで、Navigator が起動するときに読み込まれます。プラグインは
+コマンド、メニュー項目、ウィンドウ、設定、パネルの列、接続、アーカイブ形式を追加したり、操作を拒んだりできます
+(たとえば、特定のファイルが削除されないようにするプラグインもあります)。プラグインは DOS Navigator にはなかったものです。</p>
+<p><strong>プラグインはあなたの権限で動きます</strong>: あなたが読み書きできるものは何でも読み、変更できます。プラグインは、誰かが
+中身を読んだプラグインが載っている目録から、または信頼できる人から導入してください。</p>
+<p>プラグインへの変更はすべて、Navigator が次に起動したときに有効になります。Navigator は動作中にプラグインを読み込んだり
+外したりすることはありません。</p>
+<h2 id="プラグインがメニューに追加する場所">プラグインがメニューに追加する場所<a class="anchor" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%AB%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B%E5%A0%B4%E6%89%80" aria-hidden="true">§</a></h2>
+<p>プラグインが Navigator のメニューを長くすることはありません。ゲームは <code>≡ &gt; ゲーム</code> にあり、ゲームのプラグインを導入すると
+これが <em>ゲーム</em> の代わりになり、Navigator 自身のゲームが先頭に来ます。プラグインがほかのメニューに追加するものは、その
+メニューの <em>プラグイン</em> サブメニュー (<code>ツール &gt; プラグイン</code>、<code>ディスク &gt; プラグイン</code>) に入ります。右クリックメニューに追加
+するものも同じく、そのメニューの <em>プラグイン</em> サブメニューに入ります。どちらも、何かのプラグインが項目を入れたときだけ
+表示されます。</p>
+<p>もとは Navigator の一部で、のちに <a href="#navigator-%E8%87%AA%E8%BA%AB%E3%81%AE%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3">Navigator 自身のプラグイン</a> になった機能は、元の場所に
+残っています: <em>ファイル &gt; プロジェクト</em>、<em>ファイル &gt; エンコード &gt; 暗号化</em>、<em>エディタ &gt; オプション &gt; 分割プレビュー</em>、<em>エディタ &gt; 言語サーバー</em>、<em>ディスク &gt; ディレクトリサイズ</em>、そして
+<em>ツール &gt; リンク</em> と <em>ツール &gt; リモートシェル</em> の項目です。</p>
+<h2 id="navigator-自身のプラグイン">Navigator 自身のプラグイン<a class="anchor" href="#navigator-%E8%87%AA%E8%BA%AB%E3%81%AE%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3" aria-hidden="true">§</a></h2>
+<p>これらのプラグインも Navigator の作者が書いていますが、Navigator のパッケージには含まれていません。<a href="#%E7%9B%AE%E9%8C%B2">目録</a> から、
+または <code>nav plugin install ID</code> で導入してください。導入すると、そのマニュアルがヘルプの目次の最後の <em>プラグイン</em> の下に
+並びます。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>プラグイン</th>
+<th>追加するもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP と FTPS のサーバー、Windows と Samba の共有、Amazon S3 とその互換ストレージ、rclone が持つすべてのリモート</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Docker と Podman のコンテナ、adb 経由の Android デバイス、Kubernetes のポッド</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText、PDF、EPUB、Word、OpenDocument などを <kbd>F3</kbd> でページとして表示</td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>ファイル &gt; エンコード &gt; 暗号化</em>、GnuPG または age で</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>ディスク &gt; ディレクトリサイズ</em>: ディレクトリの下で何が場所を取っているか</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>エディタ &gt; オプション &gt; 分割プレビュー</em>: Markdown や HTML のテキストを、整形した表示と並べて表示します</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>エディタ &gt; 言語サーバー</em>: lsp.ini が指定する言語サーバーでテキストを開く</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>ツール &gt; プラグイン &gt; API クライアント</em>: Bruno と同じ形で保存される HTTP リクエスト、環境と履歴つき。Postman、OpenAPI、cURL のインポート</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>ツール &gt; プラグイン &gt; IRC クライアント</em>: mIRC と同じように話す IRC。チャンネルと個人会話ごとのタブ、ログと DCC によるファイル転送つき</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>ファイル &gt; プロジェクト</em>: エディタの横にフォルダのツリー、そのファイルをタブで</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>プロセス一覧とシステムモニター、システムのサービス</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>git のログ、コミット、ブランチ、git、Mercurial、Subversion、Jujutsu の状態文字</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>そのほかは目録に載っています: バックアップ、スナップショット、保管庫、タグ、写真、音楽、PDF ツール、音楽プレーヤー、
+cron ジョブ、Web 共有、アシスタント、そしてゲームです。</p>
+<h2 id="プラグインのボックス">プラグインのボックス<a class="anchor" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9" aria-hidden="true">§</a></h2>
+<p><code>設定 &gt; プラグイン</code> は、すべてのプラグインをバージョンと状態とともに一覧にします:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>状態</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>実行中</td>
+<td>読み込まれて動いている</td>
+</tr>
+<tr>
+<td>オフ</td>
+<td>無効。Navigator は読み込まない</td>
+</tr>
+<tr>
+<td>失敗しました</td>
+<td>読み込みか開始の途中でエラーを出し、外された。一覧の下の行にまず理由が示され、<a href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D"><code>理由</code></a> で報告全体が見られる</td>
+</tr>
+<tr>
+<td>この Navigator 非対応</td>
+<td>別のバージョンの Navigator 用、またはそのプラグインインターフェースの別のバージョン用に書かれていて、読み込まれない</td>
+</tr>
+<tr>
+<td>再起動後にオン、再起動後にオフ、再起動後に削除、再起動後に <em>バージョン</em></td>
+<td>Navigator が次に起動するのを待っている変更</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>一覧の下の行は、カーソルのあるプラグインについてのものです: 失敗したか外されたなら、まずその理由、次に説明、カテゴリと
+タグ、そしてどこから来たか: Navigator が導入したもの、pip で導入したもの、または <code>navigator.ini</code> の横の <code>plugins/</code> に
+あるディレクトリです。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>ボタン</th>
+<th>働き</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有効化、無効化</td>
+<td>次の起動からプラグインをオンまたはオフにする。<code>navigator.ini</code> の <code>[plugins]</code> に書かれる</td>
+</tr>
+<tr>
+<td>削除</td>
+<td>Navigator が導入したプラグインを削除し、その設定、データベースの中のテーブル、ファイルも削除するかを尋ねる。pip で導入したプラグインは pip で、<code>plugins/</code> にあるものはそのディレクトリを消して削除する</td>
+</tr>
+<tr>
+<td>導入</td>
+<td>ファイルまたはアドレスからプラグインを導入する (下を参照)</td>
+</tr>
+<tr>
+<td>目録</td>
+<td><a href="#%E7%9B%AE%E9%8C%B2">目録</a> を開く</td>
+</tr>
+<tr>
+<td>設定</td>
+<td>動作中のプラグインに <code>設定 &gt; 設定</code> のページがあれば、それを開く</td>
+</tr>
+<tr>
+<td>理由</td>
+<td>失敗したか外されたプラグインについて、<a href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D">その理由</a> を全部見せる</td>
+</tr>
+<tr>
+<td>再起動</td>
+<td>デスクトップのウィンドウを残したまま Navigator を起動し直し、変更を有効にする。保存していないテキストやバックグラウンドの作業については、終了するときと同じように尋ねる</td>
+</tr>
+<tr>
+<td>閉じる</td>
+<td>ボックスを閉じる。ボタンでしたことは残る</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="プラグインが失敗したとき">プラグインが失敗したとき<a class="anchor" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%8C%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D" aria-hidden="true">§</a></h2>
+<p><code>理由</code> は、プラグインが失敗した理由と、その下に、プラグインが読み込み、登録、開始の途中でエラーを出したときに Navigator
+が (データベースの横の) <code>errors.log</code> に書いた報告を表示するボックスを開きます: エラーと、それが起きたコードの行で、最後の
+行がエラーそのものです。<code>コピー</code> は理由と報告をクリップボードに入れるので、プラグインの保守担当者に送れます。プラグインの
+コードが一行も動く前に外されたもの (その <code>plugin.toml</code> が読めなかった、または別の Navigator 用だった) には報告がありません:
+理由がすべてです。</p>
+<p>よくある理由:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>理由</th>
+<th>どうするか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>プラグインが、導入されていないライブラリを必要としている。必要なものも導入する目録から導入し直すか、そのライブラリを導入する</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>エントリポイントが、Python の見つけられないパッケージを指している: pip で削除したが完全には消えていないプラグイン。pip で導入し直すか削除する</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>二つのプラグインが同じ ID を持っている。先に見つかったほうが読み込まれ、もう一方は外される</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="目録">目録<a class="anchor" href="#%E7%9B%AE%E9%8C%B2" aria-hidden="true">§</a></h2>
+<p><code>目録</code> はプラグインインデックス、つまり Navigator の保守担当者が中身を読んだプラグインの一覧を読み込み、画面の許す
+かぎり大きな格子に表示します。<code>検索</code> に入力すると (あるいは格子の中でそのまま入力すると)、名前、説明、タグに入力した
+語がすべて含まれるプラグインだけが残ります。<code>カテゴリ</code> は一つの種類のものだけを残します: ファイルとドライブ、ビューアーと
+文書、開発、システム、マルチメディア、生産性、AI、ゲーム、またはそのすべてです。各行には次のものが表示されます:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>列</th>
+<th>表示するもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>状態</td>
+<td><em>導入済み</em>、<em>更新</em> (あなたのものより新しいリリースが出ている)、<em>利用不可</em> (この Navigator、Python、コンピューターに合うリリースがない)、または空: 導入されていない</td>
+</tr>
+<tr>
+<td>プラグイン、名前</td>
+<td>プラグインの ID と名前</td>
+</tr>
+<tr>
+<td>カテゴリ</td>
+<td>どんな種類のプラグインか (画面が十分に広いとき。そうでなければ格子の下に表示される)</td>
+</tr>
+<tr>
+<td>最新</td>
+<td>この Navigator、Python、コンピューターに合う最も新しいリリース</td>
+</tr>
+<tr>
+<td>導入済み</td>
+<td>あなたが持っているバージョン (あれば)</td>
+</tr>
+<tr>
+<td>説明</td>
+<td>何をするか (画面が十分に広いとき。そうでなければ格子の下に表示される)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>導入済みのプラグインは一覧の強調色で、更新は太字で、利用できないものは薄く描かれます。列の見出しをクリックするとその列で
+並べ替え、もう一度クリックすると逆順になります。格子の上の行は、一覧にあるプラグインの数、そのうち導入済みの数、更新の
+あるものの数を数えます。格子の下には、カーソルのあるプラグインの説明、カテゴリとタグ、そしてそのうち何が導入されているか
+が表示されます。</p>
+<p>その横のボタンは、何をするかを示します: <code>導入</code> は合う最新のリリースを導入し、<code>更新</code> はあなたのバージョンをそれで置き換え、
+最新を持っているときは <code>導入済み</code> と表示されて (何もしません)。行をダブルクリックするか、その上で Enter を押しても同じ
+です。目録は開いたままで、その行が <em>導入済み</em> に変わるので、次のプラグインに進めます。上にある <code>すべて更新</code> は、更新の
+あるすべてのプラグインを、進行状況バーのもとで一つずつ更新します。<code>取消</code> は導入中のプラグインが終わったところで止まり、
+失敗したプラグインは最後に示され、残りはそのまま更新されます。導入したものは Navigator の次の起動から動きます: 目録を
+閉じるとプラグインのボックスに戻り、そこで <code>再起動</code> がそれを行います。</p>
+<p>各プラグインと、それが必要とするすべてのライブラリは、ダウンロードしたあとインデックスが示すチェックサムと照合され、
+違うファイルは拒否されます。インデックスには署名があり、<code>gpg</code> が導入されていれば Navigator はその署名を確かめます。目録の
+最下行がインデックスは検証されていないと言うときは、Navigator が確かめられなかったということで、安全な接続とチェック
+サムに頼ります。</p>
+<h2 id="ファイルからの導入">ファイルからの導入<a class="anchor" href="#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%B0%8E%E5%85%A5" aria-hidden="true">§</a></h2>
+<p><code>導入</code> は、プラグインの wheel (<code>.whl</code> ファイル)、そのパッケージの <code>.zip</code>、またはそのどちらかの <code>https://</code> アドレスを
+尋ねます。この方法で導入するプラグインは誰も確認していないので、Navigator は導入する前に尋ねます。</p>
+<h2 id="コマンドラインから">コマンドラインから<a class="anchor" href="#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89" aria-hidden="true">§</a></h2>
+<p><code>nav plugin</code> コマンドは、Navigator を開かずに同じことをします:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    すべてのプラグインとその状態
+nav plugin search WORDS            その語を含む目録のプラグイン (--category ID: 一つの種類)
+nav plugin install NAME            目録のプラグイン (一つのリリースなら NAME==VERSION)
+nav plugin install FILE.whl        ファイルまたは https:// アドレスのプラグイン、尋ねたあとで
+nav plugin update                  目録から導入したものの新しいリリース
+nav plugin disable NAME            と enable
+nav plugin remove NAME             --purge でその設定、テーブル、ファイルも削除
+nav plugin info NAME               プラグインが自分について言うことと、その場所
+</code></pre>
+<p><code>nav --no-plugins</code> は、プラグインを一つも読み込まずに Navigator を起動します。プラグインのせいで Navigator が動かない
+ときに役立ちます。</p>
+<h2 id="プラグインの置き場所">プラグインの置き場所<a class="anchor" href="#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E7%BD%AE%E3%81%8D%E5%A0%B4%E6%89%80" aria-hidden="true">§</a></h2>
+<p>Navigator は導入したプラグインを <code>~/.local/share/navigator/plugins/</code> (<code>$XDG_DATA_HOME</code> が設定されていればその下) に、
+プラグイン自身のファイルを <code>~/.local/share/navigator/plugin-data/</code> に置きます。Navigator は、ほかのユーザーが変更できる
+ディレクトリからはプラグインを読み込みません。プラグインのヘルプページは、このヘルプの目次の <em>プラグイン</em> の下に並びます。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>ヘルプ</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>インストール</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>前へ</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>次へ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/ja/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>ソースコード</a>
+</footer>
+</body>
+</html>

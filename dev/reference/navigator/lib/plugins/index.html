@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.plugins - Navigator</title>
+<meta name="description" content="Source: navigator/lib/plugins/__init__.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/plugins/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.plugins</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html" aria-current="page">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="authoring.html">authoring</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cli.html">cli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="index-module.html">index</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="manifest.html">manifest</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="overview.html">overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="store.html">store</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.plugins</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/plugins/__init__.py" rel="noopener" class="external"><code>navigator/lib/plugins/__init__.py</code></a></p>
+<p>Plugins: code that is not Navigator's, loaded into it.</p>
+<p>Not DN's -- DOS Navigator had none.  A plugin is a Python package with a
+<code>plugin.toml</code> at its root (<a href="manifest.html"><code>navigator.lib.plugins.manifest</code></a>) whose
+<code>entry</code> names a subclass of <a href="../../plugin.html#plugin"><code>navigator.plugin.Plugin</code></a>; the loader
+makes one, registers what the package holds (components, catalogues, help,
+styles, <code>.ini</code> layers, settings sections, models) and calls its
+<code>register()</code> before the first screen, <code>start(app)</code> once the desktop is up
+and <code>stop(app)</code> on the way out.</p>
+<p><strong>Where they come from</strong>, the first of an id winning: <code>plugins/</code> beside
+<code>navigator.ini</code> (each directory there holding a <code>plugin.toml</code>, the package
+itself), the <code>--plugin-dev</code> directories, then the <code>navigator.plugins</code>
+entry-point group (a pip-installed package: <code>[project.entry-points.&quot;navigator.plugins&quot;] ID = &quot;package:Class&quot;</code>, the manifest at the package's root).  Manifests are
+read first and nothing is imported for a plugin that is disabled
+(<code>[plugins] disabled</code>) or written for another API or Navigator.
+<code>--no-plugins</code> loads none; so does <code>[plugins] enabled = no</code>
+(<a href="#configured"><code>configured()</code></a>).  The section is not one of <code>navigator.settings</code>' typed
+ones -- there is no dialog for it -- so the file keeps it as it is written
+(<code>SETTINGS.extras</code>).</p>
+<p><strong>A plugin that fails never stops Navigator</strong>: an error in loading, in one of
+the three steps, or in a hook handler is written to <code>errors.log</code>, said on
+the terminal if it happened before the screen was up, and the plugin is left out
+from there on (what it registered is taken away); the others run.</p>
+<p><strong>A plugin with markup ships its generated files</strong> (<code>*_nml.py</code> and
+<code>.pyi</code> from <code>python -m navml build</code>): Navigator never compiles <code>.nml</code>
+when it loads one.</p>
+<p>The hooks a plugin can subscribe to are declared in <a href="hooks.html"><code>navigator.lib.plugins.hooks</code></a>.</p>
+<h2 id="modules">Modules<a class="anchor" href="#modules" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="authoring.html"><code>authoring</code></a> -- <code>nav plugin new</code> and <code>nav plugin check</code>: starting a plugin, and finding what would keep it out of Navigator or the plugin index before anyone else does.</li>
+<li><a href="cli.html"><code>cli</code></a> -- <code>nav plugin ...</code>: the plugins from the command line, without a screen.</li>
+<li><a href="hooks.html"><code>hooks</code></a> -- Every hook Navigator fires, declared once (<code>navkit.hooks</code>).</li>
+<li><a href="index-module.html"><code>index</code></a> -- The plugin index: the reviewed plugins, where their wheels are, and what each needs.</li>
+<li><a href="manifest.html"><code>manifest</code></a> -- <code>plugin.toml</code>: what a plugin is, read without importing its code.</li>
+<li><a href="overview.html"><code>overview</code></a> -- What Options &gt; Plugins lists: each plugin as this run has it, and as the next start will.</li>
+<li><a href="store.html"><code>store</code></a> -- The plugins Navigator installed itself: <code>$XDG_DATA_HOME/navigator/plugins/</code>.</li>
+<li><a href="wheel.html"><code>wheel</code></a> -- Unpacking a wheel into a plugin's directory, with the standard library alone.</li>
+</ul>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="_point"><code>_Point</code><a class="anchor" href="#_point" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Point</span>
+</code></pre>
+<p>An entry point as <a href="#installed"><code>installed()</code></a> keeps it: what <code>load()</code> needs,
+without <code>importlib.metadata</code> (a hundredth of a second of every start
+to import, and as much again to ask).</p>
+<h4 id="_pointname"><code>_Point.name</code><a class="anchor" href="#_pointname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_pointvalue"><code>_Point.value</code><a class="anchor" href="#_pointvalue" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">value</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_pointload"><code>_Point.load()</code><a class="anchor" href="#_pointload" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">load</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h3 id="_sharedmenu"><code>_SharedMenu</code><a class="anchor" href="#_sharedmenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_SharedMenu</span>
+</code></pre>
+<p>A right-click menu's <em>Plugins</em> submenu as a plugin's <code>add</code> is given it:
+<code>before=</code>/<code>after=</code> naming an entry not in it (the host's own, from
+before they moved here) is left out instead of refused, and a line is not
+its first entry.  Anything else is the submenu's.</p>
+<h4 id="_sharedmenu__init__"><code>_SharedMenu.__init__()</code><a class="anchor" href="#_sharedmenu__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_sharedmenuadd_item"><code>_SharedMenu.add_item()</code><a class="anchor" href="#_sharedmenuadd_item" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_item</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h4 id="_sharedmenuadd_submenu"><code>_SharedMenu.add_submenu()</code><a class="anchor" href="#_sharedmenuadd_submenu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_submenu</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h4 id="_sharedmenuadd_line"><code>_SharedMenu.add_line()</code><a class="anchor" href="#_sharedmenuadd_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_line</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<h3 id="host"><code>Host</code><a class="anchor" href="#host" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Host</span>
+</code></pre>
+<p>What a plugin is given: its way into Navigator.</p>
+<p>Everything that can be undone is done through here, so that taking a
+plugin away takes what it did with it.</p>
+<h4 id="host__init__"><code>Host.__init__()</code><a class="anchor" href="#host__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="hoston"><code>Host.on()</code><a class="anchor" href="#hoston" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">on</span><span class="p">(</span><span class="n">hook</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">fn</span><span class="p">:</span> <span class="n">Handler</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">phase</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'after'</span><span class="p">,</span> <span class="n">priority</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Subscription</span>
+</code></pre>
+<p><em>fn</em> subscribed to <em>hook</em>'s <em>phase</em> (<code>navkit.hooks</code>): <code>before</code>
+may refuse or change the work and exists only for a hook that can be
+vetoed; <code>after</code> is told it happened.  Lower <em>priority</em> runs first.</p>
+<h4 id="hosteach_window"><code>Host.each_window()</code><a class="anchor" href="#hosteach_window" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">each_window</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">fn</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>fn(window)</code> for every window of <em>cls</em> on the desktop now -- the
+file manager the shell opened before any plugin started among them --
+and for every one opened later (<code>window.opened</code>).  For changing
+Navigator's windows: adding a menu of the window's own (a <code>SubMenu</code>
+child joins the bar while it is active), a key, a child widget.  From
+<code>start</code> on: the desktop does not exist before.  What <em>fn</em> raises
+for a window is reported, and the next still gets it.</p>
+<h4 id="hosteach_dialog"><code>Host.each_dialog()</code><a class="anchor" href="#hosteach_dialog" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">each_dialog</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">fn</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>fn(dialog)</code> for every dialog of <em>cls</em> about to be shown
+(<code>dialog.opened</code>): built, its values in, not yet on the screen -- a
+plugin may change them, or add to it.</p>
+<h4 id="hostregister_package"><code>Host.register_package()</code><a class="anchor" href="#hostregister_package" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_package</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">locales</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>package</em>'s <code>.nml</code> components findable by name (<code>navml.register</code>)
+and, with <em>locales</em>, its <code>locales/*.toml</code> catalogues added to the
+languages (<code>navkit.i18n.register_package</code>) when it has any -- under
+Navigator's and the user's: a plugin's catalogue fills in its own
+captions and rewords none that Navigator already translates.</p>
+<h4 id="hostslug"><code>Host.slug</code><a class="anchor" href="#hostslug" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">slug</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>The plugin's name in letters, digits and underscores.</p>
+<h4 id="hostprefix"><code>Host.prefix</code><a class="anchor" href="#hostprefix" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">prefix</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What every name the plugin owns begins with: <code>plugin_&lt;slug&gt;</code>.  One
+rule for all of them -- a settings section, a key table, a window
+kind, a stylesheet, help pages, a column, a decoration, a Markup format,
+a Settings page -- so none can take Navigator's, or another plugin's.</p>
+<h4 id="hostown"><code>Host.own()</code><a class="anchor" href="#hostown" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">own</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>name</em> as the plugin owns it: <a href="#hostprefix"><code>prefix</code></a>, or <code>&lt;prefix&gt;_&lt;name&gt;</code>.
+A name that is the plugin's already is answered as it is.</p>
+<h4 id="hosthelp_prefix"><code>Host.help_prefix</code><a class="anchor" href="#hosthelp_prefix" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">help_prefix</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the plugin's help pages are named under (<a href="#hostprefix"><code>prefix</code></a>), so
+<code>plugin_&lt;slug&gt;/intro.md#heading</code> is a topic id for <code>help_topic</code>.</p>
+<h4 id="host_named"><code>Host._named()</code><a class="anchor" href="#host_named" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_named</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>ValueError</code> unless <em>name</em> is the plugin's own (<a href="#hostown"><code>own()</code></a>).</p>
+<h4 id="hostregister_section"><code>Host.register_section()</code><a class="anchor" href="#hostregister_section" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_section</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>cls</em> (a <a href="../../settings.html#section"><code>navigator.settings.Section</code></a>) a section of
+<code>navigator.ini</code>, <code>SETTINGS.&lt;name&gt;</code>, read from what the file
+held.  Its <code>name</code> is <a href="#hostprefix"><code>prefix</code></a>, or that and <code>_NAME</code>
+(<code>plugin_protect</code>).  The warnings for values that would not parse.
+Not in a setup dialog: see <a href="#hostregister_settings_page"><code>register_settings_page()</code></a>.</p>
+<h4 id="hostregister_keys"><code>Host.register_keys()</code><a class="anchor" href="#hostregister_keys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_keys</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Keys <em>table</em> maps to commands, bound on <em>cls</em> as well --
+<code>host.register_keys(Manager, {&quot;alt+z&quot;: Zip})</code>.  <strong>Fills free keys
+only</strong> (<code>KeyTableError</code> for one taken), and the user's own bindings
+win; not in Options &gt; Key bindings -- see <a href="#hostregister_key_table"><code>register_key_table()</code></a>
+for keys the user can change.</p>
+<h4 id="hostregister_key_table"><code>Host.register_key_table()</code><a class="anchor" href="#hostregister_key_table" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_key_table</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>cls</em>'s own <code>keys</code> a section of Options &gt; Key bindings and of
+<code>keybindings.ini</code>, called <em>title</em> -- the user can rebind them.  The
+section is <a href="#hostown"><code>own()</code></a> of (<em>name</em>); <em>cls</em> is at the top of its module.
+The warnings for lines of the file that would not do.</p>
+<h4 id="hostregister_command"><code>Host.register_command()</code><a class="anchor" href="#hostregister_command" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_command</span><span class="p">(</span><span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>handler</em> -- <code>async def handler(app, command)</code> -- runs <em>command</em>
+for a menu item, a key or the command palette, greyed out as
+<code>enables(app, command)</code> or a non-empty <code>refusal(app, command)</code> (its
+reason, a tooltip) say, and ticked as <code>checks(app, command)</code> says.
+A command a widget handles itself is that widget's, not this.</p>
+<h4 id="hostregister_widget_command"><code>Host.register_widget_command()</code><a class="anchor" href="#hostregister_widget_command" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_widget_command</span><span class="p">(</span><span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">handler</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">enables</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">checks</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every <em>cls</em> -- a widget class, <code>FileEditor</code> or <code>FileViewer</code> mostly
+-- runs <em>command</em> itself, through <code>async def handler(widget, command)</code>:
+found as the class's own handler would be, from the focus out, so a
+key, a menu item or the command palette reaches the widget it is about.
+Greyed out as <code>enables(widget, command)</code> or a non-empty
+<code>refusal(widget, command)</code> (its reason, a tooltip) say, ticked as
+<code>checks(widget, command)</code> says.  <code>ValueError</code> when the class has the
+command's handler already (<code>navkit.commands.extend_class</code>).</p>
+<h4 id="hostregister_editor_extension"><code>Host.register_editor_extension()</code><a class="anchor" href="#hostregister_editor_extension" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_editor_extension</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>cls</em> -- a <a href="../editor/extensions.html#editorextension"><code>navigator.lib.editor.extensions.EditorExtension</code></a>
+subclass -- follows every editor text its <code>wants</code> says yes to: one
+instance a text, told of its edits, typing and saves, its marks
+underlined in the text.  Registered as <a href="#hostown"><code>own()</code></a> of (<em>name</em>), which
+is answered and is the class's <code>name</code>.</p>
+<h4 id="hostregister_editor_pane"><code>Host.register_editor_pane()</code><a class="anchor" href="#hostregister_editor_pane" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_editor_pane</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">make</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">refusal</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">replaces</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A pane editor windows can show right of their text, a divider
+between (<code>navigator.widgets.editor.panes</code>): <code>make(window)</code> makes its
+widget the first time a window shows it; <code>refusal(editor)</code> says why
+it cannot be shown beside that text now (&quot;&quot; when it can).  Shown and
+put away with <code>window.toggle_pane(name)</code> -- from the plugin's own
+command -- and kept in the edit history and on a saved desktop.
+<em>replaces</em>: an older name saved records may carry for it.  The pane's
+name, <a href="#hostown"><code>own()</code></a> of (<em>name</em>).</p>
+<h4 id="hostadd_editor_option"><code>Host.add_editor_option()</code><a class="anchor" href="#hostadd_editor_option" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_editor_option</span><span class="p">(</span><span class="n">make</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>make(editor) -&gt; navml OptionItem | None</code>: an item on every editor
+window's option strip, after the editor's own switches, asked for when
+the window is made.</p>
+<h4 id="hostregister_window_kind"><code>Host.register_window_kind()</code><a class="anchor" href="#hostregister_window_kind" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_window_kind</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="bp">cls</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">save</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="n">make</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Windows of <em>cls</em> are kept on the saved desktop and made again with
+the desktop: <code>save(window) -&gt; dict | None</code> (JSON values),
+<code>make(desktop, state) -&gt; Window | None</code> (not yet on the desktop; may be
+<code>async</code>).  Only a window none of Navigator's own kinds is.  The kind
+is <a href="#hostown"><code>own()</code></a> of (<em>name</em>).  Call it in <code>register</code>, which runs before
+the desktop is restored.</p>
+<h4 id="hostregister_stylesheet"><code>Host.register_stylesheet()</code><a class="anchor" href="#hostregister_stylesheet" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_stylesheet</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A <code>.nss</code> -- a <code>Path</code> to read, or the text -- loaded with the
+theme, under the user's palette.  Call it in <code>register</code>: a scheme
+already made is not made again.</p>
+<h4 id="hostregister_help"><code>Host.register_help()</code><a class="anchor" href="#hostregister_help" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_help</span><span class="p">(</span><span class="n">base</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Help pages from <em>base</em> (a <code>Path</code>, or <code>importlib.resources.files(pkg) / &quot;docs&quot;`): a directory per language, as `docs/</code> has, English the
+fallback.  Its <code>README.md</code> is listed under <em>Plugins</em> on F1's contents
+page, called <em>title</em> (the plugin's name, by default its id).  The
+prefix they are named under, <a href="#hosthelp_prefix"><code>help_prefix</code></a>.</p>
+<h4 id="hostregister_scheme"><code>Host.register_scheme()</code><a class="anchor" href="#hostregister_scheme" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_scheme</span><span class="p">(</span><span class="n">scheme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">module</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">sign</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">hint</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">as_written</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">connect</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">edit</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">shell</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">manager</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">closes</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">int</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">live</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">form</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>scheme://</code> places are connections made by <em>module</em> (its name, or
+the module: <code>available() -&gt; str | None</code> and <code>connect(site, answers) -&gt; Drive`).  The scheme is global (`ValueError</code> for one in use).</p>
+<p>With a <em>caption</em> it is listed where Navigator's protocols are: Utilities</p>
+<blockquote>
+<p><em>Link</em> and the Alt+F1 box's <em>Link</em> (<em>New ... link</em>), and Saved links'
+<em>Add</em>.  Choosing it runs <code>async connect(shell, panel) -&gt; bool</code> -- which
+asks what it needs and goes there through <code>shell.go_remote(panel, Location(Site(...), path))</code> -- or, with <em>manager</em> and no <em>connect</em>, a
+link manager of Navigator's for the scheme (host, login, port,
+directory) whose saved links are its own.  <code>async edit(app, entry) -&gt; profiles.Entry | None</code> is the plugin's box for a saved link, <em>entry</em>
+None for a new one; without it the generic box edits it.
+<code>shell(location) -&gt; argv</code> (with <em>manager</em>, which picks the place)
+lists it under Utilities &gt; <em>Remote shell</em> too; <code>closes(exit_code) -&gt; bool</code> says whether that shell's window closes when it ends so (else
+unless 255, <code>ssh</code>'s failure).  <code>live() -&gt; [(caption, profiles.Entry)]</code>, with <em>manager</em>, run on a thread, lists what is
+there to connect to now under the saved links, as Docker's running
+containers are.  <em>form</em>, with <em>manager</em>, a
+<code>navigator.lib.drives.sessions.LinkForm</code>: how the generic boxes read
+its lines -- a TLS box choosing between it and a <em>plain</em> scheme, the
+lines' captions, the host to start from, the password's question.
+See <a href="../drives/sessions.html#register_scheme"><code>navigator.lib.drives.sessions.register_scheme()</code></a>.</p>
+</blockquote>
+<h4 id="hostregister_archive_reader"><code>Host.register_archive_reader()</code><a class="anchor" href="#hostregister_archive_reader" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_archive_reader</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">sniff</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">bytes</span><span class="p">],</span> <span class="nb">bool</span><span class="p">],</span> <span class="nb">open</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">masks</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Enter on a file <em>sniff(path, first 512 bytes)</em> says is <em>kind</em> goes
+inside it, as <code>open(path, job)</code> lists it (a
+<code>navigator.lib.drives.members.ListedArchive</code>), read-only.  <em>masks</em>
+(<code>*.foo;*.bar</code>) make such names archives in the panel's colours.
+Asked before Navigator's own readers.  <em>kind</em> is global.</p>
+<h4 id="hostregister_viewer"><code>Host.register_viewer()</code><a class="anchor" href="#hostregister_viewer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_viewer</span><span class="p">(</span><span class="n">masks</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">open</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>F3 on a name matching <em>masks</em> goes to <code>async def open(manager, place) -&gt; bool` first -- *place* a `Location</code>, on any drive; False
+passes the file on.  Not for Alt+F3's plain viewer nor an asked-for mode.</p>
+<h4 id="hostregister_opener"><code>Host.register_opener()</code><a class="anchor" href="#hostregister_opener" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_opener</span><span class="p">(</span><span class="n">masks</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="nb">open</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Enter on a file on the disk whose name matches <em>masks</em> goes to
+<code>async def open(manager, path) -&gt; bool</code> first -- before <code>extensions.ini</code>
+and the desktop; False passes it on.  It comes before the user's own
+associations, so gate it with a setting of the plugin's.</p>
+<h4 id="hostregister_markup_format"><code>Host.register_markup_format()</code><a class="anchor" href="#hostregister_markup_format" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_markup_format</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">masks</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">render</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">short</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">limit</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Markup view renders names matching <em>masks</em>, when none of Navigator's
+formats takes them, with <code>render(data, width, *, codec, unicode)</code> (on a
+thread) into a <code>navigator.lib.viewer.layout.Layout</code>; <em>label</em> names it in
+the mark.  <em>limit</em>: the largest file rendered, in bytes (0: the text
+formats' 4 MiB).  The format's name, <a href="#hostown"><code>own()</code></a> of (<em>name</em>).</p>
+<h4 id="hostregister_models"><code>Host.register_models()</code><a class="anchor" href="#hostregister_models" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_models</span><span class="p">(</span><span class="o">*</span><span class="n">models</span><span class="p">:</span> <span class="nb">type</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>models</em> (<code>navkit.database.Model</code> classes) the plugin's: each
+table named <a href="#hostprefix"><code>prefix</code></a> <code>_...</code> -- <code>ValueError</code> for another, so a
+plugin cannot write Navigator's tables or another plugin's.  Nothing
+else is needed: a model's table is made, and migrated when its fields
+change, the first time it is used.  <a href="../../plugin.html#plugin"><code>navigator.plugin.Plugin</code></a>'s
+<code>models</code> are registered through here.</p>
+<h4 id="hostpush_undo"><code>Host.push_undo()</code><a class="anchor" href="#hostpush_undo" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">push_undo</span><span class="p">(</span><span class="n">entry</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>entry</em> -- a <code>navigator.lib.file_ops.undo.PluginEntry</code> whose
+<code>owner</code> is this plugin's name -- on File &gt; Undo's history, newest:
+Ctrl+Z asks its <code>question()</code> and awaits its <code>undo</code>.  The plugin's
+records leave the history when it stops.</p>
+<h4 id="hostadd_config_layer"><code>Host.add_config_layer()</code><a class="anchor" href="#hostadd_config_layer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_config_layer</span><span class="p">(</span><span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Sections for <code>extensions.ini</code>, <code>viewers.ini</code>, <code>editors.ini</code>,
+<code>quickrun.ini</code>, <code>highlight.ini</code>, <code>macros.ini</code> (the editor's, by
+name: the user's own of a name win) or a plugin's own
+(<a href="#hostregister_config_file"><code>register_config_file()</code></a>, <code>lsp.ini</code>) -- <em>source</em> the text or a
+<code>Path</code> -- read <strong>after</strong> the user's own, so the user's always win.  Call
+it in <code>register</code>: a lexer or server already looked up is not looked up again.</p>
+<h4 id="hostregister_config_file"><code>Host.register_config_file()</code><a class="anchor" href="#hostregister_config_file" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_config_file</span><span class="p">(</span><span class="n">file_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">template</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">layerable</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>A file of the plugin's own beside <code>navigator.ini</code> -- named as the
+user knows it (<code>lsp.ini</code>), not <a href="#hostown"><code>own()</code></a>'s way, since it is the
+user's to edit -- written from <em>template</em> (its text, or a <code>Path</code> to
+it) now if it is not there, and again whenever it has gone and is edited
+(<code>Shell.edit_associations</code>).  <em>layerable</em>: other plugins may add
+sections after the user's (<a href="#hostadd_config_layer"><code>add_config_layer()</code></a>).  The plugin reads
+it itself: <code>associations.path_of(file_name)</code> and, for its layers,
+<code>associations.layer_texts(file_name)</code>.  Answers where it is; when the
+plugin stops, the file stays.</p>
+<h4 id="hostregister_panel_column"><code>Host.register_panel_column()</code><a class="anchor" href="#hostregister_panel_column" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_panel_column</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">heading</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">description</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="n">default</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A column in every panel's detailed view: <code>text(entry)</code> for a
+<code>DirEntry</code>, quick, on the loop (what an annotator put in
+<code>entry.extra</code> is there to read).  Listed in <em>Columns Setup</em> (as
+<em>caption</em>, its <code>~hotkey~</code> the plugin's, else <em>heading</em>), shown unless
+unticked there -- or, with <em>default</em> False, hidden until ticked; the
+choice is kept per panel and directory as Navigator's columns' are.
+Dropped first when the panel is narrow.  To sort by it,
+<a href="#hostregister_panel_sort"><code>register_panel_sort()</code></a> with <code>column=</code>.  The column's key,
+<a href="#hostown"><code>own()</code></a> of (<em>key</em>).</p>
+<h4 id="hostregister_panel_sort"><code>Host.register_panel_sort()</code><a class="anchor" href="#hostregister_panel_sort" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_panel_sort</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">caption</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">column</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>An order the panels can be sorted in: <code>key(entry)</code> -- quick, on the
+reading thread and the loop -- each entry's value, None last, names
+breaking ties.  Alt+B lists it as <em>caption</em>; with <em>column</em> (a key
+<a href="#hostregister_panel_column"><code>register_panel_column()</code></a> returned), a click on that column's
+title sorts by it.  A panel sorted by it keeps the order while the
+plugin is away, listing by name meanwhile.  The mode, <a href="#hostown"><code>own()</code></a> of
+(<em>name</em>).</p>
+<h4 id="hostregister_panel_annotator"><code>Host.register_panel_annotator()</code><a class="anchor" href="#hostregister_panel_annotator" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_panel_annotator</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">annotate</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]],</span> <span class="kc">None</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">needs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>annotate(location, entries)</code>, run on the thread that read a
+panel's directory -- every drive's, and a <em>Find:</em> listing's (then
+<em>location</em> is None and each entry's <code>directory</code> says where it is)
+-- before the panel shows it: put what the plugin knows of each entry
+in <code>entry.extra</code> (<code>entry.extra = entry.extra or {}</code>) under the
+plugin's own key, for its columns and orders.  It holds up the listing:
+keep it to what the file system answers quickly; for slow data keep a
+cache of your own and call <a href="#hostrequest_repaint"><code>request_repaint()</code></a>.  <em>needs</em>: the
+column keys and sort modes (what <a href="#hostregister_panel_column"><code>register_panel_column()</code></a> and
+<a href="#hostregister_panel_sort"><code>register_panel_sort()</code></a> returned) its data is for -- it then runs
+only for a panel showing one of them or sorted by one, so an annotator
+that opens each file costs nothing where nobody looks.  Its key,
+<a href="#hostown"><code>own()</code></a> of (<em>name</em>).</p>
+<h4 id="hostrequest_repaint"><code>Host.request_repaint()</code><a class="anchor" href="#hostrequest_repaint" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">request_repaint</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The panels painted again -- for data the plugin keeps itself and has
+just updated (from the loop).</p>
+<h4 id="hostregister_panel_decoration"><code>Host.register_panel_decoration()</code><a class="anchor" href="#hostregister_panel_decoration" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_panel_decoration</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">mark</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">when</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">bool</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>One cell at the end of every name in a panel where <code>when(panel)</code> is
+true: <code>mark(panel, entry) -&gt; (character, class) | None</code>, painted in
+the <code>Panel::mark</code> part with that class (the git plugin's status
+letters, the vcs plugin's, the tags plugin's mark).  The key, <a href="#hostown"><code>own()</code></a>
+of (<em>key</em>).</p>
+<h4 id="hostregister_panel_title"><code>Host.register_panel_title()</code><a class="anchor" href="#hostregister_panel_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_panel_title</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">str</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">tooltip</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A piece of every panel's title after its path: <code>text(panel) -&gt; str</code>
+(<code>&quot;&quot;</code> where it has nothing, as the git plugin's branch outside a work
+tree), dropped before the path would be cut under a dozen cells to keep
+it; and <code>tooltip(panel) -&gt; [line, ...]</code> added to the title's tooltip.
+Painted from the loop: keep both to what the plugin already knows (its
+own cache, filled on a thread, then <a href="#hostrequest_repaint"><code>request_repaint()</code></a>).  The key,
+<a href="#hostown"><code>own()</code></a> of (<em>key</em>).</p>
+<h4 id="hostcontribute_context_menu"><code>Host.contribute_context_menu()</code><a class="anchor" href="#hostcontribute_context_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">contribute_context_menu</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="nb">type</span><span class="p">,</span> <span class="n">add</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="kc">None</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">in_place</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every right-click menu of a <em>host</em> (a widget class: <code>Panel</code>,
+<code>FileEditor</code>, <code>FileViewer</code>...) gets what <code>add(host, menu)</code> adds with
+<code>menu.add_item(caption, Command, before=/after=)</code> -- after the host built
+its own, and taken out again when the box closes.  The command runs
+from the host, as the host's own items do.</p>
+<p><em>menu</em> is the box's <em>Plugins</em> submenu, not the box itself: every plugin's
+items share it, at the end of the host's own, and it is shown only when
+some plugin has an item for what was clicked -- plugins do not litter
+the menu (<code>PLUGINS.md</code>).  <em>in_place</em>: the box itself, for entries
+that belong among the host's own (anchored with <code>before=</code>/<code>after=</code>
+on one of them), as a feature moved out of Navigator keeps its place.</p>
+<h4 id="hostregister_places"><code>Host.register_places()</code><a class="anchor" href="#hostregister_places" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_places</span><span class="p">(</span><span class="n">provider</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><code>provider() -&gt; [(caption, place)]</code>, asked on a thread each time the
+Alt+F1/Alt+F2 box opens: places listed above its <em>Link</em>, a directory's
+path or a <code>scheme://</code> URL, gone to as a bookmark is.</p>
+<h4 id="hostadd_user_menu"><code>Host.add_user_menu()</code><a class="anchor" href="#hostadd_user_menu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_user_menu</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Items for F2's user menu in <code>menu.ini</code>'s format -- the text, or a
+<code>Path</code> -- after the file's own, under a line.</p>
+<h4 id="hostregister_settings_page"><code>Host.register_settings_page()</code><a class="anchor" href="#hostregister_settings_page" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register_settings_page</span><span class="p">(</span><span class="nb">id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">make</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Any</span><span class="p">],</span> <span class="n">sections</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A page after Navigator's in Options &gt; Settings: <code>make()</code> builds it
+each time the dialog opens (a <code>SettingsPage</code>: <code>title</code> the tab's
+caption, keyed controls, <code>accept()</code>), answering for <em>sections</em> --
+the plugin's own (<a href="#hostregister_section"><code>register_section()</code></a>).  OK saves those as it saves
+Navigator's.  The id, <a href="#hostown"><code>own()</code></a> of (<em>id</em>); <code>app.shell.settings(tab=id)</code>
+opens on it.</p>
+<h4 id="hostadd_menu_item"><code>Host.add_menu_item()</code><a class="anchor" href="#hostadd_menu_item" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_menu_item</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">in_place</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>menu.add_item(...)</code> (a submenu found as <code>app.shell.menu.utilities</code>,
+or one of the plugin's own), the item taken out again when the plugin goes.</p>
+<p><strong>One of the menu bar's own menus is not added to</strong>: the item goes into
+that menu's <em>Plugins</em> submenu, made the first time a plugin adds to it
+and taken away with its last item -- so <code>Utilities</code> gains one entry
+however many plugins are installed.  A game goes to ≡ &gt; <em>Games</em>
+(<a href="#hostadd_game"><code>add_game()</code></a>).  A submenu deeper down (<code>file_rename_tools</code>) is
+added to as it is.</p>
+<p><em>in_place</em> adds to a bar's menu itself, at <em>before</em>/<em>after</em>: for a
+feature that was Navigator's own before it became a plugin and keeps
+its place there (Disk &gt; <em>Directory sizes</em>), not for a new one.</p>
+<h4 id="hostadd_menu_submenu"><code>Host.add_menu_submenu()</code><a class="anchor" href="#hostadd_menu_submenu" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_menu_submenu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">in_place</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>menu.add_submenu(...)</code>, taken out again when the plugin goes; in the
+<em>Plugins</em> submenu of one of the bar's menus, or <em>in_place</em>, as
+<a href="#hostadd_menu_item"><code>add_menu_item()</code></a>.</p>
+<h4 id="hostadd_menu_line"><code>Host.add_menu_line()</code><a class="anchor" href="#hostadd_menu_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_menu_line</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">in_place</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><code>menu.add_line(...)</code>, taken out again when the plugin goes; in the
+<em>Plugins</em> submenu of one of the bar's menus, or <em>in_place</em>, as
+<a href="#hostadd_menu_item"><code>add_menu_item()</code></a>.</p>
+<h4 id="hostadd_game"><code>Host.add_game()</code><a class="anchor" href="#hostadd_game" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">add_game</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">command</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>A game on ≡ &gt; <em>Games</em>, after Navigator's own and the other plugins'
+games; taken out again when the plugin goes.  ≡ has DN's <em>Game</em> alone
+until a plugin adds one: then a <em>Games</em> submenu takes its place, holding
+it first, and <em>Game</em> is back when the last plugin's game goes.  Call it
+from <code>start</code>: the menu is the application's.</p>
+<h4 id="host_home"><code>Host._home()</code><a class="anchor" href="#host_home" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_home</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">in_place</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>Where an entry for <em>menu</em> goes: one of the menu bar's own menus gives
+its <em>Plugins</em> submenu, anything else -- or <em>in_place</em> -- is itself.</p>
+<h4 id="hoston_close"><code>Host.on_close()</code><a class="anchor" href="#hoston_close" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">on_close</span><span class="p">(</span><span class="n">undo</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="nb">object</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>undo</em> called when the plugin is taken away -- after <code>stop</code>, or
+when it failed -- last registered first.  For what a plugin adds that
+the host does not know how to remove.</p>
+<h4 id="hostclose"><code>Host.close()</code><a class="anchor" href="#hostclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="ne">BaseException</span><span class="p">]</span>
+</code></pre>
+<p>Take away what the plugin subscribed and registered; what failed.</p>
+<h3 id="record"><code>Record</code><a class="anchor" href="#record" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Record</span>
+</code></pre>
+<p>One plugin found, and how far it got.</p>
+<h4 id="recordname"><code>Record.name</code><a class="anchor" href="#recordname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="recordsource"><code>Record.source</code><a class="anchor" href="#recordsource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>Where it came from: <code>entry point NAME</code> or its directory.</p>
+<h4 id="recordstate"><code>Record.state</code><a class="anchor" href="#recordstate" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">state</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'found'</span>
+</code></pre>
+<p><code>found</code> -&gt; <code>registered</code> -&gt; <code>started</code> -&gt; <code>stopped</code>; or <code>failed</code>,
+<code>disabled</code> (named in <code>[plugins] disabled</code>) or <code>incompatible</code> (its
+<code>api</code> or <code>navigator</code> range): those two never imported.</p>
+<h4 id="recordmanifest"><code>Record.manifest</code><a class="anchor" href="#recordmanifest" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">manifest</span><span class="p">:</span> <span class="n">Manifest</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>Its <code>plugin.toml</code>, once read.</p>
+<h4 id="recordmodule"><code>Record.module</code><a class="anchor" href="#recordmodule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">module</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The module <code>entry</code> names, once imported.</p>
+<h4 id="recordinstance"><code>Record.instance</code><a class="anchor" href="#recordinstance" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">instance</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The <a href="../../plugin.html#plugin"><code>navigator.plugin.Plugin</code></a> the loader made.</p>
+<h4 id="recorderror"><code>Record.error</code><a class="anchor" href="#recorderror" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">error</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>Why it failed or was left out, one line.</p>
+<h4 id="recordpath_entry"><code>Record.path_entry</code><a class="anchor" href="#recordpath_entry" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">path_entry</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>The directory to put on <code>sys.path</code> for it (a <code>plugins/</code> directory); None
+for an installed package, importable already.</p>
+<h4 id="recordpoint"><code>Record.point</code><a class="anchor" href="#recordpoint" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">point</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>An entry point's own <code>value</code>, checked against the manifest.</p>
+<h4 id="recordhost"><code>Record.host</code><a class="anchor" href="#recordhost" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">host</span><span class="p">:</span> <span class="n">Host</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">init</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h3 id="plugins"><code>Plugins</code><a class="anchor" href="#plugins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Plugins</span>
+</code></pre>
+<p>The plugins of one run, in the order they are loaded: the directories'
+(<code>plugins/</code> beside <code>navigator.ini</code>, then <code>--plugin-dev</code> ones) by name,
+then the entry points' by name.  The first of an id wins.</p>
+<h4 id="plugins__init__"><code>Plugins.__init__()</code><a class="anchor" href="#plugins__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">items</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Record</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="pluginsget"><code>Plugins.get()</code><a class="anchor" href="#pluginsget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Record</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The plugin called <em>name</em>, or None.</p>
+<h4 id="pluginsnames"><code>Plugins.names</code><a class="anchor" href="#pluginsnames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">names</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every plugin's name, in load order.</p>
+<h4 id="pluginsdiscover"><code>Plugins.discover()</code><a class="anchor" href="#pluginsdiscover" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">discover</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">folder</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">folders</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Path</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">disabled</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span><span class="o">=</span><span class="p">(),</span> <span class="n">entry_points</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">cache</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">version</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">store</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span><span class="o">=</span><span class="p">())</span> <span class="o">-&gt;</span> <span class="n">Plugins</span>
+</code></pre>
+<p>The plugins there are, each's <code>plugin.toml</code> read and nothing
+imported: <em>folder</em>'s (<a href="#directory"><code>directory()</code></a> unless given), then each of
+<em>folders</em> (<code>--plugin-dev</code>), then <em>store</em>'s (<code>store.active()</code>: what
+Navigator installed), then <em>entry_points</em> (the group's when not
+given: <a href="#installed"><code>installed()</code></a>, kept in <em>cache</em> between starts).  A plugin
+named in <em>disabled</em>, or written for another API or Navigator
+(<em>version</em>, this one's unless given), is listed and left out.</p>
+<h4 id="pluginsregister"><code>Plugins.register()</code><a class="anchor" href="#pluginsregister" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">register</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Import each plugin, make its <a href="../../plugin.html#plugin"><code>navigator.plugin.Plugin</code></a>,
+register what its package holds and call its <code>register()</code>.</p>
+<h4 id="pluginsstart"><code>Plugins.start()</code><a class="anchor" href="#pluginsstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every registered plugin's <code>start(app)</code>, in turn.</p>
+<h4 id="pluginsstop"><code>Plugins.stop()</code><a class="anchor" href="#pluginsstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Every started plugin's <code>stop(app)</code>, last started first, then
+what it subscribed is taken away.  Each is stopped whatever the one
+before did.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="directory"><code>directory()</code><a class="anchor" href="#directory" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">directory</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p><code>plugins/</code> beside <code>navigator.ini</code>.</p>
+<h3 id="configured"><code>configured()</code><a class="anchor" href="#configured" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">configured</span><span class="p">(</span><span class="n">section</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre>
+<p><code>(enabled, disabled)</code> from a <code>[plugins]</code> section's raw <code>{key: text}`: `enabled = no` (or `off`, `false`, `0</code>) loads none, and
+<code>disabled</code> is a comma-separated list of names to leave out.  Anything
+unreadable counts as the default.</p>
+<h3 id="_stamp"><code>_stamp()</code><a class="anchor" href="#_stamp" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_stamp</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>What the installed packages are judged by: the modification time of
+each <code>site-packages</code> / <code>dist-packages</code> directory on <code>sys.path</code>, where
+every package's <code>.dist-info</code> is -- an editable install's too.  Installing,
+upgrading or removing one adds or removes that directory, which changes
+it.  The others (the current directory under <code>python -m</code>, the standard
+library) hold no entry points, and would only miss the cache.</p>
+<h3 id="_site_packages"><code>_site_packages()</code><a class="anchor" href="#_site_packages" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_site_packages</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The <code>site-packages</code> / <code>dist-packages</code> directories on <code>sys.path</code>: where an installed package is.</p>
+<h3 id="installed"><code>installed()</code><a class="anchor" href="#installed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">installed</span><span class="p">(</span><span class="n">cache</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Point</span><span class="p">]</span>
+</code></pre>
+<p>The <code>navigator.plugins</code> entry points of the packages installed in Navigator's Python -- its
+<code>site-packages</code>, the directories <a href="#_stamp"><code>_stamp()</code></a> judges by.  Not those of the plugins Navigator installed
+itself: each has its own <code>lib/</code>, put on <code>sys.path</code> when it is loaded, whose <code>.dist-info</code> would
+otherwise be read as a second, pip-installed copy.  With <em>cache</em>, read from it while <a href="#_stamp"><code>_stamp()</code></a> (and
+<a href="#cache_format"><code>CACHE_FORMAT</code></a>) is what it was, and asked of <code>importlib.metadata</code> -- and kept there -- when it
+is not.</p>
+<h3 id="_plugins_submenu"><code>_plugins_submenu()</code><a class="anchor" href="#_plugins_submenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_plugins_submenu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">context</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p><em>menu</em>'s <em>Plugins</em> submenu, at its end under a line -- the one every
+plugin's entries for <em>menu</em> share -- and whether it was made now.  Its
+hotkey is G in the bar's menus and N in a right-click menu, the letters
+free there in English (P is <em>Process list</em>'s and <em>Select group</em>'s).</p>
+<h3 id="_games_submenu"><code>_games_submenu()</code><a class="anchor" href="#_games_submenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_games_submenu</span><span class="p">(</span><span class="n">system</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">game_item</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p>≡'s <em>Games</em> submenu, made in DN's <em>Game</em> item's place the first time a
+plugin adds a game: Navigator's game first, under its own title, the item
+hidden meanwhile.</p>
+<h3 id="_drop_games_submenu"><code>_drop_games_submenu()</code><a class="anchor" href="#_drop_games_submenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drop_games_submenu</span><span class="p">(</span><span class="n">system</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">game_item</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The <em>Games</em> submenu taken away, its last plugin's game gone, and DN's <em>Game</em> shown again.</p>
+<h3 id="_drop_plugins_submenu"><code>_drop_plugins_submenu()</code><a class="anchor" href="#_drop_plugins_submenu" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_drop_plugins_submenu</span><span class="p">(</span><span class="n">menu</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>menu</em>'s <em>Plugins</em> submenu and the line over it taken away: its last entry has gone.</p>
+<h3 id="_point_manifest"><code>_point_manifest()</code><a class="anchor" href="#_point_manifest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_point_manifest</span><span class="p">(</span><span class="n">point</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>Where an entry point's <code>plugin.toml</code> is: the root of the top-level
+package its value names, found without importing it (<code>find_spec</code> of a
+top-level name runs nothing).  <code>ManifestError</code> when there is none.</p>
+<h3 id="_fresh"><code>_fresh()</code><a class="anchor" href="#_fresh" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_fresh</span><span class="p">(</span><span class="n">top</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Forget an imported <em>top</em> package that is not the one at <em>where</em> -- a
+plugin of the same name from another directory (a test's, a developer's)
+-- so the one asked for is imported, not the one cached.</p>
+<h3 id="_assets"><code>_assets()</code><a class="anchor" href="#_assets" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_assets</span><span class="p">(</span><span class="n">record</span><span class="p">:</span> <span class="n">Record</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>What <em>record</em>'s package holds, registered by where it is: its
+components and catalogues, <code>docs/</code>, <code>styles/*.nss</code>, <code>layers/*.ini</code>,
+then its class's <code>sections</code> and <code>models</code>.</p>
+<h3 id="_call"><code>_call()</code><a class="anchor" href="#_call" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_call</span><span class="p">(</span><span class="n">function</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>function</em>(<em>app</em>), awaited when it is <code>async</code>, within <a href="#start_timeout"><code>START_TIMEOUT</code></a>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="group"><code>GROUP</code><a class="anchor" href="#group" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GROUP</span> <span class="o">=</span> <span class="s1">'navigator.plugins'</span>
+</code></pre>
+<p>The entry-point group a pip-installed plugin is named in.</p>
+<h3 id="start_timeout"><code>START_TIMEOUT</code><a class="anchor" href="#start_timeout" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">START_TIMEOUT</span> <span class="o">=</span> <span class="mf">10.0</span>
+</code></pre>
+<p>Seconds an <code>async</code> <code>start</code> or <code>stop</code> is given before it is abandoned.</p>
+<h3 id="cache_format"><code>CACHE_FORMAT</code><a class="anchor" href="#cache_format" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CACHE_FORMAT</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>What <a href="#installed"><code>installed()</code></a>'s cache is written as; one of another format is asked again.  2: the points are the
+<code>site-packages</code> directories' only (1 took the whole <code>sys.path</code>, the store's plugins' own <code>lib/</code> among
+them once loaded -- each then listed twice, the second copy failing).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="../highlight/lexers.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="authoring.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/plugins/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="th" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>การคัดลอกและวางใน Navigator - Navigator</title>
+<meta name="description" content="การคัดลอกและวางในโปรแกรมที่ทำงานในเทอร์มินัลไม่ง่ายอย่างที่เห็น Navigator ไม่มีหน้าต่างของตัวเอง จึงติดต่อกับคลิปบอร์ดของเดสก์ท็อปโดยตรงแบบที่ตัวแก้ไขแบบกราฟิกทำไม่ได้ Navigator...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">การคัดลอกและวางใน Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">ส</span>ารบัญ</a>
+    <a href="../install/index.html"><span class="hot">ก</span>ารติดตั้ง</a>
+    <a href="../dev/guides/th/index.html"><span class="hot">ค</span>ู่มือ</a>
+    <a href="../dev/reference/index.html"><span class="hot">อ</span>้างอิง</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ภ</span>าษา</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="clipboard.html" lang="th" aria-current="true">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">แ</span>บบอักษร</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> แบบอักษรความกว้างคงที่ของระบบ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ สารบัญ</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="สารบัญ">
+    <div class="frame">
+      <p class="caption">สารบัญ</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">วิธีใช้ Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ไฟล์และไดเรกทอรี</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">พาเนล</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">การจัดการไฟล์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">ไฟล์บีบอัด</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">การเปรียบเทียบ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">ต้นไม้ไดเรกทอรี</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">ที่อื่นนอกจากดิสก์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">การทำงานในฐานะ root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">การเชื่อมต่อ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">ที่คั่นหน้า</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">การดูไฟล์และการแก้ไขไฟล์</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">ตัวดู</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">ตัวแก้ไข</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">มาโคร</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">การทำงานกับ Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">บรรทัดคำสั่งและคอนโซล</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">การเริ่ม Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">หน้าต่าง</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">กล่องโต้ตอบ</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">คัดลอกและวาง</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%A7%E0%B8%94%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7">เริ่มต้นอย่างรวดเร็ว</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1">ปุ่ม</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B9%80%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81">เมาส์และส่วนที่เลือกหลัก</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B9%80%E0%B8%AD%E0%B8%87">การวางของเทอร์มินัลเอง</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A">การตั้งค่า &quot;ใช้คลิปบอร์ดของระบบ&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5">หมายเหตุเกี่ยวกับเทอร์มินัล</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94">เมื่อไม่มีเครื่องมือคลิปบอร์ด</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh">บนเซิร์ฟเวอร์ระยะไกลผ่าน ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2">การแก้ปัญหา</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1">การเปลี่ยนปุ่ม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">การตั้งค่า</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">ปุ่มและสี</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">เมนูผู้ใช้และการเชื่อมโยงไฟล์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">ปลั๊กอิน</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">เครื่องมือ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">เครื่องคิดเลข</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">ยูทิลิตี</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">เกม</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">วิธีใช้ของวิธีใช้</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">ปลั๊กอิน</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">การเข้ารหัสลับ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">ขนาดไดเรกทอรี</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">ดูตัวอย่างข้างกัน</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">บริการ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">รายการโปรเซส</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">เซิร์ฟเวอร์ภาษา</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">โปรเจกต์</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">ไคลเอนต์ API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_irc/index.html">ไคลเอนต์ IRC</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="th" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">การคัดลอกและวางใน Navigator</h1>
+<article>
+<p>การคัดลอกและวางในโปรแกรมที่ทำงานในเทอร์มินัลไม่ง่ายอย่างที่เห็น Navigator ไม่มีหน้าต่างของตัวเอง จึงติดต่อกับคลิปบอร์ดของเดสก์ท็อปโดยตรงแบบที่ตัวแก้ไขแบบกราฟิกทำไม่ได้ Navigator เข้าถึงคลิปบอร์ดได้สองทาง:</p>
+<ul>
+<li><strong>เครื่องมือคลิปบอร์ดขนาดเล็ก</strong> ที่ติดตั้งในเครื่องของคุณ (<code>xclip</code> หรือ <code>xsel</code> บน X11, <code>wl-clipboard</code> บน Wayland) Navigator ส่งข้อความให้เครื่องมือ แล้วเครื่องมือนำข้อความไปไว้บนคลิปบอร์ด นี่คือวิธีที่เชื่อถือได้</li>
+<li><strong>เทอร์มินัลของคุณ</strong> Navigator ขอให้เทอร์มินัลนำข้อความไปไว้บนคลิปบอร์ด หรืออ่านกลับมาได้ เทอร์มินัลบางตัวทำตาม บางตัวถามคุณก่อน และบางตัวไม่สนใจคำขอเลย</li>
+</ul>
+<p>นอกจากนี้ เทอร์มินัลยังเก็บปุ่มบางปุ่มไว้ใช้เอง ปุ่มที่ใช้คัดลอกได้ในเทอร์มินัลหนึ่งจึงอาจไม่ถึง Navigator เลยในอีกเทอร์มินัลหนึ่ง คู่มือนี้อธิบายว่าอะไรใช้ได้ที่ไหน และตั้งค่าอย่างไรให้ทุกอย่างใช้ได้ทันที</p>
+<h2 id="เริ่มต้นอย่างรวดเร็ว">เริ่มต้นอย่างรวดเร็ว<a class="anchor" href="#%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%A7%E0%B8%94%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>ติดตั้งเครื่องมือคลิปบอร์ด</strong> ตรวจดูว่าคุณใช้เซสชันเดสก์ท็อปแบบใด:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>แล้วติดตั้งเครื่องมือสำหรับเซสชันนั้น:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เซสชัน</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> ใช้ได้ดีพอ ๆ กับ <code>xclip</code> ต้องการเพียงตัวใดตัวหนึ่งเท่านั้น</p>
+</li>
+<li>
+<p><strong>ในตัวแก้ไข ใช้ Ctrl+C, Ctrl+X และ Ctrl+V</strong> ปุ่มเหล่านี้ใช้ได้ในทุกเทอร์มินัลที่ทดสอบมาแล้ว</p>
+</li>
+<li>
+<p><strong>ถ้าคุณใช้ Ghostty</strong> ให้เพิ่มบรรทัดเหล่านี้ใน <code>~/.config/ghostty/config</code> (หรือ <code>config.ghostty</code>) แล้วเริ่ม Ghostty ใหม่:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>เท่านี้ก็เพียงพอสำหรับคนส่วนใหญ่ ส่วนที่เหลือของคู่มือนี้คือรายละเอียดเบื้องหลัง ถ้ารัน Navigator บนเซิร์ฟเวอร์ผ่าน ssh ดู <a href="#%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh">บนเซิร์ฟเวอร์ระยะไกลผ่าน ssh</a></p>
+<h2 id="ปุ่ม">ปุ่ม<a class="anchor" href="#%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1" aria-hidden="true">§</a></h2>
+<p>ปุ่มขึ้นอยู่กับว่าคุณอยู่ส่วนใดของ Navigator</p>
+<h3 id="ในตัวแก้ไข-f4">ในตัวแก้ไข (F4)<a class="anchor" href="#%E0%B9%83%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เพื่อ</th>
+<th>กด</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>คัดลอก</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins หรือ Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>ตัด</td>
+<td><strong>Ctrl+X</strong>, Shift+Del หรือ Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>วาง</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins หรือ Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>ลบบล็อกที่ทำเครื่องหมายโดยไม่คัดลอก</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ทั้งสี่คำสั่งอยู่ที่ด้านบนของเมนู <strong>ตัวแก้ไข</strong> ด้วย (บนแถบเมนูขณะที่ตัวแก้ไขทำงานอยู่)</p>
+<p>คัดลอกและตัดทำงานกับบล็อกที่ทำเครื่องหมายไว้ การทำเครื่องหมายบล็อก ให้กด Shift ค้างไว้ขณะเลื่อนเคอร์เซอร์ หรือลากด้วยเมาส์</p>
+<p>มีปุ่มสามชุดเพราะไม่มีชุดใดชุดเดียวที่ใช้ได้ทุกที่:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> เป็นปุ่มดั้งเดิมของ DOS Navigator เทอร์มินัลบางตัวเก็บ Ctrl+Ins และ Shift+Ins ไว้ใช้เอง (ดู <a href="#%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5">หมายเหตุเกี่ยวกับเทอร์มินัล</a>)</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> เป็นปุ่มที่โปรแกรมอื่น ๆ ทุกตัวใช้</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> เป็นชุดสำรอง เผื่อเทอร์มินัลหรือเดสก์ท็อปของคุณยึดสองชุดแรกไป</li>
+</ul>
+<blockquote>
+<p><strong>มาจาก DOS Navigator หรือ</strong> ตัวแก้ไขของ DN ใช้ Ctrl+C, Ctrl+X และ Ctrl+V สำหรับเลื่อนลงหนึ่งหน้า เลื่อนเคอร์เซอร์ลง และสลับโหมดแทรก/เขียนทับ (ปุ่มแบบ WordStar) Navigator ใช้ปุ่มเหล่านี้กับคลิปบอร์ดแทน ส่วน PgDn, Down และ Ins ยังคงทำหน้าที่เหล่านั้น ปุ่ม WordStar อื่น ๆ (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S เป็นต้น) ก็ไม่ได้ผูกไว้ตามค่าเริ่มต้นเช่นกัน ให้โหลด <code>keybindings_wordstar.ini</code> จาก ตัวเลือก &gt; การกำหนดค่า &gt; ปุ่มลัด &gt; โหลด เพื่อนำกลับมา หรือโหลด <code>keybindings_dn151.ini</code> เพื่อให้ได้ Ctrl+C/X/V แบบ DN ด้วย</p>
+</blockquote>
+<h3 id="ในช่องป้อนข้อมูลของกล่องโต้ตอบและบนบรรทัดคำสั่ง">ในช่องป้อนข้อมูลของกล่องโต้ตอบและบนบรรทัดคำสั่ง<a class="anchor" href="#%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%95%E0%B9%89%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9A%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%97%E0%B8%B1%E0%B8%94%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เพื่อ</th>
+<th>กด</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>คัดลอก</td>
+<td>Ctrl+Ins: คัดลอกส่วนที่เลือก หรือทั้งบรรทัดถ้าไม่ได้เลือกอะไรไว้ Ctrl+C คัดลอกส่วนที่เลือก</td>
+</tr>
+<tr>
+<td>ตัด</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>วาง</td>
+<td>Shift+Ins หรือ Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>การเลือกข้อความในบรรทัด ให้กด Shift ค้างไว้แล้วเลื่อนเคอร์เซอร์ หรือลากด้วยเมาส์</p>
+<p>บนบรรทัดคำสั่งใต้พาเนล <strong>Ctrl+E และ Ctrl+X ใช้เลื่อนย้อนหลังและไปข้างหน้าในประวัติคำสั่ง</strong> ดังนั้นที่นั่น Ctrl+X จึงไม่ใช่การตัด</p>
+<h3 id="ในคอนโซล-ctrlo">ในคอนโซล (Ctrl+O)<a class="anchor" href="#%E0%B9%83%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%8B%E0%B8%A5-ctrlo" aria-hidden="true">§</a></h3>
+<p>เลือกข้อความโดยลากด้วยเมาส์ หรือดับเบิลคลิกที่คำ จากนั้น:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เพื่อ</th>
+<th>กด</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>คัดลอก</td>
+<td>Ctrl+Ins หรือ Ctrl+C เมื่อไม่มีโปรแกรมใดทำงานอยู่</td>
+</tr>
+<tr>
+<td>วาง</td>
+<td>ปุ่มวางของเทอร์มินัลเอง (ปกติคือ Ctrl+Shift+V) หรือคลิกปุ่มกลางของเมาส์</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>เมื่อมีโปรแกรมทำงานอยู่ในคอนโซล Ctrl+C จะส่งไปยังโปรแกรมนั้น (ปกติเพื่อหยุดโปรแกรม) ตามที่คาดไว้ ข้อความที่คุณวางก็ส่งไปยังโปรแกรมที่ทำงานอยู่เช่นกัน</p>
+<h3 id="วิธีคัดลอกอื่น-ๆ">วิธีคัดลอกอื่น ๆ<a class="anchor" href="#%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%84%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99-%E0%B9%86" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>เครื่องคิดเลข</strong>: ปุ่ม <em>คัดลอก</em> (แบบ Classic) และ <em>เครื่องคิดเลข &gt; คัดลอก</em> (ทุกแบบ) นำผลลัพธ์ไปไว้บนคลิปบอร์ด</li>
+<li><strong>ตัวจับภาพหน้าจอ</strong> (Alt+Shift+Ins): เลื่อนและปรับขนาดพื้นที่ด้วยปุ่มลูกศรและ Shift+ลูกศร แล้วกด Enter เพื่อคัดลอกส่วนนั้นของหน้าจอเป็นข้อความ หรือลากพื้นที่ด้วยเมาส์ แล้วข้อความจะถูกคัดลอกเมื่อปล่อยปุ่ม Esc หรือคลิกขวาจะออกโดยไม่คัดลอก</li>
+<li><strong>ผลรวมคอลัมน์</strong> (Alt+Ins ในตัวแก้ไข เมื่อเปิดบล็อกแนวตั้ง): บวกตัวเลขในคอลัมน์ที่ทำเครื่องหมายไว้ และนำผลรวมไปไว้บนคลิปบอร์ด</li>
+</ul>
+<h2 id="เมาส์และส่วนที่เลือกหลัก">เมาส์และส่วนที่เลือกหลัก<a class="anchor" href="#%E0%B9%80%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81" aria-hidden="true">§</a></h2>
+<p>บน Linux มีคลิปบอร์ดอยู่สองอันจริง ๆ:</p>
+<ul>
+<li><strong>คลิปบอร์ด</strong> ซึ่งคำสั่งคัดลอกเติมข้อมูลและคำสั่งวางอ่านข้อมูล</li>
+<li><strong>ส่วนที่เลือกหลัก</strong> (primary selection) ซึ่งเติมข้อมูลเพียงแค่เลือกข้อความ และวางด้วยปุ่มกลางของเมาส์</li>
+</ul>
+<p>Navigator ทำตามธรรมเนียมเดียวกัน เมื่อคุณลากผ่านข้อความในตัวแก้ไข คอนโซล หรือช่องป้อนข้อมูล ข้อความนั้นจะกลายเป็นส่วนที่เลือกหลัก และ <strong>การคลิกปุ่มกลาง</strong> จะวางส่วนที่เลือกหลัก <strong>การดับเบิลคลิก</strong> เลือกหนึ่งคำ</p>
+<p>เนื่องจาก Navigator ใช้เมาส์เอง การเลือกด้วยเมาส์ของเทอร์มินัลจึงใช้ไม่ได้ขณะที่ Navigator ทำงาน หากยังต้องการใช้ (เพื่อเลือกข้อความแบบของเทอร์มินัล หรือเพื่อเปิดเมนูคลิกขวาของเทอร์มินัล) ให้ <strong>กด Shift ค้างไว้</strong> ขณะลากหรือคลิก วิธีนี้ใช้ได้ในเทอร์มินัลส่วนใหญ่</p>
+<h2 id="การวางของเทอร์มินัลเอง">การวางของเทอร์มินัลเอง<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B9%80%E0%B8%AD%E0%B8%87" aria-hidden="true">§</a></h2>
+<p>เทอร์มินัลของคุณมีปุ่มวางของตัวเอง ปกติคือ <strong>Ctrl+Shift+V</strong> และมีรายการ Paste ในเมนูของมัน การวางนี้ทำโดยเทอร์มินัล: เทอร์มินัลพิมพ์เนื้อหาในคลิปบอร์ดของเดสก์ท็อปเข้าไปใน Navigator ราวกับคุณพิมพ์เอง จึงใช้ได้ไม่ว่าการตั้งค่าของ Navigator จะเป็นอย่างไร และไม่ว่าจะติดตั้งเครื่องมือคลิปบอร์ดหรือไม่</p>
+<p>นี่คือเหตุที่การวางข้อความที่คัดลอกจากโปรแกรมอื่นอาจใช้ได้ดี ขณะที่การคัดลอก <em>ออกจาก</em> Navigator ใช้ไม่ได้: ทิศทางแรกเป็นหน้าที่ของเทอร์มินัล ทิศทางที่สองเป็นหน้าที่ของ Navigator</p>
+<h2 id="การตั้งค่า-ใช้คลิปบอร์ดของระบบ">การตั้งค่า &quot;ใช้คลิปบอร์ดของระบบ&quot;<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A" aria-hidden="true">§</a></h2>
+<p><strong>ตัวเลือก &gt; การกำหนดค่า &gt; ตั้งค่าระบบ &gt; ใช้คลิปบอร์ดของระบบ</strong></p>
+<ul>
+<li><strong>เปิด</strong> (ค่าเริ่มต้น): คำสั่งคัดลอกนำข้อความไปไว้บนคลิปบอร์ดของเดสก์ท็อป โปรแกรมอื่นจึงวางได้ และคำสั่งวางอ่านคลิปบอร์ดของเดสก์ท็อป</li>
+<li><strong>ปิด</strong>: Navigator เก็บคลิปบอร์ดส่วนตัวของตัวเองไว้ เหมือนที่ DOS Navigator ทำ สิ่งที่คุณคัดลอกจะไม่ออกไปนอก Navigator ปุ่มวางของเทอร์มินัลเอง (Ctrl+Shift+V) ยังคงนำสิ่งที่อยู่ในคลิปบอร์ดของเดสก์ท็อปเข้ามาได้</li>
+</ul>
+<p>Navigator เก็บสำเนาของสิ่งที่คุณคัดลอกล่าสุดไว้เองเสมอ ไม่ว่าการตั้งค่านี้จะเป็นแบบใด</p>
+<h2 id="หมายเหตุเกี่ยวกับเทอร์มินัล">หมายเหตุเกี่ยวกับเทอร์มินัล<a class="anchor" href="#%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5" aria-hidden="true">§</a></h2>
+<p>เทอร์มินัลบางตัวเก็บปุ่มไว้ใช้เองก่อนที่ Navigator จะได้เห็น และแต่ละตัวต่างกันในเรื่องที่ว่าจะให้โปรแกรมใช้คลิปบอร์ดหรือไม่</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เทอร์มินัล</th>
+<th>เก็บไว้ใช้เอง</th>
+<th>ให้ Navigator ใช้คลิปบอร์ด</th>
+<th>สิ่งที่ต้องทำ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>คัดลอก: ได้ วาง: ถามคุณก่อน</td>
+<td>ยกเลิกการผูกปุ่ม (ด้านล่าง)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (เปลี่ยนไม่ได้)</td>
+<td>ไม่</td>
+<td>ติดตั้งเครื่องมือคลิปบอร์ด และใช้ Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm และเทอร์มินัลอื่นของ JetBrains</strong></td>
+<td>–</td>
+<td>ไม่</td>
+<td>ติดตั้งเครื่องมือคลิปบอร์ด</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>ตามค่าเริ่มต้น Ghostty ใช้ <strong>Ctrl+Ins</strong> คัดลอกส่วนที่เลือกของตัวเอง และ <strong>Shift+Ins</strong> วางส่วนที่เลือกหลัก ปุ่มเหล่านี้จึงไม่ถึง Navigator เลย นอกจากนี้ยังใช้ Shift+PgUp, Shift+PgDn, Shift+Home และ Shift+End ในการเลื่อนหน้าจอ ซึ่งตัวแก้ไขต้องใช้ในการทำเครื่องหมายข้อความ ให้เพิ่มบรรทัดต่อไปนี้ในไฟล์กำหนดค่าของ Ghostty แล้วเริ่ม Ghostty ใหม่ (ปิดทุกหน้าต่าง แค่เปิดแท็บใหม่ไม่พอ):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>คุณยังคัดลอกและวางใน Ghostty เองได้ด้วย Ctrl+Shift+C และ Ctrl+Shift+V</p>
+<p>Ghostty ขออนุญาตก่อนที่โปรแกรมจะ <em>อ่าน</em> คลิปบอร์ดได้ หากคุณไม่ได้ติดตั้งเครื่องมือคลิปบอร์ด Navigator จะไม่รอคำตอบของคุณ แต่จะวางสำเนาล่าสุดของตัวเองแทน หากต้องการให้ Navigator อ่านคลิปบอร์ดได้โดยไม่ต้องถาม ให้เพิ่ม:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>หากต้องการดูว่า Ghostty ผูกปุ่มใดไว้บ้าง ให้รัน <code>ghostty +list-keybinds --default</code></p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>เทอร์มินัลเหล่านี้สร้างบนไลบรารีเดียวกัน (VTE) ซึ่งจัดการ <strong>Ctrl+Ins</strong> (คัดลอก) และ <strong>Shift+Ins</strong> (วางส่วนที่เลือกหลัก) เอง ไม่มีการตั้งค่าใดที่จะคืนปุ่มเหล่านี้ได้ ดังนั้นให้ใช้ <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (หรือ Ctrl+Alt+C / X / V) แทน</p>
+<p>เทอร์มินัลเหล่านี้ยังไม่สนใจคำขอของโปรแกรมที่จะใช้คลิปบอร์ด ดังนั้น <strong>ต้องมีเครื่องมือคลิปบอร์ด</strong> จึงจะคัดลอกออกจาก Navigator ได้</p>
+<p>ใน <strong>xfce4-terminal</strong> ให้เปิด <em>Edit &gt; Preferences &gt; Advanced</em> และเปิด <strong>Disable all menu access keys</strong> และ <strong>Disable menu shortcut key</strong> ด้วย มิฉะนั้นเทอร์มินัลจะเปิดเมนูของตัวเองเมื่อกด Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H และ F10 ซึ่ง Navigator ใช้อยู่ เรื่องนี้ไม่เกี่ยวกับคลิปบอร์ด แต่เป็นปัญหาถัดไปที่คุณจะพบ</p>
+<h3 id="pycharm-และ-ide-อื่นของ-jetbrains">PyCharm และ IDE อื่นของ JetBrains<a class="anchor" href="#pycharm-%E0%B9%81%E0%B8%A5%E0%B8%B0-ide-%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87-jetbrains" aria-hidden="true">§</a></h3>
+<p>เทอร์มินัลในตัวไม่สนใจคำขอของโปรแกรมที่จะใช้คลิปบอร์ด จึงต้องติดตั้งเครื่องมือคลิปบอร์ด เมื่อปิด <em>ใช้คลิปบอร์ดของระบบ</em> การคัดลอกและวางภายใน Navigator ใช้ได้โดยไม่ต้องมีเครื่องมือ</p>
+<h2 id="เมื่อไม่มีเครื่องมือคลิปบอร์ด">เมื่อไม่มีเครื่องมือคลิปบอร์ด<a class="anchor" href="#%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94" aria-hidden="true">§</a></h2>
+<p>Navigator ยังทำงานได้แม้ไม่ได้ติดตั้งเครื่องมือคลิปบอร์ด:</p>
+<ul>
+<li>การคัดลอกและวาง <strong>ภายใน Navigator</strong> ใช้ได้ เมื่ออ่านคลิปบอร์ดของเดสก์ท็อปไม่ได้ Navigator จะวางสำเนาล่าสุดของตัวเอง ครั้งแรกที่เกิดเหตุการณ์นี้ จะมีข้อความแนะนำให้ติดตั้งเครื่องมือคลิปบอร์ด</li>
+<li>การคัดลอก <strong>ออกจาก Navigator</strong> ไปยังโปรแกรมอื่นใช้ได้ก็ต่อเมื่อเทอร์มินัลของคุณยอมรับคำขอ (Ghostty ยอมรับ ส่วน xfce4-terminal, GNOME Terminal และ PyCharm ไม่ยอมรับ)</li>
+<li>การวาง <strong>เข้าสู่ Navigator</strong> จากโปรแกรมอื่นใช้ได้เสมอด้วยปุ่มวางของเทอร์มินัลเอง (Ctrl+Shift+V)</li>
+</ul>
+<p>ข้อควรระวังคือ คำสั่งวางของ Navigator อาจวางสิ่งที่ <em>คุณคัดลอกล่าสุดใน Navigator</em> ไม่ใช่สิ่งที่คุณคัดลอกในโปรแกรมอื่นหลังจากนั้น</p>
+<h2 id="บนเซิร์ฟเวอร์ระยะไกลผ่าน-ssh">บนเซิร์ฟเวอร์ระยะไกลผ่าน ssh<a class="anchor" href="#%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh" aria-hidden="true">§</a></h2>
+<p>เมื่อคุณรัน Navigator บนเครื่องอื่นผ่าน ssh ตัว Navigator ทำงาน <em>ที่นั่น</em> แต่คลิปบอร์ดที่คุณต้องการอยู่บนเครื่อง <em>ของคุณ</em> เครื่องมือคลิปบอร์ดบนเซิร์ฟเวอร์ช่วยอะไรไม่ได้ด้วยตัวเอง: เซิร์ฟเวอร์ไม่มีเดสก์ท็อป <code>xclip</code> ที่นั่นจึงไม่มีที่ให้นำข้อความไปไว้ มีสามวิธีเชื่อมช่องว่างนี้ และใช้ได้มากกว่าหนึ่งวิธี</p>
+<p><strong>การคัดลอกและวางภายใน Navigator ใช้ได้เสมอ</strong> ไม่ว่าจะตั้งค่าอย่างไร เมื่อเข้าถึงคลิปบอร์ดบนเครื่องของคุณไม่ได้ Navigator จะวางสำเนาล่าสุดของตัวเอง</p>
+<h3 id="การวางเข้า-ปุ่มวางของเทอร์มินัล">การวางเข้า: ปุ่มวางของเทอร์มินัล<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5" aria-hidden="true">§</a></h3>
+<p>การวางของเทอร์มินัลเอง (ปกติคือ <strong>Ctrl+Shift+V</strong> หรือจากเมนูของมัน) พิมพ์เนื้อหาในคลิปบอร์ดบนเครื่องของคุณเข้าไปในเซสชัน ssh ไม่ต้องตั้งค่าอะไร และเป็นวิธีที่เร็วที่สุดในการนำข้อความเข้ามาจากเครื่องของคุณ เพราะไม่มีอะไรต้องส่งย้อนกลับไปดึงข้อมูล ปุ่มวางของ Navigator เองจำเป็นเฉพาะกับข้อความที่คุณคัดลอกภายใน Navigator</p>
+<h3 id="การคัดลอกออก-เทอร์มินัลของคุณ-osc-52">การคัดลอกออก: เทอร์มินัลของคุณ (OSC 52)<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%81-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B8%E0%B8%93-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator ขอให้เทอร์มินัลบนเครื่องของคุณนำข้อความที่คัดลอกไปไว้บนคลิปบอร์ด โดยใช้คุณสมบัติของเทอร์มินัลที่เรียกว่า OSC 52 คำขอนี้เดินทางผ่านการเชื่อมต่อ ssh เหมือนผลลัพธ์อื่น ๆ จึงไม่ต้องมีอะไรบนเซิร์ฟเวอร์ จะใช้ได้หรือไม่ขึ้นอยู่กับเทอร์มินัล <strong>บนเครื่องของคุณ</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>เทอร์มินัล</th>
+<th>การคัดลอกออก</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>ใช้ได้</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>ใช้ได้ (<code>clipboard_control</code> ต้องอนุญาต <code>write-clipboard</code> ซึ่งอนุญาตไว้ตามค่าเริ่มต้น)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>ใช้ได้ (<code>osc52</code> ใน <code>[terminal]</code> ต้องไม่เป็น <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>ไม่รองรับ ให้ใช้การส่งต่อ X11 (ด้านล่าง)</td>
+</tr>
+<tr>
+<td>PyCharm และเทอร์มินัลอื่นของ JetBrains</td>
+<td>ไม่รองรับ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>หากต้องการทดสอบเทอร์มินัลโดยไม่ใช้ Navigator ให้รันคำสั่งนี้บนเซิร์ฟเวอร์ แล้ววางบนเครื่องของคุณ:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>ถ้า <code>hello</code> มาถึง การคัดลอกออกจาก Navigator ก็ใช้ได้เช่นกัน ถ้าไม่มา แสดงว่าเทอร์มินัลของคุณไม่สนใจ OSC 52</p>
+<p>OSC 52 <em>อ่าน</em> คลิปบอร์ดได้ด้วย แต่เทอร์มินัลส่วนใหญ่ปฏิเสธหรือถามคุณก่อน ดังนั้นการวางเข้า ให้ใช้ปุ่มวางของเทอร์มินัล</p>
+<h3 id="ทั้งสองทาง-การส่งต่อ-x11">ทั้งสองทาง: การส่งต่อ X11<a class="anchor" href="#%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%95%E0%B9%88%E0%B8%AD-x11" aria-hidden="true">§</a></h3>
+<p>ssh นำการเชื่อมต่อ X11 จากเซิร์ฟเวอร์กลับมายังเครื่องของคุณได้ เซิร์ฟเวอร์จะได้ <code>DISPLAY</code> ที่นำไปสู่เดสก์ท็อปของคุณ และเครื่องมือคลิปบอร์ดของ Navigator บนเซิร์ฟเวอร์จะเข้าถึงคลิปบอร์ด <strong>ของคุณ</strong> ได้ ทั้งการคัดลอกและการวาง ไม่ว่าเทอร์มินัลของคุณจะรองรับอะไร</p>
+<p>สิ่งที่ต้องมี:</p>
+<ul>
+<li><strong>บนเครื่องของคุณ</strong>: X server เดสก์ท็อป X11 ทุกตัวมีอยู่แล้ว บน Wayland ใช้ XWayland ได้ ซึ่งใช้คลิปบอร์ดร่วมกับโปรแกรม Wayland</li>
+<li><strong>บนเซิร์ฟเวอร์</strong>: <code>xclip</code> (หรือ <code>xsel</code>) และ <code>xauth</code> (<code>sudo apt install xclip xauth</code> หรือ <code>sudo dnf install xclip xorg-x11-xauth</code>) และ <code>X11Forwarding yes</code> ใน <code>/etc/ssh/sshd_config</code> ซึ่งดิสทริบิวชันส่วนใหญ่ตั้งไว้แล้ว ตรวจสอบได้ด้วย <code>sudo sshd -T | grep -i x11forwarding</code></li>
+</ul>
+<p>จากนั้นเชื่อมต่อด้วย <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>ครั้งแรกคุณอาจเห็น <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> ซึ่งไม่เป็นอันตราย: <code>xauth</code> จะสร้างไฟล์นั้น และข้อความจะไม่ปรากฏอีก ตรวจสอบว่าใช้ได้ด้วย:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>เริ่ม Navigator จากเซสชันเดียวกันนั้น โดยเปิด <em>ใช้คลิปบอร์ดของระบบ</em> ไว้ หากต้องการส่งต่อ X11 ทุกครั้งที่เชื่อมต่อกับเซิร์ฟเวอร์นั้น ให้เพิ่มบรรทัดนี้ใน <code>~/.ssh/config</code> บนเครื่องของคุณ:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>สิ่งที่ควรรู้:</p>
+<ul>
+<li><strong>ความปลอดภัย</strong> <code>-Y</code> ไว้ใจเซิร์ฟเวอร์ให้เข้าถึงเซสชัน X ของคุณ: โปรแกรมบนเซิร์ฟเวอร์ หรือใครก็ตามที่มีสิทธิ์ root ที่นั่น อ่านการกดแป้นพิมพ์ หน้าจอ และคลิปบอร์ดของคุณได้ขณะที่คุณเชื่อมต่ออยู่ ใช้เฉพาะกับเซิร์ฟเวอร์ที่คุณไว้ใจ <code>-X</code> ธรรมดาจำกัดสิทธิ์ของเซิร์ฟเวอร์ แต่ข้อจำกัดนั้นอาจทำให้ <code>xclip</code> อ่านคลิปบอร์ดของคุณไม่ได้ การวางจึงอาจใช้ไม่ได้</li>
+<li><strong>การวางมีความหน่วงเล็กน้อย</strong> การวางแต่ละครั้งของ Navigator จะเริ่ม <code>xclip</code> บนเซิร์ฟเวอร์ ซึ่งดึงคลิปบอร์ดของคุณผ่านเครือข่าย ไม่กี่ร้อยมิลลิวินาทีถือเป็นเรื่องปกติเมื่อผ่านอินเทอร์เน็ต ปุ่มวางของเทอร์มินัลไม่ต้องส่งข้อมูลไปกลับ ถ้าการดึงใช้เวลานานกว่า 2 วินาที Navigator จะเลิกรอและวางสำเนาล่าสุดของตัวเอง</li>
+<li><strong>สิ่งที่คัดลอกอาจหายไปเมื่อตัดการเชื่อมต่อ</strong> <code>xclip</code> ให้บริการข้อความที่คัดลอกจากเซิร์ฟเวอร์ต่อไป ดังนั้นถ้าต้องใช้ข้อความนั้นภายหลัง ให้วางไว้ที่ใดที่หนึ่งบนเครื่องของคุณก่อนออกจากระบบ</li>
+</ul>
+<h3 id="ใน-tmux-หรือ-screen">ใน tmux หรือ screen<a class="anchor" href="#%E0%B9%83%E0%B8%99-tmux-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-screen" aria-hidden="true">§</a></h3>
+<p>ภายใน <strong>tmux</strong> ให้ tmux ส่งต่อคำขอคัดลอก OSC 52 ไปยังเทอร์มินัลของคุณ โดยเพิ่มบรรทัดนี้ใน <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>การส่งต่อ X11 ใช้ได้ใน tmux ตราบใดที่เซสชัน tmux เริ่มจากเซสชัน ssh ที่มีการส่งต่อ เซสชันที่สร้างไว้ก่อนหน้า หรือเชื่อมกลับจากการเชื่อมต่อใหม่ จะยังใช้ <code>DISPLAY</code> เดิม ให้รัน <code>export DISPLAY=...</code> ด้วยค่าใหม่ในเซสชันนั้น หรือเริ่ม Navigator ในหน้าต่าง tmux ใหม่</p>
+<p>ถ้าเทอร์มินัลแสดงอักขระขยะเมื่อคุณคัดลอก คุณปิดเส้นทางผ่านเทอร์มินัลได้โดยเริ่ม Navigator ด้วย <code>NAVKIT_CLIPBOARD=off nav</code></p>
+<h2 id="การแก้ปัญหา">การแก้ปัญหา<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2" aria-hidden="true">§</a></h2>
+<p><strong>คัดลอกแล้วไม่มีอะไรเกิดขึ้น หรือข้อความไม่ไปถึงโปรแกรมอื่น</strong>
+ไม่ได้ติดตั้งเครื่องมือคลิปบอร์ด และเทอร์มินัลของคุณไม่สนใจคำขอของ Navigator ให้ติดตั้ง <code>xclip</code> หรือ <code>wl-clipboard</code> (ดู <a href="#%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%A7%E0%B8%94%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7">เริ่มต้นอย่างรวดเร็ว</a>)</p>
+<p><strong>การวางได้ข้อความเก่า ไม่ใช่สิ่งที่เพิ่งคัดลอกในโปรแกรมอื่น</strong>
+Navigator อ่านคลิปบอร์ดของเดสก์ท็อปไม่ได้ จึงใช้สำเนาล่าสุดของตัวเอง ให้ติดตั้งเครื่องมือคลิปบอร์ด ใน Ghostty ตั้ง <code>clipboard-read = allow</code> ได้ด้วย ระหว่างนี้ให้ใช้ปุ่มวางของเทอร์มินัล (Ctrl+Shift+V)</p>
+<p><strong>Shift+Ins วางสิ่งที่ต่างจาก Ctrl+V</strong>
+เทอร์มินัลของคุณดักจับ Shift+Ins และวาง <em>ส่วนที่เลือกหลัก</em> (ข้อความล่าสุดที่คุณไฮไลต์ไว้ที่ใดก็ได้) แทนคลิปบอร์ด ใน Ghostty ให้ยกเลิกการผูกปุ่มตามที่แสดงข้างต้น ใน xfce4-terminal และ GNOME Terminal ให้ใช้ Ctrl+V</p>
+<p><strong>ปุ่มไม่ทำอะไรเลย</strong>
+เทอร์มินัลหรือเดสก์ท็อปของคุณน่าจะเก็บปุ่มนั้นไว้ จากซอร์สโค้ดของ Navigator ที่ checkout ไว้ คุณดูได้ว่าอะไรมาถึงจริง ๆ:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>กดปุ่มนั้น ถ้าไม่มีอะไรแสดง แสดงว่าเทอร์มินัลเก็บปุ่มไว้ กด <code>q</code> สองครั้งเพื่อออก ใช้ปุ่มอื่นที่ระบุไว้ข้างต้น หรือผูกปุ่มของคุณเอง (หัวข้อถัดไป)</p>
+<p><strong>ผ่าน ssh ข้อความที่คัดลอกไม่เคยมาถึงเครื่องของฉัน</strong>
+เซิร์ฟเวอร์ไม่มีเดสก์ท็อป และเทอร์มินัลบนเครื่องของคุณไม่สนใจ OSC 52 ให้ใช้การส่งต่อ X11 (<code>ssh -Y</code>) หรือเทอร์มินัลที่รองรับ OSC 52 ดู <a href="#%E0%B8%9A%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B0%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh">บนเซิร์ฟเวอร์ระยะไกลผ่าน ssh</a></p>
+<p><strong>ผ่าน ssh การวางใช้เวลาสักครู่</strong>
+เมื่อใช้การส่งต่อ X11 การวางแต่ละครั้งจะดึงคลิปบอร์ดของคุณผ่านเครือข่าย ให้ใช้ปุ่มวางของเทอร์มินัล (Ctrl+Shift+V) กับข้อความจากเครื่องของคุณ ซึ่งไม่ต้องส่งข้อมูลไปกลับ</p>
+<p><strong>ใช้ได้ในเทอร์มินัลหนึ่งแต่ไม่ได้ในอีกเทอร์มินัลหนึ่ง</strong>
+เป็นเรื่องที่คาดไว้ ตรวจดูเทอร์มินัลนั้นใน <a href="#%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A5">หมายเหตุเกี่ยวกับเทอร์มินัล</a></p>
+<h2 id="การเปลี่ยนปุ่ม">การเปลี่ยนปุ่ม<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1" aria-hidden="true">§</a></h2>
+<p>คุณเปลี่ยนปุ่มทุกปุ่มได้ใน <strong>ตัวเลือก &gt; การกำหนดค่า &gt; ปุ่มลัด</strong> หรือใน <code>~/.config/navigator/keybindings.ini</code> คำสั่งหนึ่งมีได้หลายปุ่ม คั่นด้วยจุลภาค:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>ปุ่มหนึ่งเป็นของคำสั่งได้เพียงคำสั่งเดียวในที่เดียวกัน หากต้องการให้ Ctrl+C ทำอย่างอื่นในตัวแก้ไข ให้นำปุ่มออกจาก <code>clipboard_copy</code> ก่อน</p>
+<p>Navigator เขียนไฟล์พร้อมค่าเริ่มต้นทั้งหมดเมื่อเริ่มครั้งแรก และคงสิ่งที่เขียนไว้ในไฟล์นั้น ถ้าไฟล์ของคุณเก่ากว่าการเปลี่ยนแปลงค่าเริ่มต้น ไฟล์จะคงปุ่มเดิมของคุณไว้ เลือกคำสั่งในกล่องโต้ตอบปุ่มลัด แล้วกด <strong>ค่าเริ่มต้น</strong> เพื่อรับปุ่มใหม่</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>วิธีใช้</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>การติดตั้ง</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>ก่อนหน้า</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>ถัดไป</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/th/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>ซอร์สโค้ด</a>
+</footer>
+</body>
+</html>

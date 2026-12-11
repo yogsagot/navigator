@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="tk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator-da göçürmek we goýmak - Navigator</title>
+<meta name="description" content="Terminal programmasynda göçürmek we goýmak görünişi ýaly ýönekeý däl. Navigator-yň öz penjiresi ýok, şonuň üçin grafiki redaktoryň edişi ýaly iş stolyňyzyň buferi bilen göni gepleşip bilmeýär. Oňa...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/clipboard.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/clipboard.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/clipboard.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator-da göçürmek we goýmak</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">M</span>azmuny</a>
+    <a href="../install/index.html"><span class="hot">G</span>urnama</a>
+    <a href="../dev/guides/tk/index.html"><span class="hot">G</span>ollanmalar</a>
+    <a href="../dev/reference/index.html"><span class="hot">S</span>algylanma</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="clipboard.html" lang="tk" aria-current="true">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/clipboard.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/clipboard.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/clipboard.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/clipboard.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ş</span>rift</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Ulgamyň deň giňlikli şrifti</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mazmuny</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mazmuny">
+    <div class="frame">
+      <p class="caption">Mazmuny</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator kömegi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Faýllar we bukjalar</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panelller</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Faýl amallary</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhiwler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Deňeşdirmek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Bukjalar agajy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Diskden başga ýerler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Root hökmünde işlemek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Birikmeler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Bellikler</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Faýllara seretmek we olary üýtgetmek</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Görüji</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makroslar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator bilen işlemek</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Buýruk setiri we konsol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator-y başlatmak</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Penjireler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialog penjireleri</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Göçürmek we goýmak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C3%A7alt-ba%C5%9Flamak">Çalt başlamak</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#d%C3%BCwmeler">Düwmeler</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sy%C3%A7an-we-esasy-sa%C3%BDla%C3%BDy%C5%9F">Syçan we esasy saýlaýyş</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminaly%C5%88yzy%C5%88-%C3%B6z-go%C3%BDmagy">Terminalyňyzyň öz goýmagy</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ulgam-buferi-sazlamasy">«Ulgam buferi» sazlamasy</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminal-bellikleri">Terminal bellikleri</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bufer-guralsyz">Bufer guralsyz</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ssh-arkaly-uzakdaky-serwerde">Ssh arkaly uzakdaky serwerde</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kyn%C3%A7ylyklary-%C3%A7%C3%B6zmek">Kynçylyklary çözmek</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#d%C3%BCwmeleri-%C3%BC%C3%BDtgetmek">Düwmeleri üýtgetmek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Sazlamalar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Düwmeler we reňkler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Ulanyjy menýusy we faýl baglanyşyklary</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html">Plaginler</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Gurallar</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Kalkulýator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Gurallar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Oýun</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Kömek barada kömek</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Plaginler</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API müşderisi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Bukjalaryň ölçegleri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Deslapky görnüş ýanynda</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Dil serwerleri</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Hyzmatlar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC müşderi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Prosesler sanawy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Taslamalar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_encryption/index.html">Şifrlemek</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="tk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator-da göçürmek we goýmak</h1>
+<article>
+<p>Terminal programmasynda göçürmek we goýmak görünişi ýaly ýönekeý däl. Navigator-yň öz penjiresi ýok, şonuň üçin
+grafiki redaktoryň edişi ýaly iş stolyňyzyň buferi bilen göni gepleşip bilmeýär. Oňa ýetmegiň iki ýoly bar:</p>
+<ul>
+<li><strong>Kiçijik bufer guraly</strong>, kompýuteriňizde gurlan (X11-de <code>xclip</code> ýa-da <code>xsel</code>, Wayland-da <code>wl-clipboard</code>).
+Navigator teksti gurala berýär, gural bolsa ony buferiň içine goýýar. Bu ygtybarly ýoldur.</li>
+<li><strong>Siziň terminalyňyz.</strong> Navigator terminaldan teksti buferiň içine goýmagy ýa-da ony yzyna okamagy haýyş edip biler.
+Käbir terminallar muny edýär, käbirleri ilki sizden soraýar, käbirleri bolsa haýyşy bütinleý äsgermezlik edýär.</li>
+</ul>
+<p>Mundan başga-da, terminallar käbir düwmeleri özleri üçin saklaýar, şonuň üçin bir terminalda göçürýän düwme beýlekisinde
+Navigator-a hiç haçan ýetmän biler. Bu gollanma nämäniň nirede işleýändigini we hemmesiniň özbaşdak işlemegi üçin
+nähili sazlamalydygyny düşündirýär.</p>
+<h2 id="çalt-başlamak">Çalt başlamak<a class="anchor" href="#%C3%A7alt-ba%C5%9Flamak" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Bufer guralyny guruň.</strong> Haýsy görnüşli iş stoly sessiýasyny ulanýandygyňyzy anyklaň:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Soň oňa degişli guralyny guruň:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sessiýa</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> <code>xclip</code> ýaly işleýär; diňe birine zerurlyk bar.</p>
+</li>
+<li>
+<p><strong>Redaktorda Ctrl+C, Ctrl+X we Ctrl+V ulanyň.</strong> Olar şu wagta çenli synag edilen her terminalda işleýär.</p>
+</li>
+<li>
+<p><strong>Ghostty ulanýan bolsaňyz</strong>, şu setirleri <code>~/.config/ghostty/config</code> (ýa-da <code>config.ghostty</code>) faýlyna goşuň we
+Ghostty-ni täzeden başladyň:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Köp adama gerek bolan zat şudur. Bu gollanmanyň galan bölegi onuň jikme-jiklikleridir. Navigator-y serwerde ssh arkaly
+işledýärsiňizmi? <a href="#ssh-arkaly-uzakdaky-serwerde">Ssh arkaly uzakdaky serwerde</a> bölümine serediň.</p>
+<h2 id="düwmeler">Düwmeler<a class="anchor" href="#d%C3%BCwmeler" aria-hidden="true">§</a></h2>
+<p>Düwmeler Navigator-da nirededigiňize bagly.</p>
+<h3 id="redaktorda-f4">Redaktorda (F4)<a class="anchor" href="#redaktorda-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Näme etmeli</th>
+<th>Basyň</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Göçürmek</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins ýa-da Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Kesmek</td>
+<td><strong>Ctrl+X</strong>, Shift+Del ýa-da Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Goýmak</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins ýa-da Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Bellenen bloky göçürmän pozmak</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dördüsi hem <strong>Redaktor</strong> menýusynyň ýokarsynda bar (redaktor işjeň wagty menýu zolagynda).</p>
+<p>Göçürmek we Kesmek bellenen blokda işleýär. Blok bellemek üçin kursory süýşürýän wagtyňyz Shift basyp duruň ýa-da syçan
+bilen süýräň.</p>
+<p>Düwmeleriň üç toplumy bar, sebäbi hiç bir toplum hemme ýerde işlemeýär:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> DOS Navigator-yň asyl düwmeleridir. Käbir terminallar Ctrl+Ins we Shift+Ins
+düwmelerini özleri üçin saklaýar (<a href="#terminal-bellikleri">Terminal bellikleri</a> bölümine serediň).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> beýleki her programmanyň ulanýan düwmeleridir.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> terminalyňyz ýa-da iş stolyňyz beýleki ikisini alan ýagdaýy üçin goşmaça
+toplumdyr.</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator-dan geldiňizmi?</strong> Onuň redaktory Ctrl+C, Ctrl+X we Ctrl+V düwmelerini Page Down, aşak süýşürmek we
+goşmak/üstünden ýazmak çalşygy üçin ulanýardy (WordStar düwmeleri). Navigator olary bufer üçin ulanýar. PgDn, Down we
+Ins entek şol işleri edýär. Beýleki WordStar düwmeleri (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S we şuňa meňzeşler)
+hem ilkibaşdaky ýagdaýda baglanmandyr; olary yzyna almak üçin Parametrler &gt; Konfigurasiýa &gt; Düwme baglamalary &gt; Ýüklemek
+bilen <code>keybindings_wordstar.ini</code> ýükläň, ýa-da DN-iň Ctrl+C/X/V düwmelerini hem almak üçin <code>keybindings_dn151.ini</code>
+ýükläň.</p>
+</blockquote>
+<h3 id="dialogyň-girizme-setirlerinde-we-buýruk-setirinde">Dialogyň girizme setirlerinde we buýruk setirinde<a class="anchor" href="#dialogy%C5%88-girizme-setirlerinde-we-bu%C3%BDruk-setirinde" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Näme etmeli</th>
+<th>Basyň</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Göçürmek</td>
+<td>Ctrl+Ins: saýlanany ýa-da hiç zat saýlanmasa, bütin setiri göçürýär. Ctrl+C saýlanany göçürýär.</td>
+</tr>
+<tr>
+<td>Kesmek</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Goýmak</td>
+<td>Shift+Ins ýa-da Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Setirde tekst saýlamak üçin Shift basyp kursory süýşüriň ýa-da syçan bilen süýräň.</p>
+<p>Panelleriň aşagyndaky buýruk setirinde <strong>Ctrl+E we Ctrl+X buýruk taryhynda yza we öňe gidýär</strong>, şonuň üçin Ctrl+X
+ol ýerde kesmeýär.</p>
+<h3 id="konsolda-ctrlo">Konsolda (Ctrl+O)<a class="anchor" href="#konsolda-ctrlo" aria-hidden="true">§</a></h3>
+<p>Teksti syçan bilen süýräp ýa-da sözüň üstünde goşa basyp saýlaň. Soň:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Näme etmeli</th>
+<th>Basyň</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Göçürmek</td>
+<td>Ctrl+Ins, ýa-da hiç bir programma işlemeýän wagty Ctrl+C</td>
+</tr>
+<tr>
+<td>Goýmak</td>
+<td>Terminalyňyzyň öz goýmak düwmesi (adatça Ctrl+Shift+V), ýa-da orta basyş</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Konsolda programma işleýän wagty Ctrl+C şol programma gidýär (adatça ony duruzmak üçin), garaşylyşy ýaly. Goýan tekstiňiz
+hem işleýän programma gidýär.</p>
+<h3 id="göçürmegiň-beýleki-ýollary">Göçürmegiň beýleki ýollary<a class="anchor" href="#g%C3%B6%C3%A7%C3%BCrmegi%C5%88-be%C3%BDleki-%C3%BDollary" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulýator</strong>: <em>Göçür</em> düwmesi (Classic) we <em>Kalkulýator &gt; Göçürmek</em> (her görnüşde) netijäni buferiň içine goýýar.</li>
+<li><strong>Ekran tutujy</strong> (Alt+Shift+Ins): meýdanyň ýerini we ölçegini strelkalar we Shift+strelkalar bilen üýtgediň, soň
+ekranyň şol bölegini tekst hökmünde göçürmek üçin Enter basyň -- ýa-da meýdany syçan bilen süýräp çykaryň, goýberenňizde
+göçürilýär. Esc ýa-da sag basyş göçürmän çykýar.</li>
+<li><strong>Sütün jemi</strong> (redaktorda Alt+Ins, dik bloklar açyk bolsa): bellenen sütündäki sanlary goşýar we jemini buferiň içine
+goýýar.</li>
+</ul>
+<h2 id="syçan-we-esasy-saýlaýyş">Syçan we esasy saýlaýyş<a class="anchor" href="#sy%C3%A7an-we-esasy-sa%C3%BDla%C3%BDy%C5%9F" aria-hidden="true">§</a></h2>
+<p>Linux-da hakykatda iki bufer bar:</p>
+<ul>
+<li><strong>bufer</strong>, Göçürmek bilen doldurylýan we Goýmak bilen okalýan;</li>
+<li><strong>esasy saýlaýyş</strong>, diňe tekst saýlanda doldurylýan we syçanyň orta düwmesi bilen goýulýan.</li>
+</ul>
+<p>Navigator şol bir düzgüne eýerýär. Redaktorda, konsolda ýa-da girizme setirinde teksti süýräp saýlanyňyzda ol esasy
+saýlaýyş bolýar, <strong>orta basyş</strong> bolsa esasy saýlaýyşy goýýar. <strong>Goşa basyş</strong> sözi saýlaýar.</p>
+<p>Navigator syçany özi ulanýandygy üçin, ol işleýän wagty terminalyň öz syçan saýlaýşy elýeterli däl. Ony ýene-de ulanmak
+üçin (teksti terminalyň edişi boýunça saýlamak ýa-da onuň sag basyş menýusyna ýetmek üçin) süýrýän ýa-da basýan wagtyňyz
+<strong>Shift basyp duruň</strong>. Bu köp terminalda işleýär.</p>
+<h2 id="terminalyňyzyň-öz-goýmagy">Terminalyňyzyň öz goýmagy<a class="anchor" href="#terminaly%C5%88yzy%C5%88-%C3%B6z-go%C3%BDmagy" aria-hidden="true">§</a></h2>
+<p>Terminalyňyzyň öz goýmak düwmesi bar, adatça <strong>Ctrl+Shift+V</strong>, we menýusynda Paste elementi. Şol goýmagy terminalyň özi
+edýär: ol iş stolyň buferini Navigator-a siz ýazan ýaly ýazýar. Ol Navigator-yň sazlamalaryna we bufer guralynyň gurlan
+ýa-da gurlan däldigine garamazdan işleýär.</p>
+<p>Şonuň üçin başga programmada göçürilen tekstiň goýulmagy gowy işläp biler, emma Navigator-dan <em>daşyna</em> göçürmek işlemeýär:
+birinji ugur terminalyň işi, ikinjisi bolsa Navigator-yňkydyr.</p>
+<h2 id="ulgam-buferi-sazlamasy">«Ulgam buferi» sazlamasy<a class="anchor" href="#ulgam-buferi-sazlamasy" aria-hidden="true">§</a></h2>
+<p><strong>Parametrler &gt; Konfigurasiýa &gt; Ulgamy sazlamak &gt; Ulgam buferi</strong></p>
+<ul>
+<li><strong>Açyk</strong> (ilkibaşdaky): Göçürmek teksti iş stolyňyzyň buferine goýýar, şonuň üçin beýleki programmalar ony goýup biler,
+Goýmak bolsa iş stolyň buferini okaýar.</li>
+<li><strong>Öçük</strong>: Navigator DOS Navigator-yň edişi ýaly öz hususy buferini saklaýar. Göçüren zatlaryňyzyň hiç biri Navigator-dan
+çykmaýar. Terminalyňyzyň öz goýmagy (Ctrl+Shift+V) iş stolyň buferinde näme bolsa şony ýene-de getirýär.</li>
+</ul>
+<p>Navigator, bu nähili bellenen bolsa-da, iň soňky göçüren zadyňyzyň öz nusgasyny hemişe saklaýar.</p>
+<h2 id="terminal-bellikleri">Terminal bellikleri<a class="anchor" href="#terminal-bellikleri" aria-hidden="true">§</a></h2>
+<p>Käbir terminallar düwmeleri Navigator olary görmänkä özleri üçin saklaýar, we programmanyň buferi ulanmagyna rugsat
+bermekleri boýunça tapawutlanýarlar.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Özi üçin alýar</th>
+<th>Navigator-a buferi ulanmaga rugsat berýär</th>
+<th>Näme etmeli</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Göçürmek: hawa. Goýmak: ilki sizden soraýar</td>
+<td>Düwmeleri baglanyşykdan aýyryň (aşakda)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (üýtgedip bolmaýar)</td>
+<td>Ýok</td>
+<td>Bufer guralyny guruň; Ctrl+C/X/V ulanyň</td>
+</tr>
+<tr>
+<td><strong>PyCharm we beýleki JetBrains terminallary</strong></td>
+<td>–</td>
+<td>Ýok</td>
+<td>Bufer guralyny guruň</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty ilkibaşda öz saýlanyny göçürmek üçin <strong>Ctrl+Ins</strong>, esasy saýlaýşy goýmak üçin <strong>Shift+Ins</strong> ulanýar, şonuň üçin
+şol düwmeler Navigator-a hiç haçan ýetmeýär. Ol ýene-de süýşürmek üçin Shift+PgUp, Shift+PgDn, Shift+Home we Shift+End
+ulanýar, olar bolsa redaktora tekst bellemek üçin gerek. Şuny Ghostty-iň konfigurasiýa faýlyna goşuň we Ghostty-ni
+täzeden başladyň (her penjiräni ýapyň; täze sahypa ýeterlik däl):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty-iň özünde Ctrl+Shift+C we Ctrl+Shift+V bilen ýene-de göçürip we goýup bilersiňiz.</p>
+<p>Ghostty programma buferi <em>okamazdan</em> öň rugsat soraýar. Bufer guralyňyz gurlan bolmasa, Navigator siziň jogabyňyzy
+garaşmaýar we öz soňky göçürmesini goýýar. Navigator-yň soramazdan buferi okamagy üçin şuny goşuň:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty-iň haýsy düwmeleri baglandygyny görmek üçin <code>ghostty +list-keybinds --default</code> işlediň.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Bu terminallaryň hemmesi bir kitaphanada (VTE) gurlan we <strong>Ctrl+Ins</strong> (göçürmek) bilen <strong>Shift+Ins</strong> (esasy saýlaýşy
+goýmak) düwmelerini özleri işleýär. Bu düwmeleri yzyna bermek üçin sazlama ýok, şonuň üçin olaryň ýerine
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (ýa-da Ctrl+Alt+C / X / V) ulanyň.</p>
+<p>Olar programmanyň buferi ulanmak haýyşlaryny hem äsgermezlik edýär, şonuň üçin Navigator-dan daşyna göçürmek üçin
+<strong>bufer guraly zerurdyr</strong>.</p>
+<p><strong>xfce4-terminal</strong>-da ýene-de <em>Edit &gt; Preferences &gt; Advanced</em> açyp <strong>Disable all menu access keys</strong> we <strong>Disable menu
+shortcut key</strong> açyň. Ýogsam terminal Navigator-yň ulanýan Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H we F10 düwmelerinde
+öz menýularyny açýar. Bunuň buferiň bilen baglanyşygy ýok, emma indiki duşjak zadyňyzdyr.</p>
+<h3 id="pycharm-we-beýleki-jetbrains-ide-leri">PyCharm we beýleki JetBrains IDE-leri<a class="anchor" href="#pycharm-we-be%C3%BDleki-jetbrains-ide-leri" aria-hidden="true">§</a></h3>
+<p>Içine gurlan terminal programmanyň buferi ulanmak haýyşlaryny äsgermezlik edýär, şonuň üçin bufer guralyny guruň. <em>Ulgam
+buferi</em> öçük bolsa, Navigator-yň içinde göçürmek we goýmak gural bolmasa-da işleýär.</p>
+<h2 id="bufer-guralsyz">Bufer guralsyz<a class="anchor" href="#bufer-guralsyz" aria-hidden="true">§</a></h2>
+<p>Navigator bufer guraly gurlan bolmasa-da işleýär:</p>
+<ul>
+<li><strong>Navigator-yň içinde</strong> göçürmek we goýmak işleýär. Iş stolyň buferini okap bolmanda, Navigator öz soňky göçürmesini
+goýýar. Bu ilkinji gezek bolanda, bufer guralyny gurmagy teklip edýän habar görkezilýär.</li>
+<li>Navigator-dan beýleki programmalara <strong>daşyna göçürmek</strong> diňe terminalyňyz haýyşy kabul edýän bolsa işleýär (Ghostty
+edýär; xfce4-terminal, GNOME Terminal we PyCharm etmeýär).</li>
+<li>Beýleki programmalardan <strong>Navigator-yň içine goýmak</strong> terminalyňyzyň öz goýmak düwmesi (Ctrl+Shift+V) bilen hemişe işleýär.</li>
+</ul>
+<p>Kemçilik şol: şonda Navigator-yň Goýmagy, başga programmada soňra göçüren zadyňyzy däl-de, <em>Navigator-da iň soňky
+göçüren zadyňyzy</em> goýup biler.</p>
+<h2 id="ssh-arkaly-uzakdaky-serwerde">Ssh arkaly uzakdaky serwerde<a class="anchor" href="#ssh-arkaly-uzakdaky-serwerde" aria-hidden="true">§</a></h2>
+<p>Navigator-y başga maşynda ssh arkaly işledeniňizde, Navigator <em>şol ýerde</em> işleýär, emma gerek bufer <em>siziň</em> kompýuteriňizde.
+Serwerdäki bufer guraly öz-özi kömek edip bilmeýär: serweriň iş stoly ýok, şonuň üçin ol ýerdäki <code>xclip</code>-iň teksti
+goýjak ýeri ýok. Boşlugy ýapmagyň üç ýoly bar we birden köpüsini ulanyp bilersiňiz.</p>
+<p><strong>Navigator-yň içinde göçürmek we goýmak, nämäni sazlanyňyzdan garamazdan, hemişe işleýär.</strong> Kompýuteriňizdäki buferi
+elýeterli bolmadyk wagty Navigator öz soňky göçürmesini goýýar.</p>
+<h3 id="içine-goýmak-terminalyňyzyň-goýmak-düwmesi">Içine goýmak: terminalyňyzyň goýmak düwmesi<a class="anchor" href="#i%C3%A7ine-go%C3%BDmak-terminaly%C5%88yzy%C5%88-go%C3%BDmak-d%C3%BCwmesi" aria-hidden="true">§</a></h3>
+<p>Terminalyňyzyň öz goýmagy (adatça <strong>Ctrl+Shift+V</strong> ýa-da onuň menýusy) ýerli buferiňizi ssh sessiýasyna ýazýar. Ol hiç
+hili sazlama talap etmeýär we kompýuteriňizden tekst getirmegiň iň çalt ýoludyr, sebäbi ony getirmek üçin hiç zat yzyna
+gitmeli däl. Navigator-yň öz goýmak düwmeleri diňe Navigator-yň içinde göçüren tekstiňiz üçin gerek.</p>
+<h3 id="daşyna-göçürmek-terminalyňyz-osc-52">Daşyna göçürmek: terminalyňyz (OSC 52)<a class="anchor" href="#da%C5%9Fyna-g%C3%B6%C3%A7%C3%BCrmek-terminaly%C5%88yz-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator ýerli terminalyňyzdan göçürilen teksti OSC 52 atly terminal mümkinçiligi bilen buferiňiziň içine goýmagy
+haýyş edýär. Haýyş ssh baglanyşygy boýunça beýleki çykyş ýaly gidýär, şonuň üçin serwerde hiç zat gerek däl. Ol işleýärmi
+ýa-da ýok, <strong>ýerli</strong> terminalyňyza bagly:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Daşyna göçürmek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Işleýär</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Işleýär (<code>clipboard_control</code> <code>write-clipboard</code> rugsat bermeli, ilkibaşda şeýle)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Işleýär (<code>[terminal]</code> içindäki <code>osc52</code> <code>Disabled</code> bolmaly däl)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Goldanmaýar; X11 forwarding ulanyň (aşakda)</td>
+</tr>
+<tr>
+<td>PyCharm we beýleki JetBrains terminallary</td>
+<td>Goldanmaýar</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Terminalyňyzy Navigator-syz synag etmek üçin şuny serwerde işlediň we soň kompýuteriňizde goýuň:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p><code>hello</code> gelse, Navigator-dan daşyna göçürmek hem işleýär. Gelmese, terminalyňyz OSC 52-ni äsgermezlik edýär.</p>
+<p>OSC 52 buferi <em>okap</em> hem biler, emma köp terminal ret edýär ýa-da ilki sizden soraýar, şonuň üçin içine goýmak üçin
+terminalyň goýmak düwmesini ulanyň.</p>
+<h3 id="iki-ugur-x11-forwarding">Iki ugur: X11 forwarding<a class="anchor" href="#iki-ugur-x11-forwarding" aria-hidden="true">§</a></h3>
+<p>Ssh X11 baglanyşyklaryny serwerden kompýuteriňize ibere bilýär. Şonda serwer iş stolyňyza barýan <code>DISPLAY</code> alýar we
+serwerdäki Navigator-yň bufer guraly, terminalyňyz näme goldasa-da, göçürmek we goýmak üçin <strong>siziň</strong> buferiňize ýetýär.</p>
+<p>Size gerek:</p>
+<ul>
+<li><strong>Kompýuteriňizde</strong>: X serweri. Her X11 iş stolynda bar; Wayland-da XWayland işi ýerine ýetirýär we buferi Wayland
+programmalary bilen paýlaşýar.</li>
+<li><strong>Serwerde</strong>: <code>xclip</code> (ýa-da <code>xsel</code>) we <code>xauth</code> (<code>sudo apt install xclip xauth</code>, ýa-da <code>sudo dnf install xclip xorg-x11-xauth</code>), we <code>/etc/ssh/sshd_config</code> içinde <code>X11Forwarding yes</code>, ony köp distributiw eýýäm bellär. Barlamak
+üçin <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Soň <strong><code>-Y</code></strong> bilen birikiň:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Ilkinji gezek <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> habaryny görüp bilersiňiz. Ol zyýansyz:
+<code>xauth</code> faýly döredýär we habar gaýdyp gelmeýär. Işleýändigini barlamak üçin:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Navigator-y şol bir sessiýadan, <em>Ulgam buferi</em> açyk bilen başladyň. Şol serwere her birikeňizde X11-i yzyna iberdirmek
+üçin kompýuteriňizdäki <code>~/.ssh/config</code> faýlyna şuny goşuň:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Bilmeli zatlar:</p>
+<ul>
+<li><strong>Howpsuzlyk.</strong> <code>-Y</code> serwere X sessiýaňyza ynanýar: ondaky programma ýa-da ol ýerdäki root eýesi birikip duran wagtyňyz
+düwme basyşlaryňyzy, ekranyňyzy we buferiňizi okap biler. Ony diňe ynanýan serwerleriňiz bilen ulanyň. Ýönekeý <code>-X</code>
+serweri çäklendirýär, emma çäklendirme <code>xclip</code>-iň buferiňizi okamagyny hem saklap biler, şonuň üçin goýmak işlemän biler.</li>
+<li><strong>Goýmak bir salym gijikýär.</strong> Navigator-yň her goýmagy serwerde <code>xclip</code> başladýar, ol buferiňizi tor arkaly getirýär.
+Internet boýunça birnäçe ýüz millisekunt adaty. Terminalyňyzyň goýmak düwmesi bu aýlawy aradan aýyrýar. Getirmek 2
+sekuntdan köp wagt alsa, Navigator ýüz öwürýär we öz soňky göçürmesini goýýar.</li>
+<li><strong>Göçürme baglanyşygy kesilende ýitip biler.</strong> <code>xclip</code> göçürilen teksti serwerden bermegi dowam etdirýär, şonuň üçin ony
+soňra gerek bolsa, çykmazdan öň kompýuteriňizde bir ýere goýuň.</li>
+</ul>
+<h3 id="tmux-ýa-da-screen-içinde">tmux ýa-da screen içinde<a class="anchor" href="#tmux-%C3%BDa-da-screen-i%C3%A7inde" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> içinde, tmux-yň OSC 52 göçürmek haýyşlaryny terminalyňyza geçirmegi üçin <code>~/.tmux.conf</code> faýlyna şuny goşuň:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 forwarding tmux-da, tmux sessiýasy forwarding bilen ssh sessiýasyndan başladylan bolsa işleýär. Öň döredilen ýa-da
+täze birikmeden täzeden birikdirilen sessiýa köne <code>DISPLAY</code>-ny saklaýar. Şol ýerde <code>export DISPLAY=...</code> täze baha bilen
+işlediň, ýa-da Navigator-y täze tmux penjiresinde başladyň.</p>
+<p>Terminal göçürýän wagty zir-zibil çap edýän bolsa, terminal ýoluny Navigator-y <code>NAVKIT_CLIPBOARD=off nav</code> bilen
+başladyp öçürip bilersiňiz.</p>
+<h2 id="kynçylyklary-çözmek">Kynçylyklary çözmek<a class="anchor" href="#kyn%C3%A7ylyklary-%C3%A7%C3%B6zmek" aria-hidden="true">§</a></h2>
+<p><strong>Göçürmek hiç zat etmeýär ýa-da tekst beýleki programmalara gelmeýär.</strong>
+Bufer guraly gurlan däl we terminalyňyz Navigator-yň haýyşyny äsgermezlik edýär. <code>xclip</code> ýa-da <code>wl-clipboard</code> guruň
+(<a href="#%C3%A7alt-ba%C5%9Flamak">Çalt başlamak</a> bölümine serediň).</p>
+<p><strong>Goýmak, başga programmada ýaňy göçüren zadymy däl-de, köne teksti goýýar.</strong>
+Navigator iş stolyň buferini okap bilmedi we öz soňky göçürmesini ulandy. Bufer guralyny guruň. Ghostty-de
+<code>clipboard-read = allow</code> hem belläp bilersiňiz. Şol wagta çenli terminalyňyzyň goýmak düwmesini (Ctrl+Shift+V) ulanyň.</p>
+<p><strong>Shift+Ins Ctrl+V-den başga zady goýýar.</strong>
+Terminalyňyz Shift+Ins-i tutdy we buferiň ýerine <em>esasy saýlaýşy</em> (islendik ýerde iň soňky ýagtyldan tekst) goýdy.
+Ghostty-de ony ýokarda görkezilişi ýaly baglanyşykdan aýyryň. xfce4-terminal we GNOME Terminal-da Ctrl+V ulanyň.</p>
+<p><strong>Düwme hiç zat etmeýär.</strong>
+Terminalyňyz ýa-da iş stolyňyz şol düwmäni saklaýandyr. Navigator çeşmesiniň göçürmesinden hakykatda näme gelýändigini
+görüp bilersiňiz:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Düwmäni basyň. Hiç zat çap edilmese, terminal ony saklady. Çykmak üçin <code>q</code> iki gezek basyň. Ýokarda sanalan beýleki
+düwmeleriň birini ulanyň, ýa-da öz düwmäňizi baglaň (indiki bölüm).</p>
+<p><strong>Ssh arkaly göçürilen tekst kompýuterime hiç haçan gelmeýär.</strong>
+Serweriň iş stoly ýok we ýerli terminalyňyz OSC 52-ni äsgermezlik edýär. X11 forwarding (<code>ssh -Y</code>) ýa-da OSC 52-ni
+goldaýan terminal ulanyň; <a href="#ssh-arkaly-uzakdaky-serwerde">Ssh arkaly uzakdaky serwerde</a> bölümine serediň.</p>
+<p><strong>Ssh arkaly goýmak bir salym alýar.</strong>
+X11 forwarding bilen her goýmak buferiňizi tor arkaly getirýär. Kompýuteriňizdäki tekst üçin terminalyňyzyň goýmak düwmesini
+(Ctrl+Shift+V) ulanyň; oňa aýlaw gerek däl.</p>
+<p><strong>Ol bir terminalda işleýär, beýlekisinde işlemeýär.</strong>
+Bu garaşylýar. Şol terminaly <a href="#terminal-bellikleri">Terminal bellikleri</a> bölüminde barlaň.</p>
+<h2 id="düwmeleri-üýtgetmek">Düwmeleri üýtgetmek<a class="anchor" href="#d%C3%BCwmeleri-%C3%BC%C3%BDtgetmek" aria-hidden="true">§</a></h2>
+<p>Her düwme siziň üýtgetmegiňiz üçin: <strong>Parametrler &gt; Konfigurasiýa &gt; Düwme baglamalary</strong> ýa-da
+<code>~/.config/navigator/keybindings.ini</code> içinde. Bir buýrugyň birnäçe düwmesi bolup biler, <code>,</code> nyşany bilen aýrylýar:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Bir düwme şol bir ýerde diňe bir buýruga degişli bolup biler. Redaktorda Ctrl+C-ni başga zada bermek üçin, ilki ony
+<code>clipboard_copy</code>-dan aýyryň.</p>
+<p>Navigator faýly ilkinji başlanýanda ähli ilkibaşdaky bahalary bilen ýazýar we ol ýerde ýazylany saklaýar. Faýlyňyz
+ilkibaşdaky bahalaryň üýtgemesinden köne bolsa, köne düwmeleriňizi saklaýar. Düwme baglamalary dialogynda buýrugy saýlaň
+we täzelerini almak üçin <strong>Deslapky</strong> basyň.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Kömek</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Gurnama</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Öňki</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Indiki</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/tk/clipboard.md" data-key="F8" rel="noopener"><span class="key">8</span>Çeşme kody</a>
+</footer>
+</body>
+</html>

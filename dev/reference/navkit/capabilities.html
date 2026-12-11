@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navkit.capabilities - Navigator</title>
+<meta name="description" content="Source: navkit/capabilities.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navkit/capabilities.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navkit.capabilities</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="app/index.html">app</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="application.html">application</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="bidi.html">bidi</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="capabilities.html" aria-current="page">capabilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="clipboard.html">clipboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="console.html">console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="database.html">database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="events.html">events</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="glyphs.html">glyphs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphemes.html">graphemes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="graphics.html">graphics</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="keyboard.html">keyboard</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="notify.html">notify</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="process.html">process</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="reactive.html">reactive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="screen.html">screen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="style.html">style</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stylesheet.html">stylesheet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="terminal.html">terminal</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="text.html">text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="tooltip.html">tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widget.html">widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navkit.capabilities</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navkit/capabilities.py" rel="noopener" class="external"><code>navkit/capabilities.py</code></a></p>
+<p>What the terminal on the other end can actually do.</p>
+<p><a href="#terminalinfo"><code>TerminalInfo</code></a> is a set of flags and the decisions that follow from
+them.  It exists so that those decisions are made <strong>once, at the edge</strong>, rather
+than being spread through the code that draws: a widget asks for the colour it
+wants, a stylesheet records the colour the original asked for, and only the
+last step before bytes reach the tty asks whether this terminal can express it.</p>
+<p>That order matters for the themes in particular.  Eight of DOS Navigator's
+eleven palettes reprogram the sixteen VGA colour registers, so the only honest
+transcription of one is the exact <code>#rrggbb</code> it asked for -- <code>BW.PAL</code> is a
+greyscale ramp whose <em>blue</em> register holds a grey, and writing <code>blue</code> in the
+sheet would come back a real blue on any terminal.  Baking a sixteen-colour
+approximation into the <code>.nss</code> at generation time would throw the original
+away for good, and on a terminal that can show it, for nothing.  Keeping the
+palette exact and quantising here gives the same result on a sixteen-colour
+terminal and the right one everywhere else.</p>
+<p>An <em>index</em> is the other half of the same question.  A sheet that says <code>blue</code>
+is not asking for whatever blue the terminal's own theme paints: it is the
+transcription of a palette that left the VGA colour registers alone, and those
+registers held values.  <a href="#terminalinfopalette"><code>TerminalInfo.palette</code></a> is where a caller says so.
+Set it and an index resolves to the colour the adapter really held, before the
+quantiser runs -- which costs nothing on a sixteen-colour terminal, where the
+result quantises straight back to the index it came from, and is what makes a
+theme look the same everywhere rather than only on terminals whose own palette
+happens to resemble a VGA one.  Left unset -- the default, because the kit
+knows nothing about DOS -- an index is passed through as it always was.</p>
+<p>Detection is deliberately conservative.  A terminal that does not say it
+supports more is assumed to do sixteen colours, because being downgraded on a
+capable terminal is a disappointment and being upgraded on an incapable one is
+a screenful of unreadable escape sequences.  <code>NAVKIT_COLORS</code> overrides the
+guess when the guess is wrong.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="terminalinfo"><code>TerminalInfo</code><a class="anchor" href="#terminalinfo" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">TerminalInfo</span>
+</code></pre>
+<p>What this terminal supports, and what to do about it.</p>
+<p>Every field is a plain flag so that a caller may state one outright rather
+than discovering it -- <code>TerminalInfo(colors=ANSI_BRIGHT)</code> in a test, or
+<a href="#terminalinfodetect"><code>detect()</code></a> in an application.</p>
+<h4 id="terminalinfocolors"><code>TerminalInfo.colors</code><a class="anchor" href="#terminalinfocolors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">colors</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">ANSI_BRIGHT</span>
+</code></pre>
+<p>How many distinct colours the terminal can name.  One of the constants
+above; compared with <code>&gt;=</code>, never for equality.</p>
+<h4 id="terminalinfoalt_screen"><code>TerminalInfo.alt_screen</code><a class="anchor" href="#terminalinfoalt_screen" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">alt_screen</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether <code>\x1b[?1049h</code> will be honoured.  False leaves the scrollback
+alone, which is what a pipe or a <code>dumb</code> terminal wants.</p>
+<h4 id="terminalinfomouse"><code>TerminalInfo.mouse</code><a class="anchor" href="#terminalinfomouse" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">mouse</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to ask for mouse reports at all.</p>
+<h4 id="terminalinfobracketed_paste"><code>TerminalInfo.bracketed_paste</code><a class="anchor" href="#terminalinfobracketed_paste" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bracketed_paste</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to ask for bracketed paste, so a paste arrives as one event.</p>
+<h4 id="terminalinfotitle"><code>TerminalInfo.title</code><a class="anchor" href="#terminalinfotitle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">title</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether <code>OSC 0</code> sets something a user can see.</p>
+<h4 id="terminalinfopalette"><code>TerminalInfo.palette</code><a class="anchor" href="#terminalinfopalette" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">palette</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>What a palette index <em>means</em> -- sixteen <code>(r, g, b)</code> triples, or
+<code>None</code> to leave that to the terminal's own theme.  See <a href="#terminalinfoadapt"><code>adapt()</code></a>.
+A tuple rather than a list because this dataclass has to stay hashable.</p>
+<h4 id="terminalinfoglyphs"><code>TerminalInfo.glyphs</code><a class="anchor" href="#terminalinfoglyphs" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">glyphs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">GLYPHS_UNICODE</span>
+</code></pre>
+<p>Which characters will arrive as shapes: one of the <code>GLYPHS_*</code> tiers,
+compared with <code>&gt;=</code>.  Unicode is the assumption when nobody has said
+otherwise, box drawing being safe on any terminal of the last thirty
+years that reads UTF-8.</p>
+<h4 id="terminalinfocharset"><code>TerminalInfo.charset</code><a class="anchor" href="#terminalinfocharset" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">charset</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'utf-8'</span>
+</code></pre>
+<p>The character set the terminal reads and sends, as a Python codec:
+<code>utf-8</code> almost everywhere, or the locale's legacy codeset -- KOI8-R,
+CP866, ISO-8859-2, EUC-JP -- on a terminal set up for one (a departure,
+asked for: <a href="terminal.html#terminal"><code>navkit.terminal.Terminal</code></a> encodes every frame in it,
+a character it has not falling back cell by cell, and the input and the
+console decode through it).  <code>NAVKIT_CHARSET</code> overrides the locale.</p>
+<h4 id="terminalinfokitty_keyboard"><code>TerminalInfo.kitty_keyboard</code><a class="anchor" href="#terminalinfokitty_keyboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">kitty_keyboard</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to push the kitty keyboard protocol, the only way a terminal
+reports a bare modifier and a release -- what lets a key bar follow a
+held Alt.  Pushed without a query, since a terminal that does not know
+it ignores it; <code>NAVKIT_KEYBOARD=legacy</code> is the way out if one does not.</p>
+<h4 id="terminalinfomodify_other_keys"><code>TerminalInfo.modify_other_keys</code><a class="anchor" href="#terminalinfomodify_other_keys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">modify_other_keys</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to ask for xterm's modifyOtherKeys (level 1) as well, for the
+terminals that never take the kitty push -- tmux with <code>extended-keys on</code> above all, which sends Ctrl+Enter or Ctrl+Shift+letter only to a
+program that asks this way.  Goes with <a href="#terminalinfokitty_keyboard"><code>kitty_keyboard</code></a>:
+<code>NAVKIT_KEYBOARD=legacy</code> turns both off.</p>
+<h4 id="terminalinfokeypad"><code>TerminalInfo.keypad</code><a class="anchor" href="#terminalinfokeypad" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keypad</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to put the keypad in application mode (DECKPAM), so a legacy
+terminal reports its <code>+</code> and <code>-</code> as keys of their own.  Off only
+where nothing interactive is on the other end.</p>
+<h4 id="terminalinfohyperlinks"><code>TerminalInfo.hyperlinks</code><a class="anchor" href="#terminalinfohyperlinks" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">hyperlinks</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether a cell's <a href="style.html#stylelink"><code>link</code></a> is written as an
+OSC 8 hyperlink.  A terminal that does not know OSC 8 swallows it as
+an unknown OSC, which is nearly all of them -- the Linux console is
+the exception, and prints the tail of it as text.</p>
+<h4 id="terminalinfoclipboard"><code>TerminalInfo.clipboard</code><a class="anchor" href="#terminalinfoclipboard" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">clipboard</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether a copy is written to the terminal's clipboard as OSC 52.  Off
+only where the sequence would be printed rather than swallowed; a
+terminal that knows it but refuses it -- VTE, most of all -- costs a
+few bytes, which is why <a href="clipboard.html"><code>navkit.clipboard</code></a> offers the copy to the
+desktop's own tools as well.</p>
+<h4 id="terminalinfocursor_color"><code>TerminalInfo.cursor_color</code><a class="anchor" href="#terminalinfocursor_color" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cursor_color</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the cursor's colour is set with OSC 12 (and given back with
+OSC 112).  Off where it would be printed rather than swallowed -- the
+Linux console again -- and on a plain terminal.</p>
+<h4 id="terminalinfobraille"><code>TerminalInfo.braille</code><a class="anchor" href="#terminalinfobraille" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">braille</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether the font draws braille (U+2800), which a spinner turns through
+at the Unicode tier.  Off on the Linux console, whose fonts have none
+and which is otherwise UTF-8 like any terminal.</p>
+<h4 id="terminalinfobidi"><code>TerminalInfo.bidi</code><a class="anchor" href="#terminalinfobidi" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bidi</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">BIDI_APP</span>
+</code></pre>
+<p>How right-to-left text is written out.  Navigator lays it out itself
+(<a href="bidi.html"><code>navkit.bidi</code></a>) and asks the terminal to reorder nothing (VTE's
+<code>CSI 8 l</code>, ignored elsewhere): <code>&quot;app&quot;</code>.  <code>&quot;words&quot;</code> is kitty,
+which reverses each right-to-left word as it shapes it whatever it is
+told, so the cells of such a word are sent reversed for it to put
+back (<a href="screen.html#for_words"><code>navkit.screen.for_words()</code></a>).</p>
+<h4 id="terminalinforeorders"><code>TerminalInfo.reorders</code><a class="anchor" href="#terminalinforeorders" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">reorders</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>A terminal that reorders whatever it is sent and ignores <code>CSI 8 l</code>,
+but can be told otherwise its own way: <code>&quot;konsole&quot;</code>, <code>&quot;mlterm&quot;</code>, or
+<code>&quot;&quot;</code> (<a href="terminal.html#bidi_switch"><code>navkit.terminal.bidi_switch()</code></a>).</p>
+<h4 id="terminalinfomultiplexer"><code>TerminalInfo.multiplexer</code><a class="anchor" href="#terminalinfomultiplexer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">multiplexer</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p><code>&quot;tmux&quot;</code> or <code>&quot;screen&quot;</code> when Navigator runs inside one.  screen
+passes a sequence on to the terminal wrapped in <code>DCS</code>; tmux, even with
+<code>allow-passthrough on</code>, delivers none of the bidi switches (probed),
+so inside it a terminal's own bidi has to be turned off by hand.</p>
+<h4 id="terminalinfographics"><code>TerminalInfo.graphics</code><a class="anchor" href="#terminalinfographics" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">graphics</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">''</span>
+</code></pre>
+<p>How a picture is drawn: <code>&quot;kitty&quot;</code> (the kitty graphics protocol),
+<code>&quot;sixel&quot;</code>, or <code>&quot;&quot;</code> for not at all.  Nothing in the environment says
+so, so it is <code>&quot;&quot;</code> until the terminal has been asked
+(<a href="#terminalinfoprobe_graphics"><code>probe_graphics</code></a>) or <code>NAVKIT_GRAPHICS</code> has said.</p>
+<h4 id="terminalinfoprobe_graphics"><code>TerminalInfo.probe_graphics</code><a class="anchor" href="#terminalinfoprobe_graphics" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">probe_graphics</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether the application should ask the terminal which of the two it
+speaks (<a href="terminal.html#terminalquery_graphics"><code>navkit.terminal.Terminal.query_graphics()</code></a>): an interactive
+terminal, no multiplexer in between, and <code>NAVKIT_GRAPHICS</code> unset.</p>
+<h4 id="terminalinfoclusters"><code>TerminalInfo.clusters</code><a class="anchor" href="#terminalinfoclusters" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">clusters</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'codepoints'</span>
+</code></pre>
+<p>Which code points the terminal draws in one cell, and how wide it
+makes it: one of <a href="graphemes.html#modes"><code>navkit.graphemes.MODES</code></a>.  Guessed from the
+environment, then measured once the terminal is running
+(<a href="#terminalinfoprobe_clusters"><code>probe_clusters</code></a>) unless <code>NAVKIT_CLUSTERS</code> said.</p>
+<h4 id="terminalinfoprobe_clusters"><code>TerminalInfo.probe_clusters</code><a class="anchor" href="#terminalinfoprobe_clusters" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">probe_clusters</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<p>Whether <a href="terminal.html#terminalstart"><code>navkit.terminal.Terminal.start()</code></a> measures it.</p>
+<h4 id="terminalinfocell_px"><code>TerminalInfo.cell_px</code><a class="anchor" href="#terminalinfocell_px" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">cell_px</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>One cell's <code>(width, height)</code> in pixels, or <code>None</code> while unknown --
+what a picture is scaled by to fill whole cells.</p>
+<h4 id="terminalinfofocus_reports"><code>TerminalInfo.focus_reports</code><a class="anchor" href="#terminalinfofocus_reports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">focus_reports</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<p>Whether to ask for focus reports (<code>CSI ? 1004 h</code>): the terminal then
+sends <code>CSI I</code> and <code>CSI O</code> as its window gains and loses the focus,
+which is how the application knows nobody is looking
+(<a href="application.html#applicationterminal_focused"><code>navkit.application.Application.terminal_focused</code></a>).  A terminal
+that does not know it ignores it; the Linux console has no windows.</p>
+<h4 id="terminalinfonotifications"><code>TerminalInfo.notifications</code><a class="anchor" href="#terminalinfonotifications" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">notifications</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'none'</span>
+</code></pre>
+<p>How a desktop notification is sent (<a href="notify.html"><code>navkit.notify</code></a>): one of
+<a href="../navigator/settings.html#notifications"><code>NOTIFICATIONS</code></a> -- <code>&quot;osc9&quot;</code> or <code>&quot;osc777&quot;</code> through the
+terminal, which reaches the desktop over ssh too, <code>&quot;notify-send&quot;</code> on
+this machine's own desktop, or <code>&quot;none&quot;</code>.</p>
+<h4 id="terminalinfotruecolor"><code>TerminalInfo.truecolor</code><a class="anchor" href="#terminalinfotruecolor" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">truecolor</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the terminal takes 24-bit colour.</p>
+<h4 id="terminalinfomonochrome"><code>TerminalInfo.monochrome</code><a class="anchor" href="#terminalinfomonochrome" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">monochrome</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the terminal has fewer than the eight ANSI colours.</p>
+<h4 id="terminalinforgb"><code>TerminalInfo.rgb()</code><a class="anchor" href="#terminalinforgb" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rgb</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>color</em> as the <code>(r, g, b)</code> this terminal shows it as, or <code>None</code>.</p>
+<p>For a sequence that takes a colour and no palette index -- OSC 12, the
+cursor's.  An index below 16 is the pinned palette's when there is one;
+without, only the terminal's theme knows it, and the answer is
+<code>None</code>, as it is for no colour and on a monochrome terminal.</p>
+<h4 id="terminalinfonerd_font"><code>TerminalInfo.nerd_font</code><a class="anchor" href="#terminalinfonerd_font" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">nerd_font</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the font is assumed to draw Nerd Font icons.</p>
+<h4 id="terminalinfounicode"><code>TerminalInfo.unicode</code><a class="anchor" href="#terminalinfounicode" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">unicode</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the font is assumed to draw Unicode's box and block characters, not just ASCII.</p>
+<h4 id="terminalinfodetect"><code>TerminalInfo.detect()</code><a class="anchor" href="#terminalinfodetect" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">detect</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">is_tty</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">palette</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">glyphs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">colors</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">TerminalInfo</span>
+</code></pre>
+<p>Read the environment for what this terminal admits to.</p>
+<p>The rules, most specific first:</p>
+<ul>
+<li><code>NAVKIT_COLORS</code> wins outright, being the escape hatch for when the
+rest of this guesses wrong.  It takes a depth name or a number.</li>
+<li><code>NO_COLOR</code> set to anything means no colour, per no-color.org.</li>
+<li><code>COLORTERM</code> is the only reliable statement of truecolor support.</li>
+<li><code>TERM</code> carrying <code>256color</code> means the extended palette; <code>dumb</code>
+or nothing at all means a terminal that cannot be assumed to do
+anything, and the interactive features are switched off with it.</li>
+<li>Anything else gets sixteen colours, which has been safe since about
+1990 and is the conservative half of a guess that has to be made.</li>
+</ul>
+<p><em>palette</em> is the caller's own answer to what an index means -- an
+application that transcribes a fixed palette states it here rather than
+discovering it, since no environment variable could say.
+<code>NAVKIT_PALETTE</code> overrides it either way: <code>dos</code> or <code>vga</code> pins the
+VGA registers, <code>terminal</code> (or <code>none</code>, <code>off</code>) hands the question
+back to the terminal's own theme.</p>
+<p><em>colors</em> is the caller's own answer to the depth: it replaces the
+guess from <code>COLORTERM</code>/<code>TERM</code> and outranks <code>NO_COLOR</code> (which
+defers to user configuration, as no-color.org asks), though not a
+plain terminal, which stays monochrome; <code>NAVKIT_COLORS</code> still
+overrides it.</p>
+<p><em>glyphs</em> is the same arrangement for the character repertoire, and
+<code>NAVKIT_GLYPHS</code> (<code>ascii</code>, <code>unicode</code>, <code>nerd</code>) overrides it.  Left
+to itself the guess runs: a plain terminal gets ASCII, one of the
+emulators in <a href="#_nerd_font"><code>_nerd_font()</code></a> gets the Nerd tier, a UTF-8 locale gets
+Unicode, a legacy charset Unicode if it draws boxes (KOI8-R, CP866) and
+ASCII if not, and anything else gets ASCII -- conservative in the same
+direction as the colour guess, since a missing glyph is a replacement
+box on every line of the frame.</p>
+<p><code>NAVKIT_CHARSET</code> names the terminal's character set, else the
+locale's codeset does (<a href="#terminalinfocharset"><code>charset</code></a>); a legacy one decides the
+glyph tier by what it can draw.</p>
+<p><code>NAVKIT_KEYBOARD</code> (<code>kitty</code>, or <code>legacy</code>) says whether to push the
+kitty keyboard protocol, which is otherwise pushed on any interactive
+terminal.</p>
+<p><code>NAVKIT_BIDI</code> (<code>app</code> or <code>words</code>) says how right-to-left text is
+written out (<a href="#terminalinfobidi"><code>bidi</code></a>), which is otherwise <code>words</code> in kitty and
+<code>app</code> everywhere else.</p>
+<p><code>NAVKIT_HYPERLINKS</code> (<code>on</code> or <code>off</code>) says whether to write OSC 8
+hyperlinks, which are otherwise written on any interactive terminal
+but the Linux console.  <code>NAVKIT_CLIPBOARD</code> does the same for OSC 52.</p>
+<p><code>NAVKIT_FOCUS</code> (<code>on</code> or <code>off</code>) says whether to ask for focus
+reports, which are otherwise asked of any interactive terminal but the
+Linux console.  <code>NAVKIT_NOTIFY</code> (<code>osc9</code>, <code>osc777</code>,
+<code>notify-send</code> or <code>none</code>) says how a desktop notification is sent,
+which is otherwise guessed by <a href="#_notifications"><code>_notifications()</code></a>.</p>
+<p><code>NAVKIT_GRAPHICS</code> (<code>kitty</code>, <code>sixel</code> or <code>none</code>) says how a
+picture is drawn, which is otherwise asked of the terminal once it is
+running -- but not inside tmux or screen, which pass neither protocol
+on unless told to, nor on the Linux console.</p>
+<p><code>NAVKIT_CLUSTERS</code> (<code>codepoints</code>, <code>marks</code> or <code>graphemes</code>) says
+how the terminal groups a letter and its vowel signs into cells
+(<a href="graphemes.html"><code>navkit.graphemes</code></a>), which is otherwise measured at the start.</p>
+<h4 id="terminalinfoadapt"><code>TerminalInfo.adapt()</code><a class="anchor" href="#terminalinfoadapt" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">adapt</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">pinned</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>color</em> as the nearest thing this terminal can actually name.</p>
+<p><em>pinned</em> False skips the palette for this colour: an index then means
+what the terminal's own theme says, whatever <a href="#terminalinfopalette"><code>palette</code></a> holds --
+which is what a child program's output asks for.</p>
+<p>With no <a href="#terminalinfopalette"><code>palette</code></a> set, an index the terminal can name is returned
+untouched, so a sheet that says <code>blue</code> keeps whatever blue the user's
+own theme paints.  Only a colour it cannot name -- a truecolor triple
+on a sixteen-colour tty, a 256-palette index on an eight-colour one --
+is quantised, and then against a fixed reference.</p>
+<p>With a palette set, an index is first resolved to the colour that
+palette holds for it and then treated like any other triple.  On a
+sixteen-colour terminal that is a round trip: <a href="#_nearest"><code>_nearest()</code></a> searches
+the very table <a href="#vga_palette"><code>VGA_PALETTE</code></a> came from and hands back the index
+it started with.  So pinning only ever changes what a terminal that can
+do better is asked for, which is what makes it safe to do by default.</p>
+<h4 id="terminalinfoadapt_style"><code>TerminalInfo.adapt_style()</code><a class="anchor" href="#terminalinfoadapt_style" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">adapt_style</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Style</span>
+</code></pre>
+<p><em>style</em> with both its colours put through <a href="#terminalinfoadapt"><code>adapt()</code></a>, and its
+link dropped if this terminal is not to be sent one.</p>
+<p>A <code>dim</code> style is dimmed here, by colour, wherever that colour is
+known -- see <a href="#_dim"><code>_dim()</code></a>.</p>
+<h4 id="terminalinfosgr"><code>TerminalInfo.sgr()</code><a class="anchor" href="#terminalinfosgr" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sgr</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The escape sequence selecting <em>style</em> on this terminal.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="depth_named"><code>depth_named()</code><a class="anchor" href="#depth_named" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">depth_named</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">default</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The colour depth <em>name</em> stands for -- a name in <code>_DEPTH_NAMES</code> or a
+plain number -- or <em>default</em> if it names nothing.</p>
+<p>Ignoring an unreadable name rather than raising matches
+<a href="glyphs.html#tier_named"><code>navkit.glyphs.tier_named()</code></a>, and for the same reason: it arrives from
+an environment variable or a command line.</p>
+<h3 id="_xterm_256"><code>_xterm_256()</code><a class="anchor" href="#_xterm_256" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_xterm_256</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The 256-colour palette: 16 system colours, a 6x6x6 cube, then greys.</p>
+<h3 id="_distance"><code>_distance()</code><a class="anchor" href="#_distance" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_distance</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">b</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Squared &quot;redmean&quot; distance -- cheap, and much closer to the eye than RGB.</p>
+<p>Plain Euclidean distance in RGB puts a saturated blue and a mid grey nearer
+each other than either is to what they look like, which shows up as the
+wrong sixteen-colour approximation for exactly the dark blues these
+palettes are full of.</p>
+<h3 id="_nearest"><code>_nearest()</code><a class="anchor" href="#_nearest" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_nearest</span><span class="p">(</span><span class="n">rgb</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The index of the closest of the first <em>count</em> palette entries to <em>rgb</em>.</p>
+<p>Indices 0-15 are skipped when quantising into the 256-colour palette: what
+a terminal paints for those is its own theme's business, so picking one
+would make the result depend on something we cannot see.  The cube and the
+grey ramp are fixed, and are what the extended palette is for.</p>
+<h3 id="rgb_of"><code>rgb_of()</code><a class="anchor" href="#rgb_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rgb_of</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p><em>color</em> as an <code>(r, g, b)</code> triple, resolving a palette index.</p>
+<h3 id="_nerd_font"><code>_nerd_font()</code><a class="anchor" href="#_nerd_font" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_nerd_font</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether Nerd Font glyphs can be expected to arrive as shapes.</p>
+<p>Two kinds of evidence, and neither is a guess about which font the user
+picked.  <code>NERD_FONT</code> is the de-facto variable a user already sets to say
+so; the rest name terminals that ship the symbol fallback themselves.</p>
+<p>A multiplexer hides all of it -- inside tmux or screen <code>TERM</code> becomes
+<code>screen-256color</code> and the marker variables are not forwarded -- so a
+session there reports Unicode and <code>NAVKIT_GLYPHS=nerd</code> is the answer.</p>
+<h3 id="_bidi"><code>_bidi()</code><a class="anchor" href="#_bidi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_bidi</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What the terminal does to right-to-left text that it must be paid back for.</p>
+<p>kitty shapes each run of cells -- a word, near enough -- in the direction
+of its script, which reverses a Hebrew or Arabic word that arrives in
+visual order; everything else known either reorders nothing (ghostty,
+xterm) or can be told not to (VTE's <code>CSI 8 l</code>).</p>
+<h3 id="_clusters"><code>_clusters()</code><a class="anchor" href="#_clusters" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_clusters</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The guess at <a href="#terminalinfoclusters"><code>TerminalInfo.clusters</code></a> until the terminal is
+measured: what the first frame is laid out by, so it is best right.</p>
+<h3 id="_reorders"><code>_reorders()</code><a class="anchor" href="#_reorders" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_reorders</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The terminal whose own bidi has to be switched off its own way, or <code>&quot;&quot;</code>.</p>
+<p>Probed (Oct 2026): Konsole and mlterm reorder each line as a paragraph
+and ignore <code>CSI 8 l</code>, but each takes a setting by escape -- Konsole's
+profile key through <code>OSC 50</code>, mlterm's <code>use_ctl</code> through <code>OSC 5379</code>.
+Their variables survive a multiplexer, which is what wraps the sequence.</p>
+<h3 id="_notifications"><code>_notifications()</code><a class="anchor" href="#_notifications" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_notifications</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>How a notification reaches the desktop from here, as best the environment says.</p>
+<p>A terminal known to show one is asked first, since its sequence follows
+the session over ssh: OSC 9 for kitty, Ghostty, WezTerm, iTerm2, Windows
+Terminal and ConEmu; OSC 777 for foot and urxvt.  Anything else -- VTE's
+terminals among them, which show neither unless patched -- falls back to
+<code>notify-send</code> when this machine has a desktop of its own and the session
+is not a remote one; otherwise there is no way, and <code>&quot;none&quot;</code>.</p>
+<h3 id="_multiplexer"><code>_multiplexer()</code><a class="anchor" href="#_multiplexer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_multiplexer</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><code>&quot;tmux&quot;</code> or <code>&quot;screen&quot;</code> when one stands between Navigator and the terminal.</p>
+<h3 id="_utf8"><code>_utf8()</code><a class="anchor" href="#_utf8" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_utf8</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the locale says this terminal is reading UTF-8.</p>
+<p>Most specific first, as POSIX orders them: <code>LC_ALL</code> overrides
+<code>LC_CTYPE</code>, which overrides <code>LANG</code>.</p>
+<h3 id="charset_named"><code>charset_named()</code><a class="anchor" href="#charset_named" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">charset_named</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>name</em> -- a locale's codeset, <code>KOI8-R</code>, <code>CP866</code>, <code>utf8</code> -- as the
+Python codec it is, or None for one that does not exist or that a
+terminal cannot be (<a href="#_stateful"><code>_STATEFUL</code></a>).</p>
+<h3 id="_charset"><code>_charset()</code><a class="anchor" href="#_charset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_charset</span><span class="p">(</span><span class="n">env</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The charset the locale says this terminal reads: the codeset after the
+<code>.</code> of the most specific of <code>LC_ALL</code>, <code>LC_CTYPE</code>, <code>LANG</code> (its
+<code>@modifier</code> aside).  A locale naming none -- <code>C</code>, <code>POSIX</code>,
+<code>ru_RU</code> -- says nothing, and UTF-8 is assumed as it always was: a
+<code>LANG=C</code> ssh session on a UTF-8 terminal is far commoner than a
+terminal that is neither.</p>
+<p>An <code>LC_CTYPE</code> of <code>C.UTF-8</code> beside an <code>LANG</code> naming another codeset
+is passed over: it is what Python itself puts there (PEP 538) when the
+locale <code>LANG</code> names is not installed -- the terminal is still what the
+user said.</p>
+<h3 id="_draws_boxes"><code>_draws_boxes()</code><a class="anchor" href="#_draws_boxes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_draws_boxes</span><span class="p">(</span><span class="n">charset</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>charset</em> has the single and double frames the Unicode tier
+draws -- KOI8-R/U, CP866, CP437, CP850 have; CP1251, ISO-8859-5, Latin-1
+and EUC-JP (single lines only) have not.  A tee it lacks (KOI8-U's <code>╢</code>,
+CP850's mixed ones) falls back to <code>+</code> alone, as any missing character
+does, which is no reason to give up the lines.</p>
+<h3 id="_known_rgb"><code>_known_rgb()</code><a class="anchor" href="#_known_rgb" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_known_rgb</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>color</em>'s exact value, or <code>None</code> if only the terminal knows it.</p>
+<p>An index below 16 is the terminal's theme's business -- <a href="#terminalinfoadapt"><code>adapt()</code></a> has
+already resolved one when a palette is pinned -- and the cube and the grey
+ramp above it are fixed.</p>
+<h3 id="_dim"><code>_dim()</code><a class="anchor" href="#_dim" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_dim</span><span class="p">(</span><span class="n">fg</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">bg</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]</span>
+</code></pre>
+<p>Faint as colours: <em>fg</em>, <em>bg</em>, and whether SGR 2 is still needed.</p>
+<p><strong>SGR 2 is not a colour, and terminals disagree about it.</strong> VTE -- and so
+xfce4-terminal, GNOME Terminal and every other terminal built on it --
+dims only a foreground named by <em>index</em>, and draws a direct-RGB one at
+full strength.  Ghostty and JediTerm dim both.  A pinned palette on a
+truecolor terminal sends nothing but direct RGB, so on VTE a faint frame
+came out exactly as bright as the frame before it.  And none of them dims
+a background at all.</p>
+<p>So wherever the colour is known it is dimmed here: the background scaled
+toward black, the foreground mixed toward that dimmed background (or
+toward black when the background is the terminal's default).  SGR 2 is
+kept only for a foreground whose value only the terminal knows -- its
+default, or an unpinned index -- which is the one case every terminal
+does dim.  Only a truecolor terminal comes here: below it a computed
+colour would be quantised to something coarser than the dimming itself.</p>
+<h3 id="_sgr"><code>_sgr()</code><a class="anchor" href="#_sgr" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_sgr</span><span class="p">(</span><span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">,</span> <span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Memoised because a frame asks for very few distinct styles, repeatedly.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="monochrome"><code>MONOCHROME</code><a class="anchor" href="#monochrome" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MONOCHROME</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<p>Colour depths, as the number of distinct colours the terminal can name.
+Compared with <code>&gt;=</code> throughout, so the exact values only have to be ordered.</p>
+<h3 id="_nerd_term_programs"><code>_NERD_TERM_PROGRAMS</code><a class="anchor" href="#_nerd_term_programs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_NERD_TERM_PROGRAMS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'wezterm'</span><span class="p">,</span> <span class="s1">'ghostty'</span><span class="p">)</span>
+</code></pre>
+<p>Terminals that <strong>bundle</strong> a Nerd Font symbol fallback, so the icons render
+whatever font the user configured.  That is a fact about the emulator
+rather than a guess about the font, which is what makes it safe to act on;
+every other terminal has to say so itself.</p>
+<h3 id="_depth_names"><code>_DEPTH_NAMES</code><a class="anchor" href="#_depth_names" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_DEPTH_NAMES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'mono'</span><span class="p">:</span> <span class="n">MONOCHROME</span><span class="p">,</span> <span class="s1">'monochrome'</span><span class="p">:</span> <span class="n">MONOCHROME</span><span class="p">,</span> <span class="s1">'none'</span><span class="p">:</span> <span class="n">MONOCHROME</span><span class="p">,</span> <span class="s1">'8'</span><span class="p">:</span> <span class="n">ANSI</span><span class="p">,</span><span class="o">...</span>
+</code></pre>
+<p>What <code>NAVKIT_COLORS</code> accepts, beyond a plain number.</p>
+<h3 id="_ansi_rgb"><code>_ANSI_RGB</code><a class="anchor" href="#_ansi_rgb" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ANSI_RGB</span> <span class="o">=</span> <span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">170</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">170</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">170</span><span class="p">,</span> <span class="mi">85</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">170</span><span class="p">),</span> <span class="p">(</span><span class="mi">170</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">170.</span><span class="o">..</span>
+</code></pre>
+<p>The sixteen ANSI colours as most terminals render them, in <strong>navkit's</strong>
+index order -- which is ANSI's, where 1 is red and 4 is blue, and not the
+DOS order the palettes are written in.  Only a reference for quantising: a
+terminal's own theme decides what it really paints, which is exactly why an
+index is left alone whenever the terminal can name it.</p>
+<h3 id="vga_palette"><code>VGA_PALETTE</code><a class="anchor" href="#vga_palette" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">VGA_PALETTE</span> <span class="o">=</span> <span class="n">_ANSI_RGB</span>
+</code></pre>
+<p>The same sixteen under the name that says what they <em>are</em>: the IBM VGA
+adapter's default DAC.  A DOS palette that reprograms no register is asking
+for exactly these.  <code>tools/palconv.py</code> carries them too, as the six-bit
+values a <code>.PAL</code> stores and in DOS's index order; here they are widened
+(<code>42 -&gt; 170</code>, <code>21 -&gt; 85</code>, <code>63 -&gt; 255</code>) and in ANSI's.  One table
+serves both jobs -- the reference the quantiser measures against, and the
+meaning an index has when a caller pins one.</p>
+<h3 id="_cube_levels"><code>_CUBE_LEVELS</code><a class="anchor" href="#_cube_levels" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_CUBE_LEVELS</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">95</span><span class="p">,</span> <span class="mi">135</span><span class="p">,</span> <span class="mi">175</span><span class="p">,</span> <span class="mi">215</span><span class="p">,</span> <span class="mi">255</span><span class="p">)</span>
+</code></pre>
+<p>The 6x6x6 colour cube's per-channel levels, and the 24 greys after it.</p>
+<h3 id="bidi_app"><code>BIDI_APP</code><a class="anchor" href="#bidi_app" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BIDI_APP</span> <span class="o">=</span> <span class="s1">'app'</span>
+</code></pre>
+<p>How right-to-left text reaches the terminal, per <a href="#terminalinfobidi"><code>TerminalInfo.bidi</code></a>.</p>
+<h3 id="notify_osc9"><code>NOTIFY_OSC9</code><a class="anchor" href="#notify_osc9" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTIFY_OSC9</span> <span class="o">=</span> <span class="s1">'osc9'</span>
+</code></pre>
+<p>How a desktop notification goes out, per <a href="#terminalinfonotifications"><code>TerminalInfo.notifications</code></a>.</p>
+<h3 id="_osc9_term_programs"><code>_OSC9_TERM_PROGRAMS</code><a class="anchor" href="#_osc9_term_programs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_OSC9_TERM_PROGRAMS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'ghostty'</span><span class="p">,</span> <span class="s1">'wezterm'</span><span class="p">,</span> <span class="s1">'iterm.app'</span><span class="p">)</span>
+</code></pre>
+<p><code>TERM_PROGRAM</code> values of terminals that show OSC 9 as a notification.</p>
+<h3 id="_osc9_markers"><code>_OSC9_MARKERS</code><a class="anchor" href="#_osc9_markers" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_OSC9_MARKERS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'KITTY_WINDOW_ID'</span><span class="p">,</span> <span class="s1">'GHOSTTY_RESOURCES_DIR'</span><span class="p">,</span> <span class="s1">'WEZTERM_PANE'</span><span class="p">,</span> <span class="s1">'ITERM_SESSION_I...</span>
+</code></pre>
+<p>Variables that only those terminals (and kitty, ConEmu, Windows Terminal) set.</p>
+<h3 id="_osc777_terms"><code>_OSC777_TERMS</code><a class="anchor" href="#_osc777_terms" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_OSC777_TERMS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'foot'</span><span class="p">,</span> <span class="s1">'rxvt-unicode'</span><span class="p">)</span>
+</code></pre>
+<p><code>TERM</code> prefixes of terminals that show OSC 777's <code>notify</code>.</p>
+<h3 id="_stateful"><code>_STATEFUL</code><a class="anchor" href="#_stateful" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_STATEFUL</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'iso2022'</span><span class="p">,</span> <span class="s1">'utf_7'</span><span class="p">,</span> <span class="s1">'hz'</span><span class="p">,</span> <span class="s1">'utf_16'</span><span class="p">,</span> <span class="s1">'utf_32'</span><span class="p">)</span>
+</code></pre>
+<p>Codecs a terminal's charset can never be: they keep a state between bytes
+(a shift into another set), so a frame cut anywhere would draw garbage.</p>
+<h3 id="graphics"><code>GRAPHICS</code><a class="anchor" href="#graphics" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GRAPHICS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'kitty'</span><span class="p">,</span> <span class="s1">'sixel'</span><span class="p">)</span>
+</code></pre>
+<p>The ways of drawing a picture <a href="#terminalinfographics"><code>TerminalInfo.graphics</code></a> names.</p>
+<h3 id="dim_foreground"><code>DIM_FOREGROUND</code><a class="anchor" href="#dim_foreground" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DIM_FOREGROUND</span> <span class="o">=</span> <span class="mf">0.35</span>
+</code></pre>
+<p>How far a dimmed foreground is mixed toward its background.  Lighter than
+Ghostty's <code>faint-opacity</code> default of 0.5, because the background dims too.</p>
+<h3 id="dim_background"><code>DIM_BACKGROUND</code><a class="anchor" href="#dim_background" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DIM_BACKGROUND</span> <span class="o">=</span> <span class="mf">0.75</span>
+</code></pre>
+<p>What a dimmed background is scaled by.  SGR 2 never touches a background.</p>
+<h3 id="full"><code>FULL</code><a class="anchor" href="#full" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FULL</span> <span class="o">=</span> <span class="n">TerminalInfo</span><span class="p">(</span><span class="n">colors</span><span class="o">=</span><span class="n">TRUECOLOR</span><span class="p">,</span> <span class="n">glyphs</span><span class="o">=</span><span class="n">GLYPHS_NERD</span><span class="p">)</span>
+</code></pre>
+<p>Everything on, for a caller that has no terminal to ask -- rendering to a
+string, a test, a buffer someone else will decide what to do with.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="bidi.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="clipboard.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navkit/capabilities.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ویجت‌ها - Navigator</title>
+<meta name="description" content="یک Widget مستطیلی در یک درخت است. خانه‌های خودش را رسم می‌کند، ممکن است صفحه‌کلید را بگیرد و رویدادهای موس را که به‌سوی او نشانه رفته‌اند دریافت می‌کند. هر چیزی روی صفحه، از قاب یک سطر پنل تا کل...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/fa_AF/03-widgets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/03-widgets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/03-widgets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/03-widgets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/03-widgets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/03-widgets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/03-widgets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/03-widgets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/03-widgets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/03-widgets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/03-widgets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/03-widgets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/03-widgets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/03-widgets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/03-widgets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/03-widgets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/03-widgets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/03-widgets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/03-widgets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/03-widgets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/03-widgets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/03-widgets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/03-widgets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/03-widgets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/03-widgets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/03-widgets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/03-widgets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/03-widgets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/03-widgets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/03-widgets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/03-widgets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/03-widgets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/03-widgets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/03-widgets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/03-widgets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/03-widgets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/03-widgets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/03-widgets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/03-widgets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/03-widgets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/03-widgets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/03-widgets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/03-widgets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/03-widgets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/03-widgets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/03-widgets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/03-widgets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/03-widgets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/03-widgets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/03-widgets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/03-widgets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/03-widgets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/03-widgets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/03-widgets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/03-widgets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/03-widgets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/03-widgets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/03-widgets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/03-widgets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/03-widgets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/03-widgets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/03-widgets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/03-widgets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/03-widgets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">ویجت‌ها</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../fa_AF/index.html"><span class="hot">ف</span>هرست</a>
+    <a href="../../../install/index.html"><span class="hot">ن</span>صب</a>
+    <a href="index.html"><span class="hot">ر</span>اهنماها</a>
+    <a href="../../reference/index.html"><span class="hot">م</span>رجع</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ز</span>بان</summary>
+      <ul class="menubox">
+<li><a href="../en/03-widgets.html" lang="en">English</a></li>
+<li><a href="../lv/03-widgets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/03-widgets.html" lang="ru">Русский</a></li>
+<li><a href="../he/03-widgets.html" lang="he">עברית</a></li>
+<li><a href="../ar/03-widgets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/03-widgets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/03-widgets.html" lang="zh">中文</a></li>
+<li><a href="../de/03-widgets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/03-widgets.html" lang="fr">Français</a></li>
+<li><a href="../es/03-widgets.html" lang="es">Español</a></li>
+<li><a href="../pt/03-widgets.html" lang="pt">Português</a></li>
+<li><a href="../it/03-widgets.html" lang="it">Italiano</a></li>
+<li><a href="../ko/03-widgets.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/03-widgets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/03-widgets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/03-widgets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/03-widgets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/03-widgets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/03-widgets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/03-widgets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/03-widgets.html" lang="th">ไทย</a></li>
+<li><a href="../hi/03-widgets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/03-widgets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/03-widgets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/03-widgets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/03-widgets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/03-widgets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/03-widgets.html" lang="ro">Română</a></li>
+<li><a href="../hu/03-widgets.html" lang="hu">Magyar</a></li>
+<li><a href="../el/03-widgets.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/03-widgets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/03-widgets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/03-widgets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/03-widgets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/03-widgets.html" lang="bg">Български</a></li>
+<li><a href="../hr/03-widgets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/03-widgets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/03-widgets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/03-widgets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/03-widgets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/03-widgets.html" lang="ca">Català</a></li>
+<li><a href="../ms/03-widgets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/03-widgets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/03-widgets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/03-widgets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/03-widgets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/03-widgets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/03-widgets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/03-widgets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/03-widgets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/03-widgets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/03-widgets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/03-widgets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/03-widgets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/03-widgets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/03-widgets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/03-widgets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/03-widgets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/03-widgets.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/03-widgets.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/03-widgets.html" lang="ne">नेपाली</a></li>
+<li><a href="03-widgets.html" lang="fa-AF" aria-current="true">دری</a></li>
+<li><a href="../ltg/03-widgets.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ق</span>لم</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> قلم هم‌عرض سیستم</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ فهرست</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="فهرست">
+    <div class="frame">
+      <p class="caption">فهرست</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">برای برنامه‌نویسان</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┤─</span><a class="label" href="index.html">راهنماهای برنامه‌نویسی</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="01-overview.html">مرور کلی</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="02-event-loop.html">حلقهٔ رویداد</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="03-widgets.html" aria-current="page">ویجت‌ها</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%87%D9%86%D8%AF%D8%B3%D9%87">هندسه</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%B1%D8%B3%D9%85">رسم</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AF%D8%B1%D8%AE%D8%AA">درخت</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%DA%86%D8%B1%D8%AE%D9%87%D9%94-%D8%B9%D9%85%D8%B1-mounted-%D9%88-unmounting">چرخهٔ عمر: mounted() و unmounting()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%81%D9%88%DA%A9%D9%88%D8%B3">فوکوس</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%DA%A9%D9%84%DB%8C%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D9%88%D8%B3">کلیدها و موس</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%88%DB%8C%D8%AC%D8%AA%D9%87%D8%A7%DB%8C-modal-%D9%88-%D8%B1%D9%88%DA%A9%D8%B4%D9%87%D8%A7">ویجت‌های modal و روکش‌ها</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┘─</span><a class="label" href="#%D9%85%DA%A9%D8%A7%D9%86%D9%86%D9%85%D8%A7">مکان‌نما</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="04-reactive.html">مقدارهای واکنشی</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="05-events-commands-keys.html">رویدادها، فرمان‌ها و کلیدها</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="06-stylesheets.html">برگه‌های سبک</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="07-nml-syntax.html">زبان .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="08-components.html">مؤلفه‌ها</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="09-dialogs-and-controls.html">کادرهای گفتگو و کنترل‌ها</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="10-windows-and-menus.html">پنجره‌ها و منوها</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="11-widgets-from-python.html">ویجت‌ها از Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="12-database.html">پایگاه داده</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="13-i18n.html">ترجمه و متن راست به چپ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="14-navigator-app.html">درون Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="15-plugins.html">نوشتن یک افزونه</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="16-testing.html">آزمون‌ها</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┘─</span><a class="label" href="../../reference/index.html">مرجع کتابخانه</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fa-AF" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">ویجت‌ها</h1>
+<article>
+<p>یک <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> مستطیلی در یک درخت است. خانه‌های خودش را رسم می‌کند، ممکن است صفحه‌کلید را بگیرد و رویدادهای موس را که به‌سوی او نشانه رفته‌اند دریافت می‌کند. هر چیزی روی صفحه، از قاب یک سطر پنل تا کل میزکار، یک ویجت است.</p>
+<h2 id="هندسه">هندسه<a class="anchor" href="#%D9%87%D9%86%D8%AF%D8%B3%D9%87" aria-hidden="true">§</a></h2>
+<p><code>x</code>، <code>y</code>، <code>width</code> و <code>height</code> واکنشی‌اند و <strong>نسبت به والد</strong> سنجیده می‌شوند. ریشه در مبدأ صفحه قرار دارد.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">box</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">"box"</span><span class="p">)</span>
+</code></pre>
+<p>برنامه در هر تغییر اندازه <a href="../../reference/navkit/widget.html#widgetlayout"><code>layout(width, height)</code></a> را روی ریشه فرامی‌خواند. به‌طور پیش‌فرض یک ویجت کل ناحیه را می‌گیرد و آن را به فرزندانش می‌سپارد، و از هر ضلعی که پیوند دارد کنار می‌رود. پس <strong>ویجتی که از Python جای‌گذاری می‌شود ضلع‌هایش را پیوند می‌دهد</strong> به‌جای آنکه به آن‌ها مقدار بدهد، وگرنه نخستین چیدمان آن را به اندازهٔ والدش بزرگ می‌کند:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+
+<span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">12</span><span class="p">)</span>            <span class="c1"># fixed rectangle</span>
+<span class="n">overlay</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                    <span class="c1"># follows the parent's size</span>
+<span class="n">status</span><span class="o">.</span><span class="n">height</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="mi">1</span><span class="p">)</span>        <span class="c1"># a size of its own ...</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>  <span class="c1"># ... and insets from the parent's edges</span>
+</code></pre>
+<p><a href="../../reference/navkit/widget.html#widgetpin_rect"><code>pin_rect()</code></a>، <a href="../../reference/navkit/widget.html#widgetfill_parent"><code>fill_parent()</code></a> و <a href="../../reference/navkit/widget.html#widgetpin_edges"><code>pin_edges()</code></a> کوتاه‌نوشت‌هایی برای <a href="04-reactive.html">پیوندها</a> هستند؛ هر شکل دیگری یک <code>bind()</code> از آنِ خودتان است:</p>
+<pre class="code" dir="ltr"><code><span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">3</span><span class="p">)</span>
+</code></pre>
+<p>در نشانه‌گذاری، هندسه به شکل ویژگی‌ها و <code>anchors:</code> نوشته می‌شود و همهٔ آن پیوندی است.</p>
+<h2 id="رسم">رسم<a class="anchor" href="#%D8%B1%D8%B3%D9%85" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetrender"><code>render(surface)</code></a> ویجت را رسم می‌کند، اما فرزندانش را نه. <a href="../../reference/navkit/screen.html#surface"><code>Surface</code></a> دقیقاً خود ویجت را می‌پوشاند، پس از <code>0, 0</code> رسم کنید؛ به بیرون از آن نمی‌توان دست یافت.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">DOUBLE_BOX</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Frame</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"title"</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">charset</span><span class="o">=</span><span class="n">DOUBLE_BOX</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">caption</span> <span class="o">=</span> <span class="s2">" Files "</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">caption</span><span class="p">))</span> <span class="o">//</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">caption</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"title"</span><span class="p">))</span>
+</code></pre>
+<ul>
+<li><a href="../../reference/navkit/screen.html#surfacefill"><code>fill(x, y, w, h, char, style)</code></a> یک مستطیل را پر می‌کند.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_text"><code>draw_text(x, y, text, style, max_width)</code></a> یک رشتهٔ متنی را رسم می‌کند و شمار خانه‌های به‌کاررفته را برمی‌گرداند.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_runs"><code>draw_runs(x, y, runs, max_width)</code></a> یک رشتهٔ متنی را با چند سبک رسم می‌کند که به شکل جفت‌های <code>(text, style)</code> داده می‌شوند.</li>
+<li><a href="../../reference/navkit/screen.html#surfacedraw_box"><code>draw_box(x, y, w, h, style, charset=, fill=)</code></a> یک قاب می‌کشد.</li>
+</ul>
+<p><strong>متن را با <code>draw_text</code>/<code>draw_runs</code> رسم کنید، هرگز خانه به خانه.</strong> این دو، عبری و عربی، نویسه‌های پهن و نشانه‌های ترکیبی را چیدمان می‌کنند و روی صفحهٔ راست به چپ قرینه می‌کنند. عنوانی با یک حرف برجسته، یک فراخوانی <code>draw_runs</code> است:</p>
+<pre class="code" dir="ltr"><code><span class="n">surface</span><span class="o">.</span><span class="n">draw_runs</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="p">[(</span><span class="s2">"~"</span><span class="p">,</span> <span class="n">normal</span><span class="p">),</span> <span class="p">(</span><span class="s2">"C"</span><span class="p">,</span> <span class="n">hot</span><span class="p">),</span> <span class="p">(</span><span class="s2">"opy"</span><span class="p">,</span> <span class="n">normal</span><span class="p">)])</span>
+</code></pre>
+<p>رنگ‌ها از برگهٔ سبک می‌آیند: <code>self.style</code> برای خود ویجت، <code>self.part_style(&quot;row&quot;, selected=True)</code> برای بخشی نام‌دار که ویجت رسم می‌کند (<a href="06-stylesheets.html">برگه‌های سبک</a> را ببینید). <a href="../../reference/navkit/widget.html#widgetrender_after"><code>render_after()</code></a> روی فرزندان رسم می‌کند، برای آرایه‌ای که باید بالای همه بنشیند.</p>
+<h2 id="درخت">درخت<a class="anchor" href="#%D8%AF%D8%B1%D8%AE%D8%AA" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetadd"><code>add(child)</code></a> فرزند را به انتها می‌افزاید و آن را برمی‌گرداند؛ آخرین فرزند بالای همه است. <a href="../../reference/navkit/widget.html#widgetremove"><code>remove(child)</code></a> آن را با هر چه زیرش است جدا می‌کند. <code>parent</code> و <code>children</code> همان‌اند که نامشان می‌گوید.</p>
+<pre class="code" dir="ltr"><code><span class="n">window</span> <span class="o">=</span> <span class="n">desktop</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">Window</span><span class="p">())</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">raise_child</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>   <span class="c1"># reorder; never remove and re-add to raise</span>
+<span class="n">desktop</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">window</span><span class="p">)</span>
+</code></pre>
+<p>می‌توان والد یک فرزند را در سازنده هم داد: <code>Label(parent=dialog)</code>.</p>
+<h2 id="چرخهٔ-عمر-mounted-و-unmounting">چرخهٔ عمر: <code>mounted()</code> و <code>unmounting()</code><a class="anchor" href="#%DA%86%D8%B1%D8%AE%D9%87%D9%94-%D8%B9%D9%85%D8%B1-mounted-%D9%88-unmounting" aria-hidden="true">§</a></h2>
+<p>ویجت تا وقتی در درخت یک برنامه است <em>نصب‌شده</em> (mounted) است (<a href="../../reference/navkit/widget.html#widgetis_mounted"><code>is_mounted</code></a>). <a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a> پس از پیوستن آن فراخوانده می‌شود (نخست والدها)؛ <a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a> درست پیش از رفتنش (نخست فرزندان). هر دو متدهای همگام ساده‌اند.</p>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Clock</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># The application, the stylesheet and the size are all there now.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">call_every</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tick</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">unmounting</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Release what the reactive layer does not own: timers, processes, files.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_timer</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_tick</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">invalidate</span><span class="p">()</span>
+</code></pre>
+<p>اثرها هم در <code>mounted()</code> ساخته می‌شوند؛ <code>remove()</code> آن‌ها را از میان برمی‌دارد (<a href="04-reactive.html">مقدارهای واکنشی</a> را ببینید).</p>
+<h2 id="فوکوس">فوکوس<a class="anchor" href="#%D9%81%D9%88%DA%A9%D9%88%D8%B3" aria-hidden="true">§</a></h2>
+<p>کلیدها به <a href="../../reference/navkit/application.html#applicationfocused"><code>Application.focused</code></a> می‌روند. ویجتی که آن‌ها را می‌خواهد <code>can_focus = True</code> را تنظیم می‌کند و با <a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> صفحه‌کلید را می‌گیرد. <a href="../../reference/navkit/app/focus.html#focusfocus_next"><code>focus_next()</code></a> در ترتیب Tab پیش می‌رود (ویجت‌های پیدا و فوکوس‌پذیر به ترتیب درخت).</p>
+<p>کلید نخست به ویجت فوکوس‌دار می‌رود، سپس به یکایک نیاکانش، تا گرداننده‌ای <code>True</code> برگرداند. وقتی هیچ چیز فوکوس ندارد، فقط به ریشه می‌رسد.</p>
+<pre class="code" dir="ltr"><code><span class="n">field</span> <span class="o">=</span> <span class="n">dialog</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">InputLine</span><span class="p">())</span>
+<span class="n">field</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>        <span class="c1"># InputLine already does this</span>
+<span class="n">field</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>                 <span class="c1"># False if it cannot take focus now</span>
+<span class="k">assert</span> <span class="n">field</span><span class="o">.</span><span class="n">focused</span>          <span class="c1"># computed; also the :focused state in a stylesheet</span>
+</code></pre>
+<p><code>can_focus</code> را در <code>__init__</code> یا با نشانه‌گذاری تنظیم کنید، هرگز به شکل یک صفت سادهٔ کلاس: چنین صفتی صفت واکنشی را می‌پوشاند.</p>
+<h2 id="کلیدها-و-موس">کلیدها و موس<a class="anchor" href="#%DA%A9%D9%84%DB%8C%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D9%88%D8%B3" aria-hidden="true">§</a></h2>
+<p><code>on_key</code> یک <a href="../../reference/navkit/events.html#keyevent"><code>KeyEvent</code></a> می‌گیرد: <code>name</code> کل کلید است (<code>&quot;ctrl+shift+f6&quot;</code>)، <code>matches()</code> با مشخصه‌ها مقایسه می‌کند، <code>char</code> متن تایپ‌شده است و <code>is_printable</code> می‌گوید آیا باید آن را درج کرد.</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"ctrl+y"</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">delete_line</span><span class="p">()</span>
+    <span class="k">elif</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">char</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>  <span class="c1"># not ours: let the ancestors have it</span>
+    <span class="k">return</span> <span class="kc">True</span>
+</code></pre>
+<p><code>on_mouse_click</code> یک <a href="../../reference/navkit/events.html#mouseclickevent"><code>MouseClickEvent</code></a> در <strong>مختصات خود ویجت</strong> می‌گیرد. این رویداد هر گزارش موس است، حرکت‌ها و چرخ هم، پس <code>action</code> و <code>button</code> را بررسی کنید. دوبار کلیک پس از فشردنش به شکل یک <code>DoubleClickEvent</code> (<code>on_double_click</code>) می‌رسد؛ چسباندن به شکل یک <code>PasteEvent</code> (<code>on_paste</code>) که مانند یک کلید به مسیر فوکوس عرضه می‌شود.</p>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_mouse_click</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"left"</span> <span class="ow">and</span> <span class="n">event</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"press"</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="n">event</span><span class="o">.</span><span class="n">y</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_wheel</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">scroll</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span> <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">button</span> <span class="o">==</span> <span class="s2">"wheel_up"</span> <span class="k">else</span> <span class="mi">3</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">return</span> <span class="kc">False</span>
+</code></pre>
+<p>کلیدهایی که به فرمان‌ها بسته شده‌اند ابزاری بهتر از یک <code>on_key</code> طولانی‌اند؛ <a href="05-events-commands-keys.html">رویدادها، فرمان‌ها و کلیدها</a> را ببینید.</p>
+<h2 id="ویجتهای-modal-و-روکشها">ویجت‌های modal و روکش‌ها<a class="anchor" href="#%D9%88%DB%8C%D8%AC%D8%AA%D9%87%D8%A7%DB%8C-modal-%D9%88-%D8%B1%D9%88%DA%A9%D8%B4%D9%87%D8%A7" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/app/focus.html#focusoverlay"><code>Application.overlay(widget)</code></a> ویجتی را به عنوان آخرین فرزند ریشه، بالای همه چیز، می‌افزاید. ویجتی با <code>modal = True</code> تا وقتی نصب‌شده است همهٔ ورودی را می‌گیرد: فوکوس درون آن می‌ماند، کلیک‌های بیرون از آن به هیچ جا نمی‌رسند و جدول کلیدهای خود برنامه کنار می‌رود. برداشتن آن فوکوس را بازمی‌گرداند.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Popup</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modal</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_box</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="n">fill</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Esc closes"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>  <span class="c1"># a modal keeps every key</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Screen</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">):</span>
+            <span class="n">popup</span> <span class="o">=</span> <span class="n">Popup</span><span class="p">()</span>
+            <span class="n">popup</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>  <span class="c1"># bound, or it would fill the screen</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="o">.</span><span class="n">overlay</span><span class="p">(</span><span class="n">popup</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="n">screen</span> <span class="o">=</span> <span class="n">Screen</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">screen</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="n">screen</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">modals</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"f2"</span><span class="p">),</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">modals</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">modal</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span>          <span class="c1"># goes to the popup, not to the screen</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"escape"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">),</span>          <span class="c1"># back to the screen</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">modals</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">Popup</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">screen</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"f2"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">focused</span> <span class="ow">is</span> <span class="n">screen</span> <span class="ow">and</span> <span class="n">app</span><span class="o">.</span><span class="n">modal</span> <span class="ow">is</span> <span class="kc">None</span>
+</code></pre>
+<p>کادرهای گفتگو، پنجره‌ها و منوها بر این پایه ساخته شده‌اند؛ <code>Dialog.execute()</code> در navml خودش را روکش می‌کند و هنگام بسته شدن پاسخ می‌دهد (<a href="09-dialogs-and-controls.html">کادرهای گفتگو و کنترل‌ها</a>). هندسهٔ یک کادر گفتگو باید پیوندی باشد، به همان دلیلی که هندسهٔ این popup.</p>
+<h2 id="مکاننما">مکان‌نما<a class="anchor" href="#%D9%85%DA%A9%D8%A7%D9%86%D9%86%D9%85%D8%A7" aria-hidden="true">§</a></h2>
+<p>مکان‌نمای پایانه فقط جایی نشان داده می‌شود که ویجتی در مسیر فوکوس آن را بخواهد. <a href="../../reference/navkit/widget.html#widgetcursor_position"><code>cursor_position()</code></a> مقدار <code>(x, y)</code> را در مختصات خود ویجت برمی‌گرداند، یا <code>None</code>. شکل آن ویژگی سبک <a href="../../reference/navkit/widget.html#widgetcaret"><code>caret</code></a> است.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Line</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">text</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">cursor_position</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">),</span> <span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">is_printable</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">+=</span> <span class="n">event</span><span class="o">.</span><span class="n">char</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">matches</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+
+<span class="n">line</span> <span class="o">=</span> <span class="n">Line</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">line</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">line</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span><span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="s2">"h"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"i"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"x"</span><span class="p">),</span> <span class="n">KeyEvent</span><span class="p">(</span><span class="s2">"backspace"</span><span class="p">)])</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">text</span> <span class="o">==</span> <span class="s2">"hi"</span>
+<span class="k">assert</span> <span class="n">line</span><span class="o">.</span><span class="n">cursor_position</span><span class="p">()</span> <span class="o">==</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../fa_AF/index.html" data-key="F1"><span class="key">1</span>راهنما</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>نصب</a>
+<a href="02-event-loop.html" data-key="F3" rel="previous"><span class="key">3</span>قبلی</a>
+<a href="04-reactive.html" data-key="F4" rel="next"><span class="key">4</span>بعدی</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/fa_AF/03-widgets.md" data-key="F8" rel="noopener"><span class="key">8</span>کد منبع</a>
+</footer>
+</body>
+</html>

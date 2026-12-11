@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从 Python 使用控件 - Navigator</title>
+<meta name="description" content="标记能做的一切都可以用 Python 完成：标记只是生成 Python 代码。本页在代码中构建、修改、绑定、查找控件，给控件焦点并移除控件，最后总结那些容易踩坑的规则。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh/11-widgets-from-python.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/11-widgets-from-python.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/11-widgets-from-python.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/11-widgets-from-python.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/11-widgets-from-python.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/11-widgets-from-python.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/11-widgets-from-python.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/11-widgets-from-python.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/11-widgets-from-python.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/11-widgets-from-python.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/11-widgets-from-python.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/11-widgets-from-python.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/11-widgets-from-python.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/11-widgets-from-python.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/11-widgets-from-python.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/11-widgets-from-python.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/11-widgets-from-python.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/11-widgets-from-python.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/11-widgets-from-python.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/11-widgets-from-python.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/11-widgets-from-python.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/11-widgets-from-python.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/11-widgets-from-python.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">从 Python 使用控件</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh/index.html"><span class="hot">目</span>录</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/11-widgets-from-python.html" lang="en">English</a></li>
+<li><a href="../lv/11-widgets-from-python.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/11-widgets-from-python.html" lang="ru">Русский</a></li>
+<li><a href="../he/11-widgets-from-python.html" lang="he">עברית</a></li>
+<li><a href="../ar/11-widgets-from-python.html" lang="ar">العربية</a></li>
+<li><a href="../ja/11-widgets-from-python.html" lang="ja">日本語</a></li>
+<li><a href="11-widgets-from-python.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../de/11-widgets-from-python.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/11-widgets-from-python.html" lang="fr">Français</a></li>
+<li><a href="../es/11-widgets-from-python.html" lang="es">Español</a></li>
+<li><a href="../pt/11-widgets-from-python.html" lang="pt">Português</a></li>
+<li><a href="../it/11-widgets-from-python.html" lang="it">Italiano</a></li>
+<li><a href="../ko/11-widgets-from-python.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/11-widgets-from-python.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/11-widgets-from-python.html" lang="uk">Українська</a></li>
+<li><a href="../pl/11-widgets-from-python.html" lang="pl">Polski</a></li>
+<li><a href="../tr/11-widgets-from-python.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/11-widgets-from-python.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/11-widgets-from-python.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/11-widgets-from-python.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/11-widgets-from-python.html" lang="th">ไทย</a></li>
+<li><a href="../hi/11-widgets-from-python.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/11-widgets-from-python.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/11-widgets-from-python.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/11-widgets-from-python.html" lang="ur">اردو</a></li>
+<li><a href="../cs/11-widgets-from-python.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/11-widgets-from-python.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/11-widgets-from-python.html" lang="ro">Română</a></li>
+<li><a href="../hu/11-widgets-from-python.html" lang="hu">Magyar</a></li>
+<li><a href="../el/11-widgets-from-python.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/11-widgets-from-python.html" lang="da">Dansk</a></li>
+<li><a href="../fi/11-widgets-from-python.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/11-widgets-from-python.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/11-widgets-from-python.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/11-widgets-from-python.html" lang="bg">Български</a></li>
+<li><a href="../hr/11-widgets-from-python.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/11-widgets-from-python.html" lang="sr">Српски</a></li>
+<li><a href="../sl/11-widgets-from-python.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/11-widgets-from-python.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/11-widgets-from-python.html" lang="et">Eesti</a></li>
+<li><a href="../ca/11-widgets-from-python.html" lang="ca">Català</a></li>
+<li><a href="../ms/11-widgets-from-python.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/11-widgets-from-python.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/11-widgets-from-python.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/11-widgets-from-python.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/11-widgets-from-python.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/11-widgets-from-python.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/11-widgets-from-python.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/11-widgets-from-python.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/11-widgets-from-python.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/11-widgets-from-python.html" lang="gl">Galego</a></li>
+<li><a href="../eu/11-widgets-from-python.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/11-widgets-from-python.html" lang="sq">Shqip</a></li>
+<li><a href="../is/11-widgets-from-python.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/11-widgets-from-python.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/11-widgets-from-python.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/11-widgets-from-python.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/11-widgets-from-python.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/11-widgets-from-python.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/11-widgets-from-python.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/11-widgets-from-python.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/11-widgets-from-python.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/11-widgets-from-python.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">开发者</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">编程指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概述</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件循环</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">响应式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令和按键</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">样式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 语言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">组件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">对话框和控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">窗口和菜单</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html" aria-current="page">从 Python 使用控件</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%9E%84%E9%80%A0">构造</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%B7%BB%E5%8A%A0%E5%92%8C%E6%94%BE%E7%BD%AE">添加和放置</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%87%AA%E5%B7%B1%E7%9A%84%E6%8E%A7%E4%BB%B6%E6%97%A0%E7%95%8C%E9%9D%A2%E8%BF%90%E8%A1%8C">自己的控件，无界面运行</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BF%AE%E6%94%B9%E5%B1%9E%E6%80%A7">修改属性</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%89%AF%E4%BD%9C%E7%94%A8%E5%B1%9E%E4%BA%8E-mounted">副作用属于 mounted()</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%9F%A5%E6%89%BE%E6%8E%A7%E4%BB%B6">查找控件</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%84%A6%E7%82%B9">焦点</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%A7%BB%E9%99%A4">移除</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%85%B3%E9%97%AD%E7%AA%97%E5%8F%A3%E5%92%8C%E5%AF%B9%E8%AF%9D%E6%A1%86">关闭窗口和对话框</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E4%BB%8E%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0%E5%90%AF%E5%8A%A8%E5%AF%B9%E8%AF%9D%E6%A1%86">从处理函数启动对话框</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">数据库</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻译与从右到左的文本</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的内部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">编写插件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">测试</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">库参考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">从 Python 使用控件</h1>
+<article>
+<p>标记能做的一切都可以用 Python 完成：标记只是生成 Python 代码。本页在代码中构建、修改、绑定、查找控件，给控件焦点并移除控件，最后总结那些容易踩坑的规则。</p>
+<h2 id="构造">构造<a class="anchor" href="#%E6%9E%84%E9%80%A0" aria-hidden="true">§</a></h2>
+<p>每个 <a href="../../reference/navkit/widget.html#widget"><code>Widget</code></a> 都以关键字参数接受其几何位置和 <code>parent</code>。组件还接受它声明的每个属性：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Button</span><span class="p">,</span> <span class="n">Dialog</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Label</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">panel</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>   <span class="c1"># added to root</span>
+<span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Connect"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"ok-cancel"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">host</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">46</span><span class="p">,</span> <span class="n">label_text</span><span class="o">=</span><span class="s2">"~H~ost"</span><span class="p">,</span> <span class="n">label_width</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">ok</span> <span class="o">=</span> <span class="n">Button</span><span class="p">(</span><span class="s2">"~G~o"</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre>
+<p>组件标记所构建的每个子控件在构造函数返回后就已经存在：<code>dialog.ok</code>、<code>dialog.cancel</code>、<code>host.entry</code>。</p>
+<h2 id="添加和放置">添加和放置<a class="anchor" href="#%E6%B7%BB%E5%8A%A0%E5%92%8C%E6%94%BE%E7%BD%AE" aria-hidden="true">§</a></h2>
+<p><code>parent.add(child)</code>（或构造函数中的 <code>parent=</code>）挂接一个控件。如果添加到已经显示在屏幕上的控件中，它会立即被布局并挂载。</p>
+<p>普通的 <code>Widget</code> 父控件会把子控件布局到自己的尺寸中，除非子控件的某条边是<strong>绑定的</strong>。要自己放置子控件，就绑定它：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">status</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">status</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>                 <span class="c1"># this rectangle, kept</span>
+<span class="n">backdrop</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">backdrop</span><span class="o">.</span><span class="n">fill_parent</span><span class="p">()</span>                        <span class="c1"># the parent's whole area, following it</span>
+<span class="n">sidebar</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">pin_edges</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>    <span class="c1"># insets, as markup's anchors:</span>
+<span class="n">sidebar</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">20</span>
+</code></pre>
+<p>标记组件（<code>Dialog</code>、<code>Window</code>）的子控件保持给定的值：组件从不对其子控件进行布局。</p>
+<h2 id="自己的控件无界面运行">自己的控件，无界面运行<a class="anchor" href="#%E8%87%AA%E5%B7%B1%E7%9A%84%E6%8E%A7%E4%BB%B6%E6%97%A0%E7%95%8C%E9%9D%A2%E8%BF%90%E8%A1%8C" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.screen</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">run_app</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Counter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">count</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">can_focus</span> <span class="o">=</span> <span class="kc">True</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">:</span> <span class="n">Surface</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Count: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">count</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"+"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span>          <span class="c1"># a reactive write: the widget repaints</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>                 <span class="c1"># not ours: let it go on</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">counter</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">counter</span><span class="o">.</span><span class="n">pin_rect</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">terminal</span> <span class="o">=</span> <span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">terminal</span><span class="p">)</span>
+
+<span class="n">run_app</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="p">[</span>
+    <span class="k">lambda</span> <span class="n">app</span><span class="p">:</span> <span class="n">counter</span><span class="o">.</span><span class="n">focus</span><span class="p">(),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+    <span class="n">KeyEvent</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="s2">"+"</span><span class="p">,</span> <span class="n">char</span><span class="o">=</span><span class="s2">"+"</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">assert</span> <span class="n">counter</span><span class="o">.</span><span class="n">count</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="s2">"Count: 0"</span> <span class="ow">in</span> <span class="n">terminal</span><span class="o">.</span><span class="n">frames</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</code></pre>
+<ul>
+<li>每个 <code>on_*</code> 处理函数都是 <code>async def</code>；同步的处理函数在创建类时就会被拒绝。</li>
+<li>处理函数消费了事件时返回 True。</li>
+<li>在任何地方写入的响应式属性，都会让读取过它的内容重绘。</li>
+</ul>
+<h2 id="修改属性">修改属性<a class="anchor" href="#%E4%BF%AE%E6%94%B9%E5%B1%9E%E6%80%A7" aria-hidden="true">§</a></h2>
+<p>给响应式属性赋值，读取它的一切都会随之更新。有两件事会被拒绝或被忽略：</p>
+<ul>
+<li><strong>在活动的绑定上赋值会抛出异常。</strong> 先对它 <code>unbind()</code>。</li>
+<li><strong>集合必须被替换，而不是原地修改</strong>，才算作发生了变化：<code>w.items = [*w.items, &quot;new&quot;]</code>，绝不要 <code>w.items.append(&quot;new&quot;)</code>。</li>
+</ul>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">ReactiveError</span><span class="p">,</span> <span class="n">bind</span><span class="p">,</span> <span class="n">is_bound</span><span class="p">,</span> <span class="n">unbind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">side</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">width</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>     <span class="c1"># what markup's `width: parent.width // 2` is</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">40</span>
+<span class="n">root</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">50</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">except</span> <span class="n">ReactiveError</span><span class="p">:</span>
+    <span class="k">pass</span>                                             <span class="c1"># bound: refused</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">"assigning over a binding should raise"</span><span class="p">)</span>
+
+<span class="n">unbind</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>                           <span class="c1"># keep 50, follow nothing</span>
+<span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="k">assert</span> <span class="n">side</span><span class="o">.</span><span class="n">width</span> <span class="o">==</span> <span class="mi">10</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">is_bound</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">Widget</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+</code></pre>
+<p><code>unbind()</code> 用属性的声明（<code>Widget.width</code>、<code>Label.text</code>）指定属性，而不是用字符串。</p>
+<p><strong>让位</strong>（yielding）绑定是一个默认值，普通赋值会替换它而不是被拒绝。标记中已翻译的标题就是这样绑定的，所以 <code>dialog.ok.text = &quot;~S~ave&quot;</code> 能覆盖 <code>text: &quot;O~K~&quot;</code>：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.i18n</span><span class="w"> </span><span class="kn">import</span> <span class="n">tr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">bind</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">caption</span> <span class="o">=</span> <span class="n">Label</span><span class="p">()</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">bind</span><span class="p">(</span><span class="k">lambda</span> <span class="n">_o</span><span class="p">:</span> <span class="n">tr</span><span class="p">(</span><span class="s2">"~N~ame"</span><span class="p">),</span> <span class="n">yielding</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>   <span class="c1"># follows the language</span>
+<span class="n">caption</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="s2">"~T~itle"</span>                                    <span class="c1"># allowed: replaces it</span>
+</code></pre>
+<p>控件的外观用 <code>inline_style</code> 或 <code>merge_style()</code> 编写；它的 <code>style</code> 是计算值，不能被赋值。</p>
+<h2 id="副作用属于-mounted">副作用属于 <code>mounted()</code><a class="anchor" href="#%E5%89%AF%E4%BD%9C%E7%94%A8%E5%B1%9E%E4%BA%8E-mounted" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/reactive.html#effect"><code>effect</code></a> 立即运行一个函数，并在它读取过的内容变化时再次运行。移除控件会销毁它的副作用，所以可以被移除再放回的控件（每个对话框、每个窗口）在 <a href="../../reference/navkit/widget.html#widgetmounted"><code>mounted()</code></a> 中声明副作用，该方法在每次挂接时都会运行。响应式图之外的东西（定时器、进程）在 <a href="../../reference/navkit/widget.html#widgetunmounting"><code>unmounting()</code></a> 中释放。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">effect</span><span class="p">,</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navigator.testing</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeTerminal</span><span class="p">,</span> <span class="n">settle</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Watcher</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">ticks</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">mounted</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">mounted</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">seen</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">effect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">w</span><span class="p">:</span> <span class="n">w</span><span class="o">.</span><span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">w</span><span class="o">.</span><span class="n">ticks</span><span class="p">))</span>
+
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">()</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">Application</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">terminal</span><span class="o">=</span><span class="n">FakeTerminal</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">watcher</span> <span class="o">=</span> <span class="n">Watcher</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>        <span class="c1"># mounted: the effect runs once</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">settle</span><span class="p">()</span>                              <span class="c1"># what the loop does between events</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">watcher</span><span class="p">)</span>                  <span class="c1"># its effects are disposed</span>
+<span class="n">watcher</span><span class="o">.</span><span class="n">ticks</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">settle</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">watcher</span><span class="o">.</span><span class="n">seen</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">watcher</span><span class="o">.</span><span class="n">is_mounted</span>
+</code></pre>
+<p>在运行中的循环之外，在修改和读取副作用的结果之间调用 <code>navigator.testing</code> 中的 <code>settle()</code>。</p>
+<h2 id="查找控件">查找控件<a class="anchor" href="#%E6%9F%A5%E6%89%BE%E6%8E%A7%E4%BB%B6" aria-hidden="true">§</a></h2>
+<p>没有查询语言；控件树就是普通的属性。</p>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find_all</span><span class="p">(</span><span class="n">widget</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Every widget of class *kind* under *widget*."""</span>
+    <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="n">widget</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">):</span>
+            <span class="k">yield</span> <span class="n">child</span>
+        <span class="k">yield from</span> <span class="n">find_all</span><span class="p">(</span><span class="n">child</span><span class="p">,</span> <span class="n">kind</span><span class="p">)</span>
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>要找的</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标记中的子控件</td>
+<td>以它的 <code>id</code> 作为属性：<code>dialog.ok</code>、<code>field.entry</code></td>
+</tr>
+<tr>
+<td>控件树</td>
+<td><code>widget.children</code>、<code>widget.parent</code></td>
+</tr>
+<tr>
+<td>应用程序</td>
+<td><code>widget.application</code>（挂接之前为 None）</td>
+</tr>
+<tr>
+<td>拥有键盘的控件</td>
+<td><code>app.focused</code></td>
+</tr>
+<tr>
+<td>最上面的对话框或菜单</td>
+<td><code>app.modal</code></td>
+</tr>
+<tr>
+<td>窗口</td>
+<td><code>desktop.windows()</code>、<code>desktop.active_window</code></td>
+</tr>
+<tr>
+<td>对话框的控件</td>
+<td><code>dialog.controls()</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>Widget.name</code> 是样式表中 <code>#name</code> 选择器匹配的对象；它不是 id。</p>
+<h2 id="焦点">焦点<a class="anchor" href="#%E7%84%A6%E7%82%B9" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/widget.html#widgetfocus"><code>focus()</code></a> 把键盘交给控件，并返回是否成功：控件必须有 <code>can_focus</code>、可见、未禁用、已挂接，并且如果有最上面的对话框，还必须在该对话框之内。<code>app.focus_next()</code> 和 <code>app.focus_next(reverse=True)</code> 就是 Tab 和 Shift+Tab。</p>
+<p><strong>在改变显示内容的同一次调用中移动焦点</strong>，绝不要从副作用中移动，因为副作用要等整个批次的事件处理完之后才运行：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Pages</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">show_page</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">page</span><span class="p">:</span> <span class="n">Widget</span><span class="p">,</span> <span class="n">first</span><span class="p">:</span> <span class="n">Widget</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">child</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">children</span><span class="p">:</span>
+            <span class="n">child</span><span class="o">.</span><span class="n">visible</span> <span class="o">=</span> <span class="n">child</span> <span class="ow">is</span> <span class="n">page</span>
+        <span class="n">first</span><span class="o">.</span><span class="n">focus</span><span class="p">()</span>            <span class="c1"># here, in this call</span>
+</code></pre>
+<p>对话框或窗口用 <code>first_focus</code> 指定首先获得键盘的控件，可以写在标记中，也可以作为关键字参数。</p>
+<h2 id="移除">移除<a class="anchor" href="#%E7%A7%BB%E9%99%A4" aria-hidden="true">§</a></h2>
+<p><code>parent.remove(child)</code> 卸载该子控件及其下的一切，运行它们的 <code>unmounting()</code>，销毁它们的副作用，如果焦点在其中则移走焦点。该控件以后可以再次添加。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="n">root</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">80</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">note</span> <span class="o">=</span> <span class="n">Widget</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+<span class="n">root</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">note</span><span class="o">.</span><span class="n">parent</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="n">root</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">note</span><span class="p">)</span>                    <span class="c1"># back again; mounted() runs again</span>
+</code></pre>
+<h2 id="关闭窗口和对话框">关闭窗口和对话框<a class="anchor" href="#%E5%85%B3%E9%97%AD%E7%AA%97%E5%8F%A3%E5%92%8C%E5%AF%B9%E8%AF%9D%E6%A1%86" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">dialog</span><span class="p">,</span> <span class="n">window</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="s2">"done"</span><span class="p">)</span>          <span class="c1"># execute() answers "done"</span>
+    <span class="n">dialog</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># ... or None, a cancel</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">request_close</span><span class="p">()</span>        <span class="c1"># as the close icon: asks first if must_ask()</span>
+    <span class="n">window</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>                <span class="c1"># at once</span>
+</code></pre>
+<p>绝不要手动把对话框或窗口从其父控件中移除：<code>close()</code> 还会把结果交给正在 await 它的代码，并激活下一个窗口。</p>
+<h2 id="从处理函数启动对话框">从处理函数启动对话框<a class="anchor" href="#%E4%BB%8E%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0%E5%90%AF%E5%8A%A8%E5%AF%B9%E8%AF%9D%E6%A1%86" aria-hidden="true">§</a></h2>
+<p>await 对话框的处理函数会让程序卡死：它占用着本该绘制对话框并传递其按键的循环。用 <code>spawn</code> 启动工作，然后返回：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">KeyEvent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Panel</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">on_key</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">:</span> <span class="n">KeyEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">key</span> <span class="o">==</span> <span class="s2">"f8"</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">erase</span><span class="p">())</span>    <span class="c1"># started; the handler returns at once</span>
+            <span class="k">return</span> <span class="kc">True</span>
+        <span class="k">return</span> <span class="kc">False</span>
+
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">erase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Erase"</span><span class="p">,</span> <span class="n">prompt</span><span class="o">=</span><span class="s2">"Erase it?"</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"yes-no"</span><span class="p">)</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">application</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">answer</span> <span class="ow">is</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="o">...</span>
+</code></pre>
+<p><code>spawn</code> 需要一个运行中的应用程序；在没有挂接到应用程序的控件上调用它会抛出异常。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh/index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="10-windows-and-menus.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="12-database.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh/11-widgets-from-python.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navml.parser - Navigator</title>
+<meta name="description" content="Source: navml/parser.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navml/parser.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navml.parser</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_alias.html">_alias</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="_merge.html">_merge</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="anchors.html">anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="background.html">background</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="badi_data.html">badi_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="build.html">build</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="calendars.html">calendars</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="checks.html">checks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="chinese_data.html">chinese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="coder.html">coder</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="component.html">component</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="diyanet_data.html">diyanet_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="errors.html">errors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="expression.html">expression</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="fuzzy.html">fuzzy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="generator.html">generator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="history.html">history</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="hooks.html">hooks</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="korean_data.html">korean_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_id_data.html">mabims_id_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="mabims_my_data.html">mabims_my_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="model.html">model</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="nepali_data.html">nepali_data</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="parser.html" aria-current="page">parser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="quick_search.html">quick_search</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="resolve.html">resolve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="sibling.html">sibling</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="states.html">states</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="stubs.html">stubs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="surface.html">surface</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="translate.html">translate</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="ummalqura_data.html">ummalqura_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="vietnamese_data.html">vietnamese_data</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="wheel.html">wheel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navml.parser</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navml/parser.py" rel="noopener" class="external"><code>navml/parser.py</code></a></p>
+<p>Reading a <code>.nml</code> document into a node graph.</p>
+<p>The first half of the markup toolchain.  This module answers <em>what does this
+document say</em>; the code generator answers <em>what Python does it become</em>, and the
+two are kept apart by one rule: <strong>the parser imports nothing the document
+names</strong>.  It never resolves a type, never touches a live class and never reads
+<code>navkit.reactive.declarations()</code>.  So every check here is one a document can
+fail on its own -- a malformed line, a reserved word, two ids of one name -- and
+every check needing a class object belongs to the generator, which <em>The cold
+build</em> in <code>navml/DESIGN.md</code> already requires to import.</p>
+<p>That split is what makes this module testable with no widget tree, and it is
+also what makes <code>imports_of()</code> below cheap enough for <code>navml build</code> to order
+a whole directory of documents by their import graph without executing any of
+them.</p>
+<p>The shape of the language, and the three lexical rules it rests on:</p>
+<ul>
+<li><strong>Blocks are made by indentation</strong>, with spaces -- a tab is an error rather
+than a width nobody can agree on.  A line ending in <code>:</code> with nothing after
+it opens a block; everything else is a line of the block it sits in.</li>
+<li><strong>A logical line continues while a bracket is open</strong>, which is Python's own
+implicit continuation and nothing more.  An indented line under a property or
+a handler is an error, so an indent keeps meaning exactly one thing.</li>
+<li><strong><code>#</code> starts a comment when followed by a space, an end of line, or a
+second <code>#:</code>-forming colon.</strong>  Not otherwise, because <code>bg: #1e1e2e</code> is a
+colour: a <code>style:</code> block is written in the <code>.nss</code> value grammar, where
+<code>#rrggbb</code> is a literal.  A <code>#:</code> run directly above a declaration is
+captured and handed to the generator, which is how the doc comments
+<code>navigator/__main__.py</code> writes beside its reactive attributes survive the
+move into markup.</li>
+</ul>
+<p>Nothing here holds a class object or a compiled expression: everything to the
+right of a <code>:</code> is kept as source text with the line it came from, because
+compiling it is a pass that needs the document's types to be live.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="import"><code>Import</code><a class="anchor" href="#import" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Import</span>
+</code></pre>
+<p>One line of the import block, and what it binds.</p>
+<p><code>source</code> is the line exactly as written, because the generator copies it
+into the generated module verbatim -- navml invents no grammar here, it
+reuses Python's.  <code>modules</code> is what <code>navml build</code> orders documents by;
+a relative import keeps its leading dots, so <code>from ..widgets.label import Label` is `&quot;..widgets.label&quot;</code>.</p>
+<h4 id="importsource"><code>Import.source</code><a class="anchor" href="#importsource" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">source</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="importline"><code>Import.line</code><a class="anchor" href="#importline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="importmodule"><code>Import.module</code><a class="anchor" href="#importmodule" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">module</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="importnames"><code>Import.names</code><a class="anchor" href="#importnames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">names</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="importmodules"><code>Import.modules</code><a class="anchor" href="#importmodules" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">modules</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h3 id="property"><code>Property</code><a class="anchor" href="#property" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Property</span>
+</code></pre>
+<p>An ordinary <code>name: expression</code> line.  The expression is source text.</p>
+<p><code>once</code> is the <code>name = expression</code> form: evaluated once, when the
+widget is built, and assigned -- never bound, so whatever navigates the
+property later (<code>Panel.path</code>) may write it.</p>
+<h4 id="propertyname"><code>Property.name</code><a class="anchor" href="#propertyname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="propertyexpression"><code>Property.expression</code><a class="anchor" href="#propertyexpression" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">expression</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="propertyline"><code>Property.line</code><a class="anchor" href="#propertyline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="propertydoc"><code>Property.doc</code><a class="anchor" href="#propertydoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="propertyonce"><code>Property.once</code><a class="anchor" href="#propertyonce" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">once</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h3 id="handler"><code>Handler</code><a class="anchor" href="#handler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Handler</span>
+</code></pre>
+<p>An <code>on_*:</code> line.  One statement, whose one argument is <code>event</code>.</p>
+<h4 id="handlername"><code>Handler.name</code><a class="anchor" href="#handlername" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="handlerbody"><code>Handler.body</code><a class="anchor" href="#handlerbody" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">body</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="handlerline"><code>Handler.line</code><a class="anchor" href="#handlerline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="handlerdoc"><code>Handler.doc</code><a class="anchor" href="#handlerdoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="propertydecl"><code>PropertyDecl</code><a class="anchor" href="#propertydecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">PropertyDecl</span>
+</code></pre>
+<p><code>property console_visible: False</code> -- a reactive attribute of its own.</p>
+<h4 id="propertydeclname"><code>PropertyDecl.name</code><a class="anchor" href="#propertydeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="propertydeclexpression"><code>PropertyDecl.expression</code><a class="anchor" href="#propertydeclexpression" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">expression</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="propertydeclline"><code>PropertyDecl.line</code><a class="anchor" href="#propertydeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="propertydecldoc"><code>PropertyDecl.doc</code><a class="anchor" href="#propertydecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="stylepropertydecl"><code>StylePropertyDecl</code><a class="anchor" href="#stylepropertydecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StylePropertyDecl</span>
+</code></pre>
+<p><code>style_property icons: auto | none</code> -- what a <em>sheet</em> may say.</p>
+<p>The right-hand side is a <code>.nss</code> value rather than a Python expression, so
+it is kept as the decoded literals: <code>default</code> is the first alternative
+and <code>values</code> the whole vocabulary, or <code>None</code> where only a default was
+given and the type alone narrows it.</p>
+<h4 id="stylepropertydeclname"><code>StylePropertyDecl.name</code><a class="anchor" href="#stylepropertydeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="stylepropertydecldefault"><code>StylePropertyDecl.default</code><a class="anchor" href="#stylepropertydecldefault" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default</span><span class="p">:</span> <span class="nb">object</span>
+</code></pre>
+<h4 id="stylepropertydeclvalues"><code>StylePropertyDecl.values</code><a class="anchor" href="#stylepropertydeclvalues" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">values</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">object</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="stylepropertydeclline"><code>StylePropertyDecl.line</code><a class="anchor" href="#stylepropertydeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="stylepropertydecldoc"><code>StylePropertyDecl.doc</code><a class="anchor" href="#stylepropertydecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="aliasdecl"><code>AliasDecl</code><a class="anchor" href="#aliasdecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AliasDecl</span>
+</code></pre>
+<p><code>alias title: header.text</code> -- exactly one property deep.</p>
+<h4 id="aliasdeclname"><code>AliasDecl.name</code><a class="anchor" href="#aliasdeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="aliasdecltarget"><code>AliasDecl.target</code><a class="anchor" href="#aliasdecltarget" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">target</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="aliasdeclattribute"><code>AliasDecl.attribute</code><a class="anchor" href="#aliasdeclattribute" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">attribute</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="aliasdeclline"><code>AliasDecl.line</code><a class="anchor" href="#aliasdeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="aliasdecldoc"><code>AliasDecl.doc</code><a class="anchor" href="#aliasdecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="classattrdecl"><code>ClassAttrDecl</code><a class="anchor" href="#classattrdecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ClassAttrDecl</span>
+</code></pre>
+<p><code>class default_height: 1</code> -- a class attribute the base already has.</p>
+<p>Not reactive and not per instance: the value is a class-level expression,
+evaluated once with the class body, so like a <code>keys:</code> line it may name
+nothing but the imports.</p>
+<h4 id="classattrdeclname"><code>ClassAttrDecl.name</code><a class="anchor" href="#classattrdeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="classattrdeclexpression"><code>ClassAttrDecl.expression</code><a class="anchor" href="#classattrdeclexpression" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">expression</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="classattrdeclline"><code>ClassAttrDecl.line</code><a class="anchor" href="#classattrdeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="classattrdecldoc"><code>ClassAttrDecl.doc</code><a class="anchor" href="#classattrdecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="eventdecl"><code>EventDecl</code><a class="anchor" href="#eventdecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">EventDecl</span>
+</code></pre>
+<p><code>event ClickEvent</code> -- the class, not the handler name.</p>
+<h4 id="eventdeclname"><code>EventDecl.name</code><a class="anchor" href="#eventdeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="eventdeclline"><code>EventDecl.line</code><a class="anchor" href="#eventdeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="eventdecldoc"><code>EventDecl.doc</code><a class="anchor" href="#eventdecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="fielddecl"><code>FieldDecl</code><a class="anchor" href="#fielddecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">FieldDecl</span>
+</code></pre>
+<p><code>field pinned: bool = False</code> -- one column of a model's table.</p>
+<p><code>type</code> is the name the annotation gives, <code>null</code> whether it said
+<code>| None</code>, and <code>default</code> the literal after <code>=</code> as source, or <code>None</code>
+when there was none and the type's own empty value is meant.</p>
+<h4 id="fielddeclname"><code>FieldDecl.name</code><a class="anchor" href="#fielddeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="fielddecltype"><code>FieldDecl.type</code><a class="anchor" href="#fielddecltype" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">type</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="fielddeclnull"><code>FieldDecl.null</code><a class="anchor" href="#fielddeclnull" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">null</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="fielddecldefault"><code>FieldDecl.default</code><a class="anchor" href="#fielddecldefault" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">default</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="fielddeclline"><code>FieldDecl.line</code><a class="anchor" href="#fielddeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="fielddecldoc"><code>FieldDecl.doc</code><a class="anchor" href="#fielddecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="indexdecl"><code>IndexDecl</code><a class="anchor" href="#indexdecl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">IndexDecl</span>
+</code></pre>
+<p><code>index by_list: list_id, seq</code> or <code>unique entry: list_id, text</code>.</p>
+<h4 id="indexdeclname"><code>IndexDecl.name</code><a class="anchor" href="#indexdeclname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="indexdeclcolumns"><code>IndexDecl.columns</code><a class="anchor" href="#indexdeclcolumns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">columns</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="indexdeclunique"><code>IndexDecl.unique</code><a class="anchor" href="#indexdeclunique" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">unique</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="indexdeclline"><code>IndexDecl.line</code><a class="anchor" href="#indexdeclline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="indexdecldoc"><code>IndexDecl.doc</code><a class="anchor" href="#indexdecldoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="styledeclaration"><code>StyleDeclaration</code><a class="anchor" href="#styledeclaration" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StyleDeclaration</span>
+</code></pre>
+<p>One line of a <code>style:</code> block, in the <code>.nss</code> value grammar.</p>
+<h4 id="styledeclarationname"><code>StyleDeclaration.name</code><a class="anchor" href="#styledeclarationname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="styledeclarationvalue"><code>StyleDeclaration.value</code><a class="anchor" href="#styledeclarationvalue" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">value</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="styledeclarationline"><code>StyleDeclaration.line</code><a class="anchor" href="#styledeclarationline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="styleblock"><code>StyleBlock</code><a class="anchor" href="#styleblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">StyleBlock</span>
+</code></pre>
+<p>A <code>style:</code> block, which becomes one <code>inline_style</code> string.</p>
+<h4 id="styleblockdeclarations"><code>StyleBlock.declarations</code><a class="anchor" href="#styleblockdeclarations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declarations</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">StyleDeclaration</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="styleblockline"><code>StyleBlock.line</code><a class="anchor" href="#styleblockline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="styleblocktext"><code>StyleBlock.text()</code><a class="anchor" href="#styleblocktext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The declarations as the one string <code>inline_style</code> takes.</p>
+<h3 id="anchordeclaration"><code>AnchorDeclaration</code><a class="anchor" href="#anchordeclaration" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AnchorDeclaration</span>
+</code></pre>
+<p>One line of an <code>anchors:</code> block.</p>
+<p><code>value</code> is the expression source of an edge (<code>left: 2</code>), the gap
+after a sibling (<code>after: label + 1</code> keeps <code>&quot;1&quot;</code>), or the axis
+<code>center</code> names.  <code>targets</code> are the siblings a sibling form names, in
+order -- <code>before: macro_mark, clock + 1</code> names two, and the first one
+shown is the one sat against.</p>
+<h4 id="anchordeclarationname"><code>AnchorDeclaration.name</code><a class="anchor" href="#anchordeclarationname" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="anchordeclarationvalue"><code>AnchorDeclaration.value</code><a class="anchor" href="#anchordeclarationvalue" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">value</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="anchordeclarationline"><code>AnchorDeclaration.line</code><a class="anchor" href="#anchordeclarationline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="anchordeclarationtargets"><code>AnchorDeclaration.targets</code><a class="anchor" href="#anchordeclarationtargets" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">targets</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="anchorblock"><code>AnchorBlock</code><a class="anchor" href="#anchorblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">AnchorBlock</span>
+</code></pre>
+<p>An <code>anchors:</code> block, which becomes geometry property lines.</p>
+<h4 id="anchorblockdeclarations"><code>AnchorBlock.declarations</code><a class="anchor" href="#anchorblockdeclarations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declarations</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">AnchorDeclaration</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="anchorblockline"><code>AnchorBlock.line</code><a class="anchor" href="#anchorblockline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="whenblock"><code>WhenBlock</code><a class="anchor" href="#whenblock" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">WhenBlock</span>
+</code></pre>
+<p><code>when COND:</code> -- lines that replace the widget's own while <em>condition</em> holds.</p>
+<h4 id="whenblockcondition"><code>WhenBlock.condition</code><a class="anchor" href="#whenblockcondition" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">condition</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="whenblockproperties"><code>WhenBlock.properties</code><a class="anchor" href="#whenblockproperties" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">properties</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Property</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="whenblockanchors"><code>WhenBlock.anchors</code><a class="anchor" href="#whenblockanchors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">anchors</span><span class="p">:</span> <span class="n">AnchorBlock</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="whenblockline"><code>WhenBlock.line</code><a class="anchor" href="#whenblockline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="keybinding"><code>KeyBinding</code><a class="anchor" href="#keybinding" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyBinding</span>
+</code></pre>
+<p>One line of a <code>keys:</code> block: a key, and the command it asks for.</p>
+<p><code>key</code> is already canonical -- <code>&quot;ctrl+shift+f6&quot;</code> however it was
+written -- and <code>command</code> is Python source, an expression naming a
+command class or constructing an instance of one.</p>
+<h4 id="keybindingkey"><code>KeyBinding.key</code><a class="anchor" href="#keybindingkey" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">key</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="keybindingcommand"><code>KeyBinding.command</code><a class="anchor" href="#keybindingcommand" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">command</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="keybindingline"><code>KeyBinding.line</code><a class="anchor" href="#keybindingline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h3 id="keytable"><code>KeyTable</code><a class="anchor" href="#keytable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">KeyTable</span>
+</code></pre>
+<p>A <code>keys:</code> block, which becomes the class's <code>keys</code> attribute.</p>
+<h4 id="keytablebindings"><code>KeyTable.bindings</code><a class="anchor" href="#keytablebindings" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">bindings</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">KeyBinding</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="keytableline"><code>KeyTable.line</code><a class="anchor" href="#keytableline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="keytabledoc"><code>KeyTable.doc</code><a class="anchor" href="#keytabledoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="commandhandler"><code>CommandHandler</code><a class="anchor" href="#commandhandler" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandHandler</span>
+</code></pre>
+<p>One line of a <code>commands:</code> block.</p>
+<p><code>command</code> is Python source naming a command class; <code>body</code> is the one
+statement its handler runs.  <code>enabled</code>/<code>checked</code> are expressions, or
+None where the line says nothing about them.</p>
+<h4 id="commandhandlercommand"><code>CommandHandler.command</code><a class="anchor" href="#commandhandlercommand" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">command</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commandhandlerbody"><code>CommandHandler.body</code><a class="anchor" href="#commandhandlerbody" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">body</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="commandhandlerline"><code>CommandHandler.line</code><a class="anchor" href="#commandhandlerline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="commandhandlerenabled"><code>CommandHandler.enabled</code><a class="anchor" href="#commandhandlerenabled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">enabled</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="commandhandlerenabled_line"><code>CommandHandler.enabled_line</code><a class="anchor" href="#commandhandlerenabled_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">enabled_line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="commandhandlerchecked"><code>CommandHandler.checked</code><a class="anchor" href="#commandhandlerchecked" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">checked</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="commandhandlerchecked_line"><code>CommandHandler.checked_line</code><a class="anchor" href="#commandhandlerchecked_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">checked_line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="commandhandlerdoc"><code>CommandHandler.doc</code><a class="anchor" href="#commandhandlerdoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="commandtable"><code>CommandTable</code><a class="anchor" href="#commandtable" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">CommandTable</span>
+</code></pre>
+<p>A <code>commands:</code> block, which becomes handler methods and the
+<code>enables</code>/<code>checks</code> branches its lines ask for.</p>
+<h4 id="commandtablehandlers"><code>CommandTable.handlers</code><a class="anchor" href="#commandtablehandlers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handlers</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">CommandHandler</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="commandtableline"><code>CommandTable.line</code><a class="anchor" href="#commandtableline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="commandtabledoc"><code>CommandTable.doc</code><a class="anchor" href="#commandtabledoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h3 id="block"><code>Block</code><a class="anchor" href="#block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Block</span>
+</code></pre>
+<p>A widget: the root block declares one, every other constructs one.</p>
+<p><code>base</code> and <code>declarations</code> are only ever filled on the root -- a child
+block is an instance of a class that already exists, so it has nothing to
+extend and nowhere to put a descriptor.</p>
+<h4 id="blocktype"><code>Block.type</code><a class="anchor" href="#blocktype" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">type</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="blockline"><code>Block.line</code><a class="anchor" href="#blockline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="blockbase"><code>Block.base</code><a class="anchor" href="#blockbase" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">base</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockid"><code>Block.id</code><a class="anchor" href="#blockid" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockid_line"><code>Block.id_line</code><a class="anchor" href="#blockid_line" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">id_line</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockdeclarations"><code>Block.declarations</code><a class="anchor" href="#blockdeclarations" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">declarations</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Directive</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockproperties"><code>Block.properties</code><a class="anchor" href="#blockproperties" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">properties</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Property</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockhandlers"><code>Block.handlers</code><a class="anchor" href="#blockhandlers" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">handlers</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Handler</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockstyle"><code>Block.style</code><a class="anchor" href="#blockstyle" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">style</span><span class="p">:</span> <span class="n">StyleBlock</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockkeys"><code>Block.keys</code><a class="anchor" href="#blockkeys" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">keys</span><span class="p">:</span> <span class="n">KeyTable</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockcommands"><code>Block.commands</code><a class="anchor" href="#blockcommands" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">commands</span><span class="p">:</span> <span class="n">CommandTable</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockchildren"><code>Block.children</code><a class="anchor" href="#blockchildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">children</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Block</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockdoc"><code>Block.doc</code><a class="anchor" href="#blockdoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockanchors"><code>Block.anchors</code><a class="anchor" href="#blockanchors" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">anchors</span><span class="p">:</span> <span class="n">AnchorBlock</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="blockwhens"><code>Block.whens</code><a class="anchor" href="#blockwhens" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">whens</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">WhenBlock</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+</code></pre>
+<h4 id="blockwalk"><code>Block.walk()</code><a class="anchor" href="#blockwalk" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">walk</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="n">Block</span><span class="p">]</span>
+</code></pre>
+<p>This block and every block under it, in document order.</p>
+<h3 id="document"><code>Document</code><a class="anchor" href="#document" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Document</span>
+</code></pre>
+<p>One <code>.nml</code> file: an import block and the component it declares.</p>
+<h4 id="documentfilename"><code>Document.filename</code><a class="anchor" href="#documentfilename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">filename</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="documentimports"><code>Document.imports</code><a class="anchor" href="#documentimports" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">imports</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Import</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h4 id="documentroot"><code>Document.root</code><a class="anchor" href="#documentroot" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">root</span><span class="p">:</span> <span class="n">Block</span>
+</code></pre>
+<h4 id="documentbound"><code>Document.bound</code><a class="anchor" href="#documentbound" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">bound</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every name the import block binds, mapped to where it came from.</p>
+<h4 id="documentids"><code>Document.ids()</code><a class="anchor" href="#documentids" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ids</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Block</span><span class="p">]</span>
+</code></pre>
+<p>Every id the document declares, mapped to the block carrying it.</p>
+<h3 id="_line"><code>_Line</code><a class="anchor" href="#_line" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Line</span>
+</code></pre>
+<p>One logical line: its text, its indent, and where it started.</p>
+<h4 id="_linetext"><code>_Line.text</code><a class="anchor" href="#_linetext" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">text</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="_lineindent"><code>_Line.indent</code><a class="anchor" href="#_lineindent" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">indent</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_lineline"><code>_Line.line</code><a class="anchor" href="#_lineline" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">line</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_linedoc"><code>_Line.doc</code><a class="anchor" href="#_linedoc" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">doc</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="_code"><code>_code()</code><a class="anchor" href="#_code" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_code</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">depth</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">quote</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>text</em> with its comment removed, and the bracket/string state after it.</p>
+<p>Walks the line rather than matching it, because the right-hand side of a
+<code>:</code> is Python and a <code>#</code> inside a string is not a comment -- neither in
+<code>text: &quot;# 1&quot;</code> nor in <code>f&quot;{d[&#x27;#&#x27;]}&quot;</code>, which this handles by never leaving
+a string until its own quote closes.</p>
+<h3 id="_logical_lines"><code>_logical_lines()</code><a class="anchor" href="#_logical_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_logical_lines</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">_Line</span><span class="p">]</span>
+</code></pre>
+<p>Every line worth reading: comments gone, continuations joined.</p>
+<h3 id="_identifier"><code>_identifier()</code><a class="anchor" href="#_identifier" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_identifier</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>name</em> as a name a generated module can carry, or an error saying why.</p>
+<h3 id="_declared"><code>_declared()</code><a class="anchor" href="#_declared" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_declared</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The same, for a name that also has to stay out of the reserved list.</p>
+<h3 id="_expression"><code>_expression()</code><a class="anchor" href="#_expression" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_expression</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>source</em> as an expression, or an error at the markup line it sits on.</p>
+<p>Syntax is something a document can be wrong about on its own, so it is
+asked here rather than left to the generator: a binding's failure is lazy
+and cached, so a malformed expression left to run time surfaces at the
+first read of the value, arbitrarily far from the line that caused it.
+Nothing is kept -- the tree is thrown away and the text stored, because
+compiling it needs the document's types to be live.</p>
+<h3 id="_statement"><code>_statement()</code><a class="anchor" href="#_statement" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_statement</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The same for a handler body, which is one statement and may <code>await</code>.</p>
+<p>Parsed inside an <code>async def</code> because that is the context it compiles
+into -- and because the count is what &quot;one line&quot; actually means: a body
+joined by semicolons is two statements wearing one line.</p>
+<h3 id="_is_head"><code>_is_head()</code><a class="anchor" href="#_is_head" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_head</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Does this line open a block?  It ends with a <code>:</code> and says no more.</p>
+<h3 id="_inline_head"><code>_inline_head()</code><a class="anchor" href="#_inline_head" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_inline_head</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">keyword</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>Type: name=value, ...</code> -- the type, its keywords and their source.</p>
+<p>The value must read as keyword arguments and nothing else: a positional
+one, <code>**</code> or a value that is an expression on its own leaves the line to
+be what it was.</p>
+<h3 id="_head"><code>_head()</code><a class="anchor" href="#_head" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_head</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">root</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>The type a block head names, and the base if the root declares one.</p>
+<h3 id="_import"><code>_import()</code><a class="anchor" href="#_import" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_import</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Import</span>
+</code></pre>
+<p>One import line, read with Python's own grammar.</p>
+<h3 id="_style_property"><code>_style_property()</code><a class="anchor" href="#_style_property" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_style_property</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">object</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">object</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p>The right-hand side of <code>style_property</code>: the default, and the rest.</p>
+<p>A <code>.nss</code> value rather than a Python expression, and the default's own
+form is the type -- which is what <a href="../navkit/stylesheet.html#styleproperty"><code>navkit.stylesheet.StyleProperty</code></a>
+does with the default it is handed, so this decodes through navkit's own
+reader rather than inventing a second one.  No <code>$variable</code> is meaningful
+here: there is no sheet loaded when a class body runs.</p>
+<h3 id="_leaf"><code>_leaf()</code><a class="anchor" href="#_leaf" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_leaf</span><span class="p">(</span><span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">root</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">object</span><span class="p">]</span>
+</code></pre>
+<p>One non-block line, as a <code>(kind, node)</code> pair.</p>
+<h3 id="_field"><code>_field()</code><a class="anchor" href="#_field" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_field</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FieldDecl</span>
+</code></pre>
+<p><code>TYPE [= DEFAULT]</code>, read as the annotated assignment it looks like.</p>
+<p><code>TYPE</code> is a name, or a name <code>| None</code> for a column that may be empty;
+<code>DEFAULT</code> is a literal, because it becomes the column's SQL <code>DEFAULT</code>
+as well as the instance's, and the build has to be able to write both.</p>
+<h3 id="_index"><code>_index()</code><a class="anchor" href="#_index" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_index</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">unique</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IndexDecl</span>
+</code></pre>
+<p><code>column, column</code> -- the fields an index covers, in order.</p>
+<h3 id="_read_style"><code>_read_style()</code><a class="anchor" href="#_read_style" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_style</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">StyleBlock</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A <code>style:</code> block: declarations in the <code>.nss</code> grammar, not Python.</p>
+<h3 id="_read_anchors"><code>_read_anchors()</code><a class="anchor" href="#_read_anchors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_anchors</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">AnchorBlock</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>An <code>anchors:</code> block: <code>edge: expression</code> a line.</p>
+<h3 id="_sibling_anchor"><code>_sibling_anchor()</code><a class="anchor" href="#_sibling_anchor" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_sibling_anchor</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><code>label</code>, <code>label + 1</code> or <code>mark, clock + 1</code>: the ids, and the gap.</p>
+<h3 id="_is_when"><code>_is_when()</code><a class="anchor" href="#_is_when" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_is_when</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p><code>when COND:</code> -- or <code>when:</code>, which says no condition and is refused.</p>
+<h3 id="_read_when"><code>_read_when()</code><a class="anchor" href="#_read_when" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_when</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">WhenBlock</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A <code>when</code> block: property lines and at most one <code>anchors:</code> block.</p>
+<h3 id="_read_commands"><code>_read_commands()</code><a class="anchor" href="#_read_commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_commands</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">CommandTable</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A <code>commands:</code> block: <code>Command: statement</code>, with <code>enabled:</code> and
+<code>checked:</code> lines indented under it.</p>
+<h3 id="_read_keys"><code>_read_keys()</code><a class="anchor" href="#_read_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_keys</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">KeyTable</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>A <code>keys:</code> block: a key spec, a colon, and a Python expression.</p>
+<h3 id="_read_block"><code>_read_block()</code><a class="anchor" href="#_read_block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_block</span><span class="p">(</span><span class="n">lines</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">_Line</span><span class="p">],</span> <span class="n">index</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">root</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Block</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>One block and everything indented under it.</p>
+<h3 id="_inline_properties"><code>_inline_properties()</code><a class="anchor" href="#_inline_properties" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_inline_properties</span><span class="p">(</span><span class="n">head</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">inline</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">ast</span><span class="o">.</span><span class="n">keyword</span><span class="p">],</span> <span class="nb">str</span><span class="p">],</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Property</span><span class="p">]</span>
+</code></pre>
+<p>The property lines an inline head carries, each at the head's line.</p>
+<p>Only property lines: an id stays a line of its own, where a reader looks
+for it, and a handler is a statement, which a keyword's value is not.</p>
+<h3 id="_too_long"><code>_too_long()</code><a class="anchor" href="#_too_long" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_too_long</span><span class="p">(</span><span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="n">_Line</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">MarkupError</span>
+</code></pre>
+<p>What an indented line under a leaf means, which is always a mistake.</p>
+<h3 id="_check_document"><code>_check_document()</code><a class="anchor" href="#_check_document" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_check_document</span><span class="p">(</span><span class="n">document</span><span class="p">:</span> <span class="n">Document</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The collisions a document can have with itself, and nothing further.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">filename</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'&lt;markup&gt;'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>Read one document.  Raises <a href="errors.html#markuperror"><code>MarkupError</code></a>.</p>
+<h3 id="parse_file"><code>parse_file()</code><a class="anchor" href="#parse_file" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_file</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Document</span>
+</code></pre>
+<p>Read the document at <em>path</em>, named by its file name in every error.</p>
+<h3 id="imports_of"><code>imports_of()</code><a class="anchor" href="#imports_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">imports_of</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Import</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>The import block of the document at <em>path</em>, and nothing else.</p>
+<p>What <code>navml build</code> orders a directory of documents by: the edges of the
+import graph are readable without executing anything, so a cold build --
+where no component has been generated yet -- can still work out which
+document to compile first.  Reading stops at the root block, so a document
+that does not parse still answers this.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="reserved"><code>RESERVED</code><a class="anchor" href="#reserved" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RESERVED</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'self'</span><span class="p">,</span> <span class="s1">'root'</span><span class="p">,</span> <span class="s1">'parent'</span><span class="p">,</span> <span class="s1">'event'</span><span class="p">})</span>
+</code></pre>
+<p>Names a document may not declare.  Each already means something in the
+resolution table the generator compiles expressions against -- <code>event</code> is
+every handler's one argument -- so a document allowed to declare one would
+have it mean two things a few lines apart.  See <em>Naming rules</em> in
+<code>navml/DESIGN.md</code> for what both ancestors got wrong here.</p>
+<h3 id="directives"><code>DIRECTIVES</code><a class="anchor" href="#directives" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DIRECTIVES</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'property'</span><span class="p">,</span> <span class="s1">'style_property'</span><span class="p">,</span> <span class="s1">'alias'</span><span class="p">,</span> <span class="s1">'class'</span><span class="p">})</span>
+</code></pre>
+<p>Directive keywords with a two-token head: <code>property text: &quot;&quot;</code>.  <code>event</code>
+is the fifth directive and is not here, because it is the one line in the
+language that carries no colon at all.  <code>class default_height: 1</code>
+overrides a plain class attribute the base already has.</p>
+<h3 id="model_directives"><code>MODEL_DIRECTIVES</code><a class="anchor" href="#model_directives" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODEL_DIRECTIVES</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'field'</span><span class="p">,</span> <span class="s1">'index'</span><span class="p">,</span> <span class="s1">'unique'</span><span class="p">})</span>
+</code></pre>
+<p>The directives of a <em>model</em> document, whose root extends
+<a href="../navkit/database.html#model"><code>navkit.database.Model</code></a> and declares a table rather than a widget:
+<code>field text: str = &quot;&quot;</code>, <code>index by_list: list_id, seq</code> and
+<code>unique entry: list_id, text</code>.  Which kind of document it is, is the
+build's to decide against the live base; the parser only reads the lines.</p>
+<h3 id="style"><code>STYLE</code><a class="anchor" href="#style" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STYLE</span> <span class="o">=</span> <span class="s1">'style'</span>
+</code></pre>
+<p>The one block in a document that is not a widget.  Its body is a stylesheet
+fragment rather than Python, so it is read by different rules.</p>
+<h3 id="keys"><code>KEYS</code><a class="anchor" href="#keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KEYS</span> <span class="o">=</span> <span class="s1">'keys'</span>
+</code></pre>
+<p>The other one: a key table, <code>key: Command</code> a line.  Root block only,
+because it becomes the <code>keys</code> attribute of the class this document
+declares, and a child is an instance of a class that already exists.</p>
+<h3 id="commands"><code>COMMANDS</code><a class="anchor" href="#commands" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">COMMANDS</span> <span class="o">=</span> <span class="s1">'commands'</span>
+</code></pre>
+<p>A component's command handlers: <code>Command: statement</code> a line, each with
+<code>enabled:</code>/<code>checked:</code> lines under it if it needs them.  Root block only:
+the handlers are methods of the class this document declares.</p>
+<h3 id="anchors"><code>ANCHORS</code><a class="anchor" href="#anchors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANCHORS</span> <span class="o">=</span> <span class="s1">'anchors'</span>
+</code></pre>
+<p>The third: where the widget sits, said as edges rather than arithmetic.
+Its lines become <code>x</code>/<code>y</code>/<code>width</code>/<code>height</code> property lines before the
+generator sees the document (<a href="anchors.html"><code>navml.anchors</code></a>).</p>
+<h3 id="when"><code>WHEN</code><a class="anchor" href="#when" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WHEN</span> <span class="o">=</span> <span class="s1">'when'</span>
+</code></pre>
+<p>A widget's lines that differ while a condition holds: <code>when COND:</code> and
+property and <code>anchors:</code> lines under it (<a href="states.html"><code>navml.states</code></a>).</p>
+<h3 id="_once"><code>_ONCE</code><a class="anchor" href="#_once" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ONCE</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s1">'([A-Za-z_]</span><span class="se">\\</span><span class="s1">w*)</span><span class="se">\\</span><span class="s1">s*=(?!=)</span><span class="se">\\</span><span class="s1">s*(</span><span class="se">\\</span><span class="s1">S.*)</span><span class="se">\\</span><span class="s1">Z'</span><span class="p">)</span>
+</code></pre>
+<p>A child with its properties on its head line: <code>MenuItem: text=&#x27;~A~bout&#x27;, command=About</code>.  A type is capitalised and a property is not, which is
+what keeps <code>text: f(a=1)</code> a property line.
+<code>path = root.start</code>: a value set once, never bound.  One name, then an
+<code>=</code> that is not <code>==</code>; tried before the <code>:</code> split, since the value may
+hold a colon (<code>{&quot;a&quot;: 1}</code>, a lambda, a slice).</p>
+<h3 id="directive"><code>Directive</code><a class="anchor" href="#directive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">Directive</span> <span class="o">=</span> <span class="n">PropertyDecl</span> <span class="o">|</span> <span class="n">StylePropertyDecl</span> <span class="o">|</span> <span class="n">AliasDecl</span> <span class="o">|</span> <span class="n">ClassAttrDecl</span> <span class="o">|</span> <span class="n">EventDecl</span> <span class="o">|</span> <span class="n">Fi</span><span class="o">...</span>
+</code></pre>
+<p>Everything a root block may declare about the component itself.  Named for
+what the language calls these lines -- and named apart from
+<a href="../navkit/reactive.html#declaration"><code>navkit.reactive.Declaration</code></a>, which the code generator holds in the
+same breath and which is a different thing entirely: a descriptor on a
+class, rather than a line in a document.</p>
+<h3 id="anchor_edges"><code>ANCHOR_EDGES</code><a class="anchor" href="#anchor_edges" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANCHOR_EDGES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'left'</span><span class="p">,</span> <span class="s1">'right'</span><span class="p">,</span> <span class="s1">'top'</span><span class="p">,</span> <span class="s1">'bottom'</span><span class="p">)</span>
+</code></pre>
+<p>Every key an <code>anchors:</code> block takes: edges inset from the parent's,
+edges against a sibling, <code>fill</code> for all four insets and <code>center</code>.</p>
+<h3 id="anchor_siblings"><code>ANCHOR_SIBLINGS</code><a class="anchor" href="#anchor_siblings" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANCHOR_SIBLINGS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'after'</span><span class="p">,</span> <span class="s1">'before'</span><span class="p">,</span> <span class="s1">'below'</span><span class="p">,</span> <span class="s1">'above'</span><span class="p">)</span>
+</code></pre>
+<h3 id="anchor_centres"><code>ANCHOR_CENTRES</code><a class="anchor" href="#anchor_centres" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANCHOR_CENTRES</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'horizontal'</span><span class="p">,</span> <span class="s1">'vertical'</span><span class="p">,</span> <span class="s1">'both'</span><span class="p">)</span>
+</code></pre>
+<h3 id="anchor_keys"><code>ANCHOR_KEYS</code><a class="anchor" href="#anchor_keys" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ANCHOR_KEYS</span> <span class="o">=</span> <span class="n">ANCHOR_EDGES</span> <span class="o">+</span> <span class="n">ANCHOR_SIBLINGS</span> <span class="o">+</span> <span class="p">(</span><span class="s1">'fill'</span><span class="p">,</span> <span class="s1">'center'</span><span class="p">)</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="nepali_data.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="quick_search.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navml/parser.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

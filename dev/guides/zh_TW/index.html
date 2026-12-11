@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程式設計指南 - Navigator</title>
+<meta name="description" content="每篇指南文字精簡、程式碼為主。第一次閱讀時請依序讀：每一篇都建立在前面幾篇之上。文中的名稱連結到程式庫參考。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh_TW/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">程式設計指南</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh_TW/index.html"><span class="hot">目</span>錄</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/index.html" lang="en">English</a></li>
+<li><a href="../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../he/index.html" lang="he">עברית</a></li>
+<li><a href="../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../es/index.html" lang="es">Español</a></li>
+<li><a href="../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">開發人員</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html" aria-current="page">程式設計指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概觀</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件迴圈</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">反應式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令與按鍵</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">樣式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 語言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">元件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">對話方塊與控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">視窗與選單</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">從 Python 使用控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">資料庫</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻譯與從右到左的文字</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的內部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">撰寫外掛程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">測試</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">程式庫參考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">程式設計指南</h1>
+<p class="note" lang="zh-TW">本頁翻譯之後，英文頁面已有變更，內容可能已過時。</p>
+<article>
+<p>每篇指南文字精簡、程式碼為主。第一次閱讀時請依序讀：每一篇都建立在前面幾篇之上。文中的名稱連結到<a href="../../reference/index.html">程式庫參考</a>。</p>
+<h2 id="navkit應用程式核心">navkit：應用程式核心<a class="anchor" href="#navkit%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%A0%B8%E5%BF%83" aria-hidden="true">§</a></h2>
+<ol>
+<li><a href="01-overview.html">概觀</a> -- 三個層次、儲存庫、第一個應用程式</li>
+<li><a href="02-event-loop.html">事件迴圈</a> -- 一個 asyncio 迴圈、批次、副作用、畫格、任務與執行緒</li>
+<li><a href="03-widgets.html">控制項</a> -- 幾何、繪製、焦點、輸入、控制項樹及其生命週期</li>
+<li><a href="04-reactive.html">反應式值</a> -- <code>reactive</code>、<code>computed</code>、<code>effect</code> 與繫結</li>
+<li><a href="05-events-commands-keys.html">事件、命令與按鍵</a> -- 發出事件、命令、按鍵表、按鍵列</li>
+<li><a href="06-stylesheets.html">樣式表</a> -- <code>.nss</code>、層疊、部件與樣式屬性</li>
+</ol>
+<h2 id="navml標記語言與控制項程式庫">navml：標記語言與控制項程式庫<a class="anchor" href="#navml%E6%A8%99%E8%A8%98%E8%AA%9E%E8%A8%80%E8%88%87%E6%8E%A7%E5%88%B6%E9%A0%85%E7%A8%8B%E5%BC%8F%E5%BA%AB" aria-hidden="true">§</a></h2>
+<ol start="7">
+<li><a href="07-nml-syntax.html"><code>.nml</code> 語言</a> -- 從頭到尾看一份文件</li>
+<li><a href="08-components.html">元件</a> -- 標記與 Python 兩半、<code>navml build</code>、混入類別</li>
+<li><a href="09-dialogs-and-controls.html">對話方塊與控制項</a> -- 建立對話方塊、執行它、讀取它的回答</li>
+<li><a href="10-windows-and-menus.html">視窗與選單</a> -- 桌面、視窗、選單列、快顯選單</li>
+<li><a href="11-widgets-from-python.html">從 Python 使用控制項</a> -- 在程式碼中建立、變更、繫結、移除與關閉</li>
+<li><a href="12-database.html">資料庫</a> -- 模型、查詢與模型文件</li>
+<li><a href="13-i18n.html">翻譯與從右到左的文字</a> -- <code>tr</code>、翻譯目錄、以 bidi 安全的方式繪製文字</li>
+</ol>
+<h2 id="navigator檔案管理員">Navigator：檔案管理員<a class="anchor" href="#navigator%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86%E5%93%A1" aria-hidden="true">§</a></h2>
+<ol start="14">
+<li><a href="14-navigator-app.html">Navigator 的內部</a> -- 應用程式、面板、命令、設定、檔案操作、磁碟機</li>
+<li><a href="15-plugins.html">撰寫外掛程式</a> -- 從 <code>plugin.toml</code> 到已註冊的命令，一個外掛程式的全貌</li>
+<li><a href="16-testing.html">測試</a> -- 以無畫面方式執行應用程式並對其斷言</li>
+</ol>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh_TW/index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="01-overview.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh_TW/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

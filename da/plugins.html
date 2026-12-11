@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="da" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Udvidelser - Navigator</title>
+<meta name="description" content="En udvidelse er kode, som en anden end Navigators forfattere har skrevet, og som Navigator indlæser, når det starter. En udvidelse kan tilføje kommandoer, menupunkter, vinduer, indstillinger,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugins.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugins.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugins.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugins.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugins.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugins.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugins.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugins.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugins.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugins.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugins.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugins.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugins.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugins.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugins.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugins.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugins.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugins.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugins.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugins.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugins.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugins.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugins.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugins.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugins.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugins.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugins.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugins.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugins.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugins.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugins.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugins.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugins.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugins.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugins.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugins.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugins.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugins.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugins.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugins.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugins.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugins.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugins.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugins.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugins.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugins.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugins.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugins.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugins.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugins.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugins.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugins.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugins.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugins.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugins.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugins.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugins.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugins.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugins.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugins.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugins.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugins.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugins.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Udvidelser</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">I</span>ndhold</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstallation</a>
+    <a href="../dev/guides/da/index.html"><span class="hot">G</span>uider</a>
+    <a href="../dev/reference/index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>prog</summary>
+      <ul class="menubox">
+<li><a href="../en/plugins.html" lang="en">English</a></li>
+<li><a href="../lv/plugins.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/plugins.html" lang="ru">Русский</a></li>
+<li><a href="../he/plugins.html" lang="he">עברית</a></li>
+<li><a href="../ar/plugins.html" lang="ar">العربية</a></li>
+<li><a href="../ja/plugins.html" lang="ja">日本語</a></li>
+<li><a href="../zh/plugins.html" lang="zh">中文</a></li>
+<li><a href="../de/plugins.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/plugins.html" lang="fr">Français</a></li>
+<li><a href="../es/plugins.html" lang="es">Español</a></li>
+<li><a href="../pt/plugins.html" lang="pt">Português</a></li>
+<li><a href="../it/plugins.html" lang="it">Italiano</a></li>
+<li><a href="../ko/plugins.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/plugins.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/plugins.html" lang="uk">Українська</a></li>
+<li><a href="../pl/plugins.html" lang="pl">Polski</a></li>
+<li><a href="../tr/plugins.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/plugins.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/plugins.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/plugins.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/plugins.html" lang="th">ไทย</a></li>
+<li><a href="../hi/plugins.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/plugins.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/plugins.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/plugins.html" lang="ur">اردو</a></li>
+<li><a href="../cs/plugins.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/plugins.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/plugins.html" lang="ro">Română</a></li>
+<li><a href="../hu/plugins.html" lang="hu">Magyar</a></li>
+<li><a href="../el/plugins.html" lang="el">Ελληνικά</a></li>
+<li><a href="plugins.html" lang="da" aria-current="true">Dansk</a></li>
+<li><a href="../fi/plugins.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/plugins.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/plugins.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/plugins.html" lang="bg">Български</a></li>
+<li><a href="../hr/plugins.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/plugins.html" lang="sr">Српски</a></li>
+<li><a href="../sl/plugins.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/plugins.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/plugins.html" lang="et">Eesti</a></li>
+<li><a href="../ca/plugins.html" lang="ca">Català</a></li>
+<li><a href="../ms/plugins.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/plugins.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/plugins.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/plugins.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/plugins.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/plugins.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/plugins.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/plugins.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/plugins.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/plugins.html" lang="gl">Galego</a></li>
+<li><a href="../eu/plugins.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/plugins.html" lang="sq">Shqip</a></li>
+<li><a href="../is/plugins.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/plugins.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/plugins.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/plugins.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/plugins.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/plugins.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/plugins.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/plugins.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/plugins.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/plugins.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>krifttype</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets skrifttype med fast bredde</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Indhold</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Indhold">
+    <div class="frame">
+      <p class="caption">Indhold</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator-hjælp</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Filer og mapper</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Filhandlinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkiver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Sammenligning</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Mappetræer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Andre steder end disken</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">At arbejde som root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Forbindelser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Bogmærker</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">At se på filer og ændre dem</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Fremviseren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Editoren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makroer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">At arbejde med Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Kommandolinjen og konsollen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">At starte Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Vinduer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialogbokse</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">Kopiér og indsæt</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Indstillinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Taster og farver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="user-menu.html">Brugermenuen og filtilknytninger</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="plugins.html" aria-current="page">Udvidelser</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#hvor-udvidelser-tilf%C3%B8jer-til-menuerne">Hvor udvidelser tilføjer til menuerne</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#navigators-egne-udvidelser">Navigators egne udvidelser</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#boksen-plugins">Boksen Plugins</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#n%C3%A5r-en-udvidelse-mislykkes">Når en udvidelse mislykkes</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#kataloget">Kataloget</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#installation-fra-en-fil">Installation fra en fil</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#fra-kommandolinjen">Fra kommandolinjen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#hvor-udvidelser-opbevares">Hvor udvidelser opbevares</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Værktøjer</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="calculator.html">Lommeregneren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="utilities.html">Værktøjer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="game.html">Spillet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="help.html">Hjælp til hjælp</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Udvidelser</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_api/index.html">API-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_preview/index.html">Delt forhåndsvisning</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_irc/index.html">IRC-klient</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_encryption/index.html">Kryptering</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_dirsizes/index.html">Mappestørrelser</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_processes/index.html">Procesliste</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_projects/index.html">Projekter</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snake/index.html">Snake</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_lsp/index.html">Sprogservere</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_services/index.html">Tjenester</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="da" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Udvidelser</h1>
+<article>
+<p>En udvidelse er kode, som en anden end Navigators forfattere har skrevet, og som Navigator indlæser, når det starter.
+En udvidelse kan tilføje kommandoer, menupunkter, vinduer, indstillinger, panelkolonner, forbindelser og arkivformater,
+eller afvise en handling (en udvidelse kan for eksempel forhindre, at bestemte filer slettes). Udvidelser er ikke en
+del af DOS Navigator, som ikke havde nogen.</p>
+<p><strong>En udvidelse kører med dine rettigheder</strong>: den kan læse og ændre alt, hvad du kan. Installér udvidelser fra
+kataloget, hvis udvidelser nogen har læst, eller fra folk, du stoler på.</p>
+<p>Enhver ændring af udvidelserne træder i kraft, næste gang Navigator starter. Navigator indlæser eller fjerner aldrig en
+udvidelse, mens det kører.</p>
+<h2 id="hvor-udvidelser-tilføjer-til-menuerne">Hvor udvidelser tilføjer til menuerne<a class="anchor" href="#hvor-udvidelser-tilf%C3%B8jer-til-menuerne" aria-hidden="true">§</a></h2>
+<p>Udvidelser gør ikke Navigators menuer længere. Et spil ligger i <code>≡ &gt; Spil</code>, som træder i stedet for <em>Spil</em>, så snart
+en spiludvidelse er installeret, med Navigators eget spil først. Det, en udvidelse tilføjer til en anden menu, ligger i
+den menus undermenu <em>Plugins</em> (<code>Værktøjer &gt; Plugins</code>, <code>Disk &gt; Plugins</code>), ligesom det, den tilføjer til en
+højrekliksmenu, ligger i den menus undermenu <em>Plugins</em>. Hver af dem vises kun, når en udvidelse har lagt noget i den.</p>
+<p>En funktion, der var en del af Navigator, før den blev en af <a href="#navigators-egne-udvidelser">Navigators egne udvidelser</a>, beholder sin gamle
+plads: <em>Fil &gt; Projekter</em>, <em>Fil &gt; Kodning &gt; Kryptering</em>, <em>Editor &gt; Indstillinger &gt; Delt forhåndsvisning</em>, <em>Editor &gt; Sprogserver</em>, <em>Disk &gt; Mappestørrelser</em> og punkterne i <em>Værktøjer &gt; Link</em> og
+<em>Værktøjer &gt; Fjernskal</em>.</p>
+<h2 id="navigators-egne-udvidelser">Navigators egne udvidelser<a class="anchor" href="#navigators-egne-udvidelser" aria-hidden="true">§</a></h2>
+<p>Navigators forfattere skriver også disse udvidelser, men de er ikke en del af Navigators pakker: installér en fra
+<a href="#kataloget">kataloget</a> eller med <code>nav plugin install ID</code>. Når den er installeret, står dens vejledning under
+<em>Plugins</em> sidst i hjælpens indholdsfortegnelse.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Udvidelse</th>
+<th>Hvad den tilføjer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ftp</code>, <code>smb</code>, <code>s3</code>, <code>rclone</code></td>
+<td>FTP- og FTPS-servere, Windows- og Samba-delinger, Amazon S3 og kompatibelt lager, og hvert fjernlager, rclone har</td>
+</tr>
+<tr>
+<td><code>containers</code>, <code>k8s</code></td>
+<td>Docker- og Podman-containere, Android-enheder over adb, Kubernetes-pods</td>
+</tr>
+<tr>
+<td><code>documents</code></td>
+<td>reStructuredText, PDF, EPUB, Word, OpenDocument og andre vist som en side af <kbd>F3</kbd></td>
+</tr>
+<tr>
+<td><code>encryption</code></td>
+<td><em>Fil &gt; Kodning &gt; Kryptering</em>, med GnuPG eller age</td>
+</tr>
+<tr>
+<td><code>dirsizes</code></td>
+<td><em>Disk &gt; Mappestørrelser</em>: hvad der fylder under en mappe</td>
+</tr>
+<tr>
+<td><code>preview</code></td>
+<td><em>Editor &gt; Indstillinger &gt; Delt forhåndsvisning</em>: Vis en Markdown- eller HTML-tekst gengivet ved siden af sig selv</td>
+</tr>
+<tr>
+<td><code>lsp</code></td>
+<td><em>Editor &gt; Sprogserver</em>: Åbn teksten på den sprogserver, lsp.ini nævner for den</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><em>Værktøjer &gt; Plugins &gt; API-klient</em>: HTTP-anmodninger sendt og gemt, sådan som Bruno gemmer dem, med miljøer og historik; import fra Postman, OpenAPI og cURL</td>
+</tr>
+<tr>
+<td><code>irc</code></td>
+<td><em>Værktøjer &gt; Plugins &gt; IRC-klient</em>: IRC, som mIRC taler det, en fane til hver kanal og privat samtale, med logge og filoverførsler via DCC</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td><em>Fil &gt; Projekter</em>: en mappes træ ved siden af editoren, dens filer i faneblade</td>
+</tr>
+<tr>
+<td><code>processes</code>, <code>services</code></td>
+<td>Proceslisten og systemovervågningen; systemets tjenester</td>
+</tr>
+<tr>
+<td><code>git</code>, <code>vcs</code></td>
+<td>gits log, commits og grene; statusbogstaver for git, Mercurial, Subversion og Jujutsu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kataloget viser resten: sikkerhedskopier, øjebliksbilleder, bokse, mærker, fotos, musik, PDF-værktøjer, en
+musikafspiller, cron-job, en webdeling, en assistent og spil.</p>
+<h2 id="boksen-plugins">Boksen Plugins<a class="anchor" href="#boksen-plugins" aria-hidden="true">§</a></h2>
+<p><code>Valg &gt; Plugins</code> viser hver udvidelse med dens version og dens tilstand:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tilstand</th>
+<th>Hvad den betyder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kører</td>
+<td>Indlæst og i gang</td>
+</tr>
+<tr>
+<td>Fra</td>
+<td>Deaktiveret; Navigator indlæser den ikke</td>
+</tr>
+<tr>
+<td>Mislykkedes</td>
+<td>Den udløste en fejl under indlæsning eller start og blev udeladt. Linjerne under listen siger først hvorfor; <a href="#n%C3%A5r-en-udvidelse-mislykkes"><code>Hvorfor</code></a> viser hele rapporten</td>
+</tr>
+<tr>
+<td>Til en anden Navigator</td>
+<td>Den blev skrevet til en anden version af Navigator eller af dens udvidelsesgrænseflade og indlæses ikke</td>
+</tr>
+<tr>
+<td>Til efter genstart, Fra efter genstart, Fjernes efter genstart, <em>version</em> efter genstart</td>
+<td>En ændring, der venter på, at Navigator starter igen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Linjerne under listen handler om udvidelsen under markøren: hvorfor den mislykkedes eller er udeladt, hvis den er,
+derefter dens beskrivelse, dens kategori og mærker, og så hvor den kommer fra: installeret af Navigator, installeret
+med pip eller en mappe i <code>plugins/</code> ved siden af <code>navigator.ini</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Knap</th>
+<th>Hvad den gør</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aktivér, Deaktivér</td>
+<td>Slår udvidelsen til eller fra fra næste start. Det skrives i <code>navigator.ini</code> under <code>[plugins]</code></td>
+</tr>
+<tr>
+<td>Fjern</td>
+<td>Fjerner en udvidelse, Navigator har installeret, og spørger, om dens indstillinger, dens tabeller i databasen og dens filer også skal fjernes. En udvidelse installeret med pip fjernes med pip; en i <code>plugins/</code> ved at slette dens mappe</td>
+</tr>
+<tr>
+<td>Installér</td>
+<td>Installerer en udvidelse fra en fil eller en adresse (se nedenfor)</td>
+</tr>
+<tr>
+<td>Katalog</td>
+<td>Åbner <a href="#kataloget">kataloget</a></td>
+</tr>
+<tr>
+<td>Opsætning</td>
+<td>Åbner udvidelsens side under <code>Valg &gt; Indstillinger</code> for en kørende udvidelse, der har en</td>
+</tr>
+<tr>
+<td>Hvorfor</td>
+<td>For en udvidelse, der mislykkedes eller er udeladt: <a href="#n%C3%A5r-en-udvidelse-mislykkes">hvorfor</a>, i sin helhed</td>
+</tr>
+<tr>
+<td>Genstart</td>
+<td>Starter Navigator igen og beholder vinduerne på skrivebordet, så ændringerne træder i kraft. Den spørger om ikke-gemte tekster og arbejde i baggrunden ligesom ved afslutning</td>
+</tr>
+<tr>
+<td>Luk</td>
+<td>Lukker boksen. Det, knapperne har gjort, bevares</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="når-en-udvidelse-mislykkes">Når en udvidelse mislykkes<a class="anchor" href="#n%C3%A5r-en-udvidelse-mislykkes" aria-hidden="true">§</a></h2>
+<p><code>Hvorfor</code> åbner en boks med grunden til, at udvidelsen mislykkedes, og under den rapporten, som Navigator skrev i
+<code>errors.log</code> (ved siden af sin database), da udvidelsen udløste en fejl under import, registrering eller start: fejlen
+og de kodelinjer, den kom fra, hvor den sidste linje er selve fejlen. <code>Kopiér</code> lægger grunden og rapporten på
+udklipsholderen, så de kan sendes til den, der vedligeholder udvidelsen. En udvidelse, der blev udeladt, før noget af
+dens kode kørte (dens <code>plugin.toml</code> kunne ikke læses, eller den er til en anden Navigator), har ingen rapport: grunden
+er alt, der er.</p>
+<p>Almindelige grunde:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Grund</th>
+<th>Hvad du gør</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>loading: ModuleNotFoundError: No module named ...</code></td>
+<td>Udvidelsen kræver et bibliotek, der ikke er installeret. Geninstallér den fra kataloget, som installerer det, den kræver, eller installér biblioteket</td>
+</tr>
+<tr>
+<td><code>... is not an installed package</code></td>
+<td>Et indgangspunkt nævner en pakke, som Python ikke kan finde: en udvidelse fjernet med pip, men ikke helt. Geninstallér den eller fjern den med pip</td>
+</tr>
+<tr>
+<td><code>... has the id</code></td>
+<td>To udvidelser har samme id; den, der findes først, indlæses, og den anden udelades</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="kataloget">Kataloget<a class="anchor" href="#kataloget" aria-hidden="true">§</a></h2>
+<p><code>Katalog</code> læser udvidelsesindekset, listen over udvidelser, som Navigators vedligeholdere har læst, og viser dem i et
+gitter så stort, som skærmen tillader. Skriv i <code>Søg</code> (eller skriv bare i gitteret) for at beholde de udvidelser, der
+har hvert skrevet ord i deres navn, beskrivelse eller mærker. <code>Kategori</code> beholder dem af én slags: filer og drev,
+fremvisere og dokumenter, udvikling, system, multimedier, produktivitet, AI, spil, eller dem alle. Hver række viser:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kolonne</th>
+<th>Hvad den viser</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Status</td>
+<td><em>Installeret</em>, <em>Opdatering</em> (en nyere udgave end din er udkommet), <em>Ikke tilgængelig</em> (ingen udgave passer til denne Navigator, Python eller computer), eller ingenting: ikke installeret</td>
+</tr>
+<tr>
+<td>Udvidelse, Navn</td>
+<td>Udvidelsens id og dens navn</td>
+</tr>
+<tr>
+<td>Kategori</td>
+<td>Hvilken slags udvidelse det er (på en skærm, der er bred nok; ellers vises det under gitteret)</td>
+</tr>
+<tr>
+<td>Nyeste</td>
+<td>Dens nyeste udgave, der passer til denne Navigator, Python og computer</td>
+</tr>
+<tr>
+<td>Installeret</td>
+<td>Den version, du har, hvis nogen</td>
+</tr>
+<tr>
+<td>Beskrivelse</td>
+<td>Hvad den gør (på en skærm, der er bred nok; ellers vises det under gitteret)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Installerede udvidelser tegnes i listens fremhævningsfarve, opdateringer med fed og utilgængelige svagt. Klik på en
+kolonnes titel for at sortere efter den, og igen for at vende rækkefølgen. Linjen over gitteret tæller de viste
+udvidelser, hvor mange der er installeret, og hvor mange der har en opdatering. Under gitteret står beskrivelsen af
+udvidelsen ved markøren, dens kategori og mærker, og hvad der er installeret af den.</p>
+<p>Knappen ved siden af siger, hvad den vil gøre: <code>Installér</code> installerer den nyeste passende udgave, <code>Opdatér</code> erstatter
+din version med den, og der står <code>Installeret</code> (og den gør ingenting), når du har den nyeste. Et dobbeltklik på en
+række, eller Enter på den, gør det samme. Kataloget forbliver åbent, og dets række skifter til <em>Installeret</em>, så du
+kan gå videre til den næste udvidelse. <code>Opdater alle</code>, øverst, opdaterer hver udvidelse, der har en opdatering, den
+ene efter den anden under en statuslinje; <code>Annuller</code> stopper, når den udvidelse, der installeres, er færdig, og en
+udvidelse, der mislykkes, nævnes til sidst, mens resten stadig opdateres. Det installerede kører fra Navigators næste
+start: når kataloget lukkes, kommer du tilbage til boksen Plugins, hvor <code>Genstart</code> klarer det.</p>
+<p>Hver udvidelse og hvert bibliotek, den kræver, hentes og kontrolleres mod den kontrolsum, indekset angiver; en fil, der
+afviger, afvises. Indekset er signeret, og Navigator kontrollerer signaturen, når <code>gpg</code> er installeret. Når linjen
+nederst i kataloget siger, at indekset ikke er verificeret, kunne Navigator ikke kontrollere det og stoler på den
+sikre forbindelse og kontrolsummerne.</p>
+<h2 id="installation-fra-en-fil">Installation fra en fil<a class="anchor" href="#installation-fra-en-fil" aria-hidden="true">§</a></h2>
+<p><code>Installér</code> beder om en udvidelses wheel (en <code>.whl</code>-fil), en <code>.zip</code> af dens pakke eller en <code>https://</code>-adresse til en
+af dem. Ingen har gennemgået en udvidelse installeret på denne måde, så Navigator spørger, før den installeres.</p>
+<h2 id="fra-kommandolinjen">Fra kommandolinjen<a class="anchor" href="#fra-kommandolinjen" aria-hidden="true">§</a></h2>
+<p>Kommandoen <code>nav plugin</code> gør det samme uden at åbne Navigator:</p>
+<pre class="code" dir="ltr"><code>nav plugin list                    hver udvidelse og dens tilstand
+nav plugin search WORDS            katalogets udvidelser med de ord (--category ID: af én slags)
+nav plugin install NAME            en udvidelse fra kataloget (NAME==VERSION for én bestemt udgave)
+nav plugin install FILE.whl        en udvidelse fra en fil eller en https://-adresse, efter at have spurgt
+nav plugin update                  nyere udgaver af det, kataloget installerede
+nav plugin disable NAME            og enable
+nav plugin remove NAME             --purge fjerner også dens indstillinger, tabeller og filer
+nav plugin info NAME               hvad udvidelsen siger om sig selv, og hvor den ligger
+</code></pre>
+<p><code>nav --no-plugins</code> starter Navigator uden nogen udvidelse, hvilket hjælper, når en udvidelse forhindrer Navigator i at
+virke.</p>
+<h2 id="hvor-udvidelser-opbevares">Hvor udvidelser opbevares<a class="anchor" href="#hvor-udvidelser-opbevares" aria-hidden="true">§</a></h2>
+<p>Navigator opbevarer de udvidelser, det installerer, i <code>~/.local/share/navigator/plugins/</code> (under <code>$XDG_DATA_HOME</code>, når
+den er sat), og en udvidelses egne filer i <code>~/.local/share/navigator/plugin-data/</code>. Navigator indlæser ingen udvidelse
+fra en mappe, som en anden bruger kan ændre. En udvidelses hjælpesider står på indholdssiden i denne hjælp under
+<em>Plugins</em>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Hjælp</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Installation</a>
+<a href="user-menu.html" data-key="F3" rel="previous"><span class="key">3</span>Forrige</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>Næste</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/docs/da/plugins.md" data-key="F8" rel="noopener"><span class="key">8</span>Kildekode</a>
+</footer>
+</body>
+</html>

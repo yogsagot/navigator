@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.drives.execdrive - Navigator</title>
+<meta name="description" content="Source: navigator/lib/drives/execdrive.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/drives/execdrive.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.drives.execdrive</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="archive.html">archive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="arctool.html">arctool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="base.html">base</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="cpio.html">cpio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="credentials.html">credentials</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="debpkg.html">debpkg</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="execdrive.html" aria-current="page">execdrive</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="forwards.html">forwards</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="gvfs.html">gvfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="kio.html">kio</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="listing.html">listing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="local.html">local</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="location.html">location</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="members.html">members</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="memory.html">memory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="pool.html">pool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="profiles.html">profiles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="recent.html">recent</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="remote_shell.html">remote_shell</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="root.html">root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="rpmpkg.html">rpmpkg</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sessions.html">sessions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="sftp.html">sftp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="squashfs.html">squashfs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="stream.html">stream</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="trash.html">trash</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ ├─</span><a class="label" href="usefile.html">usefile</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ │ └─</span><a class="label" href="zstd.html">zstd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="../viewer/index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.drives.execdrive</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/drives/execdrive.py" rel="noopener" class="external"><code>navigator/lib/drives/execdrive.py</code></a></p>
+<p>A drive made of commands run somewhere else: a container, a phone.</p>
+<p>What a container's drive (<code>docker exec</code>, <code>podman exec</code>: the containers plugin's)
+and a device's (<code>adb shell -T</code>), and k8s's, have in common.  There
+is no file protocol at the other end, only a POSIX shell and its tools --
+GNU coreutils, busybox or Android's toybox -- so every step of a copy, an
+erase or a listing is <strong>one process</strong>: a short <code>sh</code> script given the paths
+as <code>&quot;$1&quot; &quot;$2&quot;</code>, never written into it.  <a href="#execdrive_run"><code>ExecDrive._run()</code></a> is the one
+place a process is started, so a persistent shell (FISH's way) can stand in
+for it later without anything above it changing.</p>
+<p>A listing is one <code>stat -c</code> over the directory's names (<a href="#list"><code>LIST</code></a>,
+parsed by <a href="#parse_stat"><code>parse_stat()</code></a>); its links are followed in the same run.
+<code>%f</code> (the raw mode, in hex) and the rest of the format are in all three
+tool sets.</p>
+<p><strong>Data streams through pipes, not tar</strong> -- a departure from the item that
+asked for &quot;exec + tar&quot;, recorded here: <code>cat -- path</code> reads a file and
+<code>cat &gt; path</code> writes one, a chunk at a time, so the copier counts as it
+goes, an overwritten file keeps its owner and inode (<code>docker cp</code>'s tar
+writes them as uid 0), a file of a size not known beforehand can be written,
+and the same works on an Android device, where there is no <code>docker cp</code>.</p>
+<p>Failures are the tools' own words mapped back to an <code>errno</code>
+(<a href="#os_error"><code>os_error()</code></a>): every C library and busybox prints <code>strerror</code>'s text.
+A container stopped or a device unplugged is the subclass's
+<a href="#execdrivelost"><code>ExecDrive.lost()</code></a> -- <a href="base.html#drivegone"><code>DriveGone</code></a>, after <code>on_lost</code>.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="stat"><code>Stat</code><a class="anchor" href="#stat" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Stat</span>
+</code></pre>
+<p>One <code>stat -c</code> line, read: an <code>os.stat_result</code> look-alike, plus
+the owner's and group's names and, for a link, its target's facts.</p>
+<h4 id="statst_dev"><code>Stat.st_dev</code><a class="anchor" href="#statst_dev" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">st_dev</span> <span class="o">=</span> <span class="mi">0</span>
+</code></pre>
+<h4 id="stat__init__"><code>Stat.__init__()</code><a class="anchor" href="#stat__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mtime</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">atime</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">gid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">nlink</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ino</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">user</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">group</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="statst_mtime_ns"><code>Stat.st_mtime_ns</code><a class="anchor" href="#statst_mtime_ns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">st_mtime_ns</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p><code>st_mtime</code> in nanoseconds (whole seconds: <code>stat -c</code> gives no more).</p>
+<h4 id="statst_atime_ns"><code>Stat.st_atime_ns</code><a class="anchor" href="#statst_atime_ns" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">st_atime_ns</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p><code>st_atime</code> in nanoseconds (whole seconds: <code>stat -c</code> gives no more).</p>
+<h4 id="statfacts"><code>Stat.facts()</code><a class="anchor" href="#statfacts" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">facts</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p>The facts as a <a href="base.html#filestat"><code>FileStat</code></a>, the names and the link left out.</p>
+<h4 id="statowner"><code>Stat.owner</code><a class="anchor" href="#statowner" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">owner</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p><code>user:group</code>, by name, as the panel's owner column shows it.</p>
+<h3 id="_reader"><code>_Reader</code><a class="anchor" href="#_reader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Reader</span><span class="p">(</span><span class="n">io</span><span class="o">.</span><span class="n">RawIOBase</span><span class="p">)</span>
+</code></pre>
+<p>A process's standard output; its failure, once it ends, an <code>OSError</code>.
+Closing early stops it.</p>
+<h4 id="_reader__init__"><code>_Reader.__init__()</code><a class="anchor" href="#_reader__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">ExecDrive</span><span class="p">,</span> <span class="n">process</span><span class="p">:</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">Popen</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">where</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_readerreadable"><code>_Reader.readable()</code><a class="anchor" href="#_readerreadable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_readerreadinto"><code>_Reader.readinto()</code><a class="anchor" href="#_readerreadinto" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readinto</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_readerclose"><code>_Reader.close()</code><a class="anchor" href="#_readerclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="_writer"><code>_Writer</code><a class="anchor" href="#_writer" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Writer</span><span class="p">(</span><span class="n">io</span><span class="o">.</span><span class="n">RawIOBase</span><span class="p">)</span>
+</code></pre>
+<p>A process's standard input; its failure an <code>OSError</code> on <code>close</code>.</p>
+<h4 id="_writer__init__"><code>_Writer.__init__()</code><a class="anchor" href="#_writer__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">ExecDrive</span><span class="p">,</span> <span class="n">process</span><span class="p">:</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">Popen</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">where</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_writerwritable"><code>_Writer.writable()</code><a class="anchor" href="#_writerwritable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">writable</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<h4 id="_writerwrite"><code>_Writer.write()</code><a class="anchor" href="#_writerwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<h4 id="_writerclose"><code>_Writer.close()</code><a class="anchor" href="#_writerclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="_randomreader"><code>_RandomReader</code><a class="anchor" href="#_randomreader" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_RandomReader</span>
+</code></pre>
+<p><code>read_at</code> by <code>tail -c | head -c</code>, one process a chunk.</p>
+<h4 id="_randomreader__init__"><code>_RandomReader.__init__()</code><a class="anchor" href="#_randomreader__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">drive</span><span class="p">:</span> <span class="n">ExecDrive</span><span class="p">,</span> <span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="_randomreaderread_at"><code>_RandomReader.read_at()</code><a class="anchor" href="#_randomreaderread_at" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read_at</span><span class="p">(</span><span class="n">offset</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<h4 id="_randomreaderclose"><code>_RandomReader.close()</code><a class="anchor" href="#_randomreaderclose" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="execdrive"><code>ExecDrive</code><a class="anchor" href="#execdrive" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ExecDrive</span><span class="p">(</span><span class="n">Drive</span><span class="p">)</span>
+</code></pre>
+<p>A drive whose every step is a command run there (see the module).</p>
+<p>A subclass says how a command is run (<a href="#execdriveargv"><code>argv()</code></a>) and when a failure
+means the other end is gone (<a href="#execdrivelost"><code>lost()</code></a>).</p>
+<h4 id="execdrivepolled"><code>ExecDrive.polled</code><a class="anchor" href="#execdrivepolled" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">polled</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="execdriveseekable"><code>ExecDrive.seekable</code><a class="anchor" href="#execdriveseekable" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">seekable</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre>
+<h4 id="execdrivesystem_root"><code>ExecDrive.system_root</code><a class="anchor" href="#execdrivesystem_root" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">system_root</span> <span class="o">=</span> <span class="kc">True</span>
+</code></pre>
+<h4 id="execdrive__init__"><code>ExecDrive.__init__()</code><a class="anchor" href="#execdrive__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">site</span><span class="p">:</span> <span class="n">Site</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="execdriveargv"><code>ExecDrive.argv()</code><a class="anchor" href="#execdriveargv" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">argv</span><span class="p">(</span><span class="n">words</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">stdin</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The local command line that runs <em>words</em> there; <em>stdin</em> when it
+reads its standard input.  <em>where</em> is the location the command is
+for (None when it is for none): a drive whose &quot;there&quot; depends on the
+path -- a Kubernetes pod's, which is its path's first names -- picks it
+from that.</p>
+<h4 id="execdrivelost"><code>ExecDrive.lost()</code><a class="anchor" href="#execdrivelost" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lost</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">status</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>Why the other end is gone, if a command's standard error <em>text</em> and
+exit <em>status</em> say it is; None when it was the command that failed.</p>
+<h4 id="execdrivemissing_shell"><code>ExecDrive.missing_shell()</code><a class="anchor" href="#execdrivemissing_shell" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">missing_shell</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">status</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>text</em> says there is no <code>sh</code> there to run anything with.</p>
+<h4 id="execdrivename"><code>ExecDrive.name</code><a class="anchor" href="#execdrivename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<p>What the boxes call the other end: the container's name, the device's serial.</p>
+<h4 id="execdrivepath_of"><code>ExecDrive.path_of()</code><a class="anchor" href="#execdrivepath_of" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">path_of</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>location</em> as the path the commands run inside are given.</p>
+<h4 id="execdrive_run"><code>ExecDrive._run()</code><a class="anchor" href="#execdrive_run" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_run</span><span class="p">(</span><span class="n">words</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="nb">input</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">check_stderr</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>words</em> run there; their standard output.  A failure is the
+<code>OSError</code> its words say (<code>_failure()</code>).  <em>check_stderr</em>: a run
+that printed nothing but an error failed, whatever its status (a
+pipeline's is its last command's).</p>
+<h4 id="execdrive_ended"><code>ExecDrive._ended()</code><a class="anchor" href="#execdrive_ended" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_ended</span><span class="p">(</span><span class="n">process</span><span class="p">:</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">Popen</span><span class="p">[</span><span class="nb">bytes</span><span class="p">],</span> <span class="n">where</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>A streaming process's end: its failure raised.</p>
+<h4 id="execdrive_timeout"><code>ExecDrive._timeout</code><a class="anchor" href="#execdrive_timeout" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">_timeout</span><span class="p">:</span> <span class="nb">float</span>
+</code></pre>
+<p>How long a question (a listing, a stat) may take.</p>
+<h4 id="execdriveget_dir"><code>ExecDrive.get_dir()</code><a class="anchor" href="#execdriveget_dir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">get_dir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveget_dir"><code>Drive.get_dir</code></a>:</em></p>
+<p><code>GetDir</code>: what the panel's title says <em>location</em> is.</p>
+<h4 id="execdrivelisting"><code>ExecDrive.listing()</code><a class="anchor" href="#execdrivelisting" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">listing</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">free</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Stat</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>location</em>'s children, read by one <a href="#list"><code>LIST</code></a> run: their facts, and the free space
+when <em>free</em> asks for it (else None).  Blocks; raises as the run fails.</p>
+<h4 id="execdrivescan"><code>ExecDrive.scan()</code><a class="anchor" href="#execdrivescan" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">scan</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">show_hidden</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="n">sort</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">free</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivescan"><code>Drive.scan</code></a>:</em></p>
+<p>A panel's read: the entries, why not, and the free space (or None).</p>
+<h4 id="execdrivestat"><code>ExecDrive.stat()</code><a class="anchor" href="#execdrivestat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivestat"><code>Drive.stat</code></a>:</em></p>
+<p><em>location</em>'s facts with links followed: an <code>os.stat_result</code> or a <a href="base.html#filestat"><code>FileStat</code></a>.</p>
+<h4 id="execdrivelstat"><code>ExecDrive.lstat()</code><a class="anchor" href="#execdrivelstat" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">lstat</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">FileStat</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivelstat"><code>Drive.lstat</code></a>:</em></p>
+<p><em>location</em>'s own facts, a link not followed; <a href="#execdrivestat"><code>stat()</code></a> where the drive has no links.</p>
+<h4 id="execdrivechildren"><code>ExecDrive.children()</code><a class="anchor" href="#execdrivechildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Child</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechildren"><code>Drive.children</code></a>:</em></p>
+<p><em>location</em>'s entries, each with its <code>lstat</code> or the error that
+stopped it; raises if the directory cannot be listed at all.</p>
+<h4 id="execdrivenames"><code>ExecDrive.names()</code><a class="anchor" href="#execdrivenames" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">names</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivenames"><code>Drive.names</code></a>:</em></p>
+<p>The names in the directory at <em>location</em>, from <a href="#execdrivechildren"><code>children()</code></a>.</p>
+<h4 id="execdrivereadlink"><code>ExecDrive.readlink()</code><a class="anchor" href="#execdrivereadlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivereadlink"><code>Drive.readlink</code></a>:</em></p>
+<p>The target a symbolic link at <em>location</em> names, as written.</p>
+<h4 id="execdrivefree_bytes"><code>ExecDrive.free_bytes()</code><a class="anchor" href="#execdrivefree_bytes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">free_bytes</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivefree_bytes"><code>Drive.free_bytes</code></a>:</em></p>
+<p>Bytes free where <em>location</em> is, or None when it cannot be told.</p>
+<h4 id="execdriveopen_read"><code>ExecDrive.open_read()</code><a class="anchor" href="#execdriveopen_read" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_read</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_read"><code>Drive.open_read</code></a>:</em></p>
+<p><em>location</em> opened to read its bytes from the start.</p>
+<h4 id="execdriveopen_random"><code>ExecDrive.open_random()</code><a class="anchor" href="#execdriveopen_random" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_random</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_random"><code>Drive.open_random</code></a>:</em></p>
+<p>A handle that reads anywhere in <em>location</em> -- <code>read_at(offset, count)` and `close()</code>, one read at a time -- or None where the drive
+can only stream a file from its start: what the viewer reads a file on
+another drive through, a chunk at a time (<code>viewer.ChunkedSource</code>).</p>
+<h4 id="execdriveopen_write"><code>ExecDrive.open_write()</code><a class="anchor" href="#execdriveopen_write" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">open_write</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">append</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">438</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">IO</span><span class="p">[</span><span class="nb">bytes</span><span class="p">]</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveopen_write"><code>Drive.open_write</code></a>:</em></p>
+<p><em>location</em> opened to write, created with <em>mode</em> if it is not there.</p>
+<h4 id="execdrivemkdir"><code>ExecDrive.mkdir()</code><a class="anchor" href="#execdrivemkdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">mkdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">511</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivemkdir"><code>Drive.mkdir</code></a>:</em></p>
+<p>A directory made at <em>location</em> with <em>mode</em>; its parent must be there.</p>
+<h4 id="execdrivermdir"><code>ExecDrive.rmdir()</code><a class="anchor" href="#execdrivermdir" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rmdir</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivermdir"><code>Drive.rmdir</code></a>:</em></p>
+<p>The empty directory at <em>location</em> removed.</p>
+<h4 id="execdriveunlink"><code>ExecDrive.unlink()</code><a class="anchor" href="#execdriveunlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">unlink</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveunlink"><code>Drive.unlink</code></a>:</em></p>
+<p>The file or link at <em>location</em> removed (not a directory).</p>
+<h4 id="execdriverename"><code>ExecDrive.rename()</code><a class="anchor" href="#execdriverename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">rename</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driverename"><code>Drive.rename</code></a>:</em></p>
+<p><code>os.rename</code>: <em>dest</em> must not be a directory that is there.</p>
+<h4 id="execdrivereplace"><code>ExecDrive.replace()</code><a class="anchor" href="#execdrivereplace" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">replace</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivereplace"><code>Drive.replace</code></a>:</em></p>
+<p><code>os.replace</code>: a file at <em>dest</em> goes.</p>
+<h4 id="execdrivesymlink"><code>ExecDrive.symlink()</code><a class="anchor" href="#execdrivesymlink" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">symlink</span><span class="p">(</span><span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivesymlink"><code>Drive.symlink</code></a>:</em></p>
+<p>A symbolic link made at <em>location</em> naming <em>target</em>.</p>
+<h4 id="execdrivechmod"><code>ExecDrive.chmod()</code><a class="anchor" href="#execdrivechmod" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chmod</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechmod"><code>Drive.chmod</code></a>:</em></p>
+<p><em>location</em>'s permission bits set to <em>mode</em>.</p>
+<h4 id="execdrivechown"><code>ExecDrive.chown()</code><a class="anchor" href="#execdrivechown" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chown</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">uid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">gid</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#drivechown"><code>Drive.chown</code></a>:</em></p>
+<p><em>location</em>'s owner and group set to <em>uid</em> and <em>gid</em>; a link itself when <em>follow</em> is
+false.</p>
+<h4 id="execdriveutime"><code>ExecDrive.utime()</code><a class="anchor" href="#execdriveutime" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">utime</span><span class="p">(</span><span class="n">location</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">atime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">mtime_ns</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>Documented on <a href="base.html#driveutime"><code>Drive.utime</code></a>:</em></p>
+<p><em>location</em>'s access and modification times set, in nanoseconds; a link itself when <em>follow</em>
+is false.</p>
+<h4 id="execdrivecopy_attributes"><code>ExecDrive.copy_attributes()</code><a class="anchor" href="#execdrivecopy_attributes" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">copy_attributes</span><span class="p">(</span><span class="n">source_drive</span><span class="p">:</span> <span class="n">Drive</span><span class="p">,</span> <span class="n">source</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">dest</span><span class="p">:</span> <span class="n">Location</span><span class="p">,</span> <span class="n">st</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">follow</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Mode and both times in one run: one round trip a file, not three.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="os_error"><code>os_error()</code><a class="anchor" href="#os_error" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">os_error</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">where</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="ne">OSError</span>
+</code></pre>
+<p>The <code>OSError</code> a tool's <em>text</em> (its standard error) says, for <em>where</em>:
+<code>FileNotFoundError</code> for <em>No such file or directory</em>, and so on; <code>EIO</code>
+with the words themselves when none is recognised.</p>
+<h3 id="parse_stat"><code>parse_stat()</code><a class="anchor" href="#parse_stat" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_stat</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Stat</span><span class="p">]</span>
+</code></pre>
+<p><code>stat -c STAT_FORMAT</code>'s lines, read.  A line that does not start
+with the numbers is the rest of the name before it: a name with a
+newline in it.</p>
+<h3 id="parse_listing"><code>parse_listing()</code><a class="anchor" href="#parse_listing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_listing</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="n">Stat</span><span class="p">],</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre>
+<p><a href="#list"><code>LIST</code></a>'s output: each child's facts (a link's target's in
+<code>Stat.target</code>) and the free space, if asked.</p>
+<h3 id="parse_df"><code>parse_df()</code><a class="anchor" href="#parse_df" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse_df</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p><code>df -Pk</code>'s last line: the bytes free and where it is mounted.</p>
+<h3 id="stamp"><code>stamp()</code><a class="anchor" href="#stamp" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stamp</span><span class="p">(</span><span class="n">seconds</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>seconds</em> as <code>touch -t</code> takes it, in UTC: <code>CCYYMMDDhhmm.SS</code>.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="stat_format"><code>STAT_FORMAT</code><a class="anchor" href="#stat_format" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STAT_FORMAT</span> <span class="o">=</span> <span class="s1">'</span><span class="si">%f</span><span class="s1"> </span><span class="si">%s</span><span class="s1"> %Y </span><span class="si">%X</span><span class="s1"> </span><span class="si">%u</span><span class="s1"> </span><span class="si">%g</span><span class="s1"> %h </span><span class="si">%i</span><span class="s1"> %U </span><span class="si">%G</span><span class="s1"> %n'</span>
+</code></pre>
+<p><code>stat -c</code>'s format: the raw mode in hex, size, modified, accessed, uid,
+gid, links, inode, owner's and group's names, and the name last -- which
+may hold spaces, and so ends the line.</p>
+<h3 id="links_mark"><code>LINKS_MARK</code><a class="anchor" href="#links_mark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LINKS_MARK</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x01</span><span class="s1">links'</span>
+</code></pre>
+<p>What starts the links' part of a listing's output.</p>
+<h3 id="free_mark"><code>FREE_MARK</code><a class="anchor" href="#free_mark" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FREE_MARK</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\x01</span><span class="s1">free'</span>
+</code></pre>
+<p>What starts the free space's part.</p>
+<h3 id="list"><code>LIST</code><a class="anchor" href="#list" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LIST</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">if [ ! -d "$1" ]; then</span><span class="se">\n</span><span class="s1"> stat -c %n -- "$1" &gt;/dev/null || exit 1</span><span class="se">\n</span><span class="s1"> echo "$...</span>
+</code></pre>
+<p>A directory listed: <code>$1</code> the directory, <code>$2</code> <code>free</code> to say the
+space free there too.  A directory that is not there or cannot be read
+says so in <code>strerror</code>'s words, which <code>cd</code> in dash does not.</p>
+<h3 id="stat-1"><code>STAT</code><a class="anchor" href="#stat-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STAT</span> <span class="o">=</span> <span class="s2">"exec stat -c '"</span> <span class="o">+</span> <span class="n">STAT_FORMAT</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\'</span><span class="s1"> "$@"'</span>
+</code></pre>
+<p>One file's facts: <code>$1</code>; <code>-L</code> before it to follow a link.</p>
+<h3 id="read_at"><code>READ_AT</code><a class="anchor" href="#read_at" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">READ_AT</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">if [ ! -r "$1" ]; then stat -c %n -- "$1" &gt;/dev/null || exit 1; echo "$1: ...</span>
+</code></pre>
+<p>Bytes <code>$2</code> on from <code>$1</code>'s start, <code>$3</code> of them: F3's chunks.</p>
+<h3 id="write"><code>WRITE</code><a class="anchor" href="#write" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WRITE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">if [ -n "$2" ] &amp;&amp; [ ! -e "$1" ]; then : &gt; "$1" &amp;&amp; chmod "$2" -- "$1" || ex...</span>
+</code></pre>
+<p><code>$1</code> written from standard input, made with mode <code>$2</code> when new (empty: as the umask says).</p>
+<h3 id="append"><code>APPEND</code><a class="anchor" href="#append" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">APPEND</span> <span class="o">=</span> <span class="n">WRITE</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'cat &gt; "$1"'</span><span class="p">,</span> <span class="s1">'cat &gt;&gt; "$1"'</span><span class="p">)</span>
+</code></pre>
+<p>The same, added to its end.</p>
+<h3 id="rename"><code>RENAME</code><a class="anchor" href="#rename" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">RENAME</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">if [ -e "$2" ] || [ -L "$2" ]; then echo "$2: File exists" &gt;&amp;2; exit 1; fi...</span>
+</code></pre>
+<p><code>os.rename</code>: <code>$2</code> must not be there.</p>
+<h3 id="replace"><code>REPLACE</code><a class="anchor" href="#replace" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">REPLACE</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">if [ -d "$2" ] &amp;&amp; [ ! -L "$2" ] &amp;&amp; [ ! -d "$1" ]; then echo "$2: Is a dire...</span>
+</code></pre>
+<p><code>os.replace</code>: a file at <code>$2</code> goes; a directory there is refused, as
+<code>mv</code> would move into it.</p>
+<h3 id="attributes"><code>ATTRIBUTES</code><a class="anchor" href="#attributes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ATTRIBUTES</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">chmod "$2" -- "$1" 2&gt;/dev/null</span><span class="se">\n</span><span class="s1">TZ=UTC0 touch -a -t "$3" -- "$1" 2&gt;/dev/nu...</span>
+</code></pre>
+<p><em>Preserve attributes</em>: <code>$1</code> given mode <code>$2</code> and times <code>$3</code> (access)
+and <code>$4</code> (modified), <code>touch -t</code>'s POSIX stamps in UTC; whatever
+cannot be set passed over.</p>
+<h3 id="utime"><code>UTIME</code><a class="anchor" href="#utime" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">UTIME</span> <span class="o">=</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">TZ=UTC0 touch -a -t "$2" -- "$1" &amp;&amp; TZ=UTC0 touch -m -t "$3" -- "$1"</span><span class="se">\n</span><span class="s1">'</span>
+</code></pre>
+<p><code>$1</code>'s access time <code>$2</code> and modified time <code>$3</code>.</p>
+<h3 id="_errors"><code>_ERRORS</code><a class="anchor" href="#_errors" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_ERRORS</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">((</span><span class="n">errno</span><span class="o">.</span><span class="n">ENOENT</span><span class="p">,</span> <span class="p">(</span><span class="s1">'No such file or directory'</span><span class="p">,)),</span> <span class="p">(</span><span class="n">errno</span><span class="o">.</span><span class="n">ENOTEMPTY</span><span class="p">,</span> <span class="p">(</span><span class="s1">'Director...</span>
+</code></pre>
+<p>Every <code>errno</code> a tool's message is read for, with the words that say it:
+<code>strerror</code>'s in glibc and bionic, and musl's where they differ.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="debpkg.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="forwards.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/drives/execdrive.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

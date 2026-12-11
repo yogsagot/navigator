@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>navigator.lib.viewer.structured - Navigator</title>
+<meta name="description" content="Source: navigator/lib/viewer/structured.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/navigator/lib/viewer/structured.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../../assets/site.css">
+<script src="../../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">navigator.lib.viewer.structured</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../__main__.html">__main__</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../commands.html">commands</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../index.html">lib</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../appearance/index.html">appearance</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../codepages.html">codepages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../config/index.html">config</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../cut.html">cut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../drives/index.html">drives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../editor/index.html">editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../file_ops/index.html">file_ops</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../help/index.html">help</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../highlight/index.html">highlight</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../plugins/index.html">plugins</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../system/index.html">system</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ ├─</span><a class="label" href="../utilities/index.html">utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │ └─</span><a class="label" href="index.html">viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="ansi.html">ansi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="dbf.html">dbf</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="html.html">html</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="image.html">image</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="layout.html">layout</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="lines.html">lines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markdown.html">markdown</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="markup.html">markup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="registry.html">registry</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="sqlite.html">sqlite</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  │ │   ├─</span><a class="label" href="structured.html" aria-current="page">structured</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ │   └─</span><a class="label" href="table.html">table</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../models/index.html">models</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../plugin.html">plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../settings.html">settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="../../testing.html">testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="../../widgets/index.html">widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">navigator.lib.viewer.structured</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/navigator/lib/viewer/structured.py" rel="noopener" class="external"><code>navigator/lib/viewer/structured.py</code></a></p>
+<p>F3's structured view: a JSON, YAML, TOML, XML or property-list file's data
+as a tree -- keys and indices as branches, scalars shown at their key.</p>
+<p>A departure, asked for: DOS Navigator's viewer showed bytes and lines only.
+Shift+F3 switches to it from the text, as it switches a CSV to the
+spreadsheet (<code>FileWindow.as_tree</code>); the window is
+<code>navigator/widgets/viewer/struct_window</code>.</p>
+<p><strong>The file is parsed whole, on a thread</strong>, by the standard library's
+<code>json</code>, <code>tomllib</code>, <code>xml.etree</code> and <code>plistlib</code>, and PyYAML's composer
+-- never <code>yaml.load</code>: the composer builds nodes and runs no constructor, so a
+document's tags (<code>!Ref</code>, <code>!!python/object</code>) are shown, never acted on.
+<code>STRUCT_LIMIT</code> bounds what is read.</p>
+<p><strong>A</strong> <a href="#node"><code>Node</code></a> <strong>is made only when its branch is opened</strong>: each wraps
+what the parser made (a dict, a list, a YAML node, an element) and makes its
+children the first time they are asked for, so a large document costs its
+parse and the branches looked at, not a second tree.  A YAML alias is the
+node it names, shared -- a branch that holds itself is shown as deep as it is
+opened, and every walk over the whole tree (<a href="#walk"><code>walk()</code></a>) passes a node once.</p>
+<p><strong>Where a node is in the file</strong> is known for YAML (its composer marks every
+node), so going back to the text lands on its line; the other parsers keep no
+places, and the text opens where it was.  A parse error's place is known for
+all of them (<a href="#parsefailed"><code>ParseFailed</code></a>).</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="parsefailed"><code>ParseFailed</code><a class="anchor" href="#parsefailed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">ParseFailed</span><span class="p">(</span><span class="ne">Exception</span><span class="p">)</span>
+</code></pre>
+<p>The file is not what its name says: the parser's <em>message</em>, and where
+-- <em>line</em> and <em>column</em> from 1, <em>offset</em> the byte its line starts at --
+when it said.</p>
+<h4 id="parsefailed__init__"><code>ParseFailed.__init__()</code><a class="anchor" href="#parsefailed__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">message</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">column</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h3 id="node"><code>Node</code><a class="anchor" href="#node" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Node</span>
+</code></pre>
+<p>A branch or a leaf of the tree.</p>
+<p><em>key</em> is a mapping's key, a list's index, an element's or attribute's
+name, or None for the root; <em>kind</em> one of <code>object</code>, <code>array</code>,
+<code>string</code>, <code>number</code>, <code>bool</code>, <code>null</code>, <code>date</code>, <code>element</code>,
+<code>attribute</code>, <code>text</code>, <code>tagged</code>; <em>text</em> a scalar's value as shown.</p>
+<h4 id="node__init__"><code>Node.__init__()</code><a class="anchor" href="#node__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">''</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">parent</span><span class="p">:</span> <span class="n">Node</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'json'</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="nodecontainer"><code>Node.container</code><a class="anchor" href="#nodecontainer" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">container</span><span class="p">:</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether the node holds others: an object, an array or an element.</p>
+<h4 id="nodecount"><code>Node.count</code><a class="anchor" href="#nodecount" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="nb">property</span> <span class="n">count</span><span class="p">:</span> <span class="nb">int</span>
+</code></pre>
+<p>How many children it has, known without making them.</p>
+<h4 id="nodechildren"><code>Node.children()</code><a class="anchor" href="#nodechildren" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">children</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Node</span><span class="p">]</span>
+</code></pre>
+<p>Its children, made the first time they are asked for -- once, by
+whichever asks first: a search on a thread and the tree on the loop
+get the same nodes, so the one found is the one shown.</p>
+<h4 id="nodevalue"><code>Node.value()</code><a class="anchor" href="#nodevalue" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">value</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What <em>Copy value</em> copies: a scalar as it is, a branch in its own
+format's text -- JSON, YAML or the element.</p>
+<h3 id="_pairs"><code>_Pairs</code><a class="anchor" href="#_pairs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Pairs</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span>
+</code></pre>
+<p>A JSON object, as its pairs: their order kept, and a key given twice
+kept twice -- a dict would keep the last one alone.</p>
+<h3 id="_documents"><code>_Documents</code><a class="anchor" href="#_documents" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">_Documents</span>
+</code></pre>
+<p>Several YAML documents in one file: shown as a list of them.</p>
+<h4 id="_documents__init__"><code>_Documents.__init__()</code><a class="anchor" href="#_documents__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">nodes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="kind_by_name"><code>kind_by_name()</code><a class="anchor" href="#kind_by_name" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">kind_by_name</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">masks</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The format <em>name</em> is read in, when <code>[viewer] structured_masks</code> (or
+<em>masks</em>) names it: by its extension -- <code>.yml</code> YAML, <code>.toml</code> TOML,
+<code>.jsonl</code>/<code>.ndjson</code> JSON lines, <code>.plist</code> a property list, anything
+else the masks name that ends <code>ml</code> (<code>.xml</code>, <code>.svg</code>, <code>.xhtml</code>) XML
+-- and JSON otherwise.</p>
+<h3 id="kind_for"><code>kind_for()</code><a class="anchor" href="#kind_for" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">kind_for</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span> <span class="n">head</span><span class="p">:</span> <span class="nb">bytes</span><span class="o">=</span><span class="sa">b</span><span class="s1">''</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>What View &gt; <em>Data tree</em> reads <em>name</em> as: what the masks say, else
+its extension (<code>.html</code> HTML among them, which Shift+F3 leaves to the
+Markup view), else its first bytes -- <code>{</code> or <code>[</code> JSON, <code>&lt;</code> XML
+(HTML when it says <code>&lt;!doctype html</code> or <code>&lt;html</code>), anything else YAML,
+which reads most plain text as something.</p>
+<h3 id="walk"><code>walk()</code><a class="anchor" href="#walk" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">walk</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Node</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="n">Node</span><span class="p">]</span>
+</code></pre>
+<p>Every node under <em>root</em>, depth first in the order shown -- <em>root</em>
+first.  A branch reached again (a YAML alias) is passed, not opened
+again, so a branch holding itself ends.</p>
+<h3 id="identity"><code>identity()</code><a class="anchor" href="#identity" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">identity</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Node</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>What a branch holds, as a number: the same for every alias of one YAML
+node, so a walk can tell it has been there.</p>
+<h3 id="path"><code>path()</code><a class="anchor" href="#path" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">path</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Node</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>Where <em>node</em> is, as a path: jq's for JSON, YAML, TOML and property
+lists (<code>.servers[2].&quot;odd key&quot;.host</code>), XPath's for XML
+(<code>/config/server[2]/@port</code>).</p>
+<h3 id="_xml_step"><code>_xml_step()</code><a class="anchor" href="#_xml_step" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_xml_step</span><span class="p">(</span><span class="n">item</span><span class="p">:</span> <span class="n">Node</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>An element's step: its name, and its place among its parent's
+elements of that name when it is not the only one.</p>
+<h3 id="matches"><code>matches()</code><a class="anchor" href="#matches" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">matches</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Node</span><span class="p">,</span> <span class="n">needle</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">case</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether <em>needle</em> is in <em>node</em>'s key or value -- in either case
+unless <em>case</em>.</p>
+<h3 id="find"><code>find()</code><a class="anchor" href="#find" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Node</span><span class="p">,</span> <span class="n">after</span><span class="p">:</span> <span class="n">Node</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">needle</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">case</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">backward</span><span class="p">:</span> <span class="nb">bool</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">stopped</span><span class="p">:</span> <span class="n">Any</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The first node past <em>after</em> -- in the order rows are shown, every
+branch open -- whose key or value holds <em>needle</em>; before it, <em>backward</em>.
+From the top (or the end) when <em>after</em> is None.  Every branch is opened in
+the model to look, so on a thread; <em>stopped()</em> ends it early.</p>
+<h3 id="parse"><code>parse()</code><a class="anchor" href="#parse" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">parse</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span>
+</code></pre>
+<p><em>data</em>, read as <em>kind</em>, as the tree's root.  Raises <a href="#parsefailed"><code>ParseFailed</code></a>.</p>
+<h3 id="_line_offset"><code>_line_offset()</code><a class="anchor" href="#_line_offset" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_line_offset</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">line</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The byte line <em>line</em> (from 1) starts at.</p>
+<h3 id="_read_jsonl"><code>_read_jsonl()</code><a class="anchor" href="#_read_jsonl" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_jsonl</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span>
+</code></pre>
+<p>One document a line: the root an array of them.</p>
+<h3 id="from_python"><code>from_python()</code><a class="anchor" href="#from_python" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">from_python</span><span class="p">(</span><span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="o">=</span><span class="s1">'json'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span>
+</code></pre>
+<p>A tree of <em>value</em> -- dicts, lists and scalars, as a parser makes them --
+whose branches are made when first opened, for a window of data that was
+never a file: a plugin's (the binaries plugin's headers and symbols).
+<em>format</em> is how a path and <em>Copy value</em> write it: <code>json</code> (jq's paths),
+<code>toml</code> or <code>plist</code>.</p>
+<h3 id="_python"><code>_python()</code><a class="anchor" href="#_python" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_python</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">parent</span><span class="p">:</span> <span class="n">Node</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="nb">format</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span>
+</code></pre>
+<p>A node for a Python value a parser made.</p>
+<h3 id="_yaml_key"><code>_yaml_key()</code><a class="anchor" href="#_yaml_key" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_yaml_key</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A mapping's key as shown: a scalar's text, else the key's own YAML.</p>
+<h3 id="_read_html"><code>_read_html()</code><a class="anchor" href="#_read_html" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_read_html</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span>
+</code></pre>
+<p>HTML as a browser forgives it, through the standard library's
+<code>html.parser</code>: unclosed <code>&lt;li&gt;</code> and <code>&lt;p&gt;</code> closed by the next, empty
+elements (<code>&lt;br&gt;</code>) holding nothing, an end tag closing its element
+wherever it is open and ignored where it is not -- the Markup view's
+reading of HTML (<a href="html.html"><code>navigator.lib.viewer.html</code></a>), built into elements
+the XML tree shows.  Comments and the doctype are left out.  It never
+refuses a file.</p>
+<h3 id="_local"><code>_local()</code><a class="anchor" href="#_local" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_local</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>A name without its <code>{namespace}</code>: what the file's reader sees.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="struct_limit"><code>STRUCT_LIMIT</code><a class="anchor" href="#struct_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">STRUCT_LIMIT</span> <span class="o">=</span> <span class="mi">32</span> <span class="o">*</span> <span class="mi">1024</span> <span class="o">*</span> <span class="mi">1024</span>
+</code></pre>
+<p>The most a file may hold to be shown as a tree: it is parsed whole.</p>
+<h3 id="kinds"><code>KINDS</code><a class="anchor" href="#kinds" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KINDS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'json'</span><span class="p">,</span> <span class="s1">'jsonl'</span><span class="p">,</span> <span class="s1">'yaml'</span><span class="p">,</span> <span class="s1">'toml'</span><span class="p">,</span> <span class="s1">'xml'</span><span class="p">,</span> <span class="s1">'plist'</span><span class="p">,</span> <span class="s1">'html'</span><span class="p">)</span>
+</code></pre>
+<p>The formats, and what reads each.</p>
+<h3 id="value_limit"><code>VALUE_LIMIT</code><a class="anchor" href="#value_limit" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">VALUE_LIMIT</span> <span class="o">=</span> <span class="mi">4096</span>
+</code></pre>
+<p>How many characters of a value a row or a search looks at.</p>
+<h3 id="_making"><code>_MAKING</code><a class="anchor" href="#_making" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_MAKING</span> <span class="o">=</span> <span class="n">threading</span><span class="o">.</span><span class="n">Lock</span><span class="p">()</span>
+</code></pre>
+<p>Held while a node's children are made (<a href="#nodechildren"><code>Node.children()</code></a>).</p>
+<h3 id="_by_suffix"><code>_BY_SUFFIX</code><a class="anchor" href="#_by_suffix" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BY_SUFFIX</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'.json'</span><span class="p">:</span> <span class="s1">'json'</span><span class="p">,</span> <span class="s1">'.geojson'</span><span class="p">:</span> <span class="s1">'json'</span><span class="p">,</span> <span class="s1">'.ipynb'</span><span class="p">:</span> <span class="s1">'json'</span><span class="p">,</span> <span class="s1">'.jsonl'</span><span class="p">:</span> <span class="s1">'jsonl'</span><span class="p">,</span> <span class="s1">'....</span>
+</code></pre>
+<p>What View &gt; <em>Data tree</em> reads a file as when the masks do not name it:
+by its extension first.</p>
+<h3 id="_void"><code>_VOID</code><a class="anchor" href="#_void" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_VOID</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s1">'area'</span><span class="p">,</span> <span class="s1">'base'</span><span class="p">,</span> <span class="s1">'br'</span><span class="p">,</span> <span class="s1">'col'</span><span class="p">,</span> <span class="s1">'embed'</span><span class="p">,</span> <span class="s1">'hr'</span><span class="p">,</span> <span class="s1">'img'</span><span class="p">,</span> <span class="s1">'input'</span><span class="p">,</span> <span class="s1">'link'</span><span class="o">...</span>
+</code></pre>
+<p>HTML's elements that hold nothing and have no end tag.</p>
+<h3 id="_blocks"><code>_BLOCKS</code><a class="anchor" href="#_blocks" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">_BLOCKS</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'address'</span><span class="p">,</span> <span class="s1">'article'</span><span class="p">,</span> <span class="s1">'aside'</span><span class="p">,</span> <span class="s1">'blockquote'</span><span class="p">,</span> <span class="s1">'div'</span><span class="p">,</span> <span class="s1">'dl'</span><span class="p">,</span> <span class="s1">'fieldset'</span><span class="p">,</span> <span class="s1">'foote...</span>
+</code></pre>
+<p>The elements a start tag closes while they are the one open, as many as
+there are: a new <code>&lt;li&gt;</code> ends the last, a <code>&lt;tr&gt;</code> the cell and the row
+before it, a block a paragraph -- what makes unclosed lists, tables and
+paragraphs come out as a browser builds them.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="sqlite.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="table.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/navigator/lib/viewer/structured.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

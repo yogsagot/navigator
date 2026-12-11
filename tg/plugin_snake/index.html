@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="tg" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake - Navigator</title>
+<meta name="description" content="Steer a snake round a field to its food. Each bite makes it one longer and scores; running into the wall or into itself ends the game. Choose ≡ &gt; Games &gt; Snake.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/tg/plugin_snake/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_snake/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_snake/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_snake/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_snake/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_snake/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_snake/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_snake/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_snake/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_snake/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_snake/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_snake/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_snake/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_snake/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_snake/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_snake/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_snake/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_snake/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_snake/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_snake/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_snake/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_snake/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_snake/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_snake/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_snake/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_snake/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_snake/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_snake/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_snake/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_snake/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_snake/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_snake/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_snake/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_snake/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_snake/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_snake/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_snake/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_snake/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_snake/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_snake/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_snake/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_snake/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_snake/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_snake/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_snake/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_snake/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_snake/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_snake/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_snake/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_snake/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_snake/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_snake/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_snake/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_snake/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_snake/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_snake/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_snake/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_snake/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_snake/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_snake/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_snake/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_snake/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_snake/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_snake/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Snake</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">М</span>ундариҷа</a>
+    <a href="../../install/index.html"><span class="hot">Н</span>асб</a>
+    <a href="../../dev/guides/tg/index.html"><span class="hot">Р</span>оҳнамоҳо</a>
+    <a href="../../dev/reference/index.html"><span class="hot">М</span>аълумотнома</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">З</span>абон</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_snake/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_snake/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_snake/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_snake/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_snake/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_snake/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_snake/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_snake/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_snake/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_snake/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_snake/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_snake/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_snake/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_snake/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_snake/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_snake/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_snake/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_snake/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_snake/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_snake/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_snake/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_snake/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_snake/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_snake/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_snake/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_snake/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_snake/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_snake/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_snake/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_snake/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_snake/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_snake/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_snake/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_snake/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_snake/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_snake/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_snake/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_snake/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_snake/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_snake/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_snake/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_snake/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_snake/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_snake/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_snake/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_snake/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_snake/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_snake/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_snake/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_snake/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_snake/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_snake/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_snake/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_snake/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_snake/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_snake/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_snake/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="index.html" lang="tg" aria-current="true">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_snake/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_snake/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_snake/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_snake/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_snake/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ҳ</span>арф</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Ҳарфи яклухти системавӣ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Мундариҷа</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Мундариҷа">
+    <div class="frame">
+      <p class="caption">Мундариҷа</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Роҳнамои Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файлҳо ва ҷузвдонҳо</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Панелҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Амалҳо бо файлҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Бойгониҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Муқоиса</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Дарахтҳои ҷузвдонҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Ҷойҳо ба ҷуз диск</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Кор ҳамчун root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Пайвастҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Хатчӯбҳо</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Дидан ва тағйир додани файлҳо</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Намоишгар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Муҳаррир</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макроҳо</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Кор бо Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Сатри фармон ва консол</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Оғози Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Тирезаҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Қуттиҳои гуфтугӯ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Нусхабардорӣ ва гузоштан</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Танзимот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Тугмаҳо ва рангҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Менюи корбар ва пайвастсозии файлҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагинҳо</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Абзорҳо</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Ҳисобкунак</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Абзорҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Бозӣ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ёрӣ дар бораи ёрӣ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Плагинҳо</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Backups</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaries</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containers and Android</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documents</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fifteen puzzle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP directories</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Music</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Packages</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Photos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows shares)</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Snake</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#playing">Playing</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#scoring">Scoring</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#best-scores">Best scores</a></li>
+<li class="section"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#setup">Setup</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshots</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Tags</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Vaults</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Version control</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Андозаи ҷузвдонҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Лоиҳаҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Мизоҷи API</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Мизоҷи IRC</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Пешнамоиш дар паҳлу</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Рамзгузорӣ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Рӯйхати равандҳо</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Серверҳои забон</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_services/index.html">Хидматҳо</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Snake</h1>
+<p class="note" lang="tg">Ин саҳифа ҳанӯз тарҷума нашудааст; он бо забони англисӣ нишон дода мешавад.</p>
+<article>
+<p>Steer a snake round a field to its food. Each bite makes it one longer and scores; running into the wall or into
+itself ends the game. Choose <code>≡ &gt; Games &gt; Snake</code>.</p>
+<h2 id="playing">Playing<a class="anchor" href="#playing" aria-hidden="true">§</a></h2>
+<p>The game waits for the first arrow key. Then the snake keeps going the way it was last turned:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arrows</td>
+<td>Turn. Two quick turns are both kept, so a tight U-turn works; turning straight back is ignored</td>
+</tr>
+<tr>
+<td><kbd>Space</kbd>, <kbd>F3</kbd></td>
+<td>Pause, or go on (an arrow goes on too)</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>A new game</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>The best scores</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td>Setup</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Close the window</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The game pauses by itself whenever you switch to another window. The score, the snake's length, the speed and the
+best score so far are shown over the field. Fill the whole field and you win.</p>
+<h2 id="scoring">Scoring<a class="anchor" href="#scoring" aria-hidden="true">§</a></h2>
+<p>A bite scores the speed (1 to 9), twice that with walls on: faster and harder games score more.</p>
+<h2 id="best-scores">Best scores<a class="anchor" href="#best-scores" aria-hidden="true">§</a></h2>
+<p>The ten best games are kept, with walls and without apart. A game good enough for the list asks for your name.</p>
+<h2 id="setup">Setup<a class="anchor" href="#setup" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed</td>
+<td>1 (slowest) to 9</td>
+</tr>
+<tr>
+<td>Walls</td>
+<td>On, the field's edge ends the game. Off, the snake comes out the far side (and scores half)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>OK starts a new game. Both are kept in <code>navigator.ini</code> under <code>[plugin_snake]</code> (<code>speed</code>, <code>walls</code>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ёрӣ</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Насб</a>
+<a href="../plugin_smb/index.html" data-key="F3" rel="previous"><span class="key">3</span>Пешина</a>
+<a href="../plugin_snapshots/index.html" data-key="F4" rel="next"><span class="key">4</span>Баъдӣ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/snake/navigator_plugin_snake/docs/en/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Коди манбаъ</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tools.screenshot - Navigator</title>
+<meta name="description" content="Source: tools/screenshot.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/tools/screenshot.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">tools.screenshot</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="index.html">tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="apidoc.html">apidoc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="badi.html">badi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="bikram_sambat.html">bikram_sambat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="chinese_calendar.html">chinese_calendar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="fitcheck.html">fitcheck</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="guides.html">guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="help_anchors.html">help_anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="highlight_ini.html">highlight_ini</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="hijri_criteria.html">hijri_criteria</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keymap_default.html">keymap_default</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keyprobe.html">keyprobe</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="lunisolar.html">lunisolar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="moon.html">moon</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="palconv.html">palconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="plugin_index/index.html">plugin_index</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="screenshot.html" aria-current="page">screenshot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="themegen.html">themegen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="umm_al_qura.html">umm_al_qura</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="unicode_tables.html">unicode_tables</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    └─</span><a class="label" href="website/index.html">website</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">tools.screenshot</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/tools/screenshot.py" rel="noopener" class="external"><code>tools/screenshot.py</code></a></p>
+<p>Paint Navigator headless and write its screens out as screenshots.</p>
+<p>Run it from the repository root:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python tools/screenshot.py
+</code></pre>
+<p>It paints every scene in <a href="#scenes"><code>SCENES</code></a>.  The first, <code>desktop</code>, is the
+README's, and writes two things, both of them text:</p>
+<ul>
+<li><code>docs/screenshot.svg</code>, every cell in the colours the theme gives it, so
+the README can show the desktop the way a terminal does.  Neither GitHub nor
+PyPI will colour Markdown -- both strip <code>style=</code> and raw escapes, and
+GitHub ignores an <code> </code>  ```ansi �1�&lt;text&gt;`` and
+<code>&lt;rect&gt;</code> is the closest a README gets to a terminal.</li>
+<li>the same screen as plain characters, written into <code>README.md</code> between the
+<code>and</code> markers.
+Nothing outside the markers is touched.</li>
+</ul>
+<p>Every other scene is one of Help's pictures (the <code>navigator-help</code> skill has
+the rules), cropped to the thing it shows and written twice into
+<code>docs/en/shots/</code>:</p>
+<ul>
+<li><code>NAME.svg</code>, which the page's Markdown names and GitHub shows;</li>
+<li><code>NAME.ans</code>, the same cells as text with SGR colours, which Navigator's
+own help window reads in the SVG's place (<a href="#as_ansi"><code>as_ansi()</code></a> has the grammar,
+<code>navigator/lib/help/ansi.py</code> the reader) and <code>cat</code> shows in a terminal.</li>
+</ul>
+<p><strong>A plugin's pictures</strong> (the ones in this repository, <code>plugins/ID</code>) are
+scenes too: <code>plugins/ID/screenshots.py</code> -- beside its package, so never in its
+wheel -- has <code>scenes(tool)</code>, given this module, answering a list of
+<a href="#scene"><code>Scene</code></a> (its helpers -- <code>tool._until</code>, <code>tool._placed</code>,
+<code>tool.PAGE</code> -- are the plugin's to use), painted with that plugin
+loaded as Navigator loads it and written into the plugin's own
+<code>navigator_plugin_ID/docs/CODE/shots/</code>, where its Help pages find them
+(<a href="#plugin_scenes-1"><code>PLUGIN_SCENES</code></a>, <a href="#plugin_scenes"><code>plugin_scenes()</code></a>).</p>
+<p><code>--check</code> writes nothing and exits 1 if anything would change, which is what
+to run after a change to anything a scene paints.  <code>--only NAME</code> paints one
+scene; <code>--no-readme</code> leaves the desktop out, which is what the test runs
+(<code>tests/test_screenshot.py</code>): the desktop shows the version, so a release
+makes it stale, and the suite a release runs must not fail on that.</p>
+<p><code>--language CODE</code> paints the scenes in another catalogue's language -- a
+right-to-left one (<code>he</code>, <code>ar</code>) mirrored, as <code>nav --language he</code> shows
+it.  The desktop then writes only <code>docs/screenshot-CODE.svg</code> (the README's
+picture and text block stay the English scene), and Help's pictures go to
+<code>docs/CODE/shots/</code>.</p>
+<p>The screen is the real one: the application is constructed as <code>nav</code>
+constructs it and rendered into a <a href="../navkit/screen.html#screenbuffer"><code>ScreenBuffer</code></a>, with
+what would make it differ between runs pinned -- the directory it lists
+(built here, with fixed sizes), the clock, the free space under each panel,
+the shell the console would otherwise fork, and every setting and the
+database, new for each scene (<a href="#paint"><code>paint()</code></a>).  This is the golden test's recipe
+(<code>tests/test_nav.py</code>), applied to a directory worth looking at, with the
+About box (≡ &gt; About) open over it -- so the picture carries the version, and
+a release makes <code>--check</code> stale until the screenshot is regenerated.</p>
+<p>The panels are drawn in the simple mode, not the shipped default
+(<code>[panel_defaults] view_mode = detailed</code>): a decision, so the picture keeps
+DN's classic two-column look -- a change of default panel mode does not
+change the screenshot.</p>
+<p>This is an asset pipeline, like <code>palconv.py</code>: nothing under <code>navigator/</code>
+imports it.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="headlessterminal"><code>HeadlessTerminal</code><a class="anchor" href="#headlessterminal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">HeadlessTerminal</span>
+</code></pre>
+<p>The surface <a href="../navkit/application.html#application"><code>Application</code></a> needs of a tty.</p>
+<p><code>tests/conftest.py</code> has the same thing for the suite; a tool does not
+import from <code>tests/</code>.</p>
+<h4 id="headlessterminal__init__"><code>HeadlessTerminal.__init__()</code><a class="anchor" href="#headlessterminal__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span>
+</code></pre>
+<h4 id="headlessterminalstart"><code>HeadlessTerminal.start()</code><a class="anchor" href="#headlessterminalstart" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">start</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: there is no tty.</p>
+<h4 id="headlessterminalstop"><code>HeadlessTerminal.stop()</code><a class="anchor" href="#headlessterminalstop" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">stop</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: there is no tty.</p>
+<h4 id="headlessterminalset_title"><code>HeadlessTerminal.set_title()</code><a class="anchor" href="#headlessterminalset_title" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">set_title</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: there is no title.</p>
+<h4 id="headlessterminalread"><code>HeadlessTerminal.read()</code><a class="anchor" href="#headlessterminalread" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p>No bytes: no input ever comes.</p>
+<h4 id="headlessterminalwrite"><code>HeadlessTerminal.write()</code><a class="anchor" href="#headlessterminalwrite" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">write</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: the frame is read from the buffer.</p>
+<h4 id="headlessterminalflush"><code>HeadlessTerminal.flush()</code><a class="anchor" href="#headlessterminalflush" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">flush</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Nothing: nothing was written.</p>
+<h3 id="scene"><code>Scene</code><a class="anchor" href="#scene" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Scene</span>
+</code></pre>
+<p>One picture: what is opened over the pinned desktop, and how much of
+the screen is kept.</p>
+<h4 id="scenename"><code>Scene.name</code><a class="anchor" href="#scenename" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+</code></pre>
+<h4 id="scenestage"><code>Scene.stage</code><a class="anchor" href="#scenestage" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">stage</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>Opens what the picture shows, over the running application.  It answers
+the widget to crop to (with its shadow), a rectangle <code>(x, y, width, height)</code> of the screen, or None for the whole screen.
+A dialog is started with <code>asyncio.create_task(dialog.execute(app))</code>
+rather than through its command, which would need a key or a menu
+walk; outside a dispatch, <code>execute</code> is content to be awaited, and
+the task is cancelled with the app.</p>
+<h4 id="scenesize"><code>Scene.size</code><a class="anchor" href="#scenesize" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">24</span><span class="p">)</span>
+</code></pre>
+<h4 id="sceneplugin"><code>Scene.plugin</code><a class="anchor" href="#sceneplugin" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="n">plugin</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre>
+<p>A plugin's scene: the plugin's package (<code>plugins/ID/navigator_plugin_ID</code>),
+loaded into the application before it runs, its pictures written under
+the package's <code>docs/</code> (<a href="#plugin_scenes"><code>plugin_scenes()</code></a> sets it).</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="sized"><code>sized()</code><a class="anchor" href="#sized" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">sized</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span>
+</code></pre>
+<p><em>text</em> as exactly <em>size</em> bytes: cut, or its lines said again as comments.</p>
+<h3 id="pinned"><code>pinned()</code><a class="anchor" href="#pinned" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">pinned</span><span class="p">(</span><span class="o">*</span><span class="n">paths</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p><em>paths</em> (and what a stage wrote under them) dated as the rest is.</p>
+<h3 id="populate"><code>populate()</code><a class="anchor" href="#populate" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">populate</span><span class="p">(</span><span class="n">directory</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Fill <em>directory</em> with the scenes' pinned tree: the files at their sizes and texts, the modes
+and times fixed.</p>
+<h3 id="_until"><code>_until()</code><a class="anchor" href="#_until" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">_until</span><span class="p">(</span><span class="n">condition</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Any</span><span class="p">],</span> <span class="n">timeout</span><span class="p">:</span> <span class="nb">float</span><span class="o">=</span><span class="mf">3.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>Wait for <em>condition</em>: what a window reads on a thread has landed.
+A fixed sleep would be a picture of whatever had landed by then.</p>
+<h3 id="_placed"><code>_placed()</code><a class="anchor" href="#_placed" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_placed</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">window</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>window</em>, open on the desktop already, un-zoomed and centred at <em>width</em>
+by <em>height</em>: narrow enough for a help page where what it shows allows.</p>
+<h3 id="_selection"><code>_selection()</code><a class="anchor" href="#_selection" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_selection</span><span class="p">(</span><span class="n">app</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>The left panel with its cursor on <em>name</em>, and that entry as a selection.</p>
+<h3 id="_calculator_face"><code>_calculator_face()</code><a class="anchor" href="#_calculator_face" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_calculator_face</span><span class="p">(</span><span class="n">mode</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">expression</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>The calculator on its <em>mode</em> face, <em>expression</em> typed on its line.</p>
+<h3 id="_settings_page"><code>_settings_page()</code><a class="anchor" href="#_settings_page" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_settings_page</span><span class="p">(</span><span class="n">tab</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Any</span><span class="p">],</span> <span class="n">Awaitable</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span>
+</code></pre>
+<p>The Settings box open on <em>tab</em>'s page, as <code>_settings</code> is on Confirmations.</p>
+<h3 id="_pin_tree"><code>_pin_tree()</code><a class="anchor" href="#_pin_tree" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_pin_tree</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The directory tree from the scratch directory, called <code>/project</code>:
+from <code>/</code> it is the machine's directories down to a random name.</p>
+<h3 id="plugin_scenes"><code>plugin_scenes()</code><a class="anchor" href="#plugin_scenes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">plugin_scenes</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Scene</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre>
+<p>Every plugin's scenes: <code>plugins/ID/screenshots.py</code>'s <code>scenes(tool)</code>,
+given this module, each told its plugin's package -- the plugin's
+directory on the path, as its tests put it.</p>
+<h3 id="_registered"><code>_registered()</code><a class="anchor" href="#_registered" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_registered</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span>
+</code></pre>
+<p><em>package</em>'s plugin found and registered by Navigator's own loader --
+before the theme is loaded, so its stylesheet is part of it -- to start
+with the application as Navigator starts its plugins
+(<code>navigator.testing.plugin_app</code>).</p>
+<h3 id="cropped"><code>cropped()</code><a class="anchor" href="#cropped" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">cropped</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">,</span> <span class="n">widget</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScreenBuffer</span>
+</code></pre>
+<p>The cells of <em>buffer</em> under <em>widget</em> and its shadow, or in the
+rectangle <code>(x, y, width, height)</code> given in its place.</p>
+<p>A widget is found wherever it is in the tree -- an overlay, a window on
+the desktop, a panel -- by its parents' places; on a mirrored screen the
+rectangle is mirrored with it.</p>
+<h3 id="_pin_today"><code>_pin_today()</code><a class="anchor" href="#_pin_today" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">_pin_today</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<p>The calendar's today, the clock's: the two modules that ask
+<code>datetime.date.today()</code> are given a <code>datetime</code> whose <code>date</code> answers
+the pinned day (the class itself cannot be patched).</p>
+<h3 id="paint"><code>paint()</code><a class="anchor" href="#paint" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">paint</span><span class="p">(</span><span class="n">scene</span><span class="p">:</span> <span class="n">Scene</span><span class="p">,</span> <span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">language_code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ScreenBuffer</span><span class="p">,</span> <span class="n">TerminalInfo</span><span class="p">]</span>
+</code></pre>
+<p><em>scene</em> as <code>nav --theme THEME</code> shows it in a tty of the scene's size
+(or <em>size</em>) -- in <em>language_code</em>'s catalogue, mirrored if it reads right
+to left -- cropped to what the scene keeps.</p>
+<h3 id="as_text"><code>as_text()</code><a class="anchor" href="#as_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">as_text</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The screen's characters, one line a row, trailing spaces cut.</p>
+<h3 id="readme_block"><code>readme_block()</code><a class="anchor" href="#readme_block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">readme_block</span><span class="p">(</span><span class="n">text</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">height</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The README's text between the markers: the picture, and <em>text</em> in a collapsed block.</p>
+<h3 id="with_block"><code>with_block()</code><a class="anchor" href="#with_block" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">with_block</span><span class="p">(</span><span class="n">readme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">block</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>readme</em> with <em>block</em> in place of what stands between the markers; exits when there are none.</p>
+<h3 id="resolved"><code>resolved()</code><a class="anchor" href="#resolved" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">resolved</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">RGB</span><span class="p">,</span> <span class="n">RGB</span><span class="p">]</span>
+</code></pre>
+<p>Foreground and background as a VGA text screen shows <em>style</em>: the
+palette, reverse and dim applied.  One answer for the SVG and the <code>.ans</code>
+file, so the two are the same picture.</p>
+<h3 id="as_ansi"><code>as_ansi()</code><a class="anchor" href="#as_ansi" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">as_ansi</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>buffer</em> as text a terminal paints and <code>navigator/lib/help/ansi.py</code> reads.</p>
+<p>The whole grammar, kept this small so the reader can be strict:</p>
+<ul>
+<li>one line a screen row, each ended <code>ESC[0m</code> and a newline; no cursor
+movement and no other escape;</li>
+<li>every run of cells that look alike is preceded by one <code>ESC[0;...m</code>
+that says all of its look (<a href="../navkit/style.html#stylesgr"><code>sgr()</code></a> starts with
+a reset), never a change from the run before;</li>
+<li>both colours are always there and always <code>38;2;r;g;b</code>/<code>48;2;r;g;b</code>,
+resolved here exactly as the SVG's are -- the palette, reverse and dim
+already applied -- so the file means the same colours in any terminal
+and under any theme; of the attributes only bold (1), italic (3),
+underline (4) and strike (9) are left to say;</li>
+<li>a wide character is written once, its second cell not at all.</li>
+</ul>
+<h3 id="box_arms"><code>box_arms()</code><a class="anchor" href="#box_arms" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">box_arms</span><span class="p">(</span><span class="n">char</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre>
+<p>The arms of a single/double box-drawing character and their weights.</p>
+<p>Read off the Unicode name, which spells every one of them the same two
+ways: <code>LIGHT DOWN AND RIGHT</code> (one weight throughout) or <code>DOWN SINGLE AND RIGHT DOUBLE</code> (a weight per group).  Heavy, dashed and rounded
+pieces answer None and are left to the font.</p>
+<h3 id="box_lines"><code>box_lines()</code><a class="anchor" href="#box_lines" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">box_lines</span><span class="p">(</span><span class="n">arms</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span><span class="p">],</span> <span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span>
+</code></pre>
+<p>Line segments drawing <em>arms</em> in the cell whose corner is <em>x</em>, <em>y</em>.</p>
+<p>Drawn rather than left to the font because a font's box glyphs meet
+their neighbours only if its line height is exactly the cell's, which an
+SVG in somebody else's browser cannot promise.</p>
+<h3 id="hex_of"><code>hex_of()</code><a class="anchor" href="#hex_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">hex_of</span><span class="p">(</span><span class="n">rgb</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p><em>rgb</em> as <code>#rrggbb</code>.</p>
+<h3 id="colours"><code>colours()</code><a class="anchor" href="#colours" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">colours</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n">Style</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Foreground and background as <code>#rrggbb</code>, as a VGA text screen shows them.</p>
+<h3 id="as_svg"><code>as_svg()</code><a class="anchor" href="#as_svg" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">as_svg</span><span class="p">(</span><span class="n">buffer</span><span class="p">:</span> <span class="n">ScreenBuffer</span><span class="p">,</span> <span class="n">info</span><span class="p">:</span> <span class="n">TerminalInfo</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The screen as an SVG picture: the backgrounds, the box-drawing lines as strokes, and the
+text.</p>
+<h3 id="shots_dir"><code>shots_dir()</code><a class="anchor" href="#shots_dir" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">shots_dir</span><span class="p">(</span><span class="n">language_code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">scene</span><span class="p">:</span> <span class="n">Scene</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span>
+</code></pre>
+<p>Where a language's Help pictures go: <code>docs/CODE/shots</code>, or a plugin's
+scene's under its package's <code>docs/</code>.</p>
+<h3 id="outputs_of"><code>outputs_of()</code><a class="anchor" href="#outputs_of" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">outputs_of</span><span class="p">(</span><span class="n">scene</span><span class="p">:</span> <span class="n">Scene</span><span class="p">,</span> <span class="n">theme</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">size</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">language_code</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="n">Path</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>Every file <em>scene</em> writes, by path.</p>
+<h3 id="main"><code>main()</code><a class="anchor" href="#main" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">argv</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Paint the scenes asked for and write those that changed, or with <code>--check</code> return 1 when
+any is stale.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="root"><code>ROOT</code><a class="anchor" href="#root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ROOT</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span>
+</code></pre>
+<h3 id="svg"><code>SVG</code><a class="anchor" href="#svg" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SVG</span> <span class="o">=</span> <span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'docs'</span> <span class="o">/</span> <span class="s1">'screenshot.svg'</span>
+</code></pre>
+<h3 id="readme"><code>README</code><a class="anchor" href="#readme" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">README</span> <span class="o">=</span> <span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'README.md'</span>
+</code></pre>
+<h3 id="image_url"><code>IMAGE_URL</code><a class="anchor" href="#image_url" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">IMAGE_URL</span> <span class="o">=</span> <span class="s1">'https://raw.githubusercontent.com/yogsagot/navigator/master/docs/screenshot....</span>
+</code></pre>
+<h3 id="docs"><code>DOCS</code><a class="anchor" href="#docs" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">DOCS</span> <span class="o">=</span> <span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'docs'</span>
+</code></pre>
+<h3 id="tree"><code>TREE</code><a class="anchor" href="#tree" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TREE</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'bin'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'docs'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'src'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'tests'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'.gitignore'</span><span class="p">:</span> <span class="mi">214</span><span class="p">,</span> <span class="s1">'L...</span>
+</code></pre>
+<h3 id="subtree"><code>SUBTREE</code><a class="anchor" href="#subtree" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SUBTREE</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'navigator'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'navkit'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'navml'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'__init__.py'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'app.py'</span><span class="o">...</span>
+</code></pre>
+<h3 id="pinned_time"><code>PINNED_TIME</code><a class="anchor" href="#pinned_time" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PINNED_TIME</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">1999</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">59</span><span class="p">)</span><span class="o">.</span><span class="n">timestamp</span><span class="p">()</span>
+</code></pre>
+<h3 id="app_py"><code>APP_PY</code><a class="anchor" href="#app_py" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">APP_PY</span> <span class="o">=</span> <span class="s1">'"""The application: one loop, one screen, a tree of widgets."""</span><span class="se">\n\n</span><span class="s1">from __fu...</span>
+</code></pre>
+<h3 id="license_text"><code>LICENSE_TEXT</code><a class="anchor" href="#license_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">LICENSE_TEXT</span> <span class="o">=</span> <span class="s1">'Permission is hereby granted, free of charge, to any person obtaining a copy...</span>
+</code></pre>
+<h3 id="texts"><code>TEXTS</code><a class="anchor" href="#texts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">TEXTS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'src/app.py'</span><span class="p">:</span> <span class="n">APP_PY</span><span class="p">,</span> <span class="s1">'LICENSE'</span><span class="p">:</span> <span class="n">LICENSE_TEXT</span><span class="p">}</span>
+</code></pre>
+<h3 id="prompt"><code>PROMPT</code><a class="anchor" href="#prompt" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PROMPT</span> <span class="o">=</span> <span class="sa">b</span><span class="s1">'</span><span class="se">\x1b</span><span class="s1">[01;38;2;85;255;85mjuris@juris-dev</span><span class="se">\x1b</span><span class="s1">[00;38;2;255;255;255m:</span><span class="se">\x1b</span><span class="s1">[01;38;...</span>
+</code></pre>
+<h3 id="zip_files"><code>ZIP_FILES</code><a class="anchor" href="#zip_files" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ZIP_FILES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'release/README.md'</span><span class="p">:</span> <span class="n">LICENSE_TEXT</span> <span class="o">*</span> <span class="mi">8</span><span class="p">,</span> <span class="s1">'release/LICENSE'</span><span class="p">:</span> <span class="n">LICENSE_TEXT</span><span class="p">,</span> <span class="s1">'rel...</span>
+</code></pre>
+<p>What the archive scene's zip holds, each dated as the rest is.</p>
+<h3 id="help_page"><code>HELP_PAGE</code><a class="anchor" href="#help_page" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HELP_PAGE</span> <span class="o">=</span> <span class="s1">'# Help on help</span><span class="se">\n\n</span><span class="s1">Help is a window of pages about what Navigator does. `F1` ...</span>
+</code></pre>
+<p>The page the help window shows in its picture: written here, not read from
+<code>docs/</code>, so editing a help page does not make the picture stale.</p>
+<h3 id="wide"><code>WIDE</code><a class="anchor" href="#wide" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">WIDE</span> <span class="o">=</span> <span class="p">(</span><span class="mi">84</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>
+</code></pre>
+<p>A screen these fit with their shadow.  The help window draws a picture
+wider than its page and scrolls sideways to the rest.</p>
+<h3 id="page"><code>PAGE</code><a class="anchor" href="#page" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PAGE</span> <span class="o">=</span> <span class="p">(</span><span class="mi">66</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+</code></pre>
+<p>A window as wide as a help page on an 80-column terminal, shadow and all.</p>
+<h3 id="notes_md"><code>NOTES_MD</code><a class="anchor" href="#notes_md" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTES_MD</span> <span class="o">=</span> <span class="s2">"# Release notes</span><span class="se">\n\n</span><span class="s2">Navigator now reads **Markdown** as a page, with headings...</span>
+</code></pre>
+<h3 id="config_json"><code>CONFIG_JSON</code><a class="anchor" href="#config_json" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CONFIG_JSON</span> <span class="o">=</span> <span class="s1">'{</span><span class="se">\n</span><span class="s1"> "name": "navigator",</span><span class="se">\n</span><span class="s1"> "version": "1.0.0",</span><span class="se">\n</span><span class="s1"> "panels": {"left": "/home/u...</span>
+</code></pre>
+<h3 id="sales_csv"><code>SALES_CSV</code><a class="anchor" href="#sales_csv" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SALES_CSV</span> <span class="o">=</span> <span class="s1">'Region,Quarter,Units,Revenue,Manager</span><span class="se">\n</span><span class="s1">North,Q1,1204,48160.00,Alice Moreau</span><span class="se">\n</span><span class="s1">N...</span>
+</code></pre>
+<h3 id="notes_old"><code>NOTES_OLD</code><a class="anchor" href="#notes_old" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTES_OLD</span> <span class="o">=</span> <span class="s1">'Release notes</span><span class="se">\n\n</span><span class="s1">- The viewer shows pictures.</span><span class="se">\n</span><span class="s1">- Copy asks before it overwri...</span>
+</code></pre>
+<p>Two versions of one directory, for the comparisons: what differs is one
+file changed, one only on the left and one only on the right.</p>
+<h3 id="notes_new"><code>NOTES_NEW</code><a class="anchor" href="#notes_new" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">NOTES_NEW</span> <span class="o">=</span> <span class="s1">'Release notes</span><span class="se">\n\n</span><span class="s1">- The viewer shows pictures and tables.</span><span class="se">\n</span><span class="s1">- Copy asks before...</span>
+</code></pre>
+<h3 id="console_output"><code>CONSOLE_OUTPUT</code><a class="anchor" href="#console_output" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">CONSOLE_OUTPUT</span> <span class="o">=</span> <span class="n">PROMPT</span> <span class="o">+</span> <span class="sa">b</span><span class="s1">'ls -l</span><span class="se">\r\n</span><span class="s1">total 236</span><span class="se">\r\n</span><span class="s1">drwxr-xr-x 2 user users 4096 Dec 31 1999 \x1...</span>
+</code></pre>
+<p>What the console shows: two commands typed at <code>PROMPT</code> and their output,
+as a shell would have written them.</p>
+<h3 id="backup"><code>BACKUP</code><a class="anchor" href="#backup" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BACKUP</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s1">'/srv/backup'</span><span class="p">)</span>
+</code></pre>
+<h3 id="scenes"><code>SCENES</code><a class="anchor" href="#scenes" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">SCENES</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Scene</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">Scene</span><span class="p">(</span><span class="s1">'desktop'</span><span class="p">,</span> <span class="n">_about</span><span class="p">),</span> <span class="n">Scene</span><span class="p">(</span><span class="s1">'make-directory'</span><span class="p">,</span> <span class="n">_make_directory</span><span class="p">),</span> <span class="n">Scene</span><span class="p">(</span><span class="s1">'c...</span>
+</code></pre>
+<p>The first is the README's and is written where the README wants it; the
+rest are Help's.  A Help scene shows nothing that changes between runs or
+releases (no version, no date that is not pinned), and is cropped to what
+it explains.  One wider than the help window's page (68 columns on an
+80-column terminal) is drawn all the same and scrolled to sideways, so
+wide is for what cannot be narrower: the four boxes of 76 to 78 columns.</p>
+<h3 id="readme_scene"><code>README_SCENE</code><a class="anchor" href="#readme_scene" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">README_SCENE</span> <span class="o">=</span> <span class="n">SCENES</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</code></pre>
+<h3 id="plugins"><code>PLUGINS</code><a class="anchor" href="#plugins" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLUGINS</span> <span class="o">=</span> <span class="n">ROOT</span> <span class="o">/</span> <span class="s1">'plugins'</span>
+</code></pre>
+<p>Where the plugins kept in this repository are.</p>
+<h3 id="plugin_scenes-1"><code>PLUGIN_SCENES</code><a class="anchor" href="#plugin_scenes-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PLUGIN_SCENES</span> <span class="o">=</span> <span class="n">plugin_scenes</span><span class="p">()</span>
+</code></pre>
+<p>The plugins' scenes, after Navigator's own.</p>
+<h3 id="font_size"><code>FONT_SIZE</code><a class="anchor" href="#font_size" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FONT_SIZE</span> <span class="o">=</span> <span class="mf">16.5</span>
+</code></pre>
+<h3 id="baseline"><code>BASELINE</code><a class="anchor" href="#baseline" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">BASELINE</span> <span class="o">=</span> <span class="mi">15</span>
+</code></pre>
+<h3 id="pad"><code>PAD</code><a class="anchor" href="#pad" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">PAD</span> <span class="o">=</span> <span class="mi">12</span>
+</code></pre>
+<h3 id="gap"><code>GAP</code><a class="anchor" href="#gap" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">GAP</span> <span class="o">=</span> <span class="mi">2</span>
+</code></pre>
+<h3 id="fonts"><code>FONTS</code><a class="anchor" href="#fonts" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">FONTS</span> <span class="o">=</span> <span class="s2">"'DejaVu Sans Mono', 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', mon...</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="plugin_index/build_index.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="themegen.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/tools/screenshot.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

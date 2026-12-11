@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>資料庫 - Navigator</title>
+<meta name="description" content="應用程式記住、但不屬於設定的東西（歷程記錄、書籤、視窗位置）都存放在一個 SQLite 檔案中。資料表在 .nml 中宣告為模型文件；產生的類別就是全部的 API。一切都在 navkit.database 中。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh_TW/12-database.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/12-database.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/12-database.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/12-database.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/12-database.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/12-database.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/12-database.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/12-database.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/12-database.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/12-database.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/12-database.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/12-database.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/12-database.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/12-database.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/12-database.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/12-database.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/12-database.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/12-database.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/12-database.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/12-database.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/12-database.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/12-database.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/12-database.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/12-database.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/12-database.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/12-database.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/12-database.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/12-database.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/12-database.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/12-database.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/12-database.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/12-database.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/12-database.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/12-database.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/12-database.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/12-database.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/12-database.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/12-database.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/12-database.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/12-database.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/12-database.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/12-database.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/12-database.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/12-database.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/12-database.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/12-database.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/12-database.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/12-database.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/12-database.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/12-database.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/12-database.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/12-database.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/12-database.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/12-database.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/12-database.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/12-database.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/12-database.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/12-database.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/12-database.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/12-database.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/12-database.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/12-database.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/12-database.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/12-database.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">資料庫</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../zh_TW/index.html"><span class="hot">目</span>錄</a>
+    <a href="../../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="index.html"><span class="hot">指</span>南</a>
+    <a href="../../reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/12-database.html" lang="en">English</a></li>
+<li><a href="../lv/12-database.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/12-database.html" lang="ru">Русский</a></li>
+<li><a href="../he/12-database.html" lang="he">עברית</a></li>
+<li><a href="../ar/12-database.html" lang="ar">العربية</a></li>
+<li><a href="../ja/12-database.html" lang="ja">日本語</a></li>
+<li><a href="../zh/12-database.html" lang="zh">中文</a></li>
+<li><a href="../de/12-database.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/12-database.html" lang="fr">Français</a></li>
+<li><a href="../es/12-database.html" lang="es">Español</a></li>
+<li><a href="../pt/12-database.html" lang="pt">Português</a></li>
+<li><a href="../it/12-database.html" lang="it">Italiano</a></li>
+<li><a href="../ko/12-database.html" lang="ko">한국어</a></li>
+<li><a href="12-database.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../uk/12-database.html" lang="uk">Українська</a></li>
+<li><a href="../pl/12-database.html" lang="pl">Polski</a></li>
+<li><a href="../tr/12-database.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/12-database.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/12-database.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/12-database.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/12-database.html" lang="th">ไทย</a></li>
+<li><a href="../hi/12-database.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/12-database.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/12-database.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/12-database.html" lang="ur">اردو</a></li>
+<li><a href="../cs/12-database.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/12-database.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/12-database.html" lang="ro">Română</a></li>
+<li><a href="../hu/12-database.html" lang="hu">Magyar</a></li>
+<li><a href="../el/12-database.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/12-database.html" lang="da">Dansk</a></li>
+<li><a href="../fi/12-database.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/12-database.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/12-database.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/12-database.html" lang="bg">Български</a></li>
+<li><a href="../hr/12-database.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/12-database.html" lang="sr">Српски</a></li>
+<li><a href="../sl/12-database.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/12-database.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/12-database.html" lang="et">Eesti</a></li>
+<li><a href="../ca/12-database.html" lang="ca">Català</a></li>
+<li><a href="../ms/12-database.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/12-database.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/12-database.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/12-database.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/12-database.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/12-database.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/12-database.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/12-database.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/12-database.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/12-database.html" lang="gl">Galego</a></li>
+<li><a href="../eu/12-database.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/12-database.html" lang="sq">Shqip</a></li>
+<li><a href="../is/12-database.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/12-database.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/12-database.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/12-database.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/12-database.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/12-database.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/12-database.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/12-database.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/12-database.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/12-database.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">開發人員</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">程式設計指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">概觀</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">事件迴圈</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">反應式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">事件、命令與按鍵</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html">樣式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">.nml 語言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">元件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">對話方塊與控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">視窗與選單</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">從 Python 使用控制項</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html" aria-current="page">資料庫</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%AE%A3%E5%91%8A%E6%A8%A1%E5%9E%8B">宣告模型</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%9F%A5%E8%A9%A2">查詢</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BA%A4%E6%98%93%E8%88%87%E5%8E%9F%E5%A7%8B-sql">交易與原始 SQL</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E9%96%8B%E5%95%9F%E6%AA%94%E6%A1%88">開啟檔案</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E8%AE%8A%E6%9B%B4%E6%A8%A1%E5%9E%8B%E9%81%B7%E7%A7%BB">變更模型：遷移</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E5%9C%A8%E6%B8%AC%E8%A9%A6%E4%B8%AD">在測試中</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">翻譯與從右到左的文字</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Navigator 的內部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">撰寫外掛程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">測試</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">程式庫參考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">資料庫</h1>
+<article>
+<p>應用程式記住、但不屬於設定的東西（歷程記錄、書籤、視窗位置）都存放在一個 SQLite 檔案中。資料表在 <code>.nml</code> 中宣告為<em>模型文件</em>；產生的類別就是全部的 API。一切都在 <a href="../../reference/navkit/database.html"><code>navkit.database</code></a> 中。</p>
+<h2 id="宣告模型">宣告模型<a class="anchor" href="#%E5%AE%A3%E5%91%8A%E6%A8%A1%E5%9E%8B" aria-hidden="true">§</a></h2>
+<p>模型是一個元件目錄，其 <code>.nml</code> 的根擴充 <a href="../../reference/navkit/database.html#model"><code>Model</code></a>：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
+
+<span class="cs">#: A directory the user bookmarked.</span>
+<span class="nc">Bookmark</span><span class="p">(</span><span class="nc">Model</span><span class="p">):</span>
+<span class="w">    </span><span class="na">table</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookmarks"</span>              <span class="c1"># default: the class name in snake_case</span>
+<span class="w">    </span><span class="cs">#: Where it points.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">path</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span>                 <span class="c1"># no default: the type's empty value ("", 0, 0.0, False, b"")</span>
+<span class="w">    </span><span class="cs">#: Shown in the menu.</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">label</span><span class="p">:</span><span class="w"> </span><span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">pinned</span><span class="p">:</span><span class="w"> </span><span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span>
+<span class="w">    </span><span class="kd">field</span><span class="w"> </span><span class="nv">added</span><span class="p">:</span><span class="w"> </span><span class="n">datetime</span> <span class="o">|</span> <span class="kc">None</span>    <span class="c1"># datetime and Path have no empty value: nullable, or give a default</span>
+<span class="w">    </span><span class="kd">unique</span><span class="w"> </span><span class="nv">by_path</span><span class="p">:</span><span class="w"> </span><span class="n">path</span>
+<span class="w">    </span><span class="kd">index</span><span class="w"> </span><span class="nv">by_label</span><span class="p">:</span><span class="w"> </span><span class="n">label</span><span class="p">,</span> <span class="n">pinned</span>
+</code></pre>
+<ul>
+<li>欄位型別：<code>str</code>、<code>int</code>、<code>float</code>、<code>bool</code>、<code>bytes</code>、<code>datetime</code>、<code>Path</code>。<code>| None</code> 讓欄位可為 NULL。</li>
+<li>每一列都有一個整數 <code>id</code>；欄位不能取這個名稱。</li>
+<li><code>unique NAME: columns</code> 和 <code>index NAME: columns</code> 會建立索引。</li>
+<li><code>dropped: &quot;old_column&quot;</code> 是移除欄的唯一方式。</li>
+<li>模型文件只包含這幾種行：沒有子項、處理常式、<code>style:</code> 或 <code>keys:</code>。</li>
+</ul>
+<p>把它放進已註冊套件的元件目錄中（<code>navigator/models/bookmark/bookmark.nml</code>），然後建置：</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>-m<span class="w"> </span>navml<span class="w"> </span>build<span class="w"> </span>navkit<span class="w"> </span>navml<span class="w"> </span>navigator
+</code></pre>
+<p>建置會寫出 <code>bookmark_nml.py</code>，其中有類別、它的欄位和 <code>CREATE TABLE</code> 陳述式。方法放在手寫的那一半，也就是 <code>bookmark.py</code>：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Bookmark</span><span class="p">(</span><span class="n">Model</span><span class="p">):</span>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">remember</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"Bookmark"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="n">path</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">label</span><span class="p">)</span>
+</code></pre>
+<h2 id="查詢">查詢<a class="anchor" href="#%E6%9F%A5%E8%A9%A2" aria-hidden="true">§</a></h2>
+<p>資料列透過類別來使用。沒有需要四處傳遞的工作階段或連線。</p>
+<pre class="code" dir="ltr"><code><span class="n">Bookmark</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Server"</span><span class="p">)</span>      <span class="c1"># inserts; .id filled in</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">)</span>                          <span class="c1"># one row or None</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">order</span><span class="p">(</span><span class="s2">"label"</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>   <span class="c1"># a list of rows</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">label__like</span><span class="o">=</span><span class="s2">"S%"</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">(</span><span class="s2">"path"</span><span class="p">)</span>    <span class="c1"># one column</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">added</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>                 <span class="c1"># None compares with IS</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Srv"</span><span class="p">)</span>          <span class="c1"># insert, or update the row a unique index finds</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span>      <span class="c1"># returns how many rows</span>
+<span class="n">Bookmark</span><span class="o">.</span><span class="n">delete_where</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/tmp"</span><span class="p">)</span>
+
+<span class="n">row</span> <span class="o">=</span> <span class="n">Bookmark</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s2">"/srv"</span><span class="p">)</span>
+<span class="n">row</span><span class="o">.</span><span class="n">label</span> <span class="o">=</span> <span class="s2">"Servers"</span>
+<span class="n">row</span><span class="o">.</span><span class="n">save</span><span class="p">()</span>
+<span class="n">row</span><span class="o">.</span><span class="n">delete</span><span class="p">()</span>
+</code></pre>
+<p><a href="../../reference/navkit/database.html#query"><code>Query</code></a> 是不可變的，在被迭代或被要求結果時才執行：<code>where()</code>、<code>order(&quot;-field&quot;)</code>（開頭的 <code>-</code> 表示遞減）、<code>limit()</code>、<code>offset()</code>，然後是 <code>all()</code>、<code>first()</code>、<code>count()</code>、<code>exists()</code>、<code>values()</code>、<code>update()</code> 或 <code>delete()</code>。條件寫成 <code>field=value</code> 或 <code>field__op=value</code>，運算子為 <code>eq ne lt le gt ge like in</code>。名稱會對照模型檢查，每個值都以參數傳入。</p>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.build</span><span class="w"> </span><span class="kn">import</span> <span class="n">build</span>
+
+<span class="n">package</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"notes_demo"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"note"</span><span class="p">)</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"__init__.py"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s2">"import navml</span><span class="se">\n</span><span class="s2">navml.register(__name__)</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="p">(</span><span class="n">package</span> <span class="o">/</span> <span class="s2">"note"</span> <span class="o">/</span> <span class="s2">"note.nml"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="s1">'''</span><span class="se">\</span>
+<span class="s1">from navkit.database import Model</span>
+
+<span class="s1">#: One note.</span>
+<span class="s1">Note(Model):</span>
+<span class="s1">    table: "notes"</span>
+<span class="s1">    #: What it says.</span>
+<span class="s1">    field title: str</span>
+<span class="s1">    #: Whether it is done.</span>
+<span class="s1">    field done: bool = False</span>
+<span class="s1">    unique by_title: title</span>
+<span class="s1">'''</span><span class="p">)</span>
+<span class="n">build</span><span class="p">([</span><span class="n">package</span><span class="p">])</span>  <span class="c1"># writes note/note_nml.py and note/note.pyi</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">notes_demo.note.note</span><span class="w"> </span><span class="kn">import</span> <span class="n">Note</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"notes.db"</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"milk"</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"bread"</span><span class="p">,</span> <span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">Note</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"milk"</span><span class="p">,</span> <span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">Note</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">done</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">order</span><span class="p">(</span><span class="s2">"title"</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">(</span><span class="s2">"title"</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">"bread"</span><span class="p">,</span> <span class="s2">"milk"</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">Note</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">()</span>  <span class="c1"># back to an in-memory database</span>
+</code></pre>
+<h2 id="交易與原始-sql">交易與原始 SQL<a class="anchor" href="#%E4%BA%A4%E6%98%93%E8%88%87%E5%8E%9F%E5%A7%8B-sql" aria-hidden="true">§</a></h2>
+<p>每個陳述式都會各自認可 (commit)。<a href="../../reference/navkit/database.html#databasetransaction"><code>DATABASE.transaction()</code></a> 把多個陳述式組成一組：要嘛全部完成，要嘛全部不做，巢狀的交易會變成儲存點 (savepoint)。查詢表達不了的，就用 <a href="../../reference/navkit/database.html#databaseexecute"><code>DATABASE.execute(sql, params)</code></a> 來處理。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span>
+
+<span class="k">with</span> <span class="n">DATABASE</span><span class="o">.</span><span class="n">transaction</span><span class="p">():</span>
+    <span class="k">for</span> <span class="n">path</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">:</span>
+        <span class="n">Bookmark</span><span class="o">.</span><span class="n">upsert</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="n">path</span><span class="p">)</span>
+    <span class="n">Bookmark</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">pinned</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">delete</span><span class="p">()</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="s2">"SELECT path, COUNT(*) FROM bookmarks GROUP BY path"</span><span class="p">)</span><span class="o">.</span><span class="n">fetchall</span><span class="p">()</span>
+</code></pre>
+<p>寫入量小，在迴圈上執行。大量的工作和其他任何磁碟工作一樣交給執行緒（<a href="02-event-loop.html">事件迴圈</a>）；連線由各執行緒共用，<code>transaction()</code> 會持有一個鎖。</p>
+<h2 id="開啟檔案">開啟檔案<a class="anchor" href="#%E9%96%8B%E5%95%9F%E6%AA%94%E6%A1%88" aria-hidden="true">§</a></h2>
+<p><a href="../../reference/navkit/database.html#database-1"><code>DATABASE</code></a> 是唯一的實例。<a href="../../reference/navkit/database.html#databaseopen"><code>open(path)</code></a> 會建立連線，必要時建立檔案；不帶引數時開啟 <code>:memory:</code>。除了程式的 <code>main()</code> 之外，沒有任何地方會開啟它：Navigator 使用 <code>$XDG_STATE_HOME/navigator/navigator.db</code>（否則為 <code>~/.local/state/navigator/navigator.db</code>），而 <code>nav --database PATH</code> 則在單一工作階段中使用另一個檔案。在任何 <code>open()</code> 之前就使用的模型，會得到一個記憶體內的資料庫。</p>
+<h2 id="變更模型遷移">變更模型：遷移<a class="anchor" href="#%E8%AE%8A%E6%9B%B4%E6%A8%A1%E5%9E%8B%E9%81%B7%E7%A7%BB" aria-hidden="true">§</a></h2>
+<p>建置會儲存每個模型資料表的指紋。模型在一個行程中第一次被使用時，會拿它的指紋和檔案中記錄的指紋比較；只有兩者不同時，才會檢查實際的資料表並將其更新：</p>
+<ul>
+<li>缺少的資料表會被建立，新的欄位會變成 <code>ADD COLUMN</code>，</li>
+<li>索引會被刪除後重新建立，</li>
+<li>欄的型別改變，或被標為 <code>dropped:</code>，會重建資料表並複製各列，</li>
+<li><strong>模型不再提到的欄會被保留</strong>，所以較舊的程式仍然可以使用較新的檔案。</li>
+</ul>
+<p>每個欄位都有預設值，這讓較舊的模型寫入的資料列仍然有效。因此要變更資料表，只要編輯 <code>.nml</code> 並重新建置：<code>navml build --check</code> 會回報產生的那一半已過時的模型。</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.database</span><span class="w"> </span><span class="kn">import</span> <span class="n">DATABASE</span><span class="p">,</span> <span class="n">Field</span><span class="p">,</span> <span class="n">Model</span><span class="p">,</span> <span class="n">ddl_for</span><span class="p">,</span> <span class="n">fingerprint</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">model</span><span class="p">(</span><span class="o">*</span><span class="n">fields</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""A model class the way the build writes one."""</span>
+    <span class="n">ddl</span> <span class="o">=</span> <span class="n">ddl_for</span><span class="p">(</span><span class="s2">"tasks"</span><span class="p">,</span> <span class="n">fields</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">type</span><span class="p">(</span><span class="s2">"Task"</span><span class="p">,</span> <span class="p">(</span><span class="n">Model</span><span class="p">,),</span> <span class="p">{</span><span class="s2">"__table__"</span><span class="p">:</span> <span class="s2">"tasks"</span><span class="p">,</span> <span class="s2">"__fields__"</span><span class="p">:</span> <span class="n">fields</span><span class="p">,</span>
+                                   <span class="s2">"__ddl__"</span><span class="p">:</span> <span class="n">ddl</span><span class="p">,</span> <span class="s2">"__schema__"</span><span class="p">:</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">ddl</span><span class="p">)})</span>
+
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"tasks.db"</span><span class="p">)</span>
+<span class="n">Old</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="n">Field</span><span class="p">(</span><span class="s2">"title"</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="s2">""</span><span class="p">))</span>
+<span class="n">Old</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"write docs"</span><span class="p">)</span>
+
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"tasks.db"</span><span class="p">)</span>  <span class="c1"># a later start, with a newer model</span>
+<span class="n">New</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="n">Field</span><span class="p">(</span><span class="s2">"title"</span><span class="p">,</span> <span class="nb">str</span><span class="p">,</span> <span class="s2">""</span><span class="p">),</span> <span class="n">Field</span><span class="p">(</span><span class="s2">"priority"</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">task</span> <span class="o">=</span> <span class="n">New</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"write docs"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">task</span><span class="o">.</span><span class="n">priority</span> <span class="o">==</span> <span class="mi">0</span>  <span class="c1"># the column was added, with its default</span>
+<span class="n">DATABASE</span><span class="o">.</span><span class="n">open</span><span class="p">()</span>
+</code></pre>
+<h2 id="在測試中">在測試中<a class="anchor" href="#%E5%9C%A8%E6%B8%AC%E8%A9%A6%E4%B8%AD" aria-hidden="true">§</a></h2>
+<p>Navigator 的測試套件會在每個測試前後開啟一個全新的 <code>:memory:</code> 資料庫，因此不會有任何東西寫到磁碟上，也不會有測試看到其他測試的資料列。需要檔案的測試會在 <code>tmp_path</code> 底下開啟一個；再次開啟同一個路徑就相當於重新啟動。外掛程式的測試可以從 <code>navigator.testing.Sandbox</code> 得到同樣的環境（<a href="16-testing.html">測試</a>）。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../zh_TW/index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="11-widgets-from-python.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="13-i18n.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh_TW/12-database.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

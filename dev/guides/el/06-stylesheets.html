@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="el" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Φύλλα στυλ - Navigator</title>
+<meta name="description" content="Τα χρώματα δεν γράφονται ποτέ στον κώδικα. Ένα widget σχεδιάζει με το self.style ή το self.part_style(...), και ένα φύλλο στυλ .nss λέει τι είναι αυτά. Η γλώσσα έχει τη μορφή της CSS: επιλογείς...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/el/06-stylesheets.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/06-stylesheets.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/06-stylesheets.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/06-stylesheets.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/06-stylesheets.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/06-stylesheets.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/06-stylesheets.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/06-stylesheets.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/06-stylesheets.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/06-stylesheets.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/06-stylesheets.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/06-stylesheets.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/06-stylesheets.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/06-stylesheets.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/06-stylesheets.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/06-stylesheets.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/06-stylesheets.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/06-stylesheets.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/06-stylesheets.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/06-stylesheets.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/06-stylesheets.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/06-stylesheets.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/06-stylesheets.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/06-stylesheets.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/06-stylesheets.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/06-stylesheets.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/06-stylesheets.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/06-stylesheets.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/06-stylesheets.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/06-stylesheets.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/06-stylesheets.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/06-stylesheets.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/06-stylesheets.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/06-stylesheets.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/06-stylesheets.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/06-stylesheets.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/06-stylesheets.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/06-stylesheets.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/06-stylesheets.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/06-stylesheets.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/06-stylesheets.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/06-stylesheets.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/06-stylesheets.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/06-stylesheets.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/06-stylesheets.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/06-stylesheets.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/06-stylesheets.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/06-stylesheets.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/06-stylesheets.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/06-stylesheets.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/06-stylesheets.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/06-stylesheets.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/06-stylesheets.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/06-stylesheets.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/06-stylesheets.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/06-stylesheets.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/06-stylesheets.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/06-stylesheets.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/06-stylesheets.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/06-stylesheets.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/06-stylesheets.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/06-stylesheets.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/06-stylesheets.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/06-stylesheets.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Φύλλα στυλ</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../el/index.html"><span class="hot">Π</span>εριεχόμενα</a>
+    <a href="../../../install/index.html"><span class="hot">Ε</span>γκατάσταση</a>
+    <a href="index.html"><span class="hot">Ο</span>δηγοί</a>
+    <a href="../../reference/index.html"><span class="hot">Α</span>ναφορά</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Γ</span>λώσσα</summary>
+      <ul class="menubox">
+<li><a href="../en/06-stylesheets.html" lang="en">English</a></li>
+<li><a href="../lv/06-stylesheets.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/06-stylesheets.html" lang="ru">Русский</a></li>
+<li><a href="../he/06-stylesheets.html" lang="he">עברית</a></li>
+<li><a href="../ar/06-stylesheets.html" lang="ar">العربية</a></li>
+<li><a href="../ja/06-stylesheets.html" lang="ja">日本語</a></li>
+<li><a href="../zh/06-stylesheets.html" lang="zh">中文</a></li>
+<li><a href="../de/06-stylesheets.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/06-stylesheets.html" lang="fr">Français</a></li>
+<li><a href="../es/06-stylesheets.html" lang="es">Español</a></li>
+<li><a href="../pt/06-stylesheets.html" lang="pt">Português</a></li>
+<li><a href="../it/06-stylesheets.html" lang="it">Italiano</a></li>
+<li><a href="../ko/06-stylesheets.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/06-stylesheets.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/06-stylesheets.html" lang="uk">Українська</a></li>
+<li><a href="../pl/06-stylesheets.html" lang="pl">Polski</a></li>
+<li><a href="../tr/06-stylesheets.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/06-stylesheets.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/06-stylesheets.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/06-stylesheets.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/06-stylesheets.html" lang="th">ไทย</a></li>
+<li><a href="../hi/06-stylesheets.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/06-stylesheets.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/06-stylesheets.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/06-stylesheets.html" lang="ur">اردو</a></li>
+<li><a href="../cs/06-stylesheets.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/06-stylesheets.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/06-stylesheets.html" lang="ro">Română</a></li>
+<li><a href="../hu/06-stylesheets.html" lang="hu">Magyar</a></li>
+<li><a href="06-stylesheets.html" lang="el" aria-current="true">Ελληνικά</a></li>
+<li><a href="../da/06-stylesheets.html" lang="da">Dansk</a></li>
+<li><a href="../fi/06-stylesheets.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/06-stylesheets.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/06-stylesheets.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/06-stylesheets.html" lang="bg">Български</a></li>
+<li><a href="../hr/06-stylesheets.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/06-stylesheets.html" lang="sr">Српски</a></li>
+<li><a href="../sl/06-stylesheets.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/06-stylesheets.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/06-stylesheets.html" lang="et">Eesti</a></li>
+<li><a href="../ca/06-stylesheets.html" lang="ca">Català</a></li>
+<li><a href="../ms/06-stylesheets.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/06-stylesheets.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/06-stylesheets.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/06-stylesheets.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/06-stylesheets.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/06-stylesheets.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/06-stylesheets.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/06-stylesheets.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/06-stylesheets.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/06-stylesheets.html" lang="gl">Galego</a></li>
+<li><a href="../eu/06-stylesheets.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/06-stylesheets.html" lang="sq">Shqip</a></li>
+<li><a href="../is/06-stylesheets.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/06-stylesheets.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/06-stylesheets.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/06-stylesheets.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/06-stylesheets.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/06-stylesheets.html" lang="mn">Монгол</a></li>
+<li><a href="../ku/06-stylesheets.html" lang="ku">Kurdî</a></li>
+<li><a href="../ne/06-stylesheets.html" lang="ne">नेपाली</a></li>
+<li><a href="../fa_AF/06-stylesheets.html" lang="fa-AF">دری</a></li>
+<li><a href="../ltg/06-stylesheets.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Γ</span>ραμματοσειρά</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Η γραμματοσειρά σταθερού πλάτους του συστήματος</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Περιεχόμενα</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Περιεχόμενα">
+    <div class="frame">
+      <p class="caption">Περιεχόμενα</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Για προγραμματιστές</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="index.html">Οδηγοί προγραμματισμού</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="01-overview.html">Επισκόπηση</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="02-event-loop.html">Ο βρόχος συμβάντων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="03-widgets.html">Widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="04-reactive.html">Αντιδραστικές τιμές</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="05-events-commands-keys.html">Συμβάντα, εντολές και πλήκτρα</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="06-stylesheets.html" aria-current="page">Φύλλα στυλ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%AD%CE%BD%CE%B1-%CF%86%CF%8D%CE%BB%CE%BB%CE%BF">Ένα φύλλο</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B5%CF%80%CE%B9%CE%BB%CE%BF%CE%B3%CE%B5%CE%AF%CF%82">Επιλογείς</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B7-%CE%B4%CE%B9%CE%B1%CE%B4%CE%BF%CF%87%CE%AE">Η διαδοχή</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%84%CE%BC%CE%AE%CE%BC%CE%B1%CF%84%CE%B1">Τμήματα</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B9%CE%B4%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82-%CF%83%CF%84%CF%85%CE%BB">Ιδιότητες στυλ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%83%CF%84%CE%B7-%CF%83%CE%AE%CE%BC%CE%B1%CE%BD%CF%83%CE%B7">Στη σήμανση</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%CF%86%CF%8C%CF%81%CF%84%CF%89%CF%83%CE%B7-%CF%86%CF%8D%CE%BB%CE%BB%CF%89%CE%BD-%CE%BA%CE%B1%CE%B9-%CE%B8%CE%B5%CE%BC%CE%AC%CF%84%CF%89%CE%BD">Φόρτωση φύλλων και θεμάτων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="07-nml-syntax.html">Η γλώσσα .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="08-components.html">Συστατικά</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="09-dialogs-and-controls.html">Διάλογοι και στοιχεία ελέγχου</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="10-windows-and-menus.html">Παράθυρα και μενού</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="11-widgets-from-python.html">Widget από την Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="12-database.html">Η βάση δεδομένων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="13-i18n.html">Μετάφραση και κείμενο από δεξιά προς τα αριστερά</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="14-navigator-app.html">Μέσα στον Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="15-plugins.html">Γράφοντας ένα πρόσθετο</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="16-testing.html">Δοκιμές</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../reference/index.html">Αναφορά βιβλιοθήκης</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../reference/navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../reference/tools/index.html">tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="el" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Φύλλα στυλ</h1>
+<article>
+<p>Τα χρώματα δεν γράφονται ποτέ στον κώδικα. Ένα widget σχεδιάζει με το <code>self.style</code> ή το <code>self.part_style(...)</code>, και ένα φύλλο στυλ <code>.nss</code> λέει τι είναι αυτά. Η γλώσσα έχει τη μορφή της CSS: επιλογείς (selectors), άγκιστρα, διαδοχή (cascade) κατά εξειδίκευση (specificity).</p>
+<h2 id="ένα-φύλλο">Ένα φύλλο<a class="anchor" href="#%CE%AD%CE%BD%CE%B1-%CF%86%CF%8D%CE%BB%CE%BB%CE%BF" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="cm">/* Variables first; a theme redefines them. */</span>
+<span class="nv">$surface</span><span class="p">:</span><span class="w"> </span><span class="nb">blue</span><span class="p">;</span>
+<span class="nv">$accent</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="p">;</span>
+
+<span class="nt">Panel</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$surface</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:focused</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bold</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Panel</span><span class="nd">:active::row:selected</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">light_cyan</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">Dialog</span><span class="w"> </span><span class="nt">Button</span><span class="nc">.default</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">white</span><span class="w"> </span><span class="p">}</span>
+<span class="nl">#clock</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">yellow</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="w"> </span><span class="p">}</span>
+<span class="nt">MenuBar</span><span class="o">,</span><span class="w"> </span><span class="nt">KeyBar</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span><span class="p">;</span><span class="w"> </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nb">cyan</span><span class="w"> </span><span class="p">}</span>
+</code></pre>
+<p>Οι δηλώσεις είναι τα πεδία του <a href="../../reference/navkit/style.html#style"><code>Style</code></a> -- <code>fg</code>, <code>bg</code>, <code>bold</code>, <code>dim</code>, <code>italic</code>, <code>underline</code>, <code>reverse</code>, <code>strike</code> -- ή μια ιδιότητα που δηλώνει ένα widget (βλ. παρακάτω). Οι τιμές είναι κυριολεκτικές:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Είδος</th>
+<th>Γραφή</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>χρώμα με όνομα</td>
+<td><code>black</code> ... <code>light_gray</code>, <code>dark_gray</code> ... <code>white</code> (τα δεκαέξι ονόματα της VGA)</td>
+</tr>
+<tr>
+<td>δείκτης παλέτας</td>
+<td><code>0</code> έως <code>255</code></td>
+</tr>
+<tr>
+<td>πραγματικό χρώμα (true colour)</td>
+<td><code>#0088ff</code>, <code>rgb(0, 136, 255)</code></td>
+</tr>
+<tr>
+<td>του ίδιου του τερματικού</td>
+<td><code>default</code> (στα <code>fg</code> και <code>bg</code>)</td>
+</tr>
+<tr>
+<td>σημαία</td>
+<td><code>true</code>, <code>false</code></td>
+</tr>
+<tr>
+<td>μεταβλητή</td>
+<td><code>$name</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Μια άγνωστη ιδιότητα, μια τιμή που δεν διαβάζεται ή μια μη ορισμένη μεταβλητή είναι σφάλμα που αναφέρει τη γραμμή.</p>
+<h2 id="επιλογείς">Επιλογείς<a class="anchor" href="#%CE%B5%CF%80%CE%B9%CE%BB%CE%BF%CE%B3%CE%B5%CE%AF%CF%82" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Επιλογέας</th>
+<th>Ταιριάζει με</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Panel</code></td>
+<td>ένα widget του οποίου η κλάση, ή μια βασική κλάση, ονομάζεται <code>Panel</code></td>
+</tr>
+<tr>
+<td><code>.default</code></td>
+<td>ένα widget με αυτή την κλάση στο <code>classes</code></td>
+</tr>
+<tr>
+<td><code>:focused</code></td>
+<td>ένα widget του οποίου το χαρακτηριστικό με αυτό το όνομα είναι αληθές (<code>focused</code>, <code>focus_within</code>, <code>hovered</code>, <code>inert</code>, ή οποιοδήποτε δικό σας αντιδραστικό χαρακτηριστικό)</td>
+</tr>
+<tr>
+<td><code>:not(.hidden)</code></td>
+<td>η άρνηση ενός σύνθετου επιλογέα</td>
+</tr>
+<tr>
+<td><code>#clock</code></td>
+<td>ένα widget του οποίου το <code>name</code> είναι <code>clock</code></td>
+</tr>
+<tr>
+<td><code>Panel::row</code></td>
+<td>ένα <em>τμήμα</em> που σχεδιάζει το widget, όχι widget</td>
+</tr>
+<tr>
+<td><code>Dialog Button</code>, <code>Dialog &gt; Button</code></td>
+<td>απόγονος, άμεσο παιδί</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Η εξειδίκευση είναι αυτή της CSS: ονόματα, έπειτα κλάσεις και καταστάσεις, έπειτα τύποι. Σε ισοπαλία υπερισχύει ο κανόνας που φορτώθηκε αργότερα. Δεν υπάρχει <code>!important</code>.</p>
+<p>Το <code>#name</code> ταιριάζει με το αντιδραστικό <a href="../../reference/navkit/widget.html#widgetname"><code>Widget.name</code></a>, όχι με ένα <code>id</code> της σήμανσης. Ένα widget που το ονομάζει κάποιος κανόνας χρειάζεται <code>name: &quot;clock&quot;</code> στη σήμανσή του.</p>
+<h2 id="η-διαδοχή">Η διαδοχή<a class="anchor" href="#%CE%B7-%CE%B4%CE%B9%CE%B1%CE%B4%CE%BF%CF%87%CE%AE" aria-hidden="true">§</a></h2>
+<p>Το <a href="../../reference/navkit/widget.html#widgetstyle"><code>style</code></a> ενός widget είναι υπολογιζόμενη τιμή, με αυτή τη σειρά:</p>
+<ol>
+<li>το στυλ του γονέα (κάθε πεδίο του <code>Style</code> κληρονομείται),</li>
+<li>οι κανόνες που ταιριάζουν,</li>
+<li>το <a href="../../reference/navkit/widget.html#widgetinline_style"><code>inline_style</code></a> του ίδιου του widget.</li>
+</ol>
+<p>Ένα widget για το οποίο το φύλλο δεν λέει τίποτα μοιάζει με τον περιέκτη του. Στο <code>style</code> δεν γίνεται ανάθεση· αλλάξτε το στυλ ενός μεμονωμένου widget μέσω του ενσωματωμένου στυλ του ή δίνοντάς του μια κλάση:</p>
+<pre class="code" dir="ltr"><code><span class="n">widget</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"bg: red"</span><span class="p">)</span>        <span class="c1"># overlays one property, keeps the rest</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">inline_style</span> <span class="o">=</span> <span class="s2">"fg: white; bold: true"</span>  <span class="c1"># replaces the inline style</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">add_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>          <span class="c1"># matches .warning rules</span>
+<span class="n">widget</span><span class="o">.</span><span class="n">remove_class</span><span class="p">(</span><span class="s2">"warning"</span><span class="p">)</span>
+</code></pre>
+<p>Μόνο τα αντιδραστικά χαρακτηριστικά αλλάζουν το στυλ: ένα <code>:state</code> που διαβάζει απλό χαρακτηριστικό ταιριάζει μία φορά και ποτέ ξανά.</p>
+<h2 id="τμήματα">Τμήματα<a class="anchor" href="#%CF%84%CE%BC%CE%AE%CE%BC%CE%B1%CF%84%CE%B1" aria-hidden="true">§</a></h2>
+<p>Ό,τι σχεδιάζει ένα widget και δεν είναι δικό του widget -- οι γραμμές μιας λίστας, ο τίτλος ενός περιγράμματος -- είναι τμήμα (part). Το widget δηλώνει τα τμήματά του και περνά τις καταστάσεις τους όταν σχεδιάζει.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.reactive</span><span class="w"> </span><span class="kn">import</span> <span class="n">reactive</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.style</span><span class="w"> </span><span class="kn">import</span> <span class="n">BLUE</span><span class="p">,</span> <span class="n">CYAN</span><span class="p">,</span> <span class="n">WHITE</span><span class="p">,</span> <span class="n">YELLOW</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Names</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"row"</span><span class="p">,)</span>
+    <span class="n">items</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(())</span>
+    <span class="n">cursor</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">reactive</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">fill</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">items</span><span class="p">[:</span> <span class="bp">self</span><span class="o">.</span><span class="n">height</span><span class="p">]):</span>
+            <span class="n">style</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="n">y</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">cursor</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="n">name</span><span class="o">.</span><span class="n">rsplit</span><span class="p">(</span><span class="s2">"."</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="o">-</span><span class="mi">1</span><span class="p">]])</span>
+            <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">name</span><span class="o">.</span><span class="n">ljust</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">),</span> <span class="n">style</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">width</span><span class="p">)</span>
+
+
+<span class="n">sheet</span> <span class="o">=</span> <span class="n">parse</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">Names { fg: white; bg: blue }</span>
+<span class="s2">Names::row.py { fg: yellow }</span>
+<span class="s2">Names::row:selected { bg: cyan }</span>
+<span class="s2">"""</span><span class="p">)</span>
+<span class="n">names</span> <span class="o">=</span> <span class="n">Names</span><span class="p">(</span><span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">names</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">sheet</span><span class="p">)</span>  <span class="c1"># attaching it to an application gives it the sheet</span>
+<span class="n">names</span><span class="o">.</span><span class="n">items</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"setup.py"</span><span class="p">,</span> <span class="s2">"README.md"</span><span class="p">)</span>
+
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">WHITE</span> <span class="ow">and</span> <span class="n">names</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">BLUE</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">selected</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">bg</span> <span class="o">==</span> <span class="n">CYAN</span>
+<span class="k">assert</span> <span class="n">names</span><span class="o">.</span><span class="n">part_style</span><span class="p">(</span><span class="s2">"row"</span><span class="p">,</span> <span class="n">classes</span><span class="o">=</span><span class="p">[</span><span class="s2">"py"</span><span class="p">])</span><span class="o">.</span><span class="n">fg</span> <span class="o">==</span> <span class="n">YELLOW</span>
+</code></pre>
+<ul>
+<li>Το <code>part_style(part, *, classes=(), **states)</code> δέχεται τις κλάσεις και τις καταστάσεις του τμήματος· μετρούν μόνο οι αληθείς καταστάσεις.</li>
+<li>Ένα τμήμα κληρονομεί από το στυλ του ίδιου του widget· μια κατάσταση ή κλάση του widget μπορεί να περιορίσει ένα τμήμα: <code>Panel:active::row</code>, <code>EditWindow.modified::title</code>.</li>
+<li>Ένα όνομα τμήματος που το widget δεν απαριθμεί στο <code>parts</code> εγείρει εξαίρεση στην πρώτη σχεδίαση.</li>
+<li>Υπολογίστε ένα τμήμα μία φορά ανά γραμμή ή καρέ, όχι ανά κελί.</li>
+</ul>
+<h2 id="ιδιότητες-στυλ">Ιδιότητες στυλ<a class="anchor" href="#%CE%B9%CE%B4%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82-%CF%83%CF%84%CF%85%CE%BB" aria-hidden="true">§</a></h2>
+<p>Μια ρύθμιση που δεν είναι χρώμα -- ένα περίγραμμα, ένα σύνολο χαρακτήρων -- είναι μια <a href="../../reference/navkit/stylesheet.html#styleproperty"><code>StyleProperty</code></a> που δηλώνεται στο widget που τη διαβάζει. Η προεπιλογή δίνει τον τύπο· το <code>values</code> περιορίζει μια λέξη-κλειδί σε ένα λεξιλόγιο. Αυτές δεν κληρονομούνται.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.application</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">StyleProperty</span><span class="p">,</span> <span class="n">parse</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Meter</span><span class="p">(</span><span class="n">Widget</span><span class="p">):</span>
+    <span class="n">meter_marks</span> <span class="o">=</span> <span class="n">StyleProperty</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="p">(</span><span class="s2">"blocks"</span><span class="p">,</span> <span class="s2">"hashes"</span><span class="p">))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">surface</span><span class="p">):</span>
+        <span class="n">mark</span> <span class="o">=</span> <span class="s2">"#"</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span> <span class="k">else</span> <span class="s2">"█"</span>
+        <span class="n">surface</span><span class="o">.</span><span class="n">draw_text</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">mark</span> <span class="o">*</span> <span class="mi">5</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">style</span><span class="p">)</span>
+
+
+<span class="n">meter</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">"cpu"</span><span class="p">)</span>
+<span class="n">Application</span><span class="p">(</span><span class="n">meter</span><span class="p">,</span> <span class="n">stylesheet</span><span class="o">=</span><span class="n">parse</span><span class="p">(</span><span class="s2">"#cpu { meter_marks: hashes }"</span><span class="p">))</span>
+<span class="k">assert</span> <span class="n">meter</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"hashes"</span>
+
+<span class="n">other</span> <span class="o">=</span> <span class="n">Meter</span><span class="p">()</span>
+<span class="n">other</span><span class="o">.</span><span class="n">merge_style</span><span class="p">(</span><span class="s2">"meter_marks: blocks"</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">other</span><span class="o">.</span><span class="n">meter_marks</span> <span class="o">==</span> <span class="s2">"blocks"</span>
+</code></pre>
+<p>Η ανάγνωση μιας ιδιότητας στυλ δίνει την απάντηση της διαδοχής· η ανάθεση σε μία εγείρει εξαίρεση. Ένα φύλλο που ονομάζει ιδιότητα την οποία δεν δηλώνει κανένα εισαγμένο widget απορρίπτεται, οπότε <strong>ένα φύλλο αναλύεται αφού εισαχθούν τα widget που μορφοποιεί</strong>. Τα <code>Widget.border</code> (<code>single</code>, <code>double</code>, ...) και <code>Widget.caret</code> (το σχήμα του δρομέα) δηλώνονται σε κάθε widget.</p>
+<h2 id="στη-σήμανση">Στη σήμανση<a class="anchor" href="#%CF%83%CF%84%CE%B7-%CF%83%CE%AE%CE%BC%CE%B1%CE%BD%CF%83%CE%B7" aria-hidden="true">§</a></h2>
+<p>Το μπλοκ <code>style:</code> ενός συστατικού είναι το ενσωματωμένο στυλ του, στη γραμματική τιμών του ίδιου του φύλλου, μαζί με τις μεταβλητές:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.widget</span><span class="w"> </span><span class="kn">import</span> <span class="n">Widget</span>
+
+<span class="nc">StatusLine</span><span class="p">(</span><span class="nc">Widget</span><span class="p">):</span>
+<span class="w">    </span><span class="na">name</span><span class="p">:</span><span class="w"> </span><span class="s2">"status"</span>
+<span class="w">    </span><span class="k">style</span><span class="p">:</span>
+<span class="w">        </span><span class="py">fg</span><span class="p">:</span><span class="w"> </span><span class="nb">black</span>
+<span class="w">        </span><span class="py">bg</span><span class="p">:</span><span class="w"> </span><span class="nv">$accent</span>
+</code></pre>
+<h2 id="φόρτωση-φύλλων-και-θεμάτων">Φόρτωση φύλλων και θεμάτων<a class="anchor" href="#%CF%86%CF%8C%CF%81%CF%84%CF%89%CF%83%CE%B7-%CF%86%CF%8D%CE%BB%CE%BB%CF%89%CE%BD-%CE%BA%CE%B1%CE%B9-%CE%B8%CE%B5%CE%BC%CE%AC%CF%84%CF%89%CE%BD" aria-hidden="true">§</a></h2>
+<p>Το <a href="../../reference/navkit/stylesheet.html#parse"><code>parse(text)</code></a> διαβάζει ένα φύλλο· τα <a href="../../reference/navkit/stylesheet.html#read"><code>read(*paths)</code></a> και <a href="../../reference/navkit/stylesheet.html#load"><code>load(pairs)</code></a> συγχωνεύουν πολλά με τη σειρά. Οι μεταβλητές όλων τους συγχωνεύονται πρώτες, με τις μεταγενέστερες να υπερισχύουν, οπότε ένα θέμα είναι ένα φύλλο ορισμών μεταβλητών που φορτώνεται μετά τους κανόνες.</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navkit.stylesheet</span><span class="w"> </span><span class="kn">import</span> <span class="n">read</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">read</span><span class="p">(</span><span class="s2">"app.nss"</span><span class="p">,</span> <span class="s2">"themes/dark.nss"</span><span class="p">)</span>  <span class="c1"># reactive: the next frame repaints in the new colours</span>
+</code></pre>
+<p>Ένα widget μπορεί να φέρει το δικό του φύλλο στο <a href="../../reference/navkit/widget.html#widgetstylesheet"><code>stylesheet</code></a>, το οποίο τότε διέπει το ίδιο και το υποδέντρο του αντί για εκείνο της εφαρμογής.</p>
+<p>Οι κανόνες του Navigator είναι το <code>navigator/styles/navigator.nss</code> (μαζί με το <code>attributes.nss</code>)· κάθε θέμα στο <code>navigator/styles/themes/</code> ορίζει τις μεταβλητές. Το <code>load_scheme(theme)</code> στο <code>navigator/lib/appearance/scheme.py</code> εισάγει τα widget και τα διαβάζει με τη σειρά:</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navigator.lib.appearance.scheme</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_scheme</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">stylesheet</span> <span class="o">=</span> <span class="n">load_scheme</span><span class="p">(</span><span class="s2">"nord"</span><span class="p">)</span>
+</code></pre>
+<p>Το <code>--theme NAME</code> επιλέγει ένα κατά την εκκίνηση και το <code>--list-themes</code> τα απαριθμεί· οι παλέτες του χρήστη από Επιλογές &gt; Χρώματα και τα αποθηκευμένα θέματα βρίσκονται δίπλα στο <code>navigator.ini</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../el/index.html" data-key="F1"><span class="key">1</span>Βοήθεια</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Εγκατάσταση</a>
+<a href="05-events-commands-keys.html" data-key="F3" rel="previous"><span class="key">3</span>Προηγούμενη</a>
+<a href="07-nml-syntax.html" data-key="F4" rel="next"><span class="key">4</span>Επόμενη</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/el/06-stylesheets.md" data-key="F8" rel="noopener"><span class="key">8</span>Πηγαίος κώδικας</a>
+</footer>
+</body>
+</html>

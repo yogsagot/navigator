@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tools.lunisolar - Navigator</title>
+<meta name="description" content="Source: tools/lunisolar.py">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/reference/tools/lunisolar.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../assets/palette.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">tools.lunisolar</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../index.html" title="Navigator">≡</a>
+    <a href="../../../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="../../../install/index.html"><span class="hot">I</span>nstall</a>
+    <a href="../../guides/en/index.html"><span class="hot">G</span>uides</a>
+    <a href="../index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../../../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../../../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../../../he/index.html" lang="he">עברית</a></li>
+<li><a href="../../../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../../../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../../../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../../../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../../../es/index.html" lang="es">Español</a></li>
+<li><a href="../../../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../../../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../../../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../../../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../../../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../../../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../../../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../../../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../../../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../../../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../../../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../../../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../../../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../../../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../../../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../../mn/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../../ku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../../ne/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../../fa_AF/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../../ltg/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../index.html">Developers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../../guides/en/index.html">Programming guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/01-overview.html">Overview</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/02-event-loop.html">The event loop</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/03-widgets.html">Widgets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/04-reactive.html">Reactive values</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/05-events-commands-keys.html">Events, commands and keys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/06-stylesheets.html">Stylesheets</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/07-nml-syntax.html">The .nml language</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/08-components.html">Components</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/09-dialogs-and-controls.html">Dialogs and controls</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/10-windows-and-menus.html">Windows and menus</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/11-widgets-from-python.html">Widgets from Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/12-database.html">The database</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/13-i18n.html">Translation and right-to-left text</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/14-navigator-app.html">Inside Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/15-plugins.html">Writing a plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../../guides/en/16-testing.html">Testing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../../guides/en/17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../index.html">Library reference</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator/index.html">navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navigator_plugin_git/index.html">navigator_plugin_git</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navkit/index.html">navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../navml/index.html">navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="index.html">tools</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="apidoc.html">apidoc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="badi.html">badi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="bikram_sambat.html">bikram_sambat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="chinese_calendar.html">chinese_calendar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="fitcheck.html">fitcheck</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="guides.html">guides</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="help_anchors.html">help_anchors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="highlight_ini.html">highlight_ini</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="hijri_criteria.html">hijri_criteria</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="i18n.html">i18n</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keymap_default.html">keymap_default</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="keyprobe.html">keyprobe</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="lunisolar.html" aria-current="page">lunisolar</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="moon.html">moon</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="palconv.html">palconv</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="plugin_index/index.html">plugin_index</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="screenshot.html">screenshot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="themegen.html">themegen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="umm_al_qura.html">umm_al_qura</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    ├─</span><a class="label" href="unicode_tables.html">unicode_tables</a></li>
+<li class="page"><span class="lines" aria-hidden="true">    └─</span><a class="label" href="website/index.html">website</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">tools.lunisolar</h1>
+<article>
+<p>Source: <a href="https://github.com/yogsagot/navigator/blob/master/tools/lunisolar.py" rel="noopener" class="external"><code>tools/lunisolar.py</code></a></p>
+<p>Compute the Korean and Vietnamese calendars, <code>navml/korean_data.py</code> and <code>navml/vietnamese_data.py</code>.</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python tools/lunisolar.py             # verify the method, then write both
+./venv/bin/python tools/lunisolar.py --verify    # only compare Beijing&#x27;s months with the HKO table
+./venv/bin/python tools/lunisolar.py --check     # exit 1 when a module is inconsistent
+</code></pre>
+<p>Korea's and Vietnam's lunisolar calendars are China's rules reckoned in their
+own time: a month begins on the day of the new moon, the month holding the
+winter solstice is the 11th, and in a year of thirteen months from solstice to
+solstice the first with no major solar term (中氣, the Sun's longitude a
+multiple of 30°) is the leap one.  A new moon or a term an hour from midnight
+falls on another day in Seoul or Hanoi than in Beijing, so their calendars
+part from China's a few times a century -- Vietnam's Tết of 1985 a month
+before China's New Year, Korea's Seollal of 1997 a day after it.</p>
+<p>Neither publishes a table the way the Hong Kong Observatory does, so these are
+computed: the new moons by Meeus' series (<em>Astronomical Algorithms</em>, ch. 49,
+good to seconds), the Sun's apparent longitude by his low-precision theory
+(ch. 25, good to about 0.01°, a quarter of an hour), and ΔT by Espenak and
+Meeus' polynomials.  <strong>The method is checked first</strong>: reckoned in Beijing's
+time it must give the Hong Kong Observatory's months (<code>navml/chinese_data.py</code>)
+for every year; the tool refuses to write anything otherwise.  An event within
+<a href="#margin"><code>MARGIN</code></a> of midnight in the time it is reckoned in is listed, since the
+solar theory's error could move it to the next day.  Against the table the
+check finds three years apart, 1906, 1917 and 1922, each with an event within
+ten minutes of Beijing's midnight -- below the theory's precision, and before
+1929 China's almanacs were computed by older methods besides.</p>
+<p>The time each is reckoned in:</p>
+<ul>
+<li><strong>China</strong>, for the check: Beijing's mean time (UTC+7:45:40) until 1929,
+UTC+8 since.</li>
+<li><strong>Vietnam</strong>: China's, as the Chinese calendar it kept, until 1968, when the North's calendar moved to UTC+7 (the decree of 8 August 1967),
+which Vietnam has kept since.</li>
+<li><strong>Korea</strong>: its standard time of the day -- UTC+8:30 from 1908 to 1911 and
+from 21 March 1954 to 9 August 1961, UTC+9 otherwise, and Seoul's mean
+time (UTC+8:28) before 1908.</li>
+</ul>
+<p><code>--check</code> needs no network or computing: it says whether each module's years
+follow one another, as <code>tools/chinese_calendar.py --check</code> does.</p>
+<h2 id="classes">Classes<a class="anchor" href="#classes" aria-hidden="true">§</a></h2>
+<h3 id="reckoning"><code>Reckoning</code><a class="anchor" href="#reckoning" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">class</span><span class="w"> </span><span class="nc">Reckoning</span>
+</code></pre>
+<p>A lunisolar calendar reckoned in a time that may change: <em>hours(jd_ut)</em>
+is the offset from UTC in force at that instant.</p>
+<h4 id="reckoning__init__"><code>Reckoning.__init__()</code><a class="anchor" href="#reckoning__init__" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="n">hours</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre>
+<h4 id="reckoningday"><code>Reckoning.day()</code><a class="anchor" href="#reckoningday" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">day</span><span class="p">(</span><span class="n">jde</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">what</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The local day (a <code>date</code> ordinal) of the instant <em>jde</em>, noting it as uncertain, named by
+<em>what</em>, when it falls within <a href="#margin"><code>MARGIN</code></a> of midnight.</p>
+<h4 id="reckoningnew_moons"><code>Reckoning.new_moons()</code><a class="anchor" href="#reckoningnew_moons" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_moons</span><span class="p">(</span><span class="n">first</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">last</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The days new moons begin on, from the one on or before ordinal <em>first</em> to past <em>last</em>.</p>
+<h4 id="reckoningmajor_term_days"><code>Reckoning.major_term_days()</code><a class="anchor" href="#reckoningmajor_term_days" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">major_term_days</span><span class="p">(</span><span class="n">first</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">last</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">set</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span>
+</code></pre>
+<p>The days a major solar term falls on, between ordinals <em>first</em> and <em>last</em>.</p>
+<h4 id="reckoningsolstice"><code>Reckoning.solstice()</code><a class="anchor" href="#reckoningsolstice" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">solstice</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>The day of the December solstice of Gregorian <em>year</em>.</p>
+<h4 id="reckoningmonths"><code>Reckoning.months()</code><a class="anchor" href="#reckoningmonths" aria-hidden="true">§</a></h4>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">months</span><span class="p">(</span><span class="n">first_year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">last_year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]]</span>
+</code></pre>
+<p>Every month <code>(first day, number, leap)</code> from the 11th month of
+<em>first_year</em> - 1 to the 11th of <em>last_year</em> + 1.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions" aria-hidden="true">§</a></h2>
+<h3 id="d"><code>d()</code><a class="anchor" href="#d" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">d</span><span class="p">(</span><span class="n">degrees</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p><em>degrees</em> as radians, reduced to one turn.</p>
+<h3 id="delta_t"><code>delta_t()</code><a class="anchor" href="#delta_t" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">delta_t</span><span class="p">(</span><span class="n">year</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>TT - UT in seconds (Espenak and Meeus, 1900-2150).</p>
+<h3 id="ut"><code>ut()</code><a class="anchor" href="#ut" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">ut</span><span class="p">(</span><span class="n">jde</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>A Julian Ephemeris Day as a Julian Day in UT.</p>
+<h3 id="local"><code>local()</code><a class="anchor" href="#local" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">local</span><span class="p">(</span><span class="n">jd_ut</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">hours</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span>
+</code></pre>
+<p>The <code>date</code> ordinal a UT instant falls on at UTC+<em>hours</em>, and how
+far it is from the nearer midnight, in days.</p>
+<h3 id="new_moon"><code>new_moon()</code><a class="anchor" href="#new_moon" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">new_moon</span><span class="p">(</span><span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>The true new moon <em>k</em> lunations after 6 January 2000's, as a JDE (Meeus 49).</p>
+<h3 id="solar_longitude"><code>solar_longitude()</code><a class="anchor" href="#solar_longitude" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">solar_longitude</span><span class="p">(</span><span class="n">jde</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>The Sun's apparent longitude in degrees (Meeus 25, low precision).</p>
+<h3 id="solar_term"><code>solar_term()</code><a class="anchor" href="#solar_term" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">solar_term</span><span class="p">(</span><span class="n">jde</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>The JDE near <em>jde</em> when the Sun's apparent longitude is <em>target</em>.</p>
+<h3 id="years"><code>years()</code><a class="anchor" href="#years" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">years</span><span class="p">(</span><span class="n">months</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">bool</span><span class="p">]],</span> <span class="n">first_year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">last_year</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p><code>(year, first day, leap month, length bits)</code> per lunar year, as <code>tools/chinese_calendar.py</code> writes them.</p>
+<h3 id="chinese_years"><code>chinese_years()</code><a class="anchor" href="#chinese_years" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">chinese_years</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span>
+</code></pre>
+<p>The Chinese calendar's years from <code>navml.chinese_data</code>, as <a href="#years"><code>years()</code></a> gives them.</p>
+<h3 id="beijing"><code>beijing()</code><a class="anchor" href="#beijing" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">beijing</span><span class="p">(</span><span class="n">jd_ut</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>China's: Beijing's mean time (116°25' E, UTC+7:45:40) until 1929, the
+120th meridian's (UTC+8) since -- Reingold and Dershowitz's rule.</p>
+<h3 id="vietnam"><code>vietnam()</code><a class="anchor" href="#vietnam" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">vietnam</span><span class="p">(</span><span class="n">jd_ut</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>Vietnam's offset from UTC in hours at <em>jd_ut</em>: China's until 1968, UTC+7 since.</p>
+<h3 id="korea"><code>korea()</code><a class="anchor" href="#korea" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">korea</span><span class="p">(</span><span class="n">jd_ut</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span>
+</code></pre>
+<p>Korea's offset from UTC in hours at <em>jd_ut</em>, by the changes in <a href="#korea-1"><code>KOREA</code></a>.</p>
+<h3 id="module_text"><code>module_text()</code><a class="anchor" href="#module_text" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">module_text</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">how</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">table</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">str</span>
+</code></pre>
+<p>The data module's text: <em>title</em>, <em>how</em> it was computed, and <em>table</em>'s years.</p>
+<h3 id="compute"><code>compute()</code><a class="anchor" href="#compute" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">hours</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]]</span>
+</code></pre>
+<p>The years reckoned in the time <em>hours</em> gives, and the days found too near midnight to be sure
+of.</p>
+<h3 id="near"><code>near()</code><a class="anchor" href="#near" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">near</span><span class="p">(</span><span class="n">table</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]],</span> <span class="n">year</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">uncertain</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+</code></pre>
+<p>The uncertain events from the month before lunar <em>year</em> to its end.</p>
+<h3 id="verify"><code>verify()</code><a class="anchor" href="#verify" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">verify</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span>
+</code></pre>
+<p>Whether Beijing's months, computed, are the Hong Kong Observatory's in
+every year but those where an event falls too near midnight to tell.</p>
+<h3 id="check"><code>check()</code><a class="anchor" href="#check" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">check</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p><code>--check</code>: whether the years of module <em>name</em> have sound months adding up to the year; 1
+(naming each problem) if not.</p>
+<h3 id="main"><code>main()</code><a class="anchor" href="#main" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span>
+</code></pre>
+<p>Verify the method against the HKO table, then (unless <code>--verify</code>) compute and write each
+module.</p>
+<h2 id="data">Data<a class="anchor" href="#data" aria-hidden="true">§</a></h2>
+<h3 id="root"><code>ROOT</code><a class="anchor" href="#root" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ROOT</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">parent</span>
+</code></pre>
+<h3 id="margin"><code>MARGIN</code><a class="anchor" href="#margin" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MARGIN</span> <span class="o">=</span> <span class="mi">10</span> <span class="o">/</span> <span class="mi">1440</span>
+</code></pre>
+<p>How near local midnight an event must be, in days, to be listed as uncertain:
+the three years the check finds apart from the HKO table each had one within
+ten minutes.</p>
+<h3 id="vietnam_own"><code>VIETNAM_OWN</code><a class="anchor" href="#vietnam_own" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">VIETNAM_OWN</span> <span class="o">=</span> <span class="mi">1967</span>
+</code></pre>
+<p>Vietnam's years before it are China's, the HKO table's own: its calendar
+was until 1968, which 1967's last month already runs into.</p>
+<h3 id="ordinal"><code>ORDINAL</code><a class="anchor" href="#ordinal" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">ORDINAL</span> <span class="o">=</span> <span class="mi">1721425</span>
+</code></pre>
+<p>A Julian Day Number less this is a <code>date</code>'s ordinal.</p>
+<h3 id="korea-1"><code>KOREA</code><a class="anchor" href="#korea-1" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">KOREA</span> <span class="o">=</span> <span class="p">((</span><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">1908</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mf">8.5</span><span class="p">),</span> <span class="p">(</span><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">1912</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mf">9.0</span><span class="p">),</span> <span class="p">(</span><span class="n">datetim</span><span class="o">...</span>
+</code></pre>
+<h3 id="header"><code>HEADER</code><a class="anchor" href="#header" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">HEADER</span> <span class="o">=</span> <span class="s1">'# navml: generated by tools/lunisolar.py; do not edit.</span><span class="se">\n</span><span class="s1">"""</span><span class="si">{title}</span><span class="se">\'</span><span class="s1">s lunar ...</span>
+</code></pre>
+<h3 id="modules"><code>MODULES</code><a class="anchor" href="#modules" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="n">MODULES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'korean'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'Korea'</span><span class="p">,</span> <span class="n">korea</span><span class="p">,</span> <span class="s2">"Korea's standard time of each period (UTC+9; UTC...</span>
+</code></pre>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="../../../install/index.html" data-key="F2"><span class="key">2</span>Install</a>
+<a href="keyprobe.html" data-key="F3" rel="previous"><span class="key">3</span>Previous</a>
+<a href="moon.html" data-key="F4" rel="next"><span class="key">4</span>Next</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/reference/tools/lunisolar.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>
