@@ -36,6 +36,7 @@ the end of Help's contents.
 | `dirsizes` | *Disk > Directory sizes*: what takes the room under a directory |
 | `preview` | *Editor > Options > Split preview*: Markdown and HTML rendered beside the editor's text as you type |
 | `lsp` | *Editor > Language server*: problems, definitions, completion and rename from language servers |
+| `api` | *Utilities > Plugins > API client*: HTTP requests sent and kept as Bruno keeps them, with environments and history; Postman, OpenAPI and cURL imported |
 | `projects` | *File > Projects*: a folder's tree beside the editor, its files in tabs |
 | `processes`, `services` | The process list and the system monitor; the system's services |
 | `git`, `vcs` | git's log, commits and branches; status letters for git, Mercurial, Subversion and Jujutsu |

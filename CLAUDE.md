@@ -91,7 +91,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   and `processes` (Process list and System monitor) -- both Navigator's own until 2026-12-10, the Options > Settings >
   Tools page gone with them --, `projects` (File > Projects, in its old place; Navigator's own until 2026-12-10: an
   editor window with `keeps_files` gets go-to-definition's file in its own tab, and *Clear histories* fires
-  `history.cleared`), `lsp` (the editor's language servers over stdio -- `pylsp`, `clangd`, `rust-analyzer`...
+  `history.cleared`), `api` (an HTTP API client in Bruno's manner -- `.bru` collections read and written back byte for byte, a request
+  window, environments with keyring secrets, auth, history, Postman/OpenAPI/cURL imports; httpx), `lsp` (the editor's language servers over stdio -- `pylsp`, `clangd`, `rust-analyzer`...
   named in `lsp.ini`, which keeps its name and place through `Host.register_config_file`: problems as marks, F12,
   completion, rename, code actions; an editor extension and commands `FileEditor` runs; Navigator's own until
   2026-12-11, its menus in place, its commands' names kept, `[plugin_lsp] enabled` the old `[editor]
