@@ -1,0 +1,230 @@
+from navml.commands import CloseWindow
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.choice_field import ChoiceField
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.list_viewer import ListViewer
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.dialog.tab_page import TabPage
+from navml.widgets.dialog.tab_view import TabView
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+from navigator.widgets.editor.file_editor import FileEditor
+from navigator.widgets.viewer.file_viewer import FileViewer
+from navigator_plugin_api.commands import ResponseTree, SaveRequest, SaveResponse, SendRequest, StopRequest, ViewResponse
+from navigator_plugin_api.entry_pane import EntryPane
+
+#: One request of the API client (not DN's: a departure, asked for), as
+#: Bruno and Postman show one: on top what is sent -- the method, the URL,
+#: the environment its ``{{variables}}`` come from, and pages for the query,
+#: the headers, the body, the auth and the request's own variables -- and
+#: under it what came back: the status line, and pages for the body (F3's
+#: viewer, JSON coloured, Markdown and HTML rendered) and the headers.
+#:
+#: Ctrl+Enter or *Send* sends it, on a thread (*Stop* ends it); F2 writes it
+#: back to its ``.bru`` file, what the window does not show -- scripts, tests
+#: -- kept as it was.  F3 shows the response's body in a viewer window,
+#: Shift+F3 a JSON body as F3's data tree, Shift+F2 writes it to a file.
+RequestWindow(Window):
+    help_topic: "plugin_api/README.md"
+    title: "Request"
+
+    keys:
+        escape: CloseWindow
+        ctrl+enter: SendRequest
+        f2: SaveRequest
+        f3: ViewResponse
+        shift+f3: ResponseTree
+        shift+f2: SaveResponse
+
+    #: The commands this component handles itself.
+    commands:
+        SendRequest: root.send()
+        StopRequest: root.stop()
+        SaveRequest: root.spawn(root.save())
+        ViewResponse: root.view_response()
+        ResponseTree: root.response_tree()
+        SaveResponse: root.spawn(root.save_response())
+
+    local_menu: request_menu
+
+    #: Whether the body is text (json, text, xml): the editor is shown.
+    property text_body: False
+    #: Whether the body is a form: its fields are shown.
+    property form_body: False
+
+    ChoiceField:
+        id: method
+        x: 2
+        y: 1
+        width: 19
+        label_text: "~M~ethod"
+        label_width: 8
+
+    Field:
+        id: url
+        x: 22
+        y: 1
+        anchors:
+            right: 13
+        label_text: "~U~RL"
+        label_width: 4
+        history_id: "plugin_api_url"
+
+    Button:
+        id: send_button
+        text: "~S~end"
+        default: True
+        y: 1
+        width: 10
+        height: 2
+        anchors:
+            right: 2
+        command: SendRequest
+
+    ChoiceField:
+        id: environment
+        x: 2
+        y: 2
+        width: 42
+        label_text: "En~v~ironment"
+        label_width: 13
+
+    #: What the request asks for that nothing sets, while there is any.
+    StaticText:
+        id: missing_note
+        x: 46
+        y: 2
+        anchors:
+            right: 14
+
+    TabView:
+        id: request_tabs
+        y: 4
+        height: max(6, (parent.height - 7) // 2)
+        anchors:
+            left: 1
+            right: 1
+        side: "simple"
+
+        EntryPane:
+            id: query_pane
+            title: "Params"
+
+        EntryPane:
+            id: headers_pane
+            title: "Headers"
+
+        TabPage:
+            id: body_page
+            title: "Body"
+
+            ChoiceField:
+                id: body_kind
+                x: 0
+                y: 0
+                width: 34
+                label_text: "~K~ind"
+                label_width: 6
+
+            #: A text body: the editor itself, coloured by the kind.
+            FileEditor:
+                id: body_editor
+                visible: root.text_body
+                y: 1
+                anchors:
+                    left: 0
+                    right: 0
+                    bottom: 0
+
+            #: A form's fields.
+            EntryPane:
+                id: form_pane
+                visible: root.form_body
+                y: 1
+                anchors:
+                    left: 0
+                    right: 0
+                    bottom: 0
+
+        TabPage:
+            id: auth_page
+            title: "Auth"
+
+            ChoiceField:
+                id: auth_mode
+                x: 0
+                y: 0
+                width: 34
+                label_text: "M~o~de"
+                label_width: 6
+
+            EntryPane:
+                id: auth_pane
+                y: 1
+                anchors:
+                    left: 0
+                    right: 0
+                    bottom: 0
+
+        EntryPane:
+            id: vars_pane
+            title: "Vars"
+
+    #: ``200 OK · 123 ms · 4.2 KB``, or what is under way, or why it failed.
+    StaticText:
+        id: status
+        y: request_tabs.y + request_tabs.height
+        anchors:
+            left: 2
+            right: 2
+
+    TabView:
+        id: response_tabs
+        y: status.y + 1
+        anchors:
+            left: 1
+            right: 1
+            bottom: 1
+        side: "simple"
+
+        TabPage:
+            id: response_body_page
+            title: "Response"
+
+            FileViewer:
+                id: response_viewer
+                anchors:
+                    left: 0
+                    right: 0
+                    top: 0
+                    bottom: 0
+
+        TabPage:
+            id: response_headers_page
+            title: "Response headers"
+
+            ListViewer:
+                id: response_headers
+                framed: False
+                anchors:
+                    left: 0
+                    right: 0
+                    top: 0
+                    bottom: 0
+
+    #: The window's own menu on the bar after *File* while it is active, and
+    #: its right-click menu.
+    SubMenu: text='~R~equest', after='File'
+        id: request_menu
+        tooltip: "Send, save and look at the request and its response"
+        MenuItem: text='~S~end', command=SendRequest, key='Ctrl-Enter'
+        MenuItem: text='Sto~p~', command=StopRequest
+        MenuItem: text='Sa~v~e', command=SaveRequest, key='F2'
+        MenuLine:
+        MenuItem: text='View ~r~esponse', command=ViewResponse, key='F3'
+        MenuItem: text='Response as ~t~ree', command=ResponseTree, key='Shift-F3'
+        MenuItem: text='Save response ~a~s...', command=SaveResponse, key='Shift-F2'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow

@@ -131,13 +131,17 @@ def to_bru(request: Request, file: BruFile | None = None) -> BruFile:
         file.set(f"auth:{mode}", ordered, after=previous)
         previous = f"auth:{mode}"
     for kind in BODY_KINDS[1:]:
+        # A kind only looked at in passing -- nothing in it, no block of it in
+        # the file -- leaves no empty block behind.
         block = f"body:{kind}"
         if kind in TEXT_BODIES and kind in request.body_text:
-            file.set(block, request.body_text[kind], after=previous)
-            previous = block
+            if request.body_text[kind] or file.get(block) is not None:
+                file.set(block, request.body_text[kind], after=previous)
+                previous = block
         elif kind in request.body_entries:
-            file.set(block, list(request.body_entries[kind]), after=previous)
-            previous = block
+            if request.body_entries[kind] or file.get(block) is not None:
+                file.set(block, list(request.body_entries[kind]), after=previous)
+                previous = block
     file.set("vars:pre-request", list(request.vars) if request.vars else None, after=previous)
     file.set("docs", request.docs if request.docs else None)
     return file

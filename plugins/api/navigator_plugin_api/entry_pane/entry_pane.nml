@@ -1,0 +1,57 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.tab_page import TabPage
+from navml.widgets.dialog.list_viewer import ListViewer
+
+#: A request's ``name: value`` lines on a page of their own -- the query,
+#: the headers, the variables, a form's fields, an auth's fields -- as
+#: Alt+E's *Xattrs* page lists attributes: the lines on the left, a line
+#: not sent marked, and *Add*, *Edit*, *Delete* and *Toggle* (sent or not) two
+#: by two on the right, so a short page has room for all four.  Enter edits, Ins adds, Del deletes, Space switches.
+EntryPane(TabPage):
+    ListViewer:
+        id: lines
+        y: 0
+        anchors:
+            left: 0
+            right: 24
+            bottom: 0
+
+    Button:
+        id: add_button
+        text: "~A~dd"
+        y: 0
+        width: 11
+        height: 2
+        anchors:
+            right: 12
+        on_click: root.spawn(root.add_entry())
+
+    Button:
+        id: edit_button
+        text: "~E~dit"
+        y: 0
+        width: 11
+        height: 2
+        anchors:
+            right: 0
+        on_click: root.spawn(root.edit_entry())
+
+    Button:
+        id: delete_button
+        text: "~D~elete"
+        y: 2
+        width: 11
+        height: 2
+        anchors:
+            right: 12
+        on_click: root.delete_entry()
+
+    Button:
+        id: toggle_button
+        text: "Tog~g~le"
+        y: 2
+        width: 11
+        height: 2
+        anchors:
+            right: 0
+        on_click: root.toggle_entry()

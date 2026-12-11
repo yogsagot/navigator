@@ -1,0 +1,39 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+
+#: One ``name: value`` line of a request -- a parameter, a header, a
+#: variable, a form field, an auth field -- added or changed.  Unticked, the
+#: line is kept but not sent (Bruno's ``~``).
+EntryDialog(Dialog):
+    modal_width: 64
+    modal_height: 10
+    title: "Entry"
+    help_topic: "plugin_api/README.md"
+    buttons: "ok-cancel"
+
+    Field:
+        id: entry_name
+        y: 1
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~N~ame"
+        label_width: 8
+
+    Field:
+        id: entry_value
+        y: 3
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~V~alue"
+        label_width: 8
+
+    CheckBoxes:
+        id: enabled_box
+        x: 10
+        y: 5
+        width: 30
+        height: 1
+        items: ["~S~ent"]
