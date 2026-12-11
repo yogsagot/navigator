@@ -358,3 +358,23 @@ def test_a_view_scrolled_off_the_cursor_comes_back_as_left(folder):
     ])
     assert seen["before"]["long_a.txt"][1] > 0 and seen["before"]["long_b.txt"][1] > 0
     assert seen["after"] == seen["before"]
+
+
+@pytest.mark.parametrize("caption, box", [("~O~pen...", "ChangeDirDialog"), ("~L~ist...", "Dialog")])
+def test_file_projects_entries_show_their_box(folder, caption, box):
+    # Chosen from the menu, a command runs inside the menu's own key handling: a handler that awaited its box
+    # there never drew it, and the menu closed on nothing.  With no project yet, List says so in a Dialog.
+    def drop_file(app):
+        names = [entry.text for entry in app.shell.menu.entries()]
+        app.shell.menu.open(names.index("~F~ile"), drop=True)
+
+    def point(text):
+        def choose(app):
+            menu = app.modal.boxes[-1]
+            menu.current = [getattr(entry, "text", "") for entry in menu.entries()].index(text)
+        return choose
+
+    app = navigator(folder)
+    run_app(app, [STARTED, drop_file, IDLE, point("Pro~j~ects"), KeyEvent("enter"), IDLE,
+                  point(caption), KeyEvent("enter"),
+                  Until(lambda a: type(a.modal).__name__ == box, timeout=5.0), lambda a: a.modal.close(None)])

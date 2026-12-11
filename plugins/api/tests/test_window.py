@@ -185,6 +185,33 @@ def test_new_request_makes_a_collection_and_opens_it(tmp_path):
     assert seen["title"] == "Ping it -- Ping it.bru"
 
 
+@pytest.mark.parametrize("caption, box", [
+    ("~N~ew request...", "EditLineDialog"),
+    ("~I~mport cURL...", "EditLineDialog"),
+    ("Import ~P~ostman...", "EditLineDialog"),
+    ("Import ~O~penAPI...", "EditLineDialog"),
+    ("~E~nvironments...", "EnvironmentsDialog"),
+])
+def test_each_menu_entry_shows_its_box(shop, caption, box):
+    # Chosen from the menu, a command runs inside the menu's own key handling: a handler that awaited its box
+    # there never drew it, and the menu closed on nothing (New request did, until it only started the work).
+    def drop_utilities(app):
+        names = [entry.text for entry in app.shell.menu.entries()]
+        app.shell.menu.open(next(i for i, name in enumerate(names) if name == "~U~tilities"), drop=True)
+
+    def point(text):
+        def choose(app):
+            menu = app.modal.boxes[-1]
+            menu.current = [getattr(entry, "text", "") for entry in menu.entries()].index(text)
+        return choose
+
+    app = navigator(shop)
+    run_app(app, [Until(started), drop_utilities, IDLE,
+                  point("Plu~g~ins"), KeyEvent("enter"), IDLE, point("AP~I~ client"), KeyEvent("enter"), IDLE,
+                  point(caption), KeyEvent("enter"),
+                  Until(lambda a: type(a.modal).__name__ == box, timeout=5.0), lambda a: a.modal.close(None)])
+
+
 def test_the_saved_desktop_keeps_a_request_window(shop):
     from navigator_plugin_api import make_window, save_window
 

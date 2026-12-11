@@ -13,6 +13,7 @@ file in a tab of that window (``FileEditor.editor_for``), and Startup's *Clear H
 
 from __future__ import annotations
 
+from collections.abc import Awaitable, Callable
 from pathlib import Path
 from typing import Any
 
@@ -40,6 +41,17 @@ async def open_project(app: Any, command: Any) -> None:
     if chosen is None or shell.desktop is None:
         return
     await projects.open_project(shell.desktop, chosen)
+
+
+def started(work: Callable[[Any, Any], Awaitable[None]]) -> Callable[[Any, Any], Awaitable[None]]:
+    """A command handler that starts *work* and returns: *work* waits on a box, and a handler must not --
+    a menu runs its command inside its own key handling, so a box awaited there is never drawn and the
+    menu closes on nothing."""
+
+    async def handler(app: Any, command: Any) -> None:
+        app.shell.spawn(work(app, command))
+
+    return handler
 
 
 async def open_recent_project(app: Any, command: OpenRecentProject) -> None:
@@ -118,9 +130,9 @@ class ProjectsPlugin(Plugin):
         from navigator_plugin_projects.project_window import ProjectWindow
 
         host = self.host
-        host.register_command(OpenProject, open_project)
+        host.register_command(OpenProject, started(open_project))
         host.register_command(OpenRecentProject, open_recent_project)
-        host.register_command(ProjectList, project_list)
+        host.register_command(ProjectList, started(project_list))
         host.register_key_table(tr("Project window"), ProjectWindow, "project_window")
         host.register_key_table(tr("Project tree"), ProjectTree, "project_tree")
         host.register_window_kind("project", ProjectWindow, save_window, make_window)

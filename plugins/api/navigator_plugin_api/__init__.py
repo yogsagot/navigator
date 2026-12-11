@@ -13,6 +13,7 @@ Enter on a ``.bru`` file opens one (``[plugin_api] enter_opens``), and so does
 from __future__ import annotations
 
 import asyncio
+from collections.abc import Awaitable, Callable
 from pathlib import Path
 from typing import Any
 
@@ -50,6 +51,17 @@ def _panel_folder(app: Any) -> Path | None:
     if location is None or not location.is_local:
         return None
     return location.local
+
+
+def started(work: Callable[[Any, Any], Awaitable[None]]) -> Callable[[Any, Any], Awaitable[None]]:
+    """A command handler that starts *work* and returns: *work* waits on a box, and a handler must not --
+    a menu runs its command inside its own key handling, so a box awaited there is never drawn and the
+    menu closes on nothing."""
+
+    async def handler(app: Any, command: Any) -> None:
+        app.shell.spawn(work(app, command))
+
+    return handler
 
 
 def no_folder(app: Any, command: NewRequest) -> str:
@@ -266,11 +278,11 @@ class ApiPlugin(Plugin):
         host.register_section(ApiData)
         host.register_settings_page("settings", ApiSettingsPage, ApiData.name)
         host.register_opener("*.bru", open_bru)
-        host.register_command(NewRequest, new_request, refusal=no_folder)
-        host.register_command(ImportCurl, import_curl)
-        host.register_command(ImportPostman, import_collection, refusal=no_folder)
-        host.register_command(ImportOpenApi, import_collection, refusal=no_folder)
-        host.register_command(EditEnvironments, edit_environments, refusal=no_panel)
+        host.register_command(NewRequest, started(new_request), refusal=no_folder)
+        host.register_command(ImportCurl, started(import_curl))
+        host.register_command(ImportPostman, started(import_collection), refusal=no_folder)
+        host.register_command(ImportOpenApi, started(import_collection), refusal=no_folder)
+        host.register_command(EditEnvironments, started(edit_environments), refusal=no_panel)
         host.register_command(ShowHistory, show_history)
         host.register_command(OpenBru, open_bru_command)
         host.register_command(CopyBruCurl, copy_bru_curl)
