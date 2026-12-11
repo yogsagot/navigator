@@ -227,7 +227,7 @@ async def copy_bru_curl(app: Any, command: CopyBruCurl) -> None:
 
 
 def history_cleared(call: Any) -> None:
-    """Options > *Clear histories*: the requests sent go too."""
+    """Startup's *Clear History* emptied the histories: the requests sent go too."""
     from navigator_plugin_api import history
 
     history.clear()

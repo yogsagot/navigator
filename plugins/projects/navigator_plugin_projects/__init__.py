@@ -7,7 +7,7 @@ table (:mod:`.projects`, the :class:`~.project.Project` model).  Not DOS Navigat
 Navigator's own until 2026-12-10 and keeps its place, File > *Projects* after *Edit*.
 
 What Navigator still knows of it: an editor whose window has ``keeps_files`` (this one's) opens go-to-definition's
-file in a tab of that window (``FileEditor.editor_for``), and Options > *Clear histories* fires
+file in a tab of that window (``FileEditor.editor_for``), and Startup's *Clear History* fires
 ``history.cleared``, which empties the unpinned projects here.
 """
 

@@ -1,5 +1,5 @@
 """What Navigator keeps of a project through the plugin's seams: the saved desktop's window kind, Options >
-*Clear histories* (``history.cleared``), and the records Navigator kept before Projects was a plugin."""
+Startup's *Clear History* (``history.cleared``), and the records Navigator kept before Projects was a plugin."""
 
 from __future__ import annotations
 

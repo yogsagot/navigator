@@ -394,7 +394,7 @@ There is deliberately **no window-by-name registry**: `app.shell.desktop.open(wi
 | `panel.selection_changed` | `Panel._announce_selection`, an effect on `marked` |
 | `settings.saved` | `Settings.save` |
 | `editor.opened` / `editor.closed` | `Extending.follow_extensions` (a text's first view on a running desktop) / `leave_extensions` (its last view leaving), at most once each per buffer (`extending._ANNOUNCED`) |
-| `history.cleared` | `navigator.__main__.clear_histories` (Options > *Clear histories*), after Navigator's own lists lost their unpinned entries; the projects plugin empties its projects |
+| `history.cleared` | `navigator.__main__.clear_histories` (at the start, when Startup's *Clear History* is on), after Navigator's own lists lost their unpinned entries; the projects plugin empties its projects |
 | `drive.connected` / `drive.lost` | `SessionManager.connect` / `close` (threads: handed to the loop) |
 | `window.opened` / `window.closed` | `Desktop.open` / `close_window` (every way off the desktop) |
 | `dialog.opened` / `dialog.closed` | `navml` `Dialog.execute`, before `overlay` and in its `finally`; every modal `Dialog`, not `PopupMenu` (a plain widget). `Host.each_window` / `each_dialog` are built on these two |

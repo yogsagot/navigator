@@ -145,8 +145,8 @@ declare(
 )
 declare(
     "history.cleared",
-    "Options > *Clear histories* emptied Navigator's histories, what is pinned kept: a plugin empties its own "
-    "lists of the same kind (the projects plugin's projects opened) the same way.",
+    "Startup's *Clear History* emptied Navigator's histories at the start, what is pinned kept: a plugin "
+    "empties its own lists of the same kind (the projects plugin's projects opened) the same way.",
     lists="the names of Navigator's own lists emptied: ``inputs``, ``viewed``, ``edited``",
 )
 declare(

@@ -317,7 +317,7 @@ index) sees every change.
 | `dialog.closed` | a dialog came down | `dialog`, `answer` |
 | `settings.saved` | a section of `navigator.ini` written | `section` |
 | `editor.opened`, `editor.closed` | a text taken up in the editor on the desktop by its first view; its last view left it | `editor` (the `FileEditor`), `path` (None for a text never saved) |
-| `history.cleared` | *Options > Clear histories* emptied Navigator's histories (pinned entries kept): empty your own lists of the same kind | `lists`: the names of Navigator's own lists emptied |
+| `history.cleared` | Startup's *Clear History* emptied Navigator's histories at the start (pinned entries kept): empty your own lists of the same kind | `lists`: the names of Navigator's own lists emptied |
 | `drive.connected`, `drive.lost` | a connection opened or ended | `site`; lost: `why` |
 
 The full descriptions are in `navigator/lib/plugins/hooks.py` and `navml/hooks.py`. A name that is not declared there
