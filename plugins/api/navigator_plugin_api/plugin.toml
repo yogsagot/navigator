@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "api"
+name = "API client"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_api:ApiPlugin"
+description = "An HTTP API client in Bruno's manner: collections are folders of .bru files, requests sent with environments, auth and history; Postman, OpenAPI and cURL imported."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/api"
+license = "MIT"
+category = "development"
+tags = ["http", "api", "rest", "bruno", "postman", "openapi", "curl"]
+
+# What "remove with its data" deletes: its settings and its history table.  Collections are the user's files.
+[data]
+settings = true
+tables = true
+keybindings = false

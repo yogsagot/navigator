@@ -1,0 +1,37 @@
+meta {
+  name: Create user
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/{{apiVersion}}/users
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: admin
+  password: {{adminPassword}}
+}
+
+body:json {
+  {
+    "name": "Ada",
+    "region": "{{region}}"
+  }
+}
+
+vars:pre-request {
+  region: request
+}
+
+assert {
+  res.status: eq 201
+}
+
+docs {
+  Creates a user.
+  
+  Needs an admin password.
+}

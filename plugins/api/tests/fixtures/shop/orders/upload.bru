@@ -1,0 +1,21 @@
+meta {
+  name: Upload invoice
+  type: http
+  seq: 1
+}
+
+put {
+  url: {{baseUrl}}/orders/:id/invoice
+  body: multipart-form
+  auth: none
+}
+
+params:path {
+  id: 42
+}
+
+body:multipart-form {
+  file: @file(invoices/42.pdf)
+  note: paid
+  ~draft: true
+}

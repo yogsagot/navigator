@@ -1,0 +1,17 @@
+headers {
+  Accept: application/json
+  X-Client: navigator
+}
+
+auth {
+  mode: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+vars:pre-request {
+  apiVersion: v1
+  region: collection
+}
