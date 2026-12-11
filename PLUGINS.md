@@ -316,6 +316,7 @@ index) sees every change.
 | `dialog.opened` | a dialog built and about to be shown: it may be changed or added to | `dialog`, `app` |
 | `dialog.closed` | a dialog came down | `dialog`, `answer` |
 | `settings.saved` | a section of `navigator.ini` written | `section` |
+| `editor.opened`, `editor.closed` | a text taken up in the editor on the desktop by its first view; its last view left it | `editor` (the `FileEditor`), `path` (None for a text never saved) |
 | `history.cleared` | *Options > Clear histories* emptied Navigator's histories (pinned entries kept): empty your own lists of the same kind | `lists`: the names of Navigator's own lists emptied |
 | `drive.connected`, `drive.lost` | a connection opened or ended | `site`; lost: `why` |
 
@@ -346,7 +347,7 @@ Navigator's menus (`app.shell.menu.file_rename_tools`) is added to as it is, for
 | `register_key_table(title, WidgetClass, name="")` | Lists the class's own `keys` under Options > Key bindings, where the user can change them. Its section in `keybindings.ini` is kept while the plugin is not loaded |
 | `add_menu_item(menu, caption, Command, key, before=, after=)`, `add_menu_submenu`, `add_menu_line` | Adds to one of the menu bar's menus (`app.shell.menu.utilities`, `.disk`...) -- **in that menu's *Plugins* submenu**, which every plugin shares -- or to a submenu of the plugin's own; the entries are removed again when the plugin stops. Call these from `start`. `in_place=True` adds to the bar's menu itself, at `before=`/`after=`: only for a feature that was Navigator's own before it became a plugin and keeps its place |
 | `add_game(caption, Command, key)` | A game, in `≡ > Games` after Navigator's own and the other games. ≡ has Navigator's *Game* alone until a plugin adds a game; then a *Games* submenu takes its place, and *Game* is back when the last plugin game goes. From `start` |
-| `contribute_context_menu(WidgetClass, add(widget, menu))` | Adds entries to every right-click menu of a class (`Panel`, `FileEditor`, `FileViewer`...) after the widget has built its own -- *menu* is that menu's *Plugins* submenu, shared by every plugin and shown only when one has an item. A command may carry fields, such as `ProtectName(entry.name)` |
+| `contribute_context_menu(WidgetClass, add(widget, menu))` | Adds entries to every right-click menu of a class (`Panel`, `FileEditor`, `FileViewer`...) after the widget has built its own -- *menu* is that menu's *Plugins* submenu, shared by every plugin and shown only when one has an item. A command may carry fields, such as `ProtectName(entry.name)`. `in_place=True` gives `add` the menu itself, to anchor on the widget's own entries (`after=GotoLineNumber`): only for a feature that was Navigator's own |
 | `register_places(provider)` | Lists `[(caption, place)]` above *Link* in the Alt+F1/Alt+F2 box. `provider` runs on a thread |
 | `add_user_menu(text or Path)` | Adds items, in `menu.ini`'s format, after F2's user menu |
 
@@ -389,6 +390,26 @@ for a new entry. The fifteen puzzle (`plugins/fifteen`) uses both. Import a mode
 | `each_window(WindowClass, fn(window))` | Runs `fn` on every window of the class open now (the file manager the desktop starts with among them) and on each opened later. Use it to add a `SubMenu` of the window's own, which joins the menu bar while the window is active, a key or a child widget. From `start` |
 | `each_dialog(DialogClass, fn(dialog))` | Runs `fn` on every dialog of the class as it is about to be shown, built and filled in but not yet on the screen, to change its values or add to it |
 
+### The editor
+
+Everything here is what Navigator's own language server client and split preview are built on
+(`navigator/widgets/editor/language/`, `navigator/widgets/editor/preview_view/`); the programming guide
+[Extending the editor and the viewer](devdocs/guides/en/17-editor-extensions.md) builds one of each.
+
+| Method | What it does |
+|---|---|
+| `register_editor_extension(name, ExtensionClass)` | One instance of your `navigator.lib.editor.extensions.EditorExtension` subclass follows every text its classmethod `wants(editor)` says yes to -- one per text, the views of a text (Window > *New view*) sharing it. It is told `opened(editor)`, `changed(change)` after every edit, undo's and redo's included (a `TextChange`: `kind`, `start`, `end` and the `text` put in or taken out), `typed(editor, char)`, `saved(editor)` and `closed()` (the last view left, `wants` said no, or the text was renamed). What it says about places in the text it gives as `marks()` (`extensions.Mark`: `start`, `end`, `kind` -- `error`, `warning`, `information`, `hint` -- `message`, `source`): underlined in the text, the worst beside the line's number, the message its tooltip; call `refresh()` when they change, from any task. Returns the registered name (`plugin_<id>_<name>`): `editor.extension(name)` finds your instance |
+| `register_widget_command(WidgetClass, Command, async handler(widget, command), enables=, refusal=, checks=)` | The class -- `FileEditor`, `EditWindow`, `FileViewer` -- runs the command itself, found as its own handler would be from the focus out, so a key bound on the class or a menu entry reaches the editor it is about. `refusal(widget, command)` greys it with its reason, per window; `checks` ticks it. Refused when the class handles the command already |
+| `register_editor_pane(name, make(window) -> Widget, refusal=, replaces=)` | A pane editor windows show right of the text, a draggable divider between, one at a time: `make` builds it the first time a window shows it (it reads `window.editor`; `window.pane == name` says whether it is shown). Your command calls `window.toggle_pane(name)`, and `window.pane_refusal(name)` -- your `refusal(editor)` -- greys it. Kept per file and on a saved desktop. `navigator.widgets.viewer.layout_view.LayoutView` paints a rendered text in F3's colours |
+| `add_editor_option(make(editor) -> OptionItem or None)` | An item on every editor window's option strip (the bottom frame), after the editor's own switches |
+
+The editor's public face for an extension, on `FileEditor`: `position()`, `go_to(pos, focus=)`, `column_of(pos)`,
+`selection()` (the stream block), `document.lines`, `replace([(start, end, text)...], main=)` (one undo step, the
+cursor carried along), `cursor_screen()` (where a box beside the cursor goes), `show_beside(text or Markup)` (the
+cursor's tooltip until it moves), `say(text, title)` (a toast), `await editor_for(path)` (the editor on another file,
+brought to the front or opened), `open_editors()`, `view_state(name, make)` (what you keep per view), and
+`follow_extensions()` (ask every `wants` again after your own switch changed).
+
 ### Drives, archives, the viewer and the panels
 
 | Method | What it does |
@@ -397,7 +418,7 @@ for a new entry. The fifteen puzzle (`plugins/fifteen`) uses both. Import a mode
 | `register_archive_reader(kind, sniff(path, head), open(path, job), masks=)` | Enter goes inside files `sniff` recognises. `open` returns a `navigator.lib.drives.members.ListedArchive`, read-only. `masks` mark such names as archives in the panel |
 | `register_opener(masks, async open(manager, path) -> bool)` | Enter on a file on the disk whose name matches is offered to `open` first, before `extensions.ini` and the desktop; returning False passes it on. It comes before the user's own associations, so give it a setting of your plugin's to turn it off (the vaults plugin's `enter_opens_vault`) |
 | `register_viewer(masks, async open(manager, place) -> bool)` | F3 on a matching file is offered to `open` first; returning False passes it on. To show data as F3's tree, open `StructWindow(structured.from_python(value), path, "json", kind_name=...)` (`navigator.lib.viewer.structured`, `navigator.widgets.viewer.struct_window.struct_window`): its branches are made when first opened |
-| `register_markup_format(name, masks, render, label=, limit=)` | Lets F3's Markup view render a new format: `render(data, width, *, codec, unicode)` returns a `Layout`, laid out on a thread. `limit` is the largest file it takes in bytes (default: the text formats' 4 MiB) |
+| `register_markup_format(name, masks, render, label=, limit=)` | Lets F3's Markup view render a new format: `render(data, width, *, codec, unicode)` returns a `Layout`, laid out on a thread. `limit` is the largest file it takes in bytes (default: the text formats' 4 MiB). To render anywhere else as F3 does: `navigator.lib.viewer.markup` -- `format_for(path)`, `render(format, data, width)` on a thread, `limit_for(format)` -- and a `LayoutView` to paint it |
 | `add_config_layer(file, text or Path)` | Adds sections to `extensions.ini`, `viewers.ini`, `editors.ini`, `quickrun.ini`, `highlight.ini`, `lsp.ini` or `macros.ini`, after the user's own, so the user's always win (a layered macro loses to the user's of the same name) |
 | `register_panel_column(key, heading, width, text(entry), default=, caption=)` | Adds a column to the detailed view; it is the first to go when the panel is narrow. *Columns Setup* lists it as `caption` (else `heading`): shown unless unticked, or with `default=False` hidden until ticked, kept per panel and directory. `text` must be quick, since it runs on the loop for each row painted |
 | `register_panel_sort(name, caption, key(entry), column=)` | An order the panels can be sorted in, listed in Alt+B as `caption`; `key` gives each entry's value, None last, names breaking ties. With `column` (a key `register_panel_column` returned), clicking that column's title sorts by it |

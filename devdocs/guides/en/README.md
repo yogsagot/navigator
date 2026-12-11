@@ -27,3 +27,5 @@ Names link to the [library reference](../../reference/README.md).
 14. [Inside Navigator](14-navigator-app.md) -- the application, panels, commands, settings, file operations, drives
 15. [Writing a plugin](15-plugins.md) -- a plugin from `plugin.toml` to a registered command
 16. [Testing](16-testing.md) -- running an application headless and asserting on it
+17. [Extending the editor and the viewer](17-editor-extensions.md) -- editor extensions and their marks, commands on
+    the editor, panes beside the text, rendering as F3 does

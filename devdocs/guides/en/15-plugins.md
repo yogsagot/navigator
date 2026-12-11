@@ -3,7 +3,8 @@
 A plugin is a Python package with a `plugin.toml`, loaded when Navigator starts. This page builds one from nothing to
 a tested command; [PLUGINS.md](../../../PLUGINS.md) is the full reference of what a plugin can register, and
 [`examples/plugins/protect`](../../../examples/plugins/protect/navigator_plugin_protect/__init__.py) and
-[`plugins/git`](../../../plugins/git/README.md) are working ones.
+[`plugins/git`](../../../plugins/git/README.md) are working ones. What a plugin adds to F4's editor -- extensions,
+commands, panes -- is [Extending the editor and the viewer](17-editor-extensions.md).
 
 ## Start from the skeleton
 
