@@ -135,3 +135,5 @@ Maintenance scripts: generators, checkers, the website.
 - [`tools.umm_al_qura`](tools/umm_al_qura.md) -- Write Saudi Arabia's Umm al-Qura calendar, `navml/ummalqura_data.py`.
 - [`tools.unicode_tables`](tools/unicode_tables.md) -- Write the two tables behind the character table, `navigator/assets/unicode/`.
 - [`tools.website`](tools/website/README.md)
+- [`tools.widget_shots`](tools/widget_shots.md) -- Paint the widget showroom's pictures from the pages' own examples.
+- [`tools.widget_stages`](tools/widget_stages/README.md)

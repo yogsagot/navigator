@@ -25,3 +25,5 @@
 - [`umm_al_qura`](umm_al_qura.md) -- Write Saudi Arabia's Umm al-Qura calendar, `navml/ummalqura_data.py`.
 - [`unicode_tables`](unicode_tables.md) -- Write the two tables behind the character table, `navigator/assets/unicode/`.
 - [`website`](website/README.md)
+- [`widget_shots`](widget_shots.md) -- Paint the widget showroom's pictures from the pages' own examples.
+- [`widget_stages`](widget_stages/README.md)

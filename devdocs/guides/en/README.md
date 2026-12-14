@@ -22,6 +22,9 @@ Names link to the [library reference](../../reference/README.md).
 12. [The database](12-database.md) -- models, queries and model documents
 13. [Translation and right-to-left text](13-i18n.md) -- `tr`, catalogues, painting text the bidi-safe way
 
+The [widget showroom](widgets/README.md) has a page for every shared widget: a picture, the markup, the same in
+Python, its properties and keys.
+
 ## Navigator: the file manager
 
 14. [Inside Navigator](14-navigator-app.md) -- the application, panels, commands, settings, file operations, drives

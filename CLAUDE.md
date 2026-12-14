@@ -208,6 +208,10 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   scenes are `plugins/ID/screenshots.py`'s `scenes(tool)`, painted with that plugin loaded into its own
   `navigator_plugin_ID/docs/CODE/shots/` (`--language` only where its Help has that language)
   The README links the SVG by absolute `raw.githubusercontent.com` URL because PyPI renders the same README
+- Regenerate the widget showroom's pictures (`devdocs/guides/en/widgets/shots/`, one a page, painted from each page's
+  `<!-- shot: WxH -->` Python block in the default theme; a page needing a menu open or a list dropped has
+  `tools/widget_stages/NAME.py`): `./venv/bin/python tools/widget_shots.py [--only NAME]`; `--check` exits 1 when one
+  is stale (a test runs it; `developer-docs` skill)
 - Regenerate a component's Python from its markup: **`./venv/bin/python -m navml build navkit navml navigator`** — both
   component packages, and navkit for `Application`'s `_surface.pyi` (below), and naming them is necessary because the no-argument form builds the installed `navml` package
   alone, which is the edit-in-site-packages workflow rather than this repository's. `--check` reports markup that no

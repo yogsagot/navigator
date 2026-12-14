@@ -560,6 +560,26 @@ def guide_pages(language: Language) -> list[Page]:
     return pages
 
 
+_SHOWROOM_LINK = re.compile(r"^- \[[^]]+\]\(([\w-]+\.md)\)", re.M)
+
+
+def widget_pages() -> list[Page]:
+    """The widget showroom (``devdocs/guides/en/widgets/``), English only for now: its index, then the
+    widgets in the index's order."""
+    directory = dev_guides.ENGLISH / "widgets"
+    index = directory / "README.md"
+    if not index.is_file():
+        return []
+    names = ["README.md", *_SHOWROOM_LINK.findall(index.read_text(encoding="utf-8"))]
+    names += sorted(path.name for path in directory.glob("*.md") if path.name not in names)
+    pages = []
+    for file in names:
+        if (directory / file).is_file():
+            name = PurePosixPath("guides", "en", "widgets", file)
+            pages.append(Page(ENGLISH, name, directory / file, dev_out(name), dev=True))
+    return pages
+
+
 @dataclass
 class Contents:
     """The *Contents* section of a language's ``README.md``: groups of pages, as the tree shows them."""
@@ -689,6 +709,11 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
         source = ((DEVDOCS / page.name).parent / path).resolve()
         if source.is_relative_to(DEVDOCS) and source.suffix == ".md":
             name = PurePosixPath(source.relative_to(DEVDOCS).as_posix())
+            if (len(name.parts) > 3 and name.parts[0] == "guides" and name.parts[1] != "en"
+                    and not (DEVDOCS / name).is_file()):
+                # A page under a guide's own directory (the widget showroom) that is not translated
+                # yet: it is built once, in English, and every language links to that one.
+                name = PurePosixPath("guides", "en", *name.parts[2:])
             if anchor and name.parts[0] == "guides" and name.parts[1] != "en":
                 anchor = guide_anchor(name, anchor)
             return quote(relative(dev_out(name), page.out)) + hash_ + anchor
@@ -929,10 +954,12 @@ def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PureP
 
 
 def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
-                  kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None = None) -> str:
+                  kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None = None,
+                  widgets: list[Page] | None = None) -> str:
     """The developer documentation's contents as a tree, in *current*'s
-    language: its *guides* always listed, the reference (English) opened down
-    to the current page's package."""
+    language: its *guides* always listed, the widget showroom (*widgets*, its
+    index first) after them and opened on one of its pages, the reference
+    (English) opened down to the current page's package."""
     kids = dev_children(pages) if kids is None else kids
     language = current.language
     rows: list[str] = []
@@ -962,10 +989,19 @@ def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
     row("", language.developers, pages["README.md"], "root")
     index, chapters = guides[0], guides[1:]
     row("├─", language.programming_guides, index, "page")
-    for k, page in enumerate(chapters):
-        last = k == len(chapters) - 1
+    showroom = widgets[0] if widgets else None
+    for k, page in enumerate([*chapters, *([showroom] if showroom else [])]):
+        last = k == len(chapters) - (0 if showroom else 1)
         row("│ " + ("└─" if last else "├─"), page.title, page, "page")
-        sections("│ " + ("  " if last else "│ "), page)
+        if page is showroom:
+            if current in widgets:
+                items = widgets[1:]
+                for j, widget in enumerate(items):
+                    end = j == len(items) - 1
+                    row("│ " + ("  " if last else "│ ") + ("└─" if end else "├─"), widget.title, widget, "page")
+                    sections("│ " + ("  " if last else "│ ") + ("  " if end else "│ "), widget)
+        else:
+            sections("│ " + ("  " if last else "│ "), page)
 
     def walk(directory: PurePosixPath, prefix: str) -> None:
         items = kids.get(directory, [])
@@ -1156,7 +1192,8 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
     if DEVDOCS.is_dir():
         shared = dev_pages()
         guides = {language.code: guide_pages(language) for language in languages}
-        for page in [*shared, *(page for pages_ in guides.values() for page in pages_)]:
+        widgets = widget_pages()
+        for page in [*shared, *widgets, *(page for pages_ in guides.values() for page in pages_)]:
             render(page, assets)
         pages = {str(page.name): page for page in shared}
         kids = dev_children({name: page for name, page in pages.items() if name.startswith("reference/")})
@@ -1165,18 +1202,24 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
             ordered = guides[language.code]
             for i, page in enumerate(ordered):
                 alternates = {code: guides[code][i].out for code in guides}
-                write_page(out, page, language=language, tree=dev_tree_html(page, pages, ordered, kids),
+                write_page(out, page, language=language, tree=dev_tree_html(page, pages, ordered, kids, widgets),
                            previous=ordered[i - 1] if i else None,
                            following=ordered[i + 1] if i + 1 < len(ordered) else None,
                            alternates=alternates, base_url=base_url, font=font)
                 written.append(page)
         english_guides = guides.get("en") or next(iter(guides.values()))
+        for i, page in enumerate(widgets):  # once, in English: no language translates them yet
+            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, english_guides, kids, widgets),
+                       previous=widgets[i - 1] if i else None,
+                       following=widgets[i + 1] if i + 1 < len(widgets) else None,
+                       alternates={}, base_url=base_url, menu=menu, font=font)
+            written.append(page)
         for i, page in enumerate(shared):
             section = page.name.parts[0] if len(page.name.parts) > 1 else ""
             previous = shared[i - 1] if i and (shared[i - 1].name.parts[0] == section) else None
             following = (shared[i + 1] if i + 1 < len(shared) and shared[i + 1].name.parts[0] == section
                          else None)
-            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, english_guides, kids),
+            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, english_guides, kids, widgets),
                        previous=previous, following=following, alternates={}, base_url=base_url, menu=menu,
                        font=font)
             written.append(page)

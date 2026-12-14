@@ -4,7 +4,12 @@ marked ``<!-- test -->`` runs, and every link to another page -- a guide or
 the library reference -- lands on a page and a heading that exist.  A
 translation (``devdocs/guides/CODE/``) carries English's code blocks byte for
 byte, as many headings, and the ``source`` line ``tools/guides.py`` reads (the
-``developer-docs`` skill)."""
+``developer-docs`` skill).
+
+The widget showroom (``devdocs/guides/en/widgets/``) is held to more: each
+page's markup is generated and every component it declares built, and each
+page has the ``<!-- shot: WxH -->`` block ``tools/widget_shots.py`` paints
+from (``tests/test_widget_shots.py`` paints them)."""
 
 from __future__ import annotations
 
@@ -16,7 +21,9 @@ from pathlib import Path
 
 import pytest
 
+from navml.generator import generate
 from navml.parser import parse
+from navml.resolve import resolve
 from navigator.lib.viewer.layout import slug
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,7 +32,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import guides  # noqa: E402
 
 DEVDOCS = ROOT / "devdocs"
-GUIDES = sorted(guides.ENGLISH.glob("*.md"))
+WIDGETS = sorted((guides.ENGLISH / "widgets").glob("*.md"))
+GUIDES = [*sorted(guides.ENGLISH.glob("*.md")), *WIDGETS]
 TRANSLATED = sorted(page for code in guides.languages() for page in (guides.GUIDES / code).glob("*.md"))
 PAGES = [DEVDOCS / "README.md", *GUIDES, *TRANSLATED]
 
@@ -56,21 +64,21 @@ def test_there_are_guides():
     assert GUIDES, "devdocs/guides/ has no pages"
 
 
-@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: f"{p.parent.name}/{p.name}")
 def test_python_blocks_compile(page):
     for language, code, _, line in blocks(page):
         if language == "python":
             compile(textwrap.dedent(code), f"{page.name}:{line}", "exec", dont_inherit=True)
 
 
-@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: f"{p.parent.name}/{p.name}")
 def test_nml_blocks_parse(page):
     for language, code, _, line in blocks(page):
         if language == "nml":
             parse(textwrap.dedent(code), filename=f"{page.name}:{line}")
 
 
-@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: f"{p.parent.name}/{p.name}")
 def test_marked_blocks_run(page, tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     for language, code, run, line in blocks(page):
@@ -114,3 +122,30 @@ def test_a_translation_follows_its_english_page(page):
     assert guides.blocks(text) == guides.blocks(english.read_text(encoding="utf-8")), (
         f"{page}: its code blocks are not English's (tools/guides.py sync)")
     assert len(guides.headings(page)) == len(guides.headings(english)), f"{page}: not as many headings as English"
+
+
+_DECLARED = re.compile(r"^([A-Z]\w*)\(", re.M)
+
+
+@pytest.mark.parametrize("page", WIDGETS, ids=lambda p: p.name)
+def test_a_widget_pages_markup_builds(page, tmp_path, monkeypatch):
+    """Each ``nml`` block is a document that generates, runs, and builds every component it declares."""
+    monkeypatch.chdir(tmp_path)
+    for language, code, _, line in blocks(page):
+        if language != "nml":
+            continue
+        name = f"{page.stem.replace('-', '_')}_{line}"
+        source = generate(resolve(parse(textwrap.dedent(code), filename=f"{name}.nml")))
+        module = types.ModuleType(name)
+        monkeypatch.setitem(sys.modules, name, module)
+        exec(compile(source, f"{page.name}:{line}", "exec", dont_inherit=True), module.__dict__)
+        for component in _DECLARED.findall(textwrap.dedent(code)):
+            module.__dict__[component]()
+
+
+@pytest.mark.parametrize("page", [page for page in WIDGETS if page.name != "README.md"], ids=lambda p: p.name)
+def test_a_widget_page_has_its_picture(page):
+    import widget_shots
+
+    assert widget_shots.shot_of(page) is not None, f"{page.name}: no <!-- shot: WxH --> python block"
+    assert f"](shots/{page.stem}.svg)" in page.read_text(encoding="utf-8"), f"{page.name}: does not show its picture"

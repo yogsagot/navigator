@@ -45,6 +45,10 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   with its own tree (`dev_pages`, `dev_out`, `dev_children`, `dev_tree_html`) and *Guides*/*Reference* in every
   page's menu bar; its links leaving `devdocs/` become GitHub URLs. The ~900 reference pages make the build take
   about 20 s. The `developer-docs` skill has the rest.
+- The **widget showroom** (`devdocs/guides/en/widgets/`, English only so far) is built once under
+  `dev/guides/en/widgets/` (`widget_pages()`, in its index's order) and is the guides' last row in every
+  language's tree (`dev_tree_html(..., widgets)`), opened to its pages on one of them; its pictures are inlined
+  as Help's are.
 
 ## Rules
 

@@ -397,6 +397,15 @@ The programming guides in *language*, in their order: its translation of
 each, or English's standing in (`fallback`), a translation whose English
 has changed since marked `outdated`.
 
+### `widget_pages()`
+
+```python
+def widget_pages() -> list[Page]
+```
+
+The widget showroom (`devdocs/guides/en/widgets/`), English only for now: its index, then the
+widgets in the index's order.
+
 ### `parser()`
 
 ```python
@@ -526,12 +535,13 @@ Each directory of the reference: (the module or package, its page) under it, by 
 ### `dev_tree_html()`
 
 ```python
-def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page], kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None=None) -> str
+def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page], kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None=None, widgets: list[Page] | None=None) -> str
 ```
 
 The developer documentation's contents as a tree, in *current*'s
-language: its *guides* always listed, the reference (English) opened down
-to the current page's package.
+language: its *guides* always listed, the widget showroom (*widgets*, its
+index first) after them and opened on one of its pages, the reference
+(English) opened down to the current page's package.
 
 ### `page_sections()`
 

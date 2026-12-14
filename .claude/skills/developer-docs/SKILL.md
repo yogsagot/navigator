@@ -53,6 +53,28 @@ stating (blocks, runs on a thread, raises) gets its sentence.
 - A guide is numbered for reading order and listed in `guides/README.md`; the site's tree reads its title from the
   `#` heading.
 
+## The widget showroom -- `devdocs/guides/en/widgets/` (2026-12-14)
+
+- One page per shared widget (navml and navkit; Navigator's own left out), indexed by category in its
+  `README.md`, linked from the guides' index and `devdocs/README.md`. **English only for now**: the site builds them
+  once under `dev/guides/en/widgets/` (`widget_pages()` in `build.py`, ordered by the index's links) and every
+  language's tree shows *Widget showroom* after its guides, linking there; a link from a translated guide into
+  `guides/CODE/widgets/` that does not exist yet goes to English's (`rewrite`). A later translation goes to
+  `guides/CODE/widgets/` (`tools/guides.py` does not look into subdirectories yet).
+- Every page has the same headings: the picture `![...](shots/NAME.svg)`, *In markup* (an `nml` document,
+  usually a small `Dialog` holding the widget), *In Python* (the block marked `<!-- shot: WxH -->` defining
+  `example()`), *Properties*, *Events and keys*/*Keys* where it has some, *See also*.
+- **The markup is built, not only parsed**: `test_a_widget_pages_markup_builds` generates each `nml` block
+  (`parse` -> `resolve` -> `generate`), runs it and instantiates every component it declares -- so only real
+  imports (no `myapp.commands`). `test_a_widget_page_has_its_picture` wants the marker and the picture link.
+- **`tools/widget_shots.py`** paints the marked block's `example()` in a bare navkit `Application` with
+  Navigator's default scheme over DN's `░` desktop: a `Modal` executed and cropped to it with its shadow, a `Window`
+  on a `Desktop`, anything else on the root (attached with `add()`: assigning `.parent` attaches nothing), the
+  whole W×H. A widget's default height is 0 -- an example says `height=1` for a bar. Interaction a picture needs
+  (a menu pulled down) is `tools/widget_stages/NAME.py`'s `async def stage(app, widget)`, one file a page so
+  writers never share one. Items with no command are greyed by design: the examples give them commands, and a
+  stage may set `app.command_enabled` to answer True. `--check` in `tests/test_widget_shots.py`.
+
 ## Translations -- `tools/guides.py`
 
 - A translated page's **code blocks are English's, byte for byte**; only prose, headings and link captions are
