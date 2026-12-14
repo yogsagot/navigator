@@ -105,6 +105,14 @@ menu bar (`Language.themes`, translated in each row, also the gallery's title) a
   processors: some 11 minutes for all 63 languages, and more on CI's 4 (and `site.yml` builds twice: `--check`,
   then the publish). About 10 MB of HTML a language. Committed, they would be hundreds of MB in git, and stale at
   every release (the About box shows the version).
+- **The pictures are cached between builds** (2026-12-14, after the server's first build ran for hours at under
+  two screens a second): `--shot-cache DIR`, by default `$XDG_CACHE_HOME/navigator-site/theme-shots`, one file a
+  screen named `CODE--THEME--SCENE--FINGERPRINT.svg`. `fingerprint` hashes Navigator's version, the theme's sheet,
+  the scene and `tools/screenshot.py`: only those repaint a screen, so between releases a picture may lag a code or
+  translation change -- `--repaint` paints all anew, `--no-shot-cache` keeps none. Painted as `.part` and moved in
+  whole; the stale versions of the screens a build used are deleted, other languages' left alone. `build()` itself
+  caches nothing unless given `shot_cache` (the tests paint afresh). `site.yml` and `release.yml` keep the directory
+  with `actions/cache`, keyed by the same inputs.
 - **The text is translated in `tools/website/locales/CODE.toml`**, English the key (no `en.toml`): `CAPTIONS`, the
   scenes' and the groups' captions, and each theme's title, blurb and notes as its sheet's header gives them.
   `python tools/website/theme_pages.py missing CODE` prints what a catalogue lacks as TOML; `check [CODE...]` exits

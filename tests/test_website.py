@@ -155,3 +155,19 @@ def test_the_theme_pages_are_translated_and_painted_in_their_language(built):
 def test_every_language_translates_the_theme_pages(website):
     codes = [language.code for language in website.LANGUAGES]
     assert website.theme_pages.problems(codes) == []
+
+
+def test_the_theme_cache_is_used_and_its_stale_pictures_dropped(website, tmp_path):
+    theme_pages = website.theme_pages
+    nord = theme_pages.shipped_themes(["nord"])
+    cache = tmp_path / "cache"
+    cache.mkdir()
+    for scene, _ in theme_pages.SCENES:  # painted by an earlier build: nothing is painted again
+        (cache / f"en--nord--{scene}--{theme_pages.fingerprint(nord[0], scene)}.svg").write_text("<svg/>")
+    stale = cache / "en--nord--desktop--0000000000000000.svg"
+    other = cache / "de--nord--desktop--0000000000000000.svg"  # a language this build leaves alone
+    stale.write_text("<svg/>")
+    other.write_text("<svg/>")
+    shots = theme_pages.paint_all(nord, ["en"], tmp_path / "scratch", cache=cache)
+    assert all(path.parent == cache and path.is_file() for path in shots.values())
+    assert not stale.exists() and other.exists()

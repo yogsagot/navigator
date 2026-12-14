@@ -78,6 +78,8 @@ DEVDOCS = ROOT / "devdocs"
 DEV = PurePosixPath("dev")
 PALETTE = ROOT / "navigator" / "styles" / "themes" / "default.nss"
 DEFAULT_OUT = ROOT / "build" / "site"
+#: The themes' pictures between builds: painting them all takes long (theme_pages.paint_all).
+DEFAULT_SHOT_CACHE = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "navigator-site" / "theme-shots"
 GITHUB = "https://github.com/yogsagot/navigator"
 
 #: The file a built site carries so that a later build may empty the directory:
@@ -1100,11 +1102,12 @@ def prepare(out: Path) -> None:
 
 
 def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system",
-          themes: list[str] | None = None) -> list[Page]:
+          themes: list[str] | None = None, shot_cache: Path | None = None, repaint: bool = False) -> list[Page]:
     """Build the site into *out*: Help in each of *languages*, the site's own pages, the theme
     gallery and a page for each of *themes* (every shipped one by default, none for an empty
     list), the developer documentation when there is any, the assets and, with *base_url*,
-    ``sitemap.xml``; returns the pages written."""
+    ``sitemap.xml``; returns the pages written.  The themes' pictures are kept in *shot_cache*
+    between builds, painted again only when stale or with *repaint* (``theme_pages.paint_all``)."""
     if base_url and not base_url.endswith("/"):
         base_url += "/"
     prepare(out)
@@ -1147,7 +1150,7 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
     # The themes, in each language: the gallery and a page each, painted now (theme_pages).
     shown = theme_pages.shipped_themes(themes)
     if shown:
-        written.extend(build_themes(out, languages, by_language, shown, base_url, font))
+        written.extend(build_themes(out, languages, by_language, shown, base_url, font, shot_cache, repaint))
 
     # The developer documentation: the guides in each language, the rest in English.
     if DEVDOCS.is_dir():
@@ -1210,7 +1213,8 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
 
 
 def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]],
-                 themes: list[theme_pages.Theme], base_url: str | None, font: str) -> list[Page]:
+                 themes: list[theme_pages.Theme], base_url: str | None, font: str,
+                 shot_cache: Path | None = None, repaint: bool = False) -> list[Page]:
     """The theme gallery and a page a theme in each of *languages*, each theme's page in its own
     colours (``assets/palette-NAME.css``); every picture is painted in its theme and language into
     a temporary directory and written into the pages."""
@@ -1225,7 +1229,8 @@ def build_themes(out: Path, languages: list[Language], by_language: dict[str, li
     for theme in themes:
         (out / "assets" / f"palette-{theme.name}.css").write_text(palette_css(theme.sheet), encoding="utf-8")
     with tempfile.TemporaryDirectory() as scratch:
-        shots = theme_pages.paint_all(themes, codes, Path(scratch), progress=progress)
+        shots = theme_pages.paint_all(themes, codes, Path(scratch), progress=progress, cache=shot_cache,
+                                      repaint=repaint)
         for language in languages:
             code = language.code
             help_pages_ = {str(page.name): page for page in by_language[code]}
@@ -1356,6 +1361,12 @@ def main(argv: list[str] | None = None) -> int:
                          choices=[theme.name for theme in theme_pages.shipped_themes()],
                          help="give only this theme a page (repeatable); every shipped theme by default")
     parser_.add_argument("--no-themes", action="store_true", help="leave the theme gallery and pages out")
+    parser_.add_argument("--shot-cache", type=Path, default=DEFAULT_SHOT_CACHE, metavar="DIR",
+                         help="where the themes' pictures are kept between builds (%(default)s)")
+    parser_.add_argument("--no-shot-cache", action="store_true",
+                         help="paint every theme picture into a temporary directory and keep none")
+    parser_.add_argument("--repaint", action="store_true",
+                         help="paint every theme picture again, even those the cache holds")
     parser_.add_argument("--check", action="store_true",
                          help="build into a temporary directory and exit 1 on a broken link or anchor")
     parser_.add_argument("--own-names", action="store_true",
@@ -1368,16 +1379,17 @@ def main(argv: list[str] | None = None) -> int:
     if "en" not in [language.code for language in languages]:
         languages = [ENGLISH, *languages]  # the site's own pages and every fallback are English
     themes = [] if args.no_themes else args.themes
+    cache = None if args.no_shot_cache else args.shot_cache
     if args.check:
         with tempfile.TemporaryDirectory() as scratch:
             out = Path(scratch) / "site"
-            pages = build(out, languages, args.base_url, args.font, themes)
+            pages = build(out, languages, args.base_url, args.font, themes, cache, args.repaint)
             problems = check(out, pages)
         for problem in problems:
             print(problem, file=sys.stderr)
         print(f"{len(pages)} pages, {len(problems)} problems")
         return 1 if problems else 0
-    pages = build(args.out, languages, args.base_url, args.font, themes)
+    pages = build(args.out, languages, args.base_url, args.font, themes, cache, args.repaint)
     print(f"{len(pages)} pages written to {args.out}")
     return 0
 

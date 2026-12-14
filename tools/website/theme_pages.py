@@ -8,7 +8,12 @@ megabytes in git, and the desktop shows the version, so committed copies would
 go stale at each release.  A paint changes the process's working directory,
 environment, settings and language, so each runs in a worker process, many at
 once (a paint mostly waits for the application to settle, so there are more
-workers than processors).
+workers than processors).  Painting them all takes long (11,025 screens: some
+17 minutes on 12 processors, hours on a small server), so ``build.py`` keeps
+them in a cache outside the site (:func:`paint_all`'s *cache*): a screen is
+painted again only when Navigator's version, its theme's sheet or
+``tools/screenshot.py`` changed -- so between releases the pictures may lag a
+change in the code or a translation, and ``--repaint`` paints them all anew.
 
 The pages' text is translated in ``tools/website/locales/CODE.toml``, English
 being the key, as the application's catalogues are: the captions here, and each
@@ -22,6 +27,7 @@ them in the site's frame.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import multiprocessing
@@ -232,23 +238,60 @@ def _paint(theme: str, scene_name: str, code: str, path: str) -> str:
     return path
 
 
+def fingerprint(theme: Theme, scene: str) -> str:
+    """What a cached picture of *scene* in *theme* was painted from: Navigator's version, the theme's
+    sheet and the painter. Any of them changed, the picture is painted again."""
+    from navigator import __version__  # noqa: PLC0415
+
+    digest = hashlib.sha256()
+    for part in (__version__.encode(), scene.encode(), theme.sheet.read_bytes(),
+                 (ROOT / "tools" / "screenshot.py").read_bytes()):
+        digest.update(len(part).to_bytes(8, "big") + part)
+    return digest.hexdigest()[:16]
+
+
 def paint_all(themes: list[Theme], codes: list[str], scratch: Path, jobs: int | None = None,
-              progress: Callable[[int, int], None] | None = None) -> dict[tuple[str, str, str], Path]:
-    """Every scene of every theme in each language of *codes*, painted into *scratch*, by
-    ``(code, theme, scene)``; *jobs* at once (three a processor by default: a paint mostly waits)."""
-    tasks = [(code, theme.name, scene, scratch / f"{code}--{theme.name}--{scene}.svg")
-             for code in codes for theme in themes for scene, _ in SCENES]
-    if not tasks:
-        return {}
-    workers = max(1, min(jobs or 3 * (os.cpu_count() or 1), len(tasks)))
-    # spawn, not fork: a forked worker would inherit the builder's imports and state.
-    with ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
-        futures = [pool.submit(_paint, theme, scene, code, str(path)) for code, theme, scene, path in tasks]
-        for done, future in enumerate(futures, 1):
-            future.result()  # a failed paint fails the build
-            if progress is not None:
-                progress(done, len(tasks))
-    return {(code, theme, scene): path for code, theme, scene, path in tasks}
+              progress: Callable[[int, int], None] | None = None, cache: Path | None = None,
+              repaint: bool = False) -> dict[tuple[str, str, str], Path]:
+    """Every scene of every theme in each language of *codes*, by ``(code, theme, scene)``; *jobs*
+    painted at once (three a processor by default: a paint mostly waits).  With *cache*, a picture
+    painted before from the same :func:`fingerprint` is taken from there (unless *repaint*) and a new
+    one kept there, replacing its stale versions; else they are painted into *scratch*."""
+    where = cache if cache is not None else scratch
+    where.mkdir(parents=True, exist_ok=True)
+    shots: dict[tuple[str, str, str], Path] = {}
+    tasks: list[tuple[str, str, str, Path]] = []
+    for theme in themes:
+        for scene, _ in SCENES:
+            key = fingerprint(theme, scene)
+            for code in codes:
+                path = where / f"{code}--{theme.name}--{scene}--{key}.svg"
+                shots[code, theme.name, scene] = path
+                if repaint or cache is None or not path.is_file():
+                    tasks.append((code, theme.name, scene, path))
+    if tasks:
+        if progress is not None and cache is not None:
+            print(f"themes: {len(shots) - len(tasks)} screens from the cache, {len(tasks)} to paint",
+                  file=sys.stderr, flush=True)
+        workers = max(1, min(jobs or 3 * (os.cpu_count() or 1), len(tasks)))
+        # spawn, not fork: a forked worker would inherit the builder's imports and state.
+        with ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
+            # Painted beside the cache and moved in when whole: an interrupted build leaves no half picture.
+            futures = [pool.submit(_paint, theme, scene, code, str(path.with_suffix(".part")))
+                       for code, theme, scene, path in tasks]
+            for done, (future, task) in enumerate(zip(futures, tasks), 1):
+                future.result()  # a failed paint fails the build
+                path = task[3]
+                os.replace(path.with_suffix(".part"), path)
+                if progress is not None:
+                    progress(done, len(tasks))
+    if cache is not None:  # the stale versions of what this build used
+        used = {path.name for path in shots.values()}
+        prefixes = {path.name.rsplit("--", 1)[0] + "--" for path in shots.values()}
+        for old in cache.glob("*.svg"):
+            if old.name not in used and old.name.rsplit("--", 1)[0] + "--" in prefixes:
+                old.unlink()
+    return shots
 
 
 # -- the pages ------------------------------------------------------------------------------------------------

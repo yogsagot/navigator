@@ -216,6 +216,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      # The theme pages' pictures take long to paint (some 11,000 screens: tools/website/theme_pages.py),
+      # so they are kept between runs; build.py paints again only those whose version, theme or painter
+      # changed, the same inputs this key names.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/navigator-site/theme-shots
+          key: theme-shots-${{ hashFiles('navigator/__init__.py', 'navigator/styles/themes/*.nss', 'tools/screenshot.py') }}
+          restore-keys: theme-shots-
 
       # The published site is the durable store: regenerating either index
       # requires every previously released file to be on disk, so the branch
