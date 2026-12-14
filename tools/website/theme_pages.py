@@ -335,6 +335,7 @@ def gallery_body(code: str, themes: list[Theme], shots: dict[tuple[str, str, str
 
 
 def theme_title(code: str, theme: Theme) -> str:
+    """The title of *theme*'s page in *code*'s language: "Theme: nord"."""
     return Text(code)(CAPTIONS[4], theme=theme.name)
 
 

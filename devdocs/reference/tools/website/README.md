@@ -5,3 +5,4 @@
 ## Modules
 
 - [`build`](build.md) -- Build Navigator's website: Help's Markdown pages under `docs/` as a plain static HTML site that looks like Navigator itself (the `navigator-website` skill).
+- [`theme_pages`](theme_pages.md) -- The website's theme pages (the `navigator-website` skill, *Themes*): in each language, a gallery of the README's desktop in every shipped theme, and a page a theme showing it in several scenes.

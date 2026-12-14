@@ -21,6 +21,11 @@ The developer documentation under `devdocs/` is built beside it under
 translated in English, with a note), the library reference `tools/apidoc.py`
 generates in English only (the `developer-docs` skill).
 
+`CODE/themes/` is, in each language, a gallery of the shipped themes and a
+page for each, every screen painted at every build by `tools/screenshot.py`
+in that theme and language (`theme_pages.py`, slow: hundreds of paints a
+language); `--theme NAME` builds only those named, `--no-themes` none.
+
 The colours are read from `navigator/styles/themes/default.nss` at every
 build (`assets/palette.css`), so the site follows the palette; the Markdown
 is the subset Help renders, with heading anchors made by Help's own `slug`.
@@ -160,6 +165,12 @@ outdated: str = 'The English page has changed since this page was translated; it
 source: str = 'Source code'
 ```
 
+#### `Language.themes`
+
+```python
+themes: str = 'Themes'
+```
+
 #### `Language.tag`
 
 ```python
@@ -236,6 +247,12 @@ prefix: str = ''
 
 ```python
 outdated: bool = False
+```
+
+#### `Page.theme`
+
+```python
+theme: bool = False
 ```
 
 #### `Page.title`
@@ -527,11 +544,13 @@ The `##` sections of a rendered page: (anchor, caption).
 ### `write_page()`
 
 ```python
-def write_page(out: Path, page: Page, *, language: Language, tree: str, previous: Page | None, following: Page | None, alternates: dict[str, PurePosixPath], base_url: str | None, menu: dict[str, PurePosixPath] | None=None, font: str='system') -> None
+def write_page(out: Path, page: Page, *, language: Language, tree: str, previous: Page | None, following: Page | None, alternates: dict[str, PurePosixPath], base_url: str | None, menu: dict[str, PurePosixPath] | None=None, font: str='system', palette: str='palette.css') -> None
 ```
 
 *alternates* are the same page in other languages (hreflang); *menu*,
-what the Language menu offers, is those or else each language's contents.
+what the Language menu offers, is those or else each language's contents;
+*palette* is the stylesheet under `assets/` that colours the page (a theme's
+page wears that theme's).
 
 ### `description_of()`
 
@@ -552,12 +571,24 @@ Empty *out* for a build, refusing a directory no build made.
 ### `build()`
 
 ```python
-def build(out: Path, languages: list[Language], base_url: str | None, font: str='system') -> list[Page]
+def build(out: Path, languages: list[Language], base_url: str | None, font: str='system', themes: list[str] | None=None, shot_cache: Path | None=None, repaint: bool=False) -> list[Page]
 ```
 
-Build the site into *out*: Help in each of *languages*, the site's own pages, the developer
-documentation when there is any, the assets and, with *base_url*, `sitemap.xml`; returns the
-pages written.
+Build the site into *out*: Help in each of *languages*, the site's own pages, the theme
+gallery and a page for each of *themes* (every shipped one by default, none for an empty
+list), the developer documentation when there is any, the assets and, with *base_url*,
+`sitemap.xml`; returns the pages written.  The themes' pictures are kept in *shot_cache*
+between builds, painted again only when stale or with *repaint* (`theme_pages.paint_all`).
+
+### `build_themes()`
+
+```python
+def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]], themes: list[theme_pages.Theme], base_url: str | None, font: str, shot_cache: Path | None=None, repaint: bool=False) -> list[Page]
+```
+
+The theme gallery and a page a theme in each of *languages*, each theme's page in its own
+colours (`assets/palette-NAME.css`); every picture is painted in its theme and language into
+a temporary directory and written into the pages.
 
 ### `write_not_found()`
 
@@ -640,6 +671,14 @@ PALETTE = ROOT / 'navigator' / 'styles' / 'themes' / 'default.nss'
 ```python
 DEFAULT_OUT = ROOT / 'build' / 'site'
 ```
+
+### `DEFAULT_SHOT_CACHE`
+
+```python
+DEFAULT_SHOT_CACHE = Path(os.environ.get('XDG_CACHE_HOME') or Path.home() / '.cache') / 'navigator...
+```
+
+The themes' pictures between builds: painting them all takes long (theme_pages.paint_all).
 
 ### `GITHUB`
 
