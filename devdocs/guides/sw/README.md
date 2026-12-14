@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Miongozo ya upangaji programu
 
 Kila mwongozo una maelezo machache na msimbo mwingi. Yasome kwa mpangilio mara ya kwanza: kila mmoja hujengwa juu ya
@@ -23,8 +23,11 @@ iliyotangulia. Majina yanaunganishwa na [marejeo ya maktaba](../../reference/REA
 12. [Hifadhidata](12-database.md) -- modeli, maswali (queries) na hati za modeli
 13. [Tafsiri na maandishi ya kulia kwenda kushoto](13-i18n.md) -- `tr`, katalogi, kuchora maandishi kwa njia salama kwa bidi
 
+[Maonyesho ya wijeti](widgets/README.md) yana ukurasa kwa kila wijeti inayoshirikiwa: picha, markup, kitu hichohicho katika Python, sifa zake na vitufe vyake.
+
 ## Navigator: kidhibiti cha faili
 
 14. [Ndani ya Navigator](14-navigator-app.md) -- programu, paneli, amri, mipangilio, operesheni za faili, diski
 15. [Kuandika programu-jalizi](15-plugins.md) -- programu-jalizi kutoka `plugin.toml` hadi amri iliyosajiliwa
 16. [Majaribio](16-testing.md) -- kuendesha programu bila skrini (headless) na kuthibitisha matokeo yake
+17. [Kupanua kihariri na kitazamaji](17-editor-extensions.md) -- viendelezi vya kihariri na alama zake, amri kwenye kihariri, vidirisha kando ya maandishi, kuonyesha kama F3 ifanyavyo

@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programlama kılavuzları
 
 Her kılavuzda az düzyazı, bol kod vardır. İlk seferde onları sırayla okuyun: her biri öncekilerin üzerine kurulur.
@@ -23,8 +23,13 @@ Adlar [kütüphane başvurusuna](../../reference/README.md) bağlanır.
 12. [Veritabanı](12-database.md) -- modeller, sorgular ve model belgeleri
 13. [Çeviri ve sağdan sola metin](13-i18n.md) -- `tr`, kataloglar, metni bidi açısından güvenli biçimde çizmek
 
+[Widget vitrini](widgets/README.md), paylaşılan her widget için bir sayfa içerir: bir resim, işaretleme, aynısı
+Python'da, özellikleri ve tuşları.
+
 ## Navigator: dosya yöneticisi
 
 14. [Navigator'ın içi](14-navigator-app.md) -- uygulama, paneller, komutlar, ayarlar, dosya işlemleri, sürücüler
 15. [Eklenti yazmak](15-plugins.md) -- `plugin.toml` dosyasından kayıtlı bir komuta kadar bir eklenti
 16. [Test](16-testing.md) -- bir uygulamayı ekransız (headless) çalıştırmak ve üzerinde doğrulama yapmak
+17. [Düzenleyiciyi ve görüntüleyiciyi genişletmek](17-editor-extensions.md) -- düzenleyici uzantıları ve işaretleri,
+    düzenleyici üzerindeki komutlar, metnin yanındaki bölmeler, F3 gibi görüntülemek

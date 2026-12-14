@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Panduan pemrograman
 
 Setiap panduan sedikit prosanya dan banyak kodenya. Bacalah secara berurutan pada kali pertama: setiap panduan
@@ -25,8 +25,13 @@ dibangun di atas panduan-panduan sebelumnya. Nama-nama ditautkan ke [referensi p
 12. [Basis data](12-database.md) -- model, kueri dan dokumen model
 13. [Terjemahan dan teks kanan ke kiri](13-i18n.md) -- `tr`, katalog, menggambar teks dengan cara yang aman untuk bidi
 
+[Galeri widget](widgets/README.md) memiliki satu halaman untuk setiap widget bersama: sebuah gambar, markup-nya, hal
+yang sama dalam Python, properti dan tombolnya.
+
 ## Navigator: pengelola berkas
 
 14. [Di dalam Navigator](14-navigator-app.md) -- aplikasi, panel, perintah, pengaturan, operasi berkas, drive
 15. [Menulis plugin](15-plugins.md) -- sebuah plugin dari `plugin.toml` sampai perintah yang terdaftar
 16. [Pengujian](16-testing.md) -- menjalankan aplikasi secara headless dan memeriksanya dengan assert
+17. [Memperluas editor dan penampil](17-editor-extensions.md) -- ekstensi editor dan tandanya, perintah pada editor,
+    panel di samping teks, merender seperti F3

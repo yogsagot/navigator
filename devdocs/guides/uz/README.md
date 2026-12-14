@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Dasturlash qoʻllanmalari
 
 Har bir qoʻllanmada matn kam, kod koʻp. Birinchi marta ularni tartib bilan oʻqing: har biri oldingilariga tayanadi.
@@ -27,8 +27,13 @@ Nomlar [kutubxona maʼlumotnomasi](../../reference/README.md)ga olib boradi.
 13. [Tarjima va oʻngdan chapga yoziladigan matn](13-i18n.md) -- `tr`, kataloglar, matnni bidi uchun xavfsiz
     chizish
 
+[Vidjetlar vitrinasi](widgets/README.md) da har bir umumiy vidjet uchun sahifa bor: rasm, belgilash, Python dagi
+xuddi shu narsa, uning xususiyatlari va tugmalari.
+
 ## Navigator: fayl menejeri
 
 14. [Navigator ichidan](14-navigator-app.md) -- ilova, panellar, buyruqlar, sozlamalar, fayl amallari, disklar
 15. [Plagin yozish](15-plugins.md) -- `plugin.toml` dan roʻyxatdan oʻtkazilgan buyruqqacha plagin
 16. [Testlash](16-testing.md) -- ilovani ekransiz (headless) ishga tushirish va unda tekshirishlar
+17. [Muharrir va koʻruvchini kengaytirish](17-editor-extensions.md) -- muharrir kengaytmalari va ularning belgilari,
+    muharrirdagi buyruqlar, matn yonidagi panellar, F3 kabi tasvirlash

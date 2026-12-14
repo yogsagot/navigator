@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programmēšanas ceļveži
 
 Katrā ceļvedī ir maz prozas un daudz koda. Pirmoreiz lasiet tos pēc kārtas: katrs balstās uz iepriekšējiem.
@@ -24,8 +24,13 @@ Nosaukumi ved uz [bibliotēkas rokasgrāmatu](../../reference/README.md).
 12. [Datubāze](12-database.md) -- modeļi, vaicājumi un modeļu dokumenti
 13. [Tulkojums un teksts no labās uz kreiso](13-i18n.md) -- `tr`, katalogi, teksta zīmēšana bidi drošā veidā
 
+[Logrīku vitrīnā](widgets/README.md) ir lapa katram kopīgajam logrīkam: attēls, iezīmēšana, tas pats
+Python kodā, tā īpašības un taustiņi.
+
 ## Navigator: failu pārvaldnieks
 
 14. [Navigator no iekšpuses](14-navigator-app.md) -- lietotne, paneļi, komandas, iestatījumi, failu operācijas, diski
 15. [Spraudņa rakstīšana](15-plugins.md) -- spraudnis no `plugin.toml` līdz reģistrētai komandai
 16. [Testēšana](16-testing.md) -- lietotnes palaišana bez ekrāna un pārbaudes tajā
+17. [Redaktora un skatītāja paplašināšana](17-editor-extensions.md) -- redaktora paplašinājumi un to atzīmes, komandas
+    redaktorā, rūtis blakus tekstam, attēlošana tāpat kā F3

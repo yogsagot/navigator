@@ -25,7 +25,27 @@ A translator writes links as English does (`03-widgets.md#focus`);
 translated page, as `tools/help_anchors.py` does for Help.  Links into the
 library reference, which is English only, are left alone.
 
+The widget showroom, `widgets/`, is translated the same way into
+`devdocs/guides/CODE/widgets/`; its pictures are English's, and `sync` points
+a translated page's picture links at them (`../../en/widgets/shots/NAME.svg`).
+
 ## Functions
+
+### `pages()`
+
+```python
+def pages(folder: Path) -> list[Path]
+```
+
+The Markdown pages under *folder*, the widget showroom's included, in order.
+
+### `english_of()`
+
+```python
+def english_of(page: Path) -> Path
+```
+
+The English page the translated *page* follows (it need not exist).
 
 ### `languages()`
 
@@ -81,8 +101,17 @@ def status(code: str) -> dict[str, list[str]]
 def sync(page: Path) -> str | None
 ```
 
-*page*'s text with English's code blocks in place of its own, or None when
-the two do not have the same number of blocks.
+*page*'s text with English's code blocks in place of its own, and its
+pictures English's, or None when the two do not have the same number of blocks.
+
+### `pictures()`
+
+```python
+def pictures(page: Path, english: Path, text: str) -> str
+```
+
+*text* with each picture *page* has not beside it but *english* has (a
+showroom shot) linked where English's is.
 
 ### `stamp()`
 

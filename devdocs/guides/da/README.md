@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programmeringsguider
 
 Hver guide har lidt prosa og meget kode. Læs dem i rækkefølge første gang: hver bygger på de foregående.
@@ -24,8 +24,13 @@ Navnene linker til [biblioteksreferencen](../../reference/README.md).
 12. [Databasen](12-database.md) -- modeller, forespørgsler og modeldokumenter
 13. [Oversættelse og tekst fra højre mod venstre](13-i18n.md) -- `tr`, kataloger, at tegne tekst bidi-sikkert
 
+[Widgetshowroommet](widgets/README.md) har en side for hver delt widget: et billede, markuppen, det samme i
+Python, dens egenskaber og taster.
+
 ## Navigator: filhåndteringen
 
 14. [Navigator indefra](14-navigator-app.md) -- programmet, paneler, kommandoer, indstillinger, filoperationer, drev
 15. [At skrive et plugin](15-plugins.md) -- et plugin fra `plugin.toml` til en registreret kommando
 16. [Test](16-testing.md) -- at køre et program headless og kontrollere det
+17. [At udvide editoren og fremviseren](17-editor-extensions.md) -- editorudvidelser og deres markeringer, kommandoer
+    i editoren, ruder ved siden af teksten, gengivelse som F3 gør det

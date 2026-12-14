@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programmeerhandleidingen
 
 Elke handleiding heeft weinig proza en veel code. Lees ze de eerste keer op volgorde: elke bouwt voort op de vorige.
@@ -25,9 +25,14 @@ Namen verwijzen naar de [bibliotheekreferentie](../../reference/README.md).
 12. [De database](12-database.md) -- modellen, query's en modeldocumenten
 13. [Vertaling en tekst van rechts naar links](13-i18n.md) -- `tr`, catalogi, tekst bidi-veilig tekenen
 
+De [widgetshowroom](widgets/README.md) heeft een pagina voor elke gedeelde widget: een afbeelding, de opmaak,
+hetzelfde in Python, zijn eigenschappen en toetsen.
+
 ## Navigator: de bestandsbeheerder
 
 14. [Navigator van binnen](14-navigator-app.md) -- de applicatie, panelen, opdrachten, instellingen,
     bestandsbewerkingen, stations
 15. [Een plugin schrijven](15-plugins.md) -- een plugin van `plugin.toml` tot een geregistreerde opdracht
 16. [Testen](16-testing.md) -- een applicatie headless (zonder scherm) uitvoeren en er beweringen over controleren
+17. [De editor en de viewer uitbreiden](17-editor-extensions.md) -- editorextensies en hun markeringen, opdrachten
+    op de editor, deelvensters naast de tekst, weergeven zoals F3 doet

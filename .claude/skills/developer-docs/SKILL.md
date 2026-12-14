@@ -56,11 +56,11 @@ stating (blocks, runs on a thread, raises) gets its sentence.
 ## The widget showroom -- `devdocs/guides/en/widgets/` (2026-12-14)
 
 - One page per shared widget (navml and navkit; Navigator's own left out), indexed by category in its
-  `README.md`, linked from the guides' index and `devdocs/README.md`. **English only for now**: the site builds them
-  once under `dev/guides/en/widgets/` (`widget_pages()` in `build.py`, ordered by the index's links) and every
-  language's tree shows *Widget showroom* after its guides, linking there; a link from a translated guide into
-  `guides/CODE/widgets/` that does not exist yet goes to English's (`rewrite`). A later translation goes to
-  `guides/CODE/widgets/` (`tools/guides.py` does not look into subdirectories yet).
+  `README.md`, linked from the guides' index and `devdocs/README.md`. Translated like the guides into
+  `guides/CODE/widgets/` (`tools/guides.py` walks it: `pages()`, `english_of()`; `stamp CODE widgets/NAME.md`);
+  a translation's pictures are English's, and `sync` repoints `shots/NAME.svg` to `../../en/widgets/shots/`.
+  The site builds every language's showroom (`widget_pages(language)`, in English's index order, English standing
+  in), the guides' last row in its tree.
 - Every page has the same headings: the picture `![...](shots/NAME.svg)`, *In markup* (an `nml` document,
   usually a small `Dialog` holding the widget), *In Python* (the block marked `<!-- shot: WxH -->` defining
   `example()`), *Properties*, *Events and keys*/*Keys* where it has some, *See also*.

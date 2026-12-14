@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Ghiduri de programare
 
 Fiecare ghid are puțină proză și mult cod. Prima dată citiți-le în ordine: fiecare se sprijină pe cele dinainte.
@@ -26,9 +26,14 @@ Numele duc la [referința bibliotecii](../../reference/README.md).
 12. [Baza de date](12-database.md) -- modele, interogări și documente de model
 13. [Traducere și text de la dreapta la stânga](13-i18n.md) -- `tr`, cataloage, desenarea textului sigură pentru bidi
 
+[Galeria de widgeturi](widgets/README.md) are câte o pagină pentru fiecare widget comun: o imagine, marcajul, același
+lucru în Python, proprietățile și tastele sale.
+
 ## Navigator: managerul de fișiere
 
 14. [Navigator pe dinăuntru](14-navigator-app.md) -- aplicația, panourile, comenzile, setările, operațiile cu
     fișiere, unitățile
 15. [Scrierea unui plugin](15-plugins.md) -- un plugin de la `plugin.toml` până la o comandă înregistrată
 16. [Testare](16-testing.md) -- rularea unei aplicații fără ecran (headless) și verificările asupra ei
+17. [Extensii pentru editor și vizualizator](17-editor-extensions.md) -- extensiile editorului și marcajele lor,
+    comenzi asupra editorului, panouri lângă text, redarea așa cum o face F3

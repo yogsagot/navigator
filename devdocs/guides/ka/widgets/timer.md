@@ -1,0 +1,88 @@
+<!-- source: 2693d2f09389 -->
+# Timer
+
+უხილავი ვიჯეტი, რომელიც ყოველ `interval` მილიწამში `TimerEvent`-ს აგზავნის, რათა ის, რაშიც ტაიმერი დგას, მას `on_timer`-ით დაამუშავებდეს. ის არაფერს ხატავს და ადგილს არ იკავებს: ჩასვით ხეში და ის მანამ ითვლის, სანამ მიმაგრებულია.
+
+![დიალოგური ფანჯარა, რომელიც ამბობს, რომ 10 წამში დაიხურება; მის ტექსტს ტაიმერი ანახლებს](../../en/widgets/shots/timer.svg)
+
+## მარკირებაში
+
+```nml
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.timer import Timer
+
+#: Says it is closing, and counts down to it.
+ClosingSoon(Dialog):
+    modal_width: 36
+    modal_height: 8
+    title: "Update"
+    buttons: "ok"
+
+    #: Seconds before it goes.
+    property left: 10
+
+    StaticText:
+        y: 2
+        anchors:
+            left: 2
+            right: 2
+        align: "center"
+        text: "Closing in %d seconds" % root.left
+
+    Timer:
+        interval: 1000
+        on_timer: root.left = max(0, root.left - 1)
+```
+
+ტაიმერი თვისებას ცვლის, და მასზე მიბმული ტექსტი მას მიჰყვება. სტრიქონი `on_timer:` მარკირებაში არის ოპერატორი, რომელიც ყოველ ტიკზე სრულდება; თუ ამის ნაცვლად მეთოდის დასახელება გსურთ, ტაიმერს მიეცით `id` და ხელით დაწერილ ნახევარში დაწერეთ `on_<id>_timer`.
+
+## Python-ში
+
+<!-- shot: 42x10 -->
+```python
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.timer import Timer
+
+
+class ClosingSoon(Dialog):
+    def __init__(self, seconds: int = 10, **kwargs):
+        super().__init__(title="Update", buttons="ok", modal_width=36, modal_height=8, **kwargs)
+        self.left = seconds
+        self.line = StaticText(parent=self, x=2, y=2, width=32, align="center")
+        self.timer = Timer(parent=self)
+        self.show()
+
+    def show(self) -> None:
+        self.line.text = f"Closing in {self.left} seconds"
+
+    async def on_timer(self, event) -> bool:
+        self.left = max(0, self.left - 1)
+        self.show()
+        return True
+
+
+def example() -> ClosingSoon:
+    return ClosingSoon()
+```
+
+`TimerEvent` ტაიმერიდან გარეთ მიდის, როგორც ნებისმიერი გაგზავნილი მოვლენა, ასე რომ, მას იღებს უახლოესი ვიჯეტი, რომელსაც `on_timer` აქვს; დააბრუნეთ `True`, რათა თქვათ, რომ ის დამუშავებულია. ტიკი მოვლენების რიგით მიეწოდება, ამიტომ დამმუშავებელი პაკეტში სრულდება, როგორც ღილაკის დაჭერისა, და ის, რასაც ის ცვლის, შემდეგ კადრში იხატება.
+
+## თვისებები
+
+| თვისება | ნაგულისხმევი | რა არის |
+|---|---|---|
+| `interval` | `1000` | მილიწამები მოვლენებს შორის. `0` ან ნაკლები მას აჩერებს; ცვლილება ათვლას თავიდან იწყებს. |
+
+| მოვლენა | დამმუშავებელი | რას ატარებს |
+|---|---|---|
+| `TimerEvent` | `on_timer` | არაფერს. |
+
+ის მხოლოდ მიმაგრებულ მდგომარეობაში ითვლის: იმ მომენტიდან, როცა ცოცხალ ხეს უერთდება, ან, თუ ხე მანამდე იყო მიმაგრებული, აპლიკაციის გაშვებიდან — მოხსნამდე. უკან დაბრუნება ათვლას ახლიდან იწყებს. მისი საათი აპლიკაციის `call_every`-ა; განმეორებისთვის, რომელსაც ვიჯეტი არ სჭირდება, ის პირდაპირ გამოიყენეთ.
+
+## იხილეთ აგრეთვე
+
+- [`Timer` ბიბლიოთეკის ცნობარში](../../../reference/navml/widgets/timer/timer.md#timer)
+- [Spinner](spinner.md), რომელიც იმავე საათზე ბრუნავს
+- [მოვლენები, ბრძანებები და ღილაკები](../05-events-commands-keys.md) — როგორ მოგზაურობს გაგზავნილი მოვლენა

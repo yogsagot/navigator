@@ -34,7 +34,7 @@ import guides  # noqa: E402
 DEVDOCS = ROOT / "devdocs"
 WIDGETS = sorted((guides.ENGLISH / "widgets").glob("*.md"))
 GUIDES = [*sorted(guides.ENGLISH.glob("*.md")), *WIDGETS]
-TRANSLATED = sorted(page for code in guides.languages() for page in (guides.GUIDES / code).glob("*.md"))
+TRANSLATED = [page for code in guides.languages() for page in guides.pages(guides.GUIDES / code)]
 PAGES = [DEVDOCS / "README.md", *GUIDES, *TRANSLATED]
 
 _FENCE = re.compile(r"^(<!-- test -->\n)?```(\w*)[^\n]*\n(.*?)^```", re.M | re.S)
@@ -91,7 +91,7 @@ def test_marked_blocks_run(page, tmp_path, monkeypatch):
             exec(compile(textwrap.dedent(code), f"{page.name}:{line}", "exec", dont_inherit=True), module.__dict__)
 
 
-@pytest.mark.parametrize("page", PAGES, ids=lambda p: f"{p.parent.name}/{p.name}")
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.relative_to(DEVDOCS).as_posix())
 def test_links_land(page):
     text = page.read_text(encoding="utf-8")
     text = re.sub(r"^```.*?^```", "", text, flags=re.M | re.S)
@@ -102,9 +102,9 @@ def test_links_land(page):
             continue
         path, _, anchor = href.partition("#")
         target = (page.parent / path).resolve() if path else page
-        if (not target.exists() and page in TRANSLATED and target.parent == page.parent.resolve()
-                and (guides.ENGLISH / target.name).is_file()):
-            target = guides.ENGLISH / target.name  # not translated yet: English stands in, as on the site
+        if (not target.exists() and page in TRANSLATED and target.suffix == ".md"
+                and guides.english_of(target).is_file()):
+            target = guides.english_of(target)  # not translated yet: English stands in, as on the site
             anchor = ""  # an English anchor into it is then English's, which the English page's test checks
         if not target.exists():
             broken.append(href)
@@ -113,9 +113,9 @@ def test_links_land(page):
     assert not broken, f"{page.name}: links leading nowhere: {broken}"
 
 
-@pytest.mark.parametrize("page", TRANSLATED, ids=lambda p: f"{p.parent.name}/{p.name}")
+@pytest.mark.parametrize("page", TRANSLATED, ids=lambda p: p.relative_to(guides.GUIDES).as_posix())
 def test_a_translation_follows_its_english_page(page):
-    english = guides.ENGLISH / page.name
+    english = guides.english_of(page)
     assert english.is_file(), f"{page}: no English page of that name"
     text = page.read_text(encoding="utf-8")
     assert guides.recorded(page), f"{page}: no <!-- source: HASH --> first line (tools/guides.py stamp)"

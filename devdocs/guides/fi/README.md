@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Ohjelmointioppaat
 
 Jokaisessa oppaassa on vähän proosaa ja paljon koodia. Lue ne ensimmäisellä kerralla järjestyksessä: kukin
@@ -27,9 +27,14 @@ rakentuu edellisten varaan. Nimet ovat linkkejä [kirjastoviitteeseen](../../ref
 13. [Käännökset ja oikealta vasemmalle kirjoitettu teksti](13-i18n.md) -- `tr`, käännösluettelot, tekstin
     piirtäminen bidi-turvallisesti
 
+[Widgetesittelyssä](widgets/README.md) on sivu jokaiselle yhteiselle widgetille: kuva, merkintä, sama Pythonilla,
+sen ominaisuudet ja näppäimet.
+
 ## Navigator: tiedostonhallinta
 
 14. [Navigator sisältä päin](14-navigator-app.md) -- sovellus, paneelit, komennot, asetukset, tiedostotoiminnot,
     asemat
 15. [Laajennuksen kirjoittaminen](15-plugins.md) -- laajennus `plugin.toml`-tiedostosta rekisteröityyn komentoon
 16. [Testaus](16-testing.md) -- sovelluksen ajaminen ilman näyttöä ja väittämät sitä vastaan
+17. [Muokkaimen ja katselimen laajentaminen](17-editor-extensions.md) -- muokkainlaajennukset ja niiden merkinnät,
+    komennot muokkaimessa, ruudut tekstin vieressä, piirtäminen kuten F3

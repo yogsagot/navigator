@@ -563,9 +563,10 @@ def guide_pages(language: Language) -> list[Page]:
 _SHOWROOM_LINK = re.compile(r"^- \[[^]]+\]\(([\w-]+\.md)\)", re.M)
 
 
-def widget_pages() -> list[Page]:
-    """The widget showroom (``devdocs/guides/en/widgets/``), English only for now: its index, then the
-    widgets in the index's order."""
+def widget_pages(language: Language) -> list[Page]:
+    """The widget showroom (``devdocs/guides/CODE/widgets/``) in *language*: its
+    index, then the widgets in English's index's order, each translated or English
+    standing in, as :func:`guide_pages` has them."""
     directory = dev_guides.ENGLISH / "widgets"
     index = directory / "README.md"
     if not index.is_file():
@@ -574,9 +575,15 @@ def widget_pages() -> list[Page]:
     names += sorted(path.name for path in directory.glob("*.md") if path.name not in names)
     pages = []
     for file in names:
-        if (directory / file).is_file():
-            name = PurePosixPath("guides", "en", "widgets", file)
-            pages.append(Page(ENGLISH, name, directory / file, dev_out(name), dev=True))
+        source = directory / file
+        if not source.is_file():
+            continue
+        name = PurePosixPath("guides", language.code, "widgets", file)
+        own = dev_guides.GUIDES / language.code / "widgets" / file
+        translated = language.code != "en" and own.is_file()
+        pages.append(Page(language, name, own if translated else source, dev_out(name), dev=True,
+                          fallback=language.code != "en" and not translated,
+                          outdated=translated and dev_guides.recorded(own) != dev_guides.source_hash(source)))
     return pages
 
 
@@ -709,11 +716,6 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
         source = ((DEVDOCS / page.name).parent / path).resolve()
         if source.is_relative_to(DEVDOCS) and source.suffix == ".md":
             name = PurePosixPath(source.relative_to(DEVDOCS).as_posix())
-            if (len(name.parts) > 3 and name.parts[0] == "guides" and name.parts[1] != "en"
-                    and not (DEVDOCS / name).is_file()):
-                # A page under a guide's own directory (the widget showroom) that is not translated
-                # yet: it is built once, in English, and every language links to that one.
-                name = PurePosixPath("guides", "en", *name.parts[2:])
             if anchor and name.parts[0] == "guides" and name.parts[1] != "en":
                 anchor = guide_anchor(name, anchor)
             return quote(relative(dev_out(name), page.out)) + hash_ + anchor
@@ -736,8 +738,8 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
 def guide_anchor(name: PurePosixPath, anchor: str) -> str:
     """*anchor*, an English heading's, as the translated guide *name* has it in
     the same place -- or as it is, where the page is English's standing in."""
-    own = dev_guides.GUIDES / name.parent.name / name.name
-    english = dev_guides.ENGLISH / name.name
+    own = dev_guides.GUIDES / PurePosixPath(*name.parts[1:])
+    english = dev_guides.ENGLISH / PurePosixPath(*name.parts[2:])
     if not own.is_file() or not english.is_file():
         return anchor
     translated = dev_guides.headings(own)
@@ -1192,28 +1194,25 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
     if DEVDOCS.is_dir():
         shared = dev_pages()
         guides = {language.code: guide_pages(language) for language in languages}
-        widgets = widget_pages()
-        for page in [*shared, *widgets, *(page for pages_ in guides.values() for page in pages_)]:
+        showroom = {language.code: widget_pages(language) for language in languages}
+        for page in [*shared, *(page for pages_ in [*guides.values(), *showroom.values()] for page in pages_)]:
             render(page, assets)
         pages = {str(page.name): page for page in shared}
         kids = dev_children({name: page for name, page in pages.items() if name.startswith("reference/")})
         menu = {code: PurePosixPath(code) / "index.html" for code in by_language}
         for language in languages:
-            ordered = guides[language.code]
-            for i, page in enumerate(ordered):
-                alternates = {code: guides[code][i].out for code in guides}
-                write_page(out, page, language=language, tree=dev_tree_html(page, pages, ordered, kids, widgets),
-                           previous=ordered[i - 1] if i else None,
-                           following=ordered[i + 1] if i + 1 < len(ordered) else None,
-                           alternates=alternates, base_url=base_url, font=font)
-                written.append(page)
+            ordered, widgets = guides[language.code], showroom[language.code]
+            for run, every in ((ordered, guides), (widgets, showroom)):
+                for i, page in enumerate(run):
+                    alternates = {code: every[code][i].out for code in every}
+                    write_page(out, page, language=language,
+                               tree=dev_tree_html(page, pages, ordered, kids, widgets),
+                               previous=run[i - 1] if i else None,
+                               following=run[i + 1] if i + 1 < len(run) else None,
+                               alternates=alternates, base_url=base_url, font=font)
+                    written.append(page)
         english_guides = guides.get("en") or next(iter(guides.values()))
-        for i, page in enumerate(widgets):  # once, in English: no language translates them yet
-            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, english_guides, kids, widgets),
-                       previous=widgets[i - 1] if i else None,
-                       following=widgets[i + 1] if i + 1 < len(widgets) else None,
-                       alternates={}, base_url=base_url, menu=menu, font=font)
-            written.append(page)
+        widgets = showroom.get("en") or next(iter(showroom.values()))
         for i, page in enumerate(shared):
             section = page.name.parts[0] if len(page.name.parts) > 1 else ""
             previous = shared[i - 1] if i and (shared[i - 1].name.parts[0] == section) else None
@@ -1360,6 +1359,8 @@ def check(out: Path, pages: list[Page]) -> list[str]:
         links = _Links()
         links.feed(file.read_text(encoding="utf-8"))
         parsed[file] = links
+    # Built with --no-themes, every menu still links the gallery, which the published site has.
+    themeless = not any(out.glob("*/themes/index.html"))
     for file, links in parsed.items():
         if file.name == "404.html":
             continue
@@ -1374,6 +1375,8 @@ def check(out: Path, pages: list[Page]) -> list[str]:
             if path.endswith("/") or target.is_dir():
                 target = target / "index.html"
             if not target.is_file():
+                if themeless and target.parent.name == "themes" and target.parent.parent.parent == out.resolve():
+                    continue
                 problems.append(f"{where}: {tag} {ref} leads nowhere")
                 continue
             if anchor and target.suffix == ".html":

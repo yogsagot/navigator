@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programmieranleitungen
 
 Jede Anleitung hat wenig Prosa und viel Code. Lesen Sie sie beim ersten Mal der Reihe nach: Jede baut auf den
@@ -25,9 +25,14 @@ vorherigen auf. Namen verweisen auf die [Bibliotheksreferenz](../../reference/RE
 12. [Die Datenbank](12-database.md) -- Modelle, Abfragen und Modelldokumente
 13. [Übersetzung und Text von rechts nach links](13-i18n.md) -- `tr`, Kataloge, Text bidi-sicher zeichnen
 
+Die [Widget-Vitrine](widgets/README.md) hat eine Seite für jedes gemeinsame Widget: ein Bild, das Markup, dasselbe in
+Python, seine Eigenschaften und Tasten.
+
 ## Navigator: der Dateimanager
 
 14. [Navigator von innen](14-navigator-app.md) -- die Anwendung, Panels, Befehle, Einstellungen, Dateioperationen,
     Laufwerke
 15. [Ein Plugin schreiben](15-plugins.md) -- ein Plugin von `plugin.toml` bis zum registrierten Befehl
 16. [Testen](16-testing.md) -- eine Anwendung headless (ohne Bildschirm) ausführen und Aussagen über sie prüfen
+17. [Editor und Betrachter erweitern](17-editor-extensions.md) -- Editor-Erweiterungen und ihre Markierungen, Befehle
+    im Editor, Bereiche neben dem Text, Darstellen wie F3

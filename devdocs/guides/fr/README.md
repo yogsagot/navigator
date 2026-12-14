@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Guides de programmation
 
 Chaque guide est court en prose et long en code. Lisez-les dans l'ordre la première fois : chacun s'appuie sur les
@@ -25,9 +25,14 @@ précédents. Les noms renvoient à la [référence de la bibliothèque](../../r
 12. [La base de données](12-database.md) -- modèles, requêtes et documents de modèle
 13. [Traduction et texte de droite à gauche](13-i18n.md) -- `tr`, catalogues, dessiner le texte sans casser le bidi
 
+La [vitrine des widgets](widgets/README.md) consacre une page à chaque widget partagé : une image, le balisage, la même
+chose en Python, ses propriétés et ses touches.
+
 ## Navigator : le gestionnaire de fichiers
 
 14. [Navigator de l'intérieur](14-navigator-app.md) -- l'application, les panneaux, les commandes, les réglages, les
     opérations sur les fichiers, les lecteurs
 15. [Écrire un plugin](15-plugins.md) -- un plugin, de `plugin.toml` à une commande enregistrée
 16. [Tests](16-testing.md) -- exécuter une application sans écran (headless) et vérifier son état
+17. [Étendre l'éditeur et la visionneuse](17-editor-extensions.md) -- les extensions de l'éditeur et leurs marques, les
+    commandes sur l'éditeur, les volets à côté du texte, le rendu comme le fait F3

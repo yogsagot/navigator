@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Przewodniki programisty
 
 Każdy przewodnik to niewiele prozy i dużo kodu. Za pierwszym razem warto czytać je po kolei: każdy opiera się na
@@ -26,9 +26,14 @@ poprzednich. Nazwy prowadzą do [dokumentacji biblioteki](../../reference/README
 12. [Baza danych](12-database.md) -- modele, zapytania i dokumenty modeli
 13. [Tłumaczenie i tekst od prawej do lewej](13-i18n.md) -- `tr`, katalogi, rysowanie tekstu bezpieczne dla bidi
 
+[Galeria widżetów](widgets/README.md) ma stronę dla każdego wspólnego widżetu: obraz, znaczniki, to samo w
+Pythonie, jego właściwości i klawisze.
+
 ## Navigator: menedżer plików
 
 14. [Navigator od środka](14-navigator-app.md) -- aplikacja, panele, polecenia, ustawienia, operacje na plikach,
     napędy
 15. [Pisanie wtyczki](15-plugins.md) -- wtyczka od `plugin.toml` do zarejestrowanego polecenia
 16. [Testowanie](16-testing.md) -- uruchamianie aplikacji bez ekranu (headless) i sprawdzanie jej
+17. [Rozszerzanie edytora i podglądu](17-editor-extensions.md) -- rozszerzenia edytora i ich oznaczenia, polecenia w
+    edytorze, obszary obok tekstu, renderowanie tak jak F3

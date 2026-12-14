@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Hướng dẫn lập trình
 
 Mỗi hướng dẫn ít lời giải thích và nhiều mã. Lần đầu hãy đọc theo thứ tự: mỗi hướng dẫn dựa trên các hướng dẫn trước
@@ -23,8 +23,13 @@ Mỗi hướng dẫn ít lời giải thích và nhiều mã. Lần đầu hãy 
 12. [Cơ sở dữ liệu](12-database.md) -- mô hình, truy vấn và tài liệu mô hình
 13. [Bản dịch và văn bản từ phải sang trái](13-i18n.md) -- `tr`, danh mục, vẽ văn bản an toàn với bidi
 
+[Phòng trưng bày widget](widgets/README.md) có một trang cho mỗi widget dùng chung: một hình ảnh, markup, điều
+tương tự trong Python, các thuộc tính và phím của nó.
+
 ## Navigator: trình quản lý tệp
 
 14. [Bên trong Navigator](14-navigator-app.md) -- ứng dụng, bảng, lệnh, cài đặt, thao tác tệp, ổ đĩa
 15. [Viết plugin](15-plugins.md) -- một plugin từ `plugin.toml` đến một lệnh đã đăng ký
 16. [Kiểm thử](16-testing.md) -- chạy ứng dụng không màn hình (headless) và khẳng định trên nó
+17. [Mở rộng trình soạn thảo và trình xem](17-editor-extensions.md) -- phần mở rộng của trình soạn thảo và các dấu
+    của chúng, lệnh trên trình soạn thảo, ngăn bên cạnh văn bản, hiển thị như F3

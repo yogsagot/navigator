@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Mga gabay sa programming
 
 Maikli sa paliwanag at mahaba sa code ang bawat gabay. Basahin ang mga ito nang sunud-sunod sa unang pagkakataon:
@@ -28,9 +28,14 @@ nakasalalay ang bawat isa sa mga nauna rito. Humahantong ang mga pangalan sa
 13. [Pagsasalin at tekstong kanan pakaliwa](13-i18n.md) -- `tr`, mga catalogue, pag-paint ng teksto sa paraang ligtas
     sa bidi
 
+May pahina ang [showroom ng mga widget](widgets/README.md) para sa bawat shared na widget: isang larawan, ang markup,
+ang katumbas nito sa Python, ang mga property at key nito.
+
 ## Navigator: ang file manager
 
 14. [Sa loob ng Navigator](14-navigator-app.md) -- ang application, mga panel, mga utos, mga setting, mga operasyon
     sa file, mga drive
 15. [Pagsulat ng plugin](15-plugins.md) -- isang plugin mula sa `plugin.toml` hanggang sa isang nakarehistrong utos
 16. [Pagte-test](16-testing.md) -- pagpapatakbo ng application nang headless (walang screen) at pag-assert dito
+17. [Pagpapalawak ng editor at viewer](17-editor-extensions.md) -- mga editor extension at ang mga mark nila, mga utos
+    sa editor, mga pane sa tabi ng teksto, pag-render gaya ng F3

@@ -400,11 +400,12 @@ has changed since marked `outdated`.
 ### `widget_pages()`
 
 ```python
-def widget_pages() -> list[Page]
+def widget_pages(language: Language) -> list[Page]
 ```
 
-The widget showroom (`devdocs/guides/en/widgets/`), English only for now: its index, then the
-widgets in the index's order.
+The widget showroom (`devdocs/guides/CODE/widgets/`) in *language*: its
+index, then the widgets in English's index's order, each translated or English
+standing in, as [`guide_pages()`](#guide_pages) has them.
 
 ### `parser()`
 

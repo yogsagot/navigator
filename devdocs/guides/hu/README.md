@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programozási útmutatók
 
 Minden útmutató kevés prózából és sok kódból áll. Először sorrendben olvassa őket: mindegyik az előzőkre épít.
@@ -25,9 +25,14 @@ A nevek a [könyvtári referenciára](../../reference/README.md) mutatnak.
 12. [Az adatbázis](12-database.md) -- modellek, lekérdezések és modelldokumentumok
 13. [Fordítás és jobbról balra írt szöveg](13-i18n.md) -- `tr`, katalógusok, szöveg rajzolása bidi-biztos módon
 
+A [widgetbemutató](widgets/README.md) minden közös widgetnek külön oldalt ad: egy képet, a jelölést, ugyanezt
+Pythonban, a tulajdonságait és a billentyűit.
+
 ## Navigator: a fájlkezelő
 
 14. [A Navigator belülről](14-navigator-app.md) -- az alkalmazás, a panelek, a parancsok, a beállítások, a
     fájlműveletek, a meghajtók
 15. [Bővítmény írása](15-plugins.md) -- egy bővítmény a `plugin.toml`-tól a regisztrált parancsig
 16. [Tesztelés](16-testing.md) -- alkalmazás futtatása képernyő nélkül (headless) és ellenőrzések rajta
+17. [A szerkesztő és a megjelenítő bővítése](17-editor-extensions.md) -- szerkesztő-kiterjesztések és jelöléseik, parancsok
+    a szerkesztőn, ablaktáblák a szöveg mellett, megjelenítés úgy, ahogy az F3 teszi

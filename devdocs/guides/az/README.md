@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Proqramlaşdırma bələdçiləri
 
 Hər bələdçidə izah az, kod isə çoxdur. İlk dəfə onları ardıcıllıqla oxuyun: hər biri əvvəlkilərə əsaslanır.
@@ -25,9 +25,14 @@ Adlar [kitabxana arayışına](../../reference/README.md) aparır.
 12. [Verilənlər bazası](12-database.md) -- modellər, sorğular və model sənədləri
 13. [Tərcümə və sağdan sola mətn](13-i18n.md) -- `tr`, kataloqlar, mətni bidi üçün təhlükəsiz şəkildə çəkmək
 
+[Vidcet vitrinində](widgets/README.md) hər ümumi vidcet üçün bir səhifə var: şəkil, nişanlama, Python-da eyni şey,
+onun xassələri və düymələri.
+
 ## Navigator: fayl meneceri
 
 14. [Navigator-un daxili quruluşu](14-navigator-app.md) -- tətbiq, panellər, əmrlər, parametrlər, fayl
     əməliyyatları, sürücülər
 15. [Plagin yazmaq](15-plugins.md) -- `plugin.toml`-dan qeydiyyatdan keçmiş əmrə qədər plagin
 16. [Testləşdirmə](16-testing.md) -- tətbiqi ekransız (headless) işə salmaq və onu yoxlamaq
+17. [Redaktoru və baxışı genişləndirmək](17-editor-extensions.md) -- redaktor genişləndirmələri və onların işarələri,
+    redaktor üzərində əmrlər, mətnin yanında panellər, F3 kimi göstərmək

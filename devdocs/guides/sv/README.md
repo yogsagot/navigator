@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programmeringsguider
 
 Varje guide har lite prosa och mycket kod. Läs dem i ordning första gången: var och en bygger på de föregående.
@@ -25,9 +25,14 @@ Namnen länkar till [biblioteksreferensen](../../reference/README.md).
 13. [Översättning och text från höger till vänster](13-i18n.md) -- `tr`, kataloger, att rita text så att bidi
     fungerar
 
+[Widgetutställningen](widgets/README.md) har en sida för varje gemensam widget: en bild, märkningen, samma sak i
+Python, dess egenskaper och tangenter.
+
 ## Navigator: filhanteraren
 
 14. [Inuti Navigator](14-navigator-app.md) -- programmet, paneler, kommandon, inställningar, filåtgärder, enheter
 15. [Skriva ett insticksprogram](15-plugins.md) -- ett insticksprogram från `plugin.toml` till ett registrerat
     kommando
 16. [Testning](16-testing.md) -- köra ett program utan skärm (headless) och kontrollera det
+17. [Utöka redigeraren och visaren](17-editor-extensions.md) -- redigerartillägg och deras markeringar, kommandon i
+    redigeraren, rutor bredvid texten, återgivning som F3 gör

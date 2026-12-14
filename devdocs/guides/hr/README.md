@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programerski vodiči
 
 Svaki vodič ima malo proze i mnogo koda. Prvi ih put čitajte redom: svaki se nadovezuje na prethodne.
@@ -24,8 +24,13 @@ Nazivi vode u [referentni priručnik knjižnice](../../reference/README.md).
 12. [Baza podataka](12-database.md) -- modeli, upiti i dokumenti modela
 13. [Prijevod i tekst zdesna nalijevo](13-i18n.md) -- `tr`, katalozi, iscrtavanje teksta sigurno za bidi
 
+[Izložba widgeta](widgets/README.md) ima stranicu za svaki zajednički widget: sliku, označavanje, isto u Pythonu, njegova
+svojstva i tipke.
+
 ## Navigator: upravitelj datoteka
 
 14. [Unutar Navigatora](14-navigator-app.md) -- aplikacija, ploče, naredbe, postavke, operacije nad datotekama, pogoni
 15. [Pisanje dodatka](15-plugins.md) -- dodatak od `plugin.toml` do registrirane naredbe
 16. [Testiranje](16-testing.md) -- pokretanje aplikacije bez zaslona i provjere nad njom
+17. [Proširivanje uređivača i preglednika](17-editor-extensions.md) -- proširenja uređivača i njihove oznake, naredbe
+    na uređivaču, okna pokraj teksta, prikazivanje kao u F3

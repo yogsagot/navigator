@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programavimo vadovai
 
 Kiekviename vadove mažai prozos ir daug kodo. Pirmą kartą skaitykite juos iš eilės: kiekvienas remiasi ankstesniais.
@@ -26,9 +26,14 @@ Pavadinimai veda į [bibliotekos žinyną](../../reference/README.md).
 13. [Vertimas ir tekstas iš dešinės į kairę](13-i18n.md) -- `tr`, katalogai, saugus teksto piešimas dvikrypčiam
     tekstui
 
+[Valdiklių vitrinoje](widgets/README.md) kiekvienas bendras valdiklis turi savo puslapį: paveikslėlį, žymėjimą, tą patį
+Python kalba, jo savybes ir klavišus.
+
 ## Navigator: failų tvarkytuvė
 
 14. [Navigator iš vidaus](14-navigator-app.md) -- programa, skydeliai, komandos, nustatymai, failų operacijos,
     diskai
 15. [Papildinio rašymas](15-plugins.md) -- papildinys nuo `plugin.toml` iki užregistruotos komandos
 16. [Testavimas](16-testing.md) -- programos paleidimas be ekrano ir jos tikrinimas
+17. [Redaktoriaus ir peržiūros programos plėtimas](17-editor-extensions.md) -- redaktoriaus plėtiniai ir jų žymės,
+    komandos redaktoriuje, polangiai šalia teksto, atvaizdavimas taip, kaip tai daro F3

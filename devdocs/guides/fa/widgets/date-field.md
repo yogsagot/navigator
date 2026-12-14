@@ -1,0 +1,80 @@
+<!-- source: 9a294b3f4fbf -->
+# DateField
+
+یک عنوان، خطی که یک تاریخ را نگه می‌دارد و دکمهٔ `▐↓▌` که تقویمی برای برگزیدن تاریخ باز می‌کند: یک
+[Field](field.md) که دکمهٔ تاریخچه‌اش یک [DateButton](date-button.md) است. خط یک
+[MaskedLine](masked-line.md) است با رقم‌هایی در جاهایی که `date_format` به آن‌ها می‌دهد.
+
+![یک فیلد تاریخ با مقدار 15-03-2026 در یک کادر گفتگو](../../en/widgets/shots/date-field.svg)
+
+## در نشانه‌گذاری
+
+```nml
+from navml.widgets.dialog.date_field import DateField
+from navml.widgets.dialog.dialog import Dialog
+
+#: Ask when a task is due.
+DueDialog(Dialog):
+    modal_width: 40
+    modal_height: 8
+    title: "Due date"
+
+    DateField:
+        id: due
+        x: 2
+        y: 2
+        width: 26
+        height: 1
+        label_text: "~D~ue on"
+        label_width: 10
+        date_format: "%d-%m-%Y"
+```
+
+برخلاف یک [Field](field.md)، یک `DateField` ارتفاع خودش را ندارد: `height: 1` را بنویسید. `value` متن خط است، به
+نگارش `date_format`. آن را از Python مقداردهی کنید (`dialog.due.value = "15-03-2026"`) و به همان شکل بازخوانی
+کنید؛ `datetime.datetime.strptime(value, format)` آن را به تاریخ تبدیل می‌کند.
+
+## در Python
+
+<!-- shot: 44x10 -->
+```python
+from navml.widgets.dialog.date_field import DateField
+from navml.widgets.dialog.dialog import Dialog
+
+
+def example() -> Dialog:
+    dialog = Dialog(title="Due date", modal_width=40, modal_height=8)
+    due = DateField(parent=dialog, x=2, y=2, width=26, height=1, label_text="~D~ue on", label_width=10,
+                    date_format="%d-%m-%Y")
+    due.value = "15-03-2026"    # an alias of the line's value: set once the field is built
+    return dialog
+```
+
+## ویژگی‌ها
+
+| ویژگی | پیش‌فرض | چیست |
+|---|---|---|
+| `label_text` | `""` | عنوان، با یک بخش `~A~`. |
+| `label_width` | `12` | چند ستون عنوان پیش از آغاز خط می‌گیرد. |
+| `date_format` | `"%d-%m-%Y"` | اینکه خط یک تاریخ را چگونه می‌نویسد، با دستورهای `strftime`. |
+| `value` | `""` | متن درون خط (نام مستعار `value` در `MaskedLine` آن). |
+
+فرزندانش شناسه دارند: `caption` ([Label](label.md))، `entry` ([MaskedLine](masked-line.md)) و `picker`
+([DateButton](date-button.md)).
+
+## کلیدها
+
+| کلید | کار آن |
+|---|---|
+| رقم‌ها | روی جاهایی که قالب به آن‌ها می‌دهد تایپ می‌شوند |
+| Up، Down | تاریخ را به اندازهٔ جایگاه زیر مکان‌نمای متن (caret) جلو یا عقب می‌برند: یک روز یا ده روز، یک ماه یا ده ماه، یک سال تا هزار سال |
+| Alt+Down | تقویم را باز می‌کند |
+| Alt+حرف | حرف برجستهٔ عنوان، خط را فوکوس می‌دهد |
+
+گام‌ها مانند تقویم سرریز می‌شوند: `31-10-2026` به‌اضافهٔ یک روز می‌شود `01-11-2026`.
+
+## همچنین ببینید
+
+- [`DateField` در مرجع کتابخانه](../../../reference/navml/widgets/dialog/date_field/date_field.md#datefield)
+- [DateButton](date-button.md)، [TimeField](time-field.md)، [MaskedField](masked-field.md)، [Field](field.md)
+- [کادرهای گفتگو و کنترل‌ها](../09-dialogs-and-controls.md)

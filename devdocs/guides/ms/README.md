@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Panduan pengaturcaraan
 
 Setiap panduan ringkas pada prosanya dan panjang pada kodnya. Bacalah mengikut urutan pada kali pertama: setiap satu
@@ -26,8 +26,13 @@ dibina di atas panduan sebelumnya. Nama-nama dipautkan ke [rujukan pustaka](../.
 13. [Terjemahan dan teks kanan-ke-kiri](13-i18n.md) -- `tr`, katalog, melukis teks dengan cara yang selamat untuk
     bidi
 
+[Galeri widget](widgets/README.md) mempunyai satu halaman untuk setiap widget kongsi: sebuah gambar, penandanya, yang
+sama dalam Python, sifat-sifat dan kekuncinya.
+
 ## Navigator: pengurus fail
 
 14. [Di dalam Navigator](14-navigator-app.md) -- aplikasi, panel, arahan, tetapan, operasi fail, pemacu
 15. [Menulis pemalam](15-plugins.md) -- pemalam daripada `plugin.toml` hingga arahan yang didaftarkan
 16. [Pengujian](16-testing.md) -- menjalankan aplikasi tanpa skrin (headless) dan membuat penegasan padanya
+17. [Memperluas editor dan pemapar](17-editor-extensions.md) -- sambungan editor dan tandanya, arahan pada editor,
+    anak tetingkap di sebelah teks, memaparkan seperti F3

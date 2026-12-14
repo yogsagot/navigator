@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programátorské príručky
 
 Každá príručka má málo prózy a veľa kódu. Prvýkrát ich čítajte po poradí: každá nadväzuje na predchádzajúce.
@@ -25,8 +25,13 @@ Názvy odkazujú do [referenčnej príručky knižnice](../../reference/README.m
 12. [Databáza](12-database.md) -- modely, dopyty a dokumenty modelov
 13. [Preklad a text sprava doľava](13-i18n.md) -- `tr`, katalógy, vykresľovanie textu bezpečné pre bidi
 
+[Prehliadka widgetov](widgets/README.md) má stránku pre každý spoločný widget: obrázok, značkovanie, to isté
+v Pythone, jeho vlastnosti a klávesy.
+
 ## Navigator: správca súborov
 
 14. [Navigator zvnútra](14-navigator-app.md) -- aplikácia, panely, príkazy, nastavenia, operácie so súbormi, jednotky
 15. [Písanie zásuvného modulu](15-plugins.md) -- zásuvný modul od `plugin.toml` po zaregistrovaný príkaz
 16. [Testovanie](16-testing.md) -- spustenie aplikácie bez obrazovky (headless) a overovanie jej stavu
+17. [Rozširovanie editora a prehliadača](17-editor-extensions.md) -- rozšírenia editora a ich značky, príkazy
+    v editore, podokná vedľa textu, vykresľovanie ako F3

@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Guías de programación
 
 Cada guía tiene poca prosa y mucho código. La primera vez, léalas en orden: cada una se apoya en las anteriores.
@@ -27,9 +27,14 @@ Los nombres enlazan con la [referencia de la biblioteca](../../reference/README.
 13. [Traducción y texto de derecha a izquierda](13-i18n.md) -- `tr`, los catálogos, pintar texto de forma segura
     para bidi
 
+El [escaparate de widgets](widgets/README.md) tiene una página para cada widget compartido: una imagen, el marcado,
+lo mismo en Python, sus propiedades y sus teclas.
+
 ## Navigator: el gestor de archivos
 
 14. [Por dentro de Navigator](14-navigator-app.md) -- la aplicación, los paneles, los comandos, los ajustes, las
     operaciones de archivos, las unidades
 15. [Escribir un complemento](15-plugins.md) -- un complemento desde `plugin.toml` hasta un comando registrado
 16. [Pruebas](16-testing.md) -- ejecutar una aplicación sin pantalla (headless) y comprobar su resultado
+17. [Ampliar el editor y el visor](17-editor-extensions.md) -- las extensiones del editor y sus marcas, los comandos
+    sobre el editor, los paneles junto al texto, renderizar como lo hace F3
