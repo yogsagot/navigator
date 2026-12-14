@@ -16,7 +16,8 @@ on:
       - "docs/**"
       - "devdocs/**"
       - "tools/website/**"
-      - "navigator/styles/themes/default.nss"
+      - "navigator/styles/themes/**"
+      - "tools/screenshot.py"
       - "navigator/lib/viewer/layout.py"
       - ".github/workflows/site.yml"
 

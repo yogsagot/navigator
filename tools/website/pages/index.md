@@ -10,6 +10,9 @@ and plugins for cloud storage, containers, git and much more.
 
 ![Navigator's desktop: two file panels, the About box over them, the command line and the key bar](/docs/screenshot.svg)
 
+The same desktop in each of the colour schemes Navigator ships, and more screens in each, are under
+[Themes](/en/themes/index.html).
+
 ## The manual
 
 The pages `F1` shows inside Navigator:

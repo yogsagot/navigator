@@ -16,6 +16,11 @@ The developer documentation under ``devdocs/`` is built beside it under
 translated in English, with a note), the library reference ``tools/apidoc.py``
 generates in English only (the ``developer-docs`` skill).
 
+``CODE/themes/`` is, in each language, a gallery of the shipped themes and a
+page for each, every screen painted at every build by ``tools/screenshot.py``
+in that theme and language (``theme_pages.py``, slow: hundreds of paints a
+language); ``--theme NAME`` builds only those named, ``--no-themes`` none.
+
 The colours are read from ``navigator/styles/themes/default.nss`` at every
 build (``assets/palette.css``), so the site follows the palette; the Markdown
 is the subset Help renders, with heading anchors made by Help's own ``slug``.
@@ -60,6 +65,8 @@ from navigator.lib.viewer.layout import slug  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "tools"))
 import guides as dev_guides  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import theme_pages  # noqa: E402
 from navigator.lib.help.pages import aliases as help_pages_aliases  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -114,6 +121,7 @@ class Language:
     library_reference: str = "Library reference"
     outdated: str = "The English page has changed since this page was translated; it may be out of date."
     source: str = "Source code"  # the key bar's F8: the page's Markdown on GitHub (the catalogues' "Source code")
+    themes: str = "Themes"  # the menu bar's: the theme gallery (theme_pages.py)
 
     @property
     def tag(self) -> str:
@@ -131,253 +139,253 @@ LANGUAGES = [
              "Fonts", "Sistēmas vienplatuma", "VGA 8x16",
              guides="Ceļveži", reference="Rokasgrāmata", developers="Izstrādātājiem",
              programming_guides="Programmēšanas ceļveži", library_reference="Bibliotēkas rokasgrāmata",
-             outdated="Angļu lapa ir mainījusies kopš šīs lapas tulkošanas; tā var būt novecojusi.", source="Pirmkods"),
+             outdated="Angļu lapa ir mainījusies kopš šīs lapas tulkošanas; tā var būt novecojusi.", source="Pirmkods", themes="Tēmas"),
     Language("ru", "Русский", False, "Содержание", "Установка", "Язык", "Справка", "Назад", "Далее",
              "Эта страница ещё не переведена; она показана на английском.",
              "Шрифт", "Системный моноширинный", "VGA 8x16",
              guides="Руководства", reference="Справочник", developers="Разработчикам",
              programming_guides="Руководства по программированию", library_reference="Справочник по библиотеке",
-             outdated="Английская страница изменилась после перевода этой страницы; перевод может быть устаревшим.", source="Исходный код"),
+             outdated="Английская страница изменилась после перевода этой страницы; перевод может быть устаревшим.", source="Исходный код", themes="Темы"),
     Language("he", "עברית", True, "תוכן", "התקנה", "שפה", "עזרה", "הקודם", "הבא",
              "דף זה עדיין לא תורגם; הוא מוצג באנגלית.",
              "גופן", "גופן המערכת ברוחב קבוע", "VGA 8x16",
-             guides="מדריכים", reference="תיעוד", developers="למפתחים", programming_guides="מדריכי תכנות", library_reference="תיעוד הספרייה", outdated="הדף באנגלית השתנה מאז שדף זה תורגם; ייתכן שהוא אינו מעודכן.", source="קוד מקור"),
+             guides="מדריכים", reference="תיעוד", developers="למפתחים", programming_guides="מדריכי תכנות", library_reference="תיעוד הספרייה", outdated="הדף באנגלית השתנה מאז שדף זה תורגם; ייתכן שהוא אינו מעודכן.", source="קוד מקור", themes="ערכות"),
     Language("ar", "العربية", True, "المحتويات", "التثبيت", "اللغة", "مساعدة", "السابق", "التالي",
              "لم تُترجم هذه الصفحة بعد؛ وهي معروضة بالإنجليزية.",
              "الخط", "خط النظام الثابت العرض", "VGA 8x16",
-             guides="الأدلة", reference="المرجع", developers="للمطورين", programming_guides="أدلة البرمجة", library_reference="مرجع المكتبة", outdated="تغيّرت الصفحة الإنجليزية بعد ترجمة هذه الصفحة؛ قد تكون الترجمة قديمة.", source="الشيفرة المصدرية"),
+             guides="الأدلة", reference="المرجع", developers="للمطورين", programming_guides="أدلة البرمجة", library_reference="مرجع المكتبة", outdated="تغيّرت الصفحة الإنجليزية بعد ترجمة هذه الصفحة؛ قد تكون الترجمة قديمة.", source="الشيفرة المصدرية", themes="السمات"),
     Language("ja", "日本語", False, "目次", "インストール", "言語", "ヘルプ", "前へ", "次へ",
              "このページはまだ翻訳されていないため、英語で表示しています。",
              "フォント", "システムの等幅フォント", "VGA 8x16",
-             guides="ガイド", reference="リファレンス", developers="開発者向け", programming_guides="プログラミングガイド", library_reference="ライブラリリファレンス", outdated="このページの翻訳後に英語版のページが変更されました。内容が古くなっている可能性があります。", source="ソースコード"),
+             guides="ガイド", reference="リファレンス", developers="開発者向け", programming_guides="プログラミングガイド", library_reference="ライブラリリファレンス", outdated="このページの翻訳後に英語版のページが変更されました。内容が古くなっている可能性があります。", source="ソースコード", themes="テーマ"),
     Language("zh", "中文", False, "目录", "安装", "语言", "帮助", "上一页", "下一页",
              "此页面尚未翻译，以英文显示。",
              "字体", "系统等宽字体", "VGA 8x16",
-             guides="指南", reference="参考", developers="开发者", programming_guides="编程指南", library_reference="库参考", outdated="本页翻译之后英文页面已有更改，内容可能已过时。", source="源代码"),
+             guides="指南", reference="参考", developers="开发者", programming_guides="编程指南", library_reference="库参考", outdated="本页翻译之后英文页面已有更改，内容可能已过时。", source="源代码", themes="主题"),
     Language("de", "Deutsch", False, "Inhalt", "Installation", "Sprache", "Hilfe", "Zurück", "Weiter",
              "Diese Seite ist noch nicht übersetzt; sie wird auf Englisch angezeigt.",
              "Schrift", "System-Festbreitenschrift", "VGA 8x16",
-             guides="Anleitungen", reference="Referenz", developers="Für Entwickler", programming_guides="Programmieranleitungen", library_reference="Bibliotheksreferenz", outdated="Die englische Seite wurde geändert, seit diese Seite übersetzt wurde; sie ist möglicherweise veraltet.", source="Quellcode"),
+             guides="Anleitungen", reference="Referenz", developers="Für Entwickler", programming_guides="Programmieranleitungen", library_reference="Bibliotheksreferenz", outdated="Die englische Seite wurde geändert, seit diese Seite übersetzt wurde; sie ist möglicherweise veraltet.", source="Quellcode", themes="Themen"),
     Language("fr", "Français", False, "Sommaire", "Installation", "Langue", "Aide", "Précédent", "Suivant",
              "Cette page n'est pas encore traduite ; elle est affichée en anglais.",
              "Police", "Police à chasse fixe du système", "VGA 8x16",
-             guides="Guides", reference="Référence", developers="Développeurs", programming_guides="Guides de programmation", library_reference="Référence de la bibliothèque", outdated="La page anglaise a changé depuis la traduction de cette page ; celle-ci est peut-être obsolète.", source="Code source"),
+             guides="Guides", reference="Référence", developers="Développeurs", programming_guides="Guides de programmation", library_reference="Référence de la bibliothèque", outdated="La page anglaise a changé depuis la traduction de cette page ; celle-ci est peut-être obsolète.", source="Code source", themes="Thèmes"),
     Language("es", "Español", False, "Contenido", "Instalación", "Idioma", "Ayuda", "Anterior", "Siguiente",
              "Esta página aún no está traducida; se muestra en inglés.",
              "Fuente", "Monoespaciada del sistema", "VGA 8x16",
-             guides="Guías", reference="Referencia", developers="Desarrolladores", programming_guides="Guías de programación", library_reference="Referencia de la biblioteca", outdated="La página en inglés ha cambiado desde que se tradujo esta página; puede estar desactualizada.", source="Código fuente"),
+             guides="Guías", reference="Referencia", developers="Desarrolladores", programming_guides="Guías de programación", library_reference="Referencia de la biblioteca", outdated="La página en inglés ha cambiado desde que se tradujo esta página; puede estar desactualizada.", source="Código fuente", themes="Temas"),
     Language("pt", "Português", False, "Conteúdo", "Instalação", "Idioma", "Ajuda", "Anterior", "Próxima",
              "Esta página ainda não foi traduzida; ela é exibida em inglês.",
              "Fonte", "Monoespaçada do sistema", "VGA 8x16",
-             guides="Guias", reference="Referência", developers="Desenvolvedores", programming_guides="Guias de programação", library_reference="Referência da biblioteca", outdated="A página em inglês mudou desde que esta página foi traduzida; ela pode estar desatualizada.", source="Código-fonte"),
+             guides="Guias", reference="Referência", developers="Desenvolvedores", programming_guides="Guias de programação", library_reference="Referência da biblioteca", outdated="A página em inglês mudou desde que esta página foi traduzida; ela pode estar desatualizada.", source="Código-fonte", themes="Temas"),
     Language("it", "Italiano", False, "Sommario", "Installazione", "Lingua", "Guida", "Precedente", "Successiva",
              "Questa pagina non è ancora stata tradotta; è mostrata in inglese.",
              "Carattere", "Monospaziato di sistema", "VGA 8x16",
-             guides="Guide", reference="Riferimento", developers="Sviluppatori", programming_guides="Guide alla programmazione", library_reference="Riferimento della libreria", outdated="La pagina inglese è cambiata da quando questa pagina è stata tradotta; potrebbe non essere aggiornata.", source="Codice sorgente"),
+             guides="Guide", reference="Riferimento", developers="Sviluppatori", programming_guides="Guide alla programmazione", library_reference="Riferimento della libreria", outdated="La pagina inglese è cambiata da quando questa pagina è stata tradotta; potrebbe non essere aggiornata.", source="Codice sorgente", themes="Temi"),
     Language("ko", "한국어", False, "목차", "설치", "언어", "도움말", "이전", "다음",
              "이 페이지는 아직 번역되지 않아 영어로 표시됩니다.",
              "글꼴", "시스템 고정폭 글꼴", "VGA 8x16",
-             guides="가이드", reference="레퍼런스", developers="개발자용", programming_guides="프로그래밍 가이드", library_reference="라이브러리 레퍼런스", outdated="이 페이지를 번역한 뒤 영어 페이지가 바뀌었습니다. 내용이 오래되었을 수 있습니다.", source="소스 코드"),
+             guides="가이드", reference="레퍼런스", developers="개발자용", programming_guides="프로그래밍 가이드", library_reference="라이브러리 레퍼런스", outdated="이 페이지를 번역한 뒤 영어 페이지가 바뀌었습니다. 내용이 오래되었을 수 있습니다.", source="소스 코드", themes="테마"),
     Language("zh_TW", "繁體中文", False, "目錄", "安裝", "語言", "說明", "上一頁", "下一頁",
              "此頁面尚未翻譯，以英文顯示。",
              "字型", "系統等寬字型", "VGA 8x16",
-             guides="指南", reference="參考", developers="開發人員", programming_guides="程式設計指南", library_reference="程式庫參考", outdated="本頁翻譯之後，英文頁面已有變更，內容可能已過時。", source="原始碼"),
+             guides="指南", reference="參考", developers="開發人員", programming_guides="程式設計指南", library_reference="程式庫參考", outdated="本頁翻譯之後，英文頁面已有變更，內容可能已過時。", source="原始碼", themes="主題"),
     Language("uk", "Українська", False, "Зміст", "Встановлення", "Мова", "Довідка", "Назад", "Далі",
              "Цю сторінку ще не перекладено; її показано англійською.",
              "Шрифт", "Системний моноширинний", "VGA 8x16",
-             guides="Посібники", reference="Довідник", developers="Розробникам", programming_guides="Посібники з програмування", library_reference="Довідник бібліотеки", outdated="Англійську сторінку змінено після перекладу цієї сторінки; переклад може бути застарілим.", source="Вихідний код"),
+             guides="Посібники", reference="Довідник", developers="Розробникам", programming_guides="Посібники з програмування", library_reference="Довідник бібліотеки", outdated="Англійську сторінку змінено після перекладу цієї сторінки; переклад може бути застарілим.", source="Вихідний код", themes="Теми"),
     Language("pl", "Polski", False, "Spis treści", "Instalacja", "Język", "Pomoc", "Poprzednia", "Następna",
              "Ta strona nie została jeszcze przetłumaczona; jest wyświetlana po angielsku.",
              "Czcionka", "Systemowa o stałej szerokości", "VGA 8x16",
-             guides="Przewodniki", reference="Dokumentacja", developers="Dla programistów", programming_guides="Przewodniki programisty", library_reference="Dokumentacja biblioteki", outdated="Strona angielska zmieniła się od czasu przetłumaczenia tej strony; tłumaczenie może być nieaktualne.", source="Kod źródłowy"),
+             guides="Przewodniki", reference="Dokumentacja", developers="Dla programistów", programming_guides="Przewodniki programisty", library_reference="Dokumentacja biblioteki", outdated="Strona angielska zmieniła się od czasu przetłumaczenia tej strony; tłumaczenie może być nieaktualne.", source="Kod źródłowy", themes="Motywy"),
     Language("tr", "Türkçe", False, "İçindekiler", "Kurulum", "Dil", "Yardım", "Önceki", "Sonraki",
              "Bu sayfa henüz çevrilmedi; İngilizce gösteriliyor.",
              "Yazı tipi", "Sistemin eş aralıklı yazı tipi", "VGA 8x16",
-             guides="Kılavuzlar", reference="Başvuru", developers="Geliştiriciler için", programming_guides="Programlama kılavuzları", library_reference="Kütüphane başvurusu", outdated="Bu sayfa çevrildikten sonra İngilizce sayfa değişti; çeviri güncel olmayabilir.", source="Kaynak kod"),
+             guides="Kılavuzlar", reference="Başvuru", developers="Geliştiriciler için", programming_guides="Programlama kılavuzları", library_reference="Kütüphane başvurusu", outdated="Bu sayfa çevrildikten sonra İngilizce sayfa değişti; çeviri güncel olmayabilir.", source="Kaynak kod", themes="Temalar"),
     Language("nl", "Nederlands", False, "Inhoud", "Installatie", "Taal", "Help", "Vorige", "Volgende",
              "Deze pagina is nog niet vertaald; ze wordt in het Engels getoond.",
              "Lettertype", "Vaste-breedtelettertype van het systeem", "VGA 8x16",
-             guides="Handleidingen", reference="Referentie", developers="Voor ontwikkelaars", programming_guides="Programmeerhandleidingen", library_reference="Bibliotheekreferentie", outdated="De Engelse pagina is gewijzigd sinds deze pagina werd vertaald; deze kan verouderd zijn.", source="Broncode"),
+             guides="Handleidingen", reference="Referentie", developers="Voor ontwikkelaars", programming_guides="Programmeerhandleidingen", library_reference="Bibliotheekreferentie", outdated="De Engelse pagina is gewijzigd sinds deze pagina werd vertaald; deze kan verouderd zijn.", source="Broncode", themes="Thema's"),
     Language("id", "Bahasa Indonesia", False, "Daftar isi", "Instalasi", "Bahasa", "Bantuan", "Sebelumnya", "Berikutnya",
              "Halaman ini belum diterjemahkan; ditampilkan dalam bahasa Inggris.",
              "Fon", "Fon monospasi sistem", "VGA 8x16",
-             guides="Panduan", reference="Referensi", developers="Untuk Pengembang", programming_guides="Panduan pemrograman", library_reference="Referensi pustaka", outdated="Halaman bahasa Inggris telah berubah sejak halaman ini diterjemahkan; isinya mungkin sudah usang.", source="Kode sumber"),
+             guides="Panduan", reference="Referensi", developers="Untuk Pengembang", programming_guides="Panduan pemrograman", library_reference="Referensi pustaka", outdated="Halaman bahasa Inggris telah berubah sejak halaman ini diterjemahkan; isinya mungkin sudah usang.", source="Kode sumber", themes="Tema"),
     Language("vi", "Tiếng Việt", False, "Mục lục", "Cài đặt", "Ngôn ngữ", "Trợ giúp", "Trước", "Tiếp",
              "Trang này chưa được dịch; nội dung được hiển thị bằng tiếng Anh.",
              "Phông chữ", "Phông chữ đơn cách của hệ thống", "VGA 8x16",
-             guides="Hướng dẫn", reference="Tham khảo", developers="Dành cho nhà phát triển", programming_guides="Hướng dẫn lập trình", library_reference="Tài liệu tham khảo thư viện", outdated="Trang tiếng Anh đã thay đổi kể từ khi trang này được dịch; nội dung có thể đã lỗi thời.", source="Mã nguồn"),
+             guides="Hướng dẫn", reference="Tham khảo", developers="Dành cho nhà phát triển", programming_guides="Hướng dẫn lập trình", library_reference="Tài liệu tham khảo thư viện", outdated="Trang tiếng Anh đã thay đổi kể từ khi trang này được dịch; nội dung có thể đã lỗi thời.", source="Mã nguồn", themes="Chủ đề"),
     Language("th", "ไทย", False, "สารบัญ", "การติดตั้ง", "ภาษา", "วิธีใช้", "ก่อนหน้า", "ถัดไป",
              "หน้านี้ยังไม่ได้แปล จึงแสดงเป็นภาษาอังกฤษ",
              "แบบอักษร", "แบบอักษรความกว้างคงที่ของระบบ", "VGA 8x16",
-             guides="คู่มือ", reference="อ้างอิง", developers="สำหรับนักพัฒนา", programming_guides="คู่มือการเขียนโปรแกรม", library_reference="เอกสารอ้างอิงไลบรารี", outdated="หน้าภาษาอังกฤษมีการเปลี่ยนแปลงหลังจากแปลหน้านี้ เนื้อหาอาจล้าสมัย", source="ซอร์สโค้ด"),
+             guides="คู่มือ", reference="อ้างอิง", developers="สำหรับนักพัฒนา", programming_guides="คู่มือการเขียนโปรแกรม", library_reference="เอกสารอ้างอิงไลบรารี", outdated="หน้าภาษาอังกฤษมีการเปลี่ยนแปลงหลังจากแปลหน้านี้ เนื้อหาอาจล้าสมัย", source="ซอร์สโค้ด", themes="ธีม"),
     Language("hi", "हिन्दी", False, "विषय-सूची", "इंस्टॉल", "भाषा", "सहायता", "पिछला", "अगला",
              "इस पृष्ठ का अभी अनुवाद नहीं हुआ है; यह अंग्रेज़ी में दिखाया गया है।",
              "फ़ॉन्ट", "सिस्टम का मोनोस्पेस फ़ॉन्ट", "VGA 8x16",
-             guides="गाइड", reference="संदर्भ", developers="डेवलपरों के लिए", programming_guides="प्रोग्रामिंग गाइड", library_reference="लाइब्रेरी संदर्भ", outdated="इस पृष्ठ के अनुवाद के बाद अंग्रेज़ी पृष्ठ बदल गया है; यह पुराना हो सकता है।", source="स्रोत कोड"),
+             guides="गाइड", reference="संदर्भ", developers="डेवलपरों के लिए", programming_guides="प्रोग्रामिंग गाइड", library_reference="लाइब्रेरी संदर्भ", outdated="इस पृष्ठ के अनुवाद के बाद अंग्रेज़ी पृष्ठ बदल गया है; यह पुराना हो सकता है।", source="स्रोत कोड", themes="थीम"),
     Language("bn", "বাংলা", False, "সূচিপত্র", "ইনস্টল", "ভাষা", "সাহায্য", "আগের", "পরের",
              "এই পাতাটি এখনও অনূদিত হয়নি; এটি ইংরেজিতে দেখানো হচ্ছে।",
              "ফন্ট", "সিস্টেমের মনোস্পেস ফন্ট", "VGA 8x16",
-             guides="গাইড", reference="রেফারেন্স", developers="ডেভেলপারদের জন্য", programming_guides="প্রোগ্রামিং গাইড", library_reference="লাইব্রেরি রেফারেন্স", outdated="এই পাতা অনুবাদের পর ইংরেজি পাতাটি বদলেছে; এই অনুবাদ পুরোনো হতে পারে।", source="সোর্স কোড"),
+             guides="গাইড", reference="রেফারেন্স", developers="ডেভেলপারদের জন্য", programming_guides="প্রোগ্রামিং গাইড", library_reference="লাইব্রেরি রেফারেন্স", outdated="এই পাতা অনুবাদের পর ইংরেজি পাতাটি বদলেছে; এই অনুবাদ পুরোনো হতে পারে।", source="সোর্স কোড", themes="থিম"),
     Language("fa", "فارسی", True, "فهرست", "نصب", "زبان", "راهنما", "قبلی", "بعدی",
              "این صفحه هنوز ترجمه نشده است؛ به انگلیسی نمایش داده می‌شود.",
              "قلم", "قلم هم‌عرض سیستم", "VGA 8x16",
-             guides="راهنماها", reference="مرجع", developers="برای توسعه‌دهندگان", programming_guides="راهنماهای برنامه‌نویسی", library_reference="مرجع کتابخانه", outdated="صفحهٔ انگلیسی پس از ترجمهٔ این صفحه تغییر کرده است؛ ممکن است این ترجمه قدیمی باشد.", source="کد منبع"),
+             guides="راهنماها", reference="مرجع", developers="برای توسعه‌دهندگان", programming_guides="راهنماهای برنامه‌نویسی", library_reference="مرجع کتابخانه", outdated="صفحهٔ انگلیسی پس از ترجمهٔ این صفحه تغییر کرده است؛ ممکن است این ترجمه قدیمی باشد.", source="کد منبع", themes="پوسته‌ها"),
     Language("ur", "اردو", True, "فہرست", "تنصیب", "زبان", "مدد", "پچھلا", "اگلا",
              "اس صفحے کا ابھی ترجمہ نہیں ہوا؛ یہ انگریزی میں دکھایا گیا ہے۔",
              "فونٹ", "سسٹم کا یکساں چوڑائی والا فونٹ", "VGA 8x16",
-             guides="گائیڈز", reference="حوالہ", developers="ڈویلپرز کے لیے", programming_guides="پروگرامنگ گائیڈز", library_reference="لائبریری حوالہ", outdated="اس صفحے کے ترجمے کے بعد انگریزی صفحہ بدل گیا ہے؛ ہو سکتا ہے یہ ترجمہ پرانا ہو۔", source="سورس کوڈ"),
+             guides="گائیڈز", reference="حوالہ", developers="ڈویلپرز کے لیے", programming_guides="پروگرامنگ گائیڈز", library_reference="لائبریری حوالہ", outdated="اس صفحے کے ترجمے کے بعد انگریزی صفحہ بدل گیا ہے؛ ہو سکتا ہے یہ ترجمہ پرانا ہو۔", source="سورس کوڈ", themes="تھیمز"),
     Language("cs", "Čeština", False, "Obsah", "Instalace", "Jazyk", "Nápověda", "Předchozí", "Další",
              "Tato stránka zatím není přeložena; zobrazuje se anglicky.",
              "Písmo", "Systémové neproporcionální písmo", "VGA 8x16",
-             guides="Příručky", reference="Reference", developers="Pro vývojáře", programming_guides="Programátorské příručky", library_reference="Referenční příručka knihovny", outdated="Anglická stránka se od překladu této stránky změnila; překlad může být zastaralý.", source="Zdrojový kód"),
+             guides="Příručky", reference="Reference", developers="Pro vývojáře", programming_guides="Programátorské příručky", library_reference="Referenční příručka knihovny", outdated="Anglická stránka se od překladu této stránky změnila; překlad může být zastaralý.", source="Zdrojový kód", themes="Motivy"),
     Language("sv", "Svenska", False, "Innehåll", "Installation", "Språk", "Hjälp", "Föregående", "Nästa",
              "Den här sidan är ännu inte översatt; den visas på engelska.",
              "Typsnitt", "Systemets typsnitt med fast bredd", "VGA 8x16",
-             guides="Guider", reference="Referens", developers="För utvecklare", programming_guides="Programmeringsguider", library_reference="Biblioteksreferens", outdated="Den engelska sidan har ändrats sedan den här sidan översattes; översättningen kan vara inaktuell.", source="Källkod"),
+             guides="Guider", reference="Referens", developers="För utvecklare", programming_guides="Programmeringsguider", library_reference="Biblioteksreferens", outdated="Den engelska sidan har ändrats sedan den här sidan översattes; översättningen kan vara inaktuell.", source="Källkod", themes="Teman"),
     Language("ro", "Română", False, "Cuprins", "Instalare", "Limbă", "Ajutor", "Anterioara", "Următoarea",
              "Această pagină nu a fost încă tradusă; este afișată în engleză.",
              "Font", "Fontul monospațiat al sistemului", "VGA 8x16",
-             guides="Ghiduri", reference="Referință", developers="Dezvoltatori", programming_guides="Ghiduri de programare", library_reference="Referința bibliotecii", outdated="Pagina în engleză s-a schimbat de când a fost tradusă această pagină; este posibil ca traducerea să fie învechită.", source="Cod sursă"),
+             guides="Ghiduri", reference="Referință", developers="Dezvoltatori", programming_guides="Ghiduri de programare", library_reference="Referința bibliotecii", outdated="Pagina în engleză s-a schimbat de când a fost tradusă această pagină; este posibil ca traducerea să fie învechită.", source="Cod sursă", themes="Teme"),
     Language("hu", "Magyar", False, "Tartalom", "Telepítés", "Nyelv", "Súgó", "Előző", "Következő",
              "Ez az oldal még nincs lefordítva, ezért angolul jelenik meg.",
              "Betűtípus", "A rendszer rögzített szélességű betűtípusa", "VGA 8x16",
-             guides="Útmutatók", reference="Referencia", developers="Fejlesztőknek", programming_guides="Programozási útmutatók", library_reference="Könyvtári referencia", outdated="Az angol oldal megváltozott, amióta ezt az oldalt lefordították; lehet, hogy elavult.", source="Forráskód"),
+             guides="Útmutatók", reference="Referencia", developers="Fejlesztőknek", programming_guides="Programozási útmutatók", library_reference="Könyvtári referencia", outdated="Az angol oldal megváltozott, amióta ezt az oldalt lefordították; lehet, hogy elavult.", source="Forráskód", themes="Témák"),
     Language("el", "Ελληνικά", False, "Περιεχόμενα", "Εγκατάσταση", "Γλώσσα", "Βοήθεια", "Προηγούμενη", "Επόμενη",
              "Αυτή η σελίδα δεν έχει μεταφραστεί ακόμη· εμφανίζεται στα αγγλικά.",
              "Γραμματοσειρά", "Η γραμματοσειρά σταθερού πλάτους του συστήματος", "VGA 8x16",
-             guides="Οδηγοί", reference="Αναφορά", developers="Για προγραμματιστές", programming_guides="Οδηγοί προγραμματισμού", library_reference="Αναφορά βιβλιοθήκης", outdated="Η αγγλική σελίδα έχει αλλάξει από τότε που μεταφράστηκε αυτή η σελίδα· η μετάφραση μπορεί να είναι παρωχημένη.", source="Πηγαίος κώδικας"),
+             guides="Οδηγοί", reference="Αναφορά", developers="Για προγραμματιστές", programming_guides="Οδηγοί προγραμματισμού", library_reference="Αναφορά βιβλιοθήκης", outdated="Η αγγλική σελίδα έχει αλλάξει από τότε που μεταφράστηκε αυτή η σελίδα· η μετάφραση μπορεί να είναι παρωχημένη.", source="Πηγαίος κώδικας", themes="Θέματα"),
     Language("da", "Dansk", False, "Indhold", "Installation", "Sprog", "Hjælp", "Forrige", "Næste",
              "Denne side er endnu ikke oversat; den vises på engelsk.",
              "Skrifttype", "Systemets skrifttype med fast bredde", "VGA 8x16",
-             guides="Guider", reference="Reference", developers="For udviklere", programming_guides="Programmeringsguider", library_reference="Biblioteksreference", outdated="Den engelske side er ændret, siden denne side blev oversat; oversættelsen kan være forældet.", source="Kildekode"),
+             guides="Guider", reference="Reference", developers="For udviklere", programming_guides="Programmeringsguider", library_reference="Biblioteksreference", outdated="Den engelske side er ændret, siden denne side blev oversat; oversættelsen kan være forældet.", source="Kildekode", themes="Temaer"),
     Language("fi", "Suomi", False, "Sisältö", "Asennus", "Kieli", "Ohje", "Edellinen", "Seuraava",
              "Tätä sivua ei ole vielä käännetty; se näytetään englanniksi.",
              "Kirjasin", "Järjestelmän tasalevyinen kirjasin", "VGA 8x16",
-             guides="Oppaat", reference="Viite", developers="Kehittäjille", programming_guides="Ohjelmointioppaat", library_reference="Kirjastoviite", outdated="Englanninkielinen sivu on muuttunut tämän sivun kääntämisen jälkeen; käännös voi olla vanhentunut.", source="Lähdekoodi"),
+             guides="Oppaat", reference="Viite", developers="Kehittäjille", programming_guides="Ohjelmointioppaat", library_reference="Kirjastoviite", outdated="Englanninkielinen sivu on muuttunut tämän sivun kääntämisen jälkeen; käännös voi olla vanhentunut.", source="Lähdekoodi", themes="Teemat"),
     Language("nb", "Norsk bokmål", False, "Innhold", "Installasjon", "Språk", "Hjelp", "Forrige", "Neste",
              "Denne siden er ikke oversatt ennå; den vises på engelsk.",
              "Skrifttype", "Systemets skrifttype med fast bredde", "VGA 8x16",
-             guides="Veiledninger", reference="Referanse", developers="For utviklere", programming_guides="Programmeringsveiledninger", library_reference="Bibliotekreferanse", outdated="Den engelske siden er endret siden denne siden ble oversatt; oversettelsen kan være utdatert.", source="Kildekode"),
+             guides="Veiledninger", reference="Referanse", developers="For utviklere", programming_guides="Programmeringsveiledninger", library_reference="Bibliotekreferanse", outdated="Den engelske siden er endret siden denne siden ble oversatt; oversettelsen kan være utdatert.", source="Kildekode", themes="Temaer"),
     Language("sk", "Slovenčina", False, "Obsah", "Inštalácia", "Jazyk", "Pomoc", "Predchádzajúca", "Nasledujúca",
              "Táto stránka ešte nie je preložená; zobrazuje sa v angličtine.",
              "Písmo", "Systémové písmo s pevnou šírkou", "VGA 8x16",
-             guides="Príručky", reference="Referencia", developers="Pre vývojárov", programming_guides="Programátorské príručky", library_reference="Referenčná príručka knižnice", outdated="Anglická stránka sa od prekladu tejto stránky zmenila; preklad môže byť zastaraný.", source="Zdrojový kód"),
+             guides="Príručky", reference="Referencia", developers="Pre vývojárov", programming_guides="Programátorské príručky", library_reference="Referenčná príručka knižnice", outdated="Anglická stránka sa od prekladu tejto stránky zmenila; preklad môže byť zastaraný.", source="Zdrojový kód", themes="Témy"),
     Language("bg", "Български", False, "Съдържание", "Инсталиране", "Език", "Помощ", "Предишна", "Следваща",
              "Тази страница още не е преведена; показва се на английски.",
              "Шрифт", "Системният моноширинен шрифт", "VGA 8x16",
-             guides="Ръководства", reference="Справочник", developers="За разработчици", programming_guides="Ръководства по програмиране", library_reference="Справочник на библиотеката", outdated="Английската страница е променена, след като тази страница е преведена; възможно е преводът да е остарял.", source="Изходен код"),
+             guides="Ръководства", reference="Справочник", developers="За разработчици", programming_guides="Ръководства по програмиране", library_reference="Справочник на библиотеката", outdated="Английската страница е променена, след като тази страница е преведена; възможно е преводът да е остарял.", source="Изходен код", themes="Теми"),
     Language("hr", "Hrvatski", False, "Sadržaj", "Instalacija", "Jezik", "Pomoć", "Prethodna", "Sljedeća",
              "Ova stranica još nije prevedena; prikazuje se na engleskom.",
              "Font", "Sistemski font stalne širine", "VGA 8x16",
-             guides="Vodiči", reference="Referenca", developers="Za programere", programming_guides="Programerski vodiči", library_reference="Referentni priručnik knjižnice", outdated="Engleska stranica promijenila se nakon prijevoda ove stranice; prijevod je možda zastario.", source="Izvorni kod"),
+             guides="Vodiči", reference="Referenca", developers="Za programere", programming_guides="Programerski vodiči", library_reference="Referentni priručnik knjižnice", outdated="Engleska stranica promijenila se nakon prijevoda ove stranice; prijevod je možda zastario.", source="Izvorni kod", themes="Teme"),
     Language("sr", "Српски", False, "Садржај", "Инсталација", "Језик", "Помоћ", "Претходна", "Следећа",
              "Ова страница још није преведена; приказује се на енглеском.",
              "Фонт", "Системски фонт сталне ширине", "VGA 8x16",
-             guides="Водичи", reference="Референца", developers="За програмере", programming_guides="Програмерски водичи", library_reference="Референтни приручник библиотеке", outdated="Енглеска страница се променила после превода ове странице; превод је можда застарео.", source="Изворни код"),
+             guides="Водичи", reference="Референца", developers="За програмере", programming_guides="Програмерски водичи", library_reference="Референтни приручник библиотеке", outdated="Енглеска страница се променила после превода ове странице; превод је можда застарео.", source="Изворни код", themes="Теме"),
     Language("sl", "Slovenščina", False, "Kazalo", "Namestitev", "Jezik", "Pomoč", "Prejšnja", "Naslednja",
              "Ta stran še ni prevedena; prikazana je v angleščini.",
              "Pisava", "Sistemska pisava s stalno širino", "VGA 8x16",
-             guides="Vodniki", reference="Referenca", developers="Za razvijalce", programming_guides="Programerski vodniki", library_reference="Referenčni priročnik knjižnice", outdated="Angleška stran se je spremenila, odkar je bila ta stran prevedena; prevod je morda zastarel.", source="Izvorna koda"),
+             guides="Vodniki", reference="Referenca", developers="Za razvijalce", programming_guides="Programerski vodniki", library_reference="Referenčni priročnik knjižnice", outdated="Angleška stran se je spremenila, odkar je bila ta stran prevedena; prevod je morda zastarel.", source="Izvorna koda", themes="Teme"),
     Language("lt", "Lietuvių", False, "Turinys", "Įdiegimas", "Kalba", "Pagalba", "Ankstesnis", "Kitas",
              "Šis puslapis dar neišverstas; rodomas anglų kalba.",
              "Šriftas", "Sistemos lygiaplotis šriftas", "VGA 8x16",
-             guides="Vadovai", reference="Žinynas", developers="Kūrėjams", programming_guides="Programavimo vadovai", library_reference="Bibliotekos žinynas", outdated="Angliškas puslapis pasikeitė po to, kai šis puslapis buvo išverstas; vertimas gali būti pasenęs.", source="Išeities kodas"),
+             guides="Vadovai", reference="Žinynas", developers="Kūrėjams", programming_guides="Programavimo vadovai", library_reference="Bibliotekos žinynas", outdated="Angliškas puslapis pasikeitė po to, kai šis puslapis buvo išverstas; vertimas gali būti pasenęs.", source="Išeities kodas", themes="Temos"),
     Language("et", "Eesti", False, "Sisukord", "Paigaldus", "Keel", "Abi", "Eelmine", "Järgmine",
              "See leht pole veel tõlgitud; see kuvatakse inglise keeles.",
              "Font", "Süsteemi püsilaiusega font", "VGA 8x16",
-             guides="Juhendid", reference="Teatmik", developers="Arendajatele", programming_guides="Programmeerimisjuhendid", library_reference="Teegi teatmik", outdated="Ingliskeelne leht on pärast selle lehe tõlkimist muutunud; tõlge võib olla aegunud.", source="Lähtekood"),
+             guides="Juhendid", reference="Teatmik", developers="Arendajatele", programming_guides="Programmeerimisjuhendid", library_reference="Teegi teatmik", outdated="Ingliskeelne leht on pärast selle lehe tõlkimist muutunud; tõlge võib olla aegunud.", source="Lähtekood", themes="Teemad"),
     Language("ca", "Català", False, "Contingut", "Instal·lació", "Llengua", "Ajuda", "Anterior", "Següent",
              "Aquesta pàgina encara no està traduïda; es mostra en anglès.",
              "Tipus de lletra", "El tipus de lletra monoespai del sistema", "VGA 8x16",
-             guides="Guies", reference="Referència", developers="Desenvolupadors", programming_guides="Guies de programació", library_reference="Referència de la biblioteca", outdated="La pàgina en anglès ha canviat des que es va traduir aquesta pàgina; pot estar desactualitzada.", source="Codi font"),
+             guides="Guies", reference="Referència", developers="Desenvolupadors", programming_guides="Guies de programació", library_reference="Referència de la biblioteca", outdated="La pàgina en anglès ha canviat des que es va traduir aquesta pàgina; pot estar desactualitzada.", source="Codi font", themes="Temes"),
     Language("ms", "Bahasa Melayu", False, "Kandungan", "Pemasangan", "Bahasa", "Bantuan", "Sebelumnya", "Seterusnya",
              "Halaman ini belum diterjemahkan; ia dipaparkan dalam bahasa Inggeris.",
              "Fon", "Fon monoruang sistem", "VGA 8x16",
-             guides="Panduan", reference="Rujukan", developers="Untuk Pembangun", programming_guides="Panduan pengaturcaraan", library_reference="Rujukan pustaka", outdated="Halaman bahasa Inggeris telah berubah sejak halaman ini diterjemahkan; ia mungkin sudah lapuk.", source="Kod sumber"),
+             guides="Panduan", reference="Rujukan", developers="Untuk Pembangun", programming_guides="Panduan pengaturcaraan", library_reference="Rujukan pustaka", outdated="Halaman bahasa Inggeris telah berubah sejak halaman ini diterjemahkan; ia mungkin sudah lapuk.", source="Kod sumber", themes="Tema"),
     Language("fil", "Filipino", False, "Nilalaman", "Pag-install", "Wika", "Tulong", "Nakaraan", "Susunod",
              "Hindi pa naisasalin ang pahinang ito; ipinapakita ito sa Ingles.",
              "Font", "Ang monospaced na font ng system", "VGA 8x16",
-             guides="Mga gabay", reference="Sanggunian", developers="Para sa mga developer", programming_guides="Mga gabay sa programming", library_reference="Sanggunian ng library", outdated="Nagbago ang pahinang Ingles mula nang isalin ang pahinang ito; maaaring luma na ito.", source="Source code"),
+             guides="Mga gabay", reference="Sanggunian", developers="Para sa mga developer", programming_guides="Mga gabay sa programming", library_reference="Sanggunian ng library", outdated="Nagbago ang pahinang Ingles mula nang isalin ang pahinang ito; maaaring luma na ito.", source="Source code", themes="Mga tema"),
     Language("sw", "Kiswahili", False, "Yaliyomo", "Usakinishaji", "Lugha", "Usaidizi", "Iliyotangulia", "Inayofuata",
              "Ukurasa huu bado haujatafsiriwa; unaonyeshwa kwa Kiingereza.",
              "Fonti", "Fonti ya mfumo yenye upana usiobadilika", "VGA 8x16",
-             guides="Miongozo", reference="Marejeo", developers="Kwa wasanidi", programming_guides="Miongozo ya upangaji programu", library_reference="Marejeo ya maktaba", outdated="Ukurasa wa Kiingereza umebadilika tangu ukurasa huu ulipotafsiriwa; huenda umepitwa na wakati.", source="Msimbo chanzo"),
+             guides="Miongozo", reference="Marejeo", developers="Kwa wasanidi", programming_guides="Miongozo ya upangaji programu", library_reference="Marejeo ya maktaba", outdated="Ukurasa wa Kiingereza umebadilika tangu ukurasa huu ulipotafsiriwa; huenda umepitwa na wakati.", source="Msimbo chanzo", themes="Mandhari"),
     Language("az", "Azərbaycanca", False, "Mündəricat", "Quraşdırma", "Dil", "Kömək", "Əvvəlki", "Növbəti",
              "Bu səhifə hələ tərcümə olunmayıb; ingiliscə göstərilir.",
              "Şrift", "Sistemin eyni enli şrifti", "VGA 8x16",
-             guides="Bələdçilər", reference="Arayış", developers="Proqramçılar üçün", programming_guides="Proqramlaşdırma bələdçiləri", library_reference="Kitabxana arayışı", outdated="Bu səhifə tərcümə olunandan sonra ingilis səhifəsi dəyişib; tərcümə köhnəlmiş ola bilər.", source="Mənbə kodu"),
+             guides="Bələdçilər", reference="Arayış", developers="Proqramçılar üçün", programming_guides="Proqramlaşdırma bələdçiləri", library_reference="Kitabxana arayışı", outdated="Bu səhifə tərcümə olunandan sonra ingilis səhifəsi dəyişib; tərcümə köhnəlmiş ola bilər.", source="Mənbə kodu", themes="Mövzular"),
     Language("uz", "Oʻzbekcha", False, "Mundarija", "Oʻrnatish", "Til", "Yordam", "Oldingi", "Keyingi",
              "Bu sahifa hali tarjima qilinmagan; u inglizcha koʻrsatilmoqda.",
              "Shrift", "Tizimning bir xil kenglikdagi shrifti", "VGA 8x16",
-             guides="Qoʻllanmalar", reference="Maʼlumotnoma", developers="Dasturchilar uchun", programming_guides="Dasturlash qoʻllanmalari", library_reference="Kutubxona maʼlumotnomasi", outdated="Ushbu sahifa tarjima qilingandan keyin inglizcha sahifa oʻzgargan; tarjima eskirgan boʻlishi mumkin.", source="Manba kodi"),
+             guides="Qoʻllanmalar", reference="Maʼlumotnoma", developers="Dasturchilar uchun", programming_guides="Dasturlash qoʻllanmalari", library_reference="Kutubxona maʼlumotnomasi", outdated="Ushbu sahifa tarjima qilingandan keyin inglizcha sahifa oʻzgargan; tarjima eskirgan boʻlishi mumkin.", source="Manba kodi", themes="Mavzular"),
     Language("kk", "Қазақ тілі", False, "Мазмұны", "Орнату", "Тіл", "Анықтама", "Алдыңғы", "Келесі",
              "Бұл бет әлі аударылмаған; ол ағылшын тілінде көрсетіледі.",
              "Қаріп", "Жүйенің моноенді қарпі", "VGA 8x16",
-             guides="Нұсқаулықтар", reference="Анықтамалық", developers="Әзірлеушілерге", programming_guides="Бағдарламалау нұсқаулықтары", library_reference="Кітапхана анықтамалығы", outdated="Бұл бет аударылғаннан кейін ағылшын беті өзгерді; аударма ескірген болуы мүмкін.", source="Бастапқы код"),
+             guides="Нұсқаулықтар", reference="Анықтамалық", developers="Әзірлеушілерге", programming_guides="Бағдарламалау нұсқаулықтары", library_reference="Кітапхана анықтамалығы", outdated="Бұл бет аударылғаннан кейін ағылшын беті өзгерді; аударма ескірген болуы мүмкін.", source="Бастапқы код", themes="Тақырыптар"),
     Language("ka", "ქართული", False, "სარჩევი", "ინსტალაცია", "ენა", "ცნობარი", "წინა", "შემდეგი",
              "ეს გვერდი ჯერ არ არის თარგმნილი; ნაჩვენებია ინგლისურად.",
              "შრიფტი", "სისტემის მონოსივრცული შრიფტი", "VGA 8x16",
-             guides="სახელმძღვანელოები", reference="ბიბლიოთეკა", developers="დეველოპერებს", programming_guides="პროგრამირების სახელმძღვანელოები", library_reference="ბიბლიოთეკის ცნობარი", outdated="ინგლისური გვერდი შეიცვალა ამ გვერდის თარგმნის შემდეგ; თარგმანი შეიძლება მოძველებული იყოს.", source="წყარო კოდი"),
+             guides="სახელმძღვანელოები", reference="ბიბლიოთეკა", developers="დეველოპერებს", programming_guides="პროგრამირების სახელმძღვანელოები", library_reference="ბიბლიოთეკის ცნობარი", outdated="ინგლისური გვერდი შეიცვალა ამ გვერდის თარგმნის შემდეგ; თარგმანი შეიძლება მოძველებული იყოს.", source="წყარო კოდი", themes="თემები"),
     Language("hy", "Հայերեն", False, "Բովանդակություն", "Տեղադրում", "Լեզու", "Ուղեցույց", "Նախորդ", "Հաջորդ",
              "Այս էջը դեռ թարգմանված չէ. այն ցուցադրվում է անգլերենով։",
              "Տառատեսակ", "Համակարգի հավասարալայն տառատեսակը", "VGA 8x16",
-             guides="Ձեռնարկներ", reference="Տեղեկատու", developers="Ծրագրավորողներին", programming_guides="Ծրագրավորման ձեռնարկներ", library_reference="Գրադարանի տեղեկատու", outdated="Անգլերեն էջը փոխվել է այս էջի թարգմանությունից հետո, ուստի այն կարող է հնացած լինել։", source="Ելակետային կոդ"),
+             guides="Ձեռնարկներ", reference="Տեղեկատու", developers="Ծրագրավորողներին", programming_guides="Ծրագրավորման ձեռնարկներ", library_reference="Գրադարանի տեղեկատու", outdated="Անգլերեն էջը փոխվել է այս էջի թարգմանությունից հետո, ուստի այն կարող է հնացած լինել։", source="Ելակետային կոդ", themes="Թեմաներ"),
     Language("be", "Беларуская", False, "Змест", "Усталяванне", "Мова", "Дапамога", "Папярэдняя", "Наступная",
              "Гэтая старонка яшчэ не перакладзена; яна паказваецца па-англійску.",
              "Шрыфт", "Сістэмны монашырынны шрыфт", "VGA 8x16",
-             guides="Кіраўніцтвы", reference="Даведнік", developers="Распрацоўшчыкам", programming_guides="Кіраўніцтвы па праграмаванні", library_reference="Даведнік па бібліятэцы", outdated="Англійская старонка змянілася пасля перакладу гэтай старонкі; пераклад можа быць састарэлым.", source="Зыходны код"),
+             guides="Кіраўніцтвы", reference="Даведнік", developers="Распрацоўшчыкам", programming_guides="Кіраўніцтвы па праграмаванні", library_reference="Даведнік па бібліятэцы", outdated="Англійская старонка змянілася пасля перакладу гэтай старонкі; пераклад можа быць састарэлым.", source="Зыходны код", themes="Тэмы"),
     Language("gl", "Galego", False, "Contido", "Instalación", "Idioma", "Axuda", "Anterior", "Seguinte",
              "Esta páxina aínda non está traducida; móstrase en inglés.",
              "Tipo de letra", "O tipo de letra de ancho fixo do sistema", "VGA 8x16",
-             guides="Guías", reference="Referencia", developers="Desenvolvedores", programming_guides="Guías de programación", library_reference="Referencia da biblioteca", outdated="A páxina en inglés cambiou desde que se traduciu esta páxina; pode estar desactualizada.", source="Código fonte"),
+             guides="Guías", reference="Referencia", developers="Desenvolvedores", programming_guides="Guías de programación", library_reference="Referencia da biblioteca", outdated="A páxina en inglés cambiou desde que se traduciu esta páxina; pode estar desactualizada.", source="Código fonte", themes="Temas"),
     Language("eu", "Euskara", False, "Aurkibidea", "Instalazioa", "Hizkuntza", "Laguntza", "Aurrekoa", "Hurrengoa",
              "Orri hau oraindik ez dago itzulita; ingelesez erakusten da.",
              "Letra-tipoa", "Sistemaren zabalera finkoko letra-tipoa", "VGA 8x16",
-             guides="Gidak", reference="Erreferentzia", developers="Garatzaileentzat", programming_guides="Programazio-gidak", library_reference="Liburutegiaren erreferentzia", outdated="Ingelesezko orria aldatu egin da orri hau itzuli zenetik; baliteke zaharkituta egotea.", source="Iturburu-kodea"),
+             guides="Gidak", reference="Erreferentzia", developers="Garatzaileentzat", programming_guides="Programazio-gidak", library_reference="Liburutegiaren erreferentzia", outdated="Ingelesezko orria aldatu egin da orri hau itzuli zenetik; baliteke zaharkituta egotea.", source="Iturburu-kodea", themes="Gaiak"),
     Language("sq", "Shqip", False, "Përmbajtja", "Instalimi", "Gjuha", "Ndihmë", "E mëparshmja", "E tjetra",
              "Kjo faqe ende nuk është përkthyer; shfaqet në anglisht.",
              "Shkronjat", "Shkronjat monospace të sistemit", "VGA 8x16",
-             guides="Udhëzues", reference="Referenca", developers="Për zhvilluesit", programming_guides="Udhëzues programimi", library_reference="Referenca e bibliotekës", outdated="Faqja angleze ka ndryshuar që kur u përkthye kjo faqe; përkthimi mund të jetë i vjetëruar.", source="Kodi burim"),
+             guides="Udhëzues", reference="Referenca", developers="Për zhvilluesit", programming_guides="Udhëzues programimi", library_reference="Referenca e bibliotekës", outdated="Faqja angleze ka ndryshuar që kur u përkthye kjo faqe; përkthimi mund të jetë i vjetëruar.", source="Kodi burim", themes="Temat"),
     Language("is", "Íslenska", False, "Efnisyfirlit", "Uppsetning", "Tungumál", "Hjálp", "Fyrri", "Næsta",
              "Þessi síða hefur ekki enn verið þýdd; hún birtist á ensku.",
              "Leturgerð", "Kerfisleturgerð með fastri breidd", "VGA 8x16",
-             guides="Leiðarvísar", reference="Uppflettirit", developers="Fyrir forritara", programming_guides="Forritunarleiðarvísar", library_reference="Uppflettirit forritasafns", outdated="Enska síðan hefur breyst síðan þessi síða var þýdd; þýðingin gæti verið úrelt.", source="Frumkóði"),
+             guides="Leiðarvísar", reference="Uppflettirit", developers="Fyrir forritara", programming_guides="Forritunarleiðarvísar", library_reference="Uppflettirit forritasafns", outdated="Enska síðan hefur breyst síðan þessi síða var þýdd; þýðingin gæti verið úrelt.", source="Frumkóði", themes="Þemu"),
     Language("mk", "Македонски", False, "Содржина", "Инсталација", "Јазик", "Помош", "Претходна", "Следна",
              "Оваа страница сѐ уште не е преведена; се прикажува на англиски.",
              "Фонт", "Системскиот моноширок фонт", "VGA 8x16",
-             guides="Упатства", reference="Референца", developers="За развивачи", programming_guides="Упатства за програмирање", library_reference="Референца за библиотеката", outdated="Англиската страница е изменета откако оваа страница е преведена; преводот можеби е застарен.", source="Изворен код"),
+             guides="Упатства", reference="Референца", developers="За развивачи", programming_guides="Упатства за програмирање", library_reference="Референца за библиотеката", outdated="Англиската страница е изменета откако оваа страница е преведена; преводот можеби е застарен.", source="Изворен код", themes="Теми"),
     Language("ky", "Кыргызча", False, "Мазмуну", "Орнотуу", "Тил", "Жардам", "Мурунку", "Кийинки",
              "Бул барак али которула элек; ал англисче көрсөтүлөт.",
              "Арип", "Тутумдун туурасы бирдей арибин", "VGA 8x16",
-             guides="Колдонмолор", reference="Маалымдама", developers="Иштеп чыгуучуларга", programming_guides="Программалоо колдонмолору", library_reference="Китепкананын маалымдамасы", outdated="Бул барак которулгандан кийин англисче барак өзгөрдү; котормо эскирген болушу мүмкүн.", source="Баштапкы код"),
+             guides="Колдонмолор", reference="Маалымдама", developers="Иштеп чыгуучуларга", programming_guides="Программалоо колдонмолору", library_reference="Китепкананын маалымдамасы", outdated="Бул барак которулгандан кийин англисче барак өзгөрдү; котормо эскирген болушу мүмкүн.", source="Баштапкы код", themes="Темалар"),
     Language("tk", "Türkmençe", False, "Mazmuny", "Gurnama", "Dil", "Kömek", "Öňki", "Indiki",
              "Bu sahypa entek terjime edilmedi; ol iňlisçe görkezilýär.",
              "Şrift", "Ulgamyň deň giňlikli şrifti", "VGA 8x16",
-             guides="Gollanmalar", reference="Salgylanma", developers="Programmistler üçin", programming_guides="Programmirleme gollanmalary", library_reference="Kitaphana salgylanmasy", outdated="Bu sahypa terjime edilenden soň iňlis sahypasy üýtgedi; terjime köne bolup biler.", source="Çeşme kody"),
+             guides="Gollanmalar", reference="Salgylanma", developers="Programmistler üçin", programming_guides="Programmirleme gollanmalary", library_reference="Kitaphana salgylanmasy", outdated="Bu sahypa terjime edilenden soň iňlis sahypasy üýtgedi; terjime köne bolup biler.", source="Çeşme kody", themes="Temalar"),
     Language("tg", "Тоҷикӣ", False, "Мундариҷа", "Насб", "Забон", "Ёрӣ", "Пешина", "Баъдӣ",
              "Ин саҳифа ҳанӯз тарҷума нашудааст; он бо забони англисӣ нишон дода мешавад.",
              "Ҳарф", "Ҳарфи яклухти системавӣ", "VGA 8x16",
-             guides="Роҳнамоҳо", reference="Маълумотнома", developers="Барои барномасозон", programming_guides="Роҳнамоҳои барномасозӣ", library_reference="Маълумотномаи китобхона", outdated="Саҳифаи англисӣ пас аз тарҷумаи ин саҳифа тағйир ёфтааст; тарҷума шояд кӯҳна бошад.", source="Коди манбаъ"),
+             guides="Роҳнамоҳо", reference="Маълумотнома", developers="Барои барномасозон", programming_guides="Роҳнамоҳои барномасозӣ", library_reference="Маълумотномаи китобхона", outdated="Саҳифаи англисӣ пас аз тарҷумаи ин саҳифа тағйир ёфтааст; тарҷума шояд кӯҳна бошад.", source="Коди манбаъ", themes="Мавзӯъҳо"),
     Language("mn", "Монгол", False, "Агуулга", "Суулгах", "Хэл", "Тусламж", "Өмнөх", "Дараах",
              "Энэ хуудас хараахан орчуулагдаагүй байна; англиар харуулж байна.",
              "Фонт", "Системийн тогтмол өргөнтэй фонт", "VGA 8x16",
-             guides="Гарын авлага", reference="Лавлах", developers="Хөгжүүлэгчдэд", programming_guides="Програмчлалын гарын авлага", library_reference="Сангийн лавлах", outdated="Энэ хуудсыг орчуулсны дараа англи хуудас өөрчлөгдсөн; орчуулга хуучирсан байж магадгүй.", source="Эх код"),
+             guides="Гарын авлага", reference="Лавлах", developers="Хөгжүүлэгчдэд", programming_guides="Програмчлалын гарын авлага", library_reference="Сангийн лавлах", outdated="Энэ хуудсыг орчуулсны дараа англи хуудас өөрчлөгдсөн; орчуулга хуучирсан байж магадгүй.", source="Эх код", themes="Загварууд"),
     Language("ku", "Kurdî", False, "Naverok", "Sazkirin", "Ziman", "Alîkarî", "Berê", "Paşê",
              "Ev rûpel hê nehatiye wergerandin; bi îngilîzî tê nîşandan.",
              "Font", "Fonta pergalê ya bi firehiya sabît", "VGA 8x16",
-             guides="Rêber", reference="Referans", developers="Ji bo pêşdebiran", programming_guides="Rêberên bernamesaziyê", library_reference="Referansa pirtûkxaneyê", outdated="Piştî wergerandina vê rûpelê, rûpela îngilîzî hatiye guhertin; dibe ku werger ne rojane be.", source="Koda çavkaniyê"),
+             guides="Rêber", reference="Referans", developers="Ji bo pêşdebiran", programming_guides="Rêberên bernamesaziyê", library_reference="Referansa pirtûkxaneyê", outdated="Piştî wergerandina vê rûpelê, rûpela îngilîzî hatiye guhertin; dibe ku werger ne rojane be.", source="Koda çavkaniyê", themes="Rûkar"),
     Language("ne", "नेपाली", False, "सामग्री", "स्थापना", "भाषा", "मद्दत", "अघिल्लो", "अर्को",
              "यो पृष्ठ अझै अनुवाद गरिएको छैन; यो अङ्ग्रेजीमा देखाइएको छ।",
              "फन्ट", "प्रणालीको मोनोस्पेस फन्ट", "VGA 8x16",
-             guides="गाइड", reference="सन्दर्भ", developers="विकासकर्ताहरूका लागि", programming_guides="प्रोग्रामिङ गाइड", library_reference="लाइब्रेरी सन्दर्भ", outdated="यो पृष्ठ अनुवाद भएपछि अङ्ग्रेजी पृष्ठ बदलिएको छ; यो पुरानो हुन सक्छ।", source="स्रोत कोड"),
+             guides="गाइड", reference="सन्दर्भ", developers="विकासकर्ताहरूका लागि", programming_guides="प्रोग्रामिङ गाइड", library_reference="लाइब्रेरी सन्दर्भ", outdated="यो पृष्ठ अनुवाद भएपछि अङ्ग्रेजी पृष्ठ बदलिएको छ; यो पुरानो हुन सक्छ।", source="स्रोत कोड", themes="थिमहरू"),
     Language("fa_AF", "دری", True, "فهرست", "نصب", "زبان", "راهنما", "قبلی", "بعدی",
              "این صفحه هنوز ترجمه نشده است؛ به انگلیسی نمایش داده می‌شود.",
              "قلم", "قلم هم‌عرض سیستم", "VGA 8x16",
-             guides="راهنماها", reference="مرجع", developers="برای برنامه‌نویسان", programming_guides="راهنماهای برنامه‌نویسی", library_reference="مرجع کتابخانه", outdated="صفحهٔ انگلیسی پس از ترجمهٔ این صفحه تغییر کرده است؛ ممکن است این ترجمه قدیمی باشد.", source="کد منبع"),
+             guides="راهنماها", reference="مرجع", developers="برای برنامه‌نویسان", programming_guides="راهنماهای برنامه‌نویسی", library_reference="مرجع کتابخانه", outdated="صفحهٔ انگلیسی پس از ترجمهٔ این صفحه تغییر کرده است؛ ممکن است این ترجمه قدیمی باشد.", source="کد منبع", themes="پوسته‌ها"),
     Language("ltg", "Latgaļu", False, "Saturs", "Instalešona", "Volūda", "Paleigs", "Īprīkšejais", "Nuokamais",
              "Itei lopa vāl nav puorvārsta; tei ir radzama angliski.",
              "Fonts", "Sistēmys vīnplatuma fonts", "VGA 8x16",
-             guides="Ceļveži", reference="Rūkysgruomota", developers="Izstruoduotuojim", programming_guides="Programēšonys ceļveži", library_reference="Bibliotekys rūkysgruomota", outdated="Anglīšu lopa ir maineita piec tuo, kai itei lopa puortulkuota; jei var byut nūvacuojuse.", source="Pyrmkods"),
+             guides="Ceļveži", reference="Rūkysgruomota", developers="Izstruoduotuojim", programming_guides="Programēšonys ceļveži", library_reference="Bibliotekys rūkysgruomota", outdated="Anglīšu lopa ir maineita piec tuo, kai itei lopa puortulkuota; jei var byut nūvacuojuse.", source="Pyrmkods", themes="Temys"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
@@ -456,6 +464,7 @@ class Page:
     docs: Path = DOCS  # the directory of languages its pictures are under: docs/, or a plugin's docs/
     prefix: str = ""  # a plugin's page: its Help prefix (``plugin_ID``), the directory it is written under
     outdated: bool = False  # a translated guide whose English page has changed since
+    theme: bool = False  # the theme gallery or a theme's page (theme_pages.py), not Markdown
     title: str = ""
     body: str = ""
     anchors: list[str] = field(default_factory=list)
@@ -983,9 +992,12 @@ def page_sections(page: Page) -> list[tuple[str, str]]:
 
 def write_page(out: Path, page: Page, *, language: Language, tree: str, previous: Page | None,
                following: Page | None, alternates: dict[str, PurePosixPath], base_url: str | None,
-               menu: dict[str, PurePosixPath] | None = None, font: str = "system") -> None:
+               menu: dict[str, PurePosixPath] | None = None, font: str = "system",
+               palette: str = "palette.css") -> None:
     """*alternates* are the same page in other languages (hreflang); *menu*,
-    what the Language menu offers, is those or else each language's contents."""
+    what the Language menu offers, is those or else each language's contents;
+    *palette* is the stylesheet under ``assets/`` that colours the page (a theme's
+    page wears that theme's)."""
     here = page.out
 
     def link(target: PurePosixPath | str) -> str:
@@ -1040,12 +1052,15 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         page_title=html.escape(page.title if page.title == "Navigator" else f"{page.title} - Navigator"),
         description=html.escape(description_of(page)),
         assets=link("assets/") ,
+        palette=palette,
         head="\n".join(head),
         home=link("index.html"),
         menu_contents=hot(language.contents),
         contents=link(contents),
         menu_install=hot(language.install),
         install=link("install/index.html"),
+        menu_themes=hot(language.themes),
+        themes=link(theme_pages.gallery_out(language.code)),
         menu_guides=hot(language.guides),
         guides=link(DEV / "guides" / (language.code if (DEVDOCS / "guides").is_dir() else "en") / "index.html"),
         menu_reference=hot(language.reference),
@@ -1084,10 +1099,12 @@ def prepare(out: Path) -> None:
     (out / MARKER).write_text("Written by tools/website/build.py; the whole directory is replaced by the next build.\n")
 
 
-def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system") -> list[Page]:
-    """Build the site into *out*: Help in each of *languages*, the site's own pages, the developer
-    documentation when there is any, the assets and, with *base_url*, ``sitemap.xml``; returns the
-    pages written."""
+def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system",
+          themes: list[str] | None = None) -> list[Page]:
+    """Build the site into *out*: Help in each of *languages*, the site's own pages, the theme
+    gallery and a page for each of *themes* (every shipped one by default, none for an empty
+    list), the developer documentation when there is any, the assets and, with *base_url*,
+    ``sitemap.xml``; returns the pages written."""
     if base_url and not base_url.endswith("/"):
         base_url += "/"
     prepare(out)
@@ -1126,6 +1143,11 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
                    alternates=root_alternates if name == "index.md" else {}, base_url=base_url,
                    menu=root_alternates, font=font)
         written.append(page)
+
+    # The themes, in each language: the gallery and a page each, painted now (theme_pages).
+    shown = theme_pages.shipped_themes(themes)
+    if shown:
+        written.extend(build_themes(out, languages, by_language, shown, base_url, font))
 
     # The developer documentation: the guides in each language, the rest in English.
     if DEVDOCS.is_dir():
@@ -1184,6 +1206,54 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
     clash = {path.name for path in out.iterdir()} & RESERVED
     if clash:
         sys.exit(f"the site wrote {sorted(clash)}, which gh-pages keeps for the package repositories")
+    return written
+
+
+def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]],
+                 themes: list[theme_pages.Theme], base_url: str | None, font: str) -> list[Page]:
+    """The theme gallery and a page a theme in each of *languages*, each theme's page in its own
+    colours (``assets/palette-NAME.css``); every picture is painted in its theme and language into
+    a temporary directory and written into the pages."""
+    codes = [language.code for language in languages]
+    written: list[Page] = []
+
+    def progress(done: int, total: int) -> None:
+        if done == total or done % 500 == 0:
+            print(f"themes: {done}/{total} screens painted", file=sys.stderr, flush=True)
+
+    (out / "assets").mkdir(parents=True, exist_ok=True)
+    for theme in themes:
+        (out / "assets" / f"palette-{theme.name}.css").write_text(palette_css(theme.sheet), encoding="utf-8")
+    with tempfile.TemporaryDirectory() as scratch:
+        shots = theme_pages.paint_all(themes, codes, Path(scratch), progress=progress)
+        for language in languages:
+            code = language.code
+            help_pages_ = {str(page.name): page for page in by_language[code]}
+            colours = help_pages_["customizing.md"]
+            gallery = Page(language, PurePosixPath("themes/index"), Path(theme_pages.__file__),
+                           theme_pages.gallery_out(code), theme=True, title=language.themes,
+                           body=theme_pages.gallery_body(code, themes, shots, inline_svg,
+                                                         (colours.out, colours.title)))
+            pages = [Page(language, PurePosixPath(f"themes/{theme.name}"), theme.sheet,
+                          theme_pages.theme_out(code, theme.name), theme=True,
+                          title=theme_pages.theme_title(code, theme),
+                          body=theme_pages.theme_body(code, theme, shots, inline_svg, language.themes))
+                     for theme in themes]
+
+            def tree(page: Page) -> str:
+                return tree_html(language, None, help_pages_, page.out)
+
+            write_page(out, gallery, language=language, tree=tree(gallery), previous=None,
+                       following=pages[0] if pages else None,
+                       alternates={other: theme_pages.gallery_out(other) for other in codes},
+                       base_url=base_url, font=font)
+            written.append(gallery)
+            for i, (theme, page) in enumerate(zip(themes, pages)):
+                write_page(out, page, language=language, tree=tree(page), previous=pages[i - 1] if i else gallery,
+                           following=pages[i + 1] if i + 1 < len(pages) else None,
+                           alternates={other: theme_pages.theme_out(other, theme.name) for other in codes},
+                           base_url=base_url, font=font, palette=f"palette-{theme.name}.css")
+                written.append(page)
     return written
 
 
@@ -1261,7 +1331,7 @@ def check(out: Path, pages: list[Page]) -> list[str]:
                 if unquote(anchor) not in ids:
                     problems.append(f"{where}: no #{unquote(anchor)} in {target.relative_to(out)}")
     for page in pages:
-        if page.site or page.dev:
+        if page.site or page.dev or page.theme:
             continue
         helps = set(help_markdown.render(page.source.read_bytes(), 80).anchors)
         if set(page.anchors) != helps:
@@ -1282,6 +1352,10 @@ def main(argv: list[str] | None = None) -> int:
                          help="build only this language (repeatable); every language by default")
     parser_.add_argument("--font", choices=FONTS, default="system",
                          help="the font a first visit shows (system by default); the Font menu switches, and remembers")
+    parser_.add_argument("--theme", action="append", dest="themes", metavar="NAME",
+                         choices=[theme.name for theme in theme_pages.shipped_themes()],
+                         help="give only this theme a page (repeatable); every shipped theme by default")
+    parser_.add_argument("--no-themes", action="store_true", help="leave the theme gallery and pages out")
     parser_.add_argument("--check", action="store_true",
                          help="build into a temporary directory and exit 1 on a broken link or anchor")
     parser_.add_argument("--own-names", action="store_true",
@@ -1293,16 +1367,17 @@ def main(argv: list[str] | None = None) -> int:
     languages = [BY_CODE[code] for code in args.language] if args.language else LANGUAGES
     if "en" not in [language.code for language in languages]:
         languages = [ENGLISH, *languages]  # the site's own pages and every fallback are English
+    themes = [] if args.no_themes else args.themes
     if args.check:
         with tempfile.TemporaryDirectory() as scratch:
             out = Path(scratch) / "site"
-            pages = build(out, languages, args.base_url, args.font)
+            pages = build(out, languages, args.base_url, args.font, themes)
             problems = check(out, pages)
         for problem in problems:
             print(problem, file=sys.stderr)
         print(f"{len(pages)} pages, {len(problems)} problems")
         return 1 if problems else 0
-    pages = build(args.out, languages, args.base_url, args.font)
+    pages = build(args.out, languages, args.base_url, args.font, themes)
     print(f"{len(pages)} pages written to {args.out}")
     return 0
 

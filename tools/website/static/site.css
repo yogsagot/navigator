@@ -343,6 +343,29 @@ article svg.shot { width: calc(var(--w) * var(--cell) / 16); }
 svg.shot g[font-family] { font-family: var(--font); }
 html.vga svg.shot g[font-family] { font-size: 20px; }
 
+/* The theme gallery (theme_pages.py): the desktop in every theme, a card each,
+   as many abreast as the window has room for.  Its pictures fill their card
+   rather than keep the text's cell. */
+article:has(.gallery) { max-width: none; }
+article .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 44ch), 1fr));
+  gap: 1rem 2ch;
+  list-style: none;
+  padding: 0;
+}
+article .gallery > li::marker { content: none; }
+article .gallery .card {
+  margin: 0;
+  padding: .5rem 1ch;
+  border: var(--line) solid var(--help-frame-fg);
+}
+article .gallery .card-title { display: block; margin-bottom: .5rem; color: var(--help-keyword-fg); }
+article .gallery .card-shot { display: block; }
+article .gallery svg.shot { width: 100%; margin: 0 0 .5rem; }
+article .gallery p { margin: 0; }
+article figure.scene { margin: 0 0 1rem; }
+
 .note {
   margin: 0 0 1rem;
   padding: 0 1ch;

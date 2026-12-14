@@ -26,7 +26,8 @@ def website():
 def built(website, tmp_path_factory):
     out = tmp_path_factory.mktemp("site")
     languages = [website.BY_CODE["en"], website.BY_CODE["he"]]
-    pages = website.build(out, languages, "https://navigatorfm.org/")
+    # Two themes of the gallery: every one would paint some 175 screens.
+    pages = website.build(out, languages, "https://navigatorfm.org/", themes=["default", "nord"])
     return out, pages
 
 
@@ -120,3 +121,37 @@ def test_every_page_s_key_bar_links_to_its_markdown_on_github(built):
     assert "blob/master/docs/he/panels.md" in help_page
     guide = (out / "dev" / "guides" / "he" / "03-widgets.html").read_text(encoding="utf-8")
     assert "blob/master/devdocs/guides/he/03-widgets.md" in guide
+
+
+def test_every_shipped_theme_is_described(website):
+    themes = website.theme_pages.shipped_themes()
+    assert themes[0].name == "default" and len(themes) == len(list(website.theme_pages.THEMES.glob("*.nss")))
+    assert all(theme.title and theme.group in ("dn", "modern") for theme in themes)
+    nord = next(theme for theme in themes if theme.name == "nord")
+    assert nord.title == "Nord" and nord.group == "modern" and any("MIT licence" in note for note in nord.notes)
+
+
+def test_the_gallery_shows_each_theme_and_each_page_wears_its_own(built):
+    out, _ = built
+    gallery = (out / "en" / "themes" / "index.html").read_text(encoding="utf-8")
+    assert 'href="../../assets/palette.css"' in gallery
+    assert 'href="nord/index.html"' in gallery and gallery.count('class="shot"') == 2
+    page = (out / "en" / "themes" / "nord" / "index.html").read_text(encoding="utf-8")
+    assert 'href="../../../assets/palette-nord.css"' in page and "nav --theme nord" in page
+    assert page.count('class="shot"') == len(__import__("theme_pages").SCENES)
+    assert (out / "assets" / "palette-nord.css").read_text(encoding="utf-8").startswith("/* Generated")
+
+
+def test_the_theme_pages_are_translated_and_painted_in_their_language(built):
+    out, _ = built
+    hebrew = (out / "he" / "panels.html").read_text(encoding="utf-8")
+    assert '<a href="themes/index.html"><span class="hot">ע</span>רכות</a>' in hebrew  # the menu bar's
+    page = (out / "he" / "themes" / "nord" / "index.html").read_text(encoding="utf-8")
+    assert '<html lang="he" dir="rtl"' in page and 'hreflang="en"' in page
+    assert "The desktop: two file panels" not in page  # the catalogue's, not English
+    assert "קובץ" in page  # the pictures' menu bar, painted in Hebrew
+
+
+def test_every_language_translates_the_theme_pages(website):
+    codes = [language.code for language in website.LANGUAGES]
+    assert website.theme_pages.problems(codes) == []
