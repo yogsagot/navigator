@@ -1228,7 +1228,9 @@ def build_themes(out: Path, languages: list[Language], by_language: dict[str, li
     (out / "assets").mkdir(parents=True, exist_ok=True)
     for theme in themes:
         (out / "assets" / f"palette-{theme.name}.css").write_text(palette_css(theme.sheet), encoding="utf-8")
-    with tempfile.TemporaryDirectory() as scratch:
+    # Beside the site, not in /tmp: some 550 MB of pictures without a cache, and /tmp is often
+    # a small tmpfs (a server's 478 MB ran out at screen 10,000).
+    with tempfile.TemporaryDirectory(dir=out.parent, prefix=".theme-shots-") as scratch:
         shots = theme_pages.paint_all(themes, codes, Path(scratch), progress=progress, cache=shot_cache,
                                       repaint=repaint)
         for language in languages:
@@ -1381,7 +1383,9 @@ def main(argv: list[str] | None = None) -> int:
     themes = [] if args.no_themes else args.themes
     cache = None if args.no_shot_cache else args.shot_cache
     if args.check:
-        with tempfile.TemporaryDirectory() as scratch:
+        # Under build/, not /tmp: the whole site is over a GB, and /tmp is often a small tmpfs.
+        DEFAULT_OUT.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=DEFAULT_OUT.parent, prefix="site-check-") as scratch:
             out = Path(scratch) / "site"
             pages = build(out, languages, args.base_url, args.font, themes, cache, args.repaint)
             problems = check(out, pages)

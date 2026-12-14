@@ -113,6 +113,10 @@ menu bar (`Language.themes`, translated in each row, also the gallery's title) a
   whole; the stale versions of the screens a build used are deleted, other languages' left alone. `build()` itself
   caches nothing unless given `shot_cache` (the tests paint afresh). `site.yml` and `release.yml` keep the directory
   with `actions/cache`, keyed by the same inputs.
+- **Nothing big goes to `/tmp`**, often a small tmpfs (the server's is 478 MB; the uncached pictures, some 550 MB,
+  filled it at screen 10,000 with `ENOSPC` while `df /` showed 13 GB free): the pictures' scratch directory is made
+  beside `--out`, `--check`'s whole site under `build/`. Each paint's own small directory (`screenshot.paint`) still
+  is in `/tmp`, removed after it.
 - **The text is translated in `tools/website/locales/CODE.toml`**, English the key (no `en.toml`): `CAPTIONS`, the
   scenes' and the groups' captions, and each theme's title, blurb and notes as its sheet's header gives them.
   `python tools/website/theme_pages.py missing CODE` prints what a catalogue lacks as TOML; `check [CODE...]` exits
