@@ -404,3 +404,80 @@ def test_the_key_bar_s_questions_walk_no_listing(place):
     run_app(app, [ask])
     assert all(seen["enabled"])  # asked, and answered by the manager
     assert seen["walks"] == 0
+
+
+# -- the hidden entries on the *Selected files* line ------------------------------------------------
+
+
+def selected_line(panel: Panel) -> str:
+    return next(text for text, part in info_texts(panel) if part == "selected-files")
+
+
+def test_with_hidden_files_not_shown_the_selected_line_counts_them(place):
+    (place / ".dot").write_text("x")
+    (place / ".dir").mkdir()
+    panel = panel_at(place)
+    panel.show_hidden = False
+    settle()
+    assert not any(item.name.startswith(".") and item.name != ".." for item in panel.items)
+    assert selected_line(panel) == "Hidden: ~1~ file, ~1~ directory"
+    panel.marked = frozenset({"a"})
+    settle()
+    assert selected_line(panel) == "~3~ bytes in ~1~ selected file"
+    panel.marked = frozenset()
+    panel.show_hidden = True
+    settle()
+    assert selected_line(panel) == "No files selected"
+    assert {".dot", ".dir"} <= {item.name for item in panel.items}
+
+
+def test_a_count_that_is_none_is_left_out_and_none_hidden_says_no_files(place):
+    panel = panel_at(place)
+    panel.show_hidden = False
+    settle()
+    assert selected_line(panel) == "No files selected"
+    for name in (".a", ".b", ".c"):
+        (place / name).write_text("x")
+    panel.reload()
+    settle()
+    assert selected_line(panel) == "Hidden: ~3~ files"
+
+
+def test_hidden_entries_are_counted_on_any_drive(place):
+    from navigator.lib.drives import mount, unmount
+    from navigator.lib.drives.memory import MemoryDrive
+
+    drive = mount(MemoryDrive("hidden"))
+    try:
+        drive.make("/files/seen", "x")
+        drive.make("/files/.config/one", "y")
+        drive.make("/files/.cache/two", "z")
+        panel = panel_at(drive.location("/files"))
+        panel.show_hidden = False
+        settle()
+        assert [item.name for item in panel.items] == ["..", "seen"]
+        assert selected_line(panel) == "Hidden: ~2~ directories"
+    finally:
+        unmount(drive.site)
+
+
+def test_directory_length_leaves_hidden_directories_uncounted(place, monkeypatch):
+    (place / ".hidden").mkdir()
+    (place / ".hidden" / "big").write_bytes(b"\0" * 1000)
+    walked = []
+    real = listing_module.count_lengths
+
+    def counting(path, entries, job=None):
+        walked.extend(entry.name for entry in entries if entry.is_dir)
+        return real(path, entries, job)
+
+    monkeypatch.setattr(panel_module, "count_lengths", counting)
+    SETTINGS.panel_defaults.directory_length = True
+    panel = panel_at(place)
+    walked.clear()
+    panel.show_hidden = False
+    settle()
+    assert ".hidden" not in walked and "sub" in walked
+    sizes = {item.name: (item.size, item.counted) for item in panel.items}
+    assert sizes["sub"] == (15, True)
+    assert selected_line(panel) == "Hidden: ~1~ directory"

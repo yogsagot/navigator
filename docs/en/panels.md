@@ -37,7 +37,9 @@ A panel reads its directory again by itself when something changes in it.
 In the simple and detailed views `Left` and `Right` scroll long names. In the detailed view a click on a column's
 title sorts by that column, and a second click reverses the order.
 
-`Ctrl+H` shows or hides hidden files, and `Alt+I` shows or hides the lines under the listing.
+`Ctrl+H` shows or hides hidden files, and `Alt+I` shows or hides the lines under the listing. While hidden files are
+not shown and nothing is selected, the selection's line counts what is hidden, such as *Hidden: 3 files, 2
+directories*.
 
 ## Sorting
 

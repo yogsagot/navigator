@@ -48,6 +48,7 @@ from navigator.lib.file_ops.clip import CLIP
 from navigator.lib.drives.listing import (
     DirEntry,
     ScanJob,
+    count_lengths,
     entry_at,
     make_entry,
     order_entries,
@@ -92,15 +93,32 @@ SCAN_GRACE = 0.05
 
 
 def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool,
-                   columns: frozenset[str] | None = None,
-                   **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool]:
+                   columns: frozenset[str] | None = None, **options: Any,
+                   ) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool, tuple[int, int] | None]:
     """A panel's read of *location*, on its thread: its drive's ``scan``,
     and a drive gone or failing as the panel's error line -- and whether the
-    directory is on a file system mounted read-only (:func:`_is_read_only`)."""
+    directory is on a file system mounted read-only (:func:`_is_read_only`),
+    and, while hidden entries are not shown, how many files and directories
+    were left out (:func:`_drop_hidden`)."""
+    dir_length = options.get("dir_length", False)
+    if not show_hidden:
+        # No drive counts a directory's length here: it would walk the
+        # hidden ones (``~/.cache``) only to drop them.
+        options["dir_length"] = False
     try:
-        entries, error, free_space = drive_of(location).scan(location, show_hidden, sort, free=free, **options)
+        entries, error, free_space = drive_of(location).scan(location, True, sort, free=free, **options)
     except OSError as error:
-        return [], error.strerror or str(error), None, False
+        return [], error.strerror or str(error), None, False, None
+    hidden = None
+    if not show_hidden:
+        # Every drive is asked for its hidden entries too, so they are counted
+        # here, for the *Selected files* line, rather than in each ``scan``.
+        entries, hidden = _drop_hidden(entries)
+        if error is not None:
+            hidden = None
+        elif dir_length and location.is_local:
+            # Only the disk counts a directory's length (``scan_directory``).
+            count_lengths(location.local, entries, options.get("job"))
     if error is None and entries:
         # The plugins' annotators, here on the reading thread for every drive,
         # then a plugin's order again: a drive sorts inside its own scan --
@@ -111,7 +129,23 @@ def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bo
             entries = order_entries(entries, sort, executables_first=options.get("executables_first", False),
                                     archives_first=options.get("archives_first", False),
                                     reverse=options.get("reverse", False))
-    return entries, error, free_space, error is None and _is_read_only(location)
+    return entries, error, free_space, error is None and _is_read_only(location), hidden
+
+
+def _drop_hidden(entries: list[DirEntry]) -> tuple[list[DirEntry], tuple[int, int]]:
+    """*entries* without the hidden ones (a name starting with ``.``, never
+    ``..``), and how many files and directories those were."""
+    kept: list[DirEntry] = []
+    files = directories = 0
+    for entry in entries:
+        if entry.name != ".." and entry.name.startswith("."):
+            if entry.is_dir:
+                directories += 1
+            else:
+                files += 1
+            continue
+        kept.append(entry)
+    return kept, (files, directories)
 
 
 @dataclass
@@ -200,6 +234,10 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
     free_space: tuple[int, str] | None = reactive(None)
     #: Whether the directory read last is on a file system mounted read-only.
     read_only: bool = reactive(False)
+    #: How many files and directories the read last left out as hidden, for
+    #: the *Selected files* line; ``None`` while they are shown, after a
+    #: failed read, or over a *Find:* listing.
+    hidden_counts: tuple[int, int] | None = reactive(None)
     #: Columns kept clear at each end of the top edge, so the path never runs
     #: under a window icon painted there -- the file manager's close and zoom
     #: icons sit on its panels' frames.  Kept at both ends because the title
@@ -520,7 +558,8 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
             app.post_event(WakeEvent())
 
     def _apply(self, request: _ScanRequest, entries: list[DirEntry], error: str | None,
-               free: tuple[int, str] | None = None, read_only: bool = False) -> None:
+               free: tuple[int, str] | None = None, read_only: bool = False,
+               hidden: tuple[int, int] | None = None) -> None:
         """Show what a read of ``request.path`` found."""
         path = request.path
         where = request.where if request.where is not None else path
@@ -531,6 +570,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         self.scanning = False
         self.free_space = free
         self.read_only = read_only
+        self.hidden_counts = hidden
         self.items = entries
         self.error = error
         # Peeked, not read: the rescan must not depend on the tags, or every

@@ -49,9 +49,14 @@ class InfoLines(_Base):
         its ``No files selected``.  Only the two numbers are bright, as DN's
         ``'~'+bytes+' ~bytes in ~'+N+'~ selected files'`` had them.  In an
         archive the packed bytes follow in brackets where they differ, those
-        a member does not say left out."""
+        a member does not say left out.
+
+        With nothing tagged and hidden entries not shown, it counts those
+        the listing left out (``Hidden: ~3~ files, ~2~ directories``, a part
+        that is none dropped) where any are -- a departure: DN's said
+        ``No files selected`` whatever was hidden (:meth:`_hidden_text`)."""
         if not marked:
-            return tr("No files selected")
+            return self._hidden_text() or tr("No files selected")
         size = sum(item.size for item in marked)
         packed = sum(item.packed for item in marked if item.packed is not None)
         if self.in_archive and packed != size:
@@ -60,6 +65,22 @@ class InfoLines(_Base):
         else:
             total = tr_n("~{n:,}~ byte", "~{n:,}~ bytes", size)
         return tr_n("{total} in ~{n}~ selected file", "{total} in ~{n}~ selected files", len(marked), total=total)
+
+    def _hidden_text(self) -> str:
+        """``Hidden: ~3~ files, ~2~ directories`` for the hidden entries the
+        listing left out, or ``""`` while they are shown or there are none."""
+        counts = self.hidden_counts
+        if self.show_hidden or not counts or not any(counts):
+            return ""
+        files, directories = counts
+        parts = []
+        if files:
+            parts.append(tr_n("~{n:,}~ file", "~{n:,}~ files", files))
+        if directories:
+            parts.append(tr_n("~{n:,}~ directory", "~{n:,}~ directories", directories))
+        if len(parts) == 2:
+            return tr("Hidden: {files}, {directories}").format(files=parts[0], directories=parts[1])
+        return tr("Hidden: {what}").format(what=parts[0])
 
     def _current_file_text(self, entry: DirEntry | None) -> str:
         """*Current file*: the entry laid out as a detailed row is, in the

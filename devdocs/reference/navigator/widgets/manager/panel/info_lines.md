@@ -58,6 +58,20 @@ its `No files selected`.  Only the two numbers are bright, as DN's
 archive the packed bytes follow in brackets where they differ, those
 a member does not say left out.
 
+With nothing tagged and hidden entries not shown, it counts those
+the listing left out (`Hidden: ~3~ files, ~2~ directories`, a part
+that is none dropped) where any are -- a departure: DN's said
+`No files selected` whatever was hidden ([`_hidden_text()`](#infolines_hidden_text)).
+
+#### `InfoLines._hidden_text()`
+
+```python
+def _hidden_text() -> str
+```
+
+`Hidden: ~3~ files, ~2~ directories` for the hidden entries the
+listing left out, or `""` while they are shown or there are none.
+
 #### `InfoLines._current_file_text()`
 
 ```python

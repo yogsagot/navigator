@@ -172,6 +172,7 @@ Markup: [`panel.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`_drag_entries()`](mouse.md#mouse_drag_entries) | [`Mouse`](mouse.md#mouse) | `CM_DragDropper`'s files: the tagged ones when the row is tagged, else the row's own -- never `..`. |
 | [`info_lines`](info_lines.md#infolinesinfo_lines) | [`InfoLines`](info_lines.md#infolines) | The lines under the listing, `(text, part)`, `~` around what is bright: [`_info_lines`](#panel_info_lines) with *Current file* laid out as it is read, since the rows' gutter it follows is not reactive ([`Widget.glyphs`](../../../../navkit/widget.md#widgetglyphs)). |
 | [`_selection_text()`](info_lines.md#infolines_selection_text) | [`InfoLines`](info_lines.md#infolines) | *Selected files*: DN's `dlBytesIn` and `dlSelectedFiles`, or its `No files selected`. |
+| [`_hidden_text()`](info_lines.md#infolines_hidden_text) | [`InfoLines`](info_lines.md#infolines) | `Hidden: ~3~ files, ~2~ directories` for the hidden entries the listing left out, or `""` while they are shown or there are none. |
 | [`_current_file_text()`](info_lines.md#infolines_current_file_text) | [`InfoLines`](info_lines.md#infolines) | *Current file*: the entry laid out as a detailed row is, in the simple and list modes -- [`detail_columns`](#paneldetail_columns)' columns at their places, a blank where each divider stands. |
 | [`_full_name_text()`](info_lines.md#infolines_full_name_text) | [`InfoLines`](info_lines.md#infolines) | *Current file* in the detailed mode: the name whole, which the rows above already give the columns of (Navigator's). |
 | [`in_archive`](info_lines.md#infolinesin_archive) | [`InfoLines`](info_lines.md#infolines) | Listing an archive's members, not a *Find:* listing of them. |
@@ -321,6 +322,16 @@ read_only: bool = reactive(False)
 ```
 
 Whether the directory read last is on a file system mounted read-only.
+
+#### `Panel.hidden_counts`
+
+```python
+hidden_counts: tuple[int, int] | None = reactive(None)
+```
+
+How many files and directories the read last left out as hidden, for
+the *Selected files* line; `None` while they are shown, after a
+failed read, or over a *Find:* listing.
 
 #### `Panel.title_margin`
 
@@ -643,7 +654,7 @@ running (a test driving the model), the read is waited for.
 #### `Panel._apply()`
 
 ```python
-def _apply(request: _ScanRequest, entries: list[DirEntry], error: str | None, free: tuple[int, str] | None=None, read_only: bool=False) -> None
+def _apply(request: _ScanRequest, entries: list[DirEntry], error: str | None, free: tuple[int, str] | None=None, read_only: bool=False, hidden: tuple[int, int] | None=None) -> None
 ```
 
 Show what a read of `request.path` found.
@@ -1052,12 +1063,23 @@ How many listing lines fit between the frames, the header and the info lines.
 ### `_read_location()`
 
 ```python
-def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool, columns: frozenset[str] | None=None, **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool]
+def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool, columns: frozenset[str] | None=None, **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool, tuple[int, int] | None]
 ```
 
 A panel's read of *location*, on its thread: its drive's `scan`,
 and a drive gone or failing as the panel's error line -- and whether the
-directory is on a file system mounted read-only ([`_is_read_only()`](helpers.md#_is_read_only)).
+directory is on a file system mounted read-only ([`_is_read_only()`](helpers.md#_is_read_only)),
+and, while hidden entries are not shown, how many files and directories
+were left out ([`_drop_hidden()`](#_drop_hidden)).
+
+### `_drop_hidden()`
+
+```python
+def _drop_hidden(entries: list[DirEntry]) -> tuple[list[DirEntry], tuple[int, int]]
+```
+
+*entries* without the hidden ones (a name starting with `.`, never
+`..`), and how many files and directories those were.
 
 ## Data
 
