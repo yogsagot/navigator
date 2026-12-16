@@ -52,6 +52,11 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
 
 ## Rules
 
+- **A page's body lives only until it is written.** `build()` renders a language's Help, guides and showroom
+  just before writing them, and `write_page` empties `page.body` afterwards; trees read only the current page's
+  sections. Rendering everything first and keeping it peaked at 2.35 GB, and the server's build was OOM-killed
+  (2026-12-16); now about 90 MB. Anything needing another page's body later has to keep what it needs (as
+  `title`/`anchors` are kept), not the body.
 - **Every link the site writes is relative.** One build is served at navigatorfm.org's root and under
   `/navigator/` on GitHub Pages; an absolute path would work on one and not the other. `--base-url` only names the
   canonical address (`<link rel=canonical>`, `hreflang` alternates, `sitemap.xml`, `robots.txt`); both hosts build
@@ -106,10 +111,11 @@ menu bar (`Language.themes`, translated in each row, also the gallery's title) a
 - **Every screen painted at every build, in its theme and its language, never committed**: `paint_all` runs
   `tools/screenshot.py`'s `paint(scene, theme, language_code=)`/`as_svg()` in spawned worker processes (a paint
   changes the working directory, the environment, `SETTINGS` and the language -- English is always named, since a
-  worker painted another before), three a processor because a paint mostly sleeps while the app settles, into a
-  temporary directory; the pages inline them (`inline_svg`). 175 screens a language, about 17 a second on 12
+  worker painted another before), one a processor and no more than the free memory holds at about 150 MB each
+  (`default_jobs`; `--jobs N` overrides), into a temporary directory; the pages inline them (`inline_svg`). 175 screens a language, about 17 a second on 12
   processors: some 11 minutes for all 63 languages, and more on CI's 4 (and `site.yml` builds twice: `--check`,
-  then the publish). About 10 MB of HTML a language. Committed, they would be hundreds of MB in git, and stale at
+  then the publish). Three a processor (the first rule) pegged
+  every core and was slower, 6.8 s to 5.0 s for a sample (2026-12-16). About 10 MB of HTML a language. Committed, they would be hundreds of MB in git, and stale at
   every release (the About box shows the version).
 - **The pictures are cached between builds** (2026-12-14, after the server's first build ran for hours at under
   two screens a second): `--shot-cache DIR`, by default `$XDG_CACHE_HOME/navigator-site/theme-shots`, one file a

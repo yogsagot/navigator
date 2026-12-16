@@ -250,11 +250,30 @@ def fingerprint(theme: Theme, scene: str) -> str:
     return digest.hexdigest()[:16]
 
 
+#: What one painting worker holds, about 95 MB measured, with room to spare.
+WORKER_MEMORY = 150 * 1024 * 1024
+
+
+def default_jobs() -> int:
+    """How many pictures to paint at once: one a processor this process may use, but no more than the
+    memory now free holds -- three a processor once pegged every core and a small server ran out."""
+    try:
+        processors = len(os.sched_getaffinity(0))
+    except AttributeError:  # not Linux
+        processors = os.cpu_count() or 1
+    try:
+        with open("/proc/meminfo", encoding="ascii") as meminfo:
+            available = next(int(line.split()[1]) * 1024 for line in meminfo if line.startswith("MemAvailable:"))
+    except (OSError, StopIteration, ValueError):
+        return processors
+    return max(1, min(processors, available // WORKER_MEMORY))
+
+
 def paint_all(themes: list[Theme], codes: list[str], scratch: Path, jobs: int | None = None,
               progress: Callable[[int, int], None] | None = None, cache: Path | None = None,
               repaint: bool = False) -> dict[tuple[str, str, str], Path]:
     """Every scene of every theme in each language of *codes*, by ``(code, theme, scene)``; *jobs*
-    painted at once (three a processor by default: a paint mostly waits).  With *cache*, a picture
+    painted at once (:func:`default_jobs` by default).  With *cache*, a picture
     painted before from the same :func:`fingerprint` is taken from there (unless *repaint*) and a new
     one kept there, replacing its stale versions; else they are painted into *scratch*."""
     where = cache if cache is not None else scratch
@@ -273,7 +292,7 @@ def paint_all(themes: list[Theme], codes: list[str], scratch: Path, jobs: int | 
         if progress is not None and cache is not None:
             print(f"themes: {len(shots) - len(tasks)} screens from the cache, {len(tasks)} to paint",
                   file=sys.stderr, flush=True)
-        workers = max(1, min(jobs or 3 * (os.cpu_count() or 1), len(tasks)))
+        workers = max(1, min(jobs or default_jobs(), len(tasks)))
         # spawn, not fork: a forked worker would inherit the builder's imports and state.
         with ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
             # Painted beside the cache and moved in when whole: an interrupted build leaves no half picture.

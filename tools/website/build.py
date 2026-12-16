@@ -1202,6 +1202,9 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
     target = out / here
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(rendered, encoding="utf-8")
+    # Only the page's own write reads its body (its sections, its description): kept for all
+    # eleven thousand pages it took over 2 GB, more than a small server has.
+    page.body = ""
 
 
 def description_of(page: Page) -> str:
@@ -1225,38 +1228,39 @@ def prepare(out: Path) -> None:
 
 
 def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system",
-          themes: list[str] | None = None, shot_cache: Path | None = None, repaint: bool = False) -> list[Page]:
+          themes: list[str] | None = None, shot_cache: Path | None = None, repaint: bool = False,
+          jobs: int | None = None) -> list[Page]:
     """Build the site into *out*: Help in each of *languages*, the site's own pages, the theme
     gallery and a page for each of *themes* (every shipped one by default, none for an empty
     list), the developer documentation when there is any, the assets and, with *base_url*,
     ``sitemap.xml``; returns the pages written.  The themes' pictures are kept in *shot_cache*
-    between builds, painted again only when stale or with *repaint* (``theme_pages.paint_all``)."""
+    between builds, painted again only when stale or with *repaint*, *jobs* at once
+    (``theme_pages.paint_all``)."""
     if base_url and not base_url.endswith("/"):
         base_url += "/"
     prepare(out)
     assets: set[tuple[Path, PurePosixPath]] = set()
     written: list[Page] = []
 
-    # Help, in each language.
+    # Help, in each language, rendered a language at a time and each page's body dropped once it
+    # is written (write_page), so the whole site is never in memory at once.
     by_language: dict[str, list[Page]] = {}
+    codes = [language.code for language in languages]
     for language in languages:
-        pages = help_pages(language)
-        for page in pages:
+        pages_ = help_pages(language)
+        for page in pages_:
             render(page, assets)
-        by_language[language.code] = order_of(language, pages)
-
-    english_tree_pages = {str(page.name): page for page in by_language.get("en", [])}
-    for language in languages:
-        ordered = by_language[language.code]
+        ordered = by_language[language.code] = order_of(language, pages_)
         pages = {str(page.name): page for page in ordered}
         for i, page in enumerate(ordered):
-            alternates = {code: PurePosixPath(code) / page.out.relative_to(language.code) for code in by_language}
+            alternates = {code: PurePosixPath(code) / page.out.relative_to(language.code) for code in codes}
             write_page(out, page, language=language, tree=tree_html(language, page, pages),
                        previous=ordered[i - 1] if i else None,
                        following=ordered[i + 1] if i + 1 < len(ordered) else None,
                        alternates=alternates, base_url=base_url, font=font)
             written.append(page)
 
+    english_tree_pages = {str(page.name): page for page in by_language.get("en", [])}
     # The site's own pages, in English: the front page and Install.
     first = languages[0]
     tree_pages = english_tree_pages or {str(page.name): page for page in by_language[first.code]}
@@ -1273,20 +1277,23 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
     # The themes, in each language: the gallery and a page each, painted now (theme_pages).
     shown = theme_pages.shipped_themes(themes)
     if shown:
-        written.extend(build_themes(out, languages, by_language, shown, base_url, font, shot_cache, repaint))
+        written.extend(build_themes(out, languages, by_language, shown, base_url, font, shot_cache, repaint,
+                                    jobs))
 
     # The developer documentation: the guides in each language, the rest in English.
     if DEVDOCS.is_dir():
         shared = dev_pages()
         guides = {language.code: guide_pages(language) for language in languages}
         showroom = {language.code: widget_pages(language) for language in languages}
-        for page in [*shared, *(page for pages_ in [*guides.values(), *showroom.values()] for page in pages_)]:
+        for page in shared:  # every language's tree names them
             render(page, assets)
         pages = {str(page.name): page for page in shared}
         kids = dev_children({name: page for name, page in pages.items() if name.startswith("reference/")})
         menu = {code: PurePosixPath(code) / "index.html" for code in by_language}
         for language in languages:
             ordered, widgets = guides[language.code], showroom[language.code]
+            for page in [*ordered, *widgets]:  # a language at a time, as Help's
+                render(page, assets)
             for run, every in ((ordered, guides), (widgets, showroom)):
                 for i, page in enumerate(run):
                     alternates = {code: every[code][i].out for code in every}
@@ -1341,7 +1348,7 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
 
 def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]],
                  themes: list[theme_pages.Theme], base_url: str | None, font: str,
-                 shot_cache: Path | None = None, repaint: bool = False) -> list[Page]:
+                 shot_cache: Path | None = None, repaint: bool = False, jobs: int | None = None) -> list[Page]:
     """The theme gallery and a page a theme in each of *languages*, each theme's page in its own
     colours (``assets/palette-NAME.css``); every picture is painted in its theme and language into
     a temporary directory and written into the pages."""
@@ -1359,7 +1366,7 @@ def build_themes(out: Path, languages: list[Language], by_language: dict[str, li
     # a small tmpfs (a server's 478 MB ran out at screen 10,000).
     with tempfile.TemporaryDirectory(dir=out.parent, prefix=".theme-shots-") as scratch:
         shots = theme_pages.paint_all(themes, codes, Path(scratch), progress=progress, cache=shot_cache,
-                                      repaint=repaint)
+                                      repaint=repaint, jobs=jobs)
         for language in languages:
             code = language.code
             help_pages_ = {str(page.name): page for page in by_language[code]}
@@ -1500,6 +1507,9 @@ def main(argv: list[str] | None = None) -> int:
                          help="paint every theme picture into a temporary directory and keep none")
     parser_.add_argument("--repaint", action="store_true",
                          help="paint every theme picture again, even those the cache holds")
+    parser_.add_argument("--jobs", type=int, metavar="N",
+                         help="theme pictures painted at once (default: one a processor, as many as the free "
+                              "memory holds)")
     parser_.add_argument("--check", action="store_true",
                          help="build into a temporary directory and exit 1 on a broken link or anchor")
     parser_.add_argument("--own-names", action="store_true",
@@ -1518,13 +1528,13 @@ def main(argv: list[str] | None = None) -> int:
         DEFAULT_OUT.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=DEFAULT_OUT.parent, prefix="site-check-") as scratch:
             out = Path(scratch) / "site"
-            pages = build(out, languages, args.base_url, args.font, themes, cache, args.repaint)
+            pages = build(out, languages, args.base_url, args.font, themes, cache, args.repaint, args.jobs)
             problems = check(out, pages)
         for problem in problems:
             print(problem, file=sys.stderr)
         print(f"{len(pages)} pages, {len(problems)} problems")
         return 1 if problems else 0
-    pages = build(args.out, languages, args.base_url, args.font, themes, cache, args.repaint)
+    pages = build(args.out, languages, args.base_url, args.font, themes, cache, args.repaint, args.jobs)
     print(f"{len(pages)} pages written to {args.out}")
     return 0
 
