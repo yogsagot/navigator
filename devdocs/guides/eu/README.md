@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programazio-gidak
 
 Gida bakoitzak prosa gutxi eta kode asko du. Lehen aldian, irakurri hurrenkeran: bakoitza aurrekoen gainean
@@ -23,8 +23,13 @@ eraikitzen da. Izenek [liburutegiaren erreferentziara](../../reference/README.md
 12. [Datu-basea](12-database.md) -- ereduak, kontsultak eta eredu-dokumentuak
 13. [Itzulpena eta eskuinetik ezkerrerako testua](13-i18n.md) -- `tr`, katalogoak, testua bidi aldetik modu seguruan margotzea
 
+[Widget-erakusleihoak](widgets/README.md) orri bat du partekatutako widget bakoitzeko: irudi bat, markaketa, gauza
+bera Pythonen, haren propietateak eta teklak.
+
 ## Navigator: fitxategi-kudeatzailea
 
 14. [Navigator barrutik](14-navigator-app.md) -- aplikazioa, panelak, komandoak, ezarpenak, fitxategi-eragiketak, unitateak
 15. [Osagarri bat idaztea](15-plugins.md) -- osagarri bat, `plugin.toml` fitxategitik erregistratutako komando bateraino
 16. [Probak](16-testing.md) -- aplikazio bat pantailarik gabe exekutatu eta haren gainean baieztapenak egin
+17. [Editorea eta ikustailea zabaltzea](17-editor-extensions.md) -- editorearen luzapenak eta haien markak, editorearen
+    gaineko komandoak, testuaren ondoko panelak, F3-k bezala errendatzea

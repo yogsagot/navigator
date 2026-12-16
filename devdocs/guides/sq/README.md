@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Udhëzues programimi
 
 Çdo udhëzues ka pak prozë dhe shumë kod. Herën e parë lexojini sipas radhës: secili mbështetet te të mëparshmit.
@@ -26,9 +26,14 @@ Emrat ju çojnë te [referenca e bibliotekës](../../reference/README.md).
 13. [Përkthimi dhe teksti nga e djathta në të majtë](13-i18n.md) -- `tr`, katalogët, vizatimi i tekstit në mënyrë
     të sigurt për bidi
 
+[Vitrina e widget-eve](widgets/README.md) ka një faqe për çdo widget të përbashkët: një figurë, shënjimin, të njëjtën
+gjë në Python, vetitë dhe tastet e tij.
+
 ## Navigator: menaxheri i skedarëve
 
 14. [Navigator nga brenda](14-navigator-app.md) -- aplikacioni, panelet, komandat, cilësimet, veprimet me skedarë,
     disqet
 15. [Shkrimi i një shtojce](15-plugins.md) -- një shtojcë nga `plugin.toml` deri te një komandë e regjistruar
 16. [Testimi](16-testing.md) -- ekzekutimi i një aplikacioni pa ekran (headless) dhe pohimet mbi të
+17. [Zgjerimi i redaktuesit dhe i shikuesit](17-editor-extensions.md) -- zgjerimet e redaktuesit dhe shenjat e tyre,
+    komandat mbi redaktuesin, panelet pranë tekstit, paraqitja siç e bën F3

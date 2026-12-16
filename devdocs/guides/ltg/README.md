@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Programēšonys ceļveži
 
 Kotrā ceļvedī ir moz prozys i daudzi koda. Pyrmū reizi laseit jūs piec kuortys: kotrs balstuos iz īprīkšejim.
@@ -24,8 +24,13 @@ Vuordi ved iz [bibliotekys rūkysgruomotu](../../reference/README.md).
 12. [Datubaze](12-database.md) -- modeli, vaicuojumi i modeļu dokumenti
 13. [Tulkuojums i teksts nu lobuos iz kreisū](13-i18n.md) -- `tr`, katalogi, teksta zeimēšona bidi drūšā veidā
 
+[Lūgreiku vitrinā](widgets/README.md) ir lopa kotram kūpeigam lūgreikam: attāls, īzeimēšona, tys pats Python,
+juo eipašeibys i tausteni.
+
 ## Navigator: failu puorvaldnīks
 
 14. [Navigator vydā](14-navigator-app.md) -- lītuotne, paneli, komandys, īstatejumi, failu operacejis, diski
 15. [Spraudņa raksteišona](15-plugins.md) -- spraudņs nu `plugin.toml` da registrātai komandai
 16. [Testēšona](16-testing.md) -- lītuotnis palaišona bez ekrana i puorbaudis tymā
+17. [Redaktora i skotuoja paplašynuošona](17-editor-extensions.md) -- redaktora paplašynuojumi i jūs atzeimis, komandys
+    redaktoram, rūtys blokus tekstam, atvaiduošona taipoš kai F3

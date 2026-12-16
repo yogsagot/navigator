@@ -1,4 +1,4 @@
-<!-- source: a9fdce2f5141 -->
+<!-- source: 224a1c60d88c -->
 # Rêberên bernamesaziyê
 
 Di her rêberekê de nivîs kêm e û kod pir e. Cara yekem wan bi rêzê bixwîne: her yek li ser yên berî xwe ava dibe. Nav girêdayî [referansa pirtûkxaneyê](../../reference/README.md) ne.
@@ -22,8 +22,11 @@ Di her rêberekê de nivîs kêm e û kod pir e. Cara yekem wan bi rêzê bixwî
 12. [Danegeh](12-database.md) -- model, pirs û belgeyên modelan
 13. [Werger û nivîsa ji rastê ber bi çepê](13-i18n.md) -- `tr`, katalog, xêzkirina nivîsê bi awayê ewle ji bo bidi
 
+Di [pêşangeha widgetan](widgets/README.md) de ji bo her widgeteke hevpar rûpelek heye: wêneyek, nîşankirin, heman tişt di Python-ê de, taybetmendî û bişkojkên wê.
+
 ## Navigator: rêveberê pelan
 
 14. [Navigator ji hundir ve](14-navigator-app.md) -- sepan, panel, ferman, mîheng, karên pelan, dîsk
 15. [Nivîsandina pêvekekê](15-plugins.md) -- pêvekek ji `plugin.toml` heta fermaneke tomarkirî
 16. [Ceribandin](16-testing.md) -- xebitandina sepanekê bê dîmender û piştrastkirin li ser wê
+17. [Berfirehkirina edîtor û nîşanderê](17-editor-extensions.md) -- berfirehkirinên edîtorê û nîşanên wan, ferman li ser edîtorê, pane li kêleka nivîsê, nîşandan wek ku F3 dike
