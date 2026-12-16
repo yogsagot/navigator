@@ -184,6 +184,15 @@ def fingerprint(theme: Theme, scene: str) -> str
 What a cached picture of *scene* in *theme* was painted from: Navigator's version, the theme's
 sheet and the painter. Any of them changed, the picture is painted again.
 
+### `default_jobs()`
+
+```python
+def default_jobs() -> int
+```
+
+How many pictures to paint at once: one a processor this process may use, but no more than the
+memory now free holds -- three a processor once pegged every core and a small server ran out.
+
 ### `paint_all()`
 
 ```python
@@ -191,7 +200,7 @@ def paint_all(themes: list[Theme], codes: list[str], scratch: Path, jobs: int | 
 ```
 
 Every scene of every theme in each language of *codes*, by `(code, theme, scene)`; *jobs*
-painted at once (three a processor by default: a paint mostly waits).  With *cache*, a picture
+painted at once ([`default_jobs()`](#default_jobs) by default).  With *cache*, a picture
 painted before from the same [`fingerprint()`](#fingerprint) is taken from there (unless *repaint*) and a new
 one kept there, replacing its stale versions; else they are painted into *scratch*.
 
@@ -298,3 +307,11 @@ CAPTIONS = ("Navigator ships {count} colour schemes. Each is shown here on the s
 
 The pages' own captions, besides the scenes' and the groups'.  `code` and *emphasis* are kept as
 they are written; {placeholders} are filled in.
+
+### `WORKER_MEMORY`
+
+```python
+WORKER_MEMORY = 150 * 1024 * 1024
+```
+
+What one painting worker holds, about 95 MB measured, with room to spare.

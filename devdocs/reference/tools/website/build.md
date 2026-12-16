@@ -407,6 +407,17 @@ The widget showroom (`devdocs/guides/CODE/widgets/`) in *language*: its
 index, then the widgets in English's index's order, each translated or English
 standing in, as [`guide_pages()`](#guide_pages) has them.
 
+### `widget_groups()`
+
+```python
+def widget_groups(language: Language, widgets: list[Page]) -> list[tuple[str | None, list[Page]]]
+```
+
+The showroom's *widgets* (its index first) as its index groups them: each
+`##` section of *language*'s index (English's standing in) is a group, its
+caption that heading, its pages the ones its list links to. A page no section
+links to comes last, in a group of no caption.
+
 ### `parser()`
 
 ```python
@@ -516,6 +527,18 @@ def hot(caption: str) -> str
 
 A menu caption with its first letter in the hot-key colour, as DN's menu bar paints it.
 
+### `group_row()`
+
+```python
+def group_row(prefix: str, caption: str, identifier: str) -> str
+```
+
+A tree's group as a collapsible branch, drawn as TreeView's `[+]`/`[-]`:
+a button naming *identifier*, which the rows under it carry as `data-in`.
+It is open in the HTML, so the tree is whole without a script; `site.js`
+closes every group the current page is not in and opens and closes one on a
+click.
+
 ### `tree_html()`
 
 ```python
@@ -582,19 +605,20 @@ Empty *out* for a build, refusing a directory no build made.
 ### `build()`
 
 ```python
-def build(out: Path, languages: list[Language], base_url: str | None, font: str='system', themes: list[str] | None=None, shot_cache: Path | None=None, repaint: bool=False) -> list[Page]
+def build(out: Path, languages: list[Language], base_url: str | None, font: str='system', themes: list[str] | None=None, shot_cache: Path | None=None, repaint: bool=False, jobs: int | None=None) -> list[Page]
 ```
 
 Build the site into *out*: Help in each of *languages*, the site's own pages, the theme
 gallery and a page for each of *themes* (every shipped one by default, none for an empty
 list), the developer documentation when there is any, the assets and, with *base_url*,
 `sitemap.xml`; returns the pages written.  The themes' pictures are kept in *shot_cache*
-between builds, painted again only when stale or with *repaint* (`theme_pages.paint_all`).
+between builds, painted again only when stale or with *repaint*, *jobs* at once
+(`theme_pages.paint_all`).
 
 ### `build_themes()`
 
 ```python
-def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]], themes: list[theme_pages.Theme], base_url: str | None, font: str, shot_cache: Path | None=None, repaint: bool=False) -> list[Page]
+def build_themes(out: Path, languages: list[Language], by_language: dict[str, list[Page]], themes: list[theme_pages.Theme], base_url: str | None, font: str, shot_cache: Path | None=None, repaint: bool=False, jobs: int | None=None) -> list[Page]
 ```
 
 The theme gallery and a page a theme in each of *languages*, each theme's page in its own

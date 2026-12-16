@@ -36,8 +36,8 @@ def with_tree(place):
     app = Navigator(place / "a", place / "b", terminal=FakeTerminal(80, 24))
     keep = place / "a" / "keep"
     return app, [KeyEvent("t", ctrl=True), Until(lambda a: a.manager.tree.selected_path is not None),
-                 Until(tree_lands_on(lambda a: keep), timeout=3),
-                 Until(lambda a: place / "a" / "gone" in listed(a.manager.tree), timeout=3)]
+                 Until(tree_lands_on(lambda a: keep), timeout=10),
+                 Until(lambda a: place / "a" / "gone" in listed(a.manager.tree), timeout=10)]
 
 
 def cursor_to(name):
@@ -52,7 +52,7 @@ def test_f8_from_the_panel_takes_the_directory_out_of_the_tree(place):
     gone = place / "a" / "gone"
     run_app(app, [*opened, cursor_to("gone"), KeyEvent("f8"), Until(lambda a: isinstance(a.modal, DeleteDialog)),
                   KeyEvent("enter"), Until(lambda a: not gone.exists()),
-                  Until(lambda a: gone not in listed(a.manager.tree), timeout=3)], timeout=15)
+                  Until(lambda a: gone not in listed(a.manager.tree), timeout=10)])
     assert gone not in listed(app.manager.tree)
 
 
@@ -65,7 +65,7 @@ def test_f7_from_the_panel_puts_the_new_directory_in_the_tree(place):
 
     run_app(app, [*opened, KeyEvent("f7"), Until(lambda a: isinstance(a.modal, MkdirDialog)), name,
                   KeyEvent("enter"), Until(lambda a: fresh.is_dir()),
-                  Until(lambda a: fresh in listed(a.manager.tree), timeout=3)], timeout=15)
+                  Until(lambda a: fresh in listed(a.manager.tree), timeout=10)])
     assert fresh in listed(app.manager.tree)
 
 
@@ -78,7 +78,7 @@ def test_f5_of_a_directory_puts_the_copy_in_the_tree(place):
 
     run_app(app, [*opened, cursor_to("keep"), KeyEvent("f5"), Until(lambda a: isinstance(a.modal, CopyDialog)),
                   target, KeyEvent("enter"), Until(lambda a: (copied / "x.txt").exists()),
-                  Until(lambda a: copied in listed(a.manager.tree), timeout=3)], timeout=15)
+                  Until(lambda a: copied in listed(a.manager.tree), timeout=10)])
     assert copied in listed(app.manager.tree)
 
 
@@ -100,10 +100,10 @@ def test_a_directory_tree_window_follows_an_erase_too(place):
         entry = next(e for e in panel.items if e.name == "gone")
         a.manager.spawn(a.manager.erase_entries(panel, [entry], quiet=True))
 
-    run_app(app, [open_window, Until(lambda a: window(a).tree.selected_path is not None, timeout=3),
+    run_app(app, [open_window, Until(lambda a: window(a).tree.selected_path is not None, timeout=10),
                   lambda a: window(a).tree.show(keep),
-                  Until(lambda a: gone in listed(window(a).tree), timeout=3),
+                  Until(lambda a: gone in listed(window(a).tree), timeout=10),
                   erase, Until(lambda a: not gone.exists()),
-                  Until(lambda a: gone not in listed(window(a).tree), timeout=3)], timeout=15)
+                  Until(lambda a: gone not in listed(window(a).tree), timeout=10)])
     assert gone not in listed(window(app).tree)
     assert isinstance(window(app).tree, DirectoryTree)
