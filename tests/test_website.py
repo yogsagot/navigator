@@ -110,6 +110,48 @@ def test_the_guides_are_built_in_each_language_and_the_reference_once(built):
     assert not (out / "dev" / "reference" / "he").exists()
 
 
+def test_the_showroom_s_widgets_are_grouped_in_the_tree_as_its_index_groups_them(built):
+    import re
+    out, _ = built
+    for code, caption in (("en", "Text and buttons"), ("he", None)):
+        page = (out / "dev" / "guides" / code / "widgets" / "button.html").read_text(encoding="utf-8")
+        tree = re.findall(r'<li class="(group|page[^"]*)"[^>]*>.*?class="label[^"]*"[^>]*>(?:<span class="mark">\[-\]</span> )?([^<]*)<', page)
+        groups = [label for kind, label in tree if kind == "group"]
+        assert len(groups) > 5
+        if caption:
+            assert groups[0] == caption
+        # A group's first widget comes right after its caption.
+        first = [label for kind, label in tree].index(groups[0]) + 1
+        assert tree[first][1] == "StaticText"
+        # Each group is a button that site.js opens and closes; its rows say which group they are in.
+        assert 'class="label toggle" aria-expanded="true" data-group="showroom-0"' in page
+        assert '<li class="page selected" data-in="showroom-0">' in page
+    # Off the showroom, its widgets (and so its groups) are not listed.
+    guide = (out / "dev" / "guides" / "en" / "03-widgets.html").read_text(encoding="utf-8")
+    assert 'class="group"' not in guide
+
+
+def test_help_s_contents_groups_are_collapsible_branches_holding_their_pages(built):
+    out, _ = built
+    page = (out / "en" / "panels.html").read_text(encoding="utf-8")
+    assert 'class="label toggle" aria-expanded="true" data-group="contents-0"' in page
+    # The page and its sections are in its group, so site.js leaves that one open.
+    assert '<li class="page selected" data-in="contents-0">' in page
+    assert '<li class="section" data-in="contents-0">' in page
+
+
+def test_the_reference_s_open_packages_fold_and_its_closed_ones_link_with_a_plus(built):
+    import re
+    out, _ = built
+    page = (out / "dev" / "reference" / "navml" / "widgets" / "index.html").read_text(encoding="utf-8")
+    toggles = re.findall(r'<button type="button" class="toggle" aria-expanded="true" data-group="(reference-\d+)">', page)
+    assert len(toggles) == 2  # navml, and navml.widgets: the page's own package
+    navml, widgets = toggles
+    # A row inside both names both, outer first, so folding navml hides it too.
+    assert f'data-in="{navml} {widgets}"' in page
+    assert '<span class="mark">[+]</span> navkit</a>' in page
+
+
 def test_every_page_s_key_bar_links_to_its_markdown_on_github(built):
     out, pages = built
     for page in pages:

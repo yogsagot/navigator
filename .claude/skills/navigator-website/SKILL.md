@@ -47,7 +47,7 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   about 20 s. The `developer-docs` skill has the rest.
 - The **widget showroom** (`devdocs/guides/CODE/widgets/`) is built in every language under
   `dev/guides/CODE/widgets/` (`widget_pages(language)`, in English's index order, English standing in) and is the
-  guides' last row in the language's tree (`dev_tree_html(..., widgets)`), opened to its pages on one of them; its pictures are inlined
+  guides' last row in the language's tree (`dev_tree_html(..., widgets)`), opened to its pages on one of them, grouped under the index's `##` sections in that language (`widget_groups`, a collapsible `group_row` each, as Help's groups); the reference's packages are branches too (`package_row`): only the current page's package and those above it are written out (every package's modules on every page would be hundreds of rows a page), each with a `[-]` button beside its link, and a row names all its open packages in `data-in`, outer first, so it shows only while every one is open; a closed package's `[+]` is part of its link, which opens it; its pictures are inlined
   as Help's are.
 
 ## Rules
@@ -88,7 +88,9 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   (`html=False`; `<!-- -->` stripped first). Inline code that reads as a key (`` `Ctrl+O` ``, `KEY`) is a `<kbd>`.
 - **The tree is the contents page's last section**, read per language (`contents_of`): a paragraph is a group, the
   list after it its pages, a list without one pages of no group; the current page is shown open to its `##`
-  sections. Connectors are written into each row, as `DirectoryTree` draws them; on a right-to-left page they are
+  sections. A group is a collapsible `[+]`/`[-]` branch (`group_row`, shared with the showroom's groups): a
+  `button.toggle[data-group]` whose rows carry `data-in`, all open in the HTML so the tree is whole without a
+  script, `site.js` closing every group but the current page's (all of them on the contents page itself). Connectors are written into each row, as `DirectoryTree` draws them; on a right-to-left page they are
   mirrored (`├└` to `┤┘`). Pictures never mirror.
 - **`build.py` empties only a directory it made** (it carries `.navigator-site`) and **never writes `deb`, `rpm`,
   the keyring files or `.nojekyll`** (`RESERVED`), which gh-pages keeps for the repositories.

@@ -59,3 +59,32 @@ document.addEventListener("click", (event) => {
   menu.hidden = false;
   show();
 })();
+
+// A tree's groups (Help's contents, the widget showroom's, the reference's
+// packages): collapsible branches, [+] closed and [-] open as Navigator's
+// TreeView draws them.  A row names every group it is in, innermost last, in
+// data-in, and shows only while all of them are open.  The HTML has them all
+// open, so the tree is whole without a script; here every group but the
+// current page's (or the current page itself, for a package) is closed, and a
+// click (or Enter or Space) on a group opens or closes it.
+(() => {
+  const toggles = new Map();
+  for (const button of document.querySelectorAll(".tree button.toggle[data-group]")) {
+    toggles.set(button.dataset.group, button);
+  }
+  const isOpen = (id) => toggles.get(id)?.getAttribute("aria-expanded") !== "false";
+  const show = (button, open) => {
+    button.setAttribute("aria-expanded", String(open));
+    button.querySelector(".mark").textContent = open ? "[-]" : "[+]";
+    for (const row of document.querySelectorAll(`.tree li[data-in~="${button.dataset.group}"]`)) {
+      row.hidden = !row.dataset.in.split(" ").every(isOpen);
+    }
+  };
+  for (const button of toggles.values()) {
+    const id = button.dataset.group;
+    const here = document.querySelector(`.tree li.selected[data-in~="${id}"]`) !== null
+      || button.closest("li").classList.contains("selected");
+    if (!here) show(button, false);
+    button.addEventListener("click", () => show(button, !isOpen(id)));
+  }
+})();

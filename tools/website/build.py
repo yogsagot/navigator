@@ -587,6 +587,32 @@ def widget_pages(language: Language) -> list[Page]:
     return pages
 
 
+_SHOWROOM_GROUP = re.compile(r"^## (.+)$")
+
+
+def widget_groups(language: Language, widgets: list[Page]) -> list[tuple[str | None, list[Page]]]:
+    """The showroom's *widgets* (its index first) as its index groups them: each
+    ``##`` section of *language*'s index (English's standing in) is a group, its
+    caption that heading, its pages the ones its list links to. A page no section
+    links to comes last, in a group of no caption."""
+    index = dev_guides.GUIDES / language.code / "widgets" / "README.md"
+    if not index.is_file():
+        index = dev_guides.ENGLISH / "widgets" / "README.md"
+    by_file = {page.name.name: page for page in widgets[1:]}
+    groups: list[tuple[str | None, list[Page]]] = []
+    for line in _COMMENT.sub("", index.read_text(encoding="utf-8")).splitlines():
+        heading = _SHOWROOM_GROUP.match(line)
+        if heading:
+            groups.append((heading.group(1).strip(), []))
+            continue
+        link = _SHOWROOM_LINK.match(line)
+        if link and groups and link.group(1) in by_file:
+            groups[-1][1].append(by_file.pop(link.group(1)))
+    groups = [(caption, items) for caption, items in groups if items]
+    rest = [page for page in widgets[1:] if page.name.name in by_file]
+    return groups + ([(None, rest)] if rest else [])
+
+
 @dataclass
 class Contents:
     """The *Contents* section of a language's ``README.md``: groups of pages, as the tree shows them."""
@@ -890,6 +916,17 @@ def hot(caption: str) -> str:
     return f'<span class="hot">{html.escape(caption[:1])}</span>{html.escape(caption[1:])}'
 
 
+def group_row(prefix: str, caption: str, identifier: str) -> str:
+    """A tree's group as a collapsible branch, drawn as TreeView's ``[+]``/``[-]``:
+    a button naming *identifier*, which the rows under it carry as ``data-in``.
+    It is open in the HTML, so the tree is whole without a script; ``site.js``
+    closes every group the current page is not in and opens and closes one on a
+    click."""
+    return (f'<li class="group"><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
+            f'<button type="button" class="label toggle" aria-expanded="true" '
+            f'data-group="{identifier}"><span class="mark">[-]</span> {html.escape(caption)}</button></li>')
+
+
 def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
               here: PurePosixPath | None = None) -> str:
     """The contents as a tree, drawn as ``DirectoryTree`` draws one: each
@@ -897,6 +934,8 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
     contents = contents_of(language)
     rows: list[str] = []
     here = here or (current.out if current else PurePosixPath(language.code) / "index.html")
+
+    member = ""  # the group the rows being written belong to: ' data-in="ID"', or none
 
     def row(prefix: str, caption: str, href: str | None, kind: str, selected: bool = False) -> None:
         classes = kind + (" selected" if selected else "")
@@ -908,7 +947,7 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
         else:
             current_attribute = ' aria-current="page"' if selected else ""
             label = f'<a class="label" href="{html.escape(href)}"{current_attribute}>{html.escape(caption)}</a>'
-        rows.append(f'<li class="{classes}">{lines}{label}</li>')
+        rows.append(f'<li class="{classes}"{member}>{lines}{label}</li>')
 
     readme = pages["README.md"]
     row("", contents.title, relative(readme.out, here), "root", current is readme)
@@ -933,10 +972,13 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
             for k, (title, href) in enumerate(items):
                 page_rows("", last_group and k == len(items) - 1, title, href)
             continue
-        row("└─" if last_group else "├─", caption, None, "group")
+        prefix = "└─" if last_group else "├─"
+        rows.append(group_row(prefix.translate(_MIRRORED) if language.rtl else prefix, caption, f"contents-{g}"))
         inner = "  " if last_group else "│ "
+        member = f' data-in="contents-{g}"'
         for k, (title, href) in enumerate(items):
             page_rows(inner, k == len(items) - 1, title, href)
+        member = ""
     return "\n".join(rows)
 
 
@@ -966,6 +1008,7 @@ def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
     language = current.language
     rows: list[str] = []
     here = current.out
+    member = ""  # the groups (showroom, reference packages) the rows being written are in: ' data-in="ID ..."', or none
 
     def row(prefix: str, caption: str, page: Page, kind: str) -> None:
         selected = page is current
@@ -973,9 +1016,14 @@ def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
         attribute = ' aria-current="page"' if selected else ""
         if language.rtl:
             prefix = prefix.translate(_MIRRORED)
-        rows.append(f'<li class="{classes}"><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
+        rows.append(f'<li class="{classes}"{member}><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
                     f'<a class="label" href="{html.escape(relative(page.out, here))}"{attribute}>'
                     f'{html.escape(caption)}</a></li>')
+
+    def group(prefix: str, caption: str, identifier: str) -> None:
+        if language.rtl:
+            prefix = prefix.translate(_MIRRORED)
+        rows.append(group_row(prefix, caption, identifier))
 
     def sections(prefix: str, page: Page) -> None:
         found = page_sections(page) if page is current else []
@@ -984,7 +1032,7 @@ def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
             lines = prefix + ("└─" if last else "├─")
             if language.rtl:
                 lines = lines.translate(_MIRRORED)
-            rows.append(f'<li class="section"><span class="lines" aria-hidden="true">'
+            rows.append(f'<li class="section"{member}><span class="lines" aria-hidden="true">'
                         f'{html.escape(lines)}</span>'
                         f'<a class="label" href="#{html.escape(quote(anchor))}">{html.escape(text)}</a></li>')
 
@@ -997,25 +1045,62 @@ def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
         row("│ " + ("└─" if last else "├─"), page.title, page, "page")
         if page is showroom:
             if current in widgets:
-                items = widgets[1:]
-                for j, widget in enumerate(items):
-                    end = j == len(items) - 1
-                    row("│ " + ("  " if last else "│ ") + ("└─" if end else "├─"), widget.title, widget, "page")
-                    sections("│ " + ("  " if last else "│ ") + ("  " if end else "│ "), widget)
+                inside = "│ " + ("  " if last else "│ ")
+                groups = widget_groups(language, widgets)
+                for g, (caption, items) in enumerate(groups):
+                    last_group = g == len(groups) - 1
+                    prefix = inside
+                    if caption is not None:
+                        group(inside + ("└─" if last_group else "├─"), caption, f"showroom-{g}")
+                        prefix = inside + ("  " if last_group else "│ ")
+                        member = f' data-in="showroom-{g}"'
+                    for j, widget in enumerate(items):
+                        end = j == len(items) - 1 and (caption is not None or last_group)
+                        row(prefix + ("└─" if end else "├─"), widget.title, widget, "page")
+                        sections(prefix + ("  " if end else "│ "), widget)
+                    member = ""
         else:
             sections("│ " + ("  " if last else "│ "), page)
 
-    def walk(directory: PurePosixPath, prefix: str) -> None:
+    def package_row(prefix: str, caption: str, page: Page, identifier: str | None) -> None:
+        # A package is a branch, as TreeView's [+]/[-]: an open one (the current
+        # page's, and those above it: only they are written out, since every
+        # package's modules on every page would be hundreds of rows a page) has a
+        # button folding its rows away; a closed one's [+] is part of its link,
+        # which opens it.
+        selected = page is current
+        classes = "page" + (" selected" if selected else "")
+        attribute = ' aria-current="page"' if selected else ""
+        if language.rtl:
+            prefix = prefix.translate(_MIRRORED)
+        href = html.escape(relative(page.out, here))
+        if identifier is None:
+            label = f'<a class="label" href="{href}"{attribute}><span class="mark">[+]</span> {html.escape(caption)}</a>'
+        else:
+            label = (f'<button type="button" class="toggle" aria-expanded="true" data-group="{identifier}">'
+                     f'<span class="mark">[-]</span></button>'
+                     f'<a class="label" href="{href}"{attribute}>{html.escape(caption)}</a>')
+        rows.append(f'<li class="{classes}"{member}><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
+                    f'{label}</li>')
+
+    def walk(directory: PurePosixPath, prefix: str, above: list[str]) -> None:
+        nonlocal member
         items = kids.get(directory, [])
         for k, (path, page) in enumerate(items):
             last = k == len(items) - 1
-            package = page.name.name == "README.md"
-            row(prefix + ("└─" if last else "├─"), path.name, page, "page")
-            if package and current.name.is_relative_to(path):
-                walk(path, prefix + ("  " if last else "│ "))
+            member = f' data-in="{" ".join(above)}"' if above else ""
+            if page.name.name != "README.md":
+                row(prefix + ("└─" if last else "├─"), path.name, page, "page")
+                continue
+            opened = current.name.is_relative_to(path)
+            identifier = f"reference-{len(rows)}" if opened else None
+            package_row(prefix + ("└─" if last else "├─"), path.name, page, identifier)
+            if identifier:
+                walk(path, prefix + ("  " if last else "│ "), [*above, identifier])
+        member = ""
 
     row("└─", language.library_reference, pages["reference/README.md"], "page")
-    walk(PurePosixPath("reference"), "  ")
+    walk(PurePosixPath("reference"), "  ", [])
     return "\n".join(rows)
 
 

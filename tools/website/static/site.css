@@ -233,6 +233,17 @@ a { color: inherit; }
   min-width: 0;
 }
 .tree .lines + .label { padding-inline-start: 1ch; }
+.tree li[hidden] { display: none; }  /* .tree li's flex would show a closed group's rows */
+.tree button.toggle {
+  font: inherit; line-height: inherit; text-align: start; cursor: pointer;
+  border: 0; margin: 0; background: none;
+}
+.tree .toggle .mark { color: var(--tree-normal-tree-fg); }
+.tree .lines + button.toggle:not(.label) { padding: 0 0 0 1ch; }  /* a package's [-], its link beside it */
+.tree .label .mark { color: var(--tree-normal-tree-fg); }
+.tree .toggle + .label { padding-inline-start: 1ch; }
+.tree button.toggle:hover { color: var(--tree-normal-nodes-fg); background: color-mix(in srgb, var(--cursor-bg) 35%, transparent); }
+.tree button.toggle:focus-visible { background: var(--cursor-bg); color: var(--cursor-fg); outline: none; }
 .tree .root .label, .tree .group .label { color: var(--directory-fg); }
 .tree .page .label { color: var(--panel-fg); }
 .tree .section .label { color: var(--column-title-fg); }
