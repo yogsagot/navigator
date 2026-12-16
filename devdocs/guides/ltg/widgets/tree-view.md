@@ -1,7 +1,7 @@
 <!-- source: e94529c5565f -->
 # TreeView
 
-Nūsauktu mezglu kūks ar zorim, kuri atsaver i aizsaver: DOS Navigator `TTreeView`. Tys ir [ListViewer](list-viewer.md), kura rindys ir redzamī mezgli, tuo ka jam ir saroksta ruomis, kursors, ritjūsla i pelis ritenis; mezgli ir vīnkuorši `TreeNode` objekti, nikod na lūgreiki, i zors var nūlaseit sovus bārnus tod, kod jū atver pyrmū reizi.
+Nūsauktu mezglu kūks ar zorim, kuri atsataisa i aizsataisa: DOS Navigator `TTreeView`. Tys ir [ListViewer](list-viewer.md), kura rindys ir radzamī mezgli, tuo ka jam ir saroksta ruomis, kursors, ritjūsla i pelis ritenis; mezgli ir vīnkuorši `TreeNode` objekti, nikod na lūgreiki, i zors var nūlaseit sovus bārnus tod, kod jū attaisa pyrmū reizi.
 
 ![Projekta direktoreju kūks ar attaiseitu „widgets” i kursoru iz „dialog”](../../en/widgets/shots/tree-view.svg)
 
@@ -27,7 +27,7 @@ FolderDialog(Dialog):
             right: 2
 ```
 
-Pošu kūku padūd nu Python: `root` īzeimēšonā nūzeimoj dokumenta sakni, tuo ka rinda itū eipašeibu nūsaukt navar. Dūdit jū ar rūku raksteitajā pusē piec `super().__init__()`, voi nu tuo, kas dialogu atver (`dialog.tree.root = TreeNode(...)`). Enter iz mezgla izsyuta `ChosenEvent`, kas nūīt da Python pusis kai `on_tree_chosen`:
+Pošu kūku padūd nu Python: `root` īzeimēšonā nūzeimoj dokumenta sakni, tuo ka rinda itū eipašeibu nūsaukt navar. Dūdit jū ar rūku raksteitajā pusē piec `super().__init__()`, voi nu tuo, kas dialogu attaisa (`dialog.tree.root = TreeNode(...)`). Enter iz mezgla izsyuta `ChosenEvent`, kas nūīt da Python pusis kai `on_tree_chosen`:
 
 ```python
 from navml.widgets.dialog.tree_view import ChosenEvent
@@ -62,11 +62,11 @@ def example() -> Dialog:
     return dialog
 ```
 
-`select(node)` atver vysus zorus viersā mezglam i nūlik iz juo kursoru; `selected_node` ir mezgls zam kursora. Zors ruoda `[+]`, cikom aiztaiseits, i `[-]`, cikom attaiseits.
+`select(node)` attaisa vysus zorus viersā mezglam i nūlik iz juo kursoru; `selected_node` ir mezgls zam kursora. Zors ruoda `[+]`, cikom aiztaiseits, i `[-]`, cikom attaiseits.
 
 ### Bārnu nūlaseišona, kod prosa
 
-Mezgls, kuram sovu bārnu vītā dūts `loader`, nūlasa jūs tod, kod juo zoru atver pyrmū reizi; tai direktoreju kūks ar sakni `/` izvairuos nu vysa diska nūlaseišonys. `probe` atbiļd iz „voi jam kaids ir?” deļ `[+]`, naleišūt vysus; bez juo mezgls ar `loader` ruoda `[+]`, cikom jū atver i atrūn tukšu.
+Mezgls, kuram sovu bārnu vītā dūts `loader`, nūlasa jūs tod, kod juo zoru attaisa pyrmū reizi; tai direktoreju kūks ar sakni `/` izvairuos nu vysa diska nūlaseišonys. `probe` atbiļd iz „voi jam kaids ir?” deļ `[+]`, naleišūt vysus; bez juo mezgls ar `loader` ruoda `[+]`, cikom jū attaisa i atrūn tukšu.
 
 ```python
 import os
@@ -93,29 +93,29 @@ Kūkam, kura nūlaseišona var gaideit (servers, nūmiris montiejums), īstotit 
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `root` | `None` | Viersejais `TreeNode`. Pīškirūt cytu, jis tiek paruodeits nu viersa. |
-| `collapsible` | `True` | Voi zori atsaver i aizsaver (`[+]`, `[-]`); izslāgts, vyss kūks vysod ir paruodeits. |
-| `type_to_search` | `True` | Voi raksteišona suoc ātru meklēšonu; izslāgts, tū dora viņ Ctrl+S. |
+| `root` | `None` | Viersejais `TreeNode`. Pīškirūt cytu, jis teik paruodeits nu viersa. |
+| `collapsible` | `True` | Voi zori atsataisa i aizsataisa (`[+]`, `[-]`); izslāgts, vyss kūks vysod ir paruodeits. |
+| `type_to_search` | `True` | Voi raksteišona suoc uotru meklēšonu; izslāgts, tū dora viņ Ctrl+S. |
 | `load_in_background` | `False` | Voi attaiseita mezgla bārnus nūlasa pavadīnī. |
 | `probe_in_background` | `False` | Voi naattaiseita mezgla `probe` dorbojās pavadīnī. |
 | `framed`, `cursor`, `page_keys`, `error` | | Kai [ListViewer](list-viewer.md). |
 
-`TreeNode(name, children=None, *, loader=None, probe=None, data=None, expanded=False)` `data` glabuoj vysu, kū programa pi juo pīkar; `names()` ir vuordu ceļš nu saknis da juo.
+`TreeNode(name, children=None, *, loader=None, probe=None, data=None, expanded=False)` `data` globuoj vysu, kū programa pi juo pīkar; `names()` ir vuordu ceļš nu saknis da juo.
 
 ## Nūtykumi i tausteni
 
 | Tausteņs | Kū dora |
 |---|---|
 | Up, Down, PgUp, PgDn, Home, End | Puorvītoj, kai sarokstā |
-| Right | Atver zoru i īt iz juo pyrmū bārnu |
+| Right | Attaisa zoru i īt iz juo pyrmū bārnu |
 | Left | Īt iz vacuoka mezglu |
 | Backspace | Aiztaisa vacuoka zoru, kursors iz juo |
-| Space, `+`, `-` | Atver voi aiztaisa zoru zam kursora |
-| `*` | Atver vysus jau nūlaseitūs zorus |
+| Space, `+`, `-` | Attaisa voi aiztaisa zoru zam kursora |
+| `*` | Attaisa vysus jau nūlaseitūs zorus |
 | Enter, dubultklikšķs | Izsyuta `ChosenEvent(node)` (`on_chosen` voi `on_<id>_chosen` vacuokā) |
-| Ctrl+S voi raksteišona | Ātra meklēšona: nuokamais vuords, kurs tai suokās; `/` īt īškā atrostajā zorā, Esc jū beidz |
+| Ctrl+S voi raksteišona | Uotra meklēšona: nuokamais vuords, kurs tai suokās; `/` īt īškā atrostajā zorā, Esc jū beidz |
 
-Klikšķs iz rindys `[+]` jū atver.
+Klikšķs iz rindys `[+]` jū attaisa.
 
 ## Verīs ari
 

@@ -1,7 +1,7 @@
 <!-- source: 6b5688c2e2ed -->
 # Dialogi i vadeiklys
 
-Dialogs ir [`Dialog`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialog): rūmeits, centrā nūlykts modals lūgs ar pogu rindu i atbiļdi. Itymā lopā tiek izveidots vīns dialogs, tys tiek paleists i nūlaseits, kū tys atbiļd.
+Dialogs ir [`Dialog`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialog): rūmeits, centrā nūlykts modals lūgs ar pogu rindu i atbiļdi. Itymā lopā teik izveidots vīns dialogs, tys teik paleists i nūlaseits, kū tys atbiļd.
 
 ## Dialogs īzeimēšonā
 
@@ -74,14 +74,14 @@ class FindDialog(Dialog):
 ```
 
 - `modal_width`/`modal_height` nūsoka lūga lelumu; bazis klase jū nūlik centrā.
-- Ja nav rindys `buttons:`, dialogs apakšā ruoda pogys OK i Atceļt.
+- Ka nav rindys `buttons:`, dialogs apakšā ruoda pogys OK i Atceļt.
 - Tab īt cauri vadeiklom kūka seceibā, dialoga pošys pogys pādejuos. Alt+burts sasnīdz vadeiklu, kuruos parakstā itys burts ir atzeimāts ar `~`.
 
 ## Vadeiklys
 
 | Vadeikla | Kū jei tur |
 |---|---|
-| [`StaticText`](../../reference/navml/widgets/dialog/static_text/static_text.md#statictext) | `text`, kas tiek puorlauzts ar `wrap: True`; nikod nadaboj fokusa |
+| [`StaticText`](../../reference/navml/widgets/dialog/static_text/static_text.md#statictext) | `text`, kas teik puorlauzts ar `wrap: True`; nikod nadaboj fokusa |
 | [`Label`](../../reference/navml/widgets/dialog/label/label.md#label) | paraksts, kura burts `~X~` nūdūd fokusu juo `link` |
 | [`InputLine`](../../reference/navml/widgets/dialog/input_line/input_line.md#inputline) | vīna teksta rinda, `value`; `password: True` ruoda `*` |
 | [`Field`](../../reference/navml/widgets/dialog/field/field.md#field) | `Label`, `InputLine` i naoblygata vāsturis poga vīnā rindā; `value`, `label_text`, `label_width`, `history_id` |
@@ -181,7 +181,7 @@ OverwriteQuery(Dialog):
 
 ## Dialoga paleišona
 
-[`Dialog.execute()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogexecute) paruoda dialogu i atgrīž juo atbiļdi, kod tys aiztaisuos. **Apstruoduotuojs jū paleid i atsagrīž; tys jū nikod nagaida ar `await`**, deļtuo ka apstruoduotuojs aizjam ciklu, kuram vajadzātu zeimēt dialogu. `execute()` izraisa izjāmumu, ja tū paraudzeit.
+[`Dialog.execute()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogexecute) paruoda dialogu i atgrīž juo atbiļdi, kod tys aiztaisuos. **Apstruoduotuojs jū paleid i atsagrīž; tys jū nikod nagaida ar `await`**, deļtuo ka apstruoduotuojs aizjam ciklu, kuram vajadzātu zeimēt dialogu. `execute()` izraisa izjāmumu, ka tū paraudzeit.
 
 ```python
 from navkit.commands import Command
@@ -223,9 +223,9 @@ async def confirm_delete(app, name: str) -> bool:
     return answer is True
 ```
 
-## Dialogs, izveidōts Python, paleists bez ekrana
+## Dialogs, izveiduots Python, paleists bez ekrana
 
-Tys pats dorbojās ari bez nikaidys īzeimēšonys. Dialoga bārni pataur jim dūtū geometreju:
+Tys pats dorbojās ari bez nikaidys īzeimēšonys. Dialoga bārni patur jim dūtū geometreju:
 
 <!-- test -->
 ```python
@@ -267,7 +267,7 @@ assert answers == ["ADA"]
 
 ## Validaceja
 
-[`valid()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogvalid) tiek vaicuots, pyrma OK aiztaisa dialogu. Atgrīzit False, kab dialogs palyktu attaiseits ar tū, kū lītuotuojs īraksteja; īmeslu pasokit poši.
+[`valid()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogvalid) teik vaicuots, pyrma OK aiztaisa dialogu. Atgrīzit False, kab dialogs palyktu attaiseits ar tū, kū lītuotuojs īraksteja; īmeslu pasokit poši.
 
 ```python
 from typing import Any
@@ -295,9 +295,9 @@ Nu Python [`close(result)`](../../reference/navml/widgets/dialog/dialog/dialog.m
 ## Četri nūteikumi
 
 - **Apstruoduotuojs dialogu paleid; tys jū nagaida.** `self.spawn(self.work())`, i tod `await dialog.execute()` īkšā `work`.
-- **Dialoga geometreja ir pīsaisteita.** Īstatit `modal_width`/`modal_height`, nikod `width`/`height`: burtiski dūts lelums, dialogu paruodūt, tiek puorraksteits iz vysu ekranu, i pīškieršona puori bazis klasis pīsaistei izraisa izjāmumu.
+- **Dialoga geometreja ir pīsaisteita.** Īstatit `modal_width`/`modal_height`, nikod `width`/`height`: burtiski dūts lelums, dialogu paruodūt, teik puorraksteits iz vysu ekranu, i pīškieršona puori bazis klasis pīsaistei izraisa izjāmumu.
 - **Atvasynuota dialoga vadeiklys kūkā ir aiz bazis klasis pogom.** `Dialog` puorvīto sovys pogys iz tabulacejis seceibys beigom; dialogs ar sovom pogom jūs uzskaita `buttons_row`.
-- **Efekti pīder `mounted()`, a na `__init__`**, deļtuo ka dialogs, aiztaisūtīs, tiek nūjimts, i tys jūs likvidej.
+- **Efekti pīdar `mounted()`, a na `__init__`**, deļtuo ka dialogs, aiztaisūtīs, teik nūjimts, i tys jūs likvidej.
 
 ## Izkuortuojumi
 

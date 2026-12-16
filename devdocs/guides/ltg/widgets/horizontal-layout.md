@@ -72,7 +72,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-Lūgreikam, kurs jau ir izveidōts, `merge_style({"basis": 10, "grow": 0})` pīlik mājīnus pi tuo, kas jam jau ir.
+Lūgreikam, kurs jau ir izveiduots, `merge_style({"basis": 10, "grow": 0})` pīlik mājīnus pi tuo, kas jam jau ir.
 
 ## Eipašeibys
 
@@ -88,7 +88,7 @@ Kotram bārnam ir divi stila mājīni, kurus nūlasa izkuortuojums:
 | `basis` | `0` | Šyunys, kū bārns prosa, pīškiertys pyrmuos, piec kuorteibys. |
 | `grow` | `1` | Juo svors tymā, kas palīk, kod vysi `basis` pīškierti; `0` jū patur juo `basis` lelumā. |
 
-Slāptam bārnam natyk nikaidys vītys i nikaida atstarpis. Bārna stila maiņa voi juo nūslēpšona izkuortoj pārejūs vēļreiz.
+Slāptam bārnam natyk nikaidys vītys i nikaida atstarpis. Bārna stila maiņa voi juo nūslēpšona izkuortoj puorejūs vēļreiz.
 
 ## Verīs ari
 

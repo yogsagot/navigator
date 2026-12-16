@@ -1,7 +1,7 @@
 <!-- source: ca7062c22550 -->
 # MenuBox
 
-Vīna attaiseita izvieļne: īrokstu stuobs rūmeitī, vīns nu jim izvālāts, zeimāts tai, kai jū zeimej Turbo Vision `TMenuBox.Draw`. [MenuBar](menu-bar.md) jū nūlaiž zam sova paraksta, i [PopupMenu](popup-menu.md) jū attaisa kur nabejs; `MenuBox` ir tys, kū jī zeimej, i sovu taustenu jam nav.
+Vīna attaiseita izvieļne: īrokstu stuobs rūmeitī, vīns nu jim izvālāts, zeimāts tai, kai jū zeimej Turbo Vision `TMenuBox.Draw`. [MenuBar](menu-bar.md) jū nūlaiž zam sova paroksta, i [PopupMenu](popup-menu.md) jū attaisa kur nabejs; `MenuBox` ir tys, kū jī zeimej, i sovu taustenu jam nav.
 
 ![Izvieļnis lūdzeņš ar viersrokstu „Edit”, ūtrais īroksts izvālāts i vīns palāks](../../en/widgets/shots/menu-box.svg)
 
@@ -55,17 +55,17 @@ def example() -> MenuBox:
 | Vuords | Nūklusiejums | Kas tys ir |
 |---|---|---|
 | `menu` | `None` | Ruodeituo `SubMenu`; konstruktora pyrmais arguments. |
-| `current` | `-1` | Izvālātais īroksts, indekss `entries()`; -1, ja nivīna. |
-| `title` | `""` | Paraksts viersejuo rūmeiša vydā; lūdzeņš paplašynojās, kab jū īteiptu. |
-| `footer` | `""` | Paraksts apakšejuo rūmeiša vydā. |
+| `current` | `-1` | Izvālātais īroksts, indekss `entries()`; -1, ka nivīna. |
+| `title` | `""` | Paroksts viersejuo rūmeiša vydā; lūdzeņš paplašynojās, kab jū īteiptu. |
+| `footer` | `""` | Paroksts apakšejuo rūmeiša vydā. |
 | `behind` | `None` | Lūgreiks, kura skotupunkts izškir, kuri īraksti ir pīejami. |
 | `shadow` | `True` | Jis met Turbo Vision ēnu. |
 
-Īroksts ir palāks, kod jis ir `disabled` voi kod nikas nu `behind` navar izpildeit juo komandu; īslāgts puorslēdzs ir atzeimāts ar `√`. Juo daļys stilu lopai: `MenuBox::item` i `MenuBox::hotkey`, kotra ar `:selected` i `:disabled`.
+Īroksts ir palāks, kod jis ir `disabled` voi kod nikas nu `behind` navar izpyldeit juo komandu; īslāgts puorslēdzs ir atzeimāts ar `√`. Juo daļys stilu lopai: `MenuBox::item` i `MenuBox::hotkey`, kotra ar `:selected` i `:disabled`.
 
 ## Tausteni
 
-Nivīna: josla voi izlecūšuo izvieļne, kas jū attaisēja, puorvītoj `current` i izavieļ. `step(delta)`, `move(delta)` i `page(delta)` ir tys, ar kū jī jū puorvītoj, izlaižūt atdaleituojus.
+Nivīna: josla voi izlecūšuo izvieļne, kas jū attaiseja, puorvītoj `current` i izavieļ. `step(delta)`, `move(delta)` i `page(delta)` ir tys, ar kū jī jū puorvītoj, izlaižūt atdaleituojus.
 
 ## Verīs ari
 

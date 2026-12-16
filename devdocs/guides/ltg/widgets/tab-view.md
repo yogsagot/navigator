@@ -1,7 +1,7 @@
 <!-- source: 3fe14bd186e9 -->
 # TabView
 
-Lopys aiz šķierkļu rindys, radzama vīna lopa reizē: dialogs, kurā ir vairuokys īstatejumu grupys. Kotrs bārns ir lopa, i juos šķierkle tiek parakstāta ar lopys `title`. `TabPage` ir lopa, kas nav nikas vairuok: konteiners ar viersrokstu, kura vadeiklys patur dialoga id.
+Lopys aiz šķierkļu rindys, radzama vīna lopa reizē: dialogs, kurā ir vairuokys īstatejumu grupys. Kotrs bārns ir lopa, i juos šķierkle teik parakstāta ar lopys `title`. `TabPage` ir lopa, kas nav nikas vairuok: konteiners ar viersrokstu, kura vadeiklys patur dialoga id.
 
 ![Dialogs ar trejom šķierklem, radzama juo lopa General](../../en/widgets/shots/tab-view.svg)
 
@@ -60,7 +60,7 @@ OptionsDialog(Dialog):
                 label_width: 11
 ```
 
-Lopys pyrmuo rinda ir šķierkļu pamatleineja: izkuortojit juos vadeiklys nu `y: 1` voi zemuok, kai dialogā, kura pyrmuo rinda ir juo rūmeits. Kotrs id pīdar dialogam, lai iz kuras lopys tys byutu (`dialog.temp.value`).
+Lopys pyrmuo rinda ir šķierkļu pamatleineja: izkuortojit juos vadeiklys nu `y: 1` voi zamuok, kai dialogā, kura pyrmuo rinda ir juo rūmeits. Kotrs id pīdar dialogam, lai iz kuras lopys tys byutu (`dialog.temp.value`).
 
 ## Python kodā
 
@@ -83,7 +83,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-Lopa var byut kotrs lūgreiks: sovs komponents ar eipašeibu `title` der tikpat labi kai `TabPage`. Mainit lopys ar `tabs.select(index)`, nikod napīškirūt `current`: `select` ari paslēp cytys i puorvītoj tastaturu.
+Lopa var byut kotrs lūgreiks: sovs komponents ar eipašeibu `title` der tikpat lobi kai `TabPage`. Mainit lopys ar `tabs.select(index)`, nikod napīškirūt `current`: `select` ari paslēp cytys i puorvītoj tastaturu.
 
 ## Eipašeibys
 
@@ -99,7 +99,7 @@ Stila eipašeibys: `border` (`single`) šķierklem i pamatleinejai; daļys `::ta
 
 | Metode | Kū dora |
 |---|---|
-| `select(index)` | Paruodeit tikai lopu *index* i nūdūt jai tastaturu |
+| `select(index)` | Paruodeit viņ lopu *index* i nūdūt jai tastaturu |
 | `pages` | Lopys šķierkļu seceibā |
 | `page_of(widget)` | Lopa, iz kuras ir lūgreiks |
 
@@ -108,7 +108,7 @@ Stila eipašeibys: `border` (`single`) šķierklem i pamatleinejai; daļys `::ta
 | Tausteņs | Kū dora |
 |---|---|
 | Ctrl+PgDn, Ctrl+PgUp | Nuokamuo voi īprīkšejuo lopa, nu jebkuras vītys lopā (ari Ctrl+Tab, Ctrl+Shift+Tab) |
-| PgDn, PgUp | Tys pats, ja vin vadeikla, kurai ir tastatura, jūs napajem |
+| PgDn, PgUp | Tys pats, ka viņ vadeikla, kurai ir tastatura, jūs napajem |
 | Left, Right, Home, End | Kod tastatura ir iz jūslys: cyta šķierkle |
 | Tab | Nu jūslys lopā, tur, kur tastatura pādejū reizi beja |
 

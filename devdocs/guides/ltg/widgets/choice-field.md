@@ -1,9 +1,9 @@
 <!-- source: 5cc31465d886 -->
 # ChoiceField
 
-Paraksts, [ChoiceLine](choice-line.md) i poga `▐↓▌`, kura izmat juos izvēli, vīnā rindā: [Field](field.md), kura vierteiba var byut tikai vīna nu nūteikta saroksta. Tikai īzeimēšona, `HorizontalLayout` nu trejim.
+Paraksts, [ChoiceLine](choice-line.md) i poga `▐↓▌`, kura izmat juos izvieli, vīnā rindā: [Field](field.md), kura vierteiba var byut viņ vīna nu nūteikta saroksta. Viņ īzeimēšona, `HorizontalLayout` nu trejim.
 
-![Divi izvēlis lauki dialogā, eipašnīks „root” i grupa „staff”](../../en/widgets/shots/choice-field.svg)
+![Divi izvielis lauki dialogā, eipašnīks „root” i grupa „staff”](../../en/widgets/shots/choice-field.svg)
 
 ## Īzeimēšonā
 
@@ -57,7 +57,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-`value` i `choices` ir rindys i pogys eipašeibu aliasi, tuopēc izsaucējam nikod navajag leist vydā: `dialog.owner.value`. Aliass sasnīdz sovu mierki tikai tod, kod lauks ir izveidojis sovus bārnus, tuopēc pīškirit jūs piec lauka izveiduošonys, na kai konstruktora atslāgvuorda argumentus.
+`value` i `choices` ir rindys i pogys eipašeibu aliasi, tuopēc izsaucējam nikod navajag leist vydā: `dialog.owner.value`. Aliass sasnīdz sovu mierki viņ tod, kod lauks ir izveidojis sovus bārnus, tuopēc pīškirit jūs piec lauka izveiduošonys, na kai konstruktora atslāgvuorda argumentus.
 
 ## Eipašeibys
 

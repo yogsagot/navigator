@@ -59,10 +59,10 @@ deklarāta eipašeiba, treis rindys, kuruos īstoda bazis deklarātys eipašeiby
 
 - Blokus taisa atkuopis ar atstarpem. Tabulacejis zeime ir klaida.
 - Rinda, kura beidzās ar `:` i piec kuos nikuo nav, attaisa bloku.
-- Logiskuo rinda turpynojās tik, kamer ir attaiseita īkova, kai Python.
+- Logiskuo rinda turpynojās tik, kamār ir attaiseita īkova, kai Python.
 - `#` suoc komentaru tik tod, kod piec juo īt atstarpe, rindys beigys voi `:`, tuoleļ `#1e1e2e` `style:` blokā ir
   kruosa.
-- `#:` rindys tīši virs deklaracejis, eipašeibys rindys voi bārna ir juo dokumentaceja. Ģenerators juos puorkopej
+- `#:` rindys tīši viers deklaracejis, eipašeibys rindys voi bārna ir juo dokumentaceja. Ģenerators juos puorkopej
   Python kodā, kuru jis roksta.
 
 ```nml
@@ -129,7 +129,7 @@ Prompt:
 ## Eipašeibu rindys
 
 `name: expression` īstoda eipašeibu. Izteiksme, kura lasa kaut kū reaktivu, kliust par **pīsaisti**: tū aprēķinoj
-vēļreiz ikreiz, kod maineits tys, kū jei nūlasēja.
+vēļreiz ikreiz, kod maineits tys, kū jei nūlaseja.
 
 ```nml
 from navml.widgets.dialog.static_text import StaticText
@@ -151,11 +151,11 @@ Vuordi izteiksmē tyka atrysynuoti itamā kuortā:
 | `self` | lūgreiku, kurā ir rinda |
 | `parent` | tuo lūgreika vacuoku |
 | `root` | komponentu, kuru deklarej dokuments |
-| paša lūgreika eipašeiba (`width`, `text`) | itū eipašeibu |
+| poša lūgreika eipašeiba (`width`, `text`) | itū eipašeibu |
 | `id` | itū saknis bārnu |
 | vysu cytu | globalu vuordu: ībyuvātū funkceju voi importu |
 
-Tukšs vuords vyspyrms nūzeimej paša lūgreika eipašeibu: zam `Label` vuords `text` ir etiketis teksts, pat ka ir
+Tukšs vuords vyspyrms nūzeimej poša lūgreika eipašeibu: zam `Label` vuords `text` ir etiketis teksts, pat ka ir
 `id: text`. Kab tyktu da bārna, rakstit `root.text`.
 
 Rinda, kura nalasa nikuo reaktiva, ir parosta pīškieršona (`width: 11`). Rinda, kura lasa importātu moduli voi objektu
@@ -163,7 +163,7 @@ Rinda, kura nalasa nikuo reaktiva, ir parosta pīškieršona (`width: 11`). Rind
 
 ## Īstateit vīnu reizi: `name = expression`
 
-`=` `:` vītā izteiksmi aprēķinoj vīnu reizi, kamer lūgreiks tyka byuvāts, i pīškir rezultatu. Lītojit tū eipašeibai,
+`=` `:` vītā izteiksmi aprēķinoj vīnu reizi, kamār lūgreiks tyka byuvāts, i pīškir rezultatu. Lītojit tū eipašeibai,
 kuru lūgreiks pats vāluok maina (paneļa ceļš, lūga taisnstyurs), kū pīsaiste aizlīgtu.
 
 ```nml
@@ -430,7 +430,7 @@ enkuru.
 ## `when` bloki
 
 `when CONDITION:` ītur eipašeibu rindys (i na vairuok kai vīnu `anchors:` bloku), kuruos aizvītoj lūgreika pošys,
-kamer nūsacejums ir patīss. Kotra rinda, kuru jis aizvītoj, juopīroksta ari uorpus juo.
+kamār nūsacejums ir patīss. Kotra rinda, kuru jis aizvītoj, juopīroksta ari uorpus juo.
 
 ```nml
 from navml.widgets.dialog.label import Label

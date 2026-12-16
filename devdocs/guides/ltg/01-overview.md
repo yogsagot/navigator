@@ -64,11 +64,11 @@ Komandys, kurys lītuosi vysbīžuok:
 ./venv/bin/python -m navml build navkit navml navigator --check
 ```
 
-Komandai `navml build` nūsauc vysys treis pakotnis: bez argumentim jei byuvej tikai instalātū `navml`.
+Komandai `navml build` nūsauc vysys treis pakotnis: bez argumentim jei byuvej viņ instalātū `navml`.
 
 ## Pyrmuo lītuotne
 
-Lūgreiks (widget) zeimej sevi metodē `render()` i apstruodoj taustinus metodē `async def on_key()`.
+Lūgreiks (widget) zeimej sevi metodē `render()` i apstruodoj taustenus metodē `async def on_key()`.
 [`Application`](../../reference/navkit/application.md#application) pīder cikls, terminals i saknis lūgreiks.
 
 ```python
@@ -92,8 +92,8 @@ if __name__ == "__main__":
     Application(Hello(), title="Hello").run()
 ```
 
-`run()` puorjem terminalu (napuorstruoduotais režims, alternativais ekrans, pele), atdūd tū, kas tika nūdūts
-`exit()`, i atjaunoj terminalu. Saknis lūgreika lelums atbylst terminalam i seko juo lelumu maiņom.
+`run()` puorjem terminalu (napuorstruoduotais režims, alternativais ekrans, pele), atdūd tū, kas tyka nūdūts
+`exit()`, i atjaunoj terminalu. Saknis lūgreika lelums atbylst terminalam i sekoj juo lelumu maiņom.
 
 Ka nikas nav fokusā, tausteņs nūkļaun saknis lūgreikā. Atdūd nu apstruoduotuoja `True`, kab pasaceitu, ka nūtykums ir
 apstruoduots.

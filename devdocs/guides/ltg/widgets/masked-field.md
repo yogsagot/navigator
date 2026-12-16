@@ -2,7 +2,7 @@
 # MaskedField
 
 Paraksts i [MaskedLine](masked-line.md) vīns blokus ūtram: cipari nūteiktuos vītuos i nikas cyts. [Field](field.md)
-forma, tikai bez vāsturis pogys.
+forma, viņ bez vāsturis pogys.
 
 ![Maskāts lauks dialogā ar laiku](../../en/widgets/shots/masked-field.svg)
 
@@ -55,7 +55,7 @@ def example() -> Dialog:
 | `label_width` | `12` | Kolonys, kurys aizjam paraksts, pyrma suocās rinda. |
 | `mask` | `""` | Forma: `9` ir cipara vīta, vyss cyts ir burtiski. |
 | `base` | `10` | Kaidus ciparus pījam vīta, nu `0` da `base - 1`. |
-| `page_keys` | `True` | Voi PgUp i PgDn maina rindu par desmit, voi palaiž tuos tuoluok uz uorpusi. |
+| `page_keys` | `True` | Voi PgUp i PgDn maina rindu par desmit, voi palaiž tuos tuoluok iz uorpusi. |
 | `key` | `""` | Kū lauks redigej, piec vuorda, lopai, kura sovim laukim dūd vierteibys i jūs savuoc. |
 
 Juo daļom ir id: `caption` (`Label`) i `entry` (`MaskedLine`).

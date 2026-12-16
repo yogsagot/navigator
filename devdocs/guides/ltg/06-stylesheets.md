@@ -46,7 +46,7 @@ Nazynoma eipašeiba, nanūlasoma vierteiba voi nadefināts mainīgais ir klaida,
 | `Panel::row` | *daļai*, kuru zeimej lūgreiks, na lūgreikam |
 | `Dialog Button`, `Dialog > Button` | pēcnuoceja, bārns |
 
-Specifiskums ir kai CSS: vuordi, tod klasis i stuovūkli, tod tipi. Pi vīnaidu uzvar vāluok īluodeituo nūsacejuma.
+Specifiskums ir kai CSS: vuordi, tod klasis i stuovūkli, tod tipi. Pi vīnaidu uzvar vāluok īluodātuo nūsacejuma.
 `!important` nav.
 
 `#name` atbylst reaktivajam [`Widget.name`](../../reference/navkit/widget.md#widgetname), na īzeimēšonys `id`.
@@ -58,10 +58,10 @@ Lūgreika [`style`](../../reference/navkit/widget.md#widgetstyle) ir aprēķinuo
 
 1. vacuoka stils (kotrs `Style` lauks manto),
 2. atbyldūšī nūsacejumi,
-3. lūgreika paša [`inline_style`](../../reference/navkit/widget.md#widgetinline_style).
+3. lūgreika poša [`inline_style`](../../reference/navkit/widget.md#widgetinline_style).
 
 Lūgreiks, par kuru lopa nikuo nasoka, izaver kai juo konteiners. `style` navar pīškiert; vīnam lūgreikam stilu
-mainit ar juo inline stilu voi pīškirūt jam klasi:
+maineit ar juo inline stilu voi pīškirūt jam klasi:
 
 ```python
 widget.merge_style("bg: red")        # overlays one property, keeps the rest
@@ -113,10 +113,10 @@ assert names.part_style("row", classes=["py"]).fg == YELLOW
 ```
 
 - `part_style(part, *, classes=(), **states)` jam daļys klasis i stuovūkļus; skaitās tik patīsi stuovūkli.
-- Daļa manto nu lūgreika paša stila; lūgreika stuovūklis voi klase var daļu sašaurynuot:
+- Daļa manto nu lūgreika poša stila; lūgreika stuovūklis voi klase var daļu sašaurynuot:
   `Panel:active::row`, `EditWindow.modified::title`.
 - Daļys vuords, kura lūgreiks nav nūsaucs `parts`, izraisa izjāmumu pi pyrmuos zeimēšonys.
-- Daļu nūsokit vīnu reizi rindai voi kadram, na kotrai šunai.
+- Daļu nūsokit vīnu reizi rindai voi kadram, na kotrai šyunai.
 
 ## Stila eipašeibys
 
@@ -171,7 +171,7 @@ StatusLine(Widget):
 [`parse(text)`](../../reference/navkit/stylesheet.md#parse) nūlasa vīnu lopu;
 [`read(*paths)`](../../reference/navkit/stylesheet.md#read) i [`load(pairs)`](../../reference/navkit/stylesheet.md#load)
 apvīnoj vairuokys piec kuortys. Vyspyrms apvīnoj vysu lopu mainīgūs, uzvar vāluokī, tuoleļ tema ir mainīgūs
-definiciju lopa, īluodeita piec nūsacejumim.
+definiciju lopa, īluodāta piec nūsacejumim.
 
 ```python
 from navkit.stylesheet import read

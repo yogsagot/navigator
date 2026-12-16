@@ -1,11 +1,11 @@
 # Makro
 
-Navigator ir divejis škiras makro: taustini, kurus īrakstot i atskaņojat jebkur, i makro, kuri redaktoram uzraksteiti
+Navigator ir divejis škiras makro: tausteni, kurus īrakstot i atskaņojat jebkur, i makro, kuri redaktoram uzraksteiti
 failā.
 
-## Taustinu makro
+## Taustenu makro
 
-Taustinu makro ir tuo, kū rakstot, īraksts. Jūs ir deviņi, numaruoti nu 1 da 9, i jī saglobuojas nu vīnys sesijis
+Taustenu makro ir tuo, kū rakstot, īraksts. Jūs ir deviņi, numaruoti nu 1 da 9, i jī saglobuojas nu vīnys sesijis
 da ūtrys.
 
 | Tausteņs | Kū tys dora |
@@ -14,13 +14,13 @@ da ūtrys.
 | `Ctrl+J` `R` i jebkura cyfra īrakstūt | Aptur īrakstu |
 | `Ctrl+J` `1` da `9` | Atskaņoj itū makro |
 
-Spīdit taustinus vīnu piec ūtra: `Ctrl+J`, tod `R`, tod cyfru. Kamēr makro teik īraksteits, pi pulksteņa ir radzams
+Spīdit taustenus vīnu piec ūtra: `Ctrl+J`, tod `R`, tod cyfru. Kamār makro teik īraksteits, pi pulksteņa ir radzams
 `>MACRO<`.
 
 Teik īraksteits vyss, kū rakstot, i tys, kū īlimējot, jebkurā lūgā voi dialoga lūgā. Īrakstu navar suokt voi apturēt,
-kamēr ir attaiseits dialoga lūgs, tūlab attaiseit lūgu piec suokšonys i aiztaiseit jū pyrma apturēšonys.
+kamār ir attaiseits dialoga lūgs, tūlab attaiseit lūgu piec suokšonys i aiztaiseit jū pyrma apturēšonys.
 
-Kamēr konsolē voi komandu lūgā darbojas programa, `Ctrl+J` aiziet iz programu.
+Kamār konsolē voi komandu lūgā dorbojās programa, `Ctrl+J` aiziet iz programu.
 
 ## Redaktora makro
 
@@ -28,7 +28,7 @@ Redaktora makro ir redaktora komandu saroksts ar vuordu. `Ctrl+J` `0` [redaktor�
 paradzāti lobojamajam failam, i atskaņoj tū, kuru izalaseit.
 
 Makro ir failā `macros.ini`, kuru attaisa *Īstatejumi > Konfiguraceja > Makro fails*. Sadaļa nūsauc failus, kam
-paredzāti tuos makro, ar maskom, kuras atdalātys ar `;`. Sadaļa `[*]` ir kotram failam.
+paradzāti tuos makro, ar maskom, kuras atdalātys ar `;`. Sadaļa `[*]` ir kotram failam.
 
 ```ini
 [*]
@@ -56,9 +56,9 @@ Kotra makro rinda ir vīna nu itūs:
 | `Command, n` | Paleidž redaktora komandu `n` reižu |
 
 `PRINT` tekstu raksta vīnkuoršuos pēdiņuos, i `''` tuos ir pēdiņa. Ora nu pēdiņu `^M` ir vadzeibys rokstzeime, itymā
-gadīnī `Enter`, i `#13` ir rokstzeime, kura doda ar jōs kodu.
+gadīnī `Enter`, i `#13` ir rokstzeime, kura doda ar juos kodu.
 
-Komandu raksta ar DOS Navigator vuordu, pīmāram `WordLeft`, `MoveUp` voi `DelChar`, voi ar jōs vuordu failā
+Komandu raksta ar DOS Navigator vuordu, pīmāram `WordLeft`, `MoveUp` voi `DelChar`, voi ar juos vuordu failā
 `keybindings.ini`, pīmāram `word_left`. Nazynoms vuords teik nūlaists, i jums pasoka, kurs tys ir.
 
 Rinda, kura suokas ar `;`, ir komentars.

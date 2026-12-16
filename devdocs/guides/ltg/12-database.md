@@ -1,7 +1,7 @@
 <!-- source: 2fab8761269f -->
 # Datubaze
 
-Tys, kū lītuotne atguodoj i kas nav īstatejums -- vāsturis, gruomotzeimis, lūgu vītys --, dzeivoj vīnā SQLite failā. Tabula tiek deklarāta kai *modeļa dokuments* `.nml`; ģenerātuo klase ir vyss API. Vyss atsarūn [`navkit.database`](../../reference/navkit/database.md).
+Tys, kū lītuotne atguodoj i kas nav īstatejums -- vāsturis, gruomotzeimis, lūgu vītys --, dzeivoj vīnā SQLite failā. Tabula teik deklarāta kai *modeļa dokuments* `.nml`; ģenerātuo klase ir vyss API. Vyss atsarūn [`navkit.database`](../../reference/navkit/database.md).
 
 ## Modeļa deklarēšona
 
@@ -26,17 +26,17 @@ Bookmark(Model):
 
 - Lauku tipi: `str`, `int`, `float`, `bool`, `bytes`, `datetime`, `Path`. `| None` padora lauku par nullējamu.
 - Kotrai rindai ir vasals skaitlis `id`; lauku navar tai saukt.
-- `unique NAME: columns` i `index NAME: columns` izveido indeksus.
+- `unique NAME: columns` i `index NAME: columns` izveidoj indeksus.
 - `dropped: "old_column"` ir vīneigais veids, kai nūjimt kolonu.
 - Modeļa dokumentā ir viņ itys rindys: nikaidu bārnu, apstruoduotuoju, `style:` voi `keys:`.
 
-Īlicit jū registrātys pakotnis komponenta direktorejā (`navigator/models/bookmark/bookmark.nml`) i izbuvejit:
+Īlicit jū registrātys pakotnis komponenta direktorejā (`navigator/models/bookmark/bookmark.nml`) i izbyuvejit:
 
 ```sh
 ./venv/bin/python -m navml build navkit navml navigator
 ```
 
-Buvēšona īroksta `bookmark_nml.py` ar klasi, juos laukim i `CREATE TABLE` komandom. Metodis īt ar rūku raksteituo pusē, `bookmark.py`:
+Byuvēšona īroksta `bookmark_nml.py` ar klasi, juos laukim i `CREATE TABLE` komandom. Metodis īt ar rūku raksteituo pusē, `bookmark.py`:
 
 ```python
 from navkit.database import Model
@@ -68,7 +68,7 @@ row.save()
 row.delete()
 ```
 
-[`Query`](../../reference/navkit/database.md#query) ir namaineigs i tiek izpildeits, kod pa jū iterej voi prosa rezultatus: `where()`, `order("-field")` (`-` suokumā nūzeimoj dylstūšu seceibu), `limit()`, `offset()`, tod `all()`, `first()`, `count()`, `exists()`, `values()`, `update()` voi `delete()`. Nūsacejumi ir `field=value` voi `field__op=value` ar `eq ne lt le gt ge like in`. Nūsaukumi tiek puorbaudeiti pret modeli, i kotra vierteiba ir parametrs.
+[`Query`](../../reference/navkit/database.md#query) ir namaineigs i teik izpyldeits, kod pa jū iterej voi prosa rezultatus: `where()`, `order("-field")` (`-` suokumā nūzeimoj dylstūšu seceibu), `limit()`, `offset()`, tod `all()`, `first()`, `count()`, `exists()`, `values()`, `update()` voi `delete()`. Nūsacejumi ir `field=value` voi `field__op=value` ar `eq ne lt le gt ge like in`. Nūsaukumi teik puorbaudeiti pret modeli, i kotra vierteiba ir parametrs.
 
 <!-- test -->
 ```python
@@ -121,7 +121,7 @@ with DATABASE.transaction():
 DATABASE.execute("SELECT path, COUNT(*) FROM bookmarks GROUP BY path").fetchall()
 ```
 
-Īraksteišonys ir mozys i tiek izpildeitys ciklā. Lels dorbs īt iz pavadīni kai kurs kotrs cyts dorbs ar disku ([Nūtykumu cikls](02-event-loop.md)); savīnuojums ir kūpeigs vysim pavadīnim, i `transaction()` tur slāgu.
+Īraksteišonys ir mozys i teik izpyldeitys ciklā. Lels dorbs īt iz pavadīni kai kurs kotrs cyts dorbs ar disku ([Nūtykumu cikls](02-event-loop.md)); savīnuojums ir kūpeigs vysim pavadīnim, i `transaction()` tur slāgu.
 
 ## Faila attaiseišona
 
@@ -129,14 +129,14 @@ DATABASE.execute("SELECT path, COUNT(*) FROM bookmarks GROUP BY path").fetchall(
 
 ## Modeļa maiņa: migraceja
 
-Buvēšona saglobuoj kotra modeļa tabulys nūspīdumu (fingerprint). Pyrmū reizi, kod modeli lītoj procesā, juo nūspīdums tiek saleidzynuots ar tū, kas īraksteits failā; viņ tod, kod tī atsaškir, dzeivuo tabula tiek puorbaudeita i padareita aktuala:
+Byuvēšona saglobuoj kotra modeļa tabulys nūspīdumu (fingerprint). Pyrmū reizi, kod modeli lītoj procesā, juo nūspīdums teik saleidzynuots ar tū, kas īraksteits failā; viņ tod, kod tī atsaškir, dzeivuo tabula teik puorbaudeita i padareita aktuala:
 
-- tryukstūša tabula tiek izveidōta, jauns lauks palīk par `ADD COLUMN`,
-- indeksi tiek nūdzāsti i izveidōti nu jauna,
-- maineits kolonys tips voi kolona ar `dropped:` puorbuvej tabulu, kopejūt rindys,
-- **kolona, kuru modelis vairs napīmin, tiek paturāta**, tai ka vacuoka programa var lītuot jaunuoku failu.
+- tryukstūša tabula teik izveiduota, jauns lauks palīk par `ADD COLUMN`,
+- indeksi teik nūdzāsti i izveiduoti nu jauna,
+- maineits kolonys tips voi kolona ar `dropped:` puorbyuvej tabulu, kopejūt rindys,
+- **kolona, kuru modelis vairs napīmin, teik paturāta**, tai ka vacuoka programa var lītuot jaunuoku failu.
 
-Kotram laukam ir nūklusiejuma vierteiba, i tys ir tys, kas lauj vacuoka modeļa raksteitom rindom palikt dereigom. Tuodēļ, kab maineitu tabulu, maineit `.nml` i buvejit nu jauna: `navml build --check` pazeņoj par modeli, kura ģenerātuo puse ir nūvecejuse.
+Kotram laukam ir nūklusiejuma vierteiba, i tys ir tys, kas lauj vacuoka modeļa raksteitom rindom palikt dereigom. Tuodēļ, kab maineitu tabulu, maineit `.nml` i byuvejit nu jauna: `navml build --check` pazeņoj par modeli, kura ģenerātuo puse ir nūvacuojuse.
 
 <!-- test -->
 ```python

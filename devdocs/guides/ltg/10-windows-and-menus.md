@@ -60,10 +60,10 @@ notes.close()                  # off the desktop; the next one is activated
 | [`Window.toggle_zoom()`](../../reference/navml/widgets/window/window.md#windowtoggle_zoom) | aizpylda dorbavērsmu voi atsagrīž atpakaļ |
 | [`Window.begin_move()`](../../reference/navml/widgets/window/window.md#windowbegin_move) | Ctrl+F5: bultys puorvītoj, Shift+bultys maina lelumu, Enter patur, Esc atceļ |
 | [`Desktop.tile()`](../../reference/navml/widgets/desktop/desktop.md#desktoptile), [`cascade()`](../../reference/navml/widgets/desktop/desktop.md#desktopcascade), [`close_all()`](../../reference/navml/widgets/desktop/desktop.md#desktopclose_all) | *Lūgs > Blokus*, *Kaskade*, *Aiztaiseit vysus* |
-| [`Window.request_close()`](../../reference/navml/widgets/window/window.md#windowrequest_close) | aiztaisa tai, kai lītuotuojs prasēja: vaicoj pyrma, ja lūgam tys juodora |
+| [`Window.request_close()`](../../reference/navml/widgets/window/window.md#windowrequest_close) | aiztaisa tai, kai lītuotuojs prasēja: vaicoj pyrma, ka lūgam tys juodora |
 | [`Window.close()`](../../reference/navml/widgets/window/window.md#windowclose) | aiztaisa tyuleņ, bez vaicuojumu |
 
-`Desktop.open_windows` ir lūgu reaktivs kortežs, kas tiek aizstuots, kod kaids lūgs attaisuos voi aiztaisuos; pīsaistit pī juo, kab ruodeitu vysus. *Lūgs > Saroksts* (Alt+0) ir komanda `WindowManager`, kū izpylda dorbavērsma; jei saroksta kotru lūgu piec [`list_name()`](../../reference/navml/widgets/window/window.md#windowlist_name), kū lūgs var puorraksteit.
+`Desktop.open_windows` ir lūgu reaktivs kortežs, kas teik aizstuots, kod kaids lūgs attaisuos voi aiztaisuos; pīsaistit pī juo, kab ruodeitu vysus. *Lūgs > Saroksts* (Alt+0) ir komanda `WindowManager`, kū izpylda dorbavērsma; jei saroksta kotru lūgu piec [`list_name()`](../../reference/navml/widgets/window/window.md#windowlist_name), kū lūgs var puorraksteit.
 
 Dorbavērsmys pošys tausteni: Ctrl+F5 lelums/vīta, Alt+Z palelynuošona, F9/Shift+F9 nuokamais/īprīkšejais, Ctrl+F4 aiztaiseišona, Alt+0 saroksts.
 
@@ -119,7 +119,7 @@ assert desktop.active_window is other and other.number == 1
 
 ## Izvieļņu josla īzeimēšonā
 
-Izvieļnis raksta kai kūku. `SubMenu` attaisa izvieļnis lūgu, `MenuItem` pīprosa komandu, `MenuLine` ir atdaleituojs. Īrindys forma tur kotru īrokstu vīnā rindā:
+Izvieļnis roksta kai kūku. `SubMenu` attaisa izvieļnis lūgu, `MenuItem` pīprosa komandu, `MenuLine` ir atdaleituojs. Īrindys forma tur kotru īrokstu vīnā rindā:
 
 ```nml
 from navml.commands import CascadeWindows, CloseWindow, NextWindow, TileWindows, WindowManager, ZoomWindow
@@ -146,15 +146,15 @@ MainMenu(MenuBar):
             tooltip: "Close the active window"
 ```
 
-- Īroksts, kura komandu niviens tagad navar izpildeit, ir pelēks; īroksts bez `command` vysod ir pelēks.
-- `key` tiek ruodeits viņ tik ilgi, cikom nivīna taustenu tabula komandai napīsaista tausteni; pīsaisteitu tausteni nūlosa nu pīsaistis.
-- `tooltip` paruodās viersā attaisteitai izvieļnei; `help_topic` ir tys, kū F1 ruoda, kamār īroksts ir izgaismuots.
+- Īroksts, kura komandu nivīns tagad navar izpyldeit, ir pelēks; īroksts bez `command` vysod ir pelēks.
+- `key` teik ruodeits viņ tik ilgi, cikom nivīna taustenu tabula komandai napīsaista tausteni; pīsaisteitu tausteni nūlosa nu pīsaistis.
+- `tooltip` paruodās viersā attaiseitai izvieļnei; `help_topic` ir tys, kū F1 ruoda, kamār īroksts ir izgaismuots.
 - ✓ blokus īrokstam ir komandys `checks()` (rinda `checked:` blokā `commands:`); `ticked: True` jū atzeimej naatkareigi nu tuo.
 - Dūdit kotrai apakšizvieļnei `id`: piec juo Python jū atrūn (`main_menu.window`).
 
 ## Lūga sova izvieļne
 
-`SubMenu`, kas ir lūga bārns, pīsavīnoj joslai, kamār itys lūgs ir aktivs, nūvītuots ar `after`/`before` (angliskais joslys paraksts). `local_menu` padora itū pošu izvieļni par juo lobuo klikšķa i Shift+F10 izvieļni:
+`SubMenu`, kas ir lūga bārns, pīsavīnoj joslai, kamār itys lūgs ir aktivs, nūvītuots ar `after`/`before` (angliskais joslys paroksts). `local_menu` padora itū pošu izvieļni par juo lobuo klikšķa i Shift+F10 izvieļni:
 
 ```nml
 from navml.commands import CloseWindow, ZoomWindow
@@ -179,7 +179,7 @@ Josla ruoda taidys izvieļnis, kod juos [`context`](../../reference/navml/widget
 
 ## Izvieļnis nu Python
 
-`MenuBar` i `SubMenu` dola [`MenuContainer`](../../reference/navml/widgets/menu/sub_menu/sub_menu.md#menucontainer) metodis. Enkurs (`before=`, `after=`, `remove_entry`) ir īroksts, juo angliskais paraksts bez tildem voi komanda.
+`MenuBar` i `SubMenu` dola [`MenuContainer`](../../reference/navml/widgets/menu/sub_menu/sub_menu.md#menucontainer) metodis. Enkurs (`before=`, `after=`, `remove_entry`) ir īroksts, juo angliskais paroksts bez tildem voi komanda.
 
 <!-- test -->
 ```python
@@ -262,8 +262,8 @@ class FileList(ContextMenuHost, ListViewer):
             self.cursor = index
 ```
 
-Izvielātuo komanda tiek izpildeita nu saiminīka, a na nu tuo, kam beja tastatura. Puorrakstit [`context_menu()`](../../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhostcontext_menu), kab izveiduotu izvieļni, kas atkareiga nu tuo, kas ir zam ruodeituoja.
+Izvielātuo komanda teik izpyldeita nu saiminīka, a na nu tuo, kam beja tastatura. Puorrakstit [`context_menu()`](../../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhostcontext_menu), kab izveiduotu izvieļni, kas atkareiga nu tuo, kas ir zam ruodeituoja.
 
 ## Komandu palete
 
-Alt+Shift+P attaisa Navigator komandu paleti: kotru īslāgtu voi pelēku `MenuItem` ar komandu nu tuos vītys, kur beja tastatura, i vēļ kotru komandu ar nūsaukumu, kū tur pīsaista kaida taustenu tabula. Jaunai komandai navajag nikuo papyldus, kab parōdeitūs: pīteik ar izvieļnis īrokstu voi taustenu pīsaisti ar `title`.
+Alt+Shift+P attaisa Navigator komandu paleti: kotru īslāgtu voi pelēku `MenuItem` ar komandu nu tuos vītys, kur beja tastatura, i vēļ kotru komandu ar nūsaukumu, kū tur pīsaista kaida taustenu tabula. Jaunai komandai navajag nikuo papyldus, kab paruodeitūs: pīteik ar izvieļnis īrokstu voi taustenu pīsaisti ar `title`.

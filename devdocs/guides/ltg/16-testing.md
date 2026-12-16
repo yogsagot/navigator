@@ -1,8 +1,8 @@
 <!-- source: f02053352a6d -->
 # Testēšona
 
-Navigator testi darbynoj eistū lītuotni bez ekrana: vylteigs termināls pīroksta, kas tyktu nūzeimāts, i nūtykumi
-tīk syuteiti ciklam, na īraksteiti ar klaviaturu. Vyss, kas ite aprakstāts, atsarūn
+Navigator testi dorbynoj eistū lītuotni bez ekrana: vylteigs terminals pīroksta, kas tyktu nūzeimāts, i nūtykumi
+teik syuteiti ciklam, na īraksteiti ar klaviaturu. Vyss, kas ite aprakstāts, atsarūn
 [`navigator.testing`](../../reference/navigator/testing.md), kuru `tests/conftest.py` eksportej tuoļuok i spraudni
 importej tīši.
 
@@ -75,14 +75,14 @@ Kotra dareiba ir vīna nu itūs:
 
 | Dareiba | Kū dora `run_app` |
 |---|---|
-| `Event` (`KeyEvent("f5")`, `KeyEvent("a", "a")`, `PasteEvent("text")`, `MouseClickEvent(3, 4, "left")`) | nūsyuta jū, tod gaida, kamēr tys ir apstruoduots i nūzeimāts |
+| `Event` (`KeyEvent("f5")`, `KeyEvent("a", "a")`, `PasteEvent("text")`, `MouseClickEvent(3, 4, "left")`) | nūsyuta jū, tod gaida, cikom tys ir apstruoduots i nūzeimāts |
 | izsaucams objekts, kas pījem lītuotni | izsauc jū ciklā, tod gaida tai pat |
-| [`Until`](../../reference/navigator/testing.md#until)`(predicate, timeout=2.0)` | gaida, kamēr `predicate(app)` ir patīss; piec nūyldzis tests naizadūd |
+| [`Until`](../../reference/navigator/testing.md#until)`(predicate, timeout=2.0)` | gaida, cikom `predicate(app)` ir patīss; piec nūyldzis tests naizadūd |
 
 Tausteņus sauc tai pat kai taustenu tabuluos: `KeyEvent("f8")`, `KeyEvent("h", ctrl=True)`,
 `KeyEvent("x", alt=True)`. Īrakstātai zeimei vajag juos tekstu: `KeyEvent("n", "n")`.
 
-Nūtykumi, kas nūsyuteiti nu vīna izsaucama objekta, nūkļyust vīnā paketē, i tai tīk testāts princips „vīns kadrs
+Nūtykumi, kas nūsyuteiti nu vīna izsaucama objekta, nūkļyust vīnā paketē, i tai teik testāts princips „vīns kadrs
 iz paketi”. Izjāmums dareibā izraisa testa naveiksmi ar itū izjāmumu. `run_app` atdūd tū, kas tyka nūdūts
 `app.exit(result)`.
 
@@ -110,7 +110,7 @@ run_app(app, [
 - [`IDLE`](../../reference/navigator/testing.md#idle): kotrs uzdavums, kuru aizsuoce `spawn`, ir beidzīs. Nadar
   vaļā palyktam dialogam, kurs pats nikod nabeidzās.
 - [`LISTED`](../../reference/navigator/testing.md#listed): kotra paneļa saroksts ir atguojs. Lītoj jū piec paneļa
-  puorvītuošonys, puorkuortuošonys voi aizpildeišonys ar meklēšonys rezultatim.
+  puorvītuošonys, puorkuortuošonys voi aizpyldeišonys ar meklēšonys rezultatim.
 - `app.modal` ir augšejais dialogs voi None.
 
 ## Cikla vadeišona pošam
@@ -153,7 +153,7 @@ with Sandbox(Path("home").resolve()):
 assert (files / "reports").is_dir()
 ```
 
-`handled(app)` gaida, kamēr kotrs nūsyuteitais nūtykums ir apstruoduots i nūzeimāts: tū gaidi, ja tausteņam
+`handled(app)` gaida, cikom kotrs nūsyuteitais nūtykums ir apstruoduots i nūzeimāts: tū gaidi, ka tausteņam
 nikas radzams nav juomaina.
 
 ## Lūgreika voi modeļa testēšona tīši
@@ -183,7 +183,7 @@ assert seen == [0, 1]
 ```
 
 Lūgreika efekti suocās `mounted()`, tuopec jam vyspyrms juobyun dzeivā kūkā: padori jū par `Application` sakni iz
-vylteiga termināļa.
+vylteiga terminaļa.
 
 <!-- test -->
 ```python
@@ -253,7 +253,7 @@ assert len(terminal.frames) == 1          # only the first changed anything
 assert "#" in terminal.painted
 ```
 
-`FakeTerminal` pīroksta ari tū, kū lītuotne prosa terminālam: `bells`, `clipboard`, `notifications`, `title`.
+`FakeTerminal` pīroksta ari tū, kū lītuotne prosa terminalam: `bells`, `clipboard`, `notifications`, `title`.
 
 ## Datubaze testūs
 
@@ -275,7 +275,7 @@ Nikas, kū tests īroksta, nanūkļyust `~/.local/state/navigator/navigator.db`;
 
 ## Sacīkšu stuovūkļu atkluošona
 
-Divi vidis mainīgī padora pavadīnu laiku naideigu, tuopec tests, kas paļaunās iz veiksmi, naizadūd kotru reizi, na
+Divi vidis maineigī padora pavadīnu laiku naideigu, tuopec tests, kas paļaunās iz veiksmi, naizadūd kotru reizi, na
 reizi symts palaišonu:
 
 ```sh
@@ -285,19 +285,19 @@ NAVIGATOR_SLOW_THREADS=0.05 NAVIGATOR_SLOW_SCANS=1 ./venv/bin/python -m pytest t
 
 - `NAVIGATOR_SLOW_THREADS=SECONDS` aizkavej vysu, kas nūsyuteits pavadīnu pyulam (`asyncio.to_thread`,
   `Background`), i kotru navkit, navml voi Navigator pavadīnu. Palaid jū piec tuo, kai esi uzraksteis testu, kas kaut
-  kū attaisa, nūlosa, saglaboj voi uzskaita.
+  kū attaisa, nūlosa, saglobuoj voi uzskaita.
 - `NAVIGATOR_SLOW_SCANS=1` pīlīk paneļu direktoreju skenēšonu. Testam, kas naizadūd viņ ar jū, vajag `LISTED`.
 
-## Eistā terminālī
+## Eistā terminalī
 
-Tū, kū vylteigs termināls navar parūdeit (raw režimu, faktiski nūsyuteituos vadeibys sekvencis, `SIGWINCH`), testej,
-palaižūt `python -m navigator` iz pty. `tests/test_pty_end_to_end.py` tū dora, i jū izlaiž, ja viņ tū naprosa:
+Tū, kū vylteigs terminals navar parūdeit (raw režimu, faktiski nūsyuteituos vadeibys sekvencis, `SIGWINCH`), testej,
+palaižūt `python -m navigator` iz pty. `tests/test_pty_end_to_end.py` tū dora, i jū izlaiž, ka viņ tū naprosa:
 
 ```sh
 NAVIGATOR_PTY_TESTS=1 ./venv/bin/python -m pytest tests/test_pty_end_to_end.py
 ```
 
-Paraugs: sazarot procesu iz pty, īstateit juo lelumu, raksteit tausteņu baitus, nūlaseit atbiļdi i padūt jū `pyte`.
+Paraugs: sazaruot procesu iz pty, īstateit juo lelumu, raksteit tausteņu baitus, nūlaseit atbiļdi i padūt jū `pyte`.
 
 ```python
 import fcntl

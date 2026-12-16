@@ -2,7 +2,7 @@
 # Dialog
 
 Rūmeits, centrā nūlykts, modals lūgs ar pogu rindu i atbiļdi: Turbo Vision `TDialog`. Kotra cyta itūs vitrinys
-vadeikla parasti dzeivoj kaidā nu jim. Dialogs ir [Modal](modal.md) ar pogom.
+vadeikla parostai dzeivoj kaidā nu jim. Dialogs ir [Modal](modal.md) ar pogom.
 
 ![Dialogs, kas vaicoj, voi dzēst failu, ar pogom Yes i No](../../en/widgets/shots/dialog.svg)
 
@@ -100,7 +100,7 @@ class RenameDialog(Dialog):
 | `prompt` | `""` | Teksta rinda viers pogom. |
 | `modal_width`, `modal_height` | `50`, `10` | Lelums, kuru jis prosa; jis teik nūlykts centrā. |
 | `first_focus` | `None` | Vadeikla, kura pyrmuo dabuj tastaturu. |
-| `help_topic` | `""` | Kū F1 ruoda, kamer tastatura ir itymā lūgā. |
+| `help_topic` | `""` | Kū F1 ruoda, kamār tastatura ir itymā lūgā. |
 | `closable` | `True` | Voi styurs `[■]` teik zeimāts i aiztaisa jū. |
 | `close_on_outside_click` | `False` | Voi klikšķs uorpus jū atceļ, kai tū dora Esc. |
 | `buttons_row` | juo pošys | Dialoga pošys pogys, pādejuos tabulacejis seceibā; sovys uzskaitit ar `buttons: "none"`. |

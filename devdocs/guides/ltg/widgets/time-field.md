@@ -1,7 +1,7 @@
 <!-- source: 2238d4e7a151 -->
 # TimeField
 
-Paraksts, rinda ar laiku i poga `▐↓▌`, kas izmat pulksteņa ciparneicu, nu kuras laiku izavēlēt: [Field](field.md), kura vāsturis poga ir [TimeButton](time-button.md). Rinda ir [MaskedLine](masked-line.md) ar cipariem tymuos vītuos, kuras jim dūd `time_format`.
+Paraksts, rinda ar laiku i poga `▐↓▌`, kas izmat pulksteņa ciparneicu, nu kuruos laiku izavielēt: [Field](field.md), kura vāsturis poga ir [TimeButton](time-button.md). Rinda ir [MaskedLine](masked-line.md) ar cipariem tymuos vītuos, kuruos jim dūd `time_format`.
 
 ![Laika lauks ar 09:30:00 dialogā](../../en/widgets/shots/time-field.svg)
 
@@ -28,9 +28,9 @@ AlarmDialog(Dialog):
         time_format: "%H:%M:%S"
 ```
 
-Taipat kai [DateField](date-field.md), `TimeField` nav sova augstuma: rokstit `height: 1`. `value` ir rindys teksts tymā pīraksteibā, kū nūsoka `time_format`; īstatit jū, kod lauks jau ir izveidōts.
+Taipat kai [DateField](date-field.md), `TimeField` nav sova augstuma: rokstit `height: 1`. `value` ir rindys teksts tymā pīraksteibā, kū nūsoka `time_format`; īstatit jū, kod lauks jau ir izveiduots.
 
-12 stuņžu formats (`%I:%M %p`) tiek laseits i raksteits ar `am`/`pm`; formats bez `%S` atstuoj sekundis ari uorpus ciparneicys.
+12 stuņžu formats (`%I:%M %p`) teik laseits i raksteits ar `am`/`pm`; formats bez `%S` atstuoj sekundis ari uorpus ciparneicys.
 
 ## Python kodā
 
@@ -63,7 +63,7 @@ Juo bārnim ir id: `caption` ([Label](label.md)), `entry` ([MaskedLine](masked-l
 
 | Tausteņs | Kū dora |
 |---|---|
-| cipari | Tiek raksteiti tymuos vītuos, kuras jim dūd formats |
+| cipari | Teik raksteiti tymuos vītuos, kuruos jim dūd formats |
 | Up, Down | Maina laiku par vīnu vīnesteibu tymā vītā, kur ir teksta kursors, apgrīžūtīs puori dīnys golam |
 | Alt+Down | Izmest pulksteņa ciparneicu |
 | Alt+burts | Paraksta atzeimātais burts nūdūd fokusu rindai |

@@ -1,8 +1,8 @@
 <!-- source: c5da391243bf -->
 # InputLine
 
-Vīna redigejama teksta rinda ar teksta kursoru: Turbo Vision `TInputLine`. Parasti jei atsarūn dialogā, bīži
-[Field](field.md) vydā, kas pīlik parakstu i vāsturis pogu.
+Vīna redigejama teksta rinda ar teksta kursoru: Turbo Vision `TInputLine`. Parostai jei atsarūn dialogā, bīži
+[Field](field.md) vydā, kas pīlik parokstu i vāsturis pogu.
 
 ![Īvodrinda dialogā ar "readme.txt"](../../en/widgets/shots/input-line.svg)
 
@@ -72,7 +72,7 @@ Tekstu nūlaseit nu `accept()` voi piec tam, kod dialogs atbiļdējs: `name.valu
 | Backspace, Delete | Dzēst zeimi voi atlasi |
 | Ctrl+Insert, Ctrl+C | Kopēt atlasi |
 | Shift+Insert, Ctrl+V | Īlikt |
-| Down | Izmest vāsturi, ja rindai tuo ir |
+| Down | Izmest vāsturi, ka rindai tuo ir |
 
 Pelis pogys nūspīšona nūlik teksta kursoru zam pelis ruodeituoja, vylkšona atlasa i dubultklikšķs atlasa vuordu.
 

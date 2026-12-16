@@ -1,8 +1,8 @@
 <!-- source: 211bd575d6ff -->
 # Nūtykumu cikls
 
-Vyss struoduoj vīnā asyncio ciklā, kurs pīder [`Application`](../../reference/navkit/application.md#application).
-Apstruoduotuoji, efekti, taimeri i zeimēšona dora sovu kuortā vīnā i tymā pošā ciklā; tikai diska i teikla dorbs īt
+Vyss struoduoj vīnā asyncio ciklā, kurs pīdar [`Application`](../../reference/navkit/application.md#application).
+Apstruoduotuoji, efekti, taimeri i zeimēšona dora sovu kuortā vīnā i tymā pošā ciklā; viņ diska i teikla dorbs īt
 iz pavadīnim.
 
 ## Palaišona i apturēšona
@@ -31,7 +31,7 @@ cikls jau ir.
 
 Kotrā apgrīzīnī cikls jem **vysus nūtykumus, kas stuov rindā** (paketi), nūsyuta jūs vīnu piec ūtra, izpylda
 reaktivūs efektus, kurus jī ir īlykuši rindā, i tod zeimej **vīnu** kadru. Kadru saleidzynoj ar īprīkšejū, tai ka
-īraksteitys tiek tikai izmaineitys šyuņys. Īlīkšona voi peļs vylkšona moksoj vīnu puorzeimēšonu, na pa vīnai iz kotru
+īraksteitys teik viņ izmaineitys šyuņys. Īlīkšona voi peļs vylkšona moksoj vīnu puorzeimēšonu, na pa vīnai iz kotru
 nūtykumu.
 
 ```text
@@ -92,7 +92,7 @@ app.call_from_thread(panel.reload)  # from a watcher thread: runs on the loop, t
 
 ## Apstruoduotuoji ir `async def`
 
-Kotru `on_*` metodi gaida ar await, tuopēc jai juobyun `async def`; parostu `def` nūraida jau tod, kod klase tiek
+Kotru `on_*` metodi gaida ar await, tuopēc jai juobyun `async def`; parostu `def` nūraida jau tod, kod klase teik
 radeita.
 
 ```python
@@ -107,8 +107,8 @@ Dzeivis cikla uoķim, kurus tymā vītā, kur jūs sauc, navar gaideit ar await,
 
 ## Apstruoduotuojs dorbu suoc, a jū nagaida
 
-Cikls zeimej tikai piec tuo, kai apstruoduotuojs ir atsagrīzs. Apstruoduotuojs, kurs ar await gaida kū taidu, kū
-atrisinuotu kaids vāluoks tausteņa nūspīdīņs -- dialoga atbiļdi --, aiztur ciklu: dialogs nikod natiek zeimēts, i
+Cikls zeimej viņ piec tuo, kai apstruoduotuojs ir atsagrīzs. Apstruoduotuojs, kurs ar await gaida kū taidu, kū
+atrisinuotu kaids vāluoks tausteņa nūspīdīņs -- dialoga atbiļdi --, aiztur ciklu: dialogs nikod nateik zeimēts, i
 tausteņs nikod naatnuok. Taidu dorbu suoc ar [`spawn()`](../../reference/navkit/widget.md#widgetspawn) i atsagrīz.
 
 ```python
@@ -125,7 +125,7 @@ class Panel(Widget):
 ```
 
 `Dialog.execute()` izmat izjāmumu, ka tū gaida ar await apstruoduotuoja vydā, na īkuort. Palaistu uzdavumu tur
-lītuotne, tū atceļ, kod lītuotne apstuoj, i izjāmums nu juo tiek ziņuots taipat kai apstruoduotuoja.
+lītuotne, tū atceļ, kod lītuotne apstuoj, i izjāmums nu juo teik ziņuots taipat kai apstruoduotuoja.
 
 <!-- test -->
 ```python
@@ -166,7 +166,7 @@ assert "working" in terminal.frames[1]  # painted while the task was still aslee
 [`call_every(seconds, callback)`](../../reference/navkit/application.md#applicationcall_every) ar await gaida
 `async` atzvanis funkceju (callback) ik piec *seconds*; [`call_later()`](../../reference/navkit/application.md#applicationcall_later)
 vīnu reizi. Obi atdūd [`Repeat`](../../reference/navkit/application.md#repeat), kuru var `cancel()`. Kotrs taimera
-tikšķis struoduoj paketē taipat kai nūtykums, tai ka piec juo efekti tiek izpildeiti i zeimēts vīns kadrs.
+tikšķis struoduoj paketē taipat kai nūtykums, tai ka piec juo efekti teik izpyldeiti i zeimēts vīns kadrs.
 
 Lūgreika taimeri suoc `mounted()` i atceļ `unmounting()`:
 
@@ -201,7 +201,7 @@ run_app(Application(ticker, terminal=FakeTerminal()), [Until(lambda app: ticker.
 ## Nikas, kas var gaideit iz diska, nastruoduoj ciklā
 
 Lāns disks voi nūmyrs teikla montiejums nadreikst sasaļdēt ekranu. Laseišona, raksteišona i sarokstu izveide īt iz
-pavadīni; cikls tikai pajam atbiļdi. Izjāmums ir atsevišķi lāti sistemys izsaukumi iz ceļa, kuru lītuotuojs nupat
+pavadīni; cikls viņ pajam atbiļdi. Izjāmums ir atsevišķi lāti sistemys izsaukumi iz ceļa, kuru lītuotuojs nupat
 nūsauce.
 
 Lūgreika nalelai laseišonai lītoj [`navml.background.Background`](../../reference/navml/background.md#background):
@@ -248,11 +248,11 @@ run_app(Application(preview, terminal=FakeTerminal()),
 assert preview.text == "first line"
 ```
 
-Pavadīņs drīkst aiztikt tikai parostys vierteibys, nikod reaktivu atributu voi lūgreiku: nūdūd rezultatu `done`.
+Pavadīņs drīkst aiztikt viņ parostys vierteibys, nikod reaktivu atributu voi lūgreiku: nūdūd rezultatu `done`.
 
 Garai operacejai ar progresa lūgu Navigator ir
 [`run_with_progress()`](../../reference/navigator/lib/system/progress.md#run_with_progress). Jis palaiž `func`
-pavadīnī i attaisa lūgu tikai tod, ka dorbs ilgst garuok nakai mirkli; lūga poga *Atceļt* aptur
+pavadīnī i attaisa lūgu viņ tod, ka dorbs ilgst garuok nakai mirkli; lūga poga *Atceļt* aptur
 [`Job`](../../reference/navigator/lib/system/job.md#job), kuru dorbinīks puorbauda.
 
 ```python

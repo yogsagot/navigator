@@ -49,20 +49,20 @@ def example() -> Dialog:
     return dialog
 ```
 
-Jis suoc grīztīs, kod tiek pīmontāts, i beidz, kod tiek nūjimts: ar rūku nikas nav juoīslādz voi juoizslādz. Īstatit `interval` iz `0`, kab jis stuovātu mīrā, voi paslēpit jū (`visible`), kod dorbs ir padareits.
+Jis suoc grīztīs, kod teik pīmontāts, i beidz, kod teik nūjimts: ar rūku nikas nav juoīslādz voi juoizslādz. Īstatit `interval` iz `0`, kab jis stuovātu mīrā, voi paslēpit jū (`visible`), kod dorbs ir padareits.
 
 ## Eipašeibys
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
 | `interval` | `100` | Milisekundis storp kadrim; `0` voi mozuok jū aptur. |
-| `frame` | `0` | Kurs kadrs tiek ruodeits; jis skaita iz augšu bez gola, šyuna ruoda jū piec moduļa nu kūpys garuma. |
+| `frame` | `0` | Kurs kadrs teik ruodeits; jis skaita iz augšu bez gola, šyuna ruoda jū piec moduļa nu kūpys garuma. |
 
 | Stila eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
 | `frames` | `auto` | Zeimis, caur kurom jis grīžās: `auto` i `dos` (`▌▀▐▄`), `braille` (`⠋⠙⠹…`) voi `ascii`. |
 
-Juo pošys vierteibys tiek pīškiertys piec izveidis (`spinner.interval = 0`), a na padūtys kai atslāgvuordi.
+Juo pošys vierteibys teik pīškiertys piec izveidis (`spinner.interval = 0`), a na padūtys kai atslāgvuordi.
 
 ## Verīs ari
 

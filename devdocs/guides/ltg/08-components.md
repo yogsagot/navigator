@@ -18,7 +18,7 @@ label/
 ```
 
 `from navml.widgets.dialog.label import Label` dūd apvīnuotū klasi. Importejūt ģenerātuo klase kliust par ar rūku
-raksteituos klasis bazi, tuoleļ `label.py` redz kotru eipašeibu i bārnu, kuru deklarej īzeimēšona.
+raksteituos klasis bazi, tuoleļ `label.py` radz kotru eipašeibu i bārnu, kuru deklarej īzeimēšona.
 
 Tam, kurs komponentu importej, vysys treis formys ir savstarpeji aizvītojamys:
 

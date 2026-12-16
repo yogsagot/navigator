@@ -1,13 +1,13 @@
 <!-- source: 4c2eabd8dc21 -->
 # Toast
 
-Garamejūšs vuords: mozs lūdzeņš ruomī, kas pasoka, ka kaut kas nūtics, pīvadumam, ka beidzēs kopēšona fonā, i aizīt pats piec dažom sekundem voi piec klikšķa. Jis nikod napajem tastaturu i nagaida nikaidys atbiļdis; tam lītojit [Dialog](dialog.md).
+Garamejūšs vuords: mozs lūdzeņš ruomī, kas pasoka, ka kaut kas nūtics, pīvadumam, ka beidzēs kopiešona fonā, i aizīt pats piec dažom sekundem voi piec klikšķa. Jis nikod napajem tastaturu i nagaida nikaidys atbiļdis; tam lītojit [Dialog](dialog.md).
 
 ![Īsziņa ar parakstu Copy, kas soka 12 files copied, ekrana lobajā apakšejā styurī](../../en/widgets/shots/toast.svg)
 
 ## Īzeimēšonā
 
-Īsziņa tiek izveidōta, kod kaut kas nūteik, tuo ka jū paruoda nu apstruoduotuoja, a na deklarej. Lūgs tūmār var jai dūt sovu vītu:
+Īsziņa teik izveiduota, kod kaut kas nūteik, tuo ka jū paruoda nu apstruoduotuoja, a na deklarej. Lūgs tūmār var jai dūt sovu vītu:
 
 ```nml
 from navml.widgets.toast import Toast
@@ -72,9 +72,9 @@ def show(root, text):
 |---|---|---|
 | `text` | `""` | Kū jei soka, vīnā rindā. |
 | `title` | `""` | Iz viersejuo kraja, kai lūga viersroksts. |
-| `seconds` | `5.0` (`TOAST_SECONDS`) | Cik ilgi jei palīk; `0.0` voi mozuok — cikom nūklikšķynuos. Decimalskaitlis: `seconds=0` tiek atraideits. |
+| `seconds` | `5.0` (`TOAST_SECONDS`) | Cik ilgi jei palīk; `0.0` voi mozuok — cikom nūklikšķynuos. Decimalskaitlis: `seconds=0` teik atraideits. |
 | `natural_width` | aprēķinuots | Cik plota jei gribātu byut: teksts ar atstarpi i ruomi obejuos pusēs, voi vīta viersrokstam. |
-| `gone` | `None` | Tiek izsaukts ar īsziņu, kod jei aizguojuse. |
+| `gone` | `None` | Teik izsaukts ar īsziņu, kod jei aizguojuse. |
 
 Juos augstums ir 3 rindys. Kreisais klikšķs iz juos jū nūjem. Juos kruosys ir stilu lopys `Toast` nūteikuma kruosys, Navigator temuos — padūma kruosys.
 

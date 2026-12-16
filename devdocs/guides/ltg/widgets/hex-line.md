@@ -87,11 +87,11 @@ def example() -> Dialog:
 |---|---|
 | `0`-`9`, `A`-`F` | Īstota augstuokū pusbaitu, tod zamuokū, tod īt tuoļuok; aiz gola vyspyrms teik pīlikts baits `00` |
 | Left, Right | Par pusbaitu |
-| Backspace | Dzēš baitu pyrma (tū, kas zam kursora, ja kursors ir iz juo zamuokuo pusbaita) |
+| Backspace | Dzēš baitu pyrma (tū, kas zam kursora, ka kursors ir iz juo zamuokuo pusbaita) |
 | Delete | Dzēš baitu zam kursora |
 | Up | Īprīkšejuo vadeikla, kai Shift+Tab |
 
-Kotrs cyts drukojams tausteņs teik nūreits. Tab, Enter i Esc pīdar dialogam. Obi kursori sekoj ūtrs ūtram, i rinda palīk nu kreisuos iz lobū ari spoguļuotā ekranā.
+Kotrs cyts drukojams tausteņs teik nūreits. Tab, Enter i Esc pīdar dialogam. Obi kursori sekoj ūtrs ūtram, i rinda palīk nu kreisuos iz lobū ari spūguļuotā ekranā.
 
 ## Verīs ari
 

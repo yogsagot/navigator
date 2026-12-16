@@ -1,7 +1,7 @@
 <!-- source: 78e589ee2582 -->
 # ProgressBar
 
-Jūsla, kura pīsapylda, kai dorbs tiek padareits: `value` nu `total`, zeimāta ar DOS Navigator mārītuoja zeimem, `█` padareitajai daļai i `▒` pārejai. Jei ir tik gara, kaidu jū pasoka tys, kas jū nūlik; procentus voi skaitu blokus raksteit jums pošim.
+Jūsla, kura pīsapylda, kai dorbs teik padareits: `value` nu `total`, zeimāta ar DOS Navigator mārītuoja zeimem, `█` padareitajai daļai i `▒` puorejai. Jei ir tik gara, kaidu jū pasoka tys, kas jū nūlik; procentus voi skaitu blokus raksteit jums pošim.
 
 ![Dialogs, kas kopej failus, juo jūsla divom pīktuom pylna i zam juos 40%](../../en/widgets/shots/progress-bar.svg)
 
@@ -69,7 +69,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-Dorbs, kū dora pavadīnī, ziņoj vīnkuoršūs laukūs; puorkopejit jūs iz `value` ciklā (ar taimeri voi nūsyuteitu nūtykumu), nikod nu paša pavadīna.
+Dorbs, kū dora pavadīnī, ziņoj vīnkuoršūs laukūs; puorkopejit jūs iz `value` ciklā (ar taimeri voi nūsyuteitu nūtykumu), nikod nu poša pavadīna.
 
 ## Eipašeibys
 
@@ -78,14 +78,14 @@ Dorbs, kū dora pavadīnī, ziņoj vīnkuoršūs laukūs; puorkopejit jūs iz `v
 | `value` | `0` | Cik tuoli dorbs ir tics. |
 | `total` | `0` | Cik tuoli tys īt. `0` voi mozuok ir dorbs bez nikuo, paruodeits kai padareits. |
 | `fraction` | aprēķinuots | Cik padareits, nu 0 da 1. |
-| `percent` | aprēķinuots | Vasali procenti, nūapoļuoti iz zemu: 100 viņ tod, kod dorbs pabeigts. |
+| `percent` | aprēķinuots | Vasali procenti, nūapoļuoti iz zamu: 100 viņ tod, kod dorbs pabeigts. |
 
 | Stila eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
 | `chars` | `dos` | Zeimis: `dos` (`█▒`) voi `ascii` (`#.`). |
-| `::done` daļa | lūgreika stils | Padareituo daļa, kab stilu lopa tū varātu nūkruosuot cytaiž nakai pārejū. |
+| `::done` daļa | lūgreika stils | Padareituo daļa, kab stilu lopa tū varātu nūkruosuot cytaiž nakai puorejū. |
 
-Juos augstums piec nūklusiejuma ir vīna rinda. Ja jai nav sova `tooltip`, pelis apturiešona iz juos ruoda, cik tīši ir padareits, nu cik, i kas vēļ palics.
+Juos augstums piec nūklusiejuma ir vīna rinda. Ka jai nav sova `tooltip`, pelis apturiešona iz juos ruoda, cik tīši ir padareits, nu cik, i kas vēļ palics.
 
 ## Verīs ari
 

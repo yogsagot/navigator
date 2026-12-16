@@ -62,7 +62,7 @@ PickDialog(Dialog):
 
 Sarokstus aizpylda nu Python ar `show(items)`, kas saroksta nu augšys i meklēšonu suoc nu jauna. Enter voi
 dubultklikšķs izsyuta `ChosenEvent` ar elementu, kas Python pusi sasnīdz kai `on_files_chosen` i `on_dirs_chosen`.
-Rūts seko tam, kū programa īlik juos `item`. [FileDialog](file-dialog.md) ir vyss itys, sasaistēts kūpā.
+Rūts sekoj tam, kū programa īlik juos `item`. [FileDialog](file-dialog.md) ir vyss itys, sasaisteits kūpā.
 
 ## Python kodā
 
@@ -98,8 +98,8 @@ def example() -> Dialog:
     return dialog
 ```
 
-Programa parasti nūlosa eistu direktoreju ar `scan(directory, wildcard, hidden)`, kas atbiļd obejuos pusis: failus,
-kas atbylst aizvītuotuojzeimei, piec vuorda, i direktorejis ar `..` pyrmuo. Jis gaida uz diska, tuopēc nūlaseit jū
+Programa parostai nūlosa eistu direktoreju ar `scan(directory, wildcard, hidden)`, kas atbiļd obejuos pusis: failus,
+kas atbylst aizvītuotuojzeimei, piec vuorda, i direktorejis ar `..` pyrmuo. Jis gaida iz diska, tuopēc nūlaseit jū
 pavadīnā, kai tū dora `FileDialog` ar [`Background`](../../../reference/navml/background.md#background) paleidzeibu:
 
 ```python
@@ -128,7 +128,7 @@ files, dirs = scan(Path.home(), "*.md", hidden=False)
 | `item` | `None` | Īroksts, kū aproksta ūtrā rinda: vuords, lelums voi *Direktoreja*, datums. |
 | `name_width` | `12` | Vuordu kolonys plotums: garuokais saroksteitais vuords, vysmoz divpadsmit. |
 
-Kai rūts roksta datumu, nūsoka `FileInfoPane.stamp`, sekunžu funkceja (`DD-MM-YY HH:MM`, ja lītuotne jū klasē
+Kai rūts roksta datumu, nūsoka `FileInfoPane.stamp`, sekunžu funkceja (`DD-MM-YY HH:MM`, ka lītuotne jū klasē
 naaizstoj).
 
 ## Nūtykumi i tausteni

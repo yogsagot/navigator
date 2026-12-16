@@ -1,7 +1,7 @@
 <!-- source: 2d50aa797923 -->
 # DateButton
 
-`▐↓▌` blakus datuma rindai i `Calendar`, kuru jei izmat: Turbo Vision `TCalendarView` ar kursoru, kurs izvālās. Poga nūlosa sovu rindu piec `date_format`, atsaver iz tuos dīnys (voi šudiņ) i īroksta izavielātū dīnu atpakaļ tymā pošā pīrakstā. [DateField](date-field.md) ir paraksts, rinda i itei poga vīnā.
+`▐↓▌` blakus datuma rindai i `Calendar`, kuru jei izmat: Turbo Vision `TCalendarView` ar kursoru, kurs izavielej. Poga nūlosa sovu rindu piec `date_format`, atsaver iz tuos dīnys (voi šudiņ) i īroksta izavielātū dīnu atpakaļ tymā pošā pīrakstā. [DateField](date-field.md) ir paraksts, rinda i itei poga vīnā.
 
 ![Datuma rinda ar izmestu kalendaru, 2026 goda marts](../../en/widgets/shots/date-button.svg)
 
@@ -67,7 +67,7 @@ def example() -> Dialog:
 
 ## Kalendars
 
-Kalendars ruoda mienesi: mienesi i godu storp divom bultom viersejā rindā, nedeļys dīnu nūsaukumus, sešys nedeļys i zam jūs dīnu zam kursora, pīraksteitu `date_format` formā -- tū, kū izvēle īraksteis. Nedeļys suocās ar pyrmūdīni (`first_weekday`, voi `CalendarView.default_first_weekday` vysim kalendarim). Klikšķs iz mienesa voi goda izmat jūs sarokstu. `CalendarView` ir tys pats režgs bez ruoma, sovam lūgam.
+Kalendars ruoda mienesi: mienesi i godu storp divom bultom viersejā rindā, nedeļys dīnu nūsaukumus, sešys nedeļys i zam jūs dīnu zam kursora, pīraksteitu `date_format` formā -- tū, kū izviele īraksteis. Nedeļys suocās ar pyrmūdīni (`first_weekday`, voi `CalendarView.default_first_weekday` vysim kalendarim). Klikšķs iz mienesa voi goda izmat jūs sarokstu. `CalendarView` ir tys pats režgs bez ruoma, sovam lūgam.
 
 | `CalendarView` eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
@@ -76,7 +76,7 @@ Kalendars ruoda mienesi: mienesi i godu storp divom bultom viersejā rindā, ned
 | `date_format` | `""` | Kai rinda zam nedeļom pīroksta dīnu; tukšs -- taidys rindys nav. |
 | `system` | `"gregorian"` | Kalendars, kurā ir režgs, atslāga nu `navml.calendars.SYSTEMS`. |
 | `label` | `""` | Kalendars, kurā rinda zam nedeļom pīroksta dīnu. |
-| `compact` | `False` | Tikai tuos nedeļys, kuruos ir mienesī, pīraksteituo rinda tīši zam jūs. |
+| `compact` | `False` | Viņ tuos nedeļys, kuruos ir mienesī, pīraksteituo rinda tīši zam jūs. |
 
 ## Eipašeibys
 
@@ -105,10 +105,10 @@ Kalendarā:
 | T | Šudiņ |
 | M, Y | Izmat mienešu voi godu sarokstu |
 | Tab, Shift+Tab | Storp dīnom, mienesi i godu |
-| Enter, Space | Izavēlēt dīnu: jei īīt rindā |
+| Enter, Space | Izavieleit dīnu: jei īīt rindā |
 | Esc | Aiztaiseit, atstuojūt rindu taidu, kaida jei beja |
 
-Klikšķs iz dīnys jū izvālās; klikšķs iz bultys voi pelis ritenis puorsit mienesi.
+Klikšķs iz dīnys jū izavielej; klikšķs iz bultys voi pelis ritenis puorsit mienesi.
 
 ## Verīs ari
 

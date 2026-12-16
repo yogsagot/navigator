@@ -1,7 +1,7 @@
 <!-- source: 1c0cf3dcafd1 -->
 # Desktop
 
-Slānis, iz kura dzeivoj lūgi: Turbo Vision `TDeskTop`, bez juo fona. Jis glabuoj lūgu seceibu (viersejam ir tastatura), numerej jūs nu 1 da 9 i izpylda lūgu komandys: palelynuošona, nuokamais, aiztaiseišona, izkluošona blokūs, kaskade, saroksts. Dorbavērsma pati nikuo nazeimej, tuo ka vyss, kas ir aiz juos, redzams storp lūgim; ite tys ir DOS Navigator dorbavērsmys raksts.
+Slānis, iz kura dzeivoj lūgi: Turbo Vision `TDeskTop`, bez juo fona. Jis glabuoj lūgu seceibu (viersejam ir tastatura), numerej jūs nu 1 da 9 i izpylda lūgu komandys: palelynuošona, nuokamais, aiztaiseišona, izkluošona blokūs, kaskade, saroksts. Dorbavērsma pati nikuo nazeimej, tuo ka vyss, kas ir aiz juos, radzams storp lūgim; ite tys ir DOS Navigator dorbavērsmys raksts.
 
 ![Divi puorsaklojūši lūgi iz dorbavērsmys, ūtrais viersā i aktivs](../../en/widgets/shots/desktop.svg)
 
@@ -45,7 +45,7 @@ Workspace(Desktop):
                 fill: 1
 ```
 
-Nūlicit dorbavērsmu tur, kur lūgi dreikst īt, parostai aizpyldūt jūslu storp izvieļnis joslu i taustenu joslu; juos lelumu pīsaista tys, kurs jū nūlik, i kotrs lūgs, kod jei sarūk, tiek atvylkts atpakaļ iz juos.
+Nūlicit dorbavērsmu tur, kur lūgi dreikst īt, parostai aizpyldūt jūslu storp izvieļnis joslu i taustenu joslu; juos lelumu pīsaista tys, kurs jū nūlik, i kotrs lūgs, kod jei sarūk, teik atvylkts atpakaļ iz juos.
 
 ## Python kodā
 
@@ -92,11 +92,11 @@ desktop.tile()                 # Window > Tile; also cascade() and close_all()
 | `open_windows` | Lūgi tymā seceibā, kurā jī atguoja, kortežs, kū aizvītoj, kod kaids lūgs atsaver voi aizsaver. Reaktivs: pīsaistit jam, kab jūs uzskaiteitu. |
 | `open(window)` | Nūlikt lūgu viersā, dūt jam numeru i tastaturu. |
 | `activate(window)` | Pacelt lūgu i atdūt jam vadeiklu, kurai pādejai beja juo tastatura. |
-| `close_window(window)` | Nūjimt lūgu; nuokamais tiek aktivizāts, i numeri sabīdās. |
-| `windows()` | Lūgi, nu zemuokuo da viersejuo. |
-| `window_numbered(n)` | Lūgs ar numeru *n*, ja taids ir. |
+| `close_window(window)` | Nūjimt lūgu; nuokamais teik aktivizāts, i numeri sabīdās. |
+| `windows()` | Lūgi, nu zamuokuo da viersejuo. |
+| `window_numbered(n)` | Lūgs ar numeru *n*, ka taids ir. |
 | `next_window()`, `previous_window()` | Aktivizēt nuokamū voi īprīkšejū lūgu. |
-| `tile()`, `cascade()`, `close_all()` | DOS Navigator *Lūgs > Blokus*, *Kaskade* i *Slēgt vysus*. |
+| `tile()`, `cascade()`, `close_all()` | DOS Navigator *Lūgs > Blokus*, *Kaskade* i *Aiztaiseit vysus*. |
 
 ## Nūtykumi i tausteni
 

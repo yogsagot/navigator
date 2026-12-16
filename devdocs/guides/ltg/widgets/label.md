@@ -1,7 +1,7 @@
 <!-- source: b17231b80132 -->
 # Label
 
-Paraksts, kurs pīdar vadeiklai blakus: Turbo Vision `TLabel`. Juo atzeimātais burts voi klikšķs iz juo līk tastaturu vadeiklā, kuru nūsauc juo `link`, i jis izagaismoj, kamer tai vadeiklai ir tastatura.
+Paraksts, kurs pīdar vadeiklai blakus: Turbo Vision `TLabel`. Juo atzeimātais burts voi klikšķs iz juo līk tastaturu vadeiklā, kuru nūsauc juo `link`, i jis izagaismoj, kamār tai vadeiklai ir tastatura.
 
 ![Divi paraksti blakus divom īvodrindom dialogā](../../en/widgets/shots/label.svg)
 
@@ -71,7 +71,7 @@ def example() -> Dialog:
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `text` | `""` | Paraksts ar vīnu `~A~` pōsmu, kurs atzeimoj burtu, ar kū jū sasnīdz. |
+| `text` | `""` | Paraksts ar vīnu `~A~` puosmu, kurs atzeimoj burtu, ar kū jū sasnīdz. |
 | `align` | `"left"` | `left`, `center` voi `right`. |
 | `link` | `None` | Vadeikla, kurai pīdar itys paraksts; īzeimēšonā `id` nu tuo poša dokumenta. |
 

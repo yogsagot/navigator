@@ -77,7 +77,7 @@ def example() -> Widget:
     return board
 ```
 
-Vīnkuorša `Widget` apakšklase pajem viņ bazis klasis atslāgvuordus (geometreju, `parent`, `inline_style`): juos pošys reaktivī lauki tiek pīškierti piec tuo, kod jei izveidōta. Īzeimēšonys komponents i [Control](control.md) sovus pajem ari kai atslāgvuordus. Vīnkuoršs `Widget` izkuortoj sovus bārnus sovā lelumā, ja kaida mola nav pīsaisteita: `pin_rect` pīsaista vysys četrys.
+Vīnkuorša `Widget` apakšklase pajem viņ bazis klasis atslāgvuordus (geometreju, `parent`, `inline_style`): juos pošys reaktivī lauki teik pīškierti piec tuo, kod jei izveiduota. Īzeimēšonys komponents i [Control](control.md) sovus pajem ari kai atslāgvuordus. Vīnkuoršs `Widget` izkuortoj sovus bārnus sovā lelumā, ka kaida mola nav pīsaisteita: `pin_rect` pīsaista vysys četrys.
 
 Stilu lopa jaunū klasi stilizej piec juos vuorda, i juos daļys piec `::`:
 
@@ -93,10 +93,10 @@ Tekstu zeimej ar `draw_text` voi `draw_runs`, nikod na pa šyunai, kab ebreju i 
 | Vuords | Kas tys ir |
 |---|---|
 | `x`, `y`, `width`, `height` | Juo vīta vacuokā. Pīsaistit jūs (`bind(lambda w: ...)`, `pin_rect`, `pin_edges`, `fill_parent`), kab jūs saglobuotu. |
-| `visible` | Voi jū i juo bārnus zeimej i voi jūs var sasnēgt. |
+| `visible` | Voi jū i juo bārnus zeimej i voi jūs var sasnīgt. |
 | `can_focus` | Voi jis pajem tastaturu; `focus()` jam jū dūd. |
 | `tooltip` | Kū ruoda pele, apsastuojuse iz juo; `tooltip_at(x, y)` lūgreikam, kurs zeimej vairuokys lītys. |
-| `inline_style`, `merge_style()` | Juo pošu deklaracejis, viersā stilu lopys. `style` tiek aprēķinuots nu obejom. |
+| `inline_style`, `merge_style()` | Juo pošu deklaracejis, viersā stilu lopys. `style` teik aprēķinuots nu obejom. |
 | `parts`, `part_style(name, **states)` | Gabali, kurus jis zeimej sovā izskotā, i kai kotrs izaver kaidā stuovūklī. |
 | `default_height` | Juo augstums, kod nikaids nav dūts. |
 | `render(surface)` | Zeimej jū juo pošu koordinatuos. |

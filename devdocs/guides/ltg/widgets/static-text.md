@@ -37,7 +37,7 @@ AboutDialog(Dialog):
         text: "https://github.com/yogsagot/navigator"
 ```
 
-`StaticText` ir vīnu rindu augsts, ja jis nasoka cytaiž: puorlauztam tekstam dūdit jam `height`.
+`StaticText` ir vīnu rindu augsts, ka jis nasoka cytaiž: puorlauztam tekstam dūdit jam `height`.
 
 ## Python kodā
 
@@ -56,15 +56,15 @@ def example() -> Dialog:
     return dialog
 ```
 
-Kab mainātu, kū jis soka, pīškierit `text`; jis puorzeimejās.
+Kab maineitu, kū jis soka, pīškierit `text`; jis puorzeimejās.
 
 ## Eipašeibys
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `text` | `""` | Teksts. Tys var saturēt jaunys rindys zeimis i vīnu `~A~` daļu, zeimātu taustiņa kruosā. |
+| `text` | `""` | Teksts. Tys var saturēt jaunys rindys zeimis i vīnu `~A~` daļu, zeimātu tausteņa kruosā. |
 | `align` | `"left"` | `left`, `center` voi `right`, kotrai rindai atsevišķi. |
-| `wrap` | `False` | Puorlauž lūgreika garuoku rindu iz nuokamū; izslāgts, rinda tiek apgrīzta. |
+| `wrap` | `False` | Puorlauž lūgreika garuoku rindu iz nuokamū; izslāgts, rinda teik apgrīzta. |
 | `links` | `False` | Raksta `http://` voi `https://` adresi tekstā kai hipersaiti, kū terminals var attaiseit. |
 
 ## Verīs ari

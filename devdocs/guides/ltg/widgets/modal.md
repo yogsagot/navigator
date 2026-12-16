@@ -42,7 +42,7 @@ def example() -> Modal:
     return box
 ```
 
-Modalam nav `execute()`: paruodit jū ar lītuotnis `overlay()` i nūjemit ar `close()`. Kamer jis ir ekranā, tausteni i klikšķi uorpus juo nikū nasasnīdz, i, kod jis aizasataisa, fokuss atsagrīž tur, kur jis beja.
+Modalam nav `execute()`: paruodit jū ar lītuotnis `overlay()` i nūjemit ar `close()`. Kamār jis ir ekranā, tausteni i klikšķi uorpus juo nikū nasasnīdz, i, kod jis aizasataisa, fokuss atsagrīž tur, kur jis beja.
 
 ```python
 from navkit.widget import Widget
@@ -68,7 +68,7 @@ class Reader(Widget):
 | `modal_width`, `modal_height` | `50`, `10` | Lelums, kuru jis prosa; jis teik nūlykts centrā. |
 | `closable` | `True` | Voi styurs `[■]` teik zeimāts i klikšķs iz juo aiztaisa lūdzeni. |
 | `first_focus` | `None` | Vadeikla, iz kuru tastatura īt pyrmuok, voi pyrmuo tabulacejis seceibā. |
-| `help_topic` | `""` | Kū F1 ruoda, kamer tastatura ir itymā lūdzenī. |
+| `help_topic` | `""` | Kū F1 ruoda, kamār tastatura ir itymā lūdzenī. |
 
 Stila eipašeibys: `border` (piec nūklusiejuma `double`) i daļys `::title` i `::icon`. Modals mat ēnu.
 

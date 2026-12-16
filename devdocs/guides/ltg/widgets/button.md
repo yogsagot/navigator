@@ -37,7 +37,7 @@ TargetDialog(Dialog):
         on_click: root.close("browse")
 ```
 
-Poga ir divu rindu augstuma (juos virsa i juos ēna) i par vīnu kolonu plotuoka nakai juos virsa. `on_click:` ir vīnys rindys apstruoduotuojs; ja taidys rindys nav, klikšķs iz bārna ar `id` sasnīdz Python pusi kai `on_<id>_click`:
+Poga ir divu rindu augstuma (juos virsa i juos ēna) i par vīnu kolonu plotuoka nakai juos virsa. `on_click:` ir vīnys rindys apstruoduotuojs; ka taidys rindys nav, klikšķs iz bārna ar `id` sasnīdz Python pusi kai `on_<id>_click`:
 
 ```python
 from navkit.events import Event
@@ -67,13 +67,13 @@ def example() -> Dialog:
     return dialog
 ```
 
-Poga, kura klikšķa izsyuteišonys vītā izpilda komandu, jū daboj kai `command=`: komandys klasi voi instanci, kū jei prosa taipat, kai jū prasātu tausteņs voi izvieļnis īraksts.
+Poga, kura klikšķa izsyuteišonys vītā izpylda komandu, jū daboj kai `command=`: komandys klasi voi instanci, kū jei prosa taipat, kai jū prasātu tausteņs voi izvieļnis īraksts.
 
 ## Eipašeibys
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `text` | `""` | Paraksts ar vīnu `~A~` pōsmu, kurs atzeimoj burtu, ar kū pogu nūspīž. |
+| `text` | `""` | Paraksts ar vīnu `~A~` puosmu, kurs atzeimoj burtu, ar kū pogu nūspīž. |
 | `default` | `False` | Voi Enter nūspīž itū pogu nu jebkurys dialoga vītys. Vīna dialogā. |
 | `command` | `None` | Komandys klase voi instance, kū prasēt, kod poga nūspīsta; `None` taiņ vītā izsyuta klikšķi. |
 | `flat` | `False` | Zeimēta bez ēnys, virsai aizpyldūt taisnstyuri: maza vīnys rindys poga blakus rindai. |

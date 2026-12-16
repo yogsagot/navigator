@@ -83,11 +83,11 @@ def example() -> Dialog:
 ## Eipašeibys
 
 Sovu nav. Jis teik zeimāts sova aprēķinuotuo stila fonā, tuopēc jū var nūkruosuot stilu lopys nūteikums voi
-`inline_style`; izkuortuojumā jis pījam tūs pošus mājīņus `basis` i `grow`, kai kurs kotrs bārns (`grow` ir 1, ja
+`inline_style`; izkuortuojumā jis pījam tūs pošus mājīņus `basis` i `grow`, kai kurs kotrs bārns (`grow` ir 1, ka
 jis nasoka cytaiž).
 
-`Spacer` ir raksteits tikai Python: parosta `Widget` apakšklase ar `render`, bez īzeimēšonys pusis. Tys ir vysmozuokais
-pīvadums komponentam, kas ir tikai Python.
+`Spacer` ir raksteits viņ Python: parosta `Widget` apakšklase ar `render`, bez īzeimēšonys pusis. Tys ir vysmozuokais
+pīvadums komponentam, kas ir viņ Python.
 
 ## Verīs ari
 

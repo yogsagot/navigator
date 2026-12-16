@@ -82,7 +82,7 @@ Juos daļys ir `arrow` i `thumb`, kab stilu lopa jūs varātu nūkruosuot cytai�
 |---|---|---|
 | `ScrollEvent` (`on_scroll`) | `value`: kurp lītuotuojs prasēja īt | Klikšķs, slīdņa vylkšona, pelis ritenis |
 
-- Nūspīšona iz bultys puorvītoj par `step`, iz celiņa par `page`, i obeji atkuortojās, kamer poga turāta viers
+- Nūspīšona iz bultys puorvītoj par `step`, iz celiņa par `page`, i obeji atkuortojās, kamār poga turāta viers
   nūspīstuos daļys.
 - Nūspīšona iz slīdņa jū vylk: jūsla jam peli leidz atlaisšonai.
 - Pelis ritenis kotrā īrūbā puorvītoj par treis sūļim.

@@ -7,7 +7,7 @@ Vīnkuoršs ruomis ar viersrokstu ap saisteitom vadeiklom, taids, kaidus zeimēj
 
 ## Īzeimēšonā
 
-Bārni tiek nūlykti paša ruoma koordinatuos; ruomis aizjem uorejū rindu i stuobu kotrā pusē, tuo ka pyrmuo breivuo šyuna ir `x: 1`, `y: 1`.
+Bārni teik nūlykti poša ruoma koordinatuos; ruomis aizjem uorejū rindu i stuobu kotrā pusē, tuo ka pyrmuo breivuo šyuna ir `x: 1`, `y: 1`.
 
 ```nml
 from navml.widgets.dialog.check_boxes import CheckBoxes
@@ -58,7 +58,7 @@ def example() -> Dialog:
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `title` | `""` | Paraksts iz viersejuo kraja, divejis šyunys nu molys, ar tukšumu obejuos pusēs; `~A~` daļa tiek zeimāta taustiņa (shortcut) kruosā. Tukšs: bez paraksta. |
+| `title` | `""` | Paraksts iz viersejuo kraja, divejis šyunys nu molys, ar tukšumu obejuos pusēs; `~A~` daļa teik zeimāta tausteņa (shortcut) kruosā. Tukšs: bez paraksta. |
 
 | Stila eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|

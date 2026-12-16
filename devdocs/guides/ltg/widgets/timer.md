@@ -1,7 +1,7 @@
 <!-- source: 2693d2f09389 -->
 # Timer
 
-Naradzams lūgreiks, kurs kotras `interval` milisekundis izraisa `TimerEvent`, kab tys, kurā jis atsarūn, tū apstruoduotu kai `on_timer`. Jis nikuo nazeimej i naaizjem vītys: līcit jū kūkā, i jis tikšķ, kamer ir pīmontāts.
+Naradzams lūgreiks, kurs kotras `interval` milisekundis izraisa `TimerEvent`, kab tys, kurā jis atsarūn, tū apstruoduotu kai `on_timer`. Jis nikuo nazeimej i naaizjem vītys: līcit jū kūkā, i jis tikšķ, kamār ir pīmontāts.
 
 ![Dialogs, kurs soka, ka aizasataiseis piec 10 sekundem, kura tekstu atjaunoj taimers](../../en/widgets/shots/timer.svg)
 
@@ -35,7 +35,7 @@ ClosingSoon(Dialog):
         on_timer: root.left = max(0, root.left - 1)
 ```
 
-Taimers maina eipašeibu, i teksts, kas ir pi juos pīsaisteits, sekoj. Rinda `on_timer:` īzeimēšonā ir izteikums, kū izpilda kotrā tikšķī; kab nūsauktu metodi, dūdit taimeram `id` i rokstit `on_<id>_timer` ar rūku raksteitajā pusē.
+Taimers maina eipašeibu, i teksts, kas ir pi juos pīsaisteits, sekoj. Rinda `on_timer:` īzeimēšonā ir izteikums, kū izpylda kotrā tikšķī; kab nūsauktu metodi, dūdit taimeram `id` i rokstit `on_<id>_timer` ar rūku raksteitajā pusē.
 
 ## Python kodā
 
@@ -79,7 +79,7 @@ def example() -> ClosingSoon:
 |---|---|---|
 | `TimerEvent` | `on_timer` | Nikuo. |
 
-Jis skaita tikai, kamer ir pīmontāts: nu tuo breiža, kod jis pīsavīnoj dzeivam kūkam, voi nu lītuotnis palaišonys, ja kūks pīmontāts agruok, da jū nūjem. Līkūt jū atpakaļ, skaiteišona suocās nu jauna. Juo pulksteņs ir lītuotnis `call_every`; lītojit tū tīši atkuortuojumam, kuram lūgreika navajag.
+Jis skaita viņ, kamār ir pīmontāts: nu tuo breiža, kod jis pīsavīnoj dzeivam kūkam, voi nu lītuotnis palaišonys, ka kūks pīmontāts agruok, da jū nūjem. Līkūt jū atpakaļ, skaiteišona suocās nu jauna. Juo pulksteņs ir lītuotnis `call_every`; lītojit tū tīši atkuortuojumam, kuram lūgreika navajag.
 
 ## Verīs ari
 

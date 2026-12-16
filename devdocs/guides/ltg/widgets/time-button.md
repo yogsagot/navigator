@@ -3,7 +3,7 @@
 
 `▐↓▌` blakus laika rindai i `TimePicker`, kuru jei izmat: mozs pulksteņa ciparneics ar stuņdem, minutem i sekundem blakus i bultu viers i zam kotrys. Poga nūlosa sovu rindu piec `time_format`, atsaver iz tuo laika (voi iz pošreizejuo) i īroksta izavielātū laiku atpakaļ tymā pošā pīrakstā. [TimeField](time-field.md) ir paraksts, rinda i itei poga vīnā.
 
-![Laika rinda ar izmestu laika izvēli iz 09:30:00](../../en/widgets/shots/time-button.svg)
+![Laika rinda ar izmestu laika izvieli iz 09:30:00](../../en/widgets/shots/time-button.svg)
 
 ## Īzeimēšonā
 
@@ -43,7 +43,7 @@ MeetingDialog(Dialog):
         time_format: "%H:%M:%S"
 ```
 
-`link` nūsauc rindu, kuru poga nūlosa i aizpylda. Alt+Down rindā izmat laika izvēli, taipat kai klikšķs iz pogys.
+`link` nūsauc rindu, kuru poga nūlosa i aizpylda. Alt+Down rindā izmat laika izvieli, taipat kai klikšķs iz pogys.
 
 ## Python kodā
 
@@ -63,7 +63,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-`button.open()` izmat laika izvēli nu koda; jis atgrīž `TimePicker`, voi `None`, kod rinda navar pajimt laiku.
+`button.open()` izmat laika izvieli nu koda; jis atgrīž `TimePicker`, voi `None`, kod rinda navar pajimt laiku.
 
 ## TimePicker
 
@@ -89,23 +89,23 @@ Rindā:
 
 | Tausteņs | Kū dora |
 |---|---|
-| Alt+Down | Izmat laika izvēli |
+| Alt+Down | Izmat laika izvieli |
 | Up, Down | Maina laiku par vīnu tymā daļā, kas ir zam teksta kursora |
 
-Laika izvēlē:
+Laika izvielē:
 
 | Tausteņs | Kū dora |
 |---|---|
-| Left, Right, Tab, Shift+Tab | Izavēlēt stuņdis, minutis voi sekundis |
+| Left, Right, Tab, Shift+Tab | Izavieleit stuņdis, minutis voi sekundis |
 | Up, Down | Maina izavielātū par vīnu, nu gola atsagrīžūt suokumā |
 | PgUp, PgDn | Maina jū par desmit |
 | divi cipari | Īstota jū i īt iz nuokamū |
 | N | Pošreizejais laiks |
 | A, P | Pyrms pusdīnys voi piec pusdīnys, 12 stuņdu ciparneicā |
-| Enter | Izavēlēt: laiks īīt rindā |
+| Enter | Izavieleit: laiks īīt rindā |
 | Esc | Aiztaiseit, atstuojūt rindu taidu, kaida jei beja |
 
-Klikšķs iz skaitļa jū izvālās, klikšķs iz `▲` voi `▼` jū maina, i pelis ritenis viers skaitļa maina tū.
+Klikšķs iz skaitļa jū izavielej, klikšķs iz `▲` voi `▼` jū maina, i pelis ritenis viers skaitļa maina tū.
 
 ## Verīs ari
 

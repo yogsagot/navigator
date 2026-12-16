@@ -80,7 +80,7 @@ def example() -> Dialog:
 | `spacing` | `2` | Šyunys storp divom pogom. |
 | `justify` | `"center"` | Kur rinda stuov; nikas naaug, tuopēc pogys palīk centrā. |
 
-Rinda ir divu rindu augsta, ja jei nasoka cytaiž. Bārna paša `basis` (i `grow`) juo `style:` ir svareiguoks par
+Rinda ir divu rindu augsta, ka jei nasoka cytaiž. Bārna paša `basis` (i `grow`) juo `style:` ir svareiguoks par
 `button_width`, i nūslāpta poga atsasoka nu sovys vītys, tuopēc puorejuos palīk centrā.
 
 ## Verīs ari

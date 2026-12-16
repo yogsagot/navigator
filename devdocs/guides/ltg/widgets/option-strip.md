@@ -1,7 +1,7 @@
 <!-- source: 0c7682ce2495 -->
 # OptionStrip
 
-Lūga opceju rinda, kotra opceja ir eiss paraksts kvadratiekovuos, izgaismuots, kamer jei ir īslāgta, i puorslēgts ar
+Lūga opceju rinda, kotra opceja ir eiss paraksts kvadratiekovuos, izgaismuots, kamār jei ir īslāgta, i puorslēgts ar
 klikšķi, kai redaktoram i skotuojam jūs apakšejā ruomī: `═[↩]═[¶]═`. Kotrs elements ir komanda: voi tys ir izgaismuots,
 nūsoka komandys `checks` atbiļde, voi palāks, juos `enables`, tuopēc jūsla i izvieļnis nikod navar ruodeit dažaidi.
 
@@ -87,7 +87,7 @@ def example() -> Notes:
     return notes
 ```
 
-Jūsla zeimej viņ sovus elementus, nikuo storp jim, tuopēc ruomī cauri redzama juo pošys leineja. Jei jam kruosys
+Jūsla zeimej viņ sovus elementus, nikuo storp jim, tuopēc ruomī cauri radzama juo pošys leineja. Jei jam kruosys
 nu tuo, kurā jei atsarūn; bibliotekys stilu lopā nav nūteikuma, kas izgaismuotu elementu atškir nu puorejim, tuopēc dūdit
 jai taidu tur, kur jei atsarūn:
 
@@ -103,7 +103,7 @@ atbiļdis; nikam jai nav juosoka.
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `items` | `()` | `OptionItem` elementi nu kreisuos iz lobū. Aizstuoti, nikod namaineiti uz vītys. |
+| `items` | `()` | `OptionItem` elementi nu kreisuos iz lobū. Aizstuoti, nikod namaineiti iz vītys. |
 | `target` | `None` | Kuram pīdar opcejis: lūgreiks, nu kura suocās klikšķa komanda i kura `checks` i `enables` atbiļd. |
 | `room` | `0` | Kolonys, kurys ir pīejamys; elementi, kas tuos puorsnāgtu, teik izlaisti, pādejais pyrmais. |
 | `used_width` | aprēķinuota | Cik aizjam ruodeitī elementi, kab pi tuo pīsaisteitu `width`. |
@@ -123,5 +123,5 @@ Daļa `::item` pījam stuovūkļus `:checked` (īslāgts) i `:disabled` (juo kom
 ## Verīs ari
 
 - [`OptionStrip` bibliotekys rūkysgruomotā](../../../reference/navml/widgets/option_strip/option_strip.md#optionstrip)
-- [Window](window.md), kura ruomī jei parasti atsarūn
+- [Window](window.md), kura ruomī jei parostai atsarūn
 - [Nūtykumi, komandys i tausteni](../05-events-commands-keys.md) par `checks` i `enables`

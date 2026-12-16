@@ -1,20 +1,20 @@
 # Pakolpuojumi
 
-*Reiki > Pakolpuojumi* ruoda sistemys pakolpuojumus un vodoj tūs ar systemd, OpenRC, runit voi SysVinit paleigu.
+*Reiki > Pakolpuojumi* ruoda sistemys pakolpuojumus i vodoj tūs ar systemd, OpenRC, runit voi SysVinit paleigu.
 
-![Pakolpuojumu lūgs: septeņys vīneibys ar juo stuovokli un tū, voi tuos suokās sistemys palaišonā](shots/services.svg)
+![Pakolpuojumu lūgs: septeņys vīneibys ar juo stuovūkli i tū, voi tuos suokās sistemys palaišonā](shots/services.svg)
 
 | Tausteņs | Kū tys dora |
 |---|---|
 | `Enter` | Ruoda pakolpuojuma detaļys |
-| `F3` | Ruoda juo žurnalu un seko tam |
-| `F4` | Lobuoj juo konfiguracīju |
+| `F3` | Ruoda juo žurnalu i sekoj tam |
+| `F4` | Lobuoj juo konfiguraceju |
 | `F5`, `F6`, `F7` | Palaiž, puorstartej, puorluodej |
-| `F8`, `Del` | Aptur, pyrms tuo pavaicojūt |
-| `Ctrl+E`, `Ctrl+D` | Īslēdz un atslēdz suokšonu sistemys palaišonā |
+| `F8`, `Del` | Aptur, pyrma tuo pavaicojūt |
+| `Ctrl+E`, `Ctrl+D` | Īslādz i atslādz suokšonu sistemys palaišonā |
 | `Ctrl+U` | Ruoda tovus pošu pakolpuojumus |
 | `Ctrl+A` | Ruoda vysu tipu vīneibys |
 | `Ctrl+S` | Filtrej sarokstu |
 | `Ctrl+R` | Puorlasa sarokstu |
 
-Sistemys pakolpuojuma maiņai parostai vajag root, kuru tev piedovoj.
+Sistemys pakolpuojuma maiņai parostai vajag root, kuru tev pīduovoj.

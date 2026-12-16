@@ -90,7 +90,7 @@ Selektors ir divpadsmit kolonu (četrys šyuņys pa trejom) i četru rindu lels.
 
 | Lūgreiks | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|---|
-| `ColorSelector` | `color` | `-1` | Izavielātuos kruosys indekss `COLORS`, voi `-1`, ja nivīnys. |
+| `ColorSelector` | `color` | `-1` | Izavielātuos kruosys indekss `COLORS`, voi `-1`, ka nivīnys. |
 | `ColorDisplay` | `sample` | `Style()` | Stils, kurā zeimej paraugu. |
 | `ColorDisplay` | `text` | `" Text "` | Kas ruodeits, atkuortuots pa vysu laukumu (puortulkuots). |
 
@@ -103,7 +103,7 @@ Kruosys zeimej piec vuorda, tuopēc `blue` ir tys, kū terminals voi nūsprausta
 | Left, Right | Īprīkšejuo voi nuokamuo kruosa, nu gola atsagrīžūt suokumā |
 | Up, Down | Rindu iz augšu voi iz zamu; puori molai iz nuokamū kolonu, tuopēc turāts tausteņs izīt cauri vysom kruosom |
 
-Klikšķs izvālās šyunu zam ruodeituoja; kod ruodeituojs ir viers šyunys, ruodās kruosys nūsaukums.
+Klikšķs izavielej šyunu zam ruodeituoja; kod ruodeituojs ir viers šyunys, ruodās kruosys nūsaukums.
 
 ## Verīs ari
 

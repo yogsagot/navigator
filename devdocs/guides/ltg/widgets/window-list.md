@@ -1,9 +1,9 @@
 <!-- source: 4d80a046ef86 -->
 # WindowList
 
-Saroksts, kura rindys ir lūgi: DOS Navigator `TWindowList`, saroksts dialogā [Lūgu puorvaldnīks](window-manager-dialog.md). Kotra rinda ir lūga numurs i juo `list_name()`; kursors ir iz lūga, ar kū kaut kū dareit, tuopēc navajag turēt saskaņā nikaidu paralelu sarokstu.
+Saroksts, kura rindys ir lūgi: DOS Navigator `TWindowList`, saroksts dialogā [Lūgu puorvaldnīks](window-manager-dialog.md). Kotra rinda ir lūga numers i juo `list_name()`; kursors ir iz lūga, ar kū kaut kū dareit, tuopēc navajag turēt saskaņā nikaidu paralelu sarokstu.
 
-![Treju lūgu saroksts dialogā, kotram ar sovu numuru](../../en/widgets/shots/window-list.svg)
+![Treju lūgu saroksts dialogā, kotram ar sovu numeru](../../en/widgets/shots/window-list.svg)
 
 ## Īzeimēšonā
 
@@ -66,7 +66,7 @@ def example() -> Dialog:
 |---|---|
 | Up, Down, PgUp, PgDn, Home, End | Puorvītoj kursoru |
 | Enter, dubultklikšķs | Izsyuta `ChosenEvent`, kura `node` ir lūgs |
-| 1 .. 9 | Uzreiz izavēlēt lūgu ar itū numuru |
+| 1 .. 9 | Uzreiz izavielēt lūgu ar itū numeru |
 
 ## Verīs ari
 

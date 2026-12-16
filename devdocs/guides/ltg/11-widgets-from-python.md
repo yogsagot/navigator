@@ -1,9 +1,9 @@
 <!-- source: 5d5c54aadec6 -->
 # Lūgreiki nu Python
 
-Vysu, kū dora īzeimēšona, var izdareit Python: īzeimēšona tikai ģenerej Python. Itymā lopā lūgreiki (widgets) kodā tiek izveidōti, maineiti, pīsaisteiti, atrosti, dabon fokusu i tiek nūjimti, i tiek aptvarti nūteikumi, kas kūž.
+Vysu, kū dora īzeimēšona, var izdareit Python: īzeimēšona viņ ģenerej Python. Itymā lopā lūgreiki (widgets) kodā teik izveiduoti, maineiti, pīsaisteiti, atrosti, dabon fokusu i teik nūjimti, i teik aptvarti nūteikumi, kas kūž.
 
-## Izveidōšona
+## Izveiduošona
 
 Kotrs [`Widget`](../../reference/navkit/widget.md#widget) pījam sovu geometreju i `parent` kai atslāgys vuordus. Komponents pījam ari kotru eipašeibu, kū jys deklarej:
 
@@ -22,9 +22,9 @@ Kotrs bārns, kū izveido komponenta īzeimēšona, jau ir tur piec konstruktora
 
 ## Pīvīnuošona i izvītuošona
 
-`parent.add(child)` (voi `parent=` konstruktorā) pīvīnoj lūgreiku. Ja tys pīvīnuots lūgreikam, kas jau ir iz ekrana, tys tyuleņ tiek izkuortuots i pīmontēts.
+`parent.add(child)` (voi `parent=` konstruktorā) pīvīnoj lūgreiku. Ka tys pīvīnuots lūgreikam, kas jau ir iz ekrana, tys tyuleņ teik izkuortuots i pīmontēts.
 
-Parosts `Widget` vacuoks izkuortoj sovus bārnus sovā lelumā, ja vīn kaida mola nav **pīsaisteita**. Kab nūvītuotu bārnu pats, pīsaistit jū:
+Parosts `Widget` vacuoks izkuortoj sovus bārnus sovā lelumā, ka vīn kaida mola nav **pīsaisteita**. Kab nūvītuotu bārnu pats, pīsaistit jū:
 
 ```python
 from navkit.widget import Widget
@@ -85,13 +85,13 @@ assert counter.count == 2
 assert "Count: 0" in terminal.frames[0]
 ```
 
-- Kotrs `on_*` apstruoduotuojs ir `async def`; sinhrons tiek nūraideits, kod klase tiek taiseita.
+- Kotrs `on_*` apstruoduotuojs ir `async def`; sinhrons teik nūraideits, kod klase teik taiseita.
 - Apstruoduotuojs atgrīž True, kod jys nūtykumu ir patērējs.
 - Reaktivs atributs, kas kur nakur īraksteits, puorzeimej vysu, kas jū ir nūlasejs.
 
 ## Eipašeibu maiņa
 
-Pīškirit reaktivam atributam vierteibu, i vyss, kas jū nūlosa, sekoj. Divys lītys tiek nūraideitys voi palaistys garum:
+Pīškirit reaktivam atributam vierteibu, i vyss, kas jū nūlosa, sekoj. Divys lītys teik nūraideitys voi palaistys garum:
 
 - **Pīškieršona puori dzeivai pīsaistei izraisa izjāmumu.** Vyspyrms `unbind()`.
 - **Kolekceju vajag aizstuot, a na maineit**, kab tei skaiteitūs maineita: `w.items = [*w.items, "new"]`, nikod `w.items.append("new")`.
@@ -134,11 +134,11 @@ caption.text = bind(lambda _o: tr("~N~ame"), yielding=True)   # follows the lang
 caption.text = "~T~itle"                                    # allowed: replaces it
 ```
 
-Lūgreika izskots tiek veiduots ar `inline_style` voi `merge_style()`; juo `style` ir aprēķinuots i jam navar pīškiert vierteibu.
+Lūgreika izskots teik veiduots ar `inline_style` voi `merge_style()`; juo `style` ir aprēķinuots i jam navar pīškiert vierteibu.
 
 ## Efekti pīder `mounted()`
 
-[`effect`](../../reference/navkit/reactive.md#effect) izpylda funkceju tagad i vēļreiz, kod mainuos tys, kū jei nūlaseja. Lūgreika nūjimšona likvidej juo efektus, tuodēļ lūgreiks, kū var nūjimt i līkt atpakaļ (kotrs dialogs, kotrs lūgs), tūs deklarej [`mounted()`](../../reference/navkit/widget.md#widgetmounted), kas tiek izpildeits ik reizi, kod lūgreiks tiek pīvīnuots. Atlaidit vysu, kas ir uorpus reaktivuo grafa (taimeri, procesu), [`unmounting()`](../../reference/navkit/widget.md#widgetunmounting).
+[`effect`](../../reference/navkit/reactive.md#effect) izpylda funkceju tagad i vēļreiz, kod mainuos tys, kū jei nūlaseja. Lūgreika nūjimšona likvidej juo efektus, tuodēļ lūgreiks, kū var nūjimt i līkt atpakaļ (kotrs dialogs, kotrs lūgs), tūs deklarej [`mounted()`](../../reference/navkit/widget.md#widgetmounted), kas teik izpyldeits ik reizi, kod lūgreiks teik pīvīnuots. Atlaidit vysu, kas ir uorpus reaktivuo grafa (taimeri, procesu), [`unmounting()`](../../reference/navkit/widget.md#widgetunmounting).
 
 <!-- test -->
 ```python
@@ -170,11 +170,11 @@ settle()
 assert watcher.seen == [0, 1] and not watcher.is_mounted
 ```
 
-Uorpus strōduojūša cikla izsaucit `settle()` nu `navigator.testing` storp maiņu i tuo nūlaseišonu, kū efekts izdareja.
+Uorpus struoduojūša cikla izsaucit `settle()` nu `navigator.testing` storp maiņu i tuo nūlaseišonu, kū efekts izdareja.
 
 ## Lūgreiku atrasšona
 
-Vaicuojumu volūdys nav; kūks ir parosti atributi.
+Vaicuojumu volūdys nav; kūks ir parostai atributi.
 
 ```python
 def find_all(widget, kind):
@@ -199,9 +199,9 @@ def find_all(widget, kind):
 
 ## Fokuss
 
-[`focus()`](../../reference/navkit/widget.md#widgetfocus) dūd lūgreikam tastaturu i atbiļd, voi tys izadeve: lūgreikam vajag `can_focus`, jam juobyun radzamam, na atslāgtam, pīvīnuotam i īkšā viersejā dialogā, ja taids ir. `app.focus_next()` i `app.focus_next(reverse=True)` ir Tab i Shift+Tab.
+[`focus()`](../../reference/navkit/widget.md#widgetfocus) dūd lūgreikam tastaturu i atbiļd, voi tys izadeve: lūgreikam vajag `can_focus`, jam juobyun radzamam, na atslāgtam, pīvīnuotam i īkšā viersejā dialogā, ka taids ir. `app.focus_next()` i `app.focus_next(reverse=True)` ir Tab i Shift+Tab.
 
-**Puorvītojit fokusu tymā pošā izsaukumā, kas maina tū, kas ir ruodeits**, nikod nu efekta, kas tiek izpildeits viņ piec vysys nūtykumu paketis:
+**Puorvītojit fokusu tymā pošā izsaukumā, kas maina tū, kas ir ruodeits**, nikod nu efekta, kas teik izpyldeits viņ piec vysys nūtykumu paketis:
 
 ```python
 from navkit.widget import Widget
@@ -218,7 +218,7 @@ Dialogs voi lūgs pasoka, kura vadeikla dabon tastaturu pyrmuo, ar `first_focus`
 
 ## Nūjimšona
 
-`parent.remove(child)` atmontej bārnu i vysu zam juo, izpylda jūs `unmounting()`, likvidej jūs efektus i nūjam fokusu, ja tys beja īkšā. Lūgreiku vāluok var pīvīnuot vēļreiz.
+`parent.remove(child)` atmontej bārnu i vysu zam juo, izpylda jūs `unmounting()`, likvidej jūs efektus i nūjam fokusu, ka tys beja īkšā. Lūgreiku vāluok var pīvīnuot vēļreiz.
 
 ```python
 from navkit.widget import Widget
@@ -265,4 +265,4 @@ class Panel(Widget):
             ...
 ```
 
-`spawn` vajag strōduojūšys lītuotnis; tys izraisa izjāmumu lūgreikam, kas nav pī taidys pīvīnuots.
+`spawn` vajag struoduojūšys lītuotnis; tys izraisa izjāmumu lūgreikam, kas nav pī taidys pīvīnuots.

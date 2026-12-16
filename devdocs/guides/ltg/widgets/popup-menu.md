@@ -1,11 +1,11 @@
 <!-- source: 2dc25dfcc489 -->
 # PopupMenu
 
-Izvieļnis lūdzeņš, attaiseits pats par sevi, kur nabejs, kas atbiļd ar izvālātū īrokstu: Turbo Vision `TMenuPopup`, tys, kū DOS Navigator paleide, kab pīduovuotu disku burtus viersā panelim. Jis dorbojās kai dialogs: `execute()` atgrīž izvālātū `MenuItem` voi None, ja nūspīsts Esc.
+Izvieļnis lūdzeņš, attaiseits pats par sevi, kur nabejs, kas atbiļd ar izavielātū īrokstu: Turbo Vision `TMenuPopup`, tys, kū DOS Navigator paleide, kab pīduovuotu disku burtus viersā panelim. Jis dorbojās kai dialogs: `execute()` atgrīž izavielātū `MenuItem` voi None, ka nūspīsts Esc.
 
 ![Izlecūšuo izvieļne ar viersrokstu „Go to”, blokus attaiseita juos apakšizvieļne Recent](../../en/widgets/shots/popup-menu.svg)
 
-Juos īrokstim komandys navajag: izlecūšuo izvieļne atbiļd ar īrokstu, i izsaucējs ar jū dora, kū vajag. Īroksts, kas tūmār nūsauc komandu, ir palāks, cikom nikas tuos navar izpildeit.
+Juos īrokstim komandys navajag: izlecūšuo izvieļne atbiļd ar īrokstu, i izsaucējs ar jū dora, kū vajag. Īroksts, kas tūmār nūsauc komandu, ir palāks, cikom nikas tuos navar izpyldeit.
 
 ## Īzeimēšonā
 
@@ -72,17 +72,17 @@ Vysys ir konstruktora: `PopupMenu(menu, x, y, *, ...)`.
 | Arguments | Nūklusiejums | Kas tys ir |
 |---|---|---|
 | `menu` | tukša `SubMenu` | Īraksti. |
-| `x`, `y` | `0`, `0` | Lūdzeņa kreisais viersejais styurs ekranā; puorvītuots atpakaļ iz ekrana, ja naīteiptu. |
-| `current` | `-1` | Īroksts, kas izvālāts, kod jis attaisuos; -1 nūzeimoj pyrmū, kuru var izvēlētīs. |
+| `x`, `y` | `0`, `0` | Lūdzeņa kreisais viersejais styurs ekranā; puorvītuots atpakaļ iz ekrana, ka naīteiptu. |
+| `current` | `-1` | Īroksts, kas izavielāts, kod jis attaisuos; -1 nūzeimoj pyrmū, kuru var izvielētīs. |
 | `title`, `footer` | `""` | Paraksti lūdzeņa viersejā i apakšejā rūmeitī. |
 | `behind` | `None` | Lūgreiks, kura skotupunkts izškir, voi īraksta komanda ir pīejama. |
-| `keys` | `()` | Tausteni, kas aiztaisa lūdzeni iz izvālātuo īraksta; `pressed` soka, kurs, `selected` — kur. |
+| `keys` | `()` | Tausteni, kas aiztaisa lūdzeni iz izavielātuo īraksta; `pressed` soka, kurs, `selected` — kur. |
 | `buttons` | `("left",)` | Pelis pogys, kas izavieļ; konteksta izvieļne pīlik `"right"`. |
-| `submenu` | `None` | `(index, current)`: pyrmuo lūdzeņa apakšizvieļne, kū attaiseit tyuleņ, i juos īroksts, kū izvēlētīs. |
+| `submenu` | `None` | `(index, current)`: pyrmuo lūdzeņa apakšizvieļne, kū attaiseit tyuleņ, i juos īroksts, kū izvielētīs. |
 | `hints` | `()` | Kū taustenu josla soka, cikom jei ir atvārta, kai puori `(label, caption)`. |
-| `help_topic` | `""` | Kū F1 ruoda, kod izvālātais īroksts nanūsauc nivīnys temys. |
+| `help_topic` | `""` | Kū F1 ruoda, kod izavielātais īroksts nanūsauc nivīnys temys. |
 
-Piec aiztaiseišonys `selected` ir īraksta, kas beja izvālāts, indekss, i `pressed` ir tausteņs nu `keys`, kas jū aiztaisēja, voi None. Lūdzeņš, kas augstuoks par ekranu, tiek apgrīzts leidz ekrana augstumam i ritynojās.
+Piec aiztaiseišonys `selected` ir īraksta, kas beja izavielāts, indekss, i `pressed` ir tausteņs nu `keys`, kas jū aiztaiseja, voi None. Lūdzeņš, kas augstuoks par ekranu, teik apgrīzts leidz ekrana augstumam i ritynojās.
 
 ## Tausteni
 
@@ -90,12 +90,12 @@ Piec aiztaiseišonys `selected` ir īraksta, kas beja izvālāts, indekss, i `pr
 |---|---|
 | Up, Down, Home, End | Puorsavītuot, izlaižūt atdaleituojus i puorejūt nu gola iz suoku |
 | PgUp, PgDn | Lūdzeņa augstums, kod jis ritynojās |
-| Enter, atzeimātais burts | Izavēlēt; apakšizvieļne attaisuos blokus sovam īrokstam |
-| Right, Left | Attaiseit izvālātū apakšizvieļni; aiztaiseit viersejū lūdzeni |
+| Enter, atzeimātais burts | Izavielēt; apakšizvieļne attaisuos blokus sovam īrokstam |
+| Right, Left | Attaiseit izavielātū apakšizvieļni; aiztaiseit viersejū lūdzeni |
 | Esc | Aiztaiseit viersejū lūdzeni; pādejais atbiļd None |
-| F1 | Paleigs: izvālātuo īraksta `help_topic` |
+| F1 | Paleigs: izavielātuo īraksta `help_topic` |
 
-Klikšķs izavieļ tū, iz kuo poga tiek atlaista; nūspīsšona uorpus vysim lūdzenim aiztaisa izlecūšū izvieļni.
+Klikšķs izavieļ tū, iz kuo poga teik atlaista; nūspīsšona uorpus vysim lūdzenim aiztaisa izlecūšū izvieļni.
 
 ## Verīs ari
 

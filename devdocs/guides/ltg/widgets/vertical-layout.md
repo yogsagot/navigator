@@ -124,7 +124,7 @@ Kotram bārnam ir divi stila mājīni, kurus nūlasa izkuortuojums:
 | `basis` | `0` | Rindys, kū bārns prosa, pīškiertys pyrmuos, piec kuorteibys. |
 | `grow` | `1` | Juo svors tymā, kas palīk, kod vysi `basis` pīškierti; `0` jū patur juo `basis` lelumā. |
 
-Slāptam bārnam natyk nikaidys vītys i nikaida atstarpis, tuo ka juo nūslēpšona aizver spraugu. Bārns, kuram rindu napalics, tiek sažņaugts da nulles, a naspīž īprīkš sevis esūšūs.
+Slāptam bārnam natyk nikaidys vītys i nikaida atstarpis, tuo ka juo nūslēpšona aiztaisa spraugu. Bārns, kuram rindu napalics, teik sažņaugts da nulles, a naspīž īprīkš sevis esūšūs.
 
 ## Verīs ari
 

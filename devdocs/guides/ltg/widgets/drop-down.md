@@ -1,9 +1,9 @@
 <!-- source: ea6e78e6edaf -->
 # DropDown
 
-Lūdzeņš, kū poga izmat viersā dialoga rindai: ar rūmeiti, ar ēnu, nūlikts viersā dialogam kai modals lūgreiks i atkon nūjimts ar Esc, ar izvēli voi ar klikšķi uorpus juo. Tys nav lūgreiks, kū jius nūlīkat, a pamats, kū dola bibliotekys treis nūlaižamī saroksti -- [HistoryList](history-list.md) (saroksts), [DateButton](date-button.md) `Calendar` (mieness) i [TimeButton](time-button.md) `TimePicker` (pulksteņa ciparneica) --, i pamats ari jūsu pošu nūlaižamajam sarokstam.
+Lūdzeņš, kū poga izmat viersā dialoga rindai: ar rūmeiti, ar ēnu, nūlikts viersā dialogam kai modals lūgreiks i atkon nūjimts ar Esc, ar izvieli voi ar klikšķi uorpus juo. Tys nav lūgreiks, kū jius nūlīkat, a pamats, kū dola bibliotekys treis nūlaižamī saroksti -- [HistoryList](history-list.md) (saroksts), [DateButton](date-button.md) `Calendar` (mieness) i [TimeButton](time-button.md) `TimePicker` (pulksteņa ciparneica) --, i pamats ari jiusu pošu nūlaižamajam sarokstam.
 
-![Izvēlis lauks ar lītuotuoju sarokstu, izmastu viersā dialogam](../../en/widgets/shots/drop-down.svg)
+![Izvielis lauks ar lītuotuoju sarokstu, izmastu viersā dialogam](../../en/widgets/shots/drop-down.svg)
 
 ## Īzeimēšonā
 
@@ -93,10 +93,10 @@ Jis ir modals nu poša suoku: tastatura palīk jamā, cikom jis aiztaisuos.
 
 | Tausteņs | Kū dora |
 |---|---|
-| Esc | Aiztaiseit jū, nikuo naizavālūt |
-| Enter, dubultklikšķs | Izavēlēt (skota poša `choose()`) |
+| Esc | Aiztaiseit jū, nikuo naizavielejūt |
+| Enter, dubultklikšķs | Izavieleit (skota poša `choose()`) |
 
-Skota pošys tausteni īt pyrmī: `HistoryList` puorsavītoj ar bultom i meklej, kamēr jius rokstat.
+Skota pošys tausteni īt pyrmī: `HistoryList` puorsavītoj ar bultom i meklej, kamār jius rokstat.
 
 ## Verīs ari
 

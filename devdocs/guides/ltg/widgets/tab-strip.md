@@ -2,7 +2,7 @@
 # TabStrip
 
 Šķierkļu rinda, vīna šķierkle kotram dokumentam, kotrai sova aiztaiseišonys zeime: tys, kū redaktora lūgs ruoda viers
-sova teksta. Ataškireigi nu [TabView](tab-view.md) jai nav sovu lopu. Jei tur parakstus i nūtykumūs pasoka, kū prasēja
+sova teksta. Ataškireigi nu [TabView](tab-view.md) jai nav sovu lopu. Jei tur parokstus i nūtykumūs pasoka, kū prasēja
 pele; lūgs, kurā jei atsarūn, puorslēdz, aiztaisa i puorkuortoj sovus dokumentus.
 
 ![Lūgs ar treju šķierkļu rindu, ūtrei atzeimāts, ka ir naglobuota](../../en/widgets/shots/tab-strip.svg)
@@ -82,9 +82,9 @@ def example() -> Window:
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `items` | `()` | Šķierklis nu kreisuos iz lobū kai `TabItem`. Kab mainātu, aizstuojit kortežu. |
-| `current` | `-1` | Teikušuos šķierklis indekss; `-1`, ja nivīnys. |
-| `first` | `0` | Pyrmuo radzamuo šķierkle, ja rinda ir garuoka par sovu plotumu. |
+| `items` | `()` | Šķierklis nu kreisuos iz lobū kai `TabItem`. Kab maineitu, aizstuojit kortežu. |
+| `current` | `-1` | Teikušuos šķierklis indekss; `-1`, ka nivīnys. |
+| `first` | `0` | Pyrmuo radzamuo šķierkle, ka rinda ir garuoka par sovu plotumu. |
 
 `TabItem` ir `caption`, `marked` (naglobuots: `☼` pyrma vuorda) i `tooltip`.
 
@@ -104,7 +104,7 @@ Daļys: `::tab` (`:selected` teikušajai), `::close`, `::mark`, `::arrow`.
 | `TabClosing(index)` | Nūklikšķynuots juos `×` | `on_tab_closing` |
 | `TabMoved(old, new)` | Turāta šķierkle pavylkta tuoļuok par pusi kaimiņa | `on_tab_moved` |
 
-Lobuo klikšķs attaisa izvieļni ar *Slēgt*, *Slēgt vysus* i *Slēgt cytus*, kurys nu jūslys iz uorpusi prosa komandys
+Lobuo klikšķs attaisa izvieļni ar *Aiztaiseit*, *Aiztaiseit vysus* i *Aiztaiseit cytus*, kurys nu jūslys iz uorpusi prosa komandys
 `CloseTab`, `CloseAllTabs` i `CloseOtherTabs` (`navml.widgets.tab_strip.commands`): jūs apstruoduoj lūgs. Pelis
 ritenis i bultys ritynoj rindu, kas ir garuoka par plotumu.
 

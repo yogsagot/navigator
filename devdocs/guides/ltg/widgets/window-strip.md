@@ -75,11 +75,11 @@ def example() -> Widget:
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `desktop` | `None` | Dorbavērsma, kuras lūgi tiek uzskaiteiti. |
+| `desktop` | `None` | Dorbavērsma, kuras lūgi teik uzskaiteiti. |
 | `labels` | `False` | Voi čips aiz numera nas lūga `short_name()`. |
 | `align` | `"left"` | Pi kura sova plotuma gola čipi turīs: `"left"` voi `"right"`. |
 
-Vuordi, kas ir par garim plotumam, tiek leidzeigi saīsynuoti, da pat vīnim numerim; tū, kas vys vēļ naīsavītoj, saskaita golā kai `+3`. Čipa padūms ir juo lūga pylns vuords i tausteņs, kas jū izceļ prīškā.
+Vuordi, kas ir par garim plotumam, teik leidzeigi saīsynuoti, da pat vīnim numerim; tū, kas vys vēļ naīsavītoj, saskaita golā kai `+3`. Čipa padūms ir juo lūga pylns vuords i tausteņs, kas jū izceļ prīškā.
 
 Juos daļys stilu lopai: `WindowStrip::chip` i `WindowStrip::number`, kotra ar `:selected` viersejam lūgam.
 

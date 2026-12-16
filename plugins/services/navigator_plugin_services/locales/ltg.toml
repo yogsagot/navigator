@@ -143,13 +143,13 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/service_window/service_window.py:391
 "The cursor is on no unit" = "Kursors nav iz vīneibys"
 # navigator_plugin_services/service_window/service_window.py:493
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pīdar pakotnei: jū papyldynoj mapē {path}, kū var izveiduot viņ root."
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pīdar pakotnei: jū papyldynoj direktorejā {path}, kū var izveiduot viņ root."
 # navigator_plugin_services/service_window/service_window.py:562
 "Restart {unit} now, so it reads its new settings?" = "Puorstartēt {unit} tagad, kab tys nūlosa jaunūs īstatejumus?"
 # navigator_plugin_services/service_window/service_window.py:583
 "Stop {unit}?" = "Aptureit {unit}?"
 # navigator_plugin_services/service_window/service_window.py:583
-"Mask {unit}? It will not start at all until unmasked." = "Maskēt {unit}? Jei natiks palaista vyspuor, kolīdz maska tiks nūjimta."
+"Mask {unit}? It will not start at all until unmasked." = "Maskēt {unit}? Jei nateiks palaista vyspuor, cikom maska nabyus nūjimta."
 # navigator_plugin_services/service_window/service_window.py:600
 "Cannot {verb} {unit}: {error}" = "Naizadeve {verb} {unit}: {error}"
 # navigator_plugin_services/service_window/service_window.py:199
@@ -157,11 +157,11 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/service_window/service_window.py:295
 "{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stuovūkļim vajag root: Ctrl+R jūs nūlosa kai root"
 # navigator_plugin_services/service_window/service_window.py:354
-"Only root reads whether {manager}'s enabled services run." = "Viņ root redz, voi {manager} īslāgtī pakolpuojumi dorbojās."
+"Only root reads whether {manager}'s enabled services run." = "Viņ root radz, voi {manager} īslāgtī pakolpuojumi dorbojās."
 # navigator_plugin_services/service_window/service_window.py:297
 "{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stuovūkli nūlaseiti kai root plkst. {time}, Ctrl+R jūs nūlosa vēļreiz"
 # navigator_plugin_services/service_window/service_window.py:538
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} fails ir saglobuots, a systemd navar lyka jū puorlaseit: {error}"
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} fails ir saglobuots, a systemd navar pasaceit, kab jys jū puorlaseitu: {error}"
 # navigator_plugin_services/services/__init__.py:78
 "No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ite nadorbojās nivīns Navigator zynoms pakolpuojumu puorvaldnīks: systemd, OpenRC, runit voi SysVinit"
 # navigator_plugin_services/services/common.py:217
@@ -175,13 +175,13 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/services/openrc.py:88
 "OpenRC is not the system's service manager" = "OpenRC nav sistemys pakolpuojumu puorvaldnīks"
 # navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
-"Not something Navigator does to a service" = "Navigator tū nadora ar servisim"
+"Not something Navigator does to a service" = "Navigator tū nadora ar pakolpuojumim"
 # navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
-"Not a service's name" = "Tys nav servisa nūsaukums"
+"Not a service's name" = "Tys nav pakolpuojuma nūsaukums"
 # navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
 "Status: {state}" = "Stuovūklis: {state}"
 # navigator_plugin_services/services/openrc.py:195
-"Runlevels: {levels}" = "Izpildleimeni: {levels}"
+"Runlevels: {levels}" = "Izpyldleimeni: {levels}"
 # navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
 "Script: {path}" = "Skripts: {path}"
 # navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
@@ -197,7 +197,7 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/services/runit.py:97
 "runit is not the system's service manager" = "runit nav sistemys pakolpuojumu puorvaldnīks"
 # navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
-"runit has no service directory here" = "runit ite nav pakolpuojumu mapis"
+"runit has no service directory here" = "runit ite nav pakolpuojumu direktorejis"
 # navigator_plugin_services/services/runit.py:184
 "sv: access denied" = "sv: pīkļuve līgta"
 # navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
@@ -205,19 +205,19 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/services/runit.py:248
 "{unit} is not enabled: enable it first" = "{unit} nav īslāgts: pyrmuok īslēdzit jū"
 # navigator_plugin_services/services/runit.py:271
-"Defined in {path}" = "Defināts mapē {path}"
+"Defined in {path}" = "Defināts direktorejā {path}"
 # navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
 "{path} as it is:" = "{path}, kaids tys ir:"
 # navigator_plugin_services/services/runit.py:338
-"{unit} has no service directory" = "{unit} nav pakolpuojuma mapis"
+"{unit} has no service directory" = "{unit} nav pakolpuojuma direktorejis"
 # navigator_plugin_services/services/runit.py:346
 "{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nalasa īstatejumu failu, tuopēc teik lobuots juo run skripts: pakotnis atjaunynuojums var jū aizstuot."
 # navigator_plugin_services/services/runit.py:235
-"{unit} is not defined in {path}" = "{unit} nav defināts mapē {path}"
+"{unit} is not defined in {path}" = "{unit} nav defināts direktorejā {path}"
 # navigator_plugin_services/services/runit.py:244
 "{path} is not a link Navigator removes" = "{path} nav saite, kū Navigator nūjem"
 # navigator_plugin_services/services/runit.py:274
-"Logs to {path}" = "Žurnals mapē {path}"
+"Logs to {path}" = "Žurnals direktorejā {path}"
 # navigator_plugin_services/services/systemd.py:286
 "systemd" = "systemd"
 # navigator_plugin_services/services/systemd.py:65
@@ -243,7 +243,7 @@ name = "Latgaļu volūda"
 # navigator_plugin_services/services/sysvinit.py:120
 "SysVinit is not the system's service manager" = "SysVinit nav sistemys pakolpuojumu puorvaldnīks"
 # navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
-"Not a service's script" = "Tys nav servisa skripts"
+"Not a service's script" = "Tys nav pakolpuojuma skripts"
 # navigator_plugin_services/services/sysvinit.py:348
 "{path} has no status action" = "{path} nav darbeibys status"
 # navigator_plugin_services/services/sysvinit.py:393

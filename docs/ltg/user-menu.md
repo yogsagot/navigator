@@ -1,17 +1,17 @@
-# Lītuotuoja izvēlne un failu asociacejis
+# Lītuotuoja izvieļne i failu asociacejis
 
-## Lītuotuoja izvēlne
+## Lītuotuoja izvieļne
 
-`F2` attaisa tovu pošu komandu izvēlni. Navigator meklej failu ar vuordu `.navigator-menu.ini` paneļa direktorejā un
-vysuos direktorejuos augšpusē; tei ir *lokaluo* izvēlne. Ka tuo nav, lītoj *globaluo*,
+`F2` attaisa tovu pošu komandu izvieļni. Navigator meklej failu ar vuordu `.navigator-menu.ini` paneļa direktorejā i
+vysuos direktorejuos augšpusē; tei ir *lokaluo* izvieļne. Ka tuo nav, lītoj *globaluo*,
 `menu.ini` Navigator konfiguracejis direktorejā.
 
-![Lītuotuoja izvēlne, kuru Navigator atnas lidzi: četras komandys un pīci apakšizvēlnis](shots/user-menu.svg)
+![Lītuotuoja izvieļne, kuru Navigator atnas leidza: četrys komandys i pīci apakšizvieļnis](shots/user-menu.svg)
 
-Izvēlnī `F2` puorslēdz storp lokaluo un globaluo izvēlni, a `F4` attaisa redaktorā tū, kura ir rōdeita.
-*Īstatejumi > Globaluo izvēlne* un *Lokaluo izvēlne* tuos pošys lobuoj.
+Izvieļnī `F2` puorslēdz storp lokaluo i globaluo izvieļni, a `F4` attaisa redaktorā tū, kura ir ruodeita.
+*Īstatejumi > Globaluo izvieļne* i *Lokaluo izvieļne* tuos pošys lobuoj.
 
-### Izvēlnis rakstišona
+### Izvieļnis raksteišona
 
 ```ini
 # A comment
@@ -24,44 +24,44 @@ Izvēlnī `F2` puorslēdz storp lokaluo un globaluo izvēlni, a `F4` attaisa red
 ```
 
 - `Caption = command` ir īraksts. Rindys ar atkuopi zam tuo ir vēļ komandys tam pašam īrakstam.
-- `[Name]` suoc apakšizvēlni, a `[Name/Inner]` apakšizvēlni tuos vydā.
-- Rinda tikai ar `-` ir atdaleituojs.
-- `~` pyrms burta dora tū par īraksta ātruo taustini. Nūsaukums, kas suokās ar `F1` leidz `F12` un tukšumu, teik izavielāts
-  ar tū taustini.
+- `[Name]` suoc apakšizvieļni, a `[Name/Inner]` apakšizvieļni tuos vydā.
+- Rinda viņ ar `-` ir atdaleituojs.
+- `~` pyrms burta dora tū par īraksta ātruo tausteni. Nūsaukums, kas suokās ar `F1` leidz `F12` i tukšumu, teik izavielāts
+  ar tū tausteni.
 
 Šitī nūruoda failu zam kursora aktivajā panelī:
 
-| Tu raksti | Kas tys kļuust |
+| Tu roksti | Kas tys kļyust |
 |---|---|
 | `!` | Vuords bez paplašynuojuma |
 | `.!` | Paplašynuojums ar punktu |
 | `!.!` | Vysa vuords |
 | `!\` | Direktoreja, beidzūt ar `/` |
 | `!/` | Direktoreja, bez beiguma `/` |
-| `!!` | Viens `!` |
+| `!!` | Vīns `!` |
 
-Tuos pošys ar `$` `!` vītā nūruoda failu ūtrajā panelī, tuodēļ sovam `$` raksti `$$`. `%1` ir fails, kas satur
-aktivuo paneļa atzeimōtūs vuordus, a `%2` ūtra paneļa atzeimōtūs vuordus.
+Tuos pošys ar `$` `!` vītā nūruoda failu ūtrajā panelī, tuodēļ sovam `$` roksti `$$`. `%1` ir fails, kas satur
+aktivuo paneļa atzeimuotūs vuordus, a `%2` ūtra paneļa atzeimuotūs vuordus.
 
-`%3` leidz `%9` ir vuordi, kurus tev vaicoj, kad īraksts teik izpildeits. Rinda `<Title` duod vaicuojumam
-nūsaukumu, a `<=text` īraksta atbildi, nu kuras suokt.
+`%3` leidz `%9` ir vuordi, kurus tev vaicoj, kod īraksts teik izpyldeits. Rinda `<Title` dūd vaicuojumam
+nūsaukumu, a `<=text` īraksta atbiļdi, nu kuras suokt.
 
-Vuordi teik citēti čaulai, kur tys vajadzeigs, tuodēļ nalīc ap tiem pēdeņys. Komandys struoduoj
+Vuordi teik citēti čaulai, kur tys vajadzeigs, tuodēļ nalīc ap tim pēdiņys. Komandys struoduoj
 konsules čaulā, kai tu byutu tūs uzraksteis.
 
 ## Failu asociacejis
 
 Pīci vēļ faili konfiguracejis direktorejā nūsoka, kai teik apstruodoti vysa veida faili. Kotrā ir sadaļa
-uz kotru failu masku.
+iz kotru failu masku.
 
 | Fails | Kū tys nūsoka | Lobuoj nu |
 |---|---|---|
-| `extensions.ini` | Kū `Enter` izpilda failam | *Īstatejumi > Paplašynuojumu fails* |
+| `extensions.ini` | Kū `Enter` izpylda failam | *Īstatejumi > Paplašynuojumu fails* |
 | `viewers.ini` | Kū `F3` palaiž skotuoja vītā | *Īstatejumi > Skotuoji* |
 | `editors.ini` | Kū `F4` palaiž redaktora vītā | *Īstatejumi > Redaktori* |
 | `quickrun.ini` | Kū palaiž `Ctrl+Shift+F1` leidz `Ctrl+Shift+F10` | *Īstatejumi > Uotruos palaišonys fails* |
-| `highlight.ini` | Kai redaktors un skotuojs krosoj failu, un redaktora opcejis tam | *Īstatejumi > Izceļšonys fails* |
+| `highlight.ini` | Kai redaktors i skotuojs kruosoj failu, i redaktora opcejis tam | *Īstatejumi > Izceļšonys fails* |
 
-`Alt+F3` vysod lītoj Navigator pošu skotuoju. `Alt+F4` lītoj `editors.ini` programu, kamēr `F4` lītoj Navigator
-redaktoru, un otraiž; sk. [redaktoru](editor.md#faila-attaiseišona). Kotrs fails pyrmū reizi, kad Navigator suokās, teik īraksteits ar piemāriem.
+`Alt+F3` vysod lītoj Navigator pošu skotuoju. `Alt+F4` lītoj `editors.ini` programu, kamār `F4` lītoj Navigator
+redaktoru, i ūtraiž; sk. [redaktoru](editor.md#faila-attaiseišona). Kotrs fails pyrmū reizi, kod Navigator suokās, teik īraksteits ar pīmārim.
 `highlight.ini` ir apraksteits sadaļā [Sintaksis izceļšona](editor.md#sintaksis-izceļšona).

@@ -83,7 +83,7 @@ juobyun viersā.
 
 [`add(child)`](../../reference/navkit/widget.md#widgetadd) pīlīk bārnu i jū atdūd; pādejais bārns ir viersā.
 [`remove(child)`](../../reference/navkit/widget.md#widgetremove) atvīnoj jū i vysu, kas ir zam juo. `parent` i
-`children` ir tys, kū jī saka.
+`children` ir tys, kū jī soka.
 
 ```python
 window = desktop.add(Window())
@@ -97,7 +97,7 @@ Bārnam vacuoku var nūdūt ari konstruktorā: `Label(parent=dialog)`.
 
 Lūgreiks ir *montāts*, cikom jis ir lītuotnis kūkā
 ([`is_mounted`](../../reference/navkit/widget.md#widgetis_mounted)).
-[`mounted()`](../../reference/navkit/widget.md#widgetmounted) tiek izsaukts, kai tik jis pīsavīnoj (vacuoki pyrmī);
+[`mounted()`](../../reference/navkit/widget.md#widgetmounted) teik izsaukts, kai tik jis pīsavīnoj (vacuoki pyrmī);
 [`unmounting()`](../../reference/navkit/widget.md#widgetunmounting) -- tīši pyrms juo aizīšonys (bārni pyrmī). Obi ir
 parostys sinhronys metodis.
 
@@ -119,13 +119,13 @@ Efektus ari radej `mounted()`; `remove()` jūs nūvuoc (verīs [Reaktivys vierte
 
 ## Fokuss
 
-Taustini īt iz [`Application.focused`](../../reference/navkit/application.md#applicationfocused). Lūgreiks, kuram
+Tausteni īt iz [`Application.focused`](../../reference/navkit/application.md#applicationfocused). Lūgreiks, kuram
 jūs vajag, nūstota `can_focus = True` i pajam klaviaturu ar [`focus()`](../../reference/navkit/widget.md#widgetfocus).
 [`focus_next()`](../../reference/navkit/app/focus.md#focusfocus_next) puorīt pa tab kuortu (radzamī, fokusejamī
 lūgreiki kūka kuortā).
 
 Tausteņs vyspyrms īt iz fokusātū lūgreiku, tod iz kotru juo prīšguoji, cikom kaids apstruoduotuojs atdūd `True`. Ka
-nikas nav fokusā, jis nūkļaun tikai saknē.
+nikas nav fokusā, jis nūkļaun viņ saknē.
 
 ```python
 field = dialog.add(InputLine())
@@ -136,7 +136,7 @@ assert field.focused          # computed; also the :focused state in a styleshee
 
 Nūstota `can_focus` `__init__` voi ar īzeimēšonu, nikod kai parostu klasis atributu: tys aizsagtu reaktivū.
 
-## Taustini i pele
+## Tausteni i pele
 
 `on_key` sajam [`KeyEvent`](../../reference/navkit/events.md#keyevent): `name` ir vyss tausteņs (`"ctrl+shift+f6"`),
 `matches()` saleidzynoj ar specifikacejom, `char` ir īraksteitais teksts, `is_printable` pasoka, voi tū īlikt.
@@ -168,7 +168,7 @@ async def on_mouse_click(self, event):
     return False
 ```
 
-Taustini, pīsaisteiti komandom, ir lobuoks reiks nakai gars `on_key`; verīs
+Tausteni, pīsaisteiti komandom, ir lobuoks reiks nakai gars `on_key`; verīs
 [Nūtykumi, komandys i tausteni](05-events-commands-keys.md).
 
 ## Modali lūgreiki i puorkluojumi
@@ -238,7 +238,7 @@ kai itam izlecūšajam lūgreikam.
 
 ## Kursors
 
-Terminala kursors tiek ruodeits tikai tur, kur jū prosa kaids lūgreiks fokusa ceļā.
+Terminala kursors teik ruodeits viņ tur, kur jū prosa kaids lūgreiks fokusa ceļā.
 [`cursor_position()`](../../reference/navkit/widget.md#widgetcursor_position) atdūd `(x, y)` poša lūgreika
 koordinatuos voi `None`. Juo forma ir stila eipašeiba [`caret`](../../reference/navkit/widget.md#widgetcaret).
 

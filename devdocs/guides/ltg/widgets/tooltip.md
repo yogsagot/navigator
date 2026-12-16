@@ -1,7 +1,7 @@
 <!-- source: 9c2100ae9b4a -->
 # Tooltip
 
-Lūdzeņš, kurā ruoda lūgreika `tooltip`: navkit tū nūlik blokus pelis ruodeituojam, kod pele apsastuojuse iz lūgreika, kuram padūms ir, i nūjem pi nuokamuo īvoda. Shift+F11 paruoda padūmu tam, kur ir tastatura, terminalam, kurs naziņoj par apsastuojušu ruodeituoju, i tam, kurs pēc pelis nasnīdz. Jius dūdit tekstu; lūdzeni taisa lītuotne.
+Lūdzeņš, kurā ruoda lūgreika `tooltip`: navkit tū nūlik blokus pelis ruodeituojam, kod pele apsastuojuse iz lūgreika, kuram padūms ir, i nūjem pi nuokamuo īvoda. Shift+F11 paruoda padūmu tam, kur ir tastatura, terminalam, kurs naziņoj par apsastuojušu ruodeituoju, i tam, kurs piec pelis nasnīdz. Jius dūdit tekstu; lūdzeni taisa lītuotne.
 
 ![Dialogs ar fokusu iz ūtrū atzeimes lauku, zam tuo juo padūms](../../en/widgets/shots/tooltip.svg)
 
@@ -65,7 +65,7 @@ class Ruler(Widget):
 
 ## Tausteni padūmā
 
-Vīnkuoršs strings tiek paruodeits taids, kaids ir, ar vysom tildem, tuo ka ceļu nikod navajag ekranēt. Kab izceltu tausteni padūma `key` kruosā, sastuodit tekstu ar `with_keys`, kas jū padora par `Markup`:
+Vīnkuoršs strings teik paruodeits taids, kaids ir, ar vysom tildem, tuo ka ceļu nikod navajag ekranēt. Kab izceltu tausteni padūma `key` kruosā, sastuodit tekstu ar `with_keys`, kas jū padora par `Markup`:
 
 ```python
 from navkit.tooltip import lines, plain, with_keys
@@ -81,8 +81,8 @@ assert plain(both) == "Close the window (Ctrl-F4)\nNothing to close"
 | Kotram lūgreikam | Kas tys ir |
 |---|---|
 | `tooltip` | Kū ruoda pele, apsastuojuse iz juo; `""` — nikuo. |
-| `tooltip_passes` | Voi, ja jam nav sova padūma, jis ļaun atbiļdēt sencim. Ritjūslai sarokstā `False`. |
-| `tooltip_at(x, y)` | Padūms punktā juo pošu koordinatuos: `tooltip`, ja nav puorraksteits. |
+| `tooltip_passes` | Voi, ka jam nav sova padūma, jis ļaun atbiļdēt sencim. Ritjūslai sarokstā `False`. |
+| `tooltip_at(x, y)` | Padūms punktā juo pošu koordinatuos: `tooltip`, ka nav puorraksteits. |
 | `tooltip_anchor()` | Kur juos ir tastatura, Shift+F11 vajadzeibom: teksta kursors, cytaiž styurs. |
 
 | Lītuotnei | Kas tys ir |
@@ -90,7 +90,7 @@ assert plain(both) == "Close the window (Ctrl-F4)\nNothing to close"
 | `tooltip_delay` | Milisekundis, cik pelis ruodeituojs stuov, pyrma paruodās lūdzeņš. |
 | `show_focus_tooltip()` | Paruoda tastaturys padūmu tagad; `False`, kur juo nav. |
 
-Pošam `Tooltip` lūgreikam ir `text` (pa rindai uz `\n`) i `anchor`, ruodeituoja šyuna. Jis nūsastuoj vīnu šyunu zemuok i pa lobi nu `anchor`, voi pa kreisi voi viersā nu juo, kur cytaiž izīt par kraju, i puorlauž rindys, kuruos plotuokys par ekranu. Juo `::key` daļa nūkruosoj `Markup` nūsauktūs taustenus.
+Pošam `Tooltip` lūgreikam ir `text` (pa rindai iz `\n`) i `anchor`, ruodeituoja šyuna. Jis nūsastuoj vīnu šyunu zemuok i pa lobi nu `anchor`, voi pa kreisi voi viersā nu juo, kur cytaiž izīt par kraju, i puorlauž rindys, kuruos plotuokys par ekranu. Juo `::key` daļa nūkruosoj `Markup` nūsauktūs taustenus.
 
 ## Verīs ari
 

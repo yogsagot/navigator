@@ -79,9 +79,9 @@ notes.close()             # off the desktop; the next one is activated
 | `zoomed` | `False` | Aizpylda vysu dorbavērsmu; puorslādz ar `toggle_zoom()`, nikod napīsaista. |
 | `first_focus` | `None` | Vadeikla, iz kuru īt tastatura, kod lūgs palīk aktivs. |
 | `local_menu` | `None` | Izvieļne, kuru viers juo attaisa lobuo klikšķs voi Shift+F10; verīs [ContextMenu](context-menu.md). |
-| `help_topic` | `""` | Kū F1 ruoda, kamer jis ir aktivs. |
+| `help_topic` | `""` | Kū F1 ruoda, kamār jis ir aktivs. |
 
-Lūgs, kuram ir kū pazaudēt, nu `must_ask()` atgrīž `True` i vaicoj `ask_to_close()`; caur jim īt aiztaiseišonys ikona, Ctrl+F4, *Slēgt vysus* i izīšona nu programys.
+Lūgs, kuram ir kū pazaudēt, nu `must_ask()` atgrīž `True` i vaicoj `ask_to_close()`; caur jim īt aiztaiseišonys ikona, Ctrl+F4, *Aiztaiseit vysus* i izīšona nu programys.
 
 ## Tausteni
 

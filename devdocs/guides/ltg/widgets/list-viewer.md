@@ -1,7 +1,7 @@
 <!-- source: 5b7e60cc24ee -->
 # ListViewer
 
-Ritynojams saroksts ar kursoru, sovā rūmeitī: Turbo Vision `TListViewer`. Jis zeimej sovys rindys pats, tuodēļ rinda ir kaida nabejs vierteiba, nikod lūgreiks; ritjūsla paruodās lobajā rūmeitī, kolīdz saroksts ir garuoks par sovom rindom. [TreeView](tree-view.md), [FileList](file-list.md) i [HistoryList](history-list.md) ir taidi saroksti.
+Ritynojams saroksts ar kursoru, sovā rūmeitī: Turbo Vision `TListViewer`. Jis zeimej sovys rindys pats, tuodēļ rinda ir kaida nabejs vierteiba, nikod lūgreiks; ritjūsla paruodās lobajā rūmeitī, koleidz saroksts ir garuoks par sovom rindom. [TreeView](tree-view.md), [FileList](file-list.md) i [HistoryList](history-list.md) ir taidi saroksti.
 
 ![Kruosu shemu saroksts dialogā, kursors iz „nord”](../../en/widgets/shots/list-viewer.svg)
 
@@ -87,16 +87,16 @@ class SchemeList(ListViewer):
 
 | Eipašeiba | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `items` | `[]` | Kas tiek saroksteits. Dabuon suoku vierteibu, nikod pīsaisti; kab maineitu, aizstuojit jū. |
+| `items` | `[]` | Kas teik saroksteits. Dabuon suoku vierteibu, nikod pīsaisti; kab maineitu, aizstuojit jū. |
 | `cursor` | `0` | Rinda, iz kuras ir kursors. Dabuon suoku vierteibu, nikod pīsaisti. |
 | `scroll` | `0` | Pyrmuo radzamuo rinda; jei sekoj kursoram poša. |
-| `header` | `0` | Rindys, kas tiek paturātys zam viersejuo rūmeiša kolonu viersrokstim. |
+| `header` | `0` | Rindys, kas teik paturātys zam viersejuo rūmeiša kolonu viersrokstim. |
 | `framed` | `True` | Voi saroksts zeimej sovu rūmeiti; izslāgtam ritjūsla aizjem pādejū kolonu. |
 | `tooltips` | `[]` | Padūms kotram elementam, elementu seceibā. |
 | `page_keys` | `True` | Voi PgUp i PgDn ritynoj sarokstu pa lopom; izslāgtam jī īt tuoļuok iz uoru (šķierkļu skotam). |
-| `error` | `None` | Viests, kas tiek ruodeits rindu vītā. |
+| `error` | `None` | Viests, kas teik ruodeits rindu vītā. |
 
-Kursora rinda ir radzama tikai, cikom sarokstam ir tastatura.
+Kursora rinda ir radzama viņ, cikom sarokstam ir tastatura.
 
 ## Tausteni
 

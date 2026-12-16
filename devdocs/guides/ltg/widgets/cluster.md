@@ -1,9 +1,9 @@
 <!-- source: 312ba75240ee -->
 # Cluster
 
-Tys, kas kopeigs [atzeimes lauku](check-boxes.md) kolonai i [izlūsis pogu](radio-buttons.md) kolonai, Turbo Vision `TCluster`: [Control](control.md), kura poša zeimej sovus elementus, kotru kai parakstu ar zeimi prīškā, puorvītojās storp jim ar bultom i atbiļd iz kotra elementa burtu. Taisit nu juo apakšklasi izvēlei ar sovu nūteikumu; tys, kū ruoda elementa zeime i kū ar jū dora Space, ir vysa apakšklasis atškireiba.
+Tys, kas kopeigs [atzeimes lauku](check-boxes.md) kolonai i [izlūsis pogu](radio-buttons.md) kolonai, Turbo Vision `TCluster`: [Control](control.md), kura poša zeimej sovus elementus, kotru kai parakstu ar zeimi prīškā, puorvītojās storp jim ar bultom i atbiļd iz kotra elementa burtu. Taisit nu juo apakšklasi izvielei ar sovu nūteikumu; tys, kū ruoda elementa zeime i kū ar jū dora Space, ir vysa apakšklasis atškireiba.
 
-![Dialogs, kurā var izavēlēt divys pīdavys nu pīcom; kod divys izavieliejuos, puorejuos ir palākys](../../en/widgets/shots/cluster.svg)
+![Dialogs, kurā var izavieleit divys pīdavys nu pīcom; kod divys izavieliejuos, puorejuos ir palākys](../../en/widgets/shots/cluster.svg)
 
 ## Īzeimēšonā
 
@@ -76,7 +76,7 @@ Picks::item:selected    { fg: $dialog-cluster-selected-fg; bg: $dialog-cluster-s
 Picks::shortcut         { fg: $dialog-cluster-shortcut-fg }
 ```
 
-Ja apakšklasi taisit nu `CheckBoxes`, jius mantojat ari juo izskatu.
+Ka apakšklasi taisit nu `CheckBoxes`, jius mantojat ari juo izskatu.
 
 ## Kū apakšklase puorrakstoj
 
@@ -84,9 +84,9 @@ Ja apakšklasi taisit nu `CheckBoxes`, jius mantojat ari juo izskatu.
 |---|---|---|
 | `chosen(index)` | `False` | Voi elements ir īslāgts. |
 | `toggle(index)` | nikas | Kū dora Space, klikšķs voi elementa burts. |
-| `mark_index(index)` | `1`, ja izavielāts, cytaiž `0` | Kuru nu pīcom zeimem jis ruoda: `[ ]`, `[X]`, `[?]`, `( )`, `(•)`. |
+| `mark_index(index)` | `1`, ka izavielāts, cytaiž `0` | Kuru nu pīcom zeimem jis ruoda: `[ ]`, `[X]`, `[?]`, `( )`, `(•)`. |
 | `mark_states(index)` | `{"checked": chosen}` | Stuovūkli, piec kurim teik stilizāta daļa `::mark`. |
-| `item_enabled(index)` | juo `enable_mask` bits | Voi jū var izavēlēt. |
+| `item_enabled(index)` | juo `enable_mask` bits | Voi jū var izavieleit. |
 
 ## Eipašeibys
 
@@ -94,12 +94,12 @@ Ja apakšklasi taisit nu `CheckBoxes`, jius mantojat ari juo izskatu.
 |---|---|---|
 | `items` | `[]` | Paraksti, kotrs ar naobligatu `~letter~`. |
 | `value` | `0` | Kas izavielāts; juo nūzeime ir apakšklasis zinā (bits kotram elementam, indekss). |
-| `sel` | `0` | Iz kura elementa ir tastatura. Juo puorvītuošona nav izvēle. |
+| `sel` | `0` | Iz kura elementa ir tastatura. Juo puorvītuošona nav izviele. |
 | `enable_mask` | `-1` | Bits kotram elementam: nūteireits bits padora jū palāku. |
 | `tooltips` | `[]` | Vīns kotram elementam, saskaņā ar `items`; `""` atsagrīž pi klastera `tooltip`. |
 | `look` (stils) | `auto` | Zeimis: `auto` sekoj lītuotnei, voi kūpa piec vuorda. |
 
-Daļys: `::item`, `::mark` i `::shortcut`, ar `:selected` (tastaturys elements, kamer jam ir fokuss) i `:disabled`. Tausteni: Up/Down puorvītoj, Left/Right puorvītoj par kolonu, Home/End, Space puorslādz.
+Daļys: `::item`, `::mark` i `::shortcut`, ar `:selected` (tastaturys elements, kamār jam ir fokuss) i `:disabled`. Tausteni: Up/Down puorvītoj, Left/Right puorvītoj par kolonu, Home/End, Space puorslādz.
 
 ## Verīs ari
 

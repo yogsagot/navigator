@@ -7,7 +7,7 @@ Rinda, kurā izvielej, a nikod narokstoj: juos teksts var nuokt viņ nu nūteikt
 
 ## Īzeimēšonā
 
-Saroksts pīder pogai, `History`, kuram dūti `choices` i kurs pīsaisteits rindai:
+Saroksts pīdar pogai, `History`, kuram dūti `choices` i kurs pīsaisteits rindai:
 
 ```nml
 from navml.widgets.dialog.choice_line import ChoiceLine
@@ -62,7 +62,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-`owner.drop()` izmat sarokstu nu koda; `owner.value` ir izvēle.
+`owner.drop()` izmat sarokstu nu koda; `owner.value` ir izviele.
 
 ## Eipašeibys
 
@@ -76,7 +76,7 @@ def example() -> Dialog:
 | Tab, Shift+Tab, Esc, Alt+burts | Atstuoti dialogam |
 | Up, Down | Atstuoti dialogam |
 
-Klikšķs ari izmat sarokstu; īlīmēšona tiek atraideita. Izmastajā sarokstā Enter voi dubultklikšķs pajem īrokstu, a Esc atstuoj rindu taidu, kaida jei beja.
+Klikšķs ari izmat sarokstu; īlīmēšona teik atraideita. Izmastajā sarokstā Enter voi dubultklikšķs pajem īrokstu, a Esc atstuoj rindu taidu, kaida jei beja.
 
 ## Verīs ari
 

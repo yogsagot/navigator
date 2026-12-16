@@ -7,7 +7,7 @@ lītuotuojs prosa ar tausteni, izvieļni voi pogu, lai kur tūmā breidī ir kla
 ## Nūtykumi i jūs apstruoduotuoji
 
 [`Event`](../../reference/navkit/events.md#event) ir nūsaļdāta (frozen) datu klase. Juos apstruoduotuoja vuords
-izīt nu klasis vuorda: nūjemit `Event`, puorejū pīrakstit snake_case i prīškā pilikit `on_`.
+izīt nu klasis vuorda: nūjemit `Event`, puorejū pīrakstit snake_case i prīškā pīlikit `on_`.
 
 | Nūtykums | Apstruoduotuojs |
 |---|---|
@@ -86,7 +86,7 @@ assert window.picked == 1
 ## Komandys
 
 [`Command`](../../reference/navkit/commands.md#command) ir nūtykums ar `title` izvieļnem i taustenu joslai. Jei tyka
-izsyuteita nu lūgreika ar fokusu uz uoru, tuoleļ **jū izpylda tyvuokais lūgreiks ar apstruoduotuoju**, vīnolga, kurs
+izsyuteita nu lūgreika ar fokusu iz uoru, tuoleļ **jū izpylda tyvuokais lūgreiks ar apstruoduotuoju**, vīnolga, kurs
 pīsaistejs tausteni.
 
 ```python
@@ -186,7 +186,7 @@ Picker(Widget):
 ## Lītuotnis tabula
 
 `Application.keys` tyka puorsavārts pyrma kotra lūgreika, tim tausteņim, kurim juodorbojās vysur, i **stuov molā,
-kamer ir atvārts modals lūgs**. Lītuotnis pošys `on_key` redz tausteni piec itōs tabulys i pyrma lūgreikim.
+kamār ir atvārts modals lūgs**. Lītuotnis pošys `on_key` redz tausteni piec ituos tabulys i pyrma lūgreikim.
 
 ```python
 from navkit.application import Application

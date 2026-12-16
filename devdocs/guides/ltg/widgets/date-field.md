@@ -1,7 +1,7 @@
 <!-- source: 9a294b3f4fbf -->
 # DateField
 
-Paraksts, rinda ar datumu i poga `▐↓▌`, kas izmat kalendaru, kur datumu izvēlētīs: [Field](field.md), kura vāsturis
+Paraksts, rinda ar datumu i poga `▐↓▌`, kas izmat kalendaru, kur datumu izavieleit: [Field](field.md), kura vāsturis
 poga ir [DateButton](date-button.md). Rinda ir [MaskedLine](masked-line.md) ar cipariem tymuos vītuos, kurys jim dūd
 `date_format`.
 

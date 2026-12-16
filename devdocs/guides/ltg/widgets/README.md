@@ -2,7 +2,7 @@
 # Lūgreiku vitrina
 
 Kotrs lūgreiks, kū dola navkit i navml, pa vīnai lopai kotram: kai jis izaver, kai jū deklarēt `.nml`, kai jū
-izveidot Python, i juo eipašeibys, nūtykumi i tausteni. Attālus nu kotrys lopys pošys Python pīvaduma Navigator
+izveiduot Python, i juo eipašeibys, nūtykumi i tausteni. Attālus nu kotrys lopys pošys Python pīvaduma Navigator
 nūklusiejuma temā zeimej `tools/widget_shots.py`.
 
 Kai jī saguļ kūpā, vyspyrms izlaseit [Dialogi i vadeiklys](../09-dialogs-and-controls.md) i
@@ -19,16 +19,16 @@ Kai jī saguļ kūpā, vyspyrms izlaseit [Dialogi i vadeiklys](../09-dialogs-and
 
 - [InputLine](input-line.md) -- vīna redigejama teksta rinda
 - [Field](field.md) -- paraksts, īvodrinda i vāsturis poga vīnā rindā
-- [MaskedLine](masked-line.md) -- rinda, kura pījam tikai tū, kū atļaun juos maska
+- [MaskedLine](masked-line.md) -- rinda, kura pījam viņ tū, kū atļaun juos maska
 - [MaskedField](masked-field.md) -- maskāta rinda ar sovu parakstu
 - [HexLine](hex-line.md) -- baiti, īroksteiti heksadecimali
 
-## Izvēle
+## Izviele
 
 - [CheckBoxes](check-boxes.md) -- vairuoki īslēdzēji, vīna bitu vierteiba
-- [RadioButtons](radio-buttons.md) -- vīna izvēle nu vairuokom
-- [ChoiceLine](choice-line.md) -- vīna izvēle nu vairuokom, ruodeita vīnā rindā
-- [ChoiceField](choice-field.md) -- izvēlis rinda ar sovu parakstu
+- [RadioButtons](radio-buttons.md) -- vīna izviele nu vairuokom
+- [ChoiceLine](choice-line.md) -- vīna izviele nu vairuokom, ruodeita vīnā rindā
+- [ChoiceField](choice-field.md) -- izvielis rinda ar sovu parakstu
 - [DropDown](drop-down.md) -- saroksts, kū izmat zam rindys
 - [ColorSelector](color-selector.md) -- prīškys i fona kruosa, izvielāta nu sešpadsmit
 
@@ -44,8 +44,8 @@ Kai jī saguļ kūpā, vyspyrms izlaseit [Dialogi i vadeiklys](../09-dialogs-and
 
 - [DateField](date-field.md) -- datums, īroksteits pa daļom, ar kalendara pogu
 - [DateButton](date-button.md) -- poga, kas izmat kalendaru, i `Calendar` tymā
-- [TimeField](time-field.md) -- laiks, īroksteits pa daļom, ar izvēlis pogu
-- [TimeButton](time-button.md) -- poga, kas izmat laika izvēli
+- [TimeField](time-field.md) -- laiks, īroksteits pa daļom, ar izvielis pogu
+- [TimeButton](time-button.md) -- poga, kas izmat laika izvieli
 
 ## Dialogi i grupiešona
 
@@ -83,7 +83,7 @@ Kai jī saguļ kūpā, vyspyrms izlaseit [Dialogi i vadeiklys](../09-dialogs-and
 ## Atgrīzeniskuo saite i laiks
 
 - [ProgressBar](progress-bar.md) -- cik lela dorba daļa padareita
-- [Spinner](spinner.md) -- dorbs nūtīk, nav zynoms, cik ilgi
+- [Spinner](spinner.md) -- dorbs nūteik, nav zynoms, cik ilgi
 - [Toast](toast.md) -- eiss viests, kas pazyud pats
 - [Timer](timer.md) -- tikšķs ik piec laika, deklarāts īzeimēšonā
 - [OptionStrip](option-strip.md) -- puorslēdzēji gar ruoma molu

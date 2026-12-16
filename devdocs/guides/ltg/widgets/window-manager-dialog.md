@@ -1,11 +1,11 @@
 <!-- source: 52603f794f43 -->
 # WindowManagerDialog
 
-*Lūgs > Saroksts* (Alt+0): DOS Navigator *Lūgu puorvaldnīks*. Jis saroksta [Desktop](desktop.md) lūgus, viersejū pyrmū, lūgreikā [WindowList](window-list.md); OK atbiļd ar lūgu zam kursora, poga *Slēgt* aiztaisa itū lūgu i palīk attaiseits, cikom vēl kaids lūgs ir palics.
+*Lūgs > Saroksts* (Alt+0): DOS Navigator *Lūgu puorvaldnīks*. Jis saroksta [Desktop](desktop.md) lūgus, viersejū pyrmū, lūgreikā [WindowList](window-list.md); OK atbiļd ar lūgu zam kursora, poga *Aiztaisit* aiztaisa itū lūgu i palīk attaiseits, cikom vēl kaids lūgs ir palics.
 
 ![Lūgu puorvaldnīks, kas saroksta treis lūgus](../../en/widgets/shots/window-manager-dialog.svg)
 
-Dorbavērsma pati jū attaisa komandai `WindowManager` (Alt+0, Win+0) i izvad prīkšā izvālātū lūgu, tuodēļ lītuotnei parosti navajag nikuo vairuok kai tausteņa.
+Dorbavērsma pati jū attaisa komandai `WindowManager` (Alt+0, Win+0) i izvad prīkšā izvālātū lūgu, tuodēļ lītuotnei parostai navajag nikuo vairuok kai tausteņa.
 
 ## Īzeimēšonā
 
@@ -51,13 +51,13 @@ async def pick_window(app, desktop) -> None:
 
 | Vuords | Kas tys ir |
 |---|---|
-| `desktop` | Dorbavērsma, kuras lūgi tiek saroksteiti; konstruktora arguments. |
+| `desktop` | Dorbavērsma, kuras lūgi teik saroksteiti; konstruktora arguments. |
 | `windows` | [WindowList](window-list.md). |
-| `refresh()` | Saroksteit dorbavērsmys radzamūs lūgus vēlreiz, viersejū pyrmū. |
+| `refresh()` | Saroksteit dorbavērsmys radzamūs lūgus vēļreiz, viersejū pyrmū. |
 | `accept()` | Lūgs zam kursora: dialoga atbiļde. |
-| `close_selected()` | Aiztaiseit lūgu zam kursora, īprīkš vaicojūt, ja tys juodora. |
+| `close_selected()` | Aiztaiseit lūgu zam kursora, īprīkš vaicojūt, ka tys juodora. |
 
-Jis ir 70 reiz 14 lels [Dialog](dialog.md), vysi taisnstyuri ir kai originalā. Poga *Slēgt* ir palāka, cikom lūgs zam kursora nav `closable`, i dialogs aiztaisuos, kod aiztaisuos pādejais lūgs.
+Jis ir 70 reiz 14 lels [Dialog](dialog.md), vysi taisnstyuri ir kai originalā. Poga *Aiztaisit* ir palāka, cikom lūgs zam kursora nav `closable`, i dialogs aiztaisuos, kod aiztaisuos pādejais lūgs.
 
 ## Tausteni
 

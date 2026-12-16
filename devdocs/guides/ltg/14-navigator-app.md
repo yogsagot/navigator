@@ -1,7 +1,7 @@
 <!-- source: c908dedc028d -->
 # Navigator vydā
 
-Failu puorvaldnīks ir navkit lītuotne, kuras saknis lūgreiks (widget) ir navml komponents. Itei lopa ruoda, kur kas
+Failu puorvaldnīks ir navkit lītuotne, kuruos saknis lūgreiks (widget) ir navml komponents. Itei lopa ruoda, kur kas
 atsarūn, i īt cauri vysbīžuok taisamuos izmaiņuos: komandai, īstatejumam, failu operacejai.
 
 ## Kur kas atsarūn
@@ -12,13 +12,13 @@ atsarūn, i īt cauri vysbīžuok taisamuos izmaiņuos: komandai, īstatejumam, 
 | `navigator/widgets/shell/shell/` | [`Shell`](../../reference/navigator/widgets/shell/shell/shell.md#shell), saknis lūgreiks: konsule, dorbavērsma, izvieļnis josla, komandrinda, taustenu josla |
 | `navigator/widgets/manager/manager/` | [`Manager`](../../reference/navigator/widgets/manager/manager/manager.md#manager), divu paneļu lūgs, sadaleits pīmaisejumūs (mixin) piec funkcejom |
 | `navigator/widgets/manager/panel/` | [`Panel`](../../reference/navigator/widgets/manager/panel/panel.md#panel), vīns failu saroksts |
-| `navigator/commands.py`, `navigator/widgets/*/commands.py` | komandys, grupātys kūpā ar lūgreikim, kas jōs apstruodoj |
+| `navigator/commands.py`, `navigator/widgets/*/commands.py` | komandys, grupātys kūpā ar lūgreikim, kas juos apstruodoj |
 | `navigator/settings.py` | [`SETTINGS`](../../reference/navigator/settings.md), kotra `navigator.ini` sadaļa |
 | `navigator/lib/` | modeli: diski, failu operacejis, skotuojs, redaktors, konfiguraceja |
 | `navigator/models/` | datubazis tabulys, kotra sovā modeļa dokumentā |
 
 **Nikod naimportej lūgreiku nu `navigator.__main__`.** Itys moduls jau ir īluodāts kai `__main__`, i, importejūt jū
-piec nūsaukuma, tīk izveidota ūtra kotrys klasis kopeja. Importej kotru lūgreiku nu juo poša moduļa:
+piec nūsaukuma, teik izveidota ūtra kotrys klasis kopeja. Importej kotru lūgreiku nu juo poša moduļa:
 
 ```python
 from navigator.widgets.manager.manager import Manager
@@ -45,7 +45,7 @@ app.run()
 
 `Navigator.__init__` naaizskar diska, tuopec tests var jū izveiduot tīši. Tys izveidoj `Shell`, kas izveidoj
 izvieļnis joslu, dorbavērsmu i pyrmū `Manager`. [`Navigator.on_start()`](../../reference/navigator/__main__.md#navigatoron_start)
-piec tam atjaunoj saglabuotū dorbavērsmu, palaiž taimerus i pādejūs palaiž spraudņus, jūs nagaidūt.
+piec tam atjaunoj saglobuotū dorbavērsmu, palaiž taimerus i pādejūs palaiž spraudņus, jūs nagaidūt.
 
 Nu lītuotnis golvonī objekti ir vīna atributa attuolumā:
 
@@ -81,7 +81,7 @@ Sarokstu nūlosa pavadīnī. Kodam, kas puorvīto paneli i piec tam lasa `items`
 
 ## Komandys
 
-Komanda ir nalela klase, `Event` apakšklase, nūsaukta piec DN `cm*` komandys, ja taida beja. Jei nasatur koda;
+Komanda ir nalela klase, `Event` apakšklase, nūsaukta piec DN `cm*` komandys, ka taida beja. Jei nasatur koda;
 apstruoduotuojs ir `on_*` metode, nūsaukta piec juos snake case pīrokstā, tymā lūgreikā, kas iz jū atbiļd.
 
 ```python
@@ -139,7 +139,7 @@ class Totals(_Base):                    # a Manager mixin, beside manager.py
 Vīnys rindys kodu var īlikt īzeimēšonys sadaļā `commands:`, kai tū dora leluokuo daļa `manager.nml` komandu:
 `ShowSelectionSize: root.spawn(root.show_selection_size(root.active_panel))`.
 
-**3. Kod jū drīkst izpildeit.** `refusal()` atdūd īmeslu, kuopec nā, voi `""`; izvieļnis īraksts ruoda īmeslu kai
+**3. Kod jū dreikst izpyldeit.** `refusal()` atdūd īmeslu, kuopec nā, voi `""`; izvieļnis īraksts ruoda īmeslu kai
 sovu padūmu.
 
 ```python
@@ -180,13 +180,13 @@ Komanda vysai lītuotnei tuo vītā īt iz `Navigator.keys` i `main_menu.nml`.
 ./venv/bin/python -m pytest tests/test_keybindings.py tests/test_nml_build.py
 ```
 
-Komandys rinda failā `keybindings.ini` ir juos klasis nūsaukums snake case pīrokstā, tuopec, puorsaucūt klasi, tīk
+Komandys rinda failā `keybindings.ini` ir juos klasis nūsaukums snake case pīrokstā, tuopec, puorsaucūt klasi, teik
 puorsaukta lītuotuoja taustenu pīsaiste.
 
 ## Īstatejumi
 
 Kotrs īstatejums ir [`Section`](../../reference/navigator/settings.md#section) lauks kūpejā `SETTINGS`. Vierteiba ir
-reaktiva: kods, kas jū nūlosa efektā voi pīsaistē, seko izmaiņom.
+reaktiva: kods, kas jū nūlosa efektā voi pīsaistē, sekoj izmaiņom.
 
 ```python
 from navigator.settings import SETTINGS
@@ -198,7 +198,7 @@ if SETTINGS.file_manager.beep_after_copy:
 Īzeimēšonā pīsaisti jū: `visible: SETTINGS.editor.show_options`.
 
 **Jauna pīlikšona** nūzeimoj [`Setting`](../../reference/navigator/settings.md#setting) sadaļā kūpā ar kodu, kas jū
-nūlosa. Nūklusiejuma vierteibys tips nūsoka, kai tīk parsēts faila teksts; `doc` ir komentars failā i padūms
+nūlosa. Nūklusiejuma vierteibys tips nūsoka, kai teik parsēts faila teksts; `doc` ir komentars failā i padūms
 īstatejumu lopā.
 
 ```python
@@ -213,7 +213,7 @@ Atzeimes laukam piec tam vajag sovu nūsaukumu lopys grupys korteža golā (`BEH
 `CheckBoxes` `items` golā īstatejumu lopys `.nml` failā. Jaunu sadaļu ari pīlīk `SECTIONS` i anotej klasē
 `Settings`.
 
-Maiņa i saglabuošona, kai tū dora īstatejumu dialoga OK:
+Maiņa i saglobuošona, kai tū dora īstatejumu dialoga OK:
 
 <!-- test -->
 ```python
@@ -245,7 +245,7 @@ SETTINGS.reset()
 ```
 
 `save(section=...)` nūlosa failu nu jauna i aizstoj viņ itū sadaļu, tuopec ar rūku taiseitī lobuojumi cytur
-saglabojās. Nu lūga, kas saglaboj bīži, lītoj `navigator.settings.save_or_say(section, app)`, kas par klaidu ziņoj
+saglobuojās. Nu lūga, kas saglobuoj bīži, lītoj `navigator.settings.save_or_say(section, app)`, kas par klaidu ziņoj
 vīnreiz.
 
 ## Diski i `Location`
@@ -299,18 +299,18 @@ def why_not_writable(panel) -> str:
     return ""
 ```
 
-## Failu operacejis izpiļde
+## Failu operacejis izpylde
 
 Vysam, kas maina failus, ir spākā divi nūteikumi:
 
 - **Uorpus cikla.** Dorbs nūteik pavadīnī ar [`run_with_progress()`](../../reference/navigator/lib/system/progress.md#run_with_progress),
-  kas ruoda progresa lūgu viņ tod, ja tys īt ilgi. Pavadīns i cikls kūpeigi lītoj
+  kas ruoda progresa lūgu viņ tod, ka tys īt ilgi. Pavadīns i cikls kūpeigi lītoj
   [`Job`](../../reference/navigator/lib/system/job.md#job): vīnkuoršus laukus i apturiešonys karūgu, nikod lūgreiku
   voi reaktivu stuovūkli.
 - **Cauri `file.*` uoķim.** Pavaicoj `before` (spraudņs var atsaceit) i pasoki `after`, cytaiž apsardzis spraudņs
-  tīk apīts. Uoķi ir deklarāti failā `navigator/lib/plugins/hooks.py`.
+  teik apīts. Uoķi ir deklarāti failā `navigator/lib/plugins/hooks.py`.
 
-`Manager` metode, kuru palaiž apstruoduotuojs i kas saeisynoj atlasītūs failus leidz nullei:
+`Manager` metode, kuru palaiž apstruoduotuojs i kas saeisynoj atlaseitūs failus leidz nullei:
 
 ```python
 import os
@@ -383,8 +383,8 @@ assert made.made == [Location.of(base / "docs"), Location.of(base / "docs" / "20
 assert told == [made.made]
 ```
 
-Dorba izpiļdeituojs, kuram juovaicoj nu sova pavadīna, lītoj `navigator.lib.plugins.hooks.asker(job, origin)`, kas
-nūdūd vaicuojumu ciklam cauri dorbam. Ilgstūšī kopiešonys i dziešonys dorbi ir pylnīguoki pīmāri:
+Dorba izpyldeituojs, kuram juovaicoj nu sova pavadīna, lītoj `navigator.lib.plugins.hooks.asker(job, origin)`, kas
+nūdūd vaicuojumu ciklam cauri dorbam. Ilgstūšī kopiešonys i dziešonys dorbi ir pylneiguoki pīmāri:
 `navigator/lib/file_ops/filecopy.py` i `fileerase.py`.
 
 ## Modeli i datubaze

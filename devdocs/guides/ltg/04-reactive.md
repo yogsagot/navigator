@@ -9,7 +9,7 @@ atvasynuots, vairs nav aktuals; lūgreiki, kas jū zeimēja, puorzeimejās. Vyss
 |---|---|
 | [`reactive(default)`](../../reference/navkit/reactive.md#reactive) | olūts: vierteiba, kuru tu pīškir |
 | [`computed`](../../reference/navkit/reactive.md#computed) | vierteiba, atvasynuota nu cytom, puorrēkinuota, kod jū las piec tuo, kai tuos ir mainejušuos |
-| [`bind(expression)`](../../reference/navkit/reactive.md#bind) | *vīnys instancis* reaktivs atributs, kurs seko izteiksmei |
+| [`bind(expression)`](../../reference/navkit/reactive.md#bind) | *vīnys instancis* reaktivs atributs, kurs sekoj izteiksmei |
 | [`effect(obj, function)`](../../reference/navkit/reactive.md#effect) | blaknis efekts, kū palaiž vēļreiz, kod juo īvoddati ir mainejušīs |
 
 ## `reactive` i `computed`
@@ -58,7 +58,7 @@ widget.classes = widget.classes | {"hot"} # frozensets the same way (or add_clas
 ## Aprēķinuota vierteiba narakstoj
 
 Aprēķinuota vierteiba ir teira: jū var puorrēkinuot jebkurā brīdī, pat zeimēšonys vydā. Ka nu juos pīškir reaktivu
-atributu, tiek izmasts [`ReactiveError`](../../reference/navkit/reactive.md#reactiveerror). Tam lītoj efektu.
+atributu, teik izmasts [`ReactiveError`](../../reference/navkit/reactive.md#reactiveerror). Tam lītoj efektu.
 
 ```python
 class Panel(Widget):
@@ -71,7 +71,7 @@ class Panel(Widget):
 ## Pīsaistis
 
 `obj.attr = bind(lambda obj: ...)` lyks vīnys instancis atributam sekuot izteiksmei. Izteiksme sajam objektu, kuram
-pīder atributs; jei struoduoj slinki i struoduoj vēļreiz tikai tod, kod kas nu tuo, kū jei laseja, ir maineits. Itymā
+pīder atributs; jei struoduoj slinki i struoduoj vēļreiz viņ tod, kod kas nu tuo, kū jei laseja, ir maineits. Itymā
 kompilejās īzeimēšonys eipašeibu izteiksmis.
 
 <!-- test -->
@@ -101,7 +101,7 @@ assert not is_bound(child, Widget.width)
 - [`unbind()`](../../reference/navkit/reactive.md#unbind), [`is_bound()`](../../reference/navkit/reactive.md#is_bound)
   i [`peek()`](../../reference/navkit/reactive.md#peek) nūsauc atributu ar juo klasis atributu (`Widget.width`), na
   ar virkni.
-- `bind()` iz atributa, kurs nav reaktivs, tiek vīnkuorši saglobuots: nikas naseko. Juo repr,
+- `bind()` iz atributa, kurs nav reaktivs, teik vīnkuorši saglobuots: nikas nasekoj. Juo repr,
   `<unassigned binding ...>`, tū atkluoj.
 - Lūgreika eipašeibu, pa kuru lūgreiks pats puorvītojās, pīvadumam paneļa `path`, navar pīsaisteit: jū pīškir, kod
   lītuotuojs puorvītojās. Tuo vītā dūd jai suokuma vierteibu.
@@ -144,7 +144,7 @@ assert viewer.title == "View: /etc/hosts"
 
 **Efektim vīta ir `mounted()`** kotram lūgreikam, kuru var nūjimt i lykt atpakaļ:
 [`remove()`](../../reference/navkit/widget.md#widgetremove) nūvuoc vysa zarkūka efektus, a atpakaļ lykts lūgreiks
-tiek montāts vēļreiz. `effect()` atdūd rūkturi, kura `dispose()` jū aptur agruok.
+teik montāts vēļreiz. `effect()` atdūd rūkturi, kura `dispose()` jū aptur agruok.
 
 Lītoj [`peek(obj, Class.attr)`](../../reference/navkit/reactive.md#peek), kab efekta vydā izlaseitu vierteibu,
 naatkaraidams nu juos, parostai tū atributu, kuru efekts tyuleņ pīškiers.

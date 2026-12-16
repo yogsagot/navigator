@@ -3,9 +3,9 @@
 
 Agruok īroksteitūs rindu saroksts, kū izmat viers īvodrindys poga `▐↓▌` blokus jai: Turbo Vision `THistory` i
 `THistoryWindow`. Jūs izvītojit pogu, `History`; saroksts, `HistoryList`, ir tys, kū jei attaisa. Vysys pogys, kurys
-nūsauc tū pošu `history_id`, dola vīnu sarokstu, kū glabuoj datubazē storp sesejom.
+nūsauc tū pošu `history_id`, dola vīnu sarokstu, kū globuoj datubazē storp sesejom.
 
-![Dialogs "Find" ar viers rindys izmastu vāsturi, kursors iz ūtrū īrokstu](../../en/widgets/shots/history-list.svg)
+![Dialogs "Find" ar viers rindys izmastu viesturi, kursors iz ūtrū īrokstu](../../en/widgets/shots/history-list.svg)
 
 ## Īzeimēšonā
 
@@ -68,17 +68,17 @@ def example() -> Dialog:
     return dialog
 ```
 
-`HISTORY` ir glabuotuve, kū lītoj vysys pogys: `add(id, text)` īlik rindu viersā (saroksts tur divdesmit, jaunuokuos
+`HISTORY` ir globuotuve, kū lītoj vysys pogys: `add(id, text)` īlīk rindu viersā (saroksts tur divdesmit, jaunuokuos
 pyrmuos), `entries(id)` nūlosa vīnu atpakaļ, `remove` i `clear` aizmierst. Attāla saroksts ir izmasts ar
-`History.open()`, kai tū dora Down rindā. Jis pyrmuok īrakstēja pošys rindys `on_key`, tuopēc saroksts attaisuos iz ūtrū
+`History.open()`, kai tū dora Down rindā. Jis pyrmuok īraksteja pošys rindys `on_key`, tuopēc saroksts attaisuos iz ūtrū
 īrokstu, tū, kas beja pyrma tuo.
 
-Kab atguoduotu īroksteitū, nikas vairuok nav juodora: dialoga apstyprynuošona īroksta kotru rindu ar vāsturi, a juo
-atceļšona nikuo naīroksta. Kab tū dareitu pošim, izsauciet `button.record()`.
+Kab atguoduotu īroksteitū, nikas vairuok nav juodora: dialoga apstyprynuošona īroksta kotru rindu ar viesturi, a juo
+atceļšona nikuo naīroksta. Kab tū dareitu pošim, izsaucit `button.record()`.
 
 ### Taiņ vītā nūteikts saroksts
 
-Poga, kurai dūti `choices`, izmat tūs vāsturis vītā: sarokstu, kū īdūd programa, pīvadumam lītuotuojus, kurim var
+Poga, kurai dūti `choices`, izmat tūs viesturis vītā: sarokstu, kū īdūd programa, pīvadumam lītuotuojus, kurim var
 nūdūt failu. Jei nikuo naīroksta, attaisuos iz īrokstu, kas jau ir rindā, i raksteišona tymā meklej.
 
 ```python
@@ -97,9 +97,9 @@ users = History(x=23, y=3, width=3, link=owner, choices=["root", "daemon", "www-
 |---|---|---|
 | `link` | `None` | [InputLine](input-line.md), kuruos tekstu jei atguodoj i aizstuoj. |
 | `history_id` | `""` | Kurs saroksts; vysys pogys, kurys nūsauc tū pošu id, jū dola. |
-| `choices` | `[]` | Nūteikts saroksts, kū izmest vāsturis vītā, ja tys nav tukšs. |
+| `choices` | `[]` | Nūteikts saroksts, kū izmest viesturis vītā, ka tys nav tukšs. |
 
-`store` ir `HistoryStore`, kū jei lasa, `HISTORY`, ja programa naīdūd cytu. `HistoryList`, kū jei izmat, ir
+`store` ir `HistoryStore`, kū jei lasa, `HISTORY`, ka programa naīdūd cytu. `HistoryList`, kū jei izmat, ir
 [ListViewer](list-viewer.md), par vīnu kolonu plotuoks nakai rinda kotrā pusē i ostoņu rindu augsts, apgrīzts piec
 dialoga.
 
@@ -110,7 +110,7 @@ dialoga.
 | Down rindā voi klikšķs iz `▐↓▌` | Īraksteit rindu i izmest sarokstu |
 | Enter, dubultklikšķs | Īlikt īrokstu rindā, atzeimātu vysu, tuopēc raksteišona jū aizstuoj |
 | Esc | Aiztaiseit sarokstu; rinda palīk taida, kaida beja |
-| Del | Aizmierst īrokstu zam kursora (tikai vāsturei) |
+| Del | Aizmierst īrokstu zam kursora (viņ viesturei) |
 | Raksteišona | Meklēt `choices` sarokstā: pyrmais īroksts, kas tai suocās |
 
 ## Verīs ari

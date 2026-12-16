@@ -71,7 +71,7 @@ assert options.checked == ("Copy access rights",)
 | `tooltips` | `[]` | Kotra elementa padūms, saskaņā ar `items`. |
 | `checked` | | Atzeimātī paraksti bez `~` zeimem (viņ lasāms). |
 
-Rindys, kuruos naīsavītoj `height`, turpynojās cytā stuobā. Atzeimis seko lītuotnis `--marks` (`[X]`, `[■]`...) voi stila eipašeibai `look`.
+Rindys, kuruos naīsavītoj `height`, turpynojās cytā stuobā. Atzeimis sekoj lītuotnis `--marks` (`[X]`, `[■]`...) voi stila eipašeibai `look`.
 
 ## Tausteni
 

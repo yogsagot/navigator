@@ -1,7 +1,7 @@
 <!-- source: 10fdcd9cbfc8 -->
 # MaskedLine
 
-Rinda, kurā cipariem ir nūteiktys vītys: datums, laiks, faila režims. Atdaleituoji ir rindys daļa, i jūs navar puorrakstēt; ībreist var viņ ciparu, i viņ cipara vītā. Apakšā ir [InputLine](input-line.md), tuo ka jei nūsastuoj tur, kur stuotu īvodrinda.
+Rinda, kurā cipariem ir nūteiktys vītys: datums, laiks, faila režims. Atdaleituoji ir rindys daļa, i jūs navar puorraksteit; ībreist var viņ ciparu, i viņ cipara vītā. Apakšā ir [InputLine](input-line.md), tuo ka jei nūsastuoj tur, kur stuotu īvodrinda.
 
 ![Divys maskātys rindys dialogā: datums i oktals faila režims](../../en/widgets/shots/masked-line.svg)
 
@@ -48,7 +48,7 @@ StampDialog(Dialog):
         base: 8
 ```
 
-`mask` ir forma: `9` ir cipara vīta, `A` ir vīta 12 stuņžu laika `am`/`pm` burtam `a` voi `p`, a vyss cyts tiek zeimāts kai pats i tiek puorlaists. `mask_for("%d-%m-%Y")` (tymā pošā modulī) atvasynoj masku nu `strftime` formata.
+`mask` ir forma: `9` ir cipara vīta, `A` ir vīta 12 stuņžu laika `am`/`pm` burtam `a` voi `p`, a vyss cyts teik zeimāts kai pats i teik puorlaists. `mask_for("%d-%m-%Y")` (tymā pošā modulī) atvasynoj masku nu `strftime` formata.
 
 ## Python kodā
 
@@ -91,7 +91,7 @@ def example() -> Dialog:
 | Delete, Backspace | Iztukšoj vītu zam teksta kursora; Backspace piec tam īt atpakaļ |
 | Alt+Down | Izmat sovys pogys izvieli, [DateField](date-field.md) voi [TimeField](time-field.md) |
 
-Kurs kotrs cyts tausteņs tiek atraideits, ari burti i īlīmēšona, izjamūt paša dialoga taustenus.
+Kurs kotrs cyts tausteņs teik atraideits, ari burti i īlīmēšona, izjamūt paša dialoga taustenus.
 
 ## Verīs ari
 

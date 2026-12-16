@@ -1,17 +1,17 @@
 # Redaktors
 
-`F4` attaisa failu zam kursora redaktorā. Kotra komanda ir ari izvieļnī *Redaktors*, kura ir izvieļnis joslā, kamēr ir
+`F4` attaisa failu zam kursora redaktorā. Kotra komanda ir ari izvieļnī *Redaktors*, kura ir izvieļnis joslā, kamār ir
 attaiseits redaktors.
 
 ![Redaktors Python failam: teksts izkruosots, a apakšejā ramī ir rinda, kolona, rindu beigys i kodiejums](shots/editor.svg)
 
-## Taustini
+## Tausteni
 
 | Tausteņs | Kū tys dora |
 |---|---|
 | `F2` | Saglobuot |
 | `Shift+F2` | Saglobuot zam cyta vuorda |
-| `Ctrl+F4` | Aiztaisa redaktoru; ja teksts bejs maineits, pyrma tam vaicoj |
+| `Ctrl+F4` | Aiztaisa redaktoru; ka teksts bejs maineits, pyrma tam vaicoj |
 | `Alt+Backspace` | Atsaukt |
 | `Alt+Shift+Backspace` | Atkuortuot |
 | `Ctrl+Y` | Dzēst rindu |
@@ -19,7 +19,7 @@ attaiseits redaktors.
 | `Ctrl+N` | Īlikt rindu |
 | `F7`, `Ctrl+F7` | [Meklēšona i aizstuošona](#meklēšona-i-aizstuošona) |
 | `Alt+G` | [Puorīt iz rindu](#puorīt-iz-rindu) |
-| `Alt+PgUp` | Saroksts ar agrōk lobuotajim failim |
+| `Alt+PgUp` | Saroksts ar agruok lobuotajim failim |
 
 ## Faila attaiseišona
 
@@ -27,24 +27,24 @@ attaiseits redaktors.
 |---|---|
 | `F4` | Failu zam kursora |
 | `Alt+F4`, `Ctrl+K`, *Fails > Lobuot > Alternativi lobuot* | Failu zam kursora ūtrā redaktorā: sk. zam |
-| `Shift+F4`, *Fails > Lobuot > Lobuot jaunu failu* | Failu, kuru nūsaucit [faila lūgā](dialogs.md#faila-izavieleišona). Vuords, kura vēļ nav, teik izveidots, kod saglobuojat |
-| *Fails > Lobuot > Attaiseit...* | Failu, kuru izalaseit faila lūgā, bez faila pōrvaldnīka. Vuords, kura vēļ nav, teik izveidots, kod saglobuojat |
-| `Alt+PgUp` | Failu nu saroksta ar agrōk lobuotajim failim |
+| `Shift+F4`, *Fails > Lobuot > Lobuot jaunu failu* | Failu, kuru nūsaucit [faila lūgā](dialogs.md#faila-izavieleišona). Vuords, kura vēļ nav, teik izveiduots, kod saglobuojat |
+| *Fails > Lobuot > Attaiseit...* | Failu, kuru izalaseit faila lūgā, bez faila puorvaldnīka. Vuords, kura vēļ nav, teik izveiduots, kod saglobuojat |
+| `Alt+PgUp` | Failu nu saroksta ar agruok lobuotajim failim |
 
 `F4` lītoj Navigator redaktoru, a *Alternativi lobuot* cytu programu: tū, kuru failam nūsauc `editors.ini`
-([failu asociacejis](user-menu.md#failu-asociacejis)), a ja tuos nav, terminalī īstateitū redaktoru sarokstu, pīmāram
-`vim` voi `nano`, i izalasātais darbojas sovā lūgā. Ja [Sistemys](settings.md#sistema) īstatejumu lopā nūjimta atzeime
-*Īškejais redaktors*, tauste mainojas vītom: `F4` paleidž programu nu `editors.ini`, a ja tuos nav, `$EDITOR`, a
-*Alternativi lobuot* lītoj Navigator redaktoru. `Ctrl+K` ir tamdēļ, ka daudzi lūgu pōrvaldnīki aiztaisa terminalu ar
+([failu asociacejis](user-menu.md#failu-asociacejis)), a ka tuos nav, terminalī īstateitū redaktoru sarokstu, pīmāram
+`vim` voi `nano`, i izalasātais dorbojās sovā lūgā. Ka [Sistemys](settings.md#sistema) īstatejumu lopā nūjimta atzeime
+*Īškejais redaktors*, tausteni mainuos vītom: `F4` paleidž programu nu `editors.ini`, a ka tuos nav, `$EDITOR`, a
+*Alternativi lobuot* lītoj Navigator redaktoru. `Ctrl+K` ir tamdēļ, ka daudzi lūgu puorvaldnīki aiztaisa terminalu ar
 `Alt+F4`.
 
-`F4` iz direktorejis attaisa jōs [faila atributus](file-operations.md#faila-atributi).
+`F4` iz direktorejis attaisa juos [faila atributus](file-operations.md#faila-atributi).
 
-Fails, kurs bejs lobuots agrōk, attaisejas tī, kur jū atstuoju.
+Fails, kurs bejs lobuots agruok, attaisejas tī, kur jū atstuoju.
 
 ## Bloki i storpliktuve
 
-Turit `Shift`, puorvītojūt kursoru, voi vylkit ar pelli, kab atzeimuotu bloku.
+Turit `Shift`, puorvītojūt kursoru, voi vylkit ar peli, kab atzeimuotu bloku.
 
 | Tausteņs | Kū tys dora |
 |---|---|
@@ -57,22 +57,22 @@ Turit `Shift`, puorvītojūt kursoru, voi vylkit ar pelli, kab atzeimuotu bloku.
 | `Alt+T` | Kuortuot bloka rindys |
 | `Alt+H` | Slēpt voi ruodeit bloku |
 
-[Kopiešona i īlimšona](clipboard.md) skaidroj, kuri kopiešonys i īlimšonys taustini darbojas kurā terminalī.
+[Kopiešona i īlimšona](clipboard.md) skaidroj, kuri kopiešonys i īlimšonys tausteni dorbojās kurā terminalī.
 
-Apakšizvieļnis *Īstatejumi* pōrslēdz itō lūga uzvedeibu, pīmāram automatisku īsprīžšonu, rindu numerus i sintaksis
+Apakšizvieļnis *Īstatejumi* puorslēdz ituo lūga uzvedeibu, pīmāram automatisku īsprīžšonu, rindu numerus i sintaksis
 izceļšonu. Ar kū suoksīs jauns redaktors, īstata [Redaktors/Skotuojs](settings.md#redaktorsskotuojs) īstatejumu lopā.
 
 ## Meklēšona i aizstuošona
 
 `F7` meklej tekstu, a `Ctrl+F7` aizstoj jū. `Shift+F7` atkuorto pādejū meklēšonu, aizstuošonu īskaitūt.
 
-Lūgs attaiseidzās ar pīņāmumu, kū jyus meklejit: atzeimuotais teksts, ja tys ir vīnā rindā, a cytaiž vuords zam
+Lūgs attaiseidzās ar pīņāmumu, kū jyus meklejit: atzeimuotais teksts, ka tys ir vīnā rindā, a cytaiž vuords zam
 kursora.
 
 ![Redaktora aizstuošonys lūgs: meklējamais teksts, jaunais teksts, īstatejumi, virzīņs, apgabals i suokums](shots/editor-replace.svg)
 
-- *Meklēt* ir teksts, kuru meklēt. `Down` itymā rindā attaisa agrōkū meklēšonu vāsturi.
-- *Jauns*, aizstuojūt, ir tys, kū īlikt jō vītā.
+- *Meklēt* ir teksts, kuru meklēt. `Down` itymā rindā attaisa agruokū meklēšonu viesturi.
+- *Jauns*, aizstuojūt, ir tys, kū īlikt juo vītā.
 
 ### Īstatejumi
 
@@ -82,7 +82,7 @@ kursora.
 
 ### Kur meklēt
 
-- *Virzīņs*: *Puorsyutejumi* iz teksta beigom voi *Atpakaļ* iz jō suokumu.
+- *Virzīņs*: *Puorsyutejumi* iz teksta beigom voi *Atpakaļ* iz juo suokumu.
 - *Apgabals*: *Globali* meklej vysā tekstā, *Atlaseits teksts* viņ atzeimuotajā blokā.
 - *Suokums*: *Nu suokuma* suok nu apgabala suokuma, *Nu kursora* nu kursora.
 
@@ -93,7 +93,7 @@ atseviški.
 
 ### Meklēšonys jūsla
 
-`Ctrl+F` i `Ctrl+R` attaisa jūslu redaktora lūgā lūga vītā. Tā meklej, kod rakstat, izceļ kotru sakrytumu ekrānā i var
+`Ctrl+F` i `Ctrl+R` attaisa jūslu redaktora lūgā lūga vītā. Tei meklej, kod rakstat, izceļ kotru sakrytumu ekranā i var
 meklēt ar regularū izteiksmi.
 
 ## Puorīt iz rindu
@@ -107,20 +107,20 @@ meklēt ar regularū izteiksmi.
 
 ![Lūgs Formatiešonys molys: kreisuo mola 0, lobuo mola 72 i rindkūpys īvylkums 4](shots/margins.svg)
 
-*Redaktors > Rindkūpa > Molys* īstata tryus skaitlus, starp kuram strōdoj rindkūpys formatiešona. Jī attīcas viņ iz itū
+*Redaktors > Rindkūpa > Molys* īstata tryus skaitlus, storp kuram struodoj rindkūpys formatiešona. Jī attīcas viņ iz itū
 redaktora lūgu; suokuma vārteibys nu redaktora īstatejumu.
 
 - *Kreisuo mola* ir kolona, nu kuras suokas kotra rinda.
 - *Lobuo mola* ir pādejo kolona, kuru rinda var sasnīgt.
 - *Rindkūpa* ir kolona, nu kuras suokas rindkūpys pyrmuo rinda.
 
-Kab noformatētu rindkūpu, atzeimojit jū kai bloku i spīdit `Alt+J`, kab izlygynuotu, `Alt+L`, kab pīlygynuotu pi kreisuos
+Kab nūformatātu rindkūpu, atzeimojit jū kai bloku i spīdit `Alt+J`, kab izlygynuotu, `Alt+L`, kab pīlygynuotu pi kreisuos
 molys, `Alt+R` pi lobuos, voi `Alt+C`, kab centrātu. Vyss bloks teik uzskateits par vīnu rindkūpu.
 
 ## Sintaksis izceļšona
 
 Redaktors i skotuojs izkruosoj programys, tymekļa lopys, konfiguracejis faila i daudzu cytu failu tekstu piec tuo, kas
-kotra daļa ir. Kuru kruosuojumu fails sajam, nūsaka jō vuords failā `highlight.ini`, a skriptam bez zynoma golotnis
+kotra daļa ir. Kuru kruosuojumu fails sajam, nūsaka juo vuords failā `highlight.ini`, a skriptam bez zynoma golotnis
 tū nūsaka pyrmuo rinda, pīmāram `#!/bin/sh`: *Īstatejumi > Izceļšonys fails* attaisa itū failu redaktorā.
 
 ```ini
@@ -139,8 +139,8 @@ right_margin = 72
   nakruosoj; `auto` lai Pygments uzmanej piec vuorda i satura.
 - Sadaļa var ari īstateit redaktora īstatejumus itim failim ar tim vuordim, kurus tī ir `navigator.ini` sadaļā
   `[editor]`: `auto_indent`, `insert_tabs`, `line_numbers`, `soft_wrap`, `autowrap`, `right_margin`, `line_ending` i
-  cytim. Kotru jem nu pyrmuos atbylstūšuos sadaļys, kura jū īstata. Paša faila komentari tūs vysus uzskaita. Fails, kurs
-  bejs lobuots agrōk, saglobuoj īstatejumus, kuri bīja, kod jū atstuoja.
+  cytim. Kotru jem nu pyrmuos atbylstūšuos sadaļys, kura jū īstata. Poša faila komentari tūs vysus uzskaita. Fails, kurs
+  bejs lobuots agruok, saglobuoj īstatejumus, kuri bīja, kod jū atstuoja.
 
 Vīnam lūgam *Redaktors > Faila tips* (`Ctrl+Shift+H`) izavielej cytu volūdu, a *Redaktors > Īstatejumi > Sintaksis
 izceļšona* īslēdz i izslēdz kruosuošonu. Kruosys ir temys.

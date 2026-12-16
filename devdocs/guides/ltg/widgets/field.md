@@ -80,7 +80,7 @@ Juo daļom ir id: `caption` (`Label`), `entry` (`InputLine`) i `history` (poga).
 | Tausteņs | Kū dora |
 |---|---|
 | Alt+burts | Īlik tastaturu rindā; burts ir tys, kū atzeimej paraksts |
-| Down | Izmat vāsturi voi izvēlis |
+| Down | Izmat vāsturi voi izvielis |
 
 Vysi cyti tausteni ir [InputLine](input-line.md) tausteni.
 

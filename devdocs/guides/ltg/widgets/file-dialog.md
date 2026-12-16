@@ -74,11 +74,11 @@ async def open_file(app) -> None:
 Kū dora OK, ir atkareigs nu tuo, kū soka vuorda rinda, laseita attīcejumā pret saroksteitū direktoreju:
 
 - aizvītuotuojzeime (`*.txt`) saroksta direktoreju cauri jai, i dialogs palīk attaiseits;
-- direktoreja tiek saroksteita, i dialogs palīk attaiseits;
+- direktoreja teik saroksteita, i dialogs palīk attaiseits;
 - vuords direktorejā, kura eksistej, aiztaisa dialogu ar itū ceļu;
-- par vysu cytu tiek ziņuots, i rinda juorroksta vēlreiz.
+- par vysu cytu teik ziņuots, i rinda juorroksta vēļreiz.
 
-Tys saroksts, kuram ir tastatura, līk sovu īrokstu vuorda rindā i informacejis rūtī, kod kursors puorsavītoj. Pylnais ceļš tiek īraksteits vāsturē `history_id`, tuodēļ rindys `▐↓▌` izmat agruok attaiseitūs failus.
+Tys saroksts, kuram ir tastatura, līk sovu īrokstu vuorda rindā i informacejis rūtī, kod kursors puorsavītoj. Pylnais ceļš teik īraksteits vāsturē `history_id`, tuodēļ rindys `▐↓▌` izmat agruok attaiseitūs failus.
 
 ## Konstruktors
 
@@ -86,21 +86,21 @@ Tys saroksts, kuram ir tastatura, līk sovu īrokstu vuorda rindā i informaceji
 |---|---|---|
 | `title` | `"Open file"` | Rūmeiša viersroksts. |
 | `label` | `"~N~ame"` | Kai sauc vuorda rindu. |
-| `history_id` | `""` | Vāsture, kurā tiek īraksteits pylnais ceļš; rindys `▐↓▌` jū izmat. |
-| `directory` | tagadejuo | Direktoreja, kas tiek saroksteita pyrmuo. |
-| `wildcard` | `"*"` | Kuri faili tiek saroksteiti. |
-| `hidden` | `False` | Voi tiek saroksteiti vuordi, kas suokās ar punktu. |
+| `history_id` | `""` | Vāsture, kurā teik īraksteits pylnais ceļš; rindys `▐↓▌` jū izmat. |
+| `directory` | tagadejuo | Direktoreja, kas teik saroksteita pyrmuo. |
+| `wildcard` | `"*"` | Kuri faili teik saroksteiti. |
+| `hidden` | `False` | Voi teik saroksteiti vuordi, kas suokās ar punktu. |
 | `ok_text` | `"O~K~"` | Pogys OK paraksts (*Attaiseit*, *Saglobuot*). |
-| `unlisted` | `None` | Vīta, kuru itys dialogs navar saroksteit (cytys programys disks): saroksti palīk tukši, i rinda tiek atbiļdāta taida, kai īraksteita. |
+| `unlisted` | `None` | Vīta, kuru itys dialogs navar saroksteit (cytys programys disks): saroksti palīk tukši, i rinda teik atbiļdāta taida, kai īraksteita. |
 
-Piec izveidis `directory` i `wildcard` ir tys, kas tiek saroksteits, i `file_name()` ir rinda kai pylns ceļš.
+Piec izveidis `directory` i `wildcard` ir tys, kas teik saroksteits, i `file_name()` ir rinda kai pylns ceļš.
 
 ## Tausteni
 
 | Tausteņs | Kū dora |
 |---|---|
 | Enter, voi dubultklikšķs sarokstā | OK |
-| Tab, Shift+Tab | Nuokamuo voi īprīkšejuo vadeikla; tukšs saroksts *Faili* tiek izlaists |
+| Tab, Shift+Tab | Nuokamuo voi īprīkšejuo vadeikla; tukšs saroksts *Faili* teik izlaists |
 | Left, Right | Īprīkšejuo voi nuokamuo vadeikla, izjamūt laiku, kod tastatura ir vuorda rindai |
 | Down vuorda rindā | Izmest juos vāsturi |
 | Raksteišona sarokstā | Meklēt tymā ([FileList](file-list.md)) |

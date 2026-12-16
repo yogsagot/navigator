@@ -1,7 +1,7 @@
 <!-- source: cb0792a55b81 -->
 # ContextMenu
 
-Lūgreika pošys izvieļne, attaiseita tur, kur lītuotuojs iz jū ruoda: lobuo klikšķs, tausteņs Menu voi Shift+F10. Atškireiba nu originala: DOS Navigator i Turbo Vision taidys nabeja. Divi gabali: `ContextMenu`, [SubMenu](menu-bar.md#submenu-menuitem-i-menuline), deklarāts kai lūgreika, kuram jis pīder, bārns, kurs nikod napīsavīnoj izvieļnis joslai; i `ContextMenuHost`, pīmaisejums (mixin), kurs jū attaisa [PopupMenu](popup-menu.md) i izpilda izavielātū komandu nu saiminīka.
+Lūgreika pošys izvieļne, attaiseita tur, kur lītuotuojs iz jū ruoda: lobuo klikšķs, tausteņs Menu voi Shift+F10. Atškireiba nu originala: DOS Navigator i Turbo Vision taidys nabeja. Divi gabali: `ContextMenu`, [SubMenu](menu-bar.md#submenu-menuitem-i-menuline), deklarāts kai lūgreika, kuram jis pīder, bārns, kurs nikod napīsavīnoj izvieļnis joslai; i `ContextMenuHost`, pīmaisejums (mixin), kurs jū attaisa [PopupMenu](popup-menu.md) i izpylda izavielātū komandu nu saiminīka.
 
 ![Saroksts lūgā ar attaiseitu konteksta izvieļni viers rindys](../../en/widgets/shots/context-menu.svg)
 
@@ -64,7 +64,7 @@ def example() -> Window:
     return window
 ```
 
-Izavielātuo komanda teik izpildeita nu saiminīka, na nu tuo, kam beja tastatura, tuopēc iz jū atbiļd saiminīka `on_*` apstruoduotuoji i `commands:`.
+Izavielātuo komanda teik izpyldeita nu saiminīka, na nu tuo, kam beja tastatura, tuopēc iz jū atbiļd saiminīka `on_*` apstruoduotuoji i `commands:`.
 
 ## Uoķi
 
@@ -72,7 +72,7 @@ Saiminīks drūš tūs puorraksteit; kotram ir nūklusiejums.
 
 | Metode | Nūklusiejums | Kas tys ir |
 |---|---|---|
-| `context_menu()` | pyrmais radzamais `ContextMenu` bārns | Izvieļne, kū ruodeit niu, voi None, ja nivīnys. Puorrakstit, kab taiseitu taidu, kas atkareigs nu tuo, kas ir zam ruodeituoja. |
+| `context_menu()` | pyrmais radzamais `ContextMenu` bārns | Izvieļne, kū ruodeit niu, voi None, ka nivīnys. Puorrakstit, kab taiseitu taidu, kas atkareigs nu tuo, kas ir zam ruodeituoja. |
 | `prepare_context(x, y)` | nikas | Puorvītoj saiminīka poša kursoru iz klikšķa vītu, pyrms lūdzeņš atsaver. |
 | `context_point()` | zam teksta kursora, cytaiž `(1, 1)` | Kur tastatura attaisa lūdzeni. |
 | `context_focus` | `True` | Voi izvieļnis attaiseišona dūd saiminīkam tastaturu. |
@@ -88,7 +88,7 @@ Cyts kods pīlik īrokstus kotram klasis saiminīkam ar `contribute(HostClass, a
 | Lobuo klikšķs | Sagatavoj pi ruodeituoja, tod tur attaisa izvieļni |
 | Menu, Shift+F10 | Komanda `ShowContextMenu`: attaisa jū pi `context_point()` |
 
-Lūdzenī tausteni ir [PopupMenu](popup-menu.md) tausteni, i izvēlās ari lobuo pelis poga.
+Lūdzenī tausteni ir [PopupMenu](popup-menu.md) tausteni, i izvielej ari lobuo pelis poga.
 
 ## Verīs ari
 

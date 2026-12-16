@@ -7,7 +7,7 @@ Izvieļņu rinda ekrana viersā: Turbo Vision `TMenuBar`. F10 voi Alt+burts nūl
 
 ## Īzeimēšonā
 
-Izvieļnis raksta kai kūku. Īrindys forma tur kotru īrokstu vīnā rindā:
+Izvieļnis roksta kai kūku. Īrindys forma tur kotru īrokstu vīnā rindā:
 
 ```nml
 from navml.commands import CascadeWindows, CloseWindow, NextWindow, TileWindows, ZoomWindow
@@ -36,11 +36,11 @@ MainMenu(MenuBar):
         MenuItem: text='~C~lose', command=CloseWindow
 ```
 
-Dūdit kotrai apakšizvieļnei `id`: piec tuo jū atrūn Python kods (`main_menu.window`). Izvieļnis File īraksti vēļ nanūsauc nivīnys komandys, tuodēļ jī ir palāki: dūdit kotram `command=` ar komandu, kū jūsu lītuotne apstruoduoj, kai tū dora Python pīmārs zemuok.
+Dūdit kotrai apakšizvieļnei `id`: piec tuo jū atrūn Python kods (`main_menu.window`). Izvieļnis File īraksti vēļ nanūsauc nivīnys komandys, tuodēļ jī ir palāki: dūdit kotram `command=` ar komandu, kū jiusu lītuotne apstruoduoj, kai tū dora Python pīmārs zamuok.
 
 ## Python kodā
 
-`MenuBar` i `SubMenu` dola tuos pošys metodys izvieļņu taiseišonai i maiņai. Enkurs (`before=`, `after=`) ir īroksts, juo anglīšu paraksts bez tildem voi komanda.
+`MenuBar` i `SubMenu` dola tuos pošys metodys izvieļņu taiseišonai i maiņai. Enkurs (`before=`, `after=`) ir īroksts, juo anglīšu paroksts bez tildem voi komanda.
 
 <!-- shot: 60x10 -->
 ```python
@@ -79,9 +79,9 @@ def example() -> MenuBar:
     return bar
 ```
 
-Īroksts ir pīejams, cikom kas lītuotnē var izpildeit juo komandu: bloks `commands:` voi apstruoduotuojs `on_<command>` fokusā asūšajā lūgreikā voi kaidā juo vacuokā.
+Īroksts ir pīejams, cikom kas lītuotnē var izpyldeit juo komandu: bloks `commands:` voi apstruoduotuojs `on_<command>` fokusā asūšajā lūgreikā voi kaidā juo vacuokā.
 
-Īrokstus var maineit, kamēr lītuotne dorbojās:
+Īrokstus var maineit, kamār lītuotne dorbojās:
 
 ```python
 from navml.widgets.menu.menu_bar import MenuBar
@@ -103,8 +103,8 @@ file.remove_entry("Open")
 | `MenuItem` | Vīns īroksts, kas prosa komandu | `text`, `command`, `key`, `tooltip`, `help_topic`, `ticked` |
 | `MenuLine` | Atdaleituojs | navīnys |
 
-- Īroksts, kura komandu tagad nikas navar izpildeit, ir palāks; īroksts bez `command` izvieļnis joslā vysod ir palāks ([PopupMenu](popup-menu.md) tuo vītā atbiļd ar jū).
-- `key` tiek ruodeits tikai, cikom nivīna taustenu tabula komandai napīsaista tausteņa; pīsaisteits tausteņs tiek nūlaseits nu pīsaistis.
+- Īroksts, kura komandu tagad nikas navar izpyldeit, ir palāks; īroksts bez `command` izvieļnis joslā vysod ir palāks ([PopupMenu](popup-menu.md) tuo vītā atbiļd ar jū).
+- `key` teik ruodeits viņ, cikom nivīna taustenu tabula komandai napīsaista tausteņa; pīsaisteits tausteņs teik nūlaseits nu pīsaistis.
 - ✓ blokus īrokstam ir komandys `checks()`; `ticked: True` jū atzeimej naatkareigi nu tuo.
 
 ## Tausteni
@@ -112,10 +112,10 @@ file.remove_entry("Open")
 | Tausteņs | Kū dora |
 |---|---|
 | F10 | Nūlaist pyrmū izvieļni |
-| Alt+burts | Nūlaist izvieļni, kuras parakstā itys burts ir atzeimāts |
+| Alt+burts | Nūlaist izvieļni, kuras parokstā itys burts ir atzeimāts |
 | Left, Right | Kaimiņu izvieļne |
 | Up, Down, Home, End | Puorsavītuot attaiseitajā izvieļnē |
-| Enter, burts | Izpildeit izgaismuotū voi atzeimātū īrokstu |
+| Enter, burts | Izpyldeit izgaismuotū voi atzeimātū īrokstu |
 | Esc | Aiztaiseit izvieļni |
 
 ## Verīs ari

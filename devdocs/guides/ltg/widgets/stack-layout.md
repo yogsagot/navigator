@@ -1,9 +1,9 @@
 <!-- source: 420e7b47ef62 -->
 # StackLayout
 
-Kotrs bārns par vysu laukumu, vīns viers ūtra. Bārnu seceiba ir tuo kraušonys seceiba: pyrmais teik zeimāts pyrmais. Pats jis nikuo nazeimej. Ruodit pa vīnam slāņam, pīsaistūt puorejūs `visible`; ite izlūsis pogys izvālās, kuru sarokstu ruoda kaudze.
+Kotrs bārns par vysu laukumu, vīns viers ūtra. Bārnu seceiba ir tuo kraušonys seceiba: pyrmais teik zeimāts pyrmais. Pats jis nikuo nazeimej. Ruodit pa vīnam slāņam, pīsaistūt puorejūs `visible`; ite izlūsis pogys izavielej, kuru sarokstu ruoda kaudze.
 
-![Dialogs ar divom izlūsis pogom viers saroksta: kaudze ruoda sarokstu, kuru izvālās pyrmuo poga](../../en/widgets/shots/stack-layout.svg)
+![Dialogs ar divom izlūsis pogom viers saroksta: kaudze ruoda sarokstu, kuru izavielej pyrmuo poga](../../en/widgets/shots/stack-layout.svg)
 
 ## Īzeimēšonā
 
@@ -67,7 +67,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-Slāptais slāņs ir uorpus zeimēšonys i uorpus tabulacejis seceibys, tuopēc tastatura vysod sasnīdz tikai ruodeitū.
+Slāptais slāņs ir uorpus zeimēšonys i uorpus tabulacejis seceibys, tuopēc tastatura vysod sasnīdz viņ ruodeitū.
 
 ## Eipašeibys
 

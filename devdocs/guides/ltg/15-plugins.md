@@ -30,7 +30,7 @@ navigator-plugin-hello/
 
 ## `plugin.toml`
 
-Navigator jū nūlosa, naimportejūt spraudņa, tuopec atslēgts voi nasaderīgs spraudņs nikod natiek palaists.
+Navigator jū nūlosa, naimportejūt spraudņa, tuopec atslēgts voi nasadereigs spraudņs nikod nateik palaists.
 
 ```toml
 id = "hello"                     # lower-case letters and digits: owns every name plugin_hello*
@@ -56,7 +56,7 @@ obligatys:
 - `start(app)` izpyldās, kod dorbavērsma ir nūzeimāta: pīlic izvieļnis īrokstus i tausteņus.
 - `stop(app)` izpyldās, programai beidzūt dorbu.
 
-Vyss, kas izdareits cauri `self.host` ([`Host`](../../reference/navigator/lib/plugins/README.md#host)), tīk atsaukts,
+Vyss, kas izdareits cauri `self.host` ([`Host`](../../reference/navigator/lib/plugins/README.md#host)), teik atsaukts,
 kod spraudņs apsastuoj voi nūīt klaidā, tuopec `stop` reši ir kas dareits.
 
 Spraudņs ar īstatejumu, komandu izvieļnis īrokstā i iz tausteņa, i uoķi, kas atsoka dziešonu:
@@ -135,12 +135,12 @@ Pīzeimis:
   [PLUGINS.md](../../../PLUGINS.md#hooks-watch-or-refuse-what-happens).
 
 Nūteikumi, kurus īvāroj kotrs apstruoduotuojs, ir paša Navigator nūteikumi: `async def` apstruoduotuoji, nikaida
-diska voi teikla dorba ciklā (`asyncio.to_thread`), dialogs tīk palaists ar `spawn`, na gaidīts.
+diska voi teikla dorba ciklā (`asyncio.to_thread`), dialogs teik palaists ar `spawn`, na gaideits.
 
 ## Īzeimēšona
 
 Spraudnī var byut `.nml` komponenti (sagataves `hello_dialog/`). Navigator nikod nakompilej īzeimēšonys, īluodejūt
-spraudni, tuopec ģenerātuos pusis tīk pīgaduotys kūpā ar jū:
+spraudni, tuopec ģenerātuos pusis teik pīgaduotys kūpā ar jū:
 
 ```sh
 cd navigator-plugin-hello
@@ -157,8 +157,8 @@ nav --no-plugins                          # none at all
 
 Cytys vītys, kur Navigator meklej: `plugins/` blokus `navigator.ini` (direktoreja kotrai spraudņa pakotnei),
 spraudni, kurus `nav plugin install` īlics `~/.local/share/navigator/plugins/`, i instalātys pakotnis ar
-`navigator.plugins` īejis punktu. Spraudņs, kuru naizadūd importēt voi kas izraisa izjāmumu, tīk izlaists, klaida
-tīk īraksteita `errors.log` i parūdeita iznyrstūšā ziņuojumā; jis nikod naaptur Navigator.
+`navigator.plugins` īejis punktu. Spraudņs, kuru naizadūd importēt voi kas izraisa izjāmumu, teik izlaists, klaida
+teik īraksteita `errors.log` i parūdeita iznyrstūšā ziņuojumā; jis nikod naaptur Navigator.
 
 ## `nav plugin check`
 
@@ -208,7 +208,7 @@ def test_the_key_opens_the_box(tmp_path):
         assert app.plugins.get("hello").state == "stopped"
 ```
 
-Tys pats ar pīmāra spraudni: F8 iz aizsorguota faila tīk atsaceits, i fails palik.
+Tys pats ar pīmāra spraudni: F8 iz aizsorguota faila teik atsaceits, i fails palīk.
 
 <!-- test -->
 ```python

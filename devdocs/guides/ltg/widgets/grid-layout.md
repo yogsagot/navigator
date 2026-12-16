@@ -1,13 +1,13 @@
 <!-- source: 579f523063ca -->
 # GridLayout
 
-Bārni vīnaidās šyunuos, nūteikta kolonu skaita plotumā, aizpyldeiti rindu piec rindys. Pats jis nikuo nazeimej: jis tikai izvītoj sovus bārnus, tuodēļ te jis ruodeits ar pogu tastaturu dialogā.
+Bārni vīnaidās šyunuos, nūteikta kolonu skaita plotumā, aizpyldeiti rindu piec rindys. Pats jis nikuo nazeimej: jis viņ izvītoj sovus bārnus, tuodēļ te jis ruodeits ar pogu tastaturu dialogā.
 
 ![Dialogs ar deveņom pogom treis reiz treis režgī](../../en/widgets/shots/grid-layout.svg)
 
 ## Īzeimēšonā
 
-Bārni nadaboj ni `x`, ni `y`, ni leluma: izkuortuojums kotram dūd šyunu. Pats izkuortuojums tiek nūvītuots kai kurs cyts dialoga bārns.
+Bārni nadaboj ni `x`, ni `y`, ni leluma: izkuortuojums kotram dūd šyunu. Pats izkuortuojums teik nūvītuots kai kurs cyts dialoga bārns.
 
 ```nml
 from navml.widgets.dialog.button import Button
@@ -67,7 +67,7 @@ def example() -> Dialog:
     return dialog
 ```
 
-Vāluok pīlikts bārns (`keys.add(...)`) voi paslāpts bārns (`button.visible = False`) puorkuortoj pōrejūs: paslāpts bārns šyunys nadaboj.
+Vāluok pīlikts bārns (`keys.add(...)`) voi paslāpts bārns (`button.visible = False`) puorkuortoj puorejūs: paslāpts bārns šyunys nadaboj.
 
 ## Eipašeibys
 
@@ -76,7 +76,7 @@ Vāluok pīlikts bārns (`keys.add(...)`) voi paslāpts bārns (`button.visible 
 | `columns` | `1` | Cik šyunu ir rindā. Rindu ir tik, cik vajag radzamajim bārnim. |
 | `spacing` | `0` | Tukšys šyunys storp divom kolonom i storp divom rindom. |
 
-Kotra kolona ir tikpat plota kai kotra cyta i kotra rinda tikpat augsta; šyunys, kas palīk piec dalīšonys, tiek pādejom kolonom i rindom. Nav ni apvīnuotu šyunu, ni atsevišku kolonu lelumu, i bārnu mājīni `basis` i `grow` tiek ignoreiti.
+Kotra kolona ir tikpat plota kai kotra cyta i kotra rinda tikpat augsta; šyunys, kas palīk piec daleišonys, teik pādejom kolonom i rindom. Nav ni apvīnuotu šyunu, ni atsevišku kolonu lelumu, i bārnu mājīni `basis` i `grow` teik ignoreiti.
 
 ## Verīs ari
 

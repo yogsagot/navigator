@@ -1,7 +1,7 @@
 <!-- source: 6d035ea79436 -->
 # RadioButtons
 
-Izvēļu stuobs, nu kurom pajimta ir tīši vīna: Turbo Vision `TRadioButtons`. Juo `value` ir pajimtuos izvēlis indekss. [Cluster](cluster.md), taipat kai [CheckBoxes](check-boxes.md).
+Izvieļu stuobs, nu kurom pajimta ir tīši vīna: Turbo Vision `TRadioButtons`. Juo `value` ir pajimtuos izvielis indekss. [Cluster](cluster.md), taipat kai [CheckBoxes](check-boxes.md).
 
 ![Treis izlūsis pogys dialogā, pajimta ūtruo](../../en/widgets/shots/radio-buttons.svg)
 
@@ -67,10 +67,10 @@ assert order.value == 2 and order.choice == "Date"
 |---|---|---|
 | `items` | `[]` | Paraksti, kotrs ar naoblygātu burtu `~A~`. |
 | `value` | `0` | Pajimtuo elementa indekss. |
-| `sel` | `0` | Elements, iz kura ir tastatura; te, juo puorvītojūt, elements tiek ari pajimts. |
+| `sel` | `0` | Elements, iz kura ir tastatura; te, juo puorvītojūt, elements teik ari pajimts. |
 | `enable_mask` | `-1` | Elementi, kurus var pajimt, pa bitam kotram; nūteireits bits padora elementu palāku. |
 | `tooltips` | `[]` | Kotra elementa padūms, saskaņā ar `items`. |
-| `choice` | | Pajimtais paraksts bez zeimis `~` (tikai laseišonai). |
+| `choice` | | Pajimtais paraksts bez zeimis `~` (viņ laseišonai). |
 
 Rindys, kas naīteilpst `height`, turpynojās cytā kolonā.
 
