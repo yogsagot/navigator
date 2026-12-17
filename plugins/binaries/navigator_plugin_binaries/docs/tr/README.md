@@ -16,8 +16,8 @@ Bir dosya adından değil ilk baytlarından tanınır; bu yüzden uzantısı olm
 - **Başlık**: 32 ya da 64 bit, bayt sırası, işlemci, tür (program, kitaplık, nesne), giriş noktası. ELF için program yorumlayıcısı (dinamik bağlayıcı).
 - **Program başlıkları**, **Bölümler** (ELF, PE), **Yükleme komutları** ve **Segmentler** (Mach-O): her parçanın dosyada ve bellekte nerede olduğu.
 - **Dinamik** (ELF): gereken kitaplıklar, dosyanın kendi soname'i ve çalışma yolları.
-- **Gereken kitaplıklar**: yüklediği her kitaplık ve bu bilgisayarda nerede bulunacağı ya da *bulunamadı*. ELF için bu, dinamik bağlayıcının yapacağı şeydir: çalışma yolları, `LD_LIBRARY_PATH`, `/etc/ld.so.cache` ve varsayılan dizinler; yalnızca aynı işlemciye ve aynı bit genişliğine sahip bir kitaplık alınır. **Tüm kitaplıklar yüklendi**, `ldd`'nin yaptığı gibi kitaplıkların kendi gereksinimlerini de izler, hiçbir şey çalıştırmadan. Bir Windows dosyası için yalnızca dosyanın kendi dizinine bakılır.
-- **Simgeler**, **Dinamik semboller** (ELF, Mach-O), **İçe aktarılanlar** ve **Dışa aktarılanlar** (PE): her ad, türü ve adresi, ya da onu başka bir kitaplık sağlıyorsa *tanımsız*.
+- **Gereken kitaplıklar**: yüklediği her kitaplık ve bu bilgisayarda nerede bulunacağı ya da *bulunamadı*. ELF için bu, dinamik bağlayıcının yapacağı şeydir: çalışma yolları, `LD_LIBRARY_PATH`, `/etc/ld.so.cache` ve varsayılan dizinler; yalnızca aynı işlemciye ve aynı bit genişliğine sahip bir kitaplık alınır. **Yüklenen tüm kitaplıklar**, `ldd`'nin yaptığı gibi kitaplıkların kendi gereksinimlerini de izler, hiçbir şey çalıştırmadan. Bir Windows dosyası için yalnızca dosyanın kendi dizinine bakılır.
+- **Semboller**, **Dinamik semboller** (ELF, Mach-O), **İçe aktarılanlar** ve **Dışa aktarılanlar** (PE): her ad, türü ve adresi, ya da onu başka bir kitaplık sağlıyorsa *tanımsız*.
 - **Dizgiler**: dosyadaki okunabilir metin dizileri, `strings`'in bulduğu gibi, her biri kendi konumunun altında.
 - **Sorunlar**: dosya hasarlı ya da yarıda kesilmişse okunamayanlar. Okunabilenler yine de gösterilir.
 

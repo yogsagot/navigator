@@ -25,7 +25,7 @@ extension:
 - **Mga kailangang library**: bawat library na nilo-load nito, at kung saan ito matatagpuan sa computer na ito, o
   *hindi nakita*. Para sa ELF, ito ang gagawin ng dynamic linker: ang mga run path, `LD_LIBRARY_PATH`,
   `/etc/ld.so.cache` at ang mga default na direktoryo, at tinatanggap lang ang library na pareho ang processor at laki.
-  Sinusundan din ng **Na-load ang lahat ng library** ang sariling mga pangangailangan ng mga library, gaya ng ginagawa
+  Sinusundan din ng **Lahat ng na-load na library** ang sariling mga pangangailangan ng mga library, gaya ng ginagawa
   ng `ldd`, nang walang pinapatakbong anuman. Para sa isang Windows file, sa sarili lang nitong direktoryo naghahanap.
 - **Mga simbolo**, **Mga dynamic symbol** (ELF, Mach-O), **Mga import** at **Mga export** (PE): bawat pangalan, ang
   uri nito at ang address nito, o *hindi tinukoy* kapag ibang library ang nagbibigay nito.

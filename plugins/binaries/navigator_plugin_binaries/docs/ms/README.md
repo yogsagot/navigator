@@ -27,7 +27,7 @@ Fail dikenali melalui bait pertamanya, bukan namanya, jadi program tanpa sambung
   menjalankan apa-apa. Bagi fail Windows, hanya direktorinya sendiri dicari.
 - **Simbol**, **Simbol dinamik** (ELF, Mach-O), **Import** dan **Eksport** (PE): setiap nama, jenisnya dan alamatnya,
   atau *tidak ditakrif* apabila pustaka lain menyediakannya.
-- **String**: jujukan teks boleh baca dalam fail, seperti yang ditemui oleh `strings`, setiap satu di bawah ofsetnya.
+- **Rentetan**: jujukan teks boleh baca dalam fail, seperti yang ditemui oleh `strings`, setiap satu di bawah ofsetnya.
 - **Masalah**: apa yang tidak dapat dibaca, apabila fail rosak atau terpotong. Apa yang dapat dibaca tetap
   dipaparkan.
 

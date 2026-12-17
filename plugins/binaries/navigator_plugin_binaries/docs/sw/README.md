@@ -17,13 +17,13 @@ Faili hutambuliwa kwa baiti zake za kwanza, si kwa jina lake, kwa hivyo hata pro
 - **Faili**: njia, ukubwa na aina.
 - **Kichwa**: biti 32 au 64, mpangilio wa baiti, kichakataji, aina (programu, maktaba, kitu), sehemu ya kuingilia.
   Kwa ELF, pia kifasiri cha programu (kiunganishi kinachobadilika).
-- **Vichwa vya programu**, **Sehemu** (ELF, PE), **Amri za kupakia** na **Sehemu** (Mach-O): kila sehemu iko wapi
+- **Vichwa vya programu**, **Sehemu** (ELF, PE), **Amri za kupakia** na **Segimenti** (Mach-O): kila sehemu iko wapi
   ndani ya faili na ndani ya kumbukumbu.
 - **Inayobadilika** (ELF): maktaba inazohitaji, soname yake yenyewe na njia zake za utafutaji.
 - **Maktaba zinazohitajika**: kila maktaba inayopakia, na mahali ingepatikana kwenye kompyuta hii, au *haikupatikana*.
   Kwa ELF hivi ndivyo kiunganishi kinachobadilika kingefanya: njia za utafutaji, `LD_LIBRARY_PATH`,
   `/etc/ld.so.cache` na saraka chaguo-msingi, ikichukua tu maktaba ya kichakataji na ukubwa uleule. **Maktaba zote
-  zimepakiwa** hufuata pia mahitaji ya maktaba zenyewe, kama `ldd` inavyofanya, bila kuendesha chochote. Kwa faili ya
+  zinazopakiwa** hufuata pia mahitaji ya maktaba zenyewe, kama `ldd` inavyofanya, bila kuendesha chochote. Kwa faili ya
   Windows hutafutwa tu kwenye saraka yake yenyewe.
 - **Alama**, **Alama zinazobadilika** (ELF, Mach-O), **Uingizaji** na **Uhamishaji** (PE): kila jina, aina yake na
   anwani yake, au *haijafafanuliwa* wakati maktaba nyingine inaitoa.

@@ -23,7 +23,7 @@ Fayl adına görə deyil, ilk baytlarına görə tanınır, buna görə uzantıs
 - **Lazım olan kitabxanalar**: faylın yüklədiyi hər kitabxana və onun bu kompüterdə harada tapılacağı, ya da
   *tapılmadı*. ELF üçün bu, dinamik əlaqələndiricinin edəcəyi şeydir: icra yolları, `LD_LIBRARY_PATH`,
   `/etc/ld.so.cache` və standart qovluqlar, yalnız eyni prosessor və eyni mərtəbəlilik üçün olan kitabxana götürülür.
-  **Bütün kitabxanalar yükləndi** `ldd` kimi kitabxanaların öz ehtiyaclarını da izləyir, heç nəyi işə salmadan.
+  **Yüklənən bütün kitabxanalar** `ldd` kimi kitabxanaların öz ehtiyaclarını da izləyir, heç nəyi işə salmadan.
   Windows faylı üçün yalnız onun öz qovluğunda axtarılır.
 - **Simvollar**, **Dinamik simvollar** (ELF, Mach-O), **İdxal** və **İxrac** (PE): hər ad, onun növü və ünvanı, ya da
   onu başqa kitabxana təqdim edəndə *təyin olunmayıb*.

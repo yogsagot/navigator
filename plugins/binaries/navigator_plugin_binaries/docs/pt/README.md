@@ -27,7 +27,7 @@ Um arquivo é reconhecido pelos seus primeiros bytes, não pelo nome, então um 
   nada. Para um arquivo do Windows, procura-se só no seu próprio diretório.
 - **Símbolos**, **Símbolos dinâmicos** (ELF, Mach-O), **Importações** e **Exportações** (PE): cada nome, o seu tipo e
   o seu endereço, ou *indefinido* quando outra biblioteca o fornece.
-- **Strings**: as sequências de texto legível no arquivo, como o `strings` as encontra, cada uma sob o seu
+- **Cadeias**: as sequências de texto legível no arquivo, como o `strings` as encontra, cada uma sob o seu
   deslocamento.
 - **Problemas**: o que não pôde ser lido, quando o arquivo está danificado ou truncado. O que pôde ser lido é mostrado
   mesmo assim.

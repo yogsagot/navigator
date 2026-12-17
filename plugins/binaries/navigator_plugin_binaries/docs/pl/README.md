@@ -27,14 +27,14 @@ Plik jest rozpoznawany po pierwszych bajtach, nie po nazwie, więc otwiera się 
   Dla pliku Windows szuka się tylko w jego własnym katalogu.
 - **Symbole**, **Symbole dynamiczne** (ELF, Mach-O), **Importy** i **Eksporty** (PE): każda nazwa, jej rodzaj i
   adres albo *niezdefiniowany*, gdy dostarcza ją inna biblioteka.
-- **Łańcuchy**: ciągi czytelnego tekstu w pliku, tak jak znajduje je `strings`, każdy pod swoim przesunięciem.
+- **Ciągi**: ciągi czytelnego tekstu w pliku, tak jak znajduje je `strings`, każdy pod swoim przesunięciem.
 - **Problemy**: czego nie dało się odczytać, gdy plik jest uszkodzony lub ucięty. To, co dało się odczytać, i tak
   jest pokazywane.
 
 Duży plik jest czytany pod okienkiem *Odczyt pliku*, które `Esc` anuluje. Tak czytane są tylko pliki na dysku; na
 innym napędzie `F3` pokazuje bajty.
 
-Menu kontekstowe panelu (w sekcji *Wtyczki*) ma na pliku wykonywalnym lub bibliotece pozycję *Informacje o binarnym*,
+Menu kontekstowe panelu (w sekcji *Wtyczki*) ma na pliku wykonywalnym lub bibliotece pozycję *Informacje o pliku binarnym*,
 która otwiera drzewo nawet wtedy, gdy `F3` jest ustawione na pokazywanie bajtów.
 
 ## Ustawienia

@@ -27,7 +27,7 @@ Een bestand wordt herkend aan zijn eerste bytes, niet aan zijn naam, dus ook een
   iets uit te voeren. Voor een Windows-bestand wordt alleen in zijn eigen map gezocht.
 - **Symbolen**, **Dynamische symbolen** (ELF, Mach-O), **Imports** en **Exports** (PE): elke naam, de soort en het
   adres, of *ongedefinieerd* wanneer een andere bibliotheek het levert.
-- **Strings**: de reeksen leesbare tekst in het bestand, zoals `strings` ze vindt, elk onder zijn offset.
+- **Tekenreeksen**: de reeksen leesbare tekst in het bestand, zoals `strings` ze vindt, elk onder zijn offset.
 - **Problemen**: wat niet gelezen kon worden, wanneer het bestand beschadigd of afgekapt is. Wat wel gelezen kon
   worden, wordt toch getoond.
 

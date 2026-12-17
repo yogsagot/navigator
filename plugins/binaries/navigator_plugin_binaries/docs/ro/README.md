@@ -34,7 +34,7 @@ Un fișier este recunoscut după primii lui octeți, nu după nume, așa că se 
 Un fișier mare este citit sub o casetă *Citire fișier*, pe care `Esc` o anulează. Doar fișierele de pe disc sunt
 citite astfel; pe altă unitate `F3` afișează octeții.
 
-Meniul de clic dreapta al unui panou (sub *Pluginuri*) are *Informații binar* pe un fișier executabil sau o
+Meniul de clic dreapta al unui panou (sub *Pluginuri*) are *Informații despre binar* pe un fișier executabil sau o
 bibliotecă, care deschide arborele chiar și când `F3` este setat să afișeze octeții.
 
 ## Setări

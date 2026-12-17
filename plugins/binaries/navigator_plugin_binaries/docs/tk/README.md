@@ -17,7 +17,7 @@ Faýl adyndan däl-de, ilkinji baýtlaryndan tanalýar, şonuň üçin giňeltme
 - **Programma sözbaşylary**, **Bölümler** (ELF, PE), **Ýükleme buýruklary** we **Segmentler** (Mach-O): her bölegiň faýlda we ýatda nirede ýerleşýändigi.
 - **Dinamiki** (ELF): oňa gerek kitaphanalar, onuň öz soname-i we işleýiş ýollary.
 - **Gerekli kitaphanalar**: ol ýükleýän her kitaphana we onuň bu kompýuterde nireden tapyljakdygy ýa-da *tapylmady*. ELF üçin bu dinamiki baglaýjynyň etjek işidir: işleýiş ýollary, `LD_LIBRARY_PATH`, `/etc/ld.so.cache` we deslapky kataloglar, diňe şol bir prosessoryň we şol bir razrýadyň kitaphanasy alynýar. **Ähli ýüklenen kitaphanalar** kitaphanalaryň öz zerurlyklaryny hem yzarlaýar, `ldd` edişi ýaly, hiç zady işletmezden. Windows faýly üçin diňe onuň öz katalogyna seredilýär.
-- **Nyşanlar**, **Dinamiki simwollar** (ELF, Mach-O), **Importlar** we **Eksportlar** (PE): her at, onuň görnüşi we salgysy, ýa-da ony başga kitaphana berýän bolsa *kesgitlenmedik*.
+- **Simwollar**, **Dinamiki simwollar** (ELF, Mach-O), **Importlar** we **Eksportlar** (PE): her at, onuň görnüşi we salgysy, ýa-da ony başga kitaphana berýän bolsa *kesgitlenmedik*.
 - **Setirler**: faýldaky okalýan tekst yzygiderlikleri, `strings` tapyşy ýaly, her biri öz ofsetiniň astynda.
 - **Meseleler**: faýl zaýalanan ýa-da kesilen bolsa, okalyp bilinmedik zatlar. Okalyp bilnen zatlar barybir görkezilýär.
 

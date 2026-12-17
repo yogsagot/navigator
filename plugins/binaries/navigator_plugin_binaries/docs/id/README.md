@@ -23,7 +23,7 @@ Berkas dikenali dari byte pertamanya, bukan dari namanya, sehingga program tanpa
 - **Pustaka yang diperlukan**: tiap pustaka yang dimuatnya, dan di mana pustaka itu akan ditemukan di komputer ini,
   atau *tidak ditemukan*. Untuk ELF, inilah yang akan dilakukan linker dinamis: run path, `LD_LIBRARY_PATH`,
   `/etc/ld.so.cache`, dan direktori bawaan, dengan hanya mengambil pustaka untuk prosesor dan ukuran yang sama.
-  **Semua pustaka dimuat** juga menelusuri kebutuhan pustaka-pustaka itu sendiri, seperti `ldd`, tanpa menjalankan apa
+  **Semua pustaka yang dimuat** juga menelusuri kebutuhan pustaka-pustaka itu sendiri, seperti `ldd`, tanpa menjalankan apa
   pun. Untuk berkas Windows, hanya direktorinya sendiri yang diperiksa.
 - **Simbol**, **Simbol dinamis** (ELF, Mach-O), **Impor** dan **Ekspor** (PE): tiap nama, jenisnya, dan alamatnya,
   atau *tidak terdefinisi* bila pustaka lain yang menyediakannya.

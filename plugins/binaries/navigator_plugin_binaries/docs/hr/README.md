@@ -34,7 +34,7 @@ Datoteka se prepoznaje po prvim bajtovima, a ne po imenu, pa se otvara i program
 Velika datoteka čita se uz okvir *Čitanje datoteke*, koji `Esc` prekida. Na taj se način čitaju samo datoteke na
 disku; na drugom pogonu `F3` prikazuje bajtove.
 
-Izbornik desnog klika ploče (pod *Dodaci*) na izvršnoj datoteci ili biblioteci ima stavku *Podaci o binarnoj*, koja
+Izbornik desnog klika ploče (pod *Dodaci*) na izvršnoj datoteci ili biblioteci ima stavku *Podaci o binarnoj datoteci*, koja
 otvara stablo čak i kad je `F3` postavljen da prikazuje bajtove.
 
 ## Postavke

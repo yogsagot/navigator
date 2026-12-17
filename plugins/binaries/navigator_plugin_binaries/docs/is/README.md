@@ -17,7 +17,7 @@ Skrá er þekkt á fyrstu bætum sínum, ekki á nafninu, svo forrit án endinga
 - **Skrá**: slóðin, stærðin og gerðin.
 - **Haus**: 32 eða 64 bita, bætaröðin, örgjörvinn, tegundin (forrit, safn, hlutaskrá), inngangspunkturinn. Fyrir ELF
   einnig túlkur forritsins (kviki tengillinn).
-- **Forritshausar**, **Hlutar** (ELF, PE), **Hleðsluskipanir** og **Hlutar** (Mach-O): hvar hver hluti er í skránni
+- **Forritshausar**, **Hlutar** (ELF, PE), **Hleðsluskipanir** og **Bútar** (Mach-O): hvar hver hluti er í skránni
   og í minni.
 - **Kvikt** (ELF): söfnin sem hún þarf, eigið soname hennar og keyrsluslóðir hennar.
 - **Nauðsynleg söfn**: hvert safn sem hún hleður og hvar það fyndist á þessari tölvu, eða *fannst ekki*. Fyrir ELF er

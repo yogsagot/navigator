@@ -17,7 +17,7 @@ Fayl nomidan emas, birinchi baytlaridan taniladi, shuning uchun kengaytmasiz das
 - **Dastur sarlavhalari**, **Seksiyalar** (ELF, PE), **Yuklash buyruqlari** va **Segmentlar** (Mach-O): har bir qism faylda va xotirada qayerda joylashgani.
 - **Dinamik** (ELF): unga kerakli kutubxonalar, uning oʻz sonameʼi va ishga tushirish yoʻllari.
 - **Kerakli kutubxonalar**: u yuklaydigan har bir kutubxona va u shu kompyuterda qayerdan topilishi yoki *topilmadi*. ELF uchun bu dinamik bogʻlovchi qiladigan ishdir: ishga tushirish yoʻllari, `LD_LIBRARY_PATH`, `/etc/ld.so.cache` va standart kataloglar, faqat oʻsha protsessor va oʻsha razryaddagi kutubxona olinadi. **Yuklangan barcha kutubxonalar** kutubxonalarning oʻz ehtiyojlarini ham kuzatadi, `ldd` qilgani kabi, hech narsani ishga tushirmasdan. Windows fayli uchun faqat uning oʻz katalogi koʻrib chiqiladi.
-- **Belgilar**, **Dinamik simvollar** (ELF, Mach-O), **Importlar** va **Eksportlar** (PE): har bir nom, uning turi va manzili, yoki uni boshqa kutubxona taqdim etsa, *aniqlanmagan*.
+- **Simvollar**, **Dinamik simvollar** (ELF, Mach-O), **Importlar** va **Eksportlar** (PE): har bir nom, uning turi va manzili, yoki uni boshqa kutubxona taqdim etsa, *aniqlanmagan*.
 - **Satrlar**: fayldagi oʻqiladigan matn ketma-ketliklari, `strings` topgani kabi, har biri oʻz siljishi ostida.
 - **Muammolar**: fayl shikastlangan yoki kesilgan boʻlsa, oʻqib boʻlmagan narsalar. Oʻqib boʻlgan narsalar baribir koʻrsatiladi.
 

@@ -34,7 +34,7 @@ Failu pazeist piec juo pyrmajim baitim, na piec nūsaukuma, tod attaisuos ari pr
 Lelu failu lasa ar lūgu *Lasa failu*, kū `Esc` atsauc. Itai lasa tik diskā esūšus failus; cytā diskā `F3` parōda
 baitus.
 
-Paneļa lobuos pūgys izvieļnē (zam *Spraudni*) iz izpyldama faila voi bibliotekys ir *Binarūs failu informaceja*, kas
+Paneļa lobuos pūgys izvieļnē (zam *Spraudni*) iz izpyldama faila voi bibliotekys ir *Binarū failu informaceja*, kas
 attaisa kūku ari tod, jo `F3` ir īstateits ruodeit baitus.
 
 ## Īstatejumi
