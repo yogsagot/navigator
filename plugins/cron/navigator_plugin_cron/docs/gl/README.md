@@ -11,7 +11,7 @@ O complemento cron mostra nunha soa xanela todo o que se executa segundo unha pr
 | *Seguinte* | Cando se executa a próxima vez, calculado a partir da programación (para un temporizador, segundo di systemd); `@reboot` para unha tarefa que se executa no arranque |
 | *Programación* | A programación de cron (`*/15 * * * *`, `@daily`), ou *temporizador* |
 | *Usuario* | Como quen se executa |
-| *Orixe* | `crontab` para as súas, o nome do ficheiro do sistema, ou a unidade do temporizador (*(súa)* para as súas propias) |
+| *Orixe* | `crontab` para as súas, o nome do ficheiro do sistema, ou a unidade do temporizador (*(seu)* para as súas propias) |
 | *Orde* | O que se executa, ou o servizo que inicia un temporizador |
 
 A axuda emerxente dunha fila di cando se executou un temporizador por última vez, e en que liña de que ficheiro está unha tarefa. Unha tarefa que xa non se volverá executar segundo a súa programación aparece atenuada. `Ctrl+R` volve lelo todo.

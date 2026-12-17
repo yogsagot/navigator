@@ -10,7 +10,7 @@ care rulează primul fiind sus:
 
 | Coloană | Ce arată |
 |---|---|
-| *Următorul* | Când rulează data viitoare, calculat din program (pentru un temporizator, așa cum spune systemd); `@reboot` pentru un job care rulează la pornire |
+| *Următoarea* | Când rulează data viitoare, calculat din program (pentru un temporizator, așa cum spune systemd); `@reboot` pentru un job care rulează la pornire |
 | *Program* | Programul cron (`*/15 * * * *`, `@daily`) sau *temporizator* |
 | *Utilizator* | Ca cine rulează |
 | *Sursă* | `crontab` pentru ale dvs., numele fișierului de sistem sau unitatea temporizatorului (*(al dvs.)* pentru cele proprii) |

@@ -6,12 +6,12 @@ własne.
 
 ## Okno
 
-`Narzędzia > Wtyczki > Crontab i timery...` je otwiera. Każdy wiersz to zadanie lub timer, a na górze jest to, co
+`Narzędzia > Wtyczki > Zadania cron i timery...` je otwiera. Każdy wiersz to zadanie lub timer, a na górze jest to, co
 uruchomi się najwcześniej:
 
 | Kolumna | Co pokazuje |
 |---|---|
-| *Dalej* | Kiedy uruchomi się następnym razem, wyliczone z harmonogramu (dla timera tak, jak podaje systemd); `@reboot` dla zadania uruchamianego przy starcie systemu |
+| *Następne* | Kiedy uruchomi się następnym razem, wyliczone z harmonogramu (dla timera tak, jak podaje systemd); `@reboot` dla zadania uruchamianego przy starcie systemu |
 | *Harmonogram* | Harmonogram cron (`*/15 * * * *`, `@daily`) albo *timer* |
 | *Użytk.* | Jako kto jest uruchamiane |
 | *Źródło* | `crontab` dla twoich, nazwa pliku systemowego albo jednostka timera (*(twój)* dla twoich własnych) |

@@ -10,7 +10,7 @@ të ekzekutohet i pari:
 
 | Kolona | Çfarë shfaq |
 |---|---|
-| *Tjetër* | Kur ekzekutohet herën tjetër, e llogaritur nga orari (për një kohëmatës, siç thotë systemd); `@reboot` për një punë që ekzekutohet në nisje të sistemit |
+| *Tjetra* | Kur ekzekutohet herën tjetër, e llogaritur nga orari (për një kohëmatës, siç thotë systemd); `@reboot` për një punë që ekzekutohet në nisje të sistemit |
 | *Orari* | Orari cron (`*/15 * * * *`, `@daily`), ose *kohëmatës* |
 | *Përdorues* | Si cili përdorues ekzekutohet |
 | *Nga* | `crontab` për tuajat, emri i skedarit të sistemit, ose njësia e kohëmatësit (*(juaji)* për tuajat) |

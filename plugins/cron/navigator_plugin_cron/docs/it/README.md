@@ -8,7 +8,7 @@ Il plugin cron mostra in un'unica finestra tutto ciò che su questo computer vie
 
 | Colonna | Cosa mostra |
 |---|---|
-| *Avanti* | Quando verrà eseguito la prossima volta, calcolato dalla pianificazione (per un timer, come dice systemd); `@reboot` per un job eseguito all'avvio |
+| *Prossima* | Quando verrà eseguito la prossima volta, calcolato dalla pianificazione (per un timer, come dice systemd); `@reboot` per un job eseguito all'avvio |
 | *Pianificazione* | La pianificazione di cron (`*/15 * * * *`, `@daily`), oppure *timer* |
 | *Utente* | Con quale utente viene eseguito |
 | *Origine* | `crontab` per i tuoi, il nome del file di sistema, o l'unità del timer (*(tuo)* per i tuoi) |

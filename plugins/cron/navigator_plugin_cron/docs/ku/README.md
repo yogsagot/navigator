@@ -9,7 +9,7 @@ xwe, crontabên pergalê (`/etc/crontab` û `/etc/cron.d`), û demjimêrên syst
 
 | Stûn | Çi nîşan dide |
 |---|---|
-| *Pêş* | Kengê dê cara din bixebite, ji bernameyê hatiye hesabkirin (ji bo demjimêrekê, wek ku systemd dibêje); `@reboot` ji bo karekî ku di destpêkê de dixebite |
+| *Ya bê* | Kengê dê cara din bixebite, ji bernameyê hatiye hesabkirin (ji bo demjimêrekê, wek ku systemd dibêje); `@reboot` ji bo karekî ku di destpêkê de dixebite |
 | *Bername* | Bernameya cron (`*/15 * * * *`, `@daily`), an *demjimêr* |
 | *Bikar* | Wek kîjan bikarhêner dixebite |
 | *Ji* | `crontab` ji bo yên te, navê pelê pergalê, an yekeya demjimêrê (ji bo yên te *(ya te)*) |

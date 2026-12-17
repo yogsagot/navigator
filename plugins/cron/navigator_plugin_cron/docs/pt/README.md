@@ -10,10 +10,10 @@ vai ser executado primeiro no topo:
 
 | Coluna | O que mostra |
 |---|---|
-| *Próximo* | Quando vai ser executado da próxima vez, calculado a partir da agenda (para um temporizador, como o systemd informa); `@reboot` para uma tarefa executada na inicialização |
+| *Próxima* | Quando vai ser executado da próxima vez, calculado a partir da agenda (para um temporizador, como o systemd informa); `@reboot` para uma tarefa executada na inicialização |
 | *Agenda* | A agenda do cron (`*/15 * * * *`, `@daily`), ou *temporizador* |
 | *Usuário* | Como quem é executado |
-| *Origem* | `crontab` para os seus, o nome do arquivo do sistema, ou a unidade do temporizador (*(sua)* para os seus próprios) |
+| *Origem* | `crontab` para os seus, o nome do arquivo do sistema, ou a unidade do temporizador (*(seu)* para os seus próprios) |
 | *Comando* | O que é executado, ou o serviço que um temporizador inicia |
 
 A dica de uma linha diz quando um temporizador foi executado pela última vez, e em que linha de qual arquivo está uma

@@ -8,7 +8,7 @@ Dodatak cron u jednom prozoru prikazuje sve što se na ovom računalu pokreće p
 
 | Stupac | Što prikazuje |
 |---|---|
-| *Dalje* | Kada se sljedeći put pokreće, izračunato iz rasporeda (za mjerač, kako kaže systemd); `@reboot` za posao koji se pokreće pri pokretanju sustava |
+| *Sljedeće* | Kada se sljedeći put pokreće, izračunato iz rasporeda (za mjerač, kako kaže systemd); `@reboot` za posao koji se pokreće pri pokretanju sustava |
 | *Raspored* | Raspored crona (`*/15 * * * *`, `@daily`) ili *mjerač* |
 | *Korisnik* | Kao tko se pokreće |
 | *Izvor* | `crontab` za vaše, ime datoteke sustava ili jedinica mjerača (*(vaš)* za vaše vlastite) |

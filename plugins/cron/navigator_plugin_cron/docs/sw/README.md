@@ -11,7 +11,7 @@ kitakachoendeshwa kwanza kikiwa juu:
 
 | Safu wima | Kinachoonyesha |
 |---|---|
-| *Ifuatayo* | Kitaendeshwa lini tena, kilichohesabiwa kutoka kwa ratiba (kwa kipima muda, kama systemd inavyosema); `@reboot` kwa kazi inayoendeshwa mfumo unapowashwa |
+| *Ijayo* | Kitaendeshwa lini tena, kilichohesabiwa kutoka kwa ratiba (kwa kipima muda, kama systemd inavyosema); `@reboot` kwa kazi inayoendeshwa mfumo unapowashwa |
 | *Ratiba* | Ratiba ya cron (`*/15 * * * *`, `@daily`), au *kipima muda* |
 | *Mtumiaji* | Kinaendeshwa kama nani |
 | *Kutoka* | `crontab` kwa zako, jina la faili ya mfumo, au kitengo (unit) cha kipima muda (*(yako)* kwa vyako mwenyewe) |

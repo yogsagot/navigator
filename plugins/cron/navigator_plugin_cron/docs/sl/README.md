@@ -10,7 +10,7 @@ se bo zagnalo najprej:
 
 | Stolpec | Kaj prikaže |
 |---|---|
-| *Naprej* | Kdaj se bo naslednjič zagnalo, izračunano iz urnika (za časovnik, kot pravi systemd); `@reboot` za opravilo, ki se zažene ob zagonu sistema |
+| *Naslednji* | Kdaj se bo naslednjič zagnalo, izračunano iz urnika (za časovnik, kot pravi systemd); `@reboot` za opravilo, ki se zažene ob zagonu sistema |
 | *Urnik* | Urnik cron (`*/15 * * * *`, `@daily`) ali *časovnik* |
 | *Uporabnik* | Kot kdo se izvaja |
 | *Vir* | `crontab` za vaša, ime sistemske datoteke ali enota časovnika (*(vaš)* za vaše lastne) |

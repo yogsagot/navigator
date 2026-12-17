@@ -8,7 +8,7 @@ Cron-viðbótin sýnir í einum glugga allt sem keyrir samkvæmt tímaáætlun �
 
 | Dálkur | Hvað hann sýnir |
 |---|---|
-| *Næsta* | Hvenær það keyrir næst, reiknað út frá tímaáætluninni (fyrir tíma, eins og systemd segir); `@reboot` fyrir verk sem keyrir við ræsingu |
+| *Næst* | Hvenær það keyrir næst, reiknað út frá tímaáætluninni (fyrir tíma, eins og systemd segir); `@reboot` fyrir verk sem keyrir við ræsingu |
 | *Tímaáætlun* | Tímaáætlun cron (`*/15 * * * *`, `@daily`), eða *tími* |
 | *Notandi* | Sem hver það keyrir |
 | *Frá* | `crontab` fyrir þín verk, heiti kerfisskrárinnar, eða eining tímans (*(þín)* fyrir þína eigin) |

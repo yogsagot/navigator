@@ -10,7 +10,7 @@ laufende zuerst:
 
 | Spalte | Was sie zeigt |
 |---|---|
-| *Weiter* | Wann er als Nächstes läuft, aus dem Zeitplan berechnet (bei einem Timer so, wie systemd es sagt); `@reboot` für einen Job, der beim Systemstart läuft |
+| *Nächste* | Wann er als Nächstes läuft, aus dem Zeitplan berechnet (bei einem Timer so, wie systemd es sagt); `@reboot` für einen Job, der beim Systemstart läuft |
 | *Zeitplan* | Der cron-Zeitplan (`*/15 * * * *`, `@daily`) oder *Timer* |
 | *Benutzer* | Als wer er läuft |
 | *Quelle* | `crontab` für Ihre, der Name der Systemdatei oder die Unit des Timers (*(Ihre)* für Ihre eigenen) |

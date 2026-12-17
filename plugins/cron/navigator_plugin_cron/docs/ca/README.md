@@ -14,7 +14,7 @@ que s'executarà abans al principi:
 | *Següent* | Quan s'executarà la propera vegada, calculat a partir de la planificació (per a un temporitzador, tal com diu systemd); `@reboot` per a una tasca que s'executa en arrencar |
 | *Planificació* | La planificació de cron (`*/15 * * * *`, `@daily`), o *temporitzador* |
 | *Usuari* | Com a quin usuari s'executa |
-| *Origen* | `crontab` per a les vostres, el nom del fitxer del sistema, o la unitat del temporitzador (*(vostra)* per als vostres) |
+| *Origen* | `crontab` per a les vostres, el nom del fitxer del sistema, o la unitat del temporitzador (*(vostre)* per als vostres) |
 | *Ordre* | Què s'executa, o el servei que inicia un temporitzador |
 
 El consell d'eina d'una fila diu quan es va executar per última vegada un temporitzador, i en quina línia de quin

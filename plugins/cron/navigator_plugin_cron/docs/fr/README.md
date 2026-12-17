@@ -11,7 +11,7 @@ prochaine à s'exécuter en premier :
 
 | Colonne | Ce qu'elle montre |
 |---|---|
-| *Suivant* | Quand elle s'exécute la prochaine fois, calculé à partir de la planification (pour une minuterie, selon systemd) ; `@reboot` pour une tâche qui s'exécute au démarrage |
+| *Prochaine* | Quand elle s'exécute la prochaine fois, calculé à partir de la planification (pour une minuterie, selon systemd) ; `@reboot` pour une tâche qui s'exécute au démarrage |
 | *Planification* | La planification cron (`*/15 * * * *`, `@daily`), ou *minuterie* |
 | *Util.* | Sous quel utilisateur elle s'exécute |
 | *Source* | `crontab` pour les vôtres, le nom du fichier du système, ou l'unité de la minuterie (*(la vôtre)* pour les vôtres) |

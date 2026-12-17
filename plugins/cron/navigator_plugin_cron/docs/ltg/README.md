@@ -10,7 +10,7 @@ tiks palaists vysuotruok:
 
 | Kolona | Kū jei ruoda |
 |---|---|
-| *Nuokamais* | Kod tys tiks palaists nuokamū reizi, aprēkinuots nu grafika (taimeram – kai soka systemd); `@reboot` uzdavumam, kurs teik palaists, palaižūt sistemu |
+| *Nuokamuo* | Kod tys tiks palaists nuokamū reizi, aprēkinuots nu grafika (taimeram – kai soka systemd); `@reboot` uzdavumam, kurs teik palaists, palaižūt sistemu |
 | *Grafiks* | Cron grafiks (`*/15 * * * *`, `@daily`) voi *taimers* |
 | *Līt.* | Kai kurs lītuotuojs tys teik palaists |
 | *Olūts* | `crontab` jiusu uzdavumim, sistemys faila nūsaukums voi taimera vīneiba (jiusu pošu – *(jiusu)*) |

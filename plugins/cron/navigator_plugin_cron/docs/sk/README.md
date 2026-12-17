@@ -10,7 +10,7 @@ ktorý sa spustí najskôr:
 
 | Stĺpec | Čo zobrazuje |
 |---|---|
-| *Ďalej* | Kedy sa spustí nabudúce, vypočítané z plánu (pri časovači podľa systemd); `@reboot` pri úlohe, ktorá sa spúšťa pri štarte systému |
+| *Ďalšie* | Kedy sa spustí nabudúce, vypočítané z plánu (pri časovači podľa systemd); `@reboot` pri úlohe, ktorá sa spúšťa pri štarte systému |
 | *Plán* | Plán cronu (`*/15 * * * *`, `@daily`) alebo *časovač* |
 | *Používateľ* | Pod kým sa spúšťa |
 | *Zdroj* | `crontab` pri vašich, názov systémového súboru alebo jednotka časovača (*(váš)* pri vašich vlastných) |

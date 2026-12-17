@@ -10,7 +10,7 @@ akan berjalan paling awal di atas:
 
 | Lajur | Apa yang dipaparkan |
 |---|---|
-| *Seterusnya* | Bila ia akan berjalan seterusnya, dikira daripada jadual (bagi pemasa, seperti yang dinyatakan oleh systemd); `@reboot` bagi tugas yang berjalan semasa permulaan |
+| *Berikutnya* | Bila ia akan berjalan seterusnya, dikira daripada jadual (bagi pemasa, seperti yang dinyatakan oleh systemd); `@reboot` bagi tugas yang berjalan semasa permulaan |
 | *Jadual* | Jadual cron (`*/15 * * * *`, `@daily`), atau *pemasa* |
 | *Pengguna* | Sebagai siapa ia berjalan |
 | *Daripada* | `crontab` bagi milik anda, nama fail sistem, atau unit pemasa (*(milik anda)* bagi milik anda sendiri) |

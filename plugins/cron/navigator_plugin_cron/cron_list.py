@@ -27,7 +27,7 @@ class CronList(ColumnList):
         self.sort = "next"
 
     def titles(self) -> tuple[str, ...]:
-        return (tr("Next"), tr("Schedule"), tr("User"), tr("From"), tr("Command"))
+        return (tr("Next", context="cron"), tr("Schedule"), tr("User"), tr("From"), tr("Command"))
 
     def cells(self, row: Any) -> list[tuple[str, bool]]:
         if row.is_timer:

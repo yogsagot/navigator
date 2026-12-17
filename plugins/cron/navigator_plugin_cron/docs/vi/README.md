@@ -10,7 +10,7 @@ chạy sớm nhất đứng đầu:
 
 | Cột | Nội dung |
 |---|---|
-| *Tiếp* | Lần chạy kế tiếp, tính từ lịch (với bộ hẹn giờ thì theo systemd cho biết); `@reboot` cho tác vụ chạy lúc khởi động |
+| *Lần tới* | Lần chạy kế tiếp, tính từ lịch (với bộ hẹn giờ thì theo systemd cho biết); `@reboot` cho tác vụ chạy lúc khởi động |
 | *Lịch* | Lịch cron (`*/15 * * * *`, `@daily`), hoặc *hẹn giờ* |
 | *Người dùng* | Chạy dưới danh nghĩa ai |
 | *Nguồn* | `crontab` cho tác vụ của bạn, tên tệp hệ thống, hoặc unit của bộ hẹn giờ (*(của bạn)* cho bộ hẹn giờ của riêng bạn) |

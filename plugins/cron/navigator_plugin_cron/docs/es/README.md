@@ -14,7 +14,7 @@ primero va el que se ejecutará antes:
 | *Siguiente* | Cuándo se ejecuta la próxima vez, calculado a partir de la programación (para un temporizador, según lo indica systemd); `@reboot` para una tarea que se ejecuta al arrancar |
 | *Programación* | La programación de cron (`*/15 * * * *`, `@daily`), o *temporizador* |
 | *Usuario* | Como quién se ejecuta |
-| *Origen* | `crontab` para las suyas, el nombre del archivo del sistema, o la unidad del temporizador (*(suya)* para las suyas) |
+| *Origen* | `crontab` para las suyas, el nombre del archivo del sistema, o la unidad del temporizador (*(suyo)* para las suyas) |
 | *Comando* | Qué se ejecuta, o el servicio que inicia un temporizador |
 
 La información emergente de una fila indica cuándo se ejecutó un temporizador por última vez, y en qué línea de qué
