@@ -37,7 +37,7 @@ problémát felsorol, hogy egyet kiválaszthasson. Ha az egeret egy aláhúzott 
 A `Ctrl+Shift+I` és a `Ctrl+Shift+Space` csak olyan terminálban jut el a Navigatorhoz, amely ismeri a kitty
 billentyűzetprotokollt; máshol használja a menüt.
 
-Egy új szerkesztőben a beállítás ki van kapcsolva; a *Beállítások > Beállítások > Nyelvi kiszolgáló*
+Egy új szerkesztőben a beállítás ki van kapcsolva; a *Beállítások > Paraméterek > Nyelvi kiszolgáló*
 párbeszédablak *Nyelvi kiszolgáló* jelölőnégyzete mindegyikben bekapcsolja. Hogy melyik fájlhoz melyik kiszolgáló
 fut, azt az `lsp.ini` adja meg a `navigator.ini` mellett, amelyet a *Beállítások > Nyelvi kiszolgálófájl
 szerkesztése* nyit meg:

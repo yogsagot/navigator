@@ -69,7 +69,7 @@ könyvtár a `navigator.ini` melletti `plugins/` alatt.
 | Törlés | Eltávolít egy, a Navigator által telepített bővítményt, és megkérdezi, hogy a beállításait, az adatbázisban lévő tábláit és a fájljait is eltávolítsa-e. A pip-pel telepített bővítményt pip-pel kell eltávolítani; a `plugins/` alattit a könyvtára törlésével |
 | Telepítés | Bővítményt telepít egy fájlból vagy címről (lásd lent) |
 | Katalógus | Megnyitja [a katalógust](#a-katalógus) |
-| Beállítás | Megnyitja a bővítmény lapját a `Beállítások > Beállítások` alatt, ha a bővítmény fut, és van ilyen lapja |
+| Beállítás | Megnyitja a bővítmény lapját a `Beállítások > Paraméterek` alatt, ha a bővítmény fut, és van ilyen lapja |
 | Miért | Hibát okozott vagy kimaradt bővítménynél: [hogy miért](#ha-egy-bővítmény-hibát-okoz), teljes egészében |
 | Újraindítás | Újraindítja a Navigatort, megtartva az asztalon lévő ablakokat, hogy a változtatások életbe lépjenek. A mentetlen szövegekről és a háttérben folyó munkáról ugyanúgy kérdez, mint kilépéskor |
 | Bezárás | Bezárja az ablakot. Amit a gombok tettek, megmarad |

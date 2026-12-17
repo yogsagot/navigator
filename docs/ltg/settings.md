@@ -1,6 +1,6 @@
 # Īstatejumi
 
-*Īstatejumi > Īstatejumi* satur vysus īstatejumus piecpadsmit lopuos. `Ctrl+PgUp` i `Ctrl+PgDn` puormaina lopys;
+*Īstatejumi > Parametri* satur vysus īstatejumus piecpadsmit lopuos. `Ctrl+PgUp` i `Ctrl+PgDn` puormaina lopys;
 īrokstuos *Īstatejumi > Konfiguraceja* i *Īstatejumi > Failu puorvaldnīks* attaisa lūgu juos pošys lopā. Ka pele
 paliek iz opcejis, parūdās, kū tei dora.
 

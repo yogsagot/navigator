@@ -70,7 +70,7 @@ amb pip, o un directori a `plugins/` al costat de `navigator.ini`.
 | Suprimeix | Suprimeix un connector que ha instal·lat el Navigator, i pregunta si també cal suprimir-ne els paràmetres, les taules a la base de dades i els fitxers. Un connector instal·lat amb pip se suprimeix amb pip; un de `plugins/`, esborrant-ne el directori |
 | Instal·la | Instal·la un connector des d'un fitxer o una adreça (vegeu més avall) |
 | Catàleg | Obre el [catàleg](#el-catàleg) |
-| Paràmetres | Obre la pàgina del connector a `Opcions > Configuració`, per a un connector en execució que en tingui |
+| Paràmetres | Obre la pàgina del connector a `Opcions > Configuració general`, per a un connector en execució que en tingui |
 | Per què | Per a un connector que ha fallat o s'ha deixat fora: [per què](#quan-un-connector-falla), sencer |
 | Reinicia | Torna a iniciar el Navigator, conservant les finestres de l'escriptori, perquè els canvis tinguin efecte. Pregunta pels textos no desats i la feina en segon pla com en sortir |
 | Tanca | Tanca el quadre. El que han fet els botons es conserva |

@@ -66,7 +66,7 @@ jelszavak és tokenek nélkül megosztható. Kulcstartó nélkül a titok érté
 
 Minden elküldött kérés megmarad azzal együtt, amit visszakapott. Az *Előzmények...* felsorolja őket; a szűrő azokat a
 sorokat tartja meg, amelyekben szerepel a beléje gépelt szöveg. Az `Enter` egy kérést úgy nyit meg, ahogy elküldték,
-mentetlenül, a válaszával együtt; az `F3` a választ mutatja; a `Del` törli a bejegyzést. Az *Előzmények törlése*, a *Beállítások > Beállítások* *Indulás* lapján, minden induláskor kiüríti, ahogy a Navigator saját előzményeit is.
+mentetlenül, a válaszával együtt; az `F3` a választ mutatja; a `Del` törli a bejegyzést. Az *Előzmények törlése*, a *Beállítások > Paraméterek* *Indulás* lapján, minden induláskor kiüríti, ahogy a Navigator saját előzményeit is.
 
 ## A panelekben
 
@@ -76,7 +76,7 @@ pontot, a kérést úgy, ahogy le van írva.
 
 ## Beállítások
 
-A *Beállítások > Beállítások > API-kliens* lapon van az időkorlát, hogy követi-e az átirányításokat és ellenőrzi-e a
+A *Beállítások > Paraméterek > API-kliens* lapon van az időkorlát, hogy követi-e az átirányításokat és ellenőrzi-e a
 tanúsítványokat, a legnagyobb beolvasott választörzs, hogy hány kérést őriznek meg az előzmények, és hogy egy `.bru`
 fájlon az `Enter` itt nyissa-e meg. A bővítménynek szüksége van a `httpx` csomagra; nélküle semmi sem küldődik el, és a
 kérés ablaka megmondja, mit kell telepíteni.

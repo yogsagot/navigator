@@ -67,7 +67,7 @@ kategoreja i birkys, tod nu kurīnis tys ir: instalejs Navigator, instalāts ar 
 | Nūjimt | Nūjam spraudni, kū instaleja Navigator, i vaicoj, voi nūjimt ari juo īstatejumus, juo tabulys datubazē i juo failus. Spraudni, instalātu ar pip, nūjam ar pip; tū, kas ir `plugins/`, dzēšūt juo direktoreju |
 | Instalēt | Instalej spraudni nu faila voi adresis (skotit zamuok) |
 | Katalogs | Attaisa [katalogu](#katalogs) |
-| Īstatejumi | Attaisa spraudņa lopu `Īstatejumi > Īstatejumi`, struodojūšam spraudnim, kam taida ir |
+| Īstatejumi | Attaisa spraudņa lopu `Īstatejumi > Parametri`, struodojūšam spraudnim, kam taida ir |
 | Kāpēc | Spraudnim, kas naizadeve voi ir izlaists: [kāpēc](#kod-spraudnis-naizadūd), pylnā |
 | Puorstartēt | Palaiž Navigator vēļreiz, paturūt lūgus dorbavērsmā, lai maiņys suoktu struoduot. Tys vaicoj par nasaglobuotim tekstim i dorbu fonā, taipat kai izejūt |
 | Aiztaisit | Aiztaisa lūgu. Tys, kū izdareja pogys, palīk |

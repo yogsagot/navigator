@@ -1,6 +1,6 @@
 # Beállítások
 
-A *Beállítások > Beállítások* tizenöt lapon tartalmazza az összes beállítást. A `Ctrl+PgUp` és a `Ctrl+PgDn`
+A *Beállítások > Paraméterek* tizenöt lapon tartalmazza az összes beállítást. A `Ctrl+PgUp` és a `Ctrl+PgDn`
 lapot vált; a *Beállítások > Konfiguráció* és a *Beállítások > Fájlkezelő* menüpontjai a párbeszédablakot a
 saját lapjukon nyitják meg. Ha az egeret egy beállításon nyugtatja, megjelenik, mire való.
 

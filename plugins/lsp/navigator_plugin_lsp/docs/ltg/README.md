@@ -33,7 +33,7 @@ Vysi jī ir *Redaktors > Volūdys serveris* i, ar lobū klikšķi tekstā, *Vol�
 paruoda juo ziņuojumu. `Ctrl+Shift+I` i `Ctrl+Shift+Space` sasnādz Navigator viņ terminalī, kurs runoj kitty tastaturys
 protokolu; cytur lītojit izvieļni.
 
-Īstatejums ir izslēgts jaunam redaktoram; *Volūdys serveris* *Īstatejumi > Īstatejumi > Volūdys serveris* īslēdz jū
+Īstatejums ir izslēgts jaunam redaktoram; *Volūdys serveris* *Īstatejumi > Parametri > Volūdys serveris* īslēdz jū
 vysim. Kurs serveris dorbojās kuram failam, nūsauc `lsp.ini` pi `navigator.ini`, kuru attaisa *Īstatejumi >
 Volūdys serveru fails*:
 

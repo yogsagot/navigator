@@ -34,7 +34,7 @@ con *Problemas* (`Ctrl+Alt+P`), que lista todos os problemas nunha caixa para es
 palabra subliñada amosa tamén a súa mensaxe. `Ctrl+Shift+I` e `Ctrl+Shift+Space` só chegan a Navigator nun terminal
 que fale o protocolo de teclado de kitty; noutros, use o menú.
 
-A opción está desactivada nun editor novo; *Servidor de linguaxe* en *Opcións > Configuración > Servidor de linguaxe*
+A opción está desactivada nun editor novo; *Servidor de linguaxe* en *Opcións > Configuración xeral > Servidor de linguaxe*
 actívaa para todos. Que servidor se executa para cada ficheiro dícoo `lsp.ini`, xunto a `navigator.ini`, que se abre
 con *Opcións > Editar ficheiro de servidores de linguaxe*:
 

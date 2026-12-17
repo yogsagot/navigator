@@ -98,7 +98,7 @@ upstream (`main ↑2↓1`; a detached HEAD shows its commit), and the title's to
 gives way before the path would be cut too short to read.
 
 Git is read after each listing, on the plugin's own thread, so a slow `git status` never holds a panel up. With
-*Auto refresh panels* on (`Options > File Manager Setup`), a `git add` or `git commit` made outside Navigator is seen
+*Auto refresh panels* on (`Options > File Manager > Setup`), a `git add` or `git commit` made outside Navigator is seen
 at once. Only the local disk is read, never an archive or a *Find:* listing.
 
 ## Settings

@@ -124,7 +124,7 @@ datoru, i *DCC adrese* -- iz adresi, kū redz uorā.
 
 ## Īstatejumi
 
-*Īstatejumi > Īstatejumi > IRC klients* satur nūklusātū *Segvuords* i *Eistais vuords*, *Izīšonys ziņuojums*,
+*Īstatejumi > Parametri > IRC klients* satur nūklusātū *Segvuords* i *Eistais vuords*, *Izīšonys ziņuojums*,
 *Izceļšonys vuordi* (atdaleitus ar komatu), kai ruodeit kotrys rindys laiku (*Laika formats*, kai `%H:%M`; tukšs --
 naruodeit), cik rindu globoj kotra šķierkle, i slēdžus: *Ruodeit mIRC kruosys*, *Zvons pi izceļšonys*, *Paziņuot pi
 izceļšonys*, *Žurnals kotrai šķierklei* i *Savīnuot palaižūt*; i DCC *Lejupīluožu direktoreja*, *DCC porti* i *DCC

@@ -123,7 +123,7 @@ Router mögött a másik kliensnek kell elérnie ezt: állítsa be a *DCC portok
 
 ## Beállítások
 
-A *Beállítások > Beállítások > IRC-kliens* lapon van az alapértelmezett *Becenév* és *Valódi név*, a *Kilépési
+A *Beállítások > Paraméterek > IRC-kliens* lapon van az alapértelmezett *Becenév* és *Valódi név*, a *Kilépési
 üzenet*, a *Kiemelt szavak* (vesszővel elválasztva), hogy miként látszik minden sor ideje (*Idő formátuma*, mint
 `%H:%M`; üresen semmi), hány sort őriz meg minden lap, és a kapcsolók: *mIRC-színek mutatása*, *Hangjelzés
 kiemeléskor*, *Értesítés kiemeléskor*, *Napló minden lapról* és *Csatlakozás induláskor*; valamint a DCC *Letöltési

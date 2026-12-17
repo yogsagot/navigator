@@ -1,6 +1,6 @@
 # Configuració
 
-*Opcions > Configuració* conté tots els paràmetres en quinze pàgines. `Ctrl+PgUp` i `Ctrl+PgDn` canvien de pàgina; les entrades d'*Opcions > Configuració* i d'*Opcions > Gestor de fitxers* obren el quadre en la seva pàgina. Si deixeu el ratolí quiet sobre una opció, se'n mostra el funcionament.
+*Opcions > Configuració general* conté tots els paràmetres en quinze pàgines. `Ctrl+PgUp` i `Ctrl+PgDn` canvien de pàgina; les entrades d'*Opcions > Configuració* i d'*Opcions > Gestor de fitxers* obren el quadre en la seva pàgina. Si deixeu el ratolí quiet sobre una opció, se'n mostra el funcionament.
 
 *OK* aplica els canvis a l'instant i els escriu a `navigator.ini`. *Cancel·la* els descarta.
 

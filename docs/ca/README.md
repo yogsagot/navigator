@@ -59,7 +59,7 @@ Treballar amb Navigator:
   desar l'escriptori, la llista de finestres, la paleta d'ordres
 - [Quadres de diàleg](dialogs.md): les seves tecles, i triar un fitxer
 - [Copiar i enganxar](clipboard.md): les tecles, les eines del porta-retalls, i què fa cada terminal amb elles
-- [Configuració](settings.md): cada pàgina d'Opcions > Configuració
+- [Configuració](settings.md): cada pàgina d'Opcions > Configuració general
 - [Tecles i colors](customizing.md): dreceres de teclat, els colors d'un tema
 - [El menú d'usuari i les associacions de fitxers](user-menu.md)
 - [Connectors](plugins.md): activar-los, desactivar-los, instal·lar-los i suprimir-los, el catàleg, `nav plugin`

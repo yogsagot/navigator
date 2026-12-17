@@ -68,7 +68,7 @@ dun segredo no ficheiro `.env` co mesmo nome.
 
 Cada petición enviada gárdase co que recibiu. *Historial...* lístaas; o filtro deixa as liñas que conteñen o que se
 escribe nel. `Enter` abre unha petición tal como se enviou, sen gardar, coa súa resposta á vista; `F3` mostra a
-resposta; `Del` borra a entrada. *Limpar o historial*, na páxina *Arranque* de *Opcións > Configuración*, baléirao en
+resposta; `Del` borra a entrada. *Limpar o historial*, na páxina *Arranque* de *Opcións > Configuración xeral*, baléirao en
 cada arranque, como fai cos historiais propios de Navigator.
 
 ## Nos paneis
@@ -79,7 +79,7 @@ escrita.
 
 ## Configuración
 
-*Opcións > Configuración > Cliente API* ten o tempo de espera, se se seguen as redireccións e se comproban os
+*Opcións > Configuración xeral > Cliente API* ten o tempo de espera, se se seguen as redireccións e se comproban os
 certificados, o corpo de resposta máis grande que se le, cantas peticións garda o historial e se `Enter` sobre un
 ficheiro `.bru` o abre aquí. O complemento necesita `httpx`; sen el non se envía nada, e a xanela da petición di
 que cómpre instalar.

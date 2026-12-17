@@ -69,7 +69,7 @@ claus, poseu el valor d'un secret al fitxer `.env` amb el mateix nom.
 Cada petició enviada es conserva amb el que ha rebut. *Historial...* les llista; el filtre deixa les línies que
 contenen el que s'hi escriu. `Enter` obre una petició tal com es va enviar, sense desar, amb la seva resposta a la
 vista; `F3` mostra la resposta; `Del` suprimeix l'entrada. *Neteja l'historial*, a la pàgina *Inici* d'*Opcions >
-Configuració*, el buida a cada inici, com fa amb els historials propis del Navigator.
+Configuració general*, el buida a cada inici, com fa amb els historials propis del Navigator.
 
 ## Als plafons
 
@@ -79,7 +79,7 @@ escrita.
 
 ## Configuració
 
-*Opcions > Configuració > Client de l'API* té el temps d'espera, si se segueixen les redireccions i es comproven els
+*Opcions > Configuració general > Client de l'API* té el temps d'espera, si se segueixen les redireccions i es comproven els
 certificats, el cos de resposta més gran que es llegeix, quantes peticions conserva l'historial i si `Enter` sobre
 un fitxer `.bru` l'obre aquí. El connector necessita `httpx`; sense ell no s'envia res, i la finestra de la petició
 diu què cal instal·lar.

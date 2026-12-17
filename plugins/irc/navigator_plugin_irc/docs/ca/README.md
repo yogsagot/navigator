@@ -123,7 +123,7 @@ redirigiu-los a aquest ordinador, i l'*Adreça DCC* a l'adreça que es veu des d
 
 ## Configuració
 
-*Opcions > Configuració > Client IRC* té el *Sobrenom* i el *Nom real* per defecte, el *Missatge de sortida*, les
+*Opcions > Configuració general > Client IRC* té el *Sobrenom* i el *Nom real* per defecte, el *Missatge de sortida*, les
 *Paraules ressaltades* (separades per comes), com es mostra l'hora de cada línia (*Format de l'hora*, com `%H:%M`;
 buit per a cap), quantes línies guarda cada pestanya, i els interruptors: *Colors de mIRC*, *Brunzit en ressaltar*,
 *Notifica en ressaltar*, *Registre per pestanya* i *Connecta en iniciar*; i, de DCC, el *Directori de baixades*, els

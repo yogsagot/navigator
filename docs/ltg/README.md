@@ -50,7 +50,7 @@ Dorbs ar Navigatoru:
 - [Lūgi](windows.md): puorslēgšonuos storp lūgim, divi skoti vīnam tekstam, operacejis fonā, dorbavērsmys saglobuošona, lūgu saroksts, komandu palete
 - [Dialoga lūgi](dialogs.md): jūs tausteni i faila izavieleišona
 - [Kopiešona i īlīkšona](clipboard.md): tausteni, storpliktuves reiki i kū kotrs terminals ar tim dora
-- [Īstatejumi](settings.md): kotra lopa nu Īstatejumi > Īstatejumi
+- [Īstatejumi](settings.md): kotra lopa nu Īstatejumi > Parametri
 - [Tausteni i kruosys](customizing.md): taustenu pīsaistes, temys kruosys
 - [Lītuotuoja izvieļnis i failu asociacejis](user-menu.md)
 - [Spraudni](plugins.md): jūs īslēgšona, atslēgšona, instalēšona i nūjimšona, katalogs, `nav plugin`

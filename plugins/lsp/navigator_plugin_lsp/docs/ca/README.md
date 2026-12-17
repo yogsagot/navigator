@@ -34,7 +34,7 @@ Totes són a *Editor > Servidor de llenguatge* i, amb un clic dret al text, a *E
 paraula subratllada també en mostra el missatge. `Ctrl+Shift+I` i `Ctrl+Shift+Space` arriben al Navigator només en un
 terminal que parli el protocol de teclat de kitty; en altres, feu servir el menú.
 
-L'opció és desactivada per a un editor nou; *Servidor de llenguatge* a *Opcions > Configuració > Servidor de llenguatge*
+L'opció és desactivada per a un editor nou; *Servidor de llenguatge* a *Opcions > Configuració general > Servidor de llenguatge*
 l'activa per a tots. Quin servidor s'executa per a quin fitxer ho diu `lsp.ini`, al costat de `navigator.ini`, que
 *Opcions > Edita el fitxer de servidors de llenguatge* obre:
 

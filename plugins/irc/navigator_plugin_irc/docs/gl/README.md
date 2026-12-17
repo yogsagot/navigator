@@ -123,7 +123,7 @@ este ordenador, e o *Enderezo DCC* ao enderezo que se ve desde fóra.
 
 ## Configuración
 
-*Opcións > Configuración > Cliente IRC* ten o *Alcume* e o *Nome real* predeterminados, a *Mensaxe de saída*, as
+*Opcións > Configuración xeral > Cliente IRC* ten o *Alcume* e o *Nome real* predeterminados, a *Mensaxe de saída*, as
 *Palabras resaltadas* (separadas por comas), como se mostra a hora de cada liña (*Formato da hora*, como `%H:%M`;
 baleiro para ningunha), cantas liñas garda cada lapela, e os interruptores: *Cores de mIRC*, *Pitido ao resaltar*,
 *Notificar ao resaltar*, *Rexistro por lapela* e *Conectar ao iniciar*; e, de DCC, o *Directorio de descargas*, os

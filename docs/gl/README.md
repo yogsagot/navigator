@@ -50,7 +50,7 @@ Traballar con Navigator:
 - [Xanelas](windows.md): pasar dunha xanela a outra, dúas vistas dun texto, operacións en segundo plano, gardar o escritorio, a lista de xanelas, a paleta de ordes
 - [Caixas de diálogo](dialogs.md): as súas teclas, e escoller un ficheiro
 - [Copiar e pegar](clipboard.md): as teclas, as ferramentas do portapapeis, e o que fai cada terminal con elas
-- [Configuración](settings.md): cada páxina de Opcións > Configuración
+- [Configuración](settings.md): cada páxina de Opcións > Configuración xeral
 - [Teclas e cores](customizing.md): atallos de teclado, as cores dun tema
 - [O menú de usuario e as asociacións de ficheiros](user-menu.md)
 - [Complementos](plugins.md): activalos, desactivalos, instalalos e eliminalos, o catálogo, `nav plugin`

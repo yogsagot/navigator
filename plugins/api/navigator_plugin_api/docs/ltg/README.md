@@ -66,7 +66,7 @@ ar tū pošu nūsaukumu.
 
 Kotrs nūsyuteits pīprasejums teik globuots kūpā ar tū, kū jis dabuoja atpakaļ. *Viesture...* jūs ruoda; filtrs atstuoj
 rindys, kurās ir tymā īraksteitais. `Enter` attaisa pīprasejumu taidu, kaids jis beja nūsyuteits, nasaglobuotu, ar
-paruodeitu atbiļdi; `F3` ruoda atbiļdi; `Del` dzēš īrokstu. *Nūteireit viesturi* lūga *Īstatejumi > Īstatejumi*
+paruodeitu atbiļdi; `F3` ruoda atbiļdi; `Del` dzēš īrokstu. *Nūteireit viesturi* lūga *Īstatejumi > Parametri*
 lopā *Suokšona* jū iztukšoj kotrā suokšonā, taipat kai Navigator pošys viesturis.
 
 ## Panelūs
@@ -77,6 +77,6 @@ jis uzraksteits.
 
 ## Īstatejumi
 
-*Īstatejumi > Īstatejumi > API klients* satur nūildzi, voi sekuot puoradresacejom i puorbaudeit sertifikatus,
+*Īstatejumi > Parametri > API klients* satur nūildzi, voi sekuot puoradresacejom i puorbaudeit sertifikatus,
 leluokū nūlasamū atbiļdis saturu, cik pīprasejumu globoj viesture i voi `Enter` iz `.bru` faila jū attaisa ite.
 Spraudnim vajag `httpx`; bez juo nikas nateik nūsyuteits, i pīprasejuma lūgs pasoka, kas juoinstalej.

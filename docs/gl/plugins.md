@@ -70,7 +70,7 @@ directorio en `plugins/` ao lado de `navigator.ini`.
 | Eliminar | Elimina un complemento que instalou Navigator, e pregunta se tamén hai que eliminar os seus axustes, as súas táboas na base de datos e os seus ficheiros. Un complemento instalado con pip elimínase con pip; un de `plugins/`, borrando o seu directorio |
 | Instalar | Instala un complemento desde un ficheiro ou un enderezo (vexa máis abaixo) |
 | Catálogo | Abre o [catálogo](#o-catálogo) |
-| Opcións | Abre a páxina do complemento en `Opcións > Configuración`, para un complemento en execución que a teña |
+| Opcións | Abre a páxina do complemento en `Opcións > Configuración xeral`, para un complemento en execución que a teña |
 | Por que | Para un complemento que fallou ou se deixou fóra: [por que](#cando-un-complemento-falla), enteiro |
 | Reiniciar | Inicia Navigator de novo, conservando as xanelas do escritorio, para que os cambios teñan efecto. Pregunta polos textos sen gardar e o traballo en segundo plano como ao saír |
 | Pechar | Pecha a caixa. O que fixeron os botóns consérvase |

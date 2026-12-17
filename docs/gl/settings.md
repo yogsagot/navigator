@@ -1,6 +1,6 @@
 # Configuración
 
-*Opcións > Configuración* reúne todos os axustes en quince páxinas. `Ctrl+PgUp` e `Ctrl+PgDn` cambian de páxina; as
+*Opcións > Configuración xeral* reúne todos os axustes en quince páxinas. `Ctrl+PgUp` e `Ctrl+PgDn` cambian de páxina; as
 entradas de *Opcións > Configuración* e de *Opcións > Xestor de ficheiros* abren a caixa na súa propia páxina. Se
 deixa o rato sobre unha opción, aparece unha axuda que explica o que fai.
 

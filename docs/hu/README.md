@@ -62,7 +62,7 @@ Munka a Navigatorral:
 - [Párbeszédablakok](dialogs.md): billentyűik és egy fájl kiválasztása
 - [Másolás és beillesztés](clipboard.md): a billentyűk, a vágólap eszközei, és hogy az egyes terminálok mit
   tesznek velük
-- [Beállítások](settings.md): a Beállítások > Beállítások minden oldala
+- [Beállítások](settings.md): a Beállítások > Paraméterek minden oldala
 - [Billentyűk és színek](customizing.md): billentyűkiosztás, egy téma színei
 - [A felhasználói menü és a fájltársítások](user-menu.md)
 - [Bővítmények](plugins.md): engedélyezésük, tiltásuk, telepítésük és eltávolításuk, a katalógus, `nav plugin`
