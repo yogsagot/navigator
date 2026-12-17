@@ -51,7 +51,7 @@ tetapan, `F3` menjalankan program `viewers.ini`, jika tidak `$PAGER`.
 
 ## Apa yang dipaparkan secara khas
 
-Sesetengah fail dipaparkan sebagai sesuatu selain teksnya. `Shift+F3`, atau *Lihat > Papar markup*, bertukar antara
+Sesetengah fail dipaparkan sebagai sesuatu selain teksnya. `Shift+F3`, atau *Lihat > Paparan markup*, bertukar antara
 itu dengan teks fail itu sendiri; tanda pada bingkai bawah, seperti `{Markdown}`, dilorek selagi anda melihat
 teks, dan satu klik padanya juga bertukar.
 

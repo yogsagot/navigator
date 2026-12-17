@@ -51,7 +51,7 @@ jo prikaže Navigatorjev pregledovalnik. Če je v nastavitvah na strani [Sistem]
 
 ## Kaj prikaže posebej
 
-Nekatere datoteke se prikažejo kot nekaj drugega kot njihovo besedilo. `Shift+F3` ali *Ogled > Izrisani prikaz*
+Nekatere datoteke se prikažejo kot nekaj drugega kot njihovo besedilo. `Shift+F3` ali *Ogled > Izrisan prikaz*
 preklopi med tem in lastnim besedilom datoteke; oznaka na spodnjem okvirju, na primer `{Markdown}`, je prečrtana,
 dokler vidite besedilo, preklopi pa tudi klik nanjo.
 
