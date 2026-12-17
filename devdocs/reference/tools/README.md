@@ -4,7 +4,7 @@
 
 ## Modules
 
-- [`apidoc`](apidoc.md) -- Write the library reference: `devdocs/reference/`, one Markdown page for every module of `navkit`, `navml`, `navigator`, the git plugin and `tools/`, assembled from docstrings, `#:` comments and the `.nml` markup of each component (the `developer-docs` skill).
+- [`apidoc`](apidoc.md) -- Write the library reference: `devdocs/reference/`, one Markdown page for every module of `navkit`, `navml`, `navigator` and `tools/`, assembled from docstrings, `#:` comments and the `.nml` markup of each component (the `developer-docs` skill).
 - [`badi`](badi.md) -- Write the Badíʿ (Baháʼí) calendar's Naw-Rúz days, `navml/badi_data.py`.
 - [`bikram_sambat`](bikram_sambat.md) -- Write Nepal's Bikram Sambat calendar, `navml/nepali_data.py`.
 - [`chinese_calendar`](chinese_calendar.md) -- Write the Chinese calendar's months, `navml/chinese_data.py`.

@@ -21,8 +21,9 @@ devdocs/reference/...        GENERATED: one page per module, README.md per packa
   a public name has no description (a test runs it); `--missing [PREFIX]` lists them as `path:line: kind name`.
 - **After changing any docstring, `#:` comment or `.nml` declaration of a documented module, regenerate** -- the
   test fails otherwise, as `navml build --check` does for markup.
-- Reads with `ast` and `navml.parser`, never imports: covers `navkit`, `navml`, `navigator`,
-  `plugins/git/navigator_plugin_git` and `tools/` (`SOURCES`; tests, locales, assets, styles skipped).
+- Reads with `ast` and `navml.parser`, never imports: covers `navkit`, `navml`, `navigator` and
+  `tools/` (`SOURCES`; tests, locales, assets, styles skipped). Plugins are not in it: their manuals are on their
+  site pages, and an API one plugin offers others is described in its module's docstring and `PLUGINS.md`.
 - **Public** = no leading underscore, and in `__all__` where a module has one. Every public module, class,
   function, method and property needs a docstring; every markup `property`, `style_property`, `alias` and model
   `field` a `#:` comment. Attributes and data are listed, described or not. A private name is listed only when

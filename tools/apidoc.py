@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the library reference: ``devdocs/reference/``, one Markdown page for
-every module of ``navkit``, ``navml``, ``navigator``, the git plugin and
-``tools/``, assembled from docstrings, ``#:`` comments and the ``.nml``
+every module of ``navkit``, ``navml``, ``navigator`` and ``tools/``,
+assembled from docstrings, ``#:`` comments and the ``.nml``
 markup of each component (the ``developer-docs`` skill).
 
     ./venv/bin/python tools/apidoc.py            # write it
@@ -51,7 +51,6 @@ SOURCES: tuple[tuple[Path, str, str], ...] = (
     (ROOT / "navkit", "navkit", "the application core: loop, terminal, screen, widgets, reactive values, stylesheets"),
     (ROOT / "navml", "navml", "the markup language, its toolchain and the widget library"),
     (ROOT / "navigator", "navigator", "the file manager"),
-    (ROOT / "plugins" / "git" / "navigator_plugin_git", "navigator_plugin_git", "the git plugin"),
     (ROOT / "tools", "tools", "maintenance scripts: generators, checkers, the website"),
 )
 

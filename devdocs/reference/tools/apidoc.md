@@ -5,8 +5,8 @@
 Source: [`tools/apidoc.py`](https://github.com/yogsagot/navigator/blob/master/tools/apidoc.py)
 
 Write the library reference: `devdocs/reference/`, one Markdown page for
-every module of `navkit`, `navml`, `navigator`, the git plugin and
-`tools/`, assembled from docstrings, `#:` comments and the `.nml`
+every module of `navkit`, `navml`, `navigator` and `tools/`,
+assembled from docstrings, `#:` comments and the `.nml`
 markup of each component (the `developer-docs` skill).
 
     ./venv/bin/python tools/apidoc.py            # write it

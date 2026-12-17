@@ -65,6 +65,7 @@ from navigator.lib.viewer.layout import slug  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "tools"))
 import guides as dev_guides  # noqa: E402
+import apidoc  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import theme_pages  # noqa: E402
 from navigator.lib.help.pages import aliases as help_pages_aliases  # noqa: E402
@@ -76,6 +77,9 @@ PLUGINS = ROOT / "plugins"
 DEVDOCS = ROOT / "devdocs"
 #: Where the developer documentation is written in the site.
 DEV = PurePosixPath("dev")
+#: The reference's packages in the order the library is layered -- navkit, navml, navigator, then tools --
+#: as ``tools/apidoc.py`` lists them, rather than by name.
+REFERENCE_ORDER = tuple(package for _, package, _ in apidoc.SOURCES)
 PALETTE = ROOT / "navigator" / "styles" / "themes" / "default.nss"
 DEFAULT_OUT = ROOT / "build" / "site"
 #: The themes' pictures between builds: painting them all takes long (theme_pages.paint_all).
@@ -528,14 +532,23 @@ def dev_out(name: PurePosixPath) -> PurePosixPath:
     return DEV / name.parent / f"{stem}.html"
 
 
+def reference_rank(name: PurePosixPath) -> int:
+    """Where the reference package *name* (a path under ``devdocs/``) is in
+    :data:`REFERENCE_ORDER`; one not listed comes after those that are."""
+    parts = name.parts
+    package = parts[1] if len(parts) > 2 and parts[0] == "reference" else ""
+    return REFERENCE_ORDER.index(package) if package in REFERENCE_ORDER else len(REFERENCE_ORDER)
+
+
 def dev_pages() -> list[Page]:
     """The pages of ``devdocs/`` that exist once, in English: the index, then
-    the reference in the order of its modules' names."""
-    def key(source: Path) -> tuple[int, str]:
+    the reference, its packages as :data:`REFERENCE_ORDER` has them and the
+    modules in each by name."""
+    def key(source: Path) -> tuple[int, int, str]:
         name = source.relative_to(DEVDOCS)
         # A package's README.md comes before the modules in it, as the module's name does.
         path = name.parent.as_posix() if name.name == "README.md" else name.with_suffix("").as_posix()
-        return (0 if len(name.parts) == 1 else 1), path
+        return (0 if len(name.parts) == 1 else 1), reference_rank(name), path
     pages = []
     sources = [DEVDOCS / "README.md", *(DEVDOCS / "reference").rglob("*.md")]
     for source in sorted(sources, key=key):
@@ -983,7 +996,8 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
 
 
 def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PurePosixPath, Page]]]:
-    """Each directory of the reference: (the module or package, its page) under it, by name."""
+    """Each directory of the reference: (the module or package, its page) under it, by name --
+    the top level's packages as :data:`REFERENCE_ORDER` has them."""
     kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] = {}
     for name, page in pages.items():
         path = PurePosixPath(name)
@@ -992,8 +1006,11 @@ def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PureP
                 kids.setdefault(path.parent.parent, []).append((path.parent, page))
         else:
             kids.setdefault(path.parent, []).append((path.with_suffix(""), page))
-    for items in kids.values():
-        items.sort(key=lambda item: item[0].name)
+    for directory, items in kids.items():
+        if directory == PurePosixPath("reference"):
+            items.sort(key=lambda item: (reference_rank(item[0] / "README.md"), item[0].name))
+        else:
+            items.sort(key=lambda item: item[0].name)
     return kids
 
 

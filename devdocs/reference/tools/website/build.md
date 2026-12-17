@@ -378,6 +378,15 @@ Where the developer documentation's page *name* (under `devdocs/`) is written: a
 directory's `README.md` is its `index.html`, so a module named `index`
 (`navigator.lib.plugins.index`) is `index-module.html` beside it.
 
+### `reference_rank()`
+
+```python
+def reference_rank(name: PurePosixPath) -> int
+```
+
+Where the reference package *name* (a path under `devdocs/`) is in
+[`REFERENCE_ORDER`](#reference_order); one not listed comes after those that are.
+
 ### `dev_pages()`
 
 ```python
@@ -385,7 +394,8 @@ def dev_pages() -> list[Page]
 ```
 
 The pages of `devdocs/` that exist once, in English: the index, then
-the reference in the order of its modules' names.
+the reference, its packages as [`REFERENCE_ORDER`](#reference_order) has them and the
+modules in each by name.
 
 ### `guide_pages()`
 
@@ -554,7 +564,8 @@ row's connectors written out, the page shown open to its sections.
 def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PurePosixPath, Page]]]
 ```
 
-Each directory of the reference: (the module or package, its page) under it, by name.
+Each directory of the reference: (the module or package, its page) under it, by name --
+the top level's packages as [`REFERENCE_ORDER`](#reference_order) has them.
 
 ### `dev_tree_html()`
 
@@ -694,6 +705,15 @@ DEV = PurePosixPath('dev')
 ```
 
 Where the developer documentation is written in the site.
+
+### `REFERENCE_ORDER`
+
+```python
+REFERENCE_ORDER = tuple((package for _, package, _ in apidoc.SOURCES))
+```
+
+The reference's packages in the order the library is layered -- navkit, navml, navigator, then tools --
+as `tools/apidoc.py` lists them, rather than by name.
 
 ### `PALETTE`
 

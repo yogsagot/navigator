@@ -131,7 +131,7 @@ class ReplaceQuestion
 ```
 
 A file holds the text: replace in it?  Answered `YES`,
-[`ALL`](../../../navigator_plugin_git/branch_tree/branch_tree.md#all), `SKIP`, or `None` for Cancel.
+`ALL`, `SKIP`, or `None` for Cancel.
 
 #### `ReplaceQuestion.path`
 

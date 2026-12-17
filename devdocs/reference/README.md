@@ -90,31 +90,11 @@ The file manager.
 - [`navigator.testing`](navigator/testing.md) -- Driving Navigator in a test: a terminal that records, actions run once the loop is live, waits that fail instead of hanging -- and, for a plugin's own tests, a sandbox and the plugin loaded the way Navigator loads it.
 - [`navigator.widgets`](navigator/widgets/README.md) -- The file manager's own widgets.
 
-## [`navigator_plugin_git`](navigator_plugin_git/README.md)
-
-The git plugin.
-
-- [`navigator_plugin_git.api`](navigator_plugin_git/api.md) -- What the git plugin offers other plugins: things that write a commit message.
-- [`navigator_plugin_git.branch_tree`](navigator_plugin_git/branch_tree/README.md) -- The Log's branches.
-- [`navigator_plugin_git.branches`](navigator_plugin_git/branches.md) -- Utilities > Git > Branches: PyCharm's branches popup.
-- [`navigator_plugin_git.commands`](navigator_plugin_git/commands.md) -- The git plugin's commands.
-- [`navigator_plugin_git.commit_list`](navigator_plugin_git/commit_list/README.md) -- The Log's commit list.
-- [`navigator_plugin_git.commit_window`](navigator_plugin_git/commit_window/README.md) -- Utilities > Git > Commit.
-- [`navigator_plugin_git.file_list`](navigator_plugin_git/file_list/README.md) -- Changed files with their status letters.
-- [`navigator_plugin_git.git_diff`](navigator_plugin_git/git_diff.md) -- Two versions of one file side by side: Navigator's diff window, fed from git.
-- [`navigator_plugin_git.graph`](navigator_plugin_git/graph.md) -- The commit graph beside the Log's subjects, as PyCharm draws it: a lane per line of history, the commit a dot in its lane, merges and branch points joined by corners.
-- [`navigator_plugin_git.log_window`](navigator_plugin_git/log_window/README.md) -- Utilities > Git > Log.
-- [`navigator_plugin_git.panel_status`](navigator_plugin_git/panel_status.md) -- Git in the panels: a letter after each name in a work tree, the branch and how far it is ahead of and behind its upstream in the title, and those in the title's tooltip.
-- [`navigator_plugin_git.repo`](navigator_plugin_git/repo.md) -- The git command, and what it says, read into data: no widgets here.
-- [`navigator_plugin_git.settings`](navigator_plugin_git/settings.md) -- `[plugin_git]` in `navigator.ini`: the git plugin's own settings.
-- [`navigator_plugin_git.settings_page`](navigator_plugin_git/settings_page/README.md) -- Options > Settings > Git.
-- [`navigator_plugin_git.status`](navigator_plugin_git/status.md) -- What git thinks of the directory a panel shows: a letter per entry and the branch for the title (`panel_status` puts them in the panels).
-
 ## [`tools`](tools/README.md)
 
 Maintenance scripts: generators, checkers, the website.
 
-- [`tools.apidoc`](tools/apidoc.md) -- Write the library reference: `devdocs/reference/`, one Markdown page for every module of `navkit`, `navml`, `navigator`, the git plugin and `tools/`, assembled from docstrings, `#:` comments and the `.nml` markup of each component (the `developer-docs` skill).
+- [`tools.apidoc`](tools/apidoc.md) -- Write the library reference: `devdocs/reference/`, one Markdown page for every module of `navkit`, `navml`, `navigator` and `tools/`, assembled from docstrings, `#:` comments and the `.nml` markup of each component (the `developer-docs` skill).
 - [`tools.badi`](tools/badi.md) -- Write the Badíʿ (Baháʼí) calendar's Naw-Rúz days, `navml/badi_data.py`.
 - [`tools.bikram_sambat`](tools/bikram_sambat.md) -- Write Nepal's Bikram Sambat calendar, `navml/nepali_data.py`.
 - [`tools.chinese_calendar`](tools/chinese_calendar.md) -- Write the Chinese calendar's months, `navml/chinese_data.py`.
