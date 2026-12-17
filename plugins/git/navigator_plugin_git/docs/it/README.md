@@ -11,7 +11,7 @@ gli serve solo git installato.
 | `Utilità > Plugin > Git > Commit...` | `Alt+Shift+G` | [La finestra Commit](#la-finestra-commit) |
 | `Utilità > Plugin > Git > Rami...` | `Ctrl+Shift+B` | [Rami](#rami) |
 
-Un tasto già usato da un altro plugin o dalle vostre assegnazioni tasti resta libero;
+Un tasto già usato da un altro plugin o dalle tue assegnazioni tasti resta libero;
 `Opzioni > Configurazione > Assegnazione tasti` elenca i tasti delle finestre sotto *Log Git* e *Commit Git*. Fuori da
 un repository i comandi sono disattivati e il menu dice perché. Il menu contestuale di un file in un pannello ha (sotto
 *Plugin*) *Git: cronologia di questo file*, che apre il Log di quel solo file.
@@ -53,8 +53,8 @@ in conflitto. Un file modificato sia in ciò che è in stage sia dopo compare du
 | `Ctrl+Enter` | Fare il commit |
 | `Ctrl+R` | Rileggere l'albero di lavoro |
 
-Scrivete il messaggio nella riga *Messaggio*, oppure tutto nell'editor di Navigator con *Messaggio...*: salvatelo lì e
-la finestra lo riprende. Spuntate *Emendamento* per cambiare l'ultimo commit invece di farne uno nuovo; un messaggio
+Scrivi il messaggio nella riga *Messaggio*, oppure tutto nell'editor di Navigator con *Messaggio...*: salvalo lì e
+la finestra lo riprende. Spunta *Emendamento* per cambiare l'ultimo commit invece di farne uno nuovo; un messaggio
 vuoto viene allora riempito con quello dell'ultimo commit. *Commit* resta disattivato finché qualcosa non è in stage e
 non c'è un messaggio. *Ripristina...* annulla, dopo aver chiesto, le modifiche al file sotto il cursore (o a un intero
 gruppo, sulla sua intestazione); i file che git non traccia non vengono toccati.
@@ -73,7 +73,7 @@ revisione...*, i rami locali e quelli remoti. Scegliere un ramo apre ciò che si
 - *Checkout* passa a quel ramo. Un ramo remoto viene preso come un nuovo ramo locale che lo segue.
 - *Nuovo ramo da...* crea un ramo che parte da lì e ne fa il checkout.
 - *Unisci nel corrente* lo unisce al ramo corrente. Quando l'unione si ferma per dei conflitti, un riquadro lo dice:
-  risolveteli, mettete in stage i file nella finestra Commit e fate il commit.
+  risolvili, metti in stage i file nella finestra Commit e fai il commit.
 - *Rinomina...* rinomina un ramo locale.
 - *Elimina* elimina un ramo locale dopo aver chiesto. Un ramo i cui commit non sono su nessun altro ramo viene eliminato
   solo dopo una seconda domanda.

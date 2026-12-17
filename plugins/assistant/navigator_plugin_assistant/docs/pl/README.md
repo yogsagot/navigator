@@ -14,7 +14,7 @@ ustawiony. Zapytania są rozliczane na koncie, do którego należy klucz.
 | Polecenie | Gdzie | Co robi |
 |---|---|---|
 | *Wyjaśnij ten plik* | `Narzędzia > Wtyczki > Asystent`, menu kontekstowe pliku (w sekcji *Wtyczki*) | Wysyła plik pod kursorem i otwiera wyjaśnienie Claude w podglądzie: czym jest plik, jak jest zbudowany, co się w nim wyróżnia |
-| *Streść tego pliku* | Tak samo | Sedno pliku w kilku zdaniach i jego główne punkty |
+| *Streść ten plik* | Tak samo | Sedno pliku w kilku zdaniach i jego główne punkty |
 | *Polecenie z opisu...* | `Narzędzia > Wtyczki > Asystent` | Pyta, co polecenie ma robić, i wstawia polecenie napisane przez Claude do wiersza poleceń, z notką mówiącą, co robi. **Nie jest uruchamiane**: przeczytaj je, w razie potrzeby zmień i sam naciśnij `Enter` |
 | *Zaproponuj opis (Asystent)...* | Okno commitu wtyczki git, menu `Git` | Wysyła to, co jest w poczekalni (`git diff --cached`), i wstawia opis napisany przez Claude do wiersza opisu. Popraw go przed commitem |
 

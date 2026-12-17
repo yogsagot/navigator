@@ -32,7 +32,7 @@ Ereduak erantzuteari uko egiten dionean, jakinarazi egiten zaizu. Opus eta Sonne
 | Ezarpena | Zer egiten du |
 |---|---|
 | *Eredua* | Claude Opus 5.5 (gaitasun handiena duena, hasieran), Sonnet 5.5 (azkarragoa, prezio erdian) edo Haiku 5.5 (azkarrena eta merkeena) |
-| *Ahalegina* | Ereduak erantzun aurretik zenbat pentsatzen duen. Hasieran *Ertainoa*; *Altua* motelagoa eta garestiagoa da, *Baxua* azkarragoa |
+| *Ahalegina* | Ereduak erantzun aurretik zenbat pentsatzen duen. Hasieran *Ertaina*; *Altua* motelagoa eta garestiagoa da, *Baxua* azkarragoa |
 | *Fitxategitik bidalitako gehienez* | Zein mugatik gora galdetzen den fitxategi bati buruz, KiB-tan |
 | *Galdetu saioaren lehen eskaeraren aurretik* | Desaktibatuta: ez da ezer galdetzen, fitxategi bat handiegia ez bada |
 | *API gakoa...* | Gakoa ezartzen du; mahaigaineko gako-sortan gordetzen da *Gorde gako-sortan* markatuta dagoenean, bestela `navigator.ini` fitxategian testu arrunt gisa. Gako hutsak ezabatu egiten du. Ondoko lerroak esaten du erabiltzen ari den gakoa nondik datorren |

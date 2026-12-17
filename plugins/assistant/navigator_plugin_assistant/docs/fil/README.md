@@ -32,7 +32,7 @@ Kapag tumanggi ang model na sumagot, sinasabihan ka. Sa Opus at Sonnet, dala ng 
 | Setting | Ano ang ginagawa |
 |---|---|
 | *Modelo* | Claude Opus 5.5 (ang pinakamahusay, sa simula), Sonnet 5.5 (mas mabilis, kalahati ng presyo) o Haiku 5.5 (ang pinakamabilis at pinakamura) |
-| *Effort* | Kung gaano kalaki ang pag-iisip ng model bago sumagot. *Katamtaman* sa simula; mas mabagal at mas mahal ang *Mataas*, mas mabilis ang *Mababa* |
-| *Pinakamalaking pansin ng file* | Ang limitasyon, sa KiB, na lampas dito ay tinatanong ka tungkol sa file |
+| *Pagsisikap* | Kung gaano kalaki ang pag-iisip ng model bago sumagot. *Katamtaman* sa simula; mas mabagal at mas mahal ang *Mataas*, mas mabilis ang *Mababa* |
+| *Pinakamalaking ipadadala* | Ang limitasyon, sa KiB, na lampas dito ay tinatanong ka tungkol sa file |
 | *Magtanong bago ang unang request ng session* | Kapag naka-off, walang itinatanong maliban kung masyadong malaki ang isang file |
 | *API key...* | Itinatakda ang key, na itinatago sa keyring ng desktop kapag may tsek ang *I-save sa keyring*, kung hindi ay sa `navigator.ini` bilang plain text. Inaalis ito ng walang lamang key. Sinasabi ng linya sa tabi nito kung saan galing ang key na ginagamit |

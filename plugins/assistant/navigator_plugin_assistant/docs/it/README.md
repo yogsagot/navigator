@@ -44,6 +44,6 @@ all'interno della stessa richiesta.
 |---|---|
 | *Modello* | Claude Opus 5.5 (il più capace, all'inizio), Sonnet 5.5 (più veloce, a metà prezzo) o Haiku 5.5 (il più veloce ed economico) |
 | *Impegno* | Quanto il modello riflette prima di rispondere. *Medio* all'inizio; *Alto* è più lento e costa di più, *Basso* è più rapido |
-| *Massima parte di un file inviata* | Il limite oltre il quale viene chiesto per un file, in KiB |
+| *Massimo di un file inviato* | Il limite oltre il quale viene chiesto per un file, in KiB |
 | *Chiedi prima della prima richiesta di una sessione* | Se è disattivato, non viene chiesto nulla, a meno che un file non sia troppo grande |
 | *Chiave API...* | Imposta la chiave, conservata nel portachiavi del desktop quando *Salva nel portachiavi* è spuntato, altrimenti in `navigator.ini` in chiaro. Una chiave vuota la rimuove. La riga accanto dice da dove proviene la chiave in uso |

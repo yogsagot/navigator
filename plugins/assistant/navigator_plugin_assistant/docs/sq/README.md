@@ -16,7 +16,7 @@ rreshtit të komandave i Anthropic është i identifikuar (`ant auth login`), p�
 | *Shpjego këtë skedar* | `Mjetet > Shtojcat > Asistenti`, menyja e klikimit të djathtë të një skedari (nën *Shtojcat*) | Dërgon skedarin nën kursor dhe hap shpjegimin e Claude-it në shikues: çfarë është skedari, si është ndërtuar, çfarë bie në sy |
 | *Përmblidh këtë skedar* | Po aty | Thelbi i skedarit në pak fjali dhe pikat e tij kryesore |
 | *Komandë nga përshkrimi...* | `Mjetet > Shtojcat > Asistenti` | Pyet çfarë duhet të bëjë komanda dhe e vendos komandën që shkruan Claude në rreshtin e komandave, me një shënim që thotë çfarë bën. **Nuk ekzekutohet**: lexojeni, ndryshojeni nëse duhet dhe shtypni vetë `Enter` |
-| *Sugjero mesazh (Asistenti)...* | Dritarja e commit-it e shtojcës git, menyja `Depoja Git` | Dërgon atë që është në indeks (`git diff --cached`) dhe e vendos mesazhin që shkruan Claude në rreshtin e mesazhit. Redaktojeni para se të bëni commit |
+| *Sugjero mesazh (Asistenti)...* | Dritarja e commit-it e shtojcës git, menyja `Git` | Dërgon atë që është në indeks (`git diff --cached`) dhe e vendos mesazhin që shkruan Claude në rreshtin e mesazhit. Redaktojeni para se të bëni commit |
 
 Përgjigjet e *Shpjego* dhe *Përmblidh* janë faqe Markdown, të ruajtura në dosjen e cache-it të Navigator-it, kështu që
 mund t'i hapni sërish nga `Historiku i shikimit`.

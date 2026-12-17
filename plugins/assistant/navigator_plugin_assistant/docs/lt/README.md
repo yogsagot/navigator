@@ -14,16 +14,16 @@ Užklausos apmokamos iš rakto paskyros.
 | Komanda | Kur | Ką ji daro |
 |---|---|---|
 | *Paaiškinti šį failą* | `Įrankiai > Papildiniai > Asistentas`, failo dešiniojo spustelėjimo meniu (skyriuje *Papildiniai*) | Siunčia failą po žymekliu ir atveria Claude paaiškinimą peržiūroje: koks tai failas, kaip jis sudarytas, kas jame išsiskiria |
-| *Aprašyti šį failą* | Ten pat | Failo esmė keliais sakiniais ir pagrindiniai jo punktai |
+| *Apibendrinti šį failą* | Ten pat | Failo esmė keliais sakiniais ir pagrindiniai jo punktai |
 | *Komanda pagal aprašą...* | `Įrankiai > Papildiniai > Asistentas` | Paklausia, ką komanda turi daryti, ir įrašo Claude parašytą komandą į komandų eilutę su pastaba, ką ji daro. **Ji nevykdoma**: perskaitykite ją, jei reikia, pakeiskite ir patys paspauskite `Enter` |
 | *Pasiūlyti žinutę (Asistentas)...* | Git papildinio komitavimo lango meniu `Git` | Siunčia tai, kas paruošta (`git diff --cached`), ir įrašo Claude parašytą žinutę į žinutės eilutę. Prieš komituodami ją pataisykite |
 
-Atsakymai į *Paaiškinti* ir *Aprašyti* yra Markdown puslapiai, laikomi Navigator podėlio kataloge, todėl juos galima
+Atsakymai į *Paaiškinti* ir *Apibendrinti* yra Markdown puslapiai, laikomi Navigator podėlio kataloge, todėl juos galima
 vėl atverti iš `Failų peržiūros istorija`.
 
 ## Kas siunčiama
 
-- *Paaiškinti* ir *Aprašyti*: failo pavadinimas ir jo tekstas. Dėl failo, didesnio už nustatymuose nurodytą ribą
+- *Paaiškinti* ir *Apibendrinti*: failo pavadinimas ir jo tekstas. Dėl failo, didesnio už nustatymuose nurodytą ribą
   (iš pradžių 256 KiB), klausiama: galite siųsti jo pirmą dalį arba nieko. Dvejetainiai failai nesiunčiami.
 - *Komanda pagal aprašą*: tai, ką įvedėte, aktyvaus skydelio katalogo kelias, jūsų apvalkalo ir operacinės sistemos
   pavadinimai. Jokių failų pavadinimų ir jokio failų turinio.

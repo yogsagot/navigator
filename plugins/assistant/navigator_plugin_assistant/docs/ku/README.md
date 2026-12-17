@@ -16,7 +16,7 @@ fatûrekirin.
 | *Vê pelê rave bike* | `Amûr > Pêvek > Alîkar`, menuya klîka rast a pelekê (di bin *Pêvek* de) | Pelê di bin nîşankerê de dişîne û ravekirina Claude di nîşanderê de vedike: pel çi ye, çawa hatiye avakirin, çi tê de berçav e |
 | *Vê pelê kurt bike* | Heman | Kakila pelê di çend hevokan de û xalên wê yên sereke |
 | *Ferman ji ravekirinê...* | `Amûr > Pêvek > Alîkar` | Dipirse ka divê ferman çi bike, û fermana ku Claude dinivîse bi notekê ku dibêje ew çi dike dixe rêza fermanê. **Ew nayê xebitandin**: wê bixwînin, heke hewce be biguherînin, û `Enter` bi xwe bitikînin |
-| *Peyamê pêşniyar bike (Alîkar)...* | Paceya commitê ya pêveka git, menuya `Ambara Git` | Tiştê stagekirî (`git diff --cached`) dişîne û peyama ku Claude dinivîse dixe rêza peyamê. Berî ku commit bikin wê sererast bikin |
+| *Peyamê pêşniyar bike (Alîkar)...* | Paceya commitê ya pêveka git, menuya `Git` | Tiştê stagekirî (`git diff --cached`) dişîne û peyama ku Claude dinivîse dixe rêza peyamê. Berî ku commit bikin wê sererast bikin |
 
 Bersivên *Rave bike* û *Kurt bike* rûpelên Markdown in, di peldanka cache ya Navigator de têne hilanîn, ji ber vê yekê
 hûn dikarin wan dîsa ji `Dîroka dîtina pelan` vekin.

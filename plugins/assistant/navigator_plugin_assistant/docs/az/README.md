@@ -42,7 +42,7 @@ model eyni sorğu daxilində cavab verir.
 | Parametr | Nə edir |
 |---|---|
 | *Model* | Claude Opus 5.5 (ən bacarıqlısı, əvvəlcə), Sonnet 5.5 (daha sürətli, yarı qiymətinə) və ya Haiku 5.5 (ən sürətlisi və ən ucuzu) |
-| *Əmək* | Modelin cavab verməzdən əvvəl nə qədər düşündüyü. Əvvəlcə *Orta*; *Yuxarı* daha yavaşdır və daha baha başa gəlir, *Aşağı* daha cəlddir |
-| *Göndərilən ən çox fayl* | KiB ilə hədd; fayl bundan böyükdürsə, soruşulur |
+| *Səy* | Modelin cavab verməzdən əvvəl nə qədər düşündüyü. Əvvəlcə *Orta*; *Yüksək* daha yavaşdır və daha baha başa gəlir, *Aşağı* daha cəlddir |
+| *Fayldan göndərilən ən çox* | KiB ilə hədd; fayl bundan böyükdürsə, soruşulur |
 | *Sessiyanın ilk sorğusundan əvvəl soruş* | Söndürüləndə fayl çox böyük olmadıqca heç nə soruşulmur |
 | *API açarını...* | Açarı təyin edir; *Açar dəstəsində saxla* işarələnibsə, açar masaüstünün açar dəstəsində, əks halda `navigator.ini` faylında adi mətn kimi saxlanılır. Boş açar onu silir. Yanındakı sətir istifadə olunan açarın haradan gəldiyini deyir |

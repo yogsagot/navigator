@@ -16,7 +16,7 @@ pīprasejumim moksoj atslāgys konts.
 | *Izskaidruot itū failu* | `Reiki > Spraudni > Asistents`, faila lobuo klikšķa izvieļne (zam *Spraudni*) | Syuta failu zam kursora i attaisa Claude izskaidrojumu skotuojā: kas tys ir par failu, kai tys sataiseits, kas jamā izaceļ |
 | *Kūpsavylkt itū failu* | Tys pats | Faila byuteiba dažūs teikumūs i juo golvonī punkti |
 | *Komanda piec apraksta...* | `Reiki > Spraudni > Asistents` | Vaicoj, kū komandai juodora, i līk Claude uzrakstītū komandu komandrindā ar pīzeimi, kū tei dora. **Tei natik palaista**: izlasit jū, jo vajag, mainit i nūspīdit `Enter` poši |
-| *Īteikt ziņuojumu (Asistents)...* | Git spraudņa īsyuteišonys lūga izvieļne `Git dorbeibys` | Syuta tū, kas pīvīnuots (`git diff --cached`), i līk Claude uzrakstītū ziņuojumu ziņuojuma rindā. Pyrma īsyuteišonys jū lobojit |
+| *Īteikt ziņuojumu (Asistents)...* | Git spraudņa īsyuteišonys lūga izvieļne `Git` | Syuta tū, kas pīvīnuots (`git diff --cached`), i līk Claude uzrakstītū ziņuojumu ziņuojuma rindā. Pyrma īsyuteišonys jū lobojit |
 
 Atbiļdis iz *Izskaidruot* i *Kūpsavylkt* ir Markdown lopys, kas glabojās Navigator kešatmiņys direktorejā, tod juos
 var attaiseit vēļreiz nu `Skateišonys viesture`.

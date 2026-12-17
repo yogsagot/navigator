@@ -11,7 +11,7 @@ Size Claude Console-dan (`console.anthropic.com`) alnan Anthropic API açary ger
 | *Bu faýly düşündirmek* | `Gurallar > Plaginler > Kömekçi`, faýlyň sag düwme menýusy (*Plaginler* bölüminde) | Kursordaky faýly iberýär we Claude-yň düşündirişini görüjide açýar: faýlyň näme bolýandygy, nähili düzülendigi, nämäniň göze ilýändigi |
 | *Bu faýly gysgaça beýan etmek* | Şol ýerlerde | Faýlyň manysy birnäçe sözlemde we onuň esasy nokatlary |
 | *Beýandan buýruk...* | `Gurallar > Plaginler > Kömekçi` | Buýrugyň näme etmelidigini soraýar we Claude-yň ýazan buýrugyny näme edýändigini aýdýan bellik bilen buýruk setirine goýýar. **Ol işledilmeýär**: ony okaň, gerek bolsa üýtgediň we `Enter` düwmesine özüňiz basyň |
-| *Habary teklip etmek (Kömekçi)...* | git plagininiň Commit penjiresi, `Git üýtgeşmeleri` menýusy | Taýýarlanany (`git diff --cached`) iberýär we Claude-yň ýazan habaryny habar setirine goýýar. Commit etmezden öň ony redaktirläň |
+| *Habary teklip etmek (Kömekçi)...* | git plagininiň Commit penjiresi, `Git` menýusy | Taýýarlanany (`git diff --cached`) iberýär we Claude-yň ýazan habaryny habar setirine goýýar. Commit etmezden öň ony redaktirläň |
 
 *Düşündirmek* we *Gysgaça beýan etmek* jogaplary Navigator-yň keş katalogynda saklanýan Markdown sahypalarydyr, şonuň üçin olary `Faýllary göriş taryhy` arkaly täzeden açyp bilersiňiz.
 
