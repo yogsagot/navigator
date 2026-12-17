@@ -538,15 +538,17 @@ def test_stop_ends_a_search_and_says_nothing(files, slow_search):
 def test_quitting_during_a_search_stops_its_thread(files, slow_search):
     # Never released: before the search's task stopped its job when cancelled,
     # the thread searched on and ``asyncio.run`` waited for it -- for ever.
+    # Timed from the exit, not from the start: starting Navigator took the
+    # whole margin on a loaded CI runner, with the thread stopped all right.
     app = navigator(files)
-    started = time.monotonic()
+    quit_at = []
     run_app(app, [
         KeyEvent("end"), KeyEvent("f3"), IDLE,
         KeyEvent("f7", shift=True), lambda a: None, lambda a: None,
-        lambda a: a.exit(),
-    ], settle=0.1, timeout=3)
+        lambda a: (quit_at.append(time.monotonic()), a.exit()),
+    ], settle=0.1, timeout=6)
     assert slow_search.jobs and slow_search.jobs[0].stopped
-    assert time.monotonic() - started < 2.5
+    assert time.monotonic() - quit_at[0] < 2.5
 
 
 # -- the quick view -------------------------------------------------------------

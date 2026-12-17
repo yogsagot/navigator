@@ -25,19 +25,23 @@ def tree_lands_on(target_of):
 
     ``show`` walks on a thread, and a later walk (Ctrl+T's own, to the
     panel's directory) may land after it and take the cursor back: asked
-    again then -- but not more than every 0.3 s, as each ``show`` drops the
-    walk before it."""
+    again then.  Each ``show`` drops the walk before it, so asking on a
+    fixed beat never lands on a machine where a walk takes longer than the
+    beat (a loaded CI runner did): the wait doubles after each ask, and a
+    cursor some other walk moved is asked about at once."""
     import time
 
-    asked = [0.0]
+    state = {"at": 0.0, "wait": 0.15, "seen": None}
 
     def there(a):
         tree = a.manager.tree
         target = target_of(a)
-        if tree.selected_path == target:
+        here = tree.selected_path
+        if here == target:
             return True
-        if time.monotonic() - asked[0] > 0.3:
-            asked[0] = time.monotonic()
+        moved = state["at"] and here != state["seen"]
+        if moved or time.monotonic() - state["at"] > state["wait"]:
+            state.update(at=time.monotonic(), wait=min(state["wait"] * 2, 2.0), seen=here)
             tree.show(target)
         return False
     return there
@@ -76,7 +80,7 @@ def test_the_tree_on_the_side_answers_its_cursors_directory(place):
 
     sub = place / "east" / "sub"
     run_app(app, [KeyEvent("t", ctrl=True), Until(lambda a: a.manager.tree.selected_path is not None),
-                  Until(tree_lands_on(lambda a: sub), timeout=5), KeyEvent("]", ctrl=True), lambda a: None])
+                  Until(tree_lands_on(lambda a: sub), timeout=10), KeyEvent("]", ctrl=True), lambda a: None])
     assert line(app) == f"{place / 'east' / 'sub'}/"
 
 
