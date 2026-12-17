@@ -69,6 +69,14 @@ name = "Bahasa Indonesia"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} dimulai"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} adalah unit systemd: edit di Utilitas > Layanan (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} adalah unit systemd: edit di Utilitas > Plugin > Layanan (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} tidak dapat dimulai: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Jurnal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Hanya root dan grup systemd-journal yang membaca seluruh jurnal {unit}: sebagai Anda, hanya baris milik Anda sendiri yang tampil."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} tidak menjawab tepat waktu"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Jurnal"

@@ -1,6 +1,6 @@
 # Servizos
 
-*Utilidades > Servizos* lista os servizos do sistema e contrólaos, mediante systemd, OpenRC, runit ou SysVinit.
+*Utilidades > Complementos > Servizos* lista os servizos do sistema e contrólaos, mediante systemd, OpenRC, runit ou SysVinit.
 
 ![A xanela Servizos: sete unidades co seu estado e se se inician co arranque](shots/services.svg)
 

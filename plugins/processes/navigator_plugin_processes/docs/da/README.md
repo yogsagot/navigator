@@ -1,6 +1,6 @@
 # Procesliste
 
-*Værktøjer > Procesliste* viser de kørende processer.
+*Værktøjer > Plugins > Procesliste* viser de kørende processer.
 
 ![Vinduet Procesliste: otte processer med deres bruger, tilstand, CPU-andel, hukommelse og kommando](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ det som root.
 
 ## Systemmonitor
 
-*Værktøjer > Systemmonitor* viser belastningen på hver processor, den brugte hukommelse og swap samt de temperaturer
+*Værktøjer > Plugins > Systemmonitor* viser belastningen på hver processor, den brugte hukommelse og swap samt de temperaturer
 og blæserhastigheder, maskinen rapporterer.
 
 ![Vinduet Systemmonitor: en bjælke for hver processor, hukommelse og swap og to temperaturer](shots/system-monitor.svg)

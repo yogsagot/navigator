@@ -69,6 +69,14 @@ name = "বাংলা"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} চালু হয়েছে"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} একটি systemd ইউনিট: এটি ইউটিলিটি > সেবা (F4)-তে সম্পাদনা করুন"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} একটি systemd ইউনিট: এটি ইউটিলিটি > প্লাগইন > সেবা (F4)-তে সম্পাদনা করুন"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} চালু করা যায়নি: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "জার্নাল: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "শুধু root ও systemd-journal গোষ্ঠী {unit}-এর পুরো জার্নাল পড়ে: আপনার হিসেবে শুধু আপনার লাইন দেখায়।"
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} সময়মতো উত্তর দেয়নি"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "জার্নাল"

@@ -1,6 +1,6 @@
 # Hyzmatlar
 
-*Gurallar > Hyzmatlar* ulgamyň hyzmatlaryny sanaýar we olary systemd, OpenRC, runit ýa-da SysVinit arkaly dolandyrýar.
+*Gurallar > Plaginler > Hyzmatlar* ulgamyň hyzmatlaryny sanaýar we olary systemd, OpenRC, runit ýa-da SysVinit arkaly dolandyrýar.
 
 ![Hyzmatlar penjiresi: ýedi unit, olaryň ýagdaýy we ulgam açylanda başlaýandygy](shots/services.svg)
 

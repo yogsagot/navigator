@@ -1,6 +1,6 @@
 # Ferlalisti
 
-*Tól > Ferlalisti* sýnir ferlin sem eru í gangi.
+*Tól > Viðbætur > Ferlalisti* sýnir ferlin sem eru í gangi.
 
 ![Glugginn Ferlalisti: átta ferli með notanda, stöðu, CPU-hlut, minni og skipun](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ Smellur á titil dálks raðar eftir honum. Þegar merki er hafnað vegna skorts
 
 ## Kerfisvaki
 
-*Tól > Kerfisvaki* sýnir álagið á hvern örgjörva, minnið og skiptiminnið í notkun, og hitastigið og
+*Tól > Viðbætur > Kerfisvaki* sýnir álagið á hvern örgjörva, minnið og skiptiminnið í notkun, og hitastigið og
 viftuhraðann sem vélin tilkynnir.
 
 ![Glugginn Kerfisvaki: stika fyrir hvern örgjörva, minni og skiptiminni, og tvö hitastig](shots/system-monitor.svg)

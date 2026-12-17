@@ -1,6 +1,6 @@
 # Servicii
 
-*Utilitare > Servicii* listează serviciile sistemului și le controlează, prin systemd, OpenRC, runit sau SysVinit.
+*Utilitare > Pluginuri > Servicii* listează serviciile sistemului și le controlează, prin systemd, OpenRC, runit sau SysVinit.
 
 ![Fereastra Servicii: șapte unități cu starea lor și dacă pornesc la boot](shots/services.svg)
 

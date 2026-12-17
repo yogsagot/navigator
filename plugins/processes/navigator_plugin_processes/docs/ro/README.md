@@ -1,6 +1,6 @@
 # Listă de procese
 
-*Utilitare > Listă de procese* afișează procesele care rulează.
+*Utilitare > Pluginuri > Listă de procese* afișează procesele care rulează.
 
 ![Fereastra Listă de procese: opt procese cu utilizatorul, starea, cota de CPU, memoria și comanda lor](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ posibilitatea de a-l trimite ca root.
 
 ## Monitor de sistem
 
-*Utilitare > Monitor de sistem* afișează încărcarea fiecărui procesor, memoria și swap-ul folosite, precum și
+*Utilitare > Pluginuri > Monitor de sistem* afișează încărcarea fiecărui procesor, memoria și swap-ul folosite, precum și
 temperaturile și turațiile ventilatoarelor raportate de mașină.
 
 ![Fereastra Monitor de sistem: o bară pentru fiecare procesor, memoria și swap-ul, și două temperaturi](shots/system-monitor.svg)

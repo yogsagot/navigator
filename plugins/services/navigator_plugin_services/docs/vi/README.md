@@ -1,6 +1,6 @@
 # Dịch vụ
 
-*Tiện ích > Dịch vụ* liệt kê các dịch vụ của hệ thống và điều khiển chúng, thông qua systemd, OpenRC, runit hoặc
+*Tiện ích > Các plugin > Dịch vụ* liệt kê các dịch vụ của hệ thống và điều khiển chúng, thông qua systemd, OpenRC, runit hoặc
 SysVinit.
 
 ![Cửa sổ Dịch vụ: bảy unit cùng trạng thái của chúng và việc chúng có khởi động cùng hệ thống hay không](shots/services.svg)

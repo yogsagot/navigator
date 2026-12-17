@@ -1,6 +1,6 @@
 # 서비스
 
-*도구 > 서비스*는 시스템의 서비스를 나열하고, systemd, OpenRC, runit 또는 SysVinit를 통해 서비스를 제어합니다.
+*도구 > 플러그인 > 서비스*는 시스템의 서비스를 나열하고, systemd, OpenRC, runit 또는 SysVinit를 통해 서비스를 제어합니다.
 
 ![서비스 창: 유닛 일곱 개와 각각의 상태, 부팅할 때 시작하는지 여부](shots/services.svg)
 

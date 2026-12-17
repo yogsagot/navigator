@@ -1,6 +1,6 @@
 # Senarai proses
 
-*Utiliti > Senarai proses* memaparkan proses yang sedang berjalan.
+*Utiliti > Pemalam > Senarai proses* memaparkan proses yang sedang berjalan.
 
 ![Tetingkap Senarai proses: lapan proses dengan pengguna, keadaan, bahagian CPU, memori dan arahannya](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ sebagai root.
 
 ## Pemantau sistem
 
-*Utiliti > Pemantau sistem* memaparkan beban pada setiap pemproses, memori dan swap yang digunakan, serta suhu
+*Utiliti > Pemalam > Pemantau sistem* memaparkan beban pada setiap pemproses, memori dan swap yang digunakan, serta suhu
 dan kelajuan kipas yang dilaporkan oleh mesin.
 
 ![Tetingkap Pemantau sistem: satu bar bagi setiap pemproses, memori dan swap, dan dua suhu](shots/system-monitor.svg)

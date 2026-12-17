@@ -1,6 +1,6 @@
 # Lista e proceseve
 
-*Mjetet > Lista e proceseve* shfaq proceset që ekzekutohen.
+*Mjetet > Shtojcat > Lista e proceseve* shfaq proceset që ekzekutohen.
 
 ![Dritarja Lista e proceseve: tetë procese me përdoruesin, gjendjen, pjesën e CPU-së, kujtesën dhe komandën e tyre](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ dërgoni si root.
 
 ## Monitori i sistemit
 
-*Mjetet > Monitori i sistemit* shfaq ngarkesën e çdo procesori, kujtesën dhe swap-in në përdorim, si dhe
+*Mjetet > Shtojcat > Monitori i sistemit* shfaq ngarkesën e çdo procesori, kujtesën dhe swap-in në përdorim, si dhe
 temperaturat dhe shpejtësitë e ventilatorëve që raporton makina.
 
 ![Dritarja Monitori i sistemit: një shirit për çdo procesor, kujtesën dhe swap-in, dhe dy temperatura](shots/system-monitor.svg)

@@ -1,7 +1,7 @@
 # Cron for Navigator
 
 A Navigator plugin that lists cron jobs (the user's crontab, `/etc/crontab`, `/etc/cron.d`) and systemd timers in one
-window, the next to run first, laid out as Utilities > Services; edits the user's crontab in Navigator's editor and
+window, the next to run first, laid out as Utilities > Plugins > Services; edits the user's crontab in Navigator's editor and
 installs it on save; follows a timer's journal and starts its service now. Its user's manual is
 [navigator_plugin_cron/docs/en/README.md](navigator_plugin_cron/docs/en/README.md), F1's page under *Plugins* once it
 is installed.

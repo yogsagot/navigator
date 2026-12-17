@@ -1,6 +1,6 @@
 # Þjónustur
 
-*Tól > Þjónustur* birtir þjónustur kerfisins og stjórnar þeim, í gegnum systemd, OpenRC, runit eða SysVinit.
+*Tól > Viðbætur > Þjónustur* birtir þjónustur kerfisins og stjórnar þeim, í gegnum systemd, OpenRC, runit eða SysVinit.
 
 ![Glugginn Þjónustur: sjö einingar með stöðu sinni og hvort þær ræsast við ræsingu](shots/services.svg)
 

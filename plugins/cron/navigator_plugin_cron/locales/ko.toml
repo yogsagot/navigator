@@ -69,6 +69,14 @@ name = "한국어"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit}을(를) 시작했습니다"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit}은(는) systemd 유닛입니다: 도구 > 서비스 (F4)에서 편집하십시오"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit}은(는) systemd 유닛입니다: 도구 > 플러그인 > 서비스 (F4)에서 편집하십시오"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit}을(를) 시작할 수 없습니다: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "저널: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}의 저널 전체는 root와 systemd-journal 그룹만 읽습니다: 현재 사용자로는 자신의 줄만 보입니다."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name}이(가) 제시간에 응답하지 않았습니다"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "저널"

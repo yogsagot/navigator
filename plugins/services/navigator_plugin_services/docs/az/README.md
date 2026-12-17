@@ -1,6 +1,6 @@
 # Xidmətlər
 
-*Utilitlər > Xidmətlər* sistemin xidmətlərini systemd, OpenRC, runit və ya SysVinit vasitəsilə siyahılayır və
+*Utilitlər > Plaginlər > Xidmətlər* sistemin xidmətlərini systemd, OpenRC, runit və ya SysVinit vasitəsilə siyahılayır və
 idarə edir.
 
 ![Xidmətlər pəncərəsi: yeddi unit, onların vəziyyəti və açılışda başlayıb-başlamadığı](shots/services.svg)

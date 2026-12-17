@@ -1,6 +1,6 @@
 # Layanan
 
-*Utilitas > Layanan* mendaftar layanan sistem dan mengendalikannya, melalui systemd, OpenRC, runit, atau SysVinit.
+*Utilitas > Plugin > Layanan* mendaftar layanan sistem dan mengendalikannya, melalui systemd, OpenRC, runit, atau SysVinit.
 
 ![Jendela Layanan: tujuh unit dengan statusnya dan apakah unit itu dimulai saat boot](shots/services.svg)
 

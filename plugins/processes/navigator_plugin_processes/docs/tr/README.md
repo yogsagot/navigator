@@ -1,6 +1,6 @@
 # Süreç listesi
 
-*Araçlar > Süreç listesi* çalışan süreçleri gösterir.
+*Araçlar > Eklentiler > Süreç listesi* çalışan süreçleri gösterir.
 
 ![Süreç listesi penceresi: kullanıcısı, durumu, CPU payı, belleği ve komutuyla sekiz süreç](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ olarak göndermeniz önerilir.
 
 ## Sistem monitörü
 
-*Araçlar > Sistem monitörü* her işlemcinin yükünü, kullanılan belleği ve takas alanını, makinenin bildirdiği
+*Araçlar > Eklentiler > Sistem monitörü* her işlemcinin yükünü, kullanılan belleği ve takas alanını, makinenin bildirdiği
 sıcaklıkları ve fan hızlarını gösterir.
 
 ![Sistem monitörü penceresi: her işlemci, bellek ve takas için birer çubuk ve iki sıcaklık](shots/system-monitor.svg)

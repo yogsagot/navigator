@@ -1,6 +1,6 @@
 # Serveis
 
-*Utilitats > Serveis* llista els serveis del sistema i els controla, mitjançant systemd, OpenRC, runit o SysVinit.
+*Utilitats > Connectors > Serveis* llista els serveis del sistema i els controla, mitjançant systemd, OpenRC, runit o SysVinit.
 
 ![La finestra Serveis: set unitats amb el seu estat i si s'inicien en arrencar](shots/services.svg)
 

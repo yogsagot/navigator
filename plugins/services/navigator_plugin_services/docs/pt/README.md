@@ -1,6 +1,6 @@
 # Serviços
 
-*Utilitários > Serviços* lista os serviços do sistema e os controla, por meio do systemd, do OpenRC, do runit ou do
+*Utilitários > Plugins > Serviços* lista os serviços do sistema e os controla, por meio do systemd, do OpenRC, do runit ou do
 SysVinit.
 
 ![A janela Serviços: sete unidades com o estado e se iniciam no boot](shots/services.svg)

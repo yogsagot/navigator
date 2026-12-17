@@ -1,6 +1,6 @@
 # Servizi
 
-*Utilità > Servizi* elenca i servizi del sistema e li controlla, tramite systemd, OpenRC, runit o SysVinit.
+*Utilità > Plugin > Servizi* elenca i servizi del sistema e li controlla, tramite systemd, OpenRC, runit o SysVinit.
 
 ![La finestra Servizi: sette unità con il loro stato e se partono all'avvio](shots/services.svg)
 

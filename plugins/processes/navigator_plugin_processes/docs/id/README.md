@@ -1,6 +1,6 @@
 # Daftar proses
 
-*Utilitas > Daftar proses* menampilkan proses yang sedang berjalan.
+*Utilitas > Plugin > Daftar proses* menampilkan proses yang sedang berjalan.
 
 ![Jendela Daftar proses: delapan proses dengan pengguna, status, porsi CPU, memori, dan perintahnya](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ ditawari untuk mengirimkannya sebagai root.
 
 ## Pemantau sistem
 
-*Utilitas > Pemantau sistem* menampilkan beban setiap prosesor, memori dan swap yang terpakai, serta suhu dan
+*Utilitas > Plugin > Pemantau sistem* menampilkan beban setiap prosesor, memori dan swap yang terpakai, serta suhu dan
 kecepatan kipas yang dilaporkan mesin.
 
 ![Jendela Pemantau sistem: satu bilah untuk setiap prosesor, memori dan swap, serta dua suhu](shots/system-monitor.svg)

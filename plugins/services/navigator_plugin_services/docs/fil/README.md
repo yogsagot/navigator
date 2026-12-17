@@ -1,6 +1,6 @@
 # Mga service
 
-Inililista ng *Mga utility > Mga service* ang mga service ng system at kinokontrol ang mga ito, sa pamamagitan ng systemd, OpenRC, runit o SysVinit.
+Inililista ng *Mga Utility > Mga plugin > Mga service* ang mga service ng system at kinokontrol ang mga ito, sa pamamagitan ng systemd, OpenRC, runit o SysVinit.
 
 ![Ang window ng Mga service: pitong unit kasama ang estado nila at kung nagsisimula sila sa boot](shots/services.svg)
 

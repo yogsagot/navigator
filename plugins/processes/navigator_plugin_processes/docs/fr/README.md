@@ -1,6 +1,6 @@
 # Liste des processus
 
-*Utilitaires > Liste des processus* affiche les processus en cours d'exécution.
+*Utilitaires > Plugins > Liste des processus* affiche les processus en cours d'exécution.
 
 ![La fenêtre Liste des processus : huit processus avec leur utilisateur, leur état, leur part de processeur, leur mémoire et leur commande](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ proposé de l'envoyer en tant que root.
 
 ## Moniteur système
 
-*Utilitaires > Moniteur système* affiche la charge de chaque processeur, la mémoire et le swap utilisés, ainsi que
+*Utilitaires > Plugins > Moniteur système* affiche la charge de chaque processeur, la mémoire et le swap utilisés, ainsi que
 les températures et les vitesses des ventilateurs que la machine indique.
 
 ![La fenêtre Moniteur système : une barre pour chaque processeur, la mémoire et le swap, et deux températures](shots/system-monitor.svg)

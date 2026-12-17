@@ -1,6 +1,6 @@
 # Palvelut
 
-*Työkalut > Palvelut* luettelee järjestelmän palvelut ja ohjaa niitä systemd:n, OpenRC:n, runitin tai SysVinitin kautta.
+*Työkalut > Laajennukset > Palvelut* luettelee järjestelmän palvelut ja ohjaa niitä systemd:n, OpenRC:n, runitin tai SysVinitin kautta.
 
 ![Palvelut-ikkuna: seitsemän yksikköä tiloineen ja tieto siitä, käynnistyvätkö ne käynnistyksessä](shots/services.svg)
 

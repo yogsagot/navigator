@@ -1,6 +1,6 @@
 # Orodha ya michakato
 
-*Vifaa > Orodha ya michakato* huonyesha michakato inayoendeshwa.
+*Vifaa > Programu-jalizi > Orodha ya michakato* huonyesha michakato inayoendeshwa.
 
 ![Dirisha la Orodha ya michakato: michakato minane pamoja na mtumiaji, hali, sehemu ya CPU, kumbukumbu na amri yake](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ kama root.
 
 ## Kifuatiliaji cha mfumo
 
-*Vifaa > Kifuatiliaji cha mfumo* huonyesha mzigo kwenye kila kichakataji, kumbukumbu na swap inayotumika, na halijoto
+*Vifaa > Programu-jalizi > Kifuatiliaji cha mfumo* huonyesha mzigo kwenye kila kichakataji, kumbukumbu na swap inayotumika, na halijoto
 na kasi za feni ambazo mashine inaripoti.
 
 ![Dirisha la Kifuatiliaji cha mfumo: upau kwa kila kichakataji, kumbukumbu na swap, na halijoto mbili](shots/system-monitor.svg)

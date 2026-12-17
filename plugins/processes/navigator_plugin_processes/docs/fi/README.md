@@ -1,6 +1,6 @@
 # Prosessiluettelo
 
-*Työkalut > Prosessiluettelo* näyttää käynnissä olevat prosessit.
+*Työkalut > Laajennukset > Prosessiluettelo* näyttää käynnissä olevat prosessit.
 
 ![Prosessiluettelo-ikkuna: kahdeksan prosessia käyttäjineen, tiloineen, suoritinosuuksineen, muisteineen ja komentoineen](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ sen lähettämistä rootina.
 
 ## Järjestelmänvalvonta
 
-*Työkalut > Järjestelmänvalvonta* näyttää kunkin suorittimen kuorman, käytössä olevan muistin ja swapin sekä
+*Työkalut > Laajennukset > Järjestelmänvalvonta* näyttää kunkin suorittimen kuorman, käytössä olevan muistin ja swapin sekä
 koneen ilmoittamat lämpötilat ja tuulettimien nopeudet.
 
 ![Järjestelmänvalvonta-ikkuna: palkki kullekin suorittimelle, muistille ja swapille sekä kaksi lämpötilaa](shots/system-monitor.svg)

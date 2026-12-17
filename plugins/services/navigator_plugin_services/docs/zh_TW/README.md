@@ -1,6 +1,6 @@
 # 服務
 
-*工具 > 服務* 透過 systemd、OpenRC、runit 或 SysVinit 列出系統的服務並加以控制。
+*工具 > 外掛程式 > 服務* 透過 systemd、OpenRC、runit 或 SysVinit 列出系統的服務並加以控制。
 
 ![服務視窗：七個單元及其狀態，以及是否在開機時啟動](shots/services.svg)
 

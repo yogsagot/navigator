@@ -1,6 +1,6 @@
 # Usługi
 
-*Narzędzia > Usługi* wyświetla usługi systemu i steruje nimi przez systemd, OpenRC, runit lub SysVinit.
+*Narzędzia > Wtyczki > Usługi* wyświetla usługi systemu i steruje nimi przez systemd, OpenRC, runit lub SysVinit.
 
 ![Okno Usługi: siedem jednostek z ich stanem i informacją, czy uruchamiają się przy starcie systemu](shots/services.svg)
 

@@ -1,6 +1,6 @@
 # Llista de processos
 
-*Utilitats > Llista de processos* mostra els processos en execució.
+*Utilitats > Connectors > Llista de processos* mostra els processos en execució.
 
 ![La finestra Llista de processos: vuit processos amb el seu usuari, estat, ús de la CPU, memòria i ordre](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ com a root.
 
 ## Monitor del sistema
 
-*Utilitats > Monitor del sistema* mostra la càrrega de cada processador, la memòria i l'intercanvi en ús, i les
+*Utilitats > Connectors > Monitor del sistema* mostra la càrrega de cada processador, la memòria i l'intercanvi en ús, i les
 temperatures i velocitats de ventilador que l'ordinador informa.
 
 ![La finestra Monitor del sistema: una barra per a cada processador, la memòria i l'intercanvi, i dues temperatures](shots/system-monitor.svg)

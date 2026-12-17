@@ -1,6 +1,6 @@
 # Procesu saroksts
 
-*Reiki > Procesu saroksts* ruoda struoduojūšus procesus.
+*Reiki > Spraudni > Procesu saroksts* ruoda struoduojūšus procesus.
 
 ![Procesu saroksta lūgs: aseņi procesi ar lītuotuoju, stuovūkli, CPU daļu, atmiņu i komandu](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ kai root.
 
 ## Sistemys monitors
 
-*Reiki > Sistemys monitors* ruoda kotra procesora slūgu, lītuotū atmiņu i swap, i temperaturys
+*Reiki > Spraudni > Sistemys monitors* ruoda kotra procesora slūgu, lītuotū atmiņu i swap, i temperaturys
 i ventilatoru uotrumus, kurus dators pazinoj.
 
 ![Sistemys monitora lūgs: josla kotram procesoram, atmiņai i swap, i divys temperaturys](shots/system-monitor.svg)

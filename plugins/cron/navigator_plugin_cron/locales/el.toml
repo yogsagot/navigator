@@ -69,6 +69,14 @@ name = "Ελληνικά"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "Το {unit} ξεκίνησε"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "Το {unit} είναι μονάδα systemd: επεξεργαστείτε τη στο Εργαλεία > Υπηρεσίες (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "Το {unit} είναι μονάδα systemd: επεξεργαστείτε τη στο Εργαλεία > Πρόσθετα > Υπηρεσίες (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "Το {unit} δεν ήταν δυνατό να ξεκινήσει: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Ημερολόγιο: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Μόνο ο root και η ομάδα systemd-journal διαβάζουν όλο το ημερολόγιο του {unit}: ως εσείς, εμφανίζονται μόνο οι δικές σας γραμμές."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "Το {name} δεν απάντησε εγκαίρως"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Ημερολόγιο"

@@ -69,6 +69,14 @@ name = "繁體中文"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} 已啟動"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} 是 systemd 單元：請在 工具 > 服務 (F4) 中編輯"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} 是 systemd 單元：請在 工具 > 外掛程式 > 服務 (F4) 中編輯"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "無法啟動 {unit}：{reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "日誌：{unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "只有 root 和 systemd-journal 群組能讀取 {unit} 的全部日誌：以您的身分，只會顯示您自己的行。"
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} 未及時回應"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "日誌"

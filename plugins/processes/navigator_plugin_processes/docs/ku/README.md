@@ -1,6 +1,6 @@
 # Lîsteya proseyan
 
-*Amûr > Lîsteya proseyan* proseyên ku dixebitin nîşan dide.
+*Amûr > Pêvek > Lîsteya proseyan* proseyên ku dixebitin nîşan dide.
 
 ![Paceya Lîsteya proseyan: heşt prose bi bikarhêner, rewş, par ji CPU, bîr û fermana wan](shots/process-list.svg)
 
@@ -20,6 +20,6 @@ Tikandin li ser sernavê stûnekê li gorî wê rêz dike. Gava îşaret ji ber 
 
 ## Çavdêriya pergalê
 
-*Amûr > Çavdêriya pergalê* barê her prosesorê, bîra û swapa ku tê bikaranîn, û germahî û lezên fanan ên ku makîne radigihîne nîşan dide.
+*Amûr > Pêvek > Çavdêriya pergalê* barê her prosesorê, bîra û swapa ku tê bikaranîn, û germahî û lezên fanan ên ku makîne radigihîne nîşan dide.
 
 ![Paceya Çavdêriya pergalê: barek ji bo her prosesorê, bîr û swap, û du germahî](shots/system-monitor.svg)

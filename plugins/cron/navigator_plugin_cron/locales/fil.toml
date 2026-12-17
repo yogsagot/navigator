@@ -69,6 +69,14 @@ name = "Filipino"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "Sinimulan ang {unit}"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "Ang {unit} ay systemd unit: i-edit ito sa Mga Utility > Mga service (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "Ang {unit} ay systemd unit: i-edit ito sa Mga Utility > Mga plugin > Mga service (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "Hindi masimulan ang {unit}: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Ang root at ang grupong systemd-journal lang ang nakakabasa ng buong journal ng {unit}: bilang ikaw, ang sarili mong mga linya lang ang lumalabas."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "Hindi sumagot sa oras ang {name}"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Journal"

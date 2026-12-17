@@ -1,6 +1,6 @@
 # Folyamatlista
 
-Az *Eszközök > Folyamatlista* a futó folyamatokat mutatja.
+Az *Eszközök > Bővítmények > Folyamatlista* a futó folyamatokat mutatja.
 
 ![A Folyamatlista ablak: nyolc folyamat a felhasználójukkal, állapotukkal, CPU-részesedésükkel, memóriájukkal és parancsukkal](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ Navigator felajánlja, hogy rootként küldje el.
 
 ## Rendszerfigyelő
 
-Az *Eszközök > Rendszerfigyelő* mutatja az egyes processzorok terhelését, a használt memóriát és cserehelyet,
+Az *Eszközök > Bővítmények > Rendszerfigyelő* mutatja az egyes processzorok terhelését, a használt memóriát és cserehelyet,
 valamint a gép által jelentett hőmérsékleteket és ventilátor-fordulatszámokat.
 
 ![A Rendszerfigyelő ablak: egy sáv minden processzorhoz, a memóriához és a cserehelyhez, valamint két hőmérséklet](shots/system-monitor.svg)

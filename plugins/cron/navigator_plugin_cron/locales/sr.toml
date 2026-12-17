@@ -69,6 +69,14 @@ name = "Српски"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} је покренут"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} је јединица systemd-а: уредите је у Алатке > Услуге (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} је јединица systemd-а: уредите је у Алатке > Прикључци > Услуге (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} није могао да се покрене: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Дневник: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Цео дневник јединице {unit} читају само root и група systemd-journal: као ви, видите само своје редове."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} није одговорио на време"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Дневник"

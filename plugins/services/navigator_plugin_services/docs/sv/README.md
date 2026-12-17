@@ -1,6 +1,6 @@
 # Tjänster
 
-*Verktyg > Tjänster* listar systemets tjänster och styr dem, genom systemd, OpenRC, runit eller SysVinit.
+*Verktyg > Insticksprogram > Tjänster* listar systemets tjänster och styr dem, genom systemd, OpenRC, runit eller SysVinit.
 
 ![Fönstret Tjänster: sju enheter med sitt tillstånd och om de startar vid uppstart](shots/services.svg)
 

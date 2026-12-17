@@ -1,6 +1,6 @@
 # Xizmatlar
 
-*Yordamchi dasturlar > Xizmatlar* tizim xizmatlarini roʻyxatlaydi va ularni systemd, OpenRC, runit yoki SysVinit
+*Yordamchi dasturlar > Plaginlar > Xizmatlar* tizim xizmatlarini roʻyxatlaydi va ularni systemd, OpenRC, runit yoki SysVinit
 orqali boshqaradi.
 
 ![Xizmatlar oynasi: yetti birlik, ularning holati va yuklashda ishga tushishi](shots/services.svg)

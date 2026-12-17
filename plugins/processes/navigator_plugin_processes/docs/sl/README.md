@@ -1,6 +1,6 @@
 # Seznam procesov
 
-*Orodja > Seznam procesov* prikaže tekoče procese.
+*Orodja > Vtičniki > Seznam procesov* prikaže tekoče procese.
 
 ![Okno Seznam procesov: osem procesov z uporabnikom, stanjem, deležem CPE, pomnilnikom in ukazom](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ ga pošljete kot root.
 
 ## Nadzor sistema
 
-*Orodja > Nadzor sistema* prikaže obremenitev vsakega procesorja, uporabljeni pomnilnik in izmenjalni prostor ter
+*Orodja > Vtičniki > Nadzor sistema* prikaže obremenitev vsakega procesorja, uporabljeni pomnilnik in izmenjalni prostor ter
 temperature in hitrosti ventilatorjev, ki jih sporoča računalnik.
 
 ![Okno Nadzor sistema: stolpec za vsak procesor, pomnilnik in izmenjalni prostor ter dve temperaturi](shots/system-monitor.svg)

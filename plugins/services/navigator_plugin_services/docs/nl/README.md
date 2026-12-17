@@ -1,6 +1,6 @@
 # Services
 
-*Hulpmiddelen > Services* somt de services van het systeem op en bestuurt ze, via systemd, OpenRC, runit of
+*Hulpmiddelen > Plugins > Services* somt de services van het systeem op en bestuurt ze, via systemd, OpenRC, runit of
 SysVinit.
 
 ![Het venster Services: zeven units met hun toestand en of ze bij het opstarten starten](shots/services.svg)

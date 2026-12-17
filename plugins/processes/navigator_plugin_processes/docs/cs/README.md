@@ -1,6 +1,6 @@
 # Seznam procesů
 
-*Nástroje > Seznam procesů* zobrazí běžící procesy.
+*Nástroje > Zásuvné moduly > Seznam procesů* zobrazí běžící procesy.
 
 ![Okno Seznam procesů: osm procesů s jejich uživatelem, stavem, podílem CPU, pamětí a příkazem](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ odeslat jej jako root.
 
 ## Monitor systému
 
-*Nástroje > Monitor systému* zobrazí zatížení každého procesoru, použitou paměť a odkládací prostor (swap) a teploty
+*Nástroje > Zásuvné moduly > Monitor systému* zobrazí zatížení každého procesoru, použitou paměť a odkládací prostor (swap) a teploty
 a otáčky ventilátorů, které počítač hlásí.
 
 ![Okno Monitor systému: pruh pro každý procesor, paměť a swap a dvě teploty](shots/system-monitor.svg)

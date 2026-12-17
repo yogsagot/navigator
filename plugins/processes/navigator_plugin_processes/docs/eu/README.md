@@ -1,6 +1,6 @@
 # Prozesu-zerrenda
 
-*Tresnak > Prozesu-zerrenda* aukerak exekutatzen ari diren prozesuak erakusten ditu.
+*Tresnak > Osagarriak > Prozesu-zerrenda* aukerak exekutatzen ari diren prozesuak erakusten ditu.
 
 ![Prozesu-zerrenda leihoa: zortzi prozesu, haien erabiltzailea, egoera, CPU-partaidetza, memoria eta komandoa](shots/process-list.svg)
 
@@ -20,6 +20,6 @@ Zutabe baten izenburuan klik eginez, haren arabera ordenatzen da. Seinale bat ba
 
 ## Sistema-monitorea
 
-*Tresnak > Sistema-monitorea* aukerak prozesadore bakoitzaren karga, erabilitako memoria eta swap-a, eta makinak jakinarazten dituen tenperaturak eta haizagailuen abiadurak erakusten ditu.
+*Tresnak > Osagarriak > Sistema-monitorea* aukerak prozesadore bakoitzaren karga, erabilitako memoria eta swap-a, eta makinak jakinarazten dituen tenperaturak eta haizagailuen abiadurak erakusten ditu.
 
 ![Sistema-monitorea leihoa: prozesadore bakoitzeko barra bat, memoria eta swap-a, eta bi tenperatura](shots/system-monitor.svg)

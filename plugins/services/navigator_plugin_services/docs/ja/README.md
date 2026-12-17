@@ -1,6 +1,6 @@
 # サービス
 
-*ツール > サービス* は、システムのサービスを一覧し、systemd、OpenRC、runit、SysVinit を通じて制御します。
+*ツール > プラグイン > サービス* は、システムのサービスを一覧し、systemd、OpenRC、runit、SysVinit を通じて制御します。
 
 ![サービスウィンドウ: 7 つのユニットと、その状態、起動時に開始するかどうか](shots/services.svg)
 

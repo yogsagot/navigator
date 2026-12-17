@@ -1,6 +1,6 @@
 # Usluge
 
-*Alati > Usluge* navodi usluge sustava i upravlja njima, putem systemd, OpenRC, runit ili SysVinit.
+*Alati > Dodaci > Usluge* navodi usluge sustava i upravlja njima, putem systemd, OpenRC, runit ili SysVinit.
 
 ![Prozor Usluge: sedam jedinica s njihovim stanjem i pokreću li se pri podizanju sustava](shots/services.svg)
 

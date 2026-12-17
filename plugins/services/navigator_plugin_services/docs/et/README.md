@@ -1,6 +1,6 @@
 # Teenused
 
-*Tööriistad > Teenused* loetleb süsteemi teenused ja juhib neid systemd, OpenRC, runit või SysVinit kaudu.
+*Tööriistad > Pluginad > Teenused* loetleb süsteemi teenused ja juhib neid systemd, OpenRC, runit või SysVinit kaudu.
 
 ![Aken Teenused: seitse üksust koos oleku ja sellega, kas need käivituvad algkäivitusel](shots/services.svg)
 

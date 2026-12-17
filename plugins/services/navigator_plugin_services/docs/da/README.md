@@ -1,6 +1,6 @@
 # Tjenester
 
-*Værktøjer > Tjenester* viser systemets tjenester og styrer dem gennem systemd, OpenRC, runit eller SysVinit.
+*Værktøjer > Plugins > Tjenester* viser systemets tjenester og styrer dem gennem systemd, OpenRC, runit eller SysVinit.
 
 ![Vinduet Tjenester: syv enheder med deres tilstand og om de starter ved opstart](shots/services.svg)
 

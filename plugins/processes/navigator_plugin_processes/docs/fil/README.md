@@ -1,6 +1,6 @@
 # Process list
 
-Ipinapakita ng *Mga utility > Process list* ang mga tumatakbong proseso.
+Ipinapakita ng *Mga Utility > Mga plugin > Process list* ang mga tumatakbong proseso.
 
 ![Ang window ng Process list: walong proseso kasama ang user, estado, bahagi ng CPU, memory at utos nila](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ ito bilang root.
 
 ## System monitor
 
-Ipinapakita ng *Mga utility > System monitor* ang load ng bawat processor, ang memory at swap na ginagamit, at ang mga temperatura
+Ipinapakita ng *Mga Utility > Mga plugin > System monitor* ang load ng bawat processor, ang memory at swap na ginagamit, at ang mga temperatura
 at bilis ng fan na iniuulat ng makina.
 
 ![Ang window ng System monitor: isang bar para sa bawat processor, memory at swap, at dalawang temperatura](shots/system-monitor.svg)

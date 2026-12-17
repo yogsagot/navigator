@@ -1,6 +1,6 @@
 # Prozessliste
 
-*Extras > Prozessliste* zeigt die laufenden Prozesse.
+*Extras > Plugins > Prozessliste* zeigt die laufenden Prozesse.
 
 ![Das Fenster Prozessliste: acht Prozesse mit ihrem Benutzer, Zustand, CPU-Anteil, Speicher und Befehl](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ angeboten, es als root zu senden.
 
 ## Systemmonitor
 
-*Extras > Systemmonitor* zeigt die Last jedes Prozessors, den belegten Speicher und Auslagerungsspeicher sowie die
+*Extras > Plugins > Systemmonitor* zeigt die Last jedes Prozessors, den belegten Speicher und Auslagerungsspeicher sowie die
 Temperaturen und Lüfterdrehzahlen, die der Rechner meldet.
 
 ![Das Fenster Systemmonitor: ein Balken für jeden Prozessor, Speicher und Auslagerungsspeicher, und zwei Temperaturen](shots/system-monitor.svg)

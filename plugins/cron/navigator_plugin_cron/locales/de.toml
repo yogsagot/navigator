@@ -69,6 +69,14 @@ name = "Deutsch"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} gestartet"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} ist eine systemd-Unit: bearbeiten Sie sie unter Extras > Dienste (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} ist eine systemd-Unit: bearbeiten Sie sie unter Extras > Plugins > Dienste (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} konnte nicht gestartet werden: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Nur root und die Gruppe systemd-journal lesen das ganze Journal von {unit}: als Sie erscheinen nur Ihre eigenen Zeilen."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} hat nicht rechtzeitig geantwortet"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Journal"

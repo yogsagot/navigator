@@ -1,6 +1,6 @@
 # Huduma
 
-*Vifaa > Huduma* huorodhesha huduma za mfumo na kuzidhibiti, kupitia systemd, OpenRC, runit au SysVinit.
+*Vifaa > Programu-jalizi > Huduma* huorodhesha huduma za mfumo na kuzidhibiti, kupitia systemd, OpenRC, runit au SysVinit.
 
 ![Dirisha la Huduma: vitengo saba pamoja na hali yake na kama huanza wakati wa kuwasha](shots/services.svg)
 

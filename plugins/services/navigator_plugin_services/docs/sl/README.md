@@ -1,6 +1,6 @@
 # Storitve
 
-*Orodja > Storitve* našteje storitve sistema in jih upravlja prek systemd, OpenRC, runit ali SysVinit.
+*Orodja > Vtičniki > Storitve* našteje storitve sistema in jih upravlja prek systemd, OpenRC, runit ali SysVinit.
 
 ![Okno Storitve: sedem enot z njihovim stanjem in podatkom, ali se zaženejo ob zagonu](shots/services.svg)
 

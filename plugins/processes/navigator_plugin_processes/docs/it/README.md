@@ -1,6 +1,6 @@
 # Elenco dei processi
 
-*Utilità > Elenco processi* mostra i processi in esecuzione.
+*Utilità > Plugin > Elenco processi* mostra i processi in esecuzione.
 
 ![La finestra Elenco processi: otto processi con il loro utente, stato, quota di CPU, memoria e comando](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ ti viene offerto di inviarlo come root.
 
 ## Monitor di sistema
 
-*Utilità > Monitor di sistema* mostra il carico su ciascun processore, la memoria e lo swap in uso, e le
+*Utilità > Plugin > Monitor di sistema* mostra il carico su ciascun processore, la memoria e lo swap in uso, e le
 temperature e le velocità delle ventole che la macchina riporta.
 
 ![La finestra Monitor di sistema: una barra per ogni processore, memoria e swap, e due temperature](shots/system-monitor.svg)

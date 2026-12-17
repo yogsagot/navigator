@@ -69,6 +69,14 @@ name = "Кыргызча"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} иштетилди"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} - systemd бирдиги: аны Утилиталар > Кызматтар (F4) ичинде түзөтүңүз"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} - systemd бирдиги: аны Утилиталар > Плагиндер > Кызматтар (F4) ичинде түзөтүңүз"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} иштетилген жок: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} журналын толук root жана systemd-journal тобу гана окуйт: сиз катары өз саптарыңыз гана көрүнөт."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} убагында жооп берген жок"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Журнал"

@@ -1,6 +1,6 @@
 # Lista de procesos
 
-*Utilidades > Lista de procesos* muestra los procesos en ejecución.
+*Utilidades > Complementos > Lista de procesos* muestra los procesos en ejecución.
 
 ![La ventana Lista de procesos: ocho procesos con su usuario, estado, parte de CPU, memoria y comando](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ enviarla como root.
 
 ## Monitor del sistema
 
-*Utilidades > Monitor del sistema* muestra la carga de cada procesador, la memoria y el espacio de intercambio en
+*Utilidades > Complementos > Monitor del sistema* muestra la carga de cada procesador, la memoria y el espacio de intercambio en
 uso, y las temperaturas y velocidades de los ventiladores que informa la máquina.
 
 ![La ventana Monitor del sistema: una barra para cada procesador, la memoria y el intercambio, y dos temperaturas](shots/system-monitor.svg)

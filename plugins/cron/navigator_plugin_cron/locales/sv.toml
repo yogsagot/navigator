@@ -69,6 +69,14 @@ name = "Svenska"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} startad"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} är en systemd-enhet: redigera den i Verktyg > Tjänster (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} är en systemd-enhet: redigera den i Verktyg > Insticksprogram > Tjänster (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} kunde inte startas: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Bara root och gruppen systemd-journal läser hela journalen för {unit}: som du visas bara dina egna rader."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} svarade inte i tid"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Journal"

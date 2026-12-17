@@ -1,6 +1,6 @@
 # Jarayonlar roʻyxati
 
-*Yordamchi dasturlar > Jarayonlar roʻyxati* ishlayotgan jarayonlarni koʻrsatadi.
+*Yordamchi dasturlar > Plaginlar > Jarayonlar roʻyxati* ishlayotgan jarayonlarni koʻrsatadi.
 
 ![Jarayonlar roʻyxati oynasi: sakkizta jarayon, ularning foydalanuvchisi, holati, protsessor ulushi, xotirasi va buyrugʻi bilan](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ sifatida yuborish taklif qilinadi.
 
 ## Tizim monitori
 
-*Yordamchi dasturlar > Tizim monitori* har bir protsessorning yuklanishini, ishlatilayotgan xotira va swapni hamda
+*Yordamchi dasturlar > Plaginlar > Tizim monitori* har bir protsessorning yuklanishini, ishlatilayotgan xotira va swapni hamda
 mashina xabar qiladigan harorat va ventilyator tezliklarini koʻrsatadi.
 
 ![Tizim monitori oynasi: har bir protsessor, xotira va swap uchun chiziq va ikkita harorat](shots/system-monitor.svg)

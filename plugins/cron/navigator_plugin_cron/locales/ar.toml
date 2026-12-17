@@ -69,6 +69,14 @@ name = "العربية"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "بدأ {unit}"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} وحدة systemd: حرّرها في أدوات > الخدمات (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} وحدة systemd: حرّرها في أدوات > الإضافات > الخدمات (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "تعذر بدء {unit}: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "السجل: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "لا يقرأ سجل {unit} كله إلا root ومجموعة systemd-journal: باسمك تظهر أسطرك وحدها."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "لم يستجب {name} في الوقت المناسب"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "سجل"

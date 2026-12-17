@@ -1,6 +1,6 @@
 # Proceslijst
 
-*Hulpmiddelen > Proceslijst* toont de lopende processen.
+*Hulpmiddelen > Plugins > Proceslijst* toont de lopende processen.
 
 ![Het venster Proceslijst: acht processen met hun gebruiker, toestand, CPU-aandeel, geheugen en opdracht](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ u aangeboden het als root te sturen.
 
 ## Systeemmonitor
 
-*Hulpmiddelen > Systeemmonitor* toont de belasting van elke processor, het geheugen en de swap die in gebruik
+*Hulpmiddelen > Plugins > Systeemmonitor* toont de belasting van elke processor, het geheugen en de swap die in gebruik
 zijn, en de temperaturen en ventilatorsnelheden die de machine meldt.
 
 ![Het venster Systeemmonitor: een balk voor elke processor, geheugen en swap, en twee temperaturen](shots/system-monitor.svg)

@@ -1,6 +1,6 @@
 # Perkhidmatan
 
-*Utiliti > Perkhidmatan* menyenaraikan perkhidmatan sistem dan mengawalnya, melalui systemd, OpenRC, runit atau SysVinit.
+*Utiliti > Pemalam > Perkhidmatan* menyenaraikan perkhidmatan sistem dan mengawalnya, melalui systemd, OpenRC, runit atau SysVinit.
 
 ![Tetingkap Perkhidmatan: tujuh unit dengan keadaannya dan sama ada ia bermula semasa boot](shots/services.svg)
 

@@ -1,6 +1,6 @@
 # Prosessliste
 
-*Verktøy > Prosessliste* viser prosessene som kjører.
+*Verktøy > Utvidelser > Prosessliste* viser prosessene som kjører.
 
 ![Vinduet Prosessliste: åtte prosesser med bruker, tilstand, CPU-andel, minne og kommando](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ tilbud om å sende det som root.
 
 ## Systemmonitor
 
-*Verktøy > Systemmonitor* viser belastningen på hver prosessor, minnet og vekselminnet som er i bruk, og
+*Verktøy > Utvidelser > Systemmonitor* viser belastningen på hver prosessor, minnet og vekselminnet som er i bruk, og
 temperaturene og viftehastighetene maskinen melder.
 
 ![Vinduet Systemmonitor: en søyle for hver prosessor, minne og vekselminne, og to temperaturer](shots/system-monitor.svg)

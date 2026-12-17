@@ -69,6 +69,14 @@ name = "Azərbaycan dili"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} başladıldı"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} systemd vahididir: onu Utilitlər > Xidmətlər (F4) bölməsində redaktə edin"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} systemd vahididir: onu Utilitlər > Plaginlər > Xidmətlər (F4) bölməsində redaktə edin"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} başladıla bilmədi: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Jurnal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}-in bütün jurnalını yalnız root və systemd-journal qrupu oxuyur: sizin adınızdan yalnız öz sətirləriniz görünür."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} vaxtında cavab vermədi"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Jurnal"

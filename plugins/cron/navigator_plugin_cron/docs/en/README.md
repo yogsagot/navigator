@@ -34,4 +34,4 @@ its schedule is dimmed. `Ctrl+R` reads everything again.
 nothing changes: fix the line and save again.
 
 The system's crontabs open as they are; saving them needs root, which the editor offers (*As root*). A timer is a
-systemd unit: edit it in `Utilities > Services` (`F4`).
+systemd unit: edit it in `Utilities > Plugins > Services` (`F4`).

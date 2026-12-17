@@ -4,7 +4,7 @@ A plugin (``plugin.toml``'s entry is :class:`CronPlugin`).  Utilities > *Cron
 jobs and timers* lists the user's crontab, ``/etc/crontab`` and
 ``/etc/cron.d``, and systemd's timers (the system's and the user's), the next
 to run first (:mod:`.sources`, :mod:`.crontab`), in a window laid out as
-Utilities > Services (:mod:`.cron_window`).  The user's crontab is edited in
+Utilities > Plugins > Services (:mod:`.cron_window`).  The user's crontab is edited in
 Navigator's editor and installed with ``crontab`` when it is saved; a timer's
 service can be started now and its journal followed.
 """

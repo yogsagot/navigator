@@ -1,6 +1,6 @@
 # Prosesler sanawy
 
-*Gurallar > Prosesler sanawy* işleýän prosesleri görkezýär.
+*Gurallar > Plaginler > Prosesler sanawy* işleýän prosesleri görkezýär.
 
 ![Prosesler sanawy penjiresi: sekiz proses, olaryň ulanyjysy, ýagdaýy, CPU paýy, ýady we buýrugy](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ iberjekdigiňiz teklip edilýär.
 
 ## Ulgam monitory
 
-*Gurallar > Ulgam monitory* her prosessoryň ýüküni, ulanylýan ýady we swap-y, şeýle hem maşynyň habar berýän temperaturalaryny we
+*Gurallar > Plaginler > Ulgam monitory* her prosessoryň ýüküni, ulanylýan ýady we swap-y, şeýle hem maşynyň habar berýän temperaturalaryny we
 wentilýator tizliklerini görkezýär.
 
 ![Ulgam monitory penjiresi: her prosessor üçin zolak, ýat we swap, we iki temperatura](shots/system-monitor.svg)

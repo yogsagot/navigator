@@ -69,6 +69,14 @@ name = "Български"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} е стартиран"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} е модул на systemd: редактирайте го в Инструменти > Услуги (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} е модул на systemd: редактирайте го в Инструменти > Плъгини > Услуги (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} не можа да се стартира: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Само root и групата systemd-journal четат целия журнал на {unit}: като вас се виждат само вашите редове."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} не отговори навреме"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Журнал"

@@ -69,6 +69,14 @@ name = "Suomi"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} käynnistetty"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} on systemd-yksikkö: muokkaa sitä kohdassa Työkalut > Palvelut (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} on systemd-yksikkö: muokkaa sitä kohdassa Työkalut > Laajennukset > Palvelut (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "Yksikköä {unit} ei voitu käynnistää: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Loki: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Vain root ja systemd-journal-ryhmä lukevat yksikön {unit} koko lokin: sinuna näkyvät vain omat rivisi."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} ei vastannut ajoissa"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Loki"

@@ -1,6 +1,6 @@
 # Dienste
 
-*Extras > Dienste* listet die Dienste des Systems auf und steuert sie, über systemd, OpenRC, runit oder SysVinit.
+*Extras > Plugins > Dienste* listet die Dienste des Systems auf und steuert sie, über systemd, OpenRC, runit oder SysVinit.
 
 ![Das Fenster Dienste: sieben Units mit ihrem Zustand und ob sie beim Booten starten](shots/services.svg)
 

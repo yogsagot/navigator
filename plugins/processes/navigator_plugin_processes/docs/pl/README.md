@@ -1,6 +1,6 @@
 # Lista procesów
 
-*Narzędzia > Lista procesów* pokazuje działające procesy.
+*Narzędzia > Wtyczki > Lista procesów* pokazuje działające procesy.
 
 ![Okno Lista procesów: osiem procesów z użytkownikiem, stanem, udziałem w CPU, pamięcią i poleceniem](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ Navigator proponuje wysłanie go jako root.
 
 ## Monitor systemu
 
-*Narzędzia > Monitor systemu* pokazuje obciążenie każdego procesora, używaną pamięć i przestrzeń wymiany oraz
+*Narzędzia > Wtyczki > Monitor systemu* pokazuje obciążenie każdego procesora, używaną pamięć i przestrzeń wymiany oraz
 temperatury i prędkości wentylatorów zgłaszane przez komputer.
 
 ![Okno Monitor systemu: pasek dla każdego procesora, pamięci i przestrzeni wymiany oraz dwie temperatury](shots/system-monitor.svg)

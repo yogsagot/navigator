@@ -1,6 +1,6 @@
 # Szolgáltatások
 
-Az *Eszközök > Szolgáltatások* felsorolja a rendszer szolgáltatásait, és vezérli őket a systemd, az OpenRC, a runit
+Az *Eszközök > Bővítmények > Szolgáltatások* felsorolja a rendszer szolgáltatásait, és vezérli őket a systemd, az OpenRC, a runit
 vagy a SysVinit segítségével.
 
 ![A Szolgáltatások ablak: hét egység az állapotukkal, és hogy elindulnak-e rendszerindításkor](shots/services.svg)

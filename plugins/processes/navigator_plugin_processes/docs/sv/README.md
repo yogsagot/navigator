@@ -1,6 +1,6 @@
 # Processlista
 
-*Verktyg > Processlista* visar de processer som körs.
+*Verktyg > Insticksprogram > Processlista* visar de processer som körs.
 
 ![Fönstret Processlista: åtta processer med deras användare, tillstånd, CPU-andel, minne och kommando](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ den som root.
 
 ## Systemmonitor
 
-*Verktyg > Systemmonitor* visar belastningen på varje processor, minnet och växlingsutrymmet som används, och de
+*Verktyg > Insticksprogram > Systemmonitor* visar belastningen på varje processor, minnet och växlingsutrymmet som används, och de
 temperaturer och fläkthastigheter som datorn rapporterar.
 
 ![Fönstret Systemmonitor: en stapel för varje processor, minne och växlingsutrymme, och två temperaturer](shots/system-monitor.svg)

@@ -1,6 +1,6 @@
 # Danh sách tiến trình
 
-*Tiện ích > Danh sách tiến trình* hiển thị các tiến trình đang chạy.
+*Tiện ích > Các plugin > Danh sách tiến trình* hiển thị các tiến trình đang chạy.
 
 ![Cửa sổ Danh sách tiến trình: tám tiến trình cùng người dùng, trạng thái, tỷ lệ CPU, bộ nhớ và lệnh của chúng](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ nghị gửi nó với quyền root.
 
 ## Giám sát hệ thống
 
-*Tiện ích > Giám sát hệ thống* hiển thị tải trên từng bộ xử lý, bộ nhớ và swap đang dùng, cùng nhiệt độ và tốc độ
+*Tiện ích > Các plugin > Giám sát hệ thống* hiển thị tải trên từng bộ xử lý, bộ nhớ và swap đang dùng, cùng nhiệt độ và tốc độ
 quạt mà máy báo cáo.
 
 ![Cửa sổ Giám sát hệ thống: một thanh cho mỗi bộ xử lý, bộ nhớ và swap, cùng hai nhiệt độ](shots/system-monitor.svg)

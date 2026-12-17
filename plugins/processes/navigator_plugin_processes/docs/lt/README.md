@@ -1,6 +1,6 @@
 # Procesų sąrašas
 
-*Įrankiai > Procesų sąrašas* rodo veikiančius procesus.
+*Įrankiai > Papildiniai > Procesų sąrašas* rodo veikiančius procesus.
 
 ![Langas Procesų sąrašas: aštuoni procesai su naudotoju, būsena, procesoriaus dalimi, atmintimi ir komanda](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ išsiųsti kaip root.
 
 ## Sistemos monitorius
 
-*Įrankiai > Sistemos monitorius* rodo kiekvieno procesoriaus apkrovą, naudojamą atmintį ir sukeitimo sritį
+*Įrankiai > Papildiniai > Sistemos monitorius* rodo kiekvieno procesoriaus apkrovą, naudojamą atmintį ir sukeitimo sritį
 (swap), taip pat temperatūras ir ventiliatorių greičius, apie kuriuos praneša kompiuteris.
 
 ![Langas Sistemos monitorius: juosta kiekvienam procesoriui, atmintis ir swap bei dvi temperatūros](shots/system-monitor.svg)

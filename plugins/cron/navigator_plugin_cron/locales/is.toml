@@ -69,6 +69,14 @@ name = "Íslenska"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} ræst"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} er systemd-eining: breyttu henni í Tól > Þjónustur (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} er systemd-eining: breyttu henni í Tól > Viðbætur > Þjónustur (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "Ekki tókst að ræsa {unit}: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Dagbók: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Aðeins root og hópurinn systemd-journal lesa alla dagbók {unit}: sem þú birtast aðeins þínar eigin línur."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} svaraði ekki í tæka tíð"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Dagbók"

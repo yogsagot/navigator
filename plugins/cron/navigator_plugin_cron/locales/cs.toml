@@ -69,6 +69,14 @@ name = "Čeština"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} spuštěn"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} je jednotka systemd: upravte ji v Nástroje > Služby (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} je jednotka systemd: upravte ji v Nástroje > Zásuvné moduly > Služby (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} nelze spustit: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Žurnál: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Celý žurnál jednotky {unit} čte jen root a skupina systemd-journal: pod vámi se zobrazí jen vaše řádky."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} neodpověděl včas"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Žurnál"

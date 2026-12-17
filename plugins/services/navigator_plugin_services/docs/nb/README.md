@@ -1,6 +1,6 @@
 # Tjenester
 
-*Verktøy > Tjenester* lister systemets tjenester og styrer dem, gjennom systemd, OpenRC, runit eller SysVinit.
+*Verktøy > Utvidelser > Tjenester* lister systemets tjenester og styrer dem, gjennom systemd, OpenRC, runit eller SysVinit.
 
 ![Vinduet Tjenester: sju enheter med tilstand og om de starter ved oppstart](shots/services.svg)
 

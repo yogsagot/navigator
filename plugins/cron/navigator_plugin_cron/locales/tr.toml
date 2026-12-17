@@ -69,6 +69,14 @@ name = "Türkçe"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} başlatıldı"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} bir systemd birimi: Araçlar > Hizmetler'de (F4) düzenleyin"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} bir systemd birimi: Araçlar > Eklentiler > Hizmetler'de (F4) düzenleyin"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} başlatılamadı: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Günlük: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} günlüğünün tamamını yalnızca root ve systemd-journal grubu okuyabilir: sizin olarak yalnızca kendi satırlarınız görünür."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} zamanında yanıt vermedi"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Günlük"

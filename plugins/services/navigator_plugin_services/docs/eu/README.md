@@ -1,6 +1,6 @@
 # Zerbitzuak
 
-*Tresnak > Zerbitzuak* aukerak sistemaren zerbitzuak zerrendatzen ditu eta kontrolatzen ditu, systemd, OpenRC, runit edo SysVinit bidez.
+*Tresnak > Osagarriak > Zerbitzuak* aukerak sistemaren zerbitzuak zerrendatzen ditu eta kontrolatzen ditu, systemd, OpenRC, runit edo SysVinit bidez.
 
 ![Zerbitzuak leihoa: zazpi unitate, haien egoera eta abioan hasten diren ala ez](shots/services.svg)
 

@@ -1,6 +1,6 @@
 # Procesu saraksts
 
-*Rīki > Procesu saraksts* parāda darbojošos procesus.
+*Rīki > Spraudņi > Procesu saraksts* parāda darbojošos procesus.
 
 ![Procesu saraksta logs: astoņi procesi ar to lietotāju, stāvokli, CPU daļu, atmiņu un komandu](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ kā root.
 
 ## Sistēmas monitors
 
-*Rīki > Sistēmas monitors* parāda katra procesora slodzi, izmantoto atmiņu un mijvietu, kā arī temperatūras un
+*Rīki > Spraudņi > Sistēmas monitors* parāda katra procesora slodzi, izmantoto atmiņu un mijvietu, kā arī temperatūras un
 ventilatoru ātrumus, ko ziņo dators.
 
 ![Sistēmas monitora logs: josla katram procesoram, atmiņai un mijvietai, un divas temperatūras](shots/system-monitor.svg)

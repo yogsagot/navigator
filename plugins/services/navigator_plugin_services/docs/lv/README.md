@@ -1,6 +1,6 @@
 # Pakalpojumi
 
-*Rīki > Pakalpojumi* parāda sistēmas pakalpojumus un tos vada ar systemd, OpenRC, runit vai SysVinit palīdzību.
+*Rīki > Spraudņi > Pakalpojumi* parāda sistēmas pakalpojumus un tos vada ar systemd, OpenRC, runit vai SysVinit palīdzību.
 
 ![Pakalpojumu logs: septiņas vienības ar to stāvokli un to, vai tās startē, sāknējot sistēmu](shots/services.svg)
 

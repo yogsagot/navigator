@@ -69,6 +69,14 @@ name = "नेपाली"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} सुरु भयो"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} systemd युनिट हो: यसलाई उपकरणहरू > सेवाहरू (F4) मा सम्पादन गर्नुहोस्"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} systemd युनिट हो: यसलाई उपकरणहरू > प्लगइनहरू > सेवाहरू (F4) मा सम्पादन गर्नुहोस्"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} सुरु गर्न सकिएन: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "जर्नल: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} को पूरै जर्नल root र systemd-journal समूहले मात्र पढ्न सक्छन्: तपाईंको रूपमा, तपाईंका आफ्नै पङ्क्तिहरू मात्र देखिन्छन्।"
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} ले समयमै जवाफ दिएन"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "जर्नल"

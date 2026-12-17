@@ -69,6 +69,14 @@ name = "Монгол"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} эхэллээ"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} нь systemd нэгж: Хэрэгсэл > Үйлчилгээ (F4) хэсэгт засна уу"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} нь systemd нэгж: Хэрэгсэл > Плагинууд > Үйлчилгээ (F4) хэсэгт засна уу"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit}-г эхлүүлж чадсангүй: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}-ийн журналыг бүхэлд нь зөвхөн root болон systemd-journal бүлэг уншина: таны хувьд зөвхөн өөрийн тань мөрүүд харагдана."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} цагтаа хариу өгсөнгүй"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Журнал"

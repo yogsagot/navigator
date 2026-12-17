@@ -1,6 +1,6 @@
 # Xizmet
 
-*Amûr > Xizmet* xizmetên pergalê lîste dike û wan birêve dibe, bi systemd, OpenRC, runit an SysVinit.
+*Amûr > Pêvek > Xizmet* xizmetên pergalê lîste dike û wan birêve dibe, bi systemd, OpenRC, runit an SysVinit.
 
 ![Paceya Xizmet: heft yekeyên bi rewşa xwe û ka di bootê de dest pê dikin](shots/services.svg)
 

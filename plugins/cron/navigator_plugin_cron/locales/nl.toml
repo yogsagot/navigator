@@ -69,6 +69,14 @@ name = "Nederlands"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} gestart"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} is een systemd-unit: bewerk hem in Hulpmiddelen > Services (F4)"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} is een systemd-unit: bewerk hem in Hulpmiddelen > Plugins > Services (F4)"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} kon niet worden gestart: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "Journaal: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Alleen root en de groep systemd-journal lezen het hele journaal van {unit}: als uzelf ziet u alleen uw eigen regels."
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} antwoordde niet op tijd"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "Journaal"

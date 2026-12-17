@@ -1,6 +1,6 @@
 # Paslaugos
 
-*Įrankiai > Paslaugos* išvardija sistemos paslaugas ir jas valdo per systemd, OpenRC, runit ar SysVinit.
+*Įrankiai > Papildiniai > Paslaugos* išvardija sistemos paslaugas ir jas valdo per systemd, OpenRC, runit ar SysVinit.
 
 ![Langas Paslaugos: septyni vienetai su jų būsena ir ar jie paleidžiami įkrovos metu](shots/services.svg)
 

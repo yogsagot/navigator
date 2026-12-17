@@ -1,6 +1,6 @@
 # Popis procesa
 
-*Alati > Popis procesa* prikazuje pokrenute procese.
+*Alati > Dodaci > Popis procesa* prikazuje pokrenute procese.
 
 ![Prozor Popis procesa: osam procesa s korisnikom, stanjem, udjelom procesora, memorijom i naredbom](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ pošaljete kao root.
 
 ## Nadzor sustava
 
-*Alati > Nadzor sustava* prikazuje opterećenje svakog procesora, upotrijebljenu memoriju i swap, te temperature i
+*Alati > Dodaci > Nadzor sustava* prikazuje opterećenje svakog procesora, upotrijebljenu memoriju i swap, te temperature i
 brzine ventilatora koje stroj javlja.
 
 ![Prozor Nadzor sustava: traka za svaki procesor, memoriju i swap, te dvije temperature](shots/system-monitor.svg)

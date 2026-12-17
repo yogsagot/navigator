@@ -1,6 +1,6 @@
 # Služby
 
-*Nástroje > Služby* vypíše služby systému a ovládá je, prostřednictvím systemd, OpenRC, runit nebo SysVinit.
+*Nástroje > Zásuvné moduly > Služby* vypíše služby systému a ovládá je, prostřednictvím systemd, OpenRC, runit nebo SysVinit.
 
 ![Okno Služby: sedm jednotek s jejich stavem a tím, zda se spouštějí při startu systému](shots/services.svg)
 

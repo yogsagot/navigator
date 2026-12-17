@@ -1,6 +1,6 @@
 # Protsesside loend
 
-*Tööriistad > Protsesside loend* näitab töötavaid protsesse.
+*Tööriistad > Pluginad > Protsesside loend* näitab töötavaid protsesse.
 
 ![Akna Protsesside loend: kaheksa protsessi koos kasutaja, oleku, protsessori osa, mälu ja käsuga](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ selle saatmist rootina.
 
 ## Süsteemimonitor
 
-*Tööriistad > Süsteemimonitor* näitab iga protsessori koormust, kasutatavat mälu ja swapi ning temperatuure ja
+*Tööriistad > Pluginad > Süsteemimonitor* näitab iga protsessori koormust, kasutatavat mälu ja swapi ning temperatuure ja
 ventilaatorite kiirusi, mida masin teatab.
 
 ![Aken Süsteemimonitor: tulp iga protsessori, mälu ja swapi kohta ning kaks temperatuuri](shots/system-monitor.svg)

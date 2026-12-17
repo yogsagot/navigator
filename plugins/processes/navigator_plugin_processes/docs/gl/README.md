@@ -1,6 +1,6 @@
 # Lista de procesos
 
-*Utilidades > Lista de procesos* mostra os procesos en execución.
+*Utilidades > Complementos > Lista de procesos* mostra os procesos en execución.
 
 ![A xanela Lista de procesos: oito procesos co seu usuario, estado, uso da CPU, memoria e orde](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ como root.
 
 ## Monitor do sistema
 
-*Utilidades > Monitor do sistema* mostra a carga de cada procesador, a memoria e o swap en uso, e as temperaturas
+*Utilidades > Complementos > Monitor do sistema* mostra a carga de cada procesador, a memoria e o swap en uso, e as temperaturas
 e as velocidades dos ventiladores que informa a máquina.
 
 ![A xanela Monitor do sistema: unha barra por procesador, a memoria e o swap, e dúas temperaturas](shots/system-monitor.svg)

@@ -1,6 +1,6 @@
 # Pakolpuojumi
 
-*Reiki > Pakolpuojumi* ruoda sistemys pakolpuojumus i vodoj tūs ar systemd, OpenRC, runit voi SysVinit paleigu.
+*Reiki > Spraudni > Pakolpuojumi* ruoda sistemys pakolpuojumus i vodoj tūs ar systemd, OpenRC, runit voi SysVinit paleigu.
 
 ![Pakolpuojumu lūgs: septeņys vīneibys ar juo stuovūkli i tū, voi tuos suokās sistemys palaišonā](shots/services.svg)
 

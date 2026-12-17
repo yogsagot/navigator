@@ -1,6 +1,6 @@
 # Hizmetler
 
-*Araçlar > Hizmetler* sistemin hizmetlerini listeler ve onları systemd, OpenRC, runit ya da SysVinit üzerinden
+*Araçlar > Eklentiler > Hizmetler* sistemin hizmetlerini listeler ve onları systemd, OpenRC, runit ya da SysVinit üzerinden
 denetler.
 
 ![Hizmetler penceresi: durumlarıyla ve açılışta başlayıp başlamadıklarıyla yedi birim](shots/services.svg)

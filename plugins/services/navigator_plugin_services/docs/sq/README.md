@@ -1,6 +1,6 @@
 # Shërbimet
 
-*Mjetet > Shërbimet* liston shërbimet e sistemit dhe i kontrollon, përmes systemd, OpenRC, runit ose SysVinit.
+*Mjetet > Shtojcat > Shërbimet* liston shërbimet e sistemit dhe i kontrollon, përmes systemd, OpenRC, runit ose SysVinit.
 
 ![Dritarja Shërbimet: shtatë njësi me gjendjen e tyre dhe nëse nisen gjatë ndezjes](shots/services.svg)
 

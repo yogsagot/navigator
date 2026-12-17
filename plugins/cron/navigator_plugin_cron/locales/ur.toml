@@ -69,6 +69,14 @@ name = "اردو"
 # navigator_plugin_cron/cron_window/cron_window.py:172
 "{unit} started" = "{unit} شروع ہو گیا"
 # navigator_plugin_cron/cron_window/cron_window.py:126
-"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} ایک systemd یونٹ ہے: اس میں یوٹیلٹیز > سروسز (F4) میں ترمیم کریں"
+"{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)" = "{unit} ایک systemd یونٹ ہے: اس میں یوٹیلٹیز > پلگ انز > سروسز (F4) میں ترمیم کریں"
 # navigator_plugin_cron/cron_window/cron_window.py:167
 "{unit} could not be started: {reason}" = "{unit} شروع نہیں ہو سکا: {reason}"
+# navigator_plugin_cron/timers.py:203
+"Journal: {unit}" = "جرنل: {unit}"
+# navigator_plugin_cron/timers.py:270
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} کا پورا جرنل صرف root اور systemd-journal گروپ پڑھ سکتے ہیں: آپ کے طور پر صرف آپ کی اپنی سطریں دکھائی دیتی ہیں۔"
+# navigator_plugin_cron/timers.py:68
+"{name} did not answer in time" = "{name} نے وقت پر جواب نہیں دیا"
+# navigator_plugin_cron/timers.py:272, navigator_plugin_cron/timers.py:308
+"Journal" = "جرنل"

@@ -7,7 +7,7 @@ when the window opens, on Ctrl+R and after the user's crontab is written.
   private file first (``crontab -l``), and saving it there runs ``crontab
   FILE`` -- what cron says of a bad line is shown, the editor left open to fix
   it; a system file opens as it is (the editor's own *As root* saves it); a
-  timer is a systemd unit, edited in Utilities > Services.
+  timer is a systemd unit, edited in Utilities > Plugins > Services.
 * **Ins** adds a job: the user's crontab, with a line saying how one is written.
 * **F3** follows a timer's service's journal in the viewer (:mod:`navigator_plugin_cron.timers`).
 * **F5** starts a timer's service now; a cron job's command is put on the
@@ -123,7 +123,7 @@ class CronWindow(Window):
         if row is None or row.kind == "crontab":
             await self._open_user_crontab()
         elif row.is_timer:
-            await self._say(tr("{unit} is a systemd unit: edit it in Utilities > Services (F4)").format(unit=row.source))
+            await self._say(tr("{unit} is a systemd unit: edit it in Utilities > Plugins > Services (F4)").format(unit=row.source))
         else:
             await open_editor(self.parent, Path(row.source))
 

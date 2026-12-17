@@ -1,6 +1,6 @@
 # Proses siyahısı
 
-*Utilitlər > Proses siyahısı* işləyən prosesləri göstərir.
+*Utilitlər > Plaginlər > Proses siyahısı* işləyən prosesləri göstərir.
 
 ![Proses siyahısı pəncərəsi: səkkiz proses, onların istifadəçisi, vəziyyəti, CPU payı, yaddaşı və əmri](shots/process-list.svg)
 
@@ -21,7 +21,7 @@ təklif olunur.
 
 ## Sistem monitoru
 
-*Utilitlər > Sistem monitoru* hər prosessorun yükünü, istifadə olunan yaddaşı və swap-ı, həmçinin maşının
+*Utilitlər > Plaginlər > Sistem monitoru* hər prosessorun yükünü, istifadə olunan yaddaşı və swap-ı, həmçinin maşının
 bildirdiyi temperaturları və ventilyator sürətlərini göstərir.
 
 ![Sistem monitoru pəncərəsi: hər prosessor, yaddaş və swap üçün zolaq və iki temperatur](shots/system-monitor.svg)
