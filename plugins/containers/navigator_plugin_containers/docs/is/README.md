@@ -10,7 +10,7 @@ Viðbótin Gámar og Android opnar í spjaldi skrárnar inni í keyrandi Docker-
 |---|---|
 | *Gámur* | Nafn eða auðkenni (ID) gámsins |
 | *Notandi* | Sem hver á að keyra inni í gámnum (`exec -u`). Autt þýðir eigin notandi gámsins |
-| *Serial* | Raðnúmer tækisins, eins og `adb devices` birtir það. Tæki á netinu hefur líka gáttina sína |
+| *Raðnúmer* | Raðnúmer tækisins, eins og `adb devices` birtir það. Tæki á netinu hefur líka gáttina sína |
 | *Mappa* | Hvar spjaldið byrjar. Autt þýðir vinnumappa gámsins, eða `/sdcard` á tæki |
 
 Frá skipanalínunni: `nav docker://web/srv`, `nav podman://box/` eða `nav adb://R58M123ABC/sdcard/DCIM`.

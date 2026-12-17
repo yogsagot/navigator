@@ -17,7 +17,7 @@ mục đã chọn thành một liên kết đã lưu.
 |---|---|
 | *Container* | Tên hoặc ID của container |
 | *Người dùng* | Chạy với tư cách ai bên trong container (`exec -u`). Để trống là người dùng riêng của container |
-| *Serial* | Số serial của thiết bị, như `adb devices` liệt kê. Một thiết bị trên mạng còn có cả cổng |
+| *Số sê-ri* | Số serial của thiết bị, như `adb devices` liệt kê. Một thiết bị trên mạng còn có cả cổng |
 | *Thư mục* | Nơi bảng bắt đầu. Để trống là thư mục làm việc của container, hoặc `/sdcard` trên thiết bị |
 
 Từ dòng lệnh: `nav docker://web/srv`, `nav podman://box/` hoặc `nav adb://R58M123ABC/sdcard/DCIM`.

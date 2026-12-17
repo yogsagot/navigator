@@ -18,7 +18,7 @@ oʻqiydi, *Yangi* esa tanlanganini saqlangan ulanish sifatida saqlab qoʻyadi.
 |---|---|
 | *Konteyner* | Konteyner nomi yoki ID si |
 | *Foydalanuvchi* | Konteyner ichida kim nomidan ishga tushirish (`exec -u`). Boʻsh boʻlsa, konteynerning oʻz foydalanuvchisi |
-| *Serial* | Qurilmaning seriya raqami, `adb devices` uni qanday koʻrsatsa shunday. Tarmoqdagi qurilmada porti ham boʻladi |
+| *Seriya №* | Qurilmaning seriya raqami, `adb devices` uni qanday koʻrsatsa shunday. Tarmoqdagi qurilmada porti ham boʻladi |
 | *Jild* | Panel qayerdan boshlanadi. Boʻsh boʻlsa, konteynerning ishchi jildi yoki qurilmada `/sdcard` |
 
 Buyruq satridan: `nav docker://web/srv`, `nav podman://box/` yoki `nav adb://R58M123ABC/sdcard/DCIM`.

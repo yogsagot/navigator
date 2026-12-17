@@ -10,7 +10,7 @@ Plugin Kontainer dan Android membuka berkas di dalam kontainer Docker atau Podma
 |---|---|
 | *Kontainer* | Nama atau ID kontainer |
 | *Pengguna* | Sebagai siapa perintah dijalankan di dalam kontainer (`exec -u`). Kosong berarti pengguna kontainer itu sendiri |
-| *Serial* | Nomor seri perangkat, seperti yang dicantumkan `adb devices`. Perangkat di jaringan juga menyertakan port-nya |
+| *Nomor seri* | Nomor seri perangkat, seperti yang dicantumkan `adb devices`. Perangkat di jaringan juga menyertakan port-nya |
 | *Direktori* | Tempat panel dimulai. Kosong berarti direktori kerja kontainer, atau `/sdcard` di perangkat |
 
 Dari baris perintah: `nav docker://web/srv`, `nav podman://box/` atau `nav adb://R58M123ABC/sdcard/DCIM`.

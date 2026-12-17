@@ -18,7 +18,7 @@ ruajtur.
 |---|---|
 | *Kontejneri* | Emri ose ID-ja e kontejnerit |
 | *Përdoruesi* | Si kush të punohet brenda kontejnerit (`exec -u`). Bosh do të thotë përdoruesi i vetë kontejnerit |
-| *Serial* | Numri serial i pajisjes, siç e liston `adb devices`. Një pajisje në rrjet ka edhe portën e saj |
+| *Nr. serial* | Numri serial i pajisjes, siç e liston `adb devices`. Një pajisje në rrjet ka edhe portën e saj |
 | *Dosja* | Ku nis paneli. Bosh do të thotë dosja e punës e kontejnerit, ose `/sdcard` në një pajisje |
 
 Nga rreshti i komandave: `nav docker://web/srv`, `nav podman://box/` ose `nav adb://R58M123ABC/sdcard/DCIM`.

@@ -18,7 +18,7 @@ seçiləni saxlanmış bağlantı kimi saxlayır.
 |---|---|
 | *Konteyner* | Konteynerin adı və ya ID-si |
 | *İstifadəçi* | Konteynerin içində kimin adından işə salınacağı (`exec -u`). Boş olanda konteynerin öz istifadəçisidir |
-| *Serial* | Cihazın seriya nömrəsi, `adb devices` onu necə göstərirsə. Şəbəkədəki cihazın portu da olur |
+| *Seriya №* | Cihazın seriya nömrəsi, `adb devices` onu necə göstərirsə. Şəbəkədəki cihazın portu da olur |
 | *Qovluq* | Panelin başladığı yer. Boş olanda konteynerin iş qovluğu, cihazda isə `/sdcard` olur |
 
 Əmr sətrindən: `nav docker://web/srv`, `nav podman://box/` və ya `nav adb://R58M123ABC/sdcard/DCIM`.

@@ -10,7 +10,7 @@ Pemalam Bekas dan Android membuka fail di dalam bekas Docker atau Podman yang se
 |---|---|
 | *Bekas* | Nama atau ID bekas |
 | *Pengguna* | Sebagai siapa arahan dijalankan di dalam bekas (`exec -u`). Kosong bermaksud pengguna bekas itu sendiri |
-| *Serial* | Nombor siri peranti, seperti yang disenaraikan oleh `adb devices`. Peranti pada rangkaian turut mempunyai portnya |
+| *No. siri* | Nombor siri peranti, seperti yang disenaraikan oleh `adb devices`. Peranti pada rangkaian turut mempunyai portnya |
 | *Direktori* | Tempat panel bermula. Kosong bermaksud direktori kerja bekas, atau `/sdcard` pada peranti |
 
 Dari baris arahan: `nav docker://web/srv`, `nav podman://box/` atau `nav adb://R58M123ABC/sdcard/DCIM`.

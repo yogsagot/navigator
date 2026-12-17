@@ -10,7 +10,7 @@ O complemento Contedores e Android abre nun panel os ficheiros que hai dentro du
 |---|---|
 | *Contedor* | O nome ou o ID do contedor |
 | *Usuario* | Como quen se executa dentro do contedor (`exec -u`). Baleiro é o propio usuario do contedor |
-| *Serial* | O número de serie do dispositivo, tal como o lista `adb devices`. Un dispositivo na rede leva tamén o seu porto |
+| *Núm. serie* | O número de serie do dispositivo, tal como o lista `adb devices`. Un dispositivo na rede leva tamén o seu porto |
 | *Directorio* | Onde comeza o panel. Baleiro é o directorio de traballo do contedor, ou `/sdcard` nun dispositivo |
 
 Desde a liña de ordes: `nav docker://web/srv`, `nav podman://box/` ou `nav adb://R58M123ABC/sdcard/DCIM`.

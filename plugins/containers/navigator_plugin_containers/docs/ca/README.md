@@ -18,7 +18,7 @@ a enllaç desat.
 |---|---|
 | *Contenidor* | El nom o l'ID del contenidor |
 | *Usuari* | Amb quin usuari s'executa dins del contenidor (`exec -u`). Buida és l'usuari propi del contenidor |
-| *Serial* | El número de sèrie del dispositiu, tal com el llista `adb devices`. Un dispositiu a la xarxa també hi porta el port |
+| *Núm. sèrie* | El número de sèrie del dispositiu, tal com el llista `adb devices`. Un dispositiu a la xarxa també hi porta el port |
 | *Directori* | On comença el plafó. Buida és el directori de treball del contenidor, o `/sdcard` en un dispositiu |
 
 Des de la línia d'ordres: `nav docker://web/srv`, `nav podman://box/` o `nav adb://R58M123ABC/sdcard/DCIM`.
