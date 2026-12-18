@@ -23,7 +23,7 @@ Panel allaqachon snapshot ichida boʻlsa, roʻyxat *Joriy versiya* bilan boshlan
 
 ## Fayl versiyalari
 
-Faylning oʻng tugma menyusidagi (*Plaginlar* ostida) *Fayl versiyalari* shu faylning nusxasi bor har bir snapshotdagi nusxasini eng yangisidan boshlab roʻyxat qiladi. Ularning hajmi va sanalari qaysilari farq qilishini koʻrsatadi. `F3` birini koʻrsatadi, `F5` uni qaytarib nusxalaydi, `..` esa jildga qaytaradi.
+Faylning oʻng tugma menyusidagi (*Plaginlar* ostida) *Bu fayl versiyalari* shu faylning nusxasi bor har bir snapshotdagi nusxasini eng yangisidan boshlab roʻyxat qiladi. Ularning hajmi va sanalari qaysilari farq qilishini koʻrsatadi. `F3` birini koʻrsatadi, `F5` uni qaytarib nusxalaydi, `..` esa jildga qaytaradi.
 
 ## Hech narsa topilmasa
 
