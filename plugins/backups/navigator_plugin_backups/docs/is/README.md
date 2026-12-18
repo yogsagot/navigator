@@ -10,7 +10,7 @@ hennar grá og segir hvað þarf að setja upp.
 
 ## Geymsla opnuð
 
-- `Tól > Tenging > restic-geymsla...` eða `borg-geymsla...`, eða sömu færslur undir *Tengja* í lista `Alt+F1`/`Alt+F2`.
+- `Tól > Tenging > restic-geymsla...` eða `borg-geymsla...`, eða sömu færslur undir *Tenging* í lista `Alt+F1`/`Alt+F2`.
   Sláðu inn geymsluna eins og þú myndir gefa tólinu hana: möppu eins og `/srv/backup`, eða fjargeymslu eins og
   `sftp:ann@nas:/srv/restic`, `s3:s3.amazonaws.com/bucket` eða `ssh://ann@nas/./borg`.
 - Á möppu geymslu í spjaldi, *Viðbætur > Opna sem afritageymslu* í hægrismellivalmyndinni.

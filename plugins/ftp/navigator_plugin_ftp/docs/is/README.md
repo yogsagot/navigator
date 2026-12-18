@@ -4,7 +4,7 @@ FTP-viðbótin opnar skrár FTP- eða FTPS-netþjóns í spjaldi: flettu í þei
 
 ## Netþjónn opnaður
 
-`Tól > Tenging > FTP...` (eða *FTP* undir *Tengja* í lista `Alt+F1`/`Alt+F2`) opnar tengingastjóra eins og hjá hinum samskiptareglunum (síðan *Tengingar* í hjálpinni), með einni línu í viðbót:
+`Tól > Tenging > FTP...` (eða *FTP* undir *Tenging* í lista `Alt+F1`/`Alt+F2`) opnar tengingastjóra eins og hjá hinum samskiptareglunum (síðan *Tengingar* í hjálpinni), með einni línu í viðbót:
 
 - *Dulkóða með TLS (FTPS)*: sé hakað við fara setan og gögnin um TLS (`ftps://`); sé ekki hakað við, venjulegt FTP
   (`ftp://`). Ný tenging byrjar án haks.

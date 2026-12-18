@@ -4,7 +4,7 @@ Viðbótin Gámar og Android opnar í spjaldi skrárnar inni í keyrandi Docker-
 
 ## Gámur eða tæki opnað
 
-`Tól > Tenging > Docker-gámur...`, *Podman-gámur...* eða *Android-tæki (adb)...* (líka undir *Tengja* í lista `Alt+F1`/`Alt+F2`) opnar tengingastjóra eins og hjá hinum samskiptareglunum. Fyrir neðan vistaðar tengingar þínar sýnir hann það sem er þar núna: keyrandi gámana með myndum þeirra, eða tengdu tækin með gerðum þeirra. Veldu eitt og ýttu á *Tengjast*. `Ctrl+R` les listann aftur, og *Ný* geymir það sem er valið sem vistaða tengingu.
+`Tól > Tenging > Docker-gámur...`, *Podman-gámur...* eða *Android-tæki (adb)...* (líka undir *Tenging* í lista `Alt+F1`/`Alt+F2`) opnar tengingastjóra eins og hjá hinum samskiptareglunum. Fyrir neðan vistaðar tengingar þínar sýnir hann það sem er þar núna: keyrandi gámana með myndum þeirra, eða tengdu tækin með gerðum þeirra. Veldu eitt og ýttu á *Tengjast*. `Ctrl+R` les listann aftur, og *Ný* geymir það sem er valið sem vistaða tengingu.
 
 | Lína | Hvað hún er |
 |---|---|

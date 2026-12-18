@@ -10,7 +10,7 @@ onun menyu bəndi boz olur və nəyi quraşdırmaq lazım olduğunu deyir.
 
 ## Deponun açılması
 
-- `Utilitlər > Bağlantı > restic deposu...` və ya `borg deposu...`, yaxud `Alt+F1`/`Alt+F2` qutusunda *Link*
+- `Utilitlər > Bağlantı > restic deposu...` və ya `borg deposu...`, yaxud `Alt+F1`/`Alt+F2` qutusunda *Bağlantı*
   altındakı eyni bəndlər. Deponu alətə verdiyiniz kimi yazın: `/srv/backup` kimi qovluq və ya
   `sftp:ann@nas:/srv/restic`, `s3:s3.amazonaws.com/bucket` yaxud `ssh://ann@nas/./borg` kimi uzaq depo.
 - Paneldə deponun qovluğunun üzərində sağ klik menyusunun *Plaginlər > Ehtiyat nüsxə deposu kimi aç* bəndi.

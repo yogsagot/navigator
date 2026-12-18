@@ -9,7 +9,7 @@ deyir.
 ## Konteynerin və ya cihazın açılması
 
 `Utilitlər > Bağlantı > Docker konteyneri...`, *Podman konteyneri...* və ya *Android cihazı (adb)...* (həmçinin
-`Alt+F1`/`Alt+F2` qutusunda *Link* altında) digər protokollarınkı kimi bağlantı meneceri açır. Saxlanmış
+`Alt+F1`/`Alt+F2` qutusunda *Bağlantı* altında) digər protokollarınkı kimi bağlantı meneceri açır. Saxlanmış
 bağlantılarınızın altında o, hazırda orada olanları göstərir: işləyən konteynerləri imicləri ilə, yaxud qoşulmuş
 cihazları modelləri ilə. Birini seçin və *Qoşul* düyməsini basın. `Ctrl+R` siyahını yenidən oxuyur, *Yeni* isə
 seçiləni saxlanmış bağlantı kimi saxlayır.

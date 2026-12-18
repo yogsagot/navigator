@@ -5,7 +5,7 @@ FTP plagini FTP və ya FTPS serverinin fayllarını paneldə açır: onlara bax�
 
 ## Serverin açılması
 
-`Utilitlər > Bağlantı > FTP...` (və ya `Alt+F1`/`Alt+F2` qutusunda *Link* altında *FTP*) digər protokollarınkı kimi
+`Utilitlər > Bağlantı > FTP...` (və ya `Alt+F1`/`Alt+F2` qutusunda *Bağlantı* altında *FTP*) digər protokollarınkı kimi
 bağlantı meneceri açır (Köməkdə *Bağlantılar* səhifəsi), bir əlavə sətirlə:
 
 - *TLS ilə şifrələ (FTPS)*: işarələnibsə, sessiya və məlumatlar TLS üzərindən gedir (`ftps://`); işarələnməyibsə,

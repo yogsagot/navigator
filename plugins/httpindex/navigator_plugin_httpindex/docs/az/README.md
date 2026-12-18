@@ -7,7 +7,7 @@ siyahılanır. `F3` birinə baxır, `F5` faylları digər panelə köçürür, `
 
 ## Açılması
 
-- `Utilitlər > Bağlantı > HTTP qovluğu...` və ya `Alt+F1`/`Alt+F2` qutusunda *Link* altında *HTTP qovluğu...*:
+- `Utilitlər > Bağlantı > HTTP qovluğu...` və ya `Alt+F1`/`Alt+F2` qutusunda *Bağlantı* altında *HTTP qovluğu...*:
   ünvanı yazın, məsələn, `https://mirror.example.org/pub/`.
 - Başlanğıcda əmr sətrində: `nav https://mirror.example.org/pub/`.
 

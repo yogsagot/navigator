@@ -4,7 +4,7 @@ HTTP-möppuviðbótin opnar möppulista vefþjóns í spjaldi: síðurnar sem Ap
 
 ## Opnun
 
-- `Tól > Tenging > HTTP-mappa...`, eða *HTTP-mappa...* undir *Tengja* í lista `Alt+F1`/`Alt+F2`: sláðu inn
+- `Tól > Tenging > HTTP-mappa...`, eða *HTTP-mappa...* undir *Tenging* í lista `Alt+F1`/`Alt+F2`: sláðu inn
   vistfangið, svo sem `https://mirror.example.org/pub/`.
 - Á skipanalínunni við ræsingu: `nav https://mirror.example.org/pub/`.
 
