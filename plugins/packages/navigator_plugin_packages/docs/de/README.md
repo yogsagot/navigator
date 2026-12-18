@@ -6,9 +6,9 @@ pacman unter Arch, die von rpm unter Fedora und openSUSE.
 
 ## Die Spalte Paket
 
-`Optionen > Spalten` (in der ausführlichen Ansicht) bietet eine Spalte *Paket*, anfangs ausgeschaltet: das Paket, das
-die jeweilige Datei installiert hat. Dateien, die kein Paket installiert hat, und Verzeichnisse, die sich mehrere Pakete
-teilen, zeigen nichts. `Alt+B` (Sortierreihenfolge) bietet *nach Paket*.
+Das Fenster *Spalten einrichten* (`Alt+K`) bietet für die ausführliche Ansicht eine Spalte *Paket*, anfangs
+ausgeschaltet: das Paket, das die jeweilige Datei installiert hat. Dateien, die kein Paket installiert hat, und
+Verzeichnisse, die sich mehrere Pakete teilen, zeigen nichts. `Alt+B` (Sortierreihenfolge) bietet *nach Paket*.
 
 Wenn die Spalte zum ersten Mal angezeigt wird, wird die Paketdatenbank im Hintergrund gelesen, was auf einem System mit
 vielen Paketen einige Sekunden dauert; die Spalte füllt sich, sobald das erledigt ist. Neu gelesen wird sie erst, nachdem

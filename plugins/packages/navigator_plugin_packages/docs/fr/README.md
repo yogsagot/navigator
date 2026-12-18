@@ -4,7 +4,7 @@ Le plugin packages vous dit de quel paquet installé vient un fichier, et vous p
 
 ## La colonne Paquet
 
-`Options > Colonnes` (en vue détaillée) propose une colonne *Paquet*, désactivée au départ : le paquet qui a installé chaque fichier. Les fichiers qu'aucun paquet n'a installés, et les répertoires que plusieurs paquets partagent, n'affichent rien. `Alt+B` (ordre de tri) propose *par paquet*.
+La boîte *Réglage des colonnes* (`Alt+K`) propose une colonne *Paquet* pour la vue détaillée, désactivée au départ : le paquet qui a installé chaque fichier. Les fichiers qu'aucun paquet n'a installés, et les répertoires que plusieurs paquets partagent, n'affichent rien. `Alt+B` (ordre de tri) propose *par paquet*.
 
 La première fois que la colonne est affichée, la base de paquets est lue en arrière-plan, ce qui prend quelques secondes sur un système comptant beaucoup de paquets ; la colonne se remplit une fois la lecture terminée. Elle n'est relue qu'après l'installation ou la suppression de paquets.
 

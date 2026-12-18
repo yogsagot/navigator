@@ -5,9 +5,9 @@ dzīsmys piec jom i jūs lobuoj.
 
 ## Paneļūs
 
-`Īstatejumi > Kolonys` (detalizātajā skotā) pīduovoj kolonys *Izpildeituojs*, *Albums*, *Nūsaukums*, *Celiņs* (`3/12`)
-i *Garums* (`3:45`), suokumā vysys izslāgtys. `Alt+B` (kuortuošona) pīduovoj *piec albuma i celiņa*: piec albuma
-izpildeituoja, albuma, diska i celiņa, taidā kuorteibā, kaidā albums skan.
+Lūgs *Kolonu īstateišona* (`Alt+K`) detalizātajam skotam pīduovoj kolonys *Izpildeituojs*, *Albums*, *Nūsaukums*,
+*Celiņs* (`3/12`) i *Garums* (`3:45`), suokumā vysys izslāgtys. `Alt+B` (kuortuošona) pīduovoj *piec albuma i celiņa*:
+piec albuma izpildeituoja, albuma, diska i celiņa, taidā kuorteibā, kaidā albums skan.
 
 Dzīsmys teik nūlaseitys tik tod, kod redzama kaida nu itūs kolonu voi paneļs ir sakuortuots piec albuma, tod
 direktorejā, kur jūs naizmontojat, tys nikuo namaksoj.

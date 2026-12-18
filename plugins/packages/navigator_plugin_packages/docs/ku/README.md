@@ -4,7 +4,7 @@ Pêveka pakêtan ji we re dibêje ka pelek ji kîjan pakêta sazkirî hatiye, û
 
 ## Stûna Pakêt
 
-Di `Vebijark > Stûn` de (di dîtina hûrgilî de) stûna *Pakêt* heye, di destpêkê de girtî: pakêta ku her pel saz kiriye. Pelên ku tu pakêtê saz nekirine, û peldankên ku çend pakêt wan parve dikin, tiştekî nîşan nadin. Di `Alt+B` de (rêzkirin) *li gorî pakêtê* heye.
+Di qutiya *Rêkxistina stûnan* de (`Alt+K`) ji bo dîtina hûrgilî stûna *Pakêt* heye, di destpêkê de girtî: pakêta ku her pel saz kiriye. Pelên ku tu pakêtê saz nekirine, û peldankên ku çend pakêt wan parve dikin, tiştekî nîşan nadin. Di `Alt+B` de (rêzkirin) *li gorî pakêtê* heye.
 
 Cara yekem ku stûn tê nîşandan, danegeha pakêtan li paşperdeyê tê xwendin; li ser pergaleke bi gelek pakêtan ev çend çirkeyan digire, û dema ku qediya stûn tije dibe. Ew tenê piştî ku pakêt tên sazkirin an rakirin dîsa tê xwendin.
 

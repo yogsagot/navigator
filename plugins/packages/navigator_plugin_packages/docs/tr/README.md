@@ -6,9 +6,9 @@ openSUSE'de rpm'inkini.
 
 ## Paket sütunu
 
-`Seçenekler > Sütunlar` (ayrıntılı görünümde) başta kapalı olan bir *Paket* sütunu sunar: her dosyayı kuran paket.
-Hiçbir paketin kurmadığı dosyalar ve birkaç paketin paylaştığı dizinler hiçbir şey göstermez. `Alt+B` (sıralama
-düzeni) *pakete göre* seçeneğini içerir.
+*Sütun ayarları* kutusunda (`Alt+K`) ayrıntılı görünüm için başta kapalı olan bir *Paket* sütunu vardır: her dosyayı
+kuran paket. Hiçbir paketin kurmadığı dosyalar ve birkaç paketin paylaştığı dizinler hiçbir şey göstermez. `Alt+B`
+(sıralama düzeni) *pakete göre* seçeneğini içerir.
 
 Sütun ilk kez gösterildiğinde paket veritabanı arka planda okunur; bu, çok paketli bir sistemde birkaç saniye sürer ve
 okuma bitince sütun dolar. Veritabanı ancak paketler kurulduktan ya da kaldırıldıktan sonra yeniden okunur.

@@ -6,7 +6,7 @@ bêyî wê ferman gewr in û vê dibêjin.
 
 ## Di panelan de
 
-Di `Vebijark > Stûn` de (di dîtina hûrgilî de) sê stûn hene, di destpêkê de girtî:
+Di qutiya *Rêkxistina stûnan* de (`Alt+K`) ji bo dîtina hûrgilî sê stûn hene, di destpêkê de girtî:
 
 | Stûn | Çi nîşan dide |
 |---|---|

@@ -5,9 +5,9 @@ navê stranan li gorî wan diguherîne, û etîketan jî diguherîne.
 
 ## Di panelan de
 
-Di `Vebijark > Stûn` de (di dîtina hûrgilî de) stûnên *Hunermend*, *Albûm*, *Sernav*, *Stran* (`3/12`) û *Dirêjahî*
-(`3:45`) hene; di destpêkê de hemû girtî ne. Di `Alt+B` de (rêzkirin) *li gorî albûm û stranê* heye: li gorî
-hunermendê albûmê, albûmê, dîskê û stranê, bi wê rêzê ku albûm tê lêdan.
+Di qutiya *Rêkxistina stûnan* de (`Alt+K`) ji bo dîtina hûrgilî stûnên *Hunermend*, *Albûm*, *Sernav*, *Stran* (`3/12`)
+û *Dirêjahî* (`3:45`) hene; di destpêkê de hemû girtî ne. Di `Alt+B` de (rêzkirin) *li gorî albûm û stranê* heye: li
+gorî hunermendê albûmê, albûmê, dîskê û stranê, bi wê rêzê ku albûm tê lêdan.
 
 Stran tenê dema ku yek ji van stûnan tê nîşandan, an panel li gorî albûmê hatiye rêzkirin, tên xwendin; ji ber vê
 yekê di peldankekê de ku hûn wan bi kar naynin, ti lêçûn nîne.

@@ -4,7 +4,7 @@ El connector music llegeix les etiquetes de les vostres cançons —MP3, FLAC, O
 
 ## Als plafons
 
-`Opcions > Columnes` (a la vista detallada) té *Artista*, *Àlbum*, *Títol*, *Pista* (`3/12`) i *Durada* (`3:45`), totes desactivades al principi. `Alt+B` (l'ordre del plafó) té *per àlbum i pista*: per artista de l'àlbum, àlbum, disc i pista, tal com sona un àlbum.
+El quadre *Configuració de columnes* (`Alt+K`) té, per a la vista detallada, *Artista*, *Àlbum*, *Títol*, *Pista* (`3/12`) i *Durada* (`3:45`), totes desactivades al principi. `Alt+B` (l'ordre del plafó) té *per àlbum i pista*: per artista de l'àlbum, àlbum, disc i pista, tal com sona un àlbum.
 
 Les cançons només es llegeixen mentre es mostra alguna d'aquestes columnes o el plafó està ordenat per àlbum, de manera que un directori on no les feu servir no costa res.
 

@@ -6,8 +6,8 @@ Fedora og openSUSE.
 
 ## Kolonnen Pakke
 
-`Alternativer > Kolonner` (i den detaljerte visningen) har kolonnen *Pakke*, av i begynnelsen: pakken som installerte
-hver fil. Filer som ingen pakke installerte, og mapper som flere pakker deler, viser ingenting. `Alt+B`
+Boksen *Kolonneoppsett* (`Alt+K`) har kolonnen *Pakke* for den detaljerte visningen, av i begynnelsen: pakken som
+installerte hver fil. Filer som ingen pakke installerte, og mapper som flere pakker deler, viser ingenting. `Alt+B`
 (sorteringsrekkefølge) har *etter pakke*.
 
 Første gang kolonnen vises, leses pakkedatabasen i bakgrunnen, noe som tar noen sekunder på et system med mange

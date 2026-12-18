@@ -6,7 +6,7 @@ készültek, és egyszerre sok képet alakít át. A Pillow, a Python képkezel�
 
 ## A panelekben
 
-A `Beállítások > Oszlopok` (részletes nézetben) három oszlopot kínál, kezdetben mindegyik kikapcsolva:
+Az *Oszlopok beállítása* ablak (`Alt+K`) a részletes nézethez három oszlopot kínál, kezdetben mindegyik kikapcsolva:
 
 | Oszlop | Mit mutat |
 |---|---|

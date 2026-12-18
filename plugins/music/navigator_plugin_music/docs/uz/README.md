@@ -5,9 +5,9 @@ koʻrsatadi, qoʻshiqlarni ular boʻyicha nomlaydi va ularni tahrirlaydi.
 
 ## Panellarda
 
-`Parametrlar > Ustunlar` (batafsil koʻrinishda) *Ijrochi*, *Albom*, *Sarlavha*, *Trek* (`3/12`) va *Uzunlik* (`3:45`)
-ustunlarini beradi, boshida hammasi oʻchiq. `Alt+B` (saralash tartibi) *albom va trek boʻyicha* tartibini beradi:
-albom ijrochisi, albom, disk va trek boʻyicha, albom qanday chalinsa, shunday.
+*Ustunlarni sozlash* oynasida (`Alt+K`) batafsil koʻrinish uchun *Ijrochi*, *Albom*, *Sarlavha*, *Trek* (`3/12`) va
+*Uzunlik* (`3:45`) ustunlari bor, boshida hammasi oʻchiq. `Alt+B` (saralash tartibi) *albom va trek boʻyicha* tartibini
+beradi: albom ijrochisi, albom, disk va trek boʻyicha, albom qanday chalinsa, shunday.
 
 Qoʻshiqlar faqat shu ustunlardan biri koʻrsatilganda yoki panel albom boʻyicha saralanganda oʻqiladi, shuning uchun
 ularni ishlatmaydigan jild hech narsaga tushmaydi.

@@ -4,7 +4,7 @@ Ipinapakita ng photos plugin sa mga panel ang sinasabi ng EXIF ng isang larawan,
 
 ## Sa mga panel
 
-May tatlong column ang `Mga opsyon > Mga column` (sa detalyadong view), naka-off sa simula:
+May tatlong column ang box na *Ayos ng mga Column* (`Alt+K`) para sa detalyadong view, naka-off sa simula:
 
 | Column | Ano ang ipinapakita nito |
 |---|---|

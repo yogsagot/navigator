@@ -6,9 +6,9 @@ openSUSE.
 
 ## Kolonnen Pakke
 
-`Valg > Kolonner` (i den detaljerede visning) har en kolonne *Pakke*, slået fra fra start: den pakke, der installerede
-hver fil. Filer, som ingen pakke har installeret, og mapper, som flere pakker deler, viser intet. `Alt+B`
-(sorteringsrækkefølge) har *efter pakke*.
+Boksen *Kolonneopsætning* (`Alt+K`) har en kolonne *Pakke* til den detaljerede visning, slået fra fra start: den pakke,
+der installerede hver fil. Filer, som ingen pakke har installeret, og mapper, som flere pakker deler, viser intet.
+`Alt+B` (sorteringsrækkefølge) har *efter pakke*.
 
 Første gang kolonnen vises, læses pakkedatabasen i baggrunden, hvilket tager nogle sekunder på et system med mange
 pakker; kolonnen udfyldes, når det er gjort. Den læses først igen, efter at pakker er installeret eller fjernet.

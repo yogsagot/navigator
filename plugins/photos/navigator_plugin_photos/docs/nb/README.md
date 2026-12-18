@@ -6,7 +6,7 @@ grå og sier fra om det.
 
 ## I panelene
 
-`Alternativer > Kolonner` (i den detaljerte visningen) har tre kolonner, av i begynnelsen:
+Boksen *Kolonneoppsett* (`Alt+K`) har tre kolonner for den detaljerte visningen, av i begynnelsen:
 
 | Kolonne | Hva den viser |
 |---|---|

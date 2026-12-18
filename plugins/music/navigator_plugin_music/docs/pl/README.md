@@ -5,9 +5,9 @@ nich nazwy utworów i pozwala je edytować.
 
 ## W panelach
 
-`Opcje > Kolumny` (w widoku szczegółowym) ma *Wykonawca*, *Album*, *Tytuł*, *Nr utworu* (`3/12`) i *Długość*
-(`3:45`), na początku wszystkie wyłączone. `Alt+B` (kolejność sortowania) ma *wg albumu i utworu*: według wykonawcy
-albumu, albumu, płyty i utworu, tak jak album jest odtwarzany.
+Okno *Ustawienia kolumn* (`Alt+K`) ma dla widoku szczegółowego *Wykonawca*, *Album*, *Tytuł*, *Nr utworu* (`3/12`) i
+*Długość* (`3:45`), na początku wszystkie wyłączone. `Alt+B` (kolejność sortowania) ma *wg albumu i utworu*: według
+wykonawcy albumu, albumu, płyty i utworu, tak jak album jest odtwarzany.
 
 Utwory są odczytywane tylko wtedy, gdy widać jedną z tych kolumn albo panel jest posortowany według albumu, więc
 katalog, w którym się z nich nie korzysta, nic nie kosztuje.

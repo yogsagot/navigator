@@ -6,7 +6,7 @@ naredbe zasivljene i to navode.
 
 ## Na pločama
 
-`Mogućnosti > Stupci` (u detaljnom prikazu) ima tri stupca, isprva isključena:
+Okvir *Postavljanje stupaca* (`Alt+K`) ima tri stupca za detaljni prikaz, isprva isključena:
 
 | Stupac | Što prikazuje |
 |---|---|

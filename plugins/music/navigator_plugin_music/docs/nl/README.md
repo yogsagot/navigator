@@ -5,9 +5,9 @@ hernoemt nummers ernaar en bewerkt ze.
 
 ## In de panelen
 
-`Opties > Kolommen` (in de gedetailleerde weergave) heeft *Artiest*, *Album*, *Titel*, *Nummer* (`3/12`) en *Lengte*
-(`3:45`), aanvankelijk alle uit. `Alt+B` (sorteervolgorde) heeft *op album en nummer*: op albumartiest, album, schijf
-en nummer, zoals een album speelt.
+Het venster *Kolommen instellen* (`Alt+K`) heeft voor de gedetailleerde weergave *Artiest*, *Album*, *Titel*, *Nummer*
+(`3/12`) en *Lengte* (`3:45`), aanvankelijk alle uit. `Alt+B` (sorteervolgorde) heeft *op album en nummer*: op
+albumartiest, album, schijf en nummer, zoals een album speelt.
 
 De nummers worden alleen gelezen zolang een van deze kolommen getoond wordt of het paneel op album gesorteerd is, dus
 een map waar u ze niet gebruikt kost niets.

@@ -5,9 +5,9 @@ bảng, đổi tên bài hát theo chúng và sửa chúng.
 
 ## Trong các bảng
 
-`Tùy chọn > Cột` (trong kiểu xem chi tiết) có *Nghệ sĩ*, *Album*, *Tựa đề*, *Bài số* (`3/12`) và *Thời lượng*
-(`3:45`), ban đầu đều tắt. `Alt+B` (thứ tự sắp xếp) có *theo album và bài số*: theo nghệ sĩ của album, album, đĩa và
-bài số, đúng như thứ tự album được phát.
+Hộp *Thiết lập cột* (`Alt+K`) có *Nghệ sĩ*, *Album*, *Tựa đề*, *Bài số* (`3/12`) và *Thời lượng* (`3:45`) cho chế độ xem
+chi tiết, ban đầu đều tắt. `Alt+B` (thứ tự sắp xếp) có *theo album và bài số*: theo nghệ sĩ của album, album, đĩa và bài
+số, đúng như thứ tự album được phát.
 
 Các bài hát chỉ được đọc khi một trong các cột này đang hiển thị, hoặc bảng được sắp xếp theo album, nên một thư mục
 mà bạn không dùng chúng thì không tốn gì.

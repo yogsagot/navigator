@@ -6,9 +6,9 @@ pacman'nikini, Fedora va openSUSE'da rpm'nikini.
 
 ## Paket ustuni
 
-`Parametrlar > Ustunlar` (batafsil koʻrinishda) *Paket* ustunini beradi, boshida oʻchiq: har bir faylni oʻrnatgan
-paket. Hech bir paket oʻrnatmagan fayllar va bir nechta paket boʻlishadigan jildlar hech narsa koʻrsatmaydi. `Alt+B`
-(saralash tartibi) *paket boʻyicha* tartibini beradi.
+*Ustunlarni sozlash* oynasida (`Alt+K`) batafsil koʻrinish uchun *Paket* ustuni bor, boshida oʻchiq: har bir faylni
+oʻrnatgan paket. Hech bir paket oʻrnatmagan fayllar va bir nechta paket boʻlishadigan jildlar hech narsa koʻrsatmaydi.
+`Alt+B` (saralash tartibi) *paket boʻyicha* tartibini beradi.
 
 Ustun birinchi marta koʻrsatilganda paketlar bazasi fonda oʻqiladi, bu koʻp paketli tizimda bir necha soniya oladi;
 oʻqish tugagach ustun toʻladi. Baza faqat paketlar oʻrnatilgan yoki olib tashlangandan keyin qayta oʻqiladi.

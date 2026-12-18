@@ -5,7 +5,7 @@ premenúva podľa nich skladby a upravuje ich.
 
 ## V paneloch
 
-`Možnosti > Stĺpce` (v podrobnom zobrazení) obsahuje *Umelec*, *Album*, *Názov*, *Skladba* (`3/12`) a *Dĺžka*
+Okno *Nastavenie stĺpcov* (`Alt+K`) má pre podrobné zobrazenie *Umelec*, *Album*, *Názov*, *Skladba* (`3/12`) a *Dĺžka*
 (`3:45`), na začiatku všetky vypnuté. `Alt+B` (poradie triedenia) obsahuje *podľa albumu a skladby*: podľa umelca
 albumu, albumu, disku a skladby, tak ako album hrá.
 

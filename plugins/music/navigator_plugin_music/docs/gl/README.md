@@ -5,9 +5,9 @@ paneis, renomea as cancións segundo elas e permite editalas.
 
 ## Nos paneis
 
-`Opcións > Columnas` (na vista detallada) ten *Artista*, *Álbum*, *Título*, *Pista* (`3/12`) e *Duración* (`3:45`),
-todas desactivadas ao principio. `Alt+B` (orde) ten *por álbum e pista*: por artista do álbum, álbum, disco e pista,
-tal como se reproduce un álbum.
+O cadro *Configurar columnas* (`Alt+K`) ten, para a vista detallada, *Artista*, *Álbum*, *Título*, *Pista* (`3/12`) e
+*Duración* (`3:45`), todas desactivadas ao principio. `Alt+B` (orde) ten *por álbum e pista*: por artista do álbum,
+álbum, disco e pista, tal como se reproduce un álbum.
 
 As cancións só se len mentres se mostra unha destas columnas ou o panel está ordenado por álbum, de modo que un
 directorio onde non as use non custa nada.

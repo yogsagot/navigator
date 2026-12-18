@@ -6,9 +6,9 @@ na Fedoře a openSUSE.
 
 ## Sloupec Balíček
 
-`Volby > Sloupce` (v podrobném zobrazení) nabízí sloupec *Balíček*, zpočátku vypnutý: balíček, který daný soubor
-nainstaloval. Soubory, které nenainstaloval žádný balíček, a adresáře, které sdílí více balíčků, neukazují nic. `Alt+B`
-(pořadí řazení) nabízí *podle balíčku*.
+Okno *Nastavení sloupců* (`Alt+K`) nabízí pro podrobné zobrazení sloupec *Balíček*, zpočátku vypnutý: balíček, který
+daný soubor nainstaloval. Soubory, které nenainstaloval žádný balíček, a adresáře, které sdílí více balíčků, neukazují
+nic. `Alt+B` (pořadí řazení) nabízí *podle balíčku*.
 
 Když se sloupec zobrazí poprvé, databáze balíčků se načte na pozadí, což na systému s mnoha balíčky trvá několik
 sekund; sloupec se zaplní, jakmile je hotovo. Znovu se načte až poté, co se balíčky nainstalují nebo odeberou.

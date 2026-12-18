@@ -4,7 +4,7 @@ music plagini mahnılarınızın teqlərini oxuyur – MP3, FLAC, Ogg, Opus, M4A
 
 ## Panellərdə
 
-`Seçimlər > Sütunlar` (təfsilatlı görünüşdə) *İfaçı*, *Albom*, *Başlıq*, *Trek* (`3/12`) və *Uzunluq* (`3:45`) sütunlarını verir, əvvəlcə hamısı söndürülüb. `Alt+B` (sıralama qaydası) *alboma və trekə görə* verir: albomun ifaçısına, alboma, diskə və trekə görə, albomun səsləndiyi ardıcıllıqla.
+*Sütunları qur* qutusu (`Alt+K`) təfsilatlı görünüş üçün *İfaçı*, *Albom*, *Başlıq*, *Trek* (`3/12`) və *Uzunluq* (`3:45`) sütunlarını verir, əvvəlcə hamısı söndürülüb. `Alt+B` (sıralama qaydası) *alboma və trekə görə* verir: albomun ifaçısına, alboma, diskə və trekə görə, albomun səsləndiyi ardıcıllıqla.
 
 Mahnılar yalnız bu sütunlardan biri göstərilərkən və ya panel alboma görə sıralanarkən oxunur, buna görə onlardan istifadə etmədiyiniz qovluq heç nəyə başa gəlmir.
 

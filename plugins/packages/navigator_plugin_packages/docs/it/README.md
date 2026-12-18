@@ -4,7 +4,7 @@ Il plugin packages indica da quale pacchetto installato proviene un file e perme
 
 ## La colonna Pacchetto
 
-`Opzioni > Colonne` (nella vista dettagliata) offre una colonna *Pacchetto*, disattivata all'inizio: il pacchetto che ha installato ciascun file. I file che nessun pacchetto ha installato, e le directory condivise da più pacchetti, non mostrano nulla. `Alt+B` (ordinamento) offre *per pacchetto*.
+Il riquadro *Impostazione colonne* (`Alt+K`) offre una colonna *Pacchetto* per la vista dettagliata, disattivata all'inizio: il pacchetto che ha installato ciascun file. I file che nessun pacchetto ha installato, e le directory condivise da più pacchetti, non mostrano nulla. `Alt+B` (ordinamento) offre *per pacchetto*.
 
 La prima volta che la colonna viene mostrata, il database dei pacchetti viene letto in background, il che richiede alcuni secondi su un sistema con molti pacchetti; la colonna si riempie al termine. Viene riletto solo dopo che sono stati installati o rimossi dei pacchetti.
 

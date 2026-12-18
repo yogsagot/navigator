@@ -4,7 +4,7 @@ El complemento photos muestra en los paneles lo que dice el EXIF de una imagen, 
 
 ## En los paneles
 
-`Opciones > Columnas` (en la vista detallada) tiene tres columnas, desactivadas al principio:
+El cuadro *Configurar columnas* (`Alt+K`) tiene tres columnas para la vista detallada, desactivadas al principio:
 
 | Columna | Qué muestra |
 |---|---|

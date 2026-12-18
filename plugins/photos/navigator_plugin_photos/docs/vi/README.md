@@ -6,7 +6,7 @@ các lệnh bị làm mờ và cho biết điều đó.
 
 ## Trong các bảng
 
-`Tùy chọn > Cột` (trong kiểu xem chi tiết) có ba cột, ban đầu đều tắt:
+Hộp *Thiết lập cột* (`Alt+K`) có ba cột cho chế độ xem chi tiết, ban đầu đều tắt:
 
 | Cột | Hiển thị gì |
 |---|---|

@@ -6,9 +6,9 @@ de rpm a Fedora i openSUSE.
 
 ## La columna Paquet
 
-`Opcions > Columnes` (a la vista detallada) té una columna *Paquet*, desactivada al principi: el paquet que va instal·lar
-cada fitxer. Els fitxers que no ha instal·lat cap paquet, i els directoris que comparteixen diversos paquets, no mostren
-res. `Alt+B` (l'ordre del plafó) té *per paquet*.
+El quadre *Configuració de columnes* (`Alt+K`) té una columna *Paquet* per a la vista detallada, desactivada al
+principi: el paquet que va instal·lar cada fitxer. Els fitxers que no ha instal·lat cap paquet, i els directoris que
+comparteixen diversos paquets, no mostren res. `Alt+B` (l'ordre del plafó) té *per paquet*.
 
 La primera vegada que es mostra la columna, la base de dades de paquets es llegeix en segon pla, cosa que triga uns
 quants segons en un sistema amb molts paquets; la columna s'omple quan ha acabat. Només es torna a llegir després

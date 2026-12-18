@@ -5,9 +5,9 @@ preimenuje skladbe in jih ureja.
 
 ## Na ploščah
 
-`Možnosti > Stolpci` (v podrobnem pogledu) ima *Izvajalec*, *Album*, *Naslov*, *Skladba* (`3/12`) in *Dolžina*
-(`3:45`), na začetku vse izklopljene. `Alt+B` (vrstni red razvrščanja) ima *po albumu in skladbi*: po izvajalcu albuma,
-albumu, plošči in skladbi, tako kot se album predvaja.
+Okno *Nastavitev stolpcev* (`Alt+K`) ima za podroben pogled *Izvajalec*, *Album*, *Naslov*, *Skladba* (`3/12`) in
+*Dolžina* (`3:45`), na začetku vse izklopljene. `Alt+B` (vrstni red razvrščanja) ima *po albumu in skladbi*: po
+izvajalcu albuma, albumu, plošči in skladbi, tako kot se album predvaja.
 
 Skladbe se berejo le, kadar je prikazan eden od teh stolpcev ali je plošča razvrščena po albumu, zato mapa, v kateri
 jih ne uporabljate, ne stane ničesar.

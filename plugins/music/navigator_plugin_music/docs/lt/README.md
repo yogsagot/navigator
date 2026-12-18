@@ -5,7 +5,7 @@ dainas pagal jas ir jas keičia.
 
 ## Skydeliuose
 
-`Parinktys > Stulpeliai` (detaliame rodinyje) siūlo stulpelius *Atlikėjas*, *Albumas*, *Pavadinimas*, *Takelis*
+Langas *Stulpelių sąranka* (`Alt+K`) detaliam rodiniui siūlo stulpelius *Atlikėjas*, *Albumas*, *Pavadinimas*, *Takelis*
 (`3/12`) ir *Trukmė* (`3:45`); iš pradžių visi išjungti. `Alt+B` (rikiavimo tvarka) siūlo *pagal albumą ir takelį*:
 pagal albumo atlikėją, albumą, diską ir takelį, ta tvarka, kuria grojamas albumas.
 

@@ -6,7 +6,7 @@ odfotené, a upravuje veľa obrázkov naraz. Potrebuje Pillow, knižnicu Pythonu
 
 ## V paneloch
 
-`Možnosti > Stĺpce` (v podrobnom zobrazení) obsahuje tri stĺpce, na začiatku vypnuté:
+Okno *Nastavenie stĺpcov* (`Alt+K`) má pre podrobné zobrazenie tri stĺpce, na začiatku vypnuté:
 
 | Stĺpec | Čo zobrazuje |
 |---|---|

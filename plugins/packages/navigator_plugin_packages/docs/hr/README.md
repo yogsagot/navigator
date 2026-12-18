@@ -4,7 +4,7 @@ Dodatak packages kaže iz kojeg je instaliranog paketa došla datoteka i omoguć
 
 ## Stupac Paket
 
-`Mogućnosti > Stupci` (u detaljnom prikazu) ima stupac *Paket*, isprva isključen: paket koji je instalirao pojedinu datoteku. Datoteke koje nije instalirao nijedan paket i mape koje dijeli više paketa ne prikazuju ništa. `Alt+B` (redoslijed) ima *po paketu*.
+Okvir *Postavljanje stupaca* (`Alt+K`) ima stupac *Paket* za detaljni prikaz, isprva isključen: paket koji je instalirao pojedinu datoteku. Datoteke koje nije instalirao nijedan paket i mape koje dijeli više paketa ne prikazuju ništa. `Alt+B` (redoslijed) ima *po paketu*.
 
 Kad se stupac prvi put prikaže, baza paketa čita se u pozadini, što na sustavu s mnogo paketa traje nekoliko sekundi; stupac se popuni kad to završi. Ponovno se čita tek nakon što se paketi instaliraju ili uklone.
 

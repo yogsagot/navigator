@@ -6,7 +6,7 @@ ela, as ordes aparecen en gris e indícano.
 
 ## Nos paneis
 
-`Opcións > Columnas` (na vista detallada) ten tres columnas, desactivadas ao principio:
+O cadro *Configurar columnas* (`Alt+K`) ten tres columnas para a vista detallada, desactivadas ao principio:
 
 | Columna | Que mostra |
 |---|---|

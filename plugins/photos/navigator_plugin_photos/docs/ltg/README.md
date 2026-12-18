@@ -6,7 +6,7 @@ palākys i pasoka, kaida dēļ.
 
 ## Paneļūs
 
-`Īstatejumi > Kolonys` (detalizātajā skotā) pīduovoj treis kolonys, suokumā izslāgtys:
+Lūgs *Kolonu īstateišona* (`Alt+K`) detalizātajam skotam pīduovoj treis kolonys, suokumā izslāgtys:
 
 | Kolona | Kū jei ruoda |
 |---|---|

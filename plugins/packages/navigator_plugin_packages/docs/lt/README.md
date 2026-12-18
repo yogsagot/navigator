@@ -4,7 +4,7 @@ Paketų papildinys parodo, iš kurio įdiegto paketo atsirado failas, ir leidži
 
 ## Paketo stulpelis
 
-`Parinktys > Stulpeliai` (detaliame rodinyje) siūlo stulpelį *Paketas*, iš pradžių išjungtą: paketą, kuris įdiegė kiekvieną failą. Failams, kurių neįdiegė joks paketas, ir katalogams, kuriais dalijasi keli paketai, nieko nerodoma. `Alt+B` (rikiavimo tvarka) siūlo *pagal paketą*.
+Langas *Stulpelių sąranka* (`Alt+K`) detaliam rodiniui siūlo stulpelį *Paketas*, iš pradžių išjungtą: paketą, kuris įdiegė kiekvieną failą. Failams, kurių neįdiegė joks paketas, ir katalogams, kuriais dalijasi keli paketai, nieko nerodoma. `Alt+B` (rikiavimo tvarka) siūlo *pagal paketą*.
 
 Kai stulpelis parodomas pirmą kartą, paketų duomenų bazė skaitoma fone; sistemoje su daug paketų tai užtrunka kelias sekundes, o baigus stulpelis užpildomas. Iš naujo ji skaitoma tik įdiegus ar pašalinus paketus.
 

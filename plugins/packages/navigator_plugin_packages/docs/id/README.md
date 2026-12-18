@@ -4,7 +4,7 @@ Plugin packages memberi tahu dari paket terpasang mana sebuah berkas berasal, da
 
 ## Kolom Paket
 
-`Opsi > Kolom` (dalam tampilan rinci) memiliki kolom *Paket*, mati pada awalnya: paket yang memasang setiap berkas. Berkas yang tidak dipasang oleh paket mana pun, dan direktori yang dipakai bersama oleh beberapa paket, tidak menampilkan apa-apa. `Alt+B` (urutan) memiliki *menurut paket*.
+Kotak *Atur Kolom* (`Alt+K`) memiliki kolom *Paket* untuk tampilan rinci, mati pada awalnya: paket yang memasang setiap berkas. Berkas yang tidak dipasang oleh paket mana pun, dan direktori yang dipakai bersama oleh beberapa paket, tidak menampilkan apa-apa. `Alt+B` (urutan) memiliki *menurut paket*.
 
 Saat kolom ini pertama kali ditampilkan, basis data paket dibaca di latar belakang, yang memakan waktu beberapa detik pada sistem dengan banyak paket; kolom terisi setelah selesai. Basis data itu dibaca lagi hanya setelah paket dipasang atau dihapus.
 

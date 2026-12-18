@@ -6,7 +6,7 @@ masa ia diambil, dan mengubah banyak gambar sekali gus. Ia memerlukan Pillow, pu
 
 ## Dalam panel
 
-`Pilihan > Lajur` (dalam paparan terperinci) mempunyai tiga lajur, dimatikan pada mulanya:
+Kotak *Tetapan Lajur* (`Alt+K`) mempunyai tiga lajur untuk paparan terperinci, dimatikan pada mulanya:
 
 | Lajur | Apa yang dipaparkan |
 |---|---|

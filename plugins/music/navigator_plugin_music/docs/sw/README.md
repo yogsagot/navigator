@@ -5,9 +5,9 @@ paneli, hubadilisha majina ya nyimbo kwa kuzitumia, na huzihariri.
 
 ## Kwenye paneli
 
-`Chaguo > Safu wima` (katika mwonekano wa kina) ina *Msanii*, *Albamu*, *Kichwa*, *Wimbo* (`3/12`) na *Urefu*
-(`3:45`), zote zimezimwa mwanzoni. `Alt+B` (mpangilio wa kupanga) ina *kwa albamu na wimbo*: kwa msanii wa albamu,
-albamu, diski na wimbo, jinsi albamu inavyochezwa.
+Kisanduku cha *Usanidi wa safu wima* (`Alt+K`) kina, kwa mwonekano wa kina, *Msanii*, *Albamu*, *Kichwa*, *Wimbo*
+(`3/12`) na *Urefu* (`3:45`), zote zimezimwa mwanzoni. `Alt+B` (mpangilio wa kupanga) ina *kwa albamu na wimbo*: kwa
+msanii wa albamu, albamu, diski na wimbo, jinsi albamu inavyochezwa.
 
 Nyimbo husomwa tu wakati mojawapo ya safu wima hizi inaonyeshwa, au paneli imepangwa kwa albamu, kwa hivyo folda
 ambayo huzitumii haigharimu chochote.

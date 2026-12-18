@@ -5,9 +5,9 @@ pjesme prema njima i uređuje ih.
 
 ## Na pločama
 
-`Mogućnosti > Stupci` (u detaljnom prikazu) ima *Izvođač*, *Album*, *Naslov*, *Pjesma* (`3/12`) i *Trajanje*
-(`3:45`), isprva sve isključene. `Alt+B` (redoslijed) ima *po albumu i pjesmi*: po izvođaču albuma, albumu, disku i
-pjesmi, onako kako se album reproducira.
+Okvir *Postavljanje stupaca* (`Alt+K`) ima, za detaljni prikaz, *Izvođač*, *Album*, *Naslov*, *Pjesma* (`3/12`) i
+*Trajanje* (`3:45`), isprva sve isključene. `Alt+B` (redoslijed) ima *po albumu i pjesmi*: po izvođaču albuma, albumu,
+disku i pjesmi, onako kako se album reproducira.
 
 Pjesme se čitaju samo dok je prikazan jedan od tih stupaca ili je ploča poredana po albumu, pa mapa u kojoj ih ne
 koristite ne stoji ništa.

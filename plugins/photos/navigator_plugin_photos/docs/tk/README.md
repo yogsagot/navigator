@@ -6,7 +6,7 @@ ol bolmasa buýruklar çal reňkde bolýar we muny aýdýar.
 
 ## Panellerde
 
-`Parametrler > Sütünler` (doly görnüşde) üç sütün berýär, başda hemmesi öçürilen:
+*Sütünleri sazlamak* penjiresinde (`Alt+K`) jikme-jik görnüş üçin üç sütün bar, başda hemmesi öçürilen:
 
 | Sütün | Näme görkezýär |
 |---|---|

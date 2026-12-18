@@ -4,7 +4,7 @@ music osagarriak zure abestien etiketak irakurtzen ditu (MP3, FLAC, Ogg, Opus, M
 
 ## Paneletan
 
-`Aukerak > Zutabeak` aukerak (ikuspegi xehatuan) *Artista*, *Albuma*, *Izenburua*, *Pista* (`3/12`) eta *Iraupena* (`3:45`) ditu, hasieran denak desaktibatuta. `Alt+B` teklak (ordena) *albumaren eta pistaren arabera* du: albumaren artistaren, albumaren, diskoaren eta pistaren arabera, albuma entzuten den ordenan.
+*Zutabeen ezarpenak* koadroak (`Alt+K`) ikuspegi xehaturako *Artista*, *Albuma*, *Izenburua*, *Pista* (`3/12`) eta *Iraupena* (`3:45`) ditu, hasieran denak desaktibatuta. `Alt+B` teklak (ordena) *albumaren eta pistaren arabera* du: albumaren artistaren, albumaren, diskoaren eta pistaren arabera, albuma entzuten den ordenan.
 
 Abestiak zutabe horietako bat erakusten den bitartean edo panela albumaren arabera ordenatuta dagoen bitartean bakarrik irakurtzen dira; beraz, erabiltzen ez dituzun karpeta batek ez du ezer kostatzen.
 

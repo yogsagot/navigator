@@ -6,7 +6,7 @@ nufotografuoti, ir pakeičia daug paveikslėlių iš karto. Jam reikia Pillow, P
 
 ## Skydeliuose
 
-`Parinktys > Stulpeliai` (detaliame rodinyje) siūlo tris stulpelius, iš pradžių išjungtus:
+Langas *Stulpelių sąranka* (`Alt+K`) detaliam rodiniui siūlo tris stulpelius, iš pradžių išjungtus:
 
 | Stulpelis | Ką jis rodo |
 |---|---|

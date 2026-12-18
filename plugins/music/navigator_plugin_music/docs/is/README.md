@@ -5,9 +5,9 @@ lög eftir þeim og breytir þeim.
 
 ## Á spjöldunum
 
-`Valkostir > Dálkar` (í nákvæmri sýn) býður *Flytjandi*, *Plata*, *Heiti*, *Lag nr.* (`3/12`) og *Lengd* (`3:45`),
-alla óvirka í fyrstu. `Alt+B` (röð) býður *eftir plötu og lagi*: eftir flytjanda plötu, plötu, diski og lagi, eins og
-plata er spiluð.
+Glugginn *Dálkastillingar* (`Alt+K`) býður, fyrir nákvæmu sýnina, *Flytjandi*, *Plata*, *Heiti*, *Lag nr.* (`3/12`) og
+*Lengd* (`3:45`), alla óvirka í fyrstu. `Alt+B` (röð) býður *eftir plötu og lagi*: eftir flytjanda plötu, plötu, diski
+og lagi, eins og plata er spiluð.
 
 Lögin eru aðeins lesin á meðan einn þessara dálka er sýndur, eða spjaldinu er raðað eftir plötu, svo mappa þar sem þú
 notar þá ekki kostar ekkert.

@@ -4,7 +4,7 @@ Le plugin music lit les balises de vos morceaux (MP3, FLAC, Ogg, Opus, M4A et d'
 
 ## Dans les panneaux
 
-`Options > Colonnes` (en vue détaillée) propose *Artiste*, *Album*, *Titre*, *Piste* (`3/12`) et *Durée* (`3:45`), toutes désactivées au départ. `Alt+B` (ordre de tri) propose *par album et piste* : par artiste de l'album, album, disque et piste, dans l'ordre où l'album se joue.
+La boîte *Réglage des colonnes* (`Alt+K`) propose, pour la vue détaillée, *Artiste*, *Album*, *Titre*, *Piste* (`3/12`) et *Durée* (`3:45`), toutes désactivées au départ. `Alt+B` (ordre de tri) propose *par album et piste* : par artiste de l'album, album, disque et piste, dans l'ordre où l'album se joue.
 
 Les morceaux ne sont lus que tant que l'une de ces colonnes est affichée, ou que le panneau est trié par album : un répertoire où vous ne les utilisez pas ne coûte donc rien.
 

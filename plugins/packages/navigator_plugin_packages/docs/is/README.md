@@ -4,7 +4,7 @@ Viðbótin packages segir þér úr hvaða uppsettum pakka skrá kom og leyfir �
 
 ## Dálkurinn Pakki
 
-`Valkostir > Dálkar` (í nákvæmri sýn) býður dálkinn *Pakki*, óvirkan í fyrstu: pakkann sem setti upp hverja skrá. Skrár sem enginn pakki setti upp, og möppur sem margir pakkar deila, sýna ekkert. `Alt+B` (röð) býður *eftir pakka*.
+Glugginn *Dálkastillingar* (`Alt+K`) býður dálkinn *Pakki* fyrir nákvæmu sýnina, óvirkan í fyrstu: pakkann sem setti upp hverja skrá. Skrár sem enginn pakki setti upp, og möppur sem margir pakkar deila, sýna ekkert. `Alt+B` (röð) býður *eftir pakka*.
 
 Í fyrsta skipti sem dálkurinn er sýndur er pakkagagnagrunnurinn lesinn í bakgrunni, sem tekur nokkrar sekúndur á kerfi með marga pakka; dálkurinn fyllist þegar því er lokið. Hann er aðeins lesinn aftur eftir að pakkar eru settir upp eða fjarlægðir.
 

@@ -6,9 +6,9 @@ Fedore a openSUSE.
 
 ## Stĺpec Balík
 
-`Možnosti > Stĺpce` (v podrobnom zobrazení) obsahuje stĺpec *Balík*, na začiatku vypnutý: balík, ktorý daný súbor
-nainštaloval. Súbory, ktoré nenainštaloval žiadny balík, a adresáre, ktoré zdieľa niekoľko balíkov, nezobrazujú nič.
-`Alt+B` (poradie triedenia) obsahuje *podľa balíka*.
+Okno *Nastavenie stĺpcov* (`Alt+K`) má pre podrobné zobrazenie stĺpec *Balík*, na začiatku vypnutý: balík, ktorý daný
+súbor nainštaloval. Súbory, ktoré nenainštaloval žiadny balík, a adresáre, ktoré zdieľa niekoľko balíkov, nezobrazujú
+nič. `Alt+B` (poradie triedenia) obsahuje *podľa balíka*.
 
 Keď sa stĺpec zobrazí prvýkrát, databáza balíkov sa načíta na pozadí, čo v systéme s mnohými balíkmi trvá niekoľko
 sekúnd; stĺpec sa vyplní, keď je hotovo. Znova sa načíta len po inštalácii alebo odstránení balíkov.

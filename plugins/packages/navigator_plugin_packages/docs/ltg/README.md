@@ -4,7 +4,7 @@ Pakotņu spraudnis ruoda, nu kuruos instalātuos pakotnis ir fails, i ļaun apsa
 
 ## Pakotnis kolona
 
-`Īstatejumi > Kolonys` (detalizātajā skotā) pīduovoj kolonu *Pakotne*, suokumā izslāgtu: pakotni, kura instaleja kotru failu. Failim, kurus naviena pakotne nainstaleja, i direktorejom, kuras ir kūpeigys vairuokom pakotnem, nikas nateik ruodeits. `Alt+B` (kuortuošona) pīduovoj *piec pakotnis*.
+Lūgs *Kolonu īstateišona* (`Alt+K`) detalizātajam skotam pīduovoj kolonu *Pakotne*, suokumā izslāgtu: pakotni, kura instaleja kotru failu. Failim, kurus naviena pakotne nainstaleja, i direktorejom, kuras ir kūpeigys vairuokom pakotnem, nikas nateik ruodeits. `Alt+B` (kuortuošona) pīduovoj *piec pakotnis*.
 
 Pyrmū reizi, kod kolona teik paruodeita, pakotņu datubaze teik nūlaseita fonā, kas sistemā ar daudzom pakotnem aizjem dažys sekundis; kod tys pabeigts, kolona aizapylda. Atkuortuoti jei teik nūlaseita tik piec tuo, kod pakotnis instalātys voi nūjimtys.
 

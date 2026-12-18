@@ -6,7 +6,7 @@ Python (`pip install Pillow`); bila hiyo amri huwa na rangi hafifu na husema hiv
 
 ## Kwenye paneli
 
-`Chaguo > Safu wima` (katika mwonekano wa kina) ina safu wima tatu, zimezimwa mwanzoni:
+Kisanduku cha *Usanidi wa safu wima* (`Alt+K`) kina safu wima tatu kwa mwonekano wa kina, zimezimwa mwanzoni:
 
 | Safu wima | Inaonyesha nini |
 |---|---|

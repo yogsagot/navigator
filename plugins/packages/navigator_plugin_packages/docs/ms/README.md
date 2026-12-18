@@ -6,9 +6,9 @@ Ubuntu, milik pacman pada Arch, milik rpm pada Fedora dan openSUSE.
 
 ## Lajur Pakej
 
-`Pilihan > Lajur` (dalam paparan terperinci) mempunyai lajur *Pakej*, dimatikan pada mulanya: pakej yang memasang
-setiap fail. Fail yang tidak dipasang oleh mana-mana pakej, dan direktori yang dikongsi oleh beberapa pakej, tidak
-menunjukkan apa-apa. `Alt+B` (susunan) mempunyai *mengikut pakej*.
+Kotak *Tetapan Lajur* (`Alt+K`) mempunyai lajur *Pakej* untuk paparan terperinci, dimatikan pada mulanya: pakej yang
+memasang setiap fail. Fail yang tidak dipasang oleh mana-mana pakej, dan direktori yang dikongsi oleh beberapa pakej,
+tidak menunjukkan apa-apa. `Alt+B` (susunan) mempunyai *mengikut pakej*.
 
 Kali pertama lajur itu dipaparkan, pangkalan data pakej dibaca di latar belakang, yang mengambil masa beberapa saat
 pada sistem yang mempunyai banyak pakej; lajur diisi apabila ia selesai. Ia dibaca semula hanya selepas pakej dipasang

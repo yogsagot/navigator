@@ -6,8 +6,8 @@ pacman-yňkyny, Fedora we openSUSE-de rpm-iňkini.
 
 ## Paket sütüni
 
-`Parametrler > Sütünler` (doly görnüşde) *Paket* sütünini berýär, başda öçürilen: her faýly gurnan paket. Hiç bir
-paketiň gurnamadyk faýllary we birnäçe paketiň paýlaşýan bukjalary hiç zat görkezmeýär. `Alt+B` (tertip)
+*Sütünleri sazlamak* penjiresinde (`Alt+K`) jikme-jik görnüş üçin *Paket* sütüni bar, başda öçürilen: her faýly gurnan
+paket. Hiç bir paketiň gurnamadyk faýllary we birnäçe paketiň paýlaşýan bukjalary hiç zat görkezmeýär. `Alt+B` (tertip)
 *paket boýunça* tertibini berýär.
 
 Sütün ilkinji gezek görkezilende paket maglumatlar binýady fonda okalýar, bu köp paketli ulgamda birnäçe sekunt

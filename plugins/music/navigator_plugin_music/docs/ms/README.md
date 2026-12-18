@@ -5,9 +5,9 @@ semula lagu mengikutnya, dan menyuntingnya.
 
 ## Dalam panel
 
-`Pilihan > Lajur` (dalam paparan terperinci) mempunyai *Artis*, *Album*, *Tajuk*, *Trek* (`3/12`) dan *Tempoh*
-(`3:45`), semuanya dimatikan pada mulanya. `Alt+B` (susunan) mempunyai *mengikut album dan trek*: mengikut artis
-album, album, cakera dan trek, seperti album dimainkan.
+Kotak *Tetapan Lajur* (`Alt+K`) mempunyai, untuk paparan terperinci, *Artis*, *Album*, *Tajuk*, *Trek* (`3/12`) dan
+*Tempoh* (`3:45`), semuanya dimatikan pada mulanya. `Alt+B` (susunan) mempunyai *mengikut album dan trek*: mengikut
+artis album, album, cakera dan trek, seperti album dimainkan.
 
 Lagu dibaca hanya semasa salah satu lajur ini dipaparkan, atau panel disusun mengikut album, jadi direktori yang
 anda tidak menggunakannya tidak menanggung sebarang kos.

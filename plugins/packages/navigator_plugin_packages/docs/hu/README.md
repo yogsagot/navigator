@@ -4,7 +4,7 @@ A packages bővítmény megmondja, melyik telepített csomagból származik egy 
 
 ## A Csomag oszlop
 
-A `Beállítások > Oszlopok` (részletes nézetben) kínál egy *Csomag* oszlopot, kezdetben kikapcsolva: azt a csomagot, amely az adott fájlt telepítette. Azok a fájlok, amelyeket egyetlen csomag sem telepített, és azok a könyvtárak, amelyeken több csomag osztozik, nem mutatnak semmit. Az `Alt+B` (sorrend) kínálja a *csomag szerint* rendezést.
+Az *Oszlopok beállítása* ablak (`Alt+K`) a részletes nézethez kínál egy *Csomag* oszlopot, kezdetben kikapcsolva: azt a csomagot, amely az adott fájlt telepítette. Azok a fájlok, amelyeket egyetlen csomag sem telepített, és azok a könyvtárak, amelyeken több csomag osztozik, nem mutatnak semmit. Az `Alt+B` (sorrend) kínálja a *csomag szerint* rendezést.
 
 Amikor az oszlop először látható, a csomagadatbázis beolvasása a háttérben történik, ami sok csomagot tartalmazó rendszeren néhány másodpercig tart; az oszlop akkor töltődik ki, amikor ez kész. Újra csak csomagok telepítése vagy eltávolítása után olvassa be.
 

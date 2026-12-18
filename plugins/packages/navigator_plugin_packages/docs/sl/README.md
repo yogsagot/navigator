@@ -6,8 +6,8 @@ openSUSE.
 
 ## Stolpec Paket
 
-`Možnosti > Stolpci` (v podrobnem pogledu) ima stolpec *Paket*, na začetku izklopljen: paket, ki je namestil
-posamezno datoteko. Datoteke, ki jih ni namestil noben paket, in mape, ki si jih deli več paketov, ne prikažejo
+Okno *Nastavitev stolpcev* (`Alt+K`) ima za podroben pogled stolpec *Paket*, na začetku izklopljen: paket, ki je
+namestil posamezno datoteko. Datoteke, ki jih ni namestil noben paket, in mape, ki si jih deli več paketov, ne prikažejo
 ničesar. `Alt+B` (vrstni red razvrščanja) ima *po paketu*.
 
 Ko je stolpec prvič prikazan, se zbirka paketov prebere v ozadju, kar v sistemu z veliko paketi traja nekaj sekund;

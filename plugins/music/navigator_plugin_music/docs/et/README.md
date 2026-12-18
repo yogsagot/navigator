@@ -4,7 +4,7 @@ Plugin music loeb teie lugude silte (MP3, FLAC, Ogg, Opus, M4A ja teised), näit
 
 ## Paneelidel
 
-`Valikud > Veerud` (detailses vaates) pakub veerge *Esitaja*, *Album*, *Pealkiri*, *Lugu* (`3/12`) ja *Kestus* (`3:45`), mis on alguses kõik väljas. `Alt+B` (järjestus) pakub valikut *albumi ja loo järgi*: albumi esitaja, albumi, plaadi ja loo järgi, nii nagu album mängib.
+Dialoogis *Veergude seadistus* (`Alt+K`) on detailse vaate jaoks veerud *Esitaja*, *Album*, *Pealkiri*, *Lugu* (`3/12`) ja *Kestus* (`3:45`), mis on alguses kõik väljas. `Alt+B` (järjestus) pakub valikut *albumi ja loo järgi*: albumi esitaja, albumi, plaadi ja loo järgi, nii nagu album mängib.
 
 Lugusid loetakse ainult siis, kui mõni neist veergudest on näha või paneel on sorditud albumi järgi, nii et kataloog, kus te neid ei kasuta, ei maksa midagi.
 

@@ -4,7 +4,7 @@ photos plagini şəklin EXIF məlumatlarında yazılanları panellərdə göstə
 
 ## Panellərdə
 
-`Seçimlər > Sütunlar` (təfsilatlı görünüşdə) üç sütun verir, əvvəlcə hamısı söndürülüb:
+*Sütunları qur* qutusu (`Alt+K`) təfsilatlı görünüş üçün üç sütun verir, əvvəlcə hamısı söndürülüb:
 
 | Sütun | Nə göstərir |
 |---|---|

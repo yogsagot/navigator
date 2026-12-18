@@ -6,9 +6,9 @@ lui rpm pe Fedora și openSUSE.
 
 ## Coloana Pachet
 
-`Opțiuni > Coloane` (în modul detaliat) are o coloană *Pachet*, dezactivată la început: pachetul care a instalat
-fiecare fișier. Fișierele pe care nu le-a instalat niciun pachet și directoarele pe care le împart mai multe pachete nu
-afișează nimic. `Alt+B` (ordinea de sortare) are *după pachet*.
+Caseta *Configurare coloane* (`Alt+K`) are pentru vizualizarea detaliată o coloană *Pachet*, dezactivată la început:
+pachetul care a instalat fiecare fișier. Fișierele pe care nu le-a instalat niciun pachet și directoarele pe care le
+împart mai multe pachete nu afișează nimic. `Alt+B` (ordinea de sortare) are *după pachet*.
 
 Prima dată când coloana este afișată, baza de date de pachete este citită în fundal, ceea ce durează câteva secunde pe
 un sistem cu multe pachete; coloana se completează când s-a terminat. Este recitită doar după ce se instalează sau se

@@ -4,7 +4,7 @@ music-laajennus lukee kappaleidesi tunnisteet (MP3, FLAC, Ogg, Opus, M4A ja muut
 
 ## Paneeleissa
 
-`Valinnat > Sarakkeet` (yksityiskohtaisessa näkymässä) sisältää sarakkeet *Esittäjä*, *Albumi*, *Nimi*, *Kappale* (`3/12`) ja *Pituus* (`3:45`), aluksi kaikki pois päältä. `Alt+B` (lajittelujärjestys) sisältää vaihtoehdon *albumin ja kappaleen mukaan*: albumin esittäjän, albumin, levyn ja kappaleen mukaan, siinä järjestyksessä kuin albumi soi.
+Valintaikkunassa *Sarakkeiden asetukset* (`Alt+K`) on yksityiskohtaista näkymää varten sarakkeet *Esittäjä*, *Albumi*, *Nimi*, *Kappale* (`3/12`) ja *Pituus* (`3:45`), aluksi kaikki pois päältä. `Alt+B` (lajittelujärjestys) sisältää vaihtoehdon *albumin ja kappaleen mukaan*: albumin esittäjän, albumin, levyn ja kappaleen mukaan, siinä järjestyksessä kuin albumi soi.
 
 Kappaleet luetaan vain silloin, kun jokin näistä sarakkeista on näkyvissä tai paneeli on lajiteltu albumin mukaan, joten hakemisto, jossa et niitä käytä, ei maksa mitään.
 

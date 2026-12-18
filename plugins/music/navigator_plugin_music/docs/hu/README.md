@@ -5,8 +5,8 @@ panelekben, átnevezi szerintük a dalokat, és szerkeszti őket.
 
 ## A panelekben
 
-A `Beállítások > Oszlopok` (részletes nézetben) kínálja az *Előadó*, *Album*, *Cím*, *Szám* (`3/12`) és *Hossz*
-(`3:45`) oszlopot, kezdetben mindegyik kikapcsolva. Az `Alt+B` (sorrend) kínálja az *album és szám szerint*
+Az *Oszlopok beállítása* ablak (`Alt+K`) a részletes nézethez kínálja az *Előadó*, *Album*, *Cím*, *Szám* (`3/12`) és
+*Hossz* (`3:45`) oszlopot, kezdetben mindegyik kikapcsolva. Az `Alt+B` (sorrend) kínálja az *album és szám szerint*
 rendezést: albumelőadó, album, lemez és szám szerint, ahogy az album lejátszódik.
 
 A dalokat csak akkor olvassa be, ha ezen oszlopok egyike látható, vagy a panel album szerint van rendezve, így egy

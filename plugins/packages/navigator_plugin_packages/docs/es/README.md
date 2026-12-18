@@ -4,7 +4,7 @@ El complemento packages le indica de qué paquete instalado procede un archivo y
 
 ## La columna Paquete
 
-`Opciones > Columnas` (en la vista detallada) tiene una columna *Paquete*, desactivada al principio: el paquete que instaló cada archivo. Los archivos que no instaló ningún paquete, y los directorios que comparten varios paquetes, no muestran nada. `Alt+B` (orden) tiene *por paquete*.
+El cuadro *Configurar columnas* (`Alt+K`) tiene una columna *Paquete* para la vista detallada, desactivada al principio: el paquete que instaló cada archivo. Los archivos que no instaló ningún paquete, y los directorios que comparten varios paquetes, no muestran nada. `Alt+B` (orden) tiene *por paquete*.
 
 La primera vez que se muestra la columna, la base de datos de paquetes se lee en segundo plano, lo que tarda unos segundos en un sistema con muchos paquetes; la columna se rellena cuando termina. Solo se vuelve a leer después de instalar o quitar paquetes.
 

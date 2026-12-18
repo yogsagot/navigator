@@ -6,7 +6,7 @@ pa të komandat janë gri dhe e thonë këtë.
 
 ## Në panele
 
-`Opsione > Kolonat` (në pamjen e detajuar) ka tri kolona, të fikura në fillim:
+Kutia *Cilësimi i kolonave* (`Alt+K`) ka tri kolona për pamjen e detajuar, të fikura në fillim:
 
 | Kolona | Çfarë shfaq |
 |---|---|

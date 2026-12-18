@@ -4,7 +4,7 @@ Zásuvný modul photos ukazuje v panelech, co o obrázku říkají jeho údaje E
 
 ## V panelech
 
-`Volby > Sloupce` (v podrobném zobrazení) nabízí tři sloupce, zpočátku vypnuté:
+Okno *Nastavení sloupců* (`Alt+K`) nabízí pro podrobné zobrazení tři sloupce, zpočátku vypnuté:
 
 | Sloupec | Co ukazuje |
 |---|---|

@@ -5,9 +5,9 @@ redenumește melodiile după ele și le editează.
 
 ## În panouri
 
-`Opțiuni > Coloane` (în modul detaliat) are *Artist*, *Album*, *Titlu*, *Pistă* (`3/12`) și *Durată* (`3:45`),
-toate dezactivate la început. `Alt+B` (ordinea de sortare) are *după album și pistă*: după artistul albumului, album,
-disc și pistă, așa cum se ascultă un album.
+Caseta *Configurare coloane* (`Alt+K`) are pentru vizualizarea detaliată *Artist*, *Album*, *Titlu*, *Pistă* (`3/12`) și
+*Durată* (`3:45`), toate dezactivate la început. `Alt+B` (ordinea de sortare) are *după album și pistă*: după artistul
+albumului, album, disc și pistă, așa cum se ascultă un album.
 
 Melodiile sunt citite doar cât timp este afișată una dintre aceste coloane sau panoul este sortat după album, așa că
 un director în care nu le folosiți nu costă nimic.

@@ -6,7 +6,7 @@ gemaakt zijn en zet veel afbeeldingen tegelijk om. Hij heeft Pillow nodig, de be
 
 ## In de panelen
 
-`Opties > Kolommen` (in de gedetailleerde weergave) heeft drie kolommen, aanvankelijk uit:
+Het venster *Kolommen instellen* (`Alt+K`) heeft voor de gedetailleerde weergave drie kolommen, aanvankelijk uit:
 
 | Kolom | Wat ze toont |
 |---|---|

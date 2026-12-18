@@ -6,7 +6,7 @@ state scattate e trasforma molte immagini in una volta. Richiede Pillow, la libr
 
 ## Nei pannelli
 
-`Opzioni > Colonne` (nella vista dettagliata) offre tre colonne, disattivate all'inizio:
+Il riquadro *Impostazione colonne* (`Alt+K`) offre tre colonne per la vista dettagliata, disattivate all'inizio:
 
 | Colonna | Che cosa mostra |
 |---|---|

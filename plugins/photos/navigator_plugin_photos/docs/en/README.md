@@ -6,7 +6,7 @@ commands are greyed and say so.
 
 ## In the panels
 
-`Options > Columns` (in the detailed view) has three columns, off at first:
+The *Columns Setup* box (`Alt+K`) has three columns for the detailed view, off at first:
 
 | Column | What it shows |
 |---|---|

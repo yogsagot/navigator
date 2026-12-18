@@ -6,7 +6,7 @@ sem ele os comandos ficam acinzentados e dizem isso.
 
 ## Nos painéis
 
-`Opções > Colunas` (no modo detalhado) tem três colunas, desligadas de início:
+A caixa *Configurar colunas* (`Alt+K`) tem três colunas para a visão detalhada, desligadas de início:
 
 | Coluna | O que mostra |
 |---|---|

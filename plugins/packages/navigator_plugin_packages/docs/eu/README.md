@@ -4,7 +4,7 @@ packages osagarriak fitxategi bat zein pakete instalatutatik datorren esaten diz
 
 ## Paketea zutabea
 
-`Aukerak > Zutabeak` aukerak (ikuspegi xehatuan) *Paketea* zutabea du, hasieran desaktibatuta: fitxategi bakoitza instalatu zuen paketea. Inongo paketek instalatu ez dituen fitxategiek, eta hainbat paketek partekatzen dituzten karpetek, ez dute ezer erakusten. `Alt+B` teklak (ordena) *paketearen arabera* du.
+*Zutabeen ezarpenak* koadroak (`Alt+K`) *Paketea* zutabea du ikuspegi xehaturako, hasieran desaktibatuta: fitxategi bakoitza instalatu zuen paketea. Inongo paketek instalatu ez dituen fitxategiek, eta hainbat paketek partekatzen dituzten karpetek, ez dute ezer erakusten. `Alt+B` teklak (ordena) *paketearen arabera* du.
 
 Zutabea lehen aldiz erakusten denean, pakete-datu-basea atzeko planoan irakurtzen da, eta horrek segundo batzuk behar ditu pakete asko dituen sistema batean; zutabea irakurketa amaitzean betetzen da. Paketeak instalatu edo kendu ondoren bakarrik irakurtzen da berriro.
 

@@ -5,8 +5,8 @@ gösterir, şarkıları bunlara göre yeniden adlandırır ve bunları düzenler
 
 ## Panellerde
 
-`Seçenekler > Sütunlar` (ayrıntılı görünümde) *Sanatçı*, *Albüm*, *Başlık*, *Parça* (`3/12`) ve *Uzunluk* (`3:45`)
-sütunlarını sunar; hepsi başta kapalıdır. `Alt+B` (sıralama düzeni) *albüme ve parçaya göre* seçeneğini içerir:
+*Sütun ayarları* kutusunda (`Alt+K`) ayrıntılı görünüm için *Sanatçı*, *Albüm*, *Başlık*, *Parça* (`3/12`) ve *Uzunluk*
+(`3:45`) sütunları vardır; hepsi başta kapalıdır. `Alt+B` (sıralama düzeni) *albüme ve parçaya göre* seçeneğini içerir:
 albüm sanatçısına, albüme, diske ve parçaya göre, bir albümün çalındığı sırayla.
 
 Şarkılar yalnızca bu sütunlardan biri gösterilirken ya da panel albüme göre sıralanmışken okunur; böylece bunları

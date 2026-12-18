@@ -6,9 +6,9 @@ op Arch, van rpm op Fedora en openSUSE.
 
 ## De kolom Pakket
 
-`Opties > Kolommen` (in de gedetailleerde weergave) heeft een kolom *Pakket*, aanvankelijk uit: het pakket dat elk
-bestand heeft geïnstalleerd. Bestanden die door geen pakket zijn geïnstalleerd, en mappen die meerdere pakketten
-delen, tonen niets. `Alt+B` (sorteervolgorde) heeft *op pakket*.
+Het venster *Kolommen instellen* (`Alt+K`) heeft voor de gedetailleerde weergave een kolom *Pakket*, aanvankelijk uit:
+het pakket dat elk bestand heeft geïnstalleerd. Bestanden die door geen pakket zijn geïnstalleerd, en mappen die
+meerdere pakketten delen, tonen niets. `Alt+B` (sorteervolgorde) heeft *op pakket*.
 
 De eerste keer dat de kolom getoond wordt, wordt de pakketdatabase op de achtergrond gelezen, wat op een systeem met
 veel pakketten een paar seconden duurt; de kolom vult zich wanneer dat klaar is. Hij wordt pas opnieuw gelezen nadat

@@ -6,9 +6,9 @@ systemach Fedora i openSUSE.
 
 ## Kolumna Pakiet
 
-`Opcje > Kolumny` (w widoku szczegółowym) ma kolumnę *Pakiet*, na początku wyłączoną: pakiet, który zainstalował dany
-plik. Pliki, których nie zainstalował żaden pakiet, i katalogi współdzielone przez kilka pakietów nie pokazują nic.
-`Alt+B` (kolejność sortowania) ma *wg pakietu*.
+Okno *Ustawienia kolumn* (`Alt+K`) ma dla widoku szczegółowego kolumnę *Pakiet*, na początku wyłączoną: pakiet, który
+zainstalował dany plik. Pliki, których nie zainstalował żaden pakiet, i katalogi współdzielone przez kilka pakietów nie
+pokazują nic. `Alt+B` (kolejność sortowania) ma *wg pakietu*.
 
 Gdy kolumna zostanie pokazana po raz pierwszy, baza pakietów jest odczytywana w tle, co w systemie z wieloma pakietami
 trwa kilka sekund; kolumna wypełnia się, gdy to się skończy. Ponownie jest odczytywana dopiero po zainstalowaniu lub

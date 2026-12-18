@@ -6,9 +6,9 @@ në Arch, të rpm në Fedora dhe openSUSE.
 
 ## Kolona Paketa
 
-`Opsione > Kolonat` (në pamjen e detajuar) ka një kolonë *Paketa*, të fikur në fillim: paketa që instaloi secilin
-skedar. Skedarët që nuk i instaloi asnjë paketë, dhe dosjet që i ndajnë disa paketa, nuk shfaqin asgjë. `Alt+B`
-(renditja) ka *sipas paketës*.
+Kutia *Cilësimi i kolonave* (`Alt+K`) ka një kolonë *Paketa* për pamjen e detajuar, të fikur në fillim: paketa që
+instaloi secilin skedar. Skedarët që nuk i instaloi asnjë paketë, dhe dosjet që i ndajnë disa paketa, nuk shfaqin asgjë.
+`Alt+B` (renditja) ka *sipas paketës*.
 
 Herën e parë që shfaqet kolona, baza e të dhënave të paketave lexohet në sfond, gjë që në një sistem me shumë paketa
 zgjat disa sekonda; kolona mbushet kur mbaron. Ajo lexohet sërish vetëm pasi instalohen ose hiqen paketa.

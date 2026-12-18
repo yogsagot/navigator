@@ -4,7 +4,7 @@ Pakotņu spraudnis parāda, no kuras instalētās pakotnes nācis fails, un ļau
 
 ## Pakotnes kolonna
 
-`Iestatījumi > Kolonnas` (detalizētajā skatā) piedāvā kolonnu *Pakotne*, sākumā izslēgtu: pakotni, kas instalējusi katru failu. Failiem, kurus nav instalējusi neviena pakotne, un direktorijām, kas kopīgas vairākām pakotnēm, nekas netiek rādīts. `Alt+B` (kārtošana) piedāvā *pēc pakotnes*.
+Logs *Kolonnu iestatīšana* (`Alt+K`) detalizētajam skatam piedāvā kolonnu *Pakotne*, sākumā izslēgtu: pakotni, kas instalējusi katru failu. Failiem, kurus nav instalējusi neviena pakotne, un direktorijām, kas kopīgas vairākām pakotnēm, nekas netiek rādīts. `Alt+B` (kārtošana) piedāvā *pēc pakotnes*.
 
 Pirmo reizi, kad kolonna tiek parādīta, pakotņu datubāze tiek nolasīta fonā, kas sistēmā ar daudzām pakotnēm aizņem dažas sekundes; kad tas paveikts, kolonna aizpildās. Atkārtoti tā tiek nolasīta tikai pēc tam, kad pakotnes instalētas vai noņemtas.
 

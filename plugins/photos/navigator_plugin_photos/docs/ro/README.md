@@ -6,7 +6,7 @@ fotografiate și transformă multe imagini deodată. Are nevoie de Pillow, bibli
 
 ## În panouri
 
-`Opțiuni > Coloane` (în modul detaliat) are trei coloane, dezactivate la început:
+Caseta *Configurare coloane* (`Alt+K`) are pentru vizualizarea detaliată trei coloane, dezactivate la început:
 
 | Coloană | Ce afișează |
 |---|---|

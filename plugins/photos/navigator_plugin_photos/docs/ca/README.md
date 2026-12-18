@@ -4,7 +4,7 @@ El connector photos mostra als plafons el que diu l'EXIF d'una imatge, reanomena
 
 ## Als plafons
 
-`Opcions > Columnes` (a la vista detallada) té tres columnes, desactivades al principi:
+El quadre *Configuració de columnes* (`Alt+K`) té tres columnes per a la vista detallada, desactivades al principi:
 
 | Columna | Què mostra |
 |---|---|

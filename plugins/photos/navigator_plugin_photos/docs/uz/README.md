@@ -6,7 +6,7 @@ vaqti boʻyicha nomlaydi va koʻp rasmni birdaniga oʻzgartiradi. Unga Pillow, P
 
 ## Panellarda
 
-`Parametrlar > Ustunlar` (batafsil koʻrinishda) uchta ustun beradi, boshida hammasi oʻchiq:
+*Ustunlarni sozlash* oynasida (`Alt+K`) batafsil koʻrinish uchun uchta ustun bor, boshida hammasi oʻchiq:
 
 | Ustun | Nimani koʻrsatadi |
 |---|---|

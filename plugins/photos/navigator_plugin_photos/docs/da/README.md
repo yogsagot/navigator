@@ -4,7 +4,7 @@ Pluginet photos viser i panelerne, hvad et billedes EXIF siger, omdøber billede
 
 ## I panelerne
 
-`Valg > Kolonner` (i den detaljerede visning) har tre kolonner, slået fra fra start:
+Boksen *Kolonneopsætning* (`Alt+K`) har tre kolonner til den detaljerede visning, slået fra fra start:
 
 | Kolonne | Hvad den viser |
 |---|---|

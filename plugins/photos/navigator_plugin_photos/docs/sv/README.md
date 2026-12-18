@@ -6,7 +6,7 @@ kommandona gråa och säger det.
 
 ## I panelerna
 
-`Alternativ > Kolumner` (i den detaljerade vyn) har tre kolumner, av från början:
+Rutan *Kolumninställningar* (`Alt+K`) har tre kolumner för den detaljerade vyn, av från början:
 
 | Kolumn | Vad den visar |
 |---|---|

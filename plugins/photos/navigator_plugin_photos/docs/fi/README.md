@@ -4,7 +4,7 @@ photos-laajennus näyttää paneeleissa, mitä kuvan EXIF-tiedot kertovat, nime�
 
 ## Paneeleissa
 
-`Valinnat > Sarakkeet` (yksityiskohtaisessa näkymässä) sisältää kolme saraketta, aluksi pois päältä:
+Valintaikkunassa *Sarakkeiden asetukset* (`Alt+K`) on yksityiskohtaista näkymää varten kolme saraketta, aluksi pois päältä:
 
 | Sarake | Mitä se näyttää |
 |---|---|

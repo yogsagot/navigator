@@ -4,7 +4,7 @@ Le plugin photos affiche dans les panneaux ce que dit l'EXIF d'une image, renomm
 
 ## Dans les panneaux
 
-`Options > Colonnes` (en vue détaillée) propose trois colonnes, désactivées au départ :
+La boîte *Réglage des colonnes* (`Alt+K`) propose trois colonnes pour la vue détaillée, désactivées au départ :
 
 | Colonne | Ce qu'elle affiche |
 |---|---|

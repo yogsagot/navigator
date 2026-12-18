@@ -5,9 +5,9 @@ sangene nye navn etter dem og redigerer dem.
 
 ## I panelene
 
-`Alternativer > Kolonner` (i den detaljerte visningen) har *Artist*, *Album*, *Tittel*, *Spor* (`3/12`) og *Lengde*
-(`3:45`), alle av i begynnelsen. `Alt+B` (sorteringsrekkefølge) har *etter album og spor*: etter albumartist, album,
-plate og spor, slik et album spilles.
+Boksen *Kolonneoppsett* (`Alt+K`) har, for den detaljerte visningen, *Artist*, *Album*, *Tittel*, *Spor* (`3/12`) og
+*Lengde* (`3:45`), alle av i begynnelsen. `Alt+B` (sorteringsrekkefølge) har *etter album og spor*: etter albumartist,
+album, plate og spor, slik et album spilles.
 
 Sangene leses bare mens én av disse kolonnene vises, eller panelet er sortert etter album, så en mappe der du ikke
 bruker dem, koster ingenting.

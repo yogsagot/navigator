@@ -6,7 +6,7 @@ itu diambil, dan mengubah banyak gambar sekaligus. Plugin ini memerlukan Pillow,
 
 ## Di panel
 
-`Opsi > Kolom` (dalam tampilan rinci) memiliki tiga kolom, semuanya mati pada awalnya:
+Kotak *Atur Kolom* (`Alt+K`) memiliki tiga kolom untuk tampilan rinci, semuanya mati pada awalnya:
 
 | Kolom | Apa yang ditampilkannya |
 |---|---|

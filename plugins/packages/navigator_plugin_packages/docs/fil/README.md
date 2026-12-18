@@ -4,7 +4,7 @@ Sinasabi sa iyo ng packages plugin kung saang naka-install na package nanggaling
 
 ## Ang column na Package
 
-May column na *Package* ang `Mga opsyon > Mga column` (sa detalyadong view), naka-off sa simula: ang package na nag-install ng bawat file. Walang ipinapakita ang mga file na hindi in-install ng anumang package, at ang mga direktoryong pinaghahatian ng ilang package. May *ayon sa package* ang `Alt+B` (ayos ng pagkakasunod).
+May column na *Package* ang box na *Ayos ng mga Column* (`Alt+K`) para sa detalyadong view, naka-off sa simula: ang package na nag-install ng bawat file. Walang ipinapakita ang mga file na hindi in-install ng anumang package, at ang mga direktoryong pinaghahatian ng ilang package. May *ayon sa package* ang `Alt+B` (ayos ng pagkakasunod).
 
 Sa unang pagkakataong ipakita ang column, binabasa ang package database sa background, na tumatagal nang ilang segundo sa system na maraming package; napupunan ang column kapag tapos na ito. Binabasa itong muli lamang pagkatapos mag-install o mag-alis ng mga package.
 

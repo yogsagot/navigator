@@ -4,7 +4,7 @@ Zásuvný modul music čte tagy vašich skladeb – MP3, FLAC, Ogg, Opus, M4A a 
 
 ## V panelech
 
-`Volby > Sloupce` (v podrobném zobrazení) nabízí *Umělec*, *Album*, *Název*, *Skladba* (`3/12`) a *Délka* (`3:45`), zpočátku všechny vypnuté. `Alt+B` (pořadí řazení) nabízí *podle alba a skladby*: podle umělce alba, alba, disku a skladby, tak jak album hraje.
+Okno *Nastavení sloupců* (`Alt+K`) nabízí pro podrobné zobrazení *Umělec*, *Album*, *Název*, *Skladba* (`3/12`) a *Délka* (`3:45`), zpočátku všechny vypnuté. `Alt+B` (pořadí řazení) nabízí *podle alba a skladby*: podle umělce alba, alba, disku a skladby, tak jak album hraje.
 
 Skladby se čtou jen tehdy, je-li zobrazen některý z těchto sloupců nebo je panel seřazen podle alba, takže adresář, kde je nepoužíváte, nic nestojí.
 

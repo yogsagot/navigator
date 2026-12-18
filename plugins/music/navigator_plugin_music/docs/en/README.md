@@ -5,9 +5,9 @@ renames songs by them, and edits them.
 
 ## In the panels
 
-`Options > Columns` (in the detailed view) has *Artist*, *Album*, *Title*, *Track* (`3/12`) and *Length* (`3:45`),
-all off at first. `Alt+B` (sort order) has *by album and track*: by album artist, album, disc and track, the way an
-album plays.
+The *Columns Setup* box (`Alt+K`) has, for the detailed view, *Artist*, *Album*, *Title*, *Track* (`3/12`) and *Length*
+(`3:45`), all off at first. `Alt+B` (sort order) has *by album and track*: by album artist, album, disc and track, the
+way an album plays.
 
 The songs are read only while one of these columns is shown, or the panel is sorted by album, so a directory where
 you do not use them costs nothing.

@@ -6,9 +6,9 @@ Fedora e no openSUSE.
 
 ## A coluna Pacote
 
-`Opções > Colunas` (no modo detalhado) tem uma coluna *Pacote*, desligada de início: o pacote que instalou cada
-arquivo. Arquivos que nenhum pacote instalou, e diretórios que vários pacotes compartilham, não mostram nada. `Alt+B`
-(ordem) tem *por pacote*.
+A caixa *Configurar colunas* (`Alt+K`) tem uma coluna *Pacote* para a visão detalhada, desligada de início: o pacote que
+instalou cada arquivo. Arquivos que nenhum pacote instalou, e diretórios que vários pacotes compartilham, não mostram
+nada. `Alt+B` (ordem) tem *por pacote*.
 
 Na primeira vez que a coluna é mostrada, o banco de dados de pacotes é lido em segundo plano, o que leva alguns
 segundos num sistema com muitos pacotes; a coluna é preenchida quando isso termina. Ele só é lido de novo depois que

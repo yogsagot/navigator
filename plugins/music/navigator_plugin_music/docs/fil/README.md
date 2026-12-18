@@ -4,7 +4,7 @@ Binabasa ng music plugin ang mga tag ng iyong mga kanta (MP3, FLAC, Ogg, Opus, M
 
 ## Sa mga panel
 
-May *Artist*, *Album*, *Pamagat*, *Track* (`3/12`) at *Haba* (`3:45`) ang `Mga opsyon > Mga column` (sa detalyadong view), lahat naka-off sa simula. May *ayon sa album at track* ang `Alt+B` (ayos ng pagkakasunod): ayon sa artist ng album, album, disc at track, sa ayos na pagtugtog ng album.
+May *Artist*, *Album*, *Pamagat*, *Track* (`3/12`) at *Haba* (`3:45`) ang box na *Ayos ng mga Column* (`Alt+K`) para sa detalyadong view, lahat naka-off sa simula. May *ayon sa album at track* ang `Alt+B` (ayos ng pagkakasunod): ayon sa artist ng album, album, disc at track, sa ayos na pagtugtog ng album.
 
 Binabasa lang ang mga kanta habang nakikita ang isa sa mga column na ito, o habang nakaayos ayon sa album ang panel, kaya walang gastos ang isang direktoryo kung saan hindi mo ginagamit ang mga ito.
 

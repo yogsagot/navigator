@@ -4,7 +4,7 @@ Pluginet music læser tags i dine sange – MP3, FLAC, Ogg, Opus, M4A og andre �
 
 ## I panelerne
 
-`Valg > Kolonner` (i den detaljerede visning) har *Kunstner*, *Album*, *Titel*, *Nummer* (`3/12`) og *Længde* (`3:45`), alle slået fra fra start. `Alt+B` (sorteringsrækkefølge) har *efter album og nummer*: efter albumkunstner, album, disk og nummer, sådan som et album spilles.
+Boksen *Kolonneopsætning* (`Alt+K`) har til den detaljerede visning *Kunstner*, *Album*, *Titel*, *Nummer* (`3/12`) og *Længde* (`3:45`), alle slået fra fra start. `Alt+B` (sorteringsrækkefølge) har *efter album og nummer*: efter albumkunstner, album, disk og nummer, sådan som et album spilles.
 
 Sangene læses kun, mens en af disse kolonner vises, eller panelet er sorteret efter album, så en mappe, hvor du ikke bruger dem, koster ingenting.
 

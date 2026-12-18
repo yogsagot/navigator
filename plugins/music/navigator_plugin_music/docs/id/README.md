@@ -5,9 +5,9 @@ nama lagu menurut tag tersebut, dan menyuntingnya.
 
 ## Di panel
 
-`Opsi > Kolom` (dalam tampilan rinci) memiliki *Artis*, *Album*, *Judul*, *Nomor trek* (`3/12`) dan *Durasi* (`3:45`),
-semuanya mati pada awalnya. `Alt+B` (urutan) memiliki *menurut album dan trek*: menurut artis album, album, cakram dan
-trek, seperti urutan album diputar.
+Kotak *Atur Kolom* (`Alt+K`) memiliki, untuk tampilan rinci, *Artis*, *Album*, *Judul*, *Nomor trek* (`3/12`) dan
+*Durasi* (`3:45`), semuanya mati pada awalnya. `Alt+B` (urutan) memiliki *menurut album dan trek*: menurut artis album,
+album, cakram dan trek, seperti urutan album diputar.
 
 Lagu hanya dibaca selama salah satu kolom ini ditampilkan, atau panel diurutkan menurut album, sehingga direktori
 tempat Anda tidak memakainya tidak menimbulkan biaya apa pun.

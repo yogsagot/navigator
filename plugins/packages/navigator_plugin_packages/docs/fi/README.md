@@ -4,7 +4,7 @@ packages-laajennus kertoo, mistä asennetusta paketista tiedosto on peräisin, j
 
 ## Paketti-sarake
 
-`Valinnat > Sarakkeet` (yksityiskohtaisessa näkymässä) sisältää sarakkeen *Paketti*, aluksi pois päältä: paketti, joka asensi kunkin tiedoston. Tiedostot, joita mikään paketti ei asentanut, ja hakemistot, jotka ovat useiden pakettien yhteisiä, eivät näytä mitään. `Alt+B` (lajittelujärjestys) sisältää vaihtoehdon *paketin mukaan*.
+Valintaikkunassa *Sarakkeiden asetukset* (`Alt+K`) on yksityiskohtaista näkymää varten sarake *Paketti*, aluksi pois päältä: paketti, joka asensi kunkin tiedoston. Tiedostot, joita mikään paketti ei asentanut, ja hakemistot, jotka ovat useiden pakettien yhteisiä, eivät näytä mitään. `Alt+B` (lajittelujärjestys) sisältää vaihtoehdon *paketin mukaan*.
 
 Kun sarake näytetään ensimmäisen kerran, pakettitietokanta luetaan taustalla, mikä vie muutaman sekunnin järjestelmässä, jossa on paljon paketteja; sarake täyttyy, kun lukeminen on valmis. Tietokanta luetaan uudelleen vain sen jälkeen, kun paketteja on asennettu tai poistettu.
 

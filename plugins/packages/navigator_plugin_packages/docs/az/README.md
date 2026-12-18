@@ -6,9 +6,9 @@ openSUSE-də rpm-in bazasını.
 
 ## Paket sütunu
 
-`Seçimlər > Sütunlar` (təfsilatlı görünüşdə) *Paket* sütununu verir, əvvəlcə söndürülüb: hər faylı quraşdıran paket.
-Heç bir paketin quraşdırmadığı fayllar və bir neçə paketin paylaşdığı qovluqlar heç nə göstərmir. `Alt+B` (sıralama
-qaydası) *paketə görə* verir.
+*Sütunları qur* qutusu (`Alt+K`) təfsilatlı görünüş üçün *Paket* sütununu verir, əvvəlcə söndürülüb: hər faylı
+quraşdıran paket. Heç bir paketin quraşdırmadığı fayllar və bir neçə paketin paylaşdığı qovluqlar heç nə göstərmir.
+`Alt+B` (sıralama qaydası) *paketə görə* verir.
 
 Sütun ilk dəfə göstərildikdə paket bazası arxa planda oxunur; çoxlu paketi olan sistemdə bu bir neçə saniyə çəkir,
 iş bitəndə sütun dolur. Baza yenidən yalnız paketlər quraşdırıldıqdan və ya silindikdən sonra oxunur.

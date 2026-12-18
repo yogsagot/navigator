@@ -6,7 +6,7 @@ niej polecenia są wyszarzone i to mówią.
 
 ## W panelach
 
-`Opcje > Kolumny` (w widoku szczegółowym) ma trzy kolumny, na początku wyłączone:
+Okno *Ustawienia kolumn* (`Alt+K`) ma dla widoku szczegółowego trzy kolumny, na początku wyłączone:
 
 | Kolumna | Co pokazuje |
 |---|---|

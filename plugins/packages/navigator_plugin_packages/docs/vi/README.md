@@ -5,8 +5,8 @@ liệu gói của chính hệ thống: của dpkg trên Debian và Ubuntu, của
 
 ## Cột Gói
 
-`Tùy chọn > Cột` (trong kiểu xem chi tiết) có cột *Gói*, ban đầu tắt: gói đã cài từng tệp. Các tệp không do gói nào
-cài, và các thư mục mà nhiều gói dùng chung, không hiển thị gì. `Alt+B` (thứ tự sắp xếp) có *theo gói*.
+Hộp *Thiết lập cột* (`Alt+K`) có cột *Gói* cho chế độ xem chi tiết, ban đầu tắt: gói đã cài từng tệp. Các tệp không do
+gói nào cài, và các thư mục mà nhiều gói dùng chung, không hiển thị gì. `Alt+B` (thứ tự sắp xếp) có *theo gói*.
 
 Lần đầu cột được hiển thị, cơ sở dữ liệu gói được đọc ở chế độ nền, mất vài giây trên một hệ thống có nhiều gói; cột
 được điền khi đọc xong. Nó chỉ được đọc lại sau khi có gói được cài hoặc gỡ bỏ.

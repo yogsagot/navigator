@@ -6,9 +6,9 @@ openSUSE.
 
 ## Kolumnen Paket
 
-`Alternativ > Kolumner` (i den detaljerade vyn) har en kolumn *Paket*, av från början: paketet som installerade varje
-fil. Filer som inget paket installerade, och kataloger som flera paket delar, visar ingenting. `Alt+B`
-(sorteringsordning) har *efter paket*.
+Rutan *Kolumninställningar* (`Alt+K`) har en kolumn *Paket* för den detaljerade vyn, av från början: paketet som
+installerade varje fil. Filer som inget paket installerade, och kataloger som flera paket delar, visar ingenting.
+`Alt+B` (sorteringsordning) har *efter paket*.
 
 Första gången kolumnen visas läses paketdatabasen i bakgrunden, vilket tar några sekunder på ett system med många
 paket; kolumnen fylls i när det är klart. Den läses om först efter att paket har installerats eller tagits bort.

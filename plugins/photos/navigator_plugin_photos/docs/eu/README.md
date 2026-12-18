@@ -4,7 +4,7 @@ photos osagarriak irudi baten EXIFak dioena erakusten du paneletan, irudiak noiz
 
 ## Paneletan
 
-`Aukerak > Zutabeak` aukerak (ikuspegi xehatuan) hiru zutabe ditu, hasieran desaktibatuta:
+*Zutabeen ezarpenak* koadroak (`Alt+K`) hiru zutabe ditu ikuspegi xehaturako, hasieran desaktibatuta:
 
 | Zutabea | Zer erakusten duen |
 |---|---|

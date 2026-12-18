@@ -6,7 +6,7 @@ pasaka, kāpēc.
 
 ## Paneļos
 
-`Iestatījumi > Kolonnas` (detalizētajā skatā) piedāvā trīs kolonnas, sākumā izslēgtas:
+Logs *Kolonnu iestatīšana* (`Alt+K`) detalizētajam skatam piedāvā trīs kolonnas, sākumā izslēgtas:
 
 | Kolonna | Ko tā rāda |
 |---|---|

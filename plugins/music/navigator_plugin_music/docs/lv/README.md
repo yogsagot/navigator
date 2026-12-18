@@ -5,9 +5,9 @@ dziesmas pēc tām un tās rediģē.
 
 ## Paneļos
 
-`Iestatījumi > Kolonnas` (detalizētajā skatā) piedāvā kolonnas *Izpildītājs*, *Albums*, *Nosaukums*, *Celiņš* (`3/12`)
-un *Garums* (`3:45`), sākumā visas izslēgtas. `Alt+B` (kārtošana) piedāvā *pēc albuma un celiņa*: pēc albuma
-izpildītāja, albuma, diska un celiņa, tādā secībā, kādā albums skan.
+Logs *Kolonnu iestatīšana* (`Alt+K`) detalizētajam skatam piedāvā kolonnas *Izpildītājs*, *Albums*, *Nosaukums*,
+*Celiņš* (`3/12`) un *Garums* (`3:45`), sākumā visas izslēgtas. `Alt+B` (kārtošana) piedāvā *pēc albuma un celiņa*: pēc
+albuma izpildītāja, albuma, diska un celiņa, tādā secībā, kādā albums skan.
 
 Dziesmas tiek nolasītas tikai tad, kad redzama kāda no šīm kolonnām vai panelis ir sakārtots pēc albuma, tāpēc
 direktorijā, kur tās neizmantojat, tas neko nemaksā.

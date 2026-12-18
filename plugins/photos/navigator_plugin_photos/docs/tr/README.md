@@ -6,7 +6,7 @@ yeniden adlandırır ve birçok resmi bir kerede dönüştürür. Python resim k
 
 ## Panellerde
 
-`Seçenekler > Sütunlar` (ayrıntılı görünümde) üç sütun sunar; hepsi başta kapalıdır:
+*Sütun ayarları* kutusunda (`Alt+K`) ayrıntılı görünüm için üç sütun vardır; hepsi başta kapalıdır:
 
 | Sütun | Ne gösterir |
 |---|---|

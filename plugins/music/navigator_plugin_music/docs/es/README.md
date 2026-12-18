@@ -4,7 +4,7 @@ El complemento music lee las etiquetas de sus canciones (MP3, FLAC, Ogg, Opus, M
 
 ## En los paneles
 
-`Opciones > Columnas` (en la vista detallada) tiene *Artista*, *Álbum*, *Título*, *Pista* (`3/12`) y *Duración* (`3:45`), todas desactivadas al principio. `Alt+B` (orden) tiene *por álbum y pista*: por artista del álbum, álbum, disco y pista, en el orden en que suena un álbum.
+El cuadro *Configurar columnas* (`Alt+K`) tiene, para la vista detallada, *Artista*, *Álbum*, *Título*, *Pista* (`3/12`) y *Duración* (`3:45`), todas desactivadas al principio. `Alt+B` (orden) tiene *por álbum y pista*: por artista del álbum, álbum, disco y pista, en el orden en que suena un álbum.
 
 Las canciones solo se leen mientras se muestra una de estas columnas o el panel está ordenado por álbum, así que un directorio donde no las usa no cuesta nada.
 

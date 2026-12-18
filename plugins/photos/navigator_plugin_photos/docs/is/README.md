@@ -6,7 +6,7 @@ skipanirnar gráar og segja frá því.
 
 ## Á spjöldunum
 
-`Valkostir > Dálkar` (í nákvæmri sýn) býður þrjá dálka, óvirka í fyrstu:
+Glugginn *Dálkastillingar* (`Alt+K`) býður þrjá dálka fyrir nákvæmu sýnina, óvirka í fyrstu:
 
 | Dálkur | Hvað hann sýnir |
 |---|---|

@@ -4,7 +4,7 @@ Plugin photos näitab paneelidel, mida pildi EXIF ütleb, nimetab pildid ümber 
 
 ## Paneelidel
 
-`Valikud > Veerud` (detailses vaates) pakub kolme veergu, mis on alguses väljas:
+Dialoogis *Veergude seadistus* (`Alt+K`) on detailse vaate jaoks kolm veergu, mis on alguses väljas:
 
 | Veerg | Mida see näitab |
 |---|---|

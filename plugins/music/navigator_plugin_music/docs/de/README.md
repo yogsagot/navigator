@@ -4,7 +4,7 @@ Das Plugin music liest die Tags Ihrer Lieder – MP3, FLAC, Ogg, Opus, M4A und a
 
 ## In den Panels
 
-`Optionen > Spalten` (in der ausführlichen Ansicht) bietet *Interpret*, *Album*, *Titel*, *Stück* (`3/12`) und *Länge* (`3:45`), anfangs alle ausgeschaltet. `Alt+B` (Sortierreihenfolge) bietet *nach Album und Stück*: nach Album-Interpret, Album, CD und Stück, so wie ein Album abgespielt wird.
+Das Fenster *Spalten einrichten* (`Alt+K`) bietet für die ausführliche Ansicht *Interpret*, *Album*, *Titel*, *Stück* (`3/12`) und *Länge* (`3:45`), anfangs alle ausgeschaltet. `Alt+B` (Sortierreihenfolge) bietet *nach Album und Stück*: nach Album-Interpret, Album, CD und Stück, so wie ein Album abgespielt wird.
 
 Die Lieder werden nur gelesen, solange eine dieser Spalten angezeigt wird oder das Panel nach Album sortiert ist; ein Verzeichnis, in dem Sie sie nicht nutzen, kostet also nichts.
 

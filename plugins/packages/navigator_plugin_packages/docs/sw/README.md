@@ -6,9 +6,9 @@ Ubuntu, ya pacman kwenye Arch, ya rpm kwenye Fedora na openSUSE.
 
 ## Safu wima ya Kifurushi
 
-`Chaguo > Safu wima` (katika mwonekano wa kina) ina safu wima *Kifurushi*, imezimwa mwanzoni: kifurushi kilichosakinisha
-kila faili. Faili ambazo hakuna kifurushi kilizisakinisha, na folda zinazoshirikiwa na vifurushi kadhaa, hazionyeshi
-chochote. `Alt+B` (mpangilio wa kupanga) ina *kwa kifurushi*.
+Kisanduku cha *Usanidi wa safu wima* (`Alt+K`) kina safu wima *Kifurushi* kwa mwonekano wa kina, imezimwa mwanzoni:
+kifurushi kilichosakinisha kila faili. Faili ambazo hakuna kifurushi kilizisakinisha, na folda zinazoshirikiwa na
+vifurushi kadhaa, hazionyeshi chochote. `Alt+B` (mpangilio wa kupanga) ina *kwa kifurushi*.
 
 Mara ya kwanza safu wima inapoonyeshwa, hifadhidata ya vifurushi husomwa chinichini, jambo linalochukua sekunde chache
 kwenye mfumo wenye vifurushi vingi; safu wima hujazwa usomaji unapokamilika. Husomwa tena tu baada ya vifurushi

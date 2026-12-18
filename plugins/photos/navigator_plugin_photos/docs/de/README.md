@@ -4,7 +4,7 @@ Das Plugin photos zeigt in den Panels, was das EXIF eines Bildes sagt, benennt B
 
 ## In den Panels
 
-`Optionen > Spalten` (in der ausführlichen Ansicht) bietet drei Spalten, anfangs ausgeschaltet:
+Das Fenster *Spalten einrichten* (`Alt+K`) bietet für die ausführliche Ansicht drei Spalten, anfangs ausgeschaltet:
 
 | Spalte | Was sie zeigt |
 |---|---|

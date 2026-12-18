@@ -5,9 +5,9 @@ görkezýär, aýdymlara olar boýunça at berýär we olary düzedýär.
 
 ## Panellerde
 
-`Parametrler > Sütünler` (doly görnüşde) *Ýerine ýetiriji*, *Albom*, *Ady*, *Trek* (`3/12`) we *Uzynlyk* (`3:45`)
-sütünlerini berýär, başda hemmesi öçürilen. `Alt+B` (tertip) *albom we trek boýunça* tertibini berýär: albomyň
-ýerine ýetirijisi, albom, disk we trek boýunça, albom nähili çalynýan bolsa şeýle.
+*Sütünleri sazlamak* penjiresinde (`Alt+K`) jikme-jik görnüş üçin *Ýerine ýetiriji*, *Albom*, *Ady*, *Trek* (`3/12`) we
+*Uzynlyk* (`3:45`) sütünleri bar, başda hemmesi öçürilen. `Alt+B` (tertip) *albom we trek boýunça* tertibini berýär:
+albomyň ýerine ýetirijisi, albom, disk we trek boýunça, albom nähili çalynýan bolsa şeýle.
 
 Aýdymlar diňe şu sütünleriň biri görkezilende ýa-da panel albom boýunça tertiplenende okalýar, şonuň üçin olary
 ulanmaýan bukjaňyz hiç zat sarp etmeýär.

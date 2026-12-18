@@ -4,7 +4,7 @@ Plugin packages ütleb, millisest paigaldatud paketist fail pärineb, ja laseb s
 
 ## Veerg Pakett
 
-`Valikud > Veerud` (detailses vaates) pakub veergu *Pakett*, mis on alguses väljas: pakett, mis iga faili paigaldas. Failid, mida ükski pakett ei paigaldanud, ja kataloogid, mida mitu paketti jagavad, ei näita midagi. `Alt+B` (järjestus) pakub valikut *paketi järgi*.
+Dialoogis *Veergude seadistus* (`Alt+K`) on detailse vaate jaoks veerg *Pakett*, mis on alguses väljas: pakett, mis iga faili paigaldas. Failid, mida ükski pakett ei paigaldanud, ja kataloogid, mida mitu paketti jagavad, ei näita midagi. `Alt+B` (järjestus) pakub valikut *paketi järgi*.
 
 Kui veergu esimest korda näidatakse, loetakse paketiandmebaas taustal, mis võtab paljude pakettidega süsteemis mõne sekundi; veerg täitub, kui see on valmis. Uuesti loetakse seda ainult pärast pakettide paigaldamist või eemaldamist.
 

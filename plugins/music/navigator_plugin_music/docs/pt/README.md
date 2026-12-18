@@ -5,9 +5,9 @@ as músicas por elas e as edita.
 
 ## Nos painéis
 
-`Opções > Colunas` (no modo detalhado) tem *Artista*, *Álbum*, *Título*, *Faixa* (`3/12`) e *Duração* (`3:45`),
-todas desligadas de início. `Alt+B` (ordem) tem *por álbum e faixa*: por artista do álbum, álbum, disco e faixa, na
-ordem em que o álbum toca.
+A caixa *Configurar colunas* (`Alt+K`) tem, para a visão detalhada, *Artista*, *Álbum*, *Título*, *Faixa* (`3/12`) e
+*Duração* (`3:45`), todas desligadas de início. `Alt+B` (ordem) tem *por álbum e faixa*: por artista do álbum, álbum,
+disco e faixa, na ordem em que o álbum toca.
 
 As músicas só são lidas enquanto uma dessas colunas estiver à vista ou o painel estiver ordenado por álbum, então um
 diretório onde você não as usa não custa nada.

@@ -5,9 +5,9 @@ in base a essi e li modifica.
 
 ## Nei pannelli
 
-`Opzioni > Colonne` (nella vista dettagliata) offre *Artista*, *Album*, *Titolo*, *Traccia* (`3/12`) e *Durata*
-(`3:45`), tutte disattivate all'inizio. `Alt+B` (ordinamento) offre *per album e traccia*: per artista dell'album,
-album, disco e traccia, come si ascolta un album.
+Il riquadro *Impostazione colonne* (`Alt+K`) offre, per la vista dettagliata, *Artista*, *Album*, *Titolo*, *Traccia*
+(`3/12`) e *Durata* (`3:45`), tutte disattivate all'inizio. `Alt+B` (ordinamento) offre *per album e traccia*: per
+artista dell'album, album, disco e traccia, come si ascolta un album.
 
 I brani vengono letti solo mentre è mostrata una di queste colonne, o il pannello è ordinato per album, quindi una
 directory in cui non le si usa non costa nulla.

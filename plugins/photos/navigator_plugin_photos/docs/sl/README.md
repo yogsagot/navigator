@@ -6,7 +6,7 @@ ukazi sivi in povedo, zakaj.
 
 ## Na ploščah
 
-`Možnosti > Stolpci` (v podrobnem pogledu) ima tri stolpce, na začetku izklopljene:
+Okno *Nastavitev stolpcev* (`Alt+K`) ima za podroben pogled tri stolpce, na začetku izklopljene:
 
 | Stolpec | Kaj prikazuje |
 |---|---|

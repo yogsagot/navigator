@@ -5,9 +5,9 @@ byter namn på låtar efter dem och redigerar dem.
 
 ## I panelerna
 
-`Alternativ > Kolumner` (i den detaljerade vyn) har *Artist*, *Album*, *Titel*, *Spår* (`3/12`) och *Längd* (`3:45`),
-alla av från början. `Alt+B` (sorteringsordning) har *efter album och spår*: efter albumartist, album, skiva och spår,
-i den ordning albumet spelas.
+Rutan *Kolumninställningar* (`Alt+K`) har, för den detaljerade vyn, *Artist*, *Album*, *Titel*, *Spår* (`3/12`) och
+*Längd* (`3:45`), alla av från början. `Alt+B` (sorteringsordning) har *efter album och spår*: efter albumartist, album,
+skiva och spår, i den ordning albumet spelas.
 
 Låtarna läses bara medan någon av dessa kolumner visas, eller panelen är sorterad efter album, så en katalog där du
 inte använder dem kostar ingenting.

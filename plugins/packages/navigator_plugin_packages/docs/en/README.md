@@ -6,9 +6,9 @@ and openSUSE.
 
 ## The Package column
 
-`Options > Columns` (in the detailed view) has a *Package* column, off at first: the package that installed each file.
-Files no package installed, and directories several packages share, show nothing. `Alt+B` (sort order) has *by
-package*.
+The *Columns Setup* box (`Alt+K`) has a *Package* column for the detailed view, off at first: the package that installed
+each file. Files no package installed, and directories several packages share, show nothing. `Alt+B` (sort order) has
+*by package*.
 
 The first time the column is shown, the package database is read in the background, which takes a few seconds on a
 system with many packages; the column fills in when it is done. It is read again only after packages are installed or
