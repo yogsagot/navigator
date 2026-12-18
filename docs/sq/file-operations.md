@@ -69,13 +69,13 @@ emra të ndarë me `;` për të krijuar disa.
 
 ## Riemërtim i shpejtë
 
-`Shift+F6`, ose *Skedar > Mjete riemërtimi > Riemërtim i shpejtë*, kërkon në një kuti të vogël emrin e ri të
+`Shift+F6`, ose *Skedari > Mjete riemërtimi > Riemërtim i shpejtë*, kërkon në një kuti të vogël emrin e ri të
 skedarit nën kursor. Ai riemërton një skedar aty ku është; për të zhvendosur një skedar, ose për të riemërtuar
 disa sipas një maske, përdorni `F6`.
 
 ## Riemërtim i shumëfishtë
 
-`Alt+A`, ose *Skedar > Mjete riemërtimi > Riemërtim i shumëfishtë*, riemërton skedarët e shënuar sipas një modeli.
+`Alt+A`, ose *Skedari > Mjete riemërtimi > Riemërtim i shumëfishtë*, riemërton skedarët e shënuar sipas një modeli.
 Lista në gjysmën e poshtme shfaq çdo emër të ri para se të bëhet ndonjë gjë, dhe rreshti poshtë saj thotë çfarë
 nuk shkon kur një emër nuk mund të përdoret: një emër bosh, një emër me `/` brenda, dy skedarë me të njëjtin emër,
 ose një emër që është zënë tashmë.
@@ -122,14 +122,14 @@ Një skedar emri i të cilit del i njëjtë lihet i paprekur. Emrat që këmbehe
 
 ### Emra që kanë nevojë për pastrim
 
-*Skedar > Mjete riemërtimi > Përzgjidh emrat e këqij* shënon çdo skedar në panel emrin e të cilit do ta ndryshonte
+*Skedari > Mjete riemërtimi > Përzgjidh emrat e këqij* shënon çdo skedar në panel emrin e të cilit do ta ndryshonte
 *Pastro emrat*: një emër që nuk është UTF-8 i vlefshëm, një i shkruar në formë të dekomponuar të Unicode, një me
 karakter kontrolli brenda, dhe emra që dallojnë nga një tjetër vetëm nga shkronjat e mëdha. Pastaj `Alt+A` me
 *Pastro emrat* të shënuar i riemërton.
 
 ## Fshi
 
-`F8`, ose `Del` me rreshtin e komandave bosh, fshin përzgjedhjen pasi pyet. `Shift+F8`, `Shift+Del` ose *Skedar >
+`F8`, ose `Del` me rreshtin e komandave bosh, fshin përzgjedhjen pasi pyet. `Shift+F8`, `Shift+Del` ose *Skedari >
 Fshi një skedar* fshin skedarin nën kursor cilido qoftë që është shënuar.
 
 ![Kutia Fshi që pyet nëse të fshihet një skedar, me opsionin Fshirje rekursive](shots/erase.svg)
@@ -145,7 +145,7 @@ Një fshirje e gjatë mund të dërgohet në sfond, si një kopjim.
 
 ## Zhbëj
 
-`Ctrl+Z`, ose *Skedar > Zhbëj veprimin*, e merr prapa veprimin e fundit me skedarë, dhe kur e shtypni sërish atë
+`Ctrl+Z`, ose *Skedari > Zhbëj veprimin*, e merr prapa veprimin e fundit me skedarë, dhe kur e shtypni sërish atë
 para tij, deri në pesëdhjetë. Ai thotë çfarë do të bëjë dhe pyet më parë.
 
 | Veprimi | Çfarë bën Zhbëj |
@@ -200,12 +200,12 @@ e ndjekur nga shifra heksadecimale, ose `0s` e ndjekur nga base64. Thonjëzat rr
 - *Lidhje relative* e shkruan shtegun relativ ndaj lidhjes, kështu që lidhja dhe origjinali mund të zhvendosen
   bashkë. Zbatohet vetëm për lidhjet simbolike.
 
-*Skedar > Lidhjet* ka më shumë: redaktimin e vendit ku tregon një lidhje, bërjen e lidhjeve relative ose absolute,
+*Skedari > Lidhjet* ka më shumë: redaktimin e vendit ku tregon një lidhje, bërjen e lidhjeve relative ose absolute,
 shënimin e lidhjeve të prishura, dhe shfaqjen e çdo emri që ka një skedar me lidhje të forta.
 
 ### Ndryshimi i vendit ku tregojnë lidhjet
 
-*Skedar > Lidhjet > Redakto objektivin e lidhjes* ndryshon lidhjet simbolike të zgjedhura.
+*Skedari > Lidhjet > Redakto objektivin e lidhjes* ndryshon lidhjet simbolike të zgjedhura.
 
 - Me një lidhje të zgjedhur, një rresht mban objektivin e saj për ta redaktuar. *Lidhje relative* e shkruan
   objektivin e ri relativ ndaj lidhjes.
@@ -218,7 +218,7 @@ ato të shënuara me `!` në listim kur ai nuk shfaq ikona.
 
 ### Çdo emër i një skedari
 
-Një skedar me lidhje të forta ka disa emra, ndoshta në dosje të ndryshme. *Skedar > Lidhjet > Shfaq lidhjet e
+Një skedar me lidhje të forta ka disa emra, ndoshta në dosje të ndryshme. *Skedari > Lidhjet > Shfaq lidhjet e
 forta* gjen çdo emër që ka skedari nën kursor në sistemin e tij të skedarëve dhe i liston në panel, siç liston
 [Gjej skedar](panels.md#gjetja-e-skedarëve) atë që gjeti; `Enter` mbi `..` kthehet prapa. Dosjet që nuk keni të drejtë t'i
 lexoni anashkalohen, kështu që mund të gjenden më pak emra se sa ka skedari. Kolona *Lidhjet* e pamjes së
@@ -226,7 +226,7 @@ detajuar shfaq sa emra ka një skedar.
 
 ## Ndaj dhe bashko
 
-*Skedar > Ndaj/bashko* punon mbi skedarin nën kursor, dhe emri i skedarit vendos cilën nga të dyja bën.
+*Skedari > Ndaj/bashko* punon mbi skedarin nën kursor, dhe emri i skedarit vendos cilën nga të dyja bën.
 
 ### Ndarja
 
@@ -282,7 +282,7 @@ ndryshim.
 
 ![Kutia Llogarit shumat e kontrollit: pesë algoritme, një listë ose një listë për skedar, dhe emri i listës](shots/checksums.svg)
 
-*Skedar > Kodimi > Shumat e kontrollit > Llogarit* bën hash për skedarët e shënuar, dhe gjithçka brenda një dosjeje
+*Skedari > Kodimi > Shumat e kontrollit > Llogarit* bën hash për skedarët e shënuar, dhe gjithçka brenda një dosjeje
 të shënuar.
 
 - *Algoritmi* është *MD5*, *SHA-1*, *SHA-256*, *SHA-512* ose *BLAKE2b*.
@@ -298,7 +298,7 @@ përndryshe nga gjatësia e përmbledhjeve të saj.
 
 ## Konverto tekstin
 
-*Skedar > Kodimi > Konverto tekstin* i rishkruan skedarët e tekstit të shënuar, ose atë nën kursor, në një kodim
+*Skedari > Kodimi > Konverto tekstin* i rishkruan skedarët e tekstit të shënuar, ose atë nën kursor, në një kodim
 tjetër ose me fundet e tjera të rreshtave. Çdo skedar ndryshohet në vend.
 
 ![Kutia Konverto skedarë teksti: kodimi për të shkruar, si të lexohen skedarët e tjerë dhe fundet e rreshtave](shots/convert-text.svg)
@@ -314,7 +314,7 @@ madh lihen të paprekur, dhe ju thuhet pse. Një skedar që do të dilte i pandr
 
 ## Hap me
 
-*Skedar > Hap me* e hap skedarin nën kursor në një nga aplikacionet e desktopit, të zgjedhur nga një listë e atyre
+*Skedari > Hap me* e hap skedarin nën kursor në një nga aplikacionet e desktopit, të zgjedhur nga një listë e atyre
 që trajtojnë llojin e tij, i zakonshmi i pari.
 
 - *Aplikacione të tjera* liston çdo aplikacion tjetër të instaluar.
@@ -331,6 +331,6 @@ aplikacion nuk dërgohet prapa; ajo që ndryshon një *Komandë* dërgohet, sapo
 
 ## Shtyp
 
-`Ctrl+F9`, ose *Skedar > Shtyp*, i shtyp skedarët e zgjedhur pasi pyet. Ata shkojnë te printeri i sistemit përmes
+`Ctrl+F9`, ose *Skedari > Shtyp*, i shtyp skedarët e zgjedhur pasi pyet. Ata shkojnë te printeri i sistemit përmes
 `lp`, ose `lpr` aty ku nuk ka `lp`, që shtypin në `$PRINTER` ose në printerin parazgjedhës. Dosjet anashkalohen, dhe
 çdo skedar e humbet shënimin sapo të jetë dërguar te printeri. Redaktuesi e shtyp tekstin e tij me `F8`.

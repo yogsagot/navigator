@@ -46,7 +46,7 @@ majtë. Çdo rresht ka një veprim: kopjo djathtas, kopjo majtas, fshi ose kapë
 
 ## Krahaso skedarët
 
-*Skedar > Krahaso skedarët* shfaq dy skedarë krah për krah me dallimet e shënuara. Ai merr dy skedarët e shënuar
+*Skedari > Krahaso skedarët* shfaq dy skedarë krah për krah me dallimet e shënuara. Ai merr dy skedarët e shënuar
 të panelit aktiv. Nëse nuk është shënuar asnjë, merr skedarin nën kursor dhe skedarin me të njëjtin emër në panelin
 tjetër, ose, kur nuk ka të tillë, skedarin nën kursorin e panelit tjetër.
 

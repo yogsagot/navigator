@@ -1,6 +1,6 @@
 # Enkriptimi
 
-*Skedar > Kodimi > Enkriptimi* enkripton e dekripton skedarë me GnuPG (`gpg`) ose `age`. Një program që nuk është i
+*Skedari > Kodimi > Enkriptimi* enkripton e dekripton skedarë me GnuPG (`gpg`) ose `age`. Një program që nuk është i
 instaluar është gri.
 
 ![Kutia Enkripto skedarët: programi, një fraza-kalim ose çelësat e marrësve, dhe dy opsione](shots/encryption.svg)

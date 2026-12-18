@@ -8,7 +8,7 @@ shihen e të kopjohen jashtë si çdo tjetër. Kjo faqe flet për hapjen, krijim
 ![Një skedar zip i hapur në një panel në pamjen e detajuar: dosjet dhe skedarët e tij me madhësinë, madhësinë e paketuar, raportin dhe datën, dhe madhësinë e paketuar e raportin e skedarit nën kursor](shots/open-archive.svg)
 
 `Enter` ose `Ctrl+PgDn` mbi një arkiv hyn brenda tij; `..` në majë të tij të nxjerr jashtë. `Enter` e njeh një arkiv
-nga emri: `.zip`, `.tar.gz`, `.7z`, `.deb` e të ngjashme. *Skedar > Arkivi > Hap arkivin*, ose `Ctrl+PgDn`, e hap
+nga emri: `.zip`, `.tar.gz`, `.7z`, `.deb` e të ngjashme. *Skedari > Arkivi > Hap arkivin*, ose `Ctrl+PgDn`, e hap
 skedarin nën kursor si arkiv cilido qoftë emri i tij, gjë që shërben për të parë brenda një biblioteke statike
 (`.a`) ose një AppImage, që `Enter` do ta ekzekutonte. Kur *ENTER hap arkivat* është çaktivizuar në faqen [Panelet e
 skedarëve](settings.md#panelet-e-skedarëve) të cilësimeve, e bën vetëm `Ctrl+PgDn`.
@@ -31,13 +31,13 @@ e kërkon atë.
 
 ## Testo një arkiv
 
-*Skedar > Arkivi > Testo arkivin*, brenda një arkivi, i lexon skedarët e zgjedhur nga fillimi në fund dhe kontrollon
+*Skedari > Arkivi > Testo arkivin*, brenda një arkivi, i lexon skedarët e zgjedhur nga fillimi në fund dhe kontrollon
 secilin, ose gjithë arkivin kur kursori është mbi `..` dhe asgjë nuk është shënuar. Një skedar që dështon në kontroll
 emërtohet. *Vetëm testo* në kutinë [Nxirr](#nxirr-skedarët) bën të njëjtën nga jashtë.
 
 ## Krijo një arkiv
 
-`Shift+F1`, ose *Skedar > Arkivi > Krijo arkiv*, paketon të zgjedhurit në një arkiv të ri.
+`Shift+F1`, ose *Skedari > Arkivi > Krijo arkiv*, paketon të zgjedhurit në një arkiv të ri.
 
 ![Kutia Krijo arkiv: emri i arkivit, lloji i tij, ngjeshja dhe tre opsione](shots/create-archive.svg)
 
@@ -61,7 +61,7 @@ Opsionet:
 
 ![Kutia Nxirr skedarët: ku të nxirret, Nxirr me shtigje e shënuar, Vetëm testo, dhe butonat OK, Anulo, Pema dhe Ndihmë](shots/extract.svg)
 
-`Shift+F2` mbi një arkiv, ose *Skedar > Arkivi > Nxirr arkivin*, e shpaketon në dosjen që emërtoni. Brenda një
+`Shift+F2` mbi një arkiv, ose *Skedari > Arkivi > Nxirr arkivin*, e shpaketon në dosjen që emërtoni. Brenda një
 arkivi, *Nxirr në* shpaketon të zgjedhurit.
 
 - *Nxirr me shtigje* krijon dosjet e arkivit. Pa të, çdo skedar shkon drejt në dosjen e synuar.

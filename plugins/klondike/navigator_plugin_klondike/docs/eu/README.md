@@ -46,5 +46,5 @@ Banaketa bat jokatutzat jotzen da bertan mugimendu bat egin bezain laster.
 
 ## Ezarpenak
 
-*Atest*: *Karta bat aldiko* edo *Hiru karta aldiko (zailagoa)*. Ados botoiak berriro banatzen du. `navigator.ini`
+*Atera*: *Karta bat aldiko* edo *Hiru karta aldiko (zailagoa)*. Ados botoiak berriro banatzen du. `navigator.ini`
 fitxategian gordetzen da, `draw` gisa, `[plugin_klondike]` atalean.
