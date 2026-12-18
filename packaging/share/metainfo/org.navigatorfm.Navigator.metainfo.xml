@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.navigatorfm.Navigator</id>
+  <name>Navigator</name>
+  <summary>Two-panel file manager in the manner of DOS Navigator</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="org.navigatorfm">
+    <name>Juris Krumgolds</name>
+  </developer>
+  <description>
+    <p>
+      Navigator recreates DOS Navigator, the orthodox file manager, for
+      terminals: two directory panels over an always-present console, the menu
+      bar and the function-key bar, overlapping windows, and DOS Navigator's own
+      colour schemes.
+    </p>
+    <ul>
+      <li>A viewer and an editor with syntax highlighting</li>
+      <li>Copy, move, link, erase and attributes, with Undo</li>
+      <li>Directories on SFTP servers, inside archives and in the Trash</li>
+      <li>Directory trees, histories, bookmarks and a user menu</li>
+      <li>Help and the interface in more than sixty languages</li>
+      <li>Plugins for more protocols, file formats and tools</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">org.navigatorfm.Navigator.desktop</launchable>
+  <provides>
+    <binary>nav</binary>
+  </provides>
+  <url type="homepage">https://navigatorfm.org/</url>
+  <url type="bugtracker">https://github.com/yogsagot/navigator/issues</url>
+  <url type="vcs-browser">https://github.com/yogsagot/navigator</url>
+  <categories>
+    <category>System</category>
+    <category>FileTools</category>
+    <category>FileManager</category>
+  </categories>
+  <keywords>
+    <keyword>file manager</keyword>
+    <keyword>orthodox</keyword>
+    <keyword>DOS Navigator</keyword>
+    <keyword>terminal</keyword>
+  </keywords>
+  <recommends>
+    <control>keyboard</control>
+  </recommends>
+  <supports>
+    <control>pointing</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+</component>

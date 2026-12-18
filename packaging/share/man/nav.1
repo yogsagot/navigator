@@ -1,0 +1,257 @@
+.\" Written by tools/manpage.py from nav's argument parsers; do not edit.
+.TH NAV 1 "" "Navigator" "User Commands"
+.SH NAME
+nav \- Navigator, a recreation of the DOS Navigator two-panel file manager
+.SH SYNOPSIS
+.B nav
+[\fIOPTION\fR]... [\fILEFT\fR [\fIRIGHT\fR]]
+.br
+.B nav plugin
+[\fB\-\-config\fR \fIPATH\fR] [\fB\-\-index\fR \fIURL\fR] \fIVERB\fR [\fIARGUMENT\fR]...
+.SH DESCRIPTION
+Navigator recreates DOS Navigator, the orthodox file manager, for POSIX
+terminals: a desktop of overlapping windows over an always-present console,
+two directory panels, the menu bar, the function-key bar, DOS Navigator's
+viewer, editor, file operations, trees and colour schemes.
+Directories may be on the disk, on a server over SFTP, inside an archive,
+in the Trash, or wherever a plugin reaches.
+.PP
+Without arguments both panels open in the current directory, or as the
+saved desktop left them.
+\fILEFT\fR and \fIRIGHT\fR name the directories the two panels open
+instead; either may be an address such as
+\fBsftp://user@host/dir\fR.
+.SH ARGUMENTS
+.TP
+\fILEFT\fR
+the directory the left panel opens
+.TP
+\fIRIGHT\fR
+the directory the right panel opens
+.SH OPTIONS
+.TP
+\fB\-h\fR, \fB\-\-help\fR
+Print the options and exit.
+.TP
+\fB\-\-version\fR
+print the version, and which copy of Navigator is running
+.TP
+\fB\-\-theme\fR \fINAME\fR
+a colour scheme from navigator/styles/themes (default: the settings file's, else default)
+.TP
+\fB\-\-list\-themes\fR
+print the theme names and exit
+.TP
+\fB\-\-palette\fR {dos,terminal}
+what a colour name in a theme means: the VGA register value DOS Navigator asked for (default), or whatever the terminal's own scheme paints for it (default: the settings file's)
+.TP
+\fB\-\-colors\fR {auto,mono,8,16,256,truecolor}
+how many colours the terminal shows: \fB16\fR keeps to the ANSI sixteen on a terminal that would take truecolor, \fBmono\fR drops colour (default: the settings file's, else detect)
+.TP
+\fB\-\-glyphs\fR {auto,ascii,unicode,nerd}
+which characters the terminal's font can draw: \fBascii\fR for plain +-| frames, \fBunicode\fR for box drawing, \fBnerd\fR to add a Nerd Font icon beside each name (default: the settings file's, else detect)
+.TP
+\fB\-\-charset\fR \fINAME\fR
+the character set the terminal reads and sends, for one that is not UTF-8: \fBkoi8-r\fR, \fBcp866\fR, \fBiso8859-2\fR, \fBeuc-jp\fR... (default: the locale's codeset, else UTF-8)
+.TP
+\fB\-\-graphics\fR {auto,kitty,sixel,none}
+how F3 and the quick view draw a picture: kitty's graphics protocol, sixel, or \fBnone\fR to show its bytes (default: ask the terminal)
+.TP
+\fB\-\-marks\fR {dos,brackets,boxes}
+how check boxes and radio buttons are drawn: \fBdos\fR [X] (\[u2022]), \fBbrackets\fR [\[u2713]] (\[u25CF]), \fBboxes\fR without brackets, Nerd Font icons with \-\-glyphs nerd (default: the settings file's)
+.TP
+\fB\-\-language\fR \fICODE\fR
+the language to speak: a catalogue's code such as \fBlv\fR, \fBen\fR (default: the settings file's, else $LANG)
+.TP
+\fB\-\-reprogram\-palette\fR
+rewrite the terminal's sixteen colour registers to the DOS palette for as long as Navigator runs -- the only thing that helps on a terminal that names no other colours
+.TP
+\fB\-\-direction\fR {auto,ltr,rtl}
+which way the screen reads: mirrored for a right-to-left language's catalogue, or as said (default: the settings file's, else auto)
+.TP
+\fB\-\-bidi\fR {app,words}
+how right-to-left text is sent: laid out by Navigator (\fBapp\fR), or with each word reversed for kitty to turn back (\fBwords\fR) (default: NAVKIT_BIDI, else detected)
+.TP
+\fB\-\-[no\-]dim\-modal\fR
+paint what lies behind a dialog faint while the dialog is open (default: the settings file's, else on; experimental)
+.TP
+\fB\-\-on\-error\fR {dialog,crash}
+what an unexpected error does: show a box with its traceback, or quit printing it (default: the settings file's, else dialog); either way it is appended to errors.log beside the database
+.TP
+\fB\-\-no\-plugins\fR
+start without any plugin (the ones named in the navigator.plugins entry points and the plugins/ directory beside navigator.ini)
+.TP
+\fB\-\-plugin\-dev\fR \fIDIR\fR
+also load the plugins in DIR (each a package with a plugin.toml), for this session: a plugin being written
+.TP
+\fB\-\-config\fR \fIPATH\fR
+the settings file to read and save (default: ~/.config/navigator/navigator.ini)
+.TP
+\fB\-\-database\fR \fIPATH\fR
+the database histories are kept in (default: ~/.local/state/navigator/navigator.db)
+.TP
+\fB\-e\fR \fIFILE\fR, \fB\-\-edit\fR \fIFILE\fR
+open FILE in the editor at the start, as F4 does (repeatable; a new name is created by saving)
+.SH PLUGINS
+Install, remove, enable and disable plugins. It takes effect when Navigator next starts.
+.PP
+Its own options, before the verb:
+.TP
+\fB\-\-config\fR \fIPATH\fR
+the navigator.ini whose [plugins] section enable/disable/list read and write
+.TP
+\fB\-\-index\fR \fIURL\fR
+the plugin index to use (https:// or file://), instead of [plugins] index or the published one; may be given more than once
+.PP
+The verbs:
+.TP
+\fBnav plugin list\fR
+every plugin found, where it came from and its state
+.TP
+\fBnav plugin info\fR \fIID\fR
+what one plugin's plugin.toml says, and where it is
+.TP
+\fBnav plugin search\fR [\fIWORDS\fR\ ...]
+the plugin index's plugins, those with every word given (in the id, name, description or tags)
+.RS
+.TP
+\fB\-\-category\fR \fICATEGORY\fR
+only those of this category (\-\-categories lists them)
+.RE
+.RS
+.TP
+\fB\-\-categories\fR
+list the categories a plugin may name
+.RE
+.TP
+\fBnav plugin install\fR \fISOURCE\fR [\fIDEPENDENCY\fR\ ...]
+a plugin from the plugin index by its id (ID or ID==VERSION), or its wheel or zip from a file or an https address with the wheels of what it needs
+.RS
+.TP
+\fB\-\-yes\fR, \fB\-y\fR
+do not ask before installing from a source no index vouched for
+.RE
+.TP
+\fBnav plugin update\fR [\fIID\fR]
+the plugins installed from the index that it has newer releases of
+.TP
+\fBnav plugin remove\fR \fIID\fR
+a plugin Navigator installed
+.RS
+.TP
+\fB\-\-purge\fR
+with its settings, key bindings, tables and files
+.RE
+.TP
+\fBnav plugin enable\fR \fIID\fR
+enable a plugin, however it was installed
+.TP
+\fBnav plugin disable\fR \fIID\fR
+disable a plugin, however it was installed
+.TP
+\fBnav plugin new\fR \fIID\fR
+a new plugin's project: the package, its plugin.toml, a dialog, a test
+.RS
+.TP
+\fB\-\-name\fR \fINAME\fR
+what it is called (default: the id, capitalised)
+.RE
+.RS
+.TP
+\fB\-\-dir\fR \fIDIR\fR
+where (default: ./navigator-plugin-ID)
+.RE
+.TP
+\fBnav plugin check\fR [\fIPATH\fR]
+what would keep a plugin out of Navigator or the plugin index
+.RS
+.TP
+\fB\-\-no\-load\fR
+do not import it
+.RE
+.SH KEYS
+A few to start with; \fBF1\fR opens Help, which describes every one, and
+\fBF10\fR opens the menu, where every command is found with its key.
+.TP
+\fBTab\fR
+Switch between the panels.
+.TP
+\fBEnter\fR
+Enter a directory or an archive, run a program, or run the command line.
+.TP
+\fBF3\fR, \fBF4\fR
+View or edit the file under the cursor.
+.TP
+\fBF5\fR, \fBF6\fR, \fBF7\fR, \fBF8\fR
+Copy, rename or move, make a directory, erase.
+.TP
+\fBInsert\fR
+Tag a file.
+.TP
+\fBCtrl+O\fR
+Show the console: the output of the programs run from the command line.
+.TP
+\fBAlt+X\fR
+Quit.
+.SH FILES
+Settings live in \fI$XDG_CONFIG_HOME/navigator/\fR
+(\fI~/.config/navigator/\fR without it):
+.TP
+\fInavigator.ini\fR
+The settings, written with their defaults on the first start and rewritten
+by the Options setup dialogs.
+A command-line option wins over it for that session and is never written back.
+.TP
+\fIkeybindings.ini\fR
+Every key binding (Options > Configuration > Key bindings).
+.TP
+\fIextensions.ini\fR, \fIviewers.ini\fR, \fIeditors.ini\fR, \fIquickrun.ini\fR
+What Enter, F3, F4 and Ctrl+Shift+F1...F10 run for a file.
+.TP
+\fImenu.ini\fR
+F2's user menu; a \fI.navigator-menu.ini\fR in a panel's directory or
+above it wins there.
+.TP
+\fIhighlight.ini\fR, \fImacros.ini\fR
+Syntax highlighting by file name, and the editor's macros.
+.TP
+\fIpalettes/\fR, \fIthemes/\fR, \fIkeymaps/\fR, \fIlocales/\fR, \fIplugins/\fR
+Changed colours, stored themes, key binding sets, translations and plugins
+of the user's own.
+.PP
+Histories, bookmarks and the saved desktop are kept in
+\fI$XDG_STATE_HOME/navigator/navigator.db\fR
+(\fI~/.local/state/navigator/\fR without it), with \fIerrors.log\fR beside it.
+Plugins installed by \fBnav plugin install\fR go into
+\fI$XDG_DATA_HOME/navigator/plugins/\fR
+(\fI~/.local/share/navigator/\fR without it).
+.SH ENVIRONMENT
+.TP
+\fBXDG_CONFIG_HOME\fR, \fBXDG_STATE_HOME\fR, \fBXDG_DATA_HOME\fR, \fBXDG_CACHE_HOME\fR
+Where the files above are kept.
+.TP
+\fBSHELL\fR
+The shell the console and the command line run.
+.TP
+\fBLANG\fR, \fBLC_ALL\fR, \fBLC_MESSAGES\fR
+The language spoken when neither \fB\-\-language\fR nor the settings file
+names one, and the terminal's character set when \fB\-\-charset\fR does not.
+.TP
+\fBTERM\fR
+What the terminal is taken to be, before it is asked.
+.TP
+\fBNAVKIT_COLORS\fR, \fBNAVKIT_GLYPHS\fR, \fBNAVKIT_GRAPHICS\fR, \fBNAVKIT_CHARSET\fR, \fBNAVKIT_PALETTE\fR, \fBNAVKIT_BIDI\fR
+Override what is detected about the terminal, as the options of the same
+names do; an option wins over the variable.
+.SH EXIT STATUS
+0 when Navigator quits normally; 1 when it stops on an unexpected error
+with \fB\-\-on\-error crash\fR; 2 on a command line it cannot read.
+.SH SEE ALSO
+Help (\fBF1\fR) inside Navigator, in its user's language;
+.UR https://navigatorfm.org/
+the website
+.UE ,
+which carries the same pages.
+.SH BUGS
+.UR https://github.com/yogsagot/navigator/issues
+.UE

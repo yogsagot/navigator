@@ -69,6 +69,20 @@ find build/root -name '*.pyc' -delete
 
 install -m 0755 packaging/linux/nav.sh build/root/usr/bin/nav
 
+# The desktop's view of it: the entry menus and software centres list
+# (Terminal=true, so they open it in a terminal), its AppStream description,
+# its icon, and `man nav'.  The page is written by tools/manpage.py and
+# committed; it is compressed here, -n so the build stays reproducible.
+SHARE=build/root/usr/share
+install -D -m 0644 packaging/share/applications/org.navigatorfm.Navigator.desktop \
+    "$SHARE/applications/org.navigatorfm.Navigator.desktop"
+install -D -m 0644 packaging/share/metainfo/org.navigatorfm.Navigator.metainfo.xml \
+    "$SHARE/metainfo/org.navigatorfm.Navigator.metainfo.xml"
+install -D -m 0644 packaging/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg \
+    "$SHARE/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg"
+mkdir -p "$SHARE/man/man1"
+gzip -9n < packaging/share/man/nav.1 > "$SHARE/man/man1/nav.1.gz"
+
 # --- the assertions, in the order they would actually fail ----------------
 [ -f "$LIB/navigator/__main__.py" ] || { echo "build.sh: no application in the tree" >&2; exit 1; }
 [ -f "$LIB/navigator/styles/navigator.nss" ] || { echo "build.sh: the stylesheet is missing" >&2; exit 1; }

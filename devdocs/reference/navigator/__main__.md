@@ -632,6 +632,16 @@ Beside [`load_settings()`](#load_settings) and for its reason: an application a 
 builds never opens a file.  A file that cannot be opened -- unwritable,
 locked, not a database -- costs this session its histories, not its start.
 
+### `argument_parser()`
+
+```python
+def argument_parser() -> argparse.ArgumentParser
+```
+
+The parser of `nav`'s own options (not `nav plugin`'s, which is
+[`navigator.lib.plugins.cli.parser()`](lib/plugins/cli.md#parser)); `tools/manpage.py` writes
+`nav.1` from it, so `--help` and the man page say the same.
+
 ### `main()`
 
 ```python

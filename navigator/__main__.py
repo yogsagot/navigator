@@ -1042,16 +1042,10 @@ def open_database(path: Path | None = None) -> None:
         DATABASE.open()
 
 
-def main(argv: list[str] | None = None) -> int:
-    """The ``nav`` command on *argv* (``sys.argv``'s by default): ``nav plugin VERB``, or Navigator itself.
-    Returns the exit status."""
-    arguments = sys.argv[1:] if argv is None else argv
-    # ``nav plugin VERB ...`` -- not ``nav plugin``, a directory of that name.
-    if arguments[:1] == ["plugin"]:
-        from navigator.lib.plugins import cli
-
-        if cli.wants(arguments):
-            return cli.main(arguments[1:])
+def argument_parser() -> argparse.ArgumentParser:
+    """The parser of ``nav``'s own options (not ``nav plugin``'s, which is
+    :func:`navigator.lib.plugins.cli.parser`); ``tools/manpage.py`` writes
+    ``nav.1`` from it, so ``--help`` and the man page say the same."""
     parser = argparse.ArgumentParser(prog="nav", description=__doc__,
                                      epilog="nav plugin {list,info,install,remove,enable,disable} ... manages "
                                             "plugins: nav plugin --help")
@@ -1160,6 +1154,20 @@ def main(argv: list[str] | None = None) -> int:
         help="open FILE in the editor at the start, as F4 does (repeatable; "
              "a new name is created by saving)",
     )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    """The ``nav`` command on *argv* (``sys.argv``'s by default): ``nav plugin VERB``, or Navigator itself.
+    Returns the exit status."""
+    arguments = sys.argv[1:] if argv is None else argv
+    # ``nav plugin VERB ...`` -- not ``nav plugin``, a directory of that name.
+    if arguments[:1] == ["plugin"]:
+        from navigator.lib.plugins import cli
+
+        if cli.wants(arguments):
+            return cli.main(arguments[1:])
+    parser = argument_parser()
     args = parser.parse_args(sys.argv[1:] if argv is None else argv)
     edit = []
     for text in args.edit:

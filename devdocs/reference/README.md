@@ -107,6 +107,7 @@ Maintenance scripts: generators, checkers, the website.
 - [`tools.keymap_default`](tools/keymap_default.md) -- Write `navigator/assets/keymaps/keybindings_default.ini`: every command of every key table at the key the code binds, as a set of keys the Key bindings dialog's *Load* reads -- the way back to the defaults from a file, and a list of everything that can be bound.
 - [`tools.keyprobe`](tools/keyprobe.md) -- Show exactly what the terminal sends while it is in Navigator's modes.
 - [`tools.lunisolar`](tools/lunisolar.md) -- Compute the Korean and Vietnamese calendars, `navml/korean_data.py` and `navml/vietnamese_data.py`.
+- [`tools.manpage`](tools/manpage.md) -- Write `packaging/share/man/nav.1`, the `nav` command's manual page.
 - [`tools.moon`](tools/moon.md) -- The Moon's and the Sun's places, for the tools that compute calendars by when a crescent can be seen (`tools/hijri_criteria.py`).
 - [`tools.palconv`](tools/palconv.md) -- Convert DOS Navigator `.PAL` colour palettes into navkit `.nss` sheets.
 - [`tools.plugin_index`](tools/plugin_index/README.md)

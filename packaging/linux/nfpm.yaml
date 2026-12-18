@@ -67,6 +67,15 @@ contents:
       mode: 0755
   - src: LICENSE
     dst: /usr/share/doc/navigator-fm/copyright
+  # The desktop entry, AppStream metadata, icon and man page (build.sh).
+  - src: build/root/usr/share/applications/org.navigatorfm.Navigator.desktop
+    dst: /usr/share/applications/org.navigatorfm.Navigator.desktop
+  - src: build/root/usr/share/metainfo/org.navigatorfm.Navigator.metainfo.xml
+    dst: /usr/share/metainfo/org.navigatorfm.Navigator.metainfo.xml
+  - src: build/root/usr/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg
+  - src: build/root/usr/share/man/man1/nav.1.gz
+    dst: /usr/share/man/man1/nav.1.gz
 
 scripts:
   postinstall: packaging/linux/postinstall.sh

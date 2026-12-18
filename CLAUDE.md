@@ -192,6 +192,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `./venv/bin/python tools/website/build.py [--base-url https://navigatorfm.org/]` into `build/site/`; `--check`
   exits 1 on a broken link or anchor (a test builds two languages). The release workflow publishes it on gh-pages,
   and so does `.github/workflows/site.yml` (by hand, or on a push changing `docs/`, `devdocs/` or `tools/website/`)
+- Regenerate the man page (`packaging/share/man/nav.1`, committed, from `nav`'s and `nav plugin`'s argument parsers:
+  `navigator.__main__.argument_parser`, `navigator.lib.plugins.cli.parser`) after adding or changing an option:
+  `./venv/bin/python tools/manpage.py`; `--check` exits 1 when it is stale (a test runs it; `release-packaging`)
 - Regenerate the library reference (`devdocs/reference/`, one Markdown page a module, from docstrings, `#:`
   comments and `.nml` declarations; committed) after changing any of them: `./venv/bin/python tools/apidoc.py`;
   `--check` exits 1 when a page is stale or a public name has no description (a test runs it), `--missing
