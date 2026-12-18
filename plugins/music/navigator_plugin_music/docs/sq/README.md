@@ -5,7 +5,7 @@ këngët sipas tyre dhe i redakton.
 
 ## Në panele
 
-`Opsione > Kolonat` (në pamjen e detajuar) ka *Artisti*, *Albumi*, *Titulli*, *Pista* (`3/12`) dhe *Kohëzgjatja*
+`Opsione > Kolonat` (në pamjen e detajuar) ka *Artisti*, *Albumi*, *Titulli*, *Pjesa* (`3/12`) dhe *Kohëzgjatja*
 (`3:45`), të gjitha të fikura në fillim. `Alt+B` (renditja) ka *sipas albumit dhe pistës*: sipas artistit të albumit,
 albumit, diskut dhe pistës, ashtu siç luhet albumi.
 

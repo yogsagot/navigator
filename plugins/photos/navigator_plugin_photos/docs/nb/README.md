@@ -12,7 +12,7 @@ grå og sier fra om det.
 |---|---|
 | *Tatt* | Når bildet ble tatt, slik kameraet registrerte det |
 | *Kamera* | Kameraets merke og modell |
-| *Piksler* | Bredden og høyden, slik bildet ses (et bilde kameraet registrerte som dreid, vises dreid) |
+| *Oppløsning* | Bredden og høyden, slik bildet ses (et bilde kameraet registrerte som dreid, vises dreid) |
 
 `Alt+B` (sorteringsrekkefølge) har *etter opptaksdato*: bildene fra det eldste, deretter filene som ikke sier når de
 ble tatt.
