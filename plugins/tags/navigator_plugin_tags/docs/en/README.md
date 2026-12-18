@@ -8,7 +8,7 @@ file when it is copied or moved on the same kind of disk.
 ## Seeing tags
 
 - A tagged name has a `•` after it in the panels.
-- `Options > Columns` (in the detailed view) has a *Tags* column, off at first, listing each file's tags.
+- The *Columns Setup* box (`Alt+K`) has a *Tags* column for the detailed view, off at first, listing each file's tags.
 - `Alt+B` (sort order) has *by tags*: tagged files first, grouped by their tags, untagged ones last.
 
 ## Tagging
