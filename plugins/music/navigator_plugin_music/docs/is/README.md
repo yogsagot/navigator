@@ -5,7 +5,7 @@ lög eftir þeim og breytir þeim.
 
 ## Á spjöldunum
 
-`Valkostir > Dálkar` (í nákvæmri sýn) býður *Flytjandi*, *Plötu*, *Titill*, *Lag nr.* (`3/12`) og *Lengd* (`3:45`),
+`Valkostir > Dálkar` (í nákvæmri sýn) býður *Flytjandi*, *Plata*, *Heiti*, *Lag nr.* (`3/12`) og *Lengd* (`3:45`),
 alla óvirka í fyrstu. `Alt+B` (röð) býður *eftir plötu og lagi*: eftir flytjanda plötu, plötu, diski og lagi, eins og
 plata er spiluð.
 

@@ -10,7 +10,7 @@ Lugusid loetakse ainult siis, kui mõni neist veergudest on näha või paneel on
 
 ## Nimeta siltide järgi ümber
 
-Märkige lood ja valige `Tööriistad > Pluginad > Muusika (ID3) > Nimeta siltide järgi ümber...` (ka menüüs `Fail > Ümbernimetamise tööriistad`). See avab mitme faili ümbernimetamise kasti (`Alt+A`), kus iga loo sildid on nimemaski väljad, alustades mustrist `[F:track] - [F:title]`: `track01.mp3` muutub nimeks `01 - Hells Bells.mp3`. Muutke maski oma soovi järgi:
+Märkige lood ja valige `Tööriistad > Pluginad > Muusika sildid > Nimeta siltide järgi ümber...` (ka menüüs `Fail > Ümbernimetamise tööriistad`). See avab mitme faili ümbernimetamise kasti (`Alt+A`), kus iga loo sildid on nimemaski väljad, alustades mustrist `[F:track] - [F:title]`: `track01.mp3` muutub nimeks `01 - Hells Bells.mp3`. Muutke maski oma soovi järgi:
 
 | Väli | Mida see lisab |
 |---|---|
@@ -23,7 +23,7 @@ Märk `/` sildis (`AC/DC`) muutub märgiks `_`, ja kui lool silti pole, jääb s
 
 ## Muuda silte
 
-`Tööriistad > Pluginad > Muusika (ID3) > Muuda silte...` või loo paremklõpsumenüüs (all *Pluginad*) *Muusika: muuda silte...* näitab pealkirja, esitajat, albumit, albumi esitajat, aastat, lugu, plaati ja žanri. Kui märgitud on mitu lugu, näitab väli seda, mis neil kõigil on ühine, ja jääb tühjaks, kus need erinevad: kirjutatakse ainult teie muudetud väljad, igasse märgitud lukku. Kui tühjendate välja, mis oli kõigil, eemaldatakse see silt.
+`Tööriistad > Pluginad > Muusika sildid > Muuda silte...` või loo paremklõpsumenüüs (all *Pluginad*) *Muusika: muuda silte...* näitab pealkirja, esitajat, albumit, albumi esitajat, aastat, lugu, plaati ja žanri. Kui märgitud on mitu lugu, näitab väli seda, mis neil kõigil on ühine, ja jääb tühjaks, kus need erinevad: kirjutatakse ainult teie muudetud väljad, igasse märgitud lukku. Kui tühjendate välja, mis oli kõigil, eemaldatakse see silt.
 
 Lood kirjutatakse eraldi lõimes, paljude puhul edenemiskasti all. `Fail > Võta tagasi` (`Ctrl+Z`) paneb vanad sildid tagasi.
 

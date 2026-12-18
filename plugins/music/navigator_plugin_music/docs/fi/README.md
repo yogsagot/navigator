@@ -10,7 +10,7 @@ Kappaleet luetaan vain silloin, kun jokin näistä sarakkeista on näkyvissä ta
 
 ## Nimeä tunnisteiden mukaan
 
-Merkitse kappaleet ja valitse `Työkalut > Laajennukset > Albumit ja kappaleet > Nimeä tunnisteiden mukaan...` (myös valikossa `Tiedosto > Nimeämistyökalut`). Se avaa joukkonimeämisen ikkunan (`Alt+A`), jossa kunkin kappaleen tunnisteet ovat nimen maskin kenttiä, alkaen maskista `[F:track] - [F:title]`: `track01.mp3` muuttuu nimeksi `01 - Hells Bells.mp3`. Muuta maskia mielesi mukaan:
+Merkitse kappaleet ja valitse `Työkalut > Laajennukset > Musiikkitunnisteet > Nimeä tunnisteiden mukaan...` (myös valikossa `Tiedosto > Nimeämistyökalut`). Se avaa joukkonimeämisen ikkunan (`Alt+A`), jossa kunkin kappaleen tunnisteet ovat nimen maskin kenttiä, alkaen maskista `[F:track] - [F:title]`: `track01.mp3` muuttuu nimeksi `01 - Hells Bells.mp3`. Muuta maskia mielesi mukaan:
 
 | Kenttä | Mitä se lisää |
 |---|---|
@@ -23,7 +23,7 @@ Tunnisteen `/` (`AC/DC`) muuttuu merkiksi `_`, ja jos kappaleelta puuttuu tunnis
 
 ## Muokkaa tunnisteita
 
-`Työkalut > Laajennukset > Albumit ja kappaleet > Muokkaa tunnisteita...` tai kappaleen hiiren oikean painikkeen valikon (kohdassa *Laajennukset*) *Musiikki: muokkaa tunnisteita...* näyttää nimen, esittäjän, albumin, albumin esittäjän, vuoden, kappaleen, levyn ja tyylilajin. Kun useita kappaleita on merkitty, kenttä näyttää sen, mikä niillä kaikilla on yhteistä, ja on tyhjä siellä, missä ne eroavat: vain muuttamasi kentät kirjoitetaan, jokaiseen merkittyyn kappaleeseen. Kun tyhjennät kentän, joka kaikilla oli, kyseinen tunniste poistetaan.
+`Työkalut > Laajennukset > Musiikkitunnisteet > Muokkaa tunnisteita...` tai kappaleen hiiren oikean painikkeen valikon (kohdassa *Laajennukset*) *Musiikki: muokkaa tunnisteita...* näyttää nimen, esittäjän, albumin, albumin esittäjän, vuoden, kappaleen, levyn ja tyylilajin. Kun useita kappaleita on merkitty, kenttä näyttää sen, mikä niillä kaikilla on yhteistä, ja on tyhjä siellä, missä ne eroavat: vain muuttamasi kentät kirjoitetaan, jokaiseen merkittyyn kappaleeseen. Kun tyhjennät kentän, joka kaikilla oli, kyseinen tunniste poistetaan.
 
 Kappaleet kirjoitetaan omassa säikeessään, ja monelle kappaleelle näytetään edistymisikkuna. `Tiedosto > Kumoa` (`Ctrl+Z`) palauttaa vanhat tunnisteet.
 

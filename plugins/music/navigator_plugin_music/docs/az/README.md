@@ -1,4 +1,4 @@
-# Mahnı
+# Musiqi
 
 music plagini mahnılarınızın teqlərini oxuyur – MP3, FLAC, Ogg, Opus, M4A və başqaları –, onları panellərdə göstərir, mahnıların adını onlara görə dəyişir və onları redaktə edir.
 
@@ -23,7 +23,7 @@ Teqdəki `/` (`AC/DC`) `_` olur, həmin teqi olmayan mahnı isə o sahəni boş 
 
 ## Teqləri redaktə et
 
-`Utilitlər > Plaginlər > Mahnı teqləri > Teqləri redaktə et...` və ya mahnının sağ klik menyusunda (*Plaginlər* altında) *Mahnı: teqləri redaktə et...* başlığı, ifaçını, albomu, albomun ifaçısını, ili, treki, diski və janrı göstərir. Bir neçə mahnı işarələndikdə sahə hamısında olanı göstərir, fərqləndikləri yerdə isə boş olur: yalnız dəyişdiyiniz sahələr yazılır, hər işarələnmiş mahnıya. Hamısında olan sahəni boşaltmaq həmin teqi silir.
+`Utilitlər > Plaginlər > Mahnı teqləri > Teqləri redaktə et...` və ya mahnının sağ klik menyusunda (*Plaginlər* altında) *Musiqi: teqləri redaktə et...* başlığı, ifaçını, albomu, albomun ifaçısını, ili, treki, diski və janrı göstərir. Bir neçə mahnı işarələndikdə sahə hamısında olanı göstərir, fərqləndikləri yerdə isə boş olur: yalnız dəyişdiyiniz sahələr yazılır, hər işarələnmiş mahnıya. Hamısında olan sahəni boşaltmaq həmin teqi silir.
 
 Mahnılar ayrıca axında yazılır, çox olduqda irəliləyiş pəncərəsi ilə. `Fayl > Geri al` (`Ctrl+Z`) köhnə teqləri qaytarır.
 

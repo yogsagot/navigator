@@ -14,7 +14,7 @@ bruker dem, koster ingenting.
 
 ## Nytt navn etter tagger
 
-Merk sanger og velg `Verktøy > Utvidelser > Musikkopplysninger > Gi nytt navn etter tagger...` (også i
+Merk sanger og velg `Verktøy > Utvidelser > Musikktagger > Gi nytt navn etter tagger...` (også i
 `Fil > Navneverktøy`). Den åpner masseomdøpingsboksen (`Alt+A`) med taggene til hver sang som felt i navnemasken, og
 begynner med `[F:track] - [F:title]`: `track01.mp3` blir `01 - Hells Bells.mp3`. Endre masken som du vil:
 
@@ -30,7 +30,7 @@ forhåndsvisningen av hvert nytt navn, kontrollene og `Ctrl+Z`.
 
 ## Rediger tagger
 
-`Verktøy > Utvidelser > Musikkopplysninger > Rediger tagger...`, eller *Musikk: rediger tagger...* i en sangs
+`Verktøy > Utvidelser > Musikktagger > Rediger tagger...`, eller *Musikk: rediger tagger...* i en sangs
 høyreklikkmeny (under *Utvidelser*), viser tittel, artist, album, albumartist, år, spor, plate og sjanger. Med flere
 sanger merket viser et felt det de alle har, og er tomt der de er forskjellige: bare feltene du endrer, skrives, til
 hver merkede sang. Tømmer du et felt de alle hadde, fjernes den taggen.

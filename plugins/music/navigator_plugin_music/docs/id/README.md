@@ -5,7 +5,7 @@ nama lagu menurut tag tersebut, dan menyuntingnya.
 
 ## Di panel
 
-`Opsi > Kolom` (dalam tampilan rinci) memiliki *Artis*, *Album*, *Judul*, *Trak* (`3/12`) dan *Durasi* (`3:45`),
+`Opsi > Kolom` (dalam tampilan rinci) memiliki *Artis*, *Album*, *Judul*, *Nomor trek* (`3/12`) dan *Durasi* (`3:45`),
 semuanya mati pada awalnya. `Alt+B` (urutan) memiliki *menurut album dan trek*: menurut artis album, album, cakram dan
 trek, seperti urutan album diputar.
 
@@ -14,7 +14,7 @@ tempat Anda tidak memakainya tidak menimbulkan biaya apa pun.
 
 ## Ganti nama menurut tag
 
-Pilih lagu dan pilih `Utilitas > Plugin > Penyunting tag musik > Ganti nama menurut tag...` (juga di
+Pilih lagu dan pilih `Utilitas > Plugin > Tag musik > Ganti nama menurut tag...` (juga di
 `Berkas > Alat ganti nama`). Ini membuka kotak ganti nama massal (`Alt+A`) dengan tag setiap lagu sebagai bidang
 mask nama, diawali dengan `[F:track] - [F:title]`: `track01.mp3` menjadi `01 - Hells Bells.mp3`. Ubah mask sesuka
 Anda:
@@ -31,7 +31,7 @@ kotak itu tersedia: pratinjau setiap nama baru, pemeriksaan, dan `Ctrl+Z`.
 
 ## Edit tag
 
-`Utilitas > Plugin > Penyunting tag musik > Edit tag...`, atau *Musik: edit tag...* di menu klik kanan sebuah lagu (di bawah
+`Utilitas > Plugin > Tag musik > Edit tag...`, atau *Musik: edit tag...* di menu klik kanan sebuah lagu (di bawah
 *Plugin*), menampilkan judul, artis, album, artis album, tahun, trek, cakram dan genre. Bila beberapa lagu dipilih,
 sebuah bidang menampilkan apa yang dimiliki semuanya, dan kosong bila berbeda: hanya bidang yang Anda ubah yang
 ditulis, ke setiap lagu yang dipilih. Mengosongkan bidang yang dimiliki semuanya menghapus tag tersebut.
