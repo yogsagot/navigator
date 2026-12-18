@@ -1,0 +1,67 @@
+#!/bin/sh
+# Build the source RPM of one of this directory's specs, as COPR's
+# "make_srpm" method asks (.copr/Makefile): in a clone of this repository,
+# with the network, into OUTDIR.
+#
+#   packaging/copr/srpm.sh SPEC OUTDIR
+#
+# navigator-fm.spec is built from the commit checked out: its Version is read
+# from navigator/__init__.py (the one place it is written), its Release is 1
+# when the commit is that version's release tag and 0.N.gitHASH otherwise --
+# below the release, so a build of master never shadows it -- and Source0 is
+# `git archive' of the commit.  The other specs name their PyPI sdists, which
+# spectool downloads.  NAV_SRPM_PREPARE_ONLY=1 stops before rpmbuild, leaving
+# the spec and sources in OUTDIR (a test without rpmbuild).
+set -eu
+
+ROOT=$(cd "$(dirname "$0")/../.." && pwd)
+SPEC=${1:?srpm.sh: name the spec}
+OUT=${2:?srpm.sh: name the output directory}
+case $SPEC in /*) ;; *) SPEC=$PWD/$SPEC ;; esac
+case $OUT in /*) ;; *) OUT=$PWD/$OUT ;; esac
+mkdir -p "$OUT"
+
+# COPR's make_srpm chroot is a bare Fedora, run as root: it brings what it
+# needs.  Nowhere else is anything installed.
+if [ "${NAV_SRPM_PREPARE_ONLY:-}" != 1 ] && ! command -v rpmbuild > /dev/null; then
+    if [ "$(id -u)" = 0 ] && command -v dnf > /dev/null; then
+        dnf -y install rpm-build rpmdevtools git
+    else
+        echo "srpm.sh: rpmbuild is missing (Fedora: dnf install rpm-build rpmdevtools)" >&2
+        exit 1
+    fi
+fi
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+name=$(basename "$SPEC")
+
+case $name in
+navigator-fm.spec)
+    version=$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' "$ROOT/navigator/__init__.py")
+    [ -n "$version" ] || { echo "srpm.sh: no __version__ in navigator/__init__.py" >&2; exit 1; }
+    cd "$ROOT"
+    if [ "$(git describe --tags --exact-match HEAD 2> /dev/null || true)" = "v$version" ]; then
+        release=1
+    else
+        release="0.$(git rev-list --count HEAD).git$(git rev-parse --short=12 HEAD)"
+    fi
+    git archive --format=tar.gz --prefix="navigator-$version/" -o "$work/navigator-$version.tar.gz" HEAD
+    sed -e "s/^Version:.*/Version:        $version/" \
+        -e "s/^Release:.*/Release:        $release%{?dist}/" \
+        "$SPEC" > "$work/$name"
+    echo "srpm.sh: navigator-fm $version-$release from $(git rev-parse --short=12 HEAD)"
+    ;;
+*)
+    cp "$SPEC" "$work/$name"
+    if [ "${NAV_SRPM_PREPARE_ONLY:-}" != 1 ]; then
+        spectool --get-files --directory "$work" "$work/$name"
+    fi
+    ;;
+esac
+
+if [ "${NAV_SRPM_PREPARE_ONLY:-}" = 1 ]; then
+    cp "$work"/* "$OUT/"
+    exit 0
+fi
+rpmbuild -bs --define "_sourcedir $work" --define "_srcrpmdir $OUT" "$work/$name"

@@ -8,7 +8,9 @@ pyte>=0.8.2
 # and viewer colour its tokens through the stylesheet's ::token rules, where
 # DOS Navigator read its own DN.HGL.  Pure Python, no dependencies of its own.
 # At least the release navigator/assets/highlight.ini was generated from
-# (tools/highlight_ini.py), so every lexer it names exists.
+# (tools/highlight_ini.py), so every lexer it names exists -- for development
+# and the .deb; pyproject.toml takes 2.17 and later, which only leaves the
+# files of newer lexers uncoloured (see there).
 pygments>=2.21
 # watchdog tells a panel that the directory it shows changed on disk
 # (`navigator.lib.system.dirwatch`, Options > File Manager > Setup's *Auto

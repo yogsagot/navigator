@@ -104,6 +104,24 @@ key; a release job could run `update.sh` and push `build/aur/` to `ssh://aur@aur
 and a real `makepkg`/`namcap` run in an Arch container. `tests/test_aur.py` checks the depends against pyproject's
 (`ARCH_NAMES` maps them), the files `package()` installs, and `update.sh` on a tarball of its own.
 
+**COPR** (`packaging/copr/`, `.copr/Makefile`): Fedora-native packages, unlike the nfpm `.rpm` -- nothing vendored,
+the macros' `%pyproject_*` turning the wheel's metadata into `python3dist(...)` Requires. Fedora packages neither
+python-bidi nor arabic-reshaper, and COPR builds offline, so **the same COPR project builds them**:
+`python-bidi.spec` (0.4.2, pure Python; 0.5+'s Rust would need its crates vendored) and
+`python-arabic-reshaper.spec` (3.1.0, hatchling); build those first. `pyproject.toml` takes **`pygments>=2.17`**
+(decided 2026-12-18) because Fedora 44/45 ship 2.19/2.20: a lexer `highlight.ini` names that an older Pygments
+lacks only leaves its files uncoloured; `requirements.txt` keeps 2.21 for development and the `.deb`. COPR's
+**make_srpm** method runs `.copr/Makefile` -> `packaging/copr/srpm.sh SPEC OUTDIR` in a clone with the network:
+navigator-fm's Version is read from `navigator/__init__.py`, Release is `1` on the `vVERSION` tag and
+`0.N.gitHASH` (below it) on any other commit, Source0 is `git archive HEAD`; the other two specs' sdists come
+through spectool. `NAV_SRPM_PREPARE_ONLY=1` stops before rpmbuild (`tests/test_copr.py` uses it, and checks the two
+specs' versions satisfy pyproject's requirements). `%check` validates the desktop entry and metainfo, runs the
+installed copy from `/` and the right-to-left tests. **Unverified here** (no rpmbuild or mock on this machine):
+the specs have never been through rpmbuild -- the first COPR build is their first run. Setting up (the maintainer's
+account): a project with chroots fedora-44, fedora-45 and fedora-rawhide (noarch), three packages of source type SCM
+(clone URL the GitHub repository, build method make_srpm, spec `packaging/copr/<name>.spec`), the GitHub webhook for
+builds on push or tag; users then `dnf copr enable OWNER/navigator-fm`.
+
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in
 `build/pkg/` (gitignored). Three things about it are load-bearing:

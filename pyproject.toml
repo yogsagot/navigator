@@ -72,8 +72,15 @@ classifiers = [
 # (python-bidi 0.5+'s Rust, PyYAML's libyaml speed-up).  Everything else is stdlib.  Test
 # tooling lives in requirements-dev.txt and in the `dev` extra below, which
 # mirrors it.
+#
+# pygments takes 2.17 and later although highlight.ini's template is written
+# from 2.21 (requirements.txt holds development there): a lexer the template
+# names that an older Pygments lacks only leaves those files uncoloured
+# (`_lexer_named' answers None), and Fedora 44 and 45 ship 2.19 and 2.20.
+# Checked 2026-12-18 on 2.17.2: every highlighting, editor and viewer test
+# passes but the two comparing the template with the installed Pygments.
 dependencies = [
-    "pyte>=0.8.2", "pygments>=2.21", "watchdog>=6",
+    "pyte>=0.8.2", "pygments>=2.17", "watchdog>=6",
     "markdown-it-py>=3.0",
     "python-bidi>=0.4.2", "arabic-reshaper>=3.0", "PyYAML>=6",
 ]
