@@ -79,6 +79,13 @@ leave a working `nav`.
   directories, and without it a directory that merely *contains* an `icons.py` or a `pyte.py` shadows the real module,
   so Navigator dies on startup in that one directory and nowhere else. This is verified, not assumed: dropping a
   decoy `pyte.py` into the working directory crashes `-s` and leaves `-sP` untouched.
+- **The private directory reaches `sys.path` from inside the interpreter (`-c` + `runpy`), never through
+  `PYTHONPATH`.** Until 2026-12-18 the launcher exported `PYTHONPATH=/usr/lib/navigator-fm`, and the console copies
+  `os.environ` to its shell, so every `python3` run from Navigator's command line imported Navigator's bundled pyte,
+  pygments and yaml first. `restart_process` re-executes `sys.orig_argv`, so a restart carries the `-c` code with it.
+  `tests/test_packaging.py` fails on any `PYTHONPATH` or `export` in `nav.sh` and runs the launcher, pointed at the
+  checkout, among a decoy `pyte.py`. Any future bundle (AppImage, Snap) must keep its own variables out of the
+  environment the same way.
 
 `packaging/linux/repo/` publishes the two repositories, and `.github/workflows/release.yml` drives the whole release
 from a `v*` tag: tests, then PyPI, then the packages, then the site. The site's front is the website

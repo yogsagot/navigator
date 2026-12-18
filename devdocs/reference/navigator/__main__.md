@@ -648,7 +648,8 @@ def restart_process() -> None
 ```
 
 Navigator again in this process, started as it was: the interpreter's
-own arguments too (`/usr/bin/nav`'s `-sP`), and [`RESTARTED`](#restarted) in
+own arguments too (`/usr/bin/nav`'s `-sP -c ...`, which puts the
+private directory on `sys.path`), and [`RESTARTED`](#restarted) in
 the environment, so the new one takes back the desktop this one left
 (`Navigator._restore_desktop`).  Called once the terminal is put back.
 

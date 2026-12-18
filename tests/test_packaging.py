@@ -13,6 +13,7 @@ from __future__ import annotations
 import importlib.util
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -101,3 +102,35 @@ def test_an_epoch_is_refused_rather_than_dropped():
     """Silently losing it would make the package sort below its predecessor."""
     with pytest.raises(ValueError):
         to_native("1!2.0.0")
+
+
+_LAUNCHER = Path(__file__).resolve().parent.parent / "packaging/linux/nav.sh"
+
+
+def test_the_launcher_puts_nothing_in_the_environment():
+    """``/usr/bin/nav`` finds its private directory through ``sys.path``, never
+    ``PYTHONPATH``: the environment reaches the console's shell and every
+    command run from it, so a ``python3`` typed there would import
+    Navigator's own bundled pyte, pygments and yaml first."""
+    code = [line for line in _LAUNCHER.read_text().splitlines() if not line.lstrip().startswith("#")]
+    assert not [line for line in code if "PYTHONPATH" in line or line.lstrip().startswith("export")]
+
+
+def test_the_launcher_runs_navigator_from_its_directory_and_not_the_current_one(tmp_path):
+    """The launcher pointed at this checkout as its private directory, on this
+    interpreter, started inside a directory holding a decoy ``pyte.py``:
+    ``-P`` keeps the decoy out, and the copy that runs is the one the
+    launcher names."""
+    root = Path(__file__).resolve().parent.parent
+    launcher = tmp_path / "nav"
+    launcher.write_text(_LAUNCHER.read_text().replace("/usr/lib/navigator-fm", str(root))
+                        .replace("/usr/bin/python3", sys.executable))
+    launcher.chmod(0o755)
+    place = tmp_path / "somewhere"
+    place.mkdir()
+    (place / "pyte.py").write_text("raise SystemExit('the decoy pyte was imported')\n")
+    environment = {"PATH": "/usr/bin:/bin", "HOME": str(tmp_path)}
+    result = subprocess.run([str(launcher), "--version"], cwd=place, env=environment,
+                            capture_output=True, text=True, timeout=60)
+    assert result.returncode == 0, result.stderr
+    assert f"from {root / 'navigator'}" in result.stdout
