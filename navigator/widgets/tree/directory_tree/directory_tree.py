@@ -219,6 +219,7 @@ def show_path(tree: TreeView, path: Any) -> None:
             if child is None:
                 break
             node = child
+        tree._landed_generation = generation
         tree.refresh()
         tree.select(node)
 
@@ -346,6 +347,13 @@ class DirectoryTree(ContextMenuHost, TreeView):
     def rows(self) -> int:
         """The listing rows, less the two the info band takes."""
         return max(0, self.height - 2 * self.inset - self.header - self.INFO_ROWS)
+
+    @property
+    def walking(self) -> bool:
+        """Whether a walk :func:`show_path` started has not landed yet: the
+        cursor rests where the walk began (``/``, after :meth:`reload`), not
+        where it was asked to go -- nothing to send a panel to."""
+        return getattr(self, "_show_generation", 0) != getattr(self, "_landed_generation", 0)
 
     @computed
     def selected_path(self) -> Any:

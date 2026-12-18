@@ -105,6 +105,16 @@ property rows: int
 
 The listing rows, less the two the info band takes.
 
+#### `DirectoryTree.walking`
+
+```python
+property walking: bool
+```
+
+Whether a walk [`show_path()`](#show_path) started has not landed yet: the
+cursor rests where the walk began (`/`, after [`reload()`](#directorytreereload)), not
+where it was asked to go -- nothing to send a panel to.
+
 #### `DirectoryTree.selected_path`
 
 ```python

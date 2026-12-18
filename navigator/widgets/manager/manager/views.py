@@ -248,5 +248,7 @@ class Views(_Base):
 
     async def _follow_later(self, path: Path) -> None:
         await asyncio.sleep(self.LOCATE_DELAY)
-        if self.tree.focused and self.tree.selected_path == path:
+        # A walk still on its way leaves the cursor where it began; when it
+        # lands, the cursor moves and this is asked again.
+        if self.tree.focused and self.tree.selected_path == path and not self.tree.walking:
             self.active_panel.location = Location.of(path)

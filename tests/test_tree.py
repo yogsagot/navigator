@@ -855,6 +855,47 @@ def test_ctrl_h_hides_dot_directories_in_the_ctrl_t_tree(places):
     assert ".secret" not in seen[1] and "alpha" in seen[1]
 
 
+def test_a_tree_still_walking_back_down_does_not_take_the_panel_along(places, monkeypatch):
+    """Ctrl+H re-reads the tree from ``/``; the cursor waits there until the
+    walk back to the panel's directory lands.  A walk slower than the follow
+    delay (a loaded machine, a slow mount on the way) must not send the panel
+    to ``/``."""
+    import threading
+    import time
+
+    from test_nav import navigator
+    from navigator.widgets.manager.manager import Manager
+    from navigator.widgets.tree.directory_tree import directory_tree as module
+
+    monkeypatch.setattr(Manager, "LOCATE_DELAY", 0.01)
+    gate, held = threading.Event(), threading.Event()
+    real = module._walk_down
+
+    def slow(root, place):
+        if held.is_set():
+            gate.wait(5)
+        return real(root, place)
+
+    monkeypatch.setattr(module, "_walk_down", slow)
+    app = navigator(places)
+    started = []
+    seen = {}
+    run_app(app, [
+        *tree_on(places), KeyEvent("tab"),
+        lambda a: held.set(),
+        KeyEvent("h", ctrl=True),
+        lambda a: started.append(time.monotonic()),
+        # Many follow delays go by with the cursor resting on ``/``.
+        Until(lambda a: time.monotonic() - started[0] > 0.3, timeout=5),
+        lambda a: seen.update(waiting=a.manager.left.path),
+        lambda a: gate.set(),
+        Until(lambda a: a.manager.tree.selected_path == places.resolve(), timeout=5),
+        lambda a: seen.update(landed=a.manager.left.path),
+    ])
+    assert seen["waiting"] == places.resolve()
+    assert seen["landed"] == places.resolve()
+
+
 def test_alt_t_and_the_tree_window_take_the_panels_setting(places):
     from test_nav import navigator
     from navigator.widgets.shell.commands import OpenTreeWindow
