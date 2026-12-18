@@ -31,7 +31,7 @@ Gry wygrane, przegrane i zremisowane z komputerem są przechowywane osobno dla k
 | Opcja | Działanie |
 |---|---|
 | Przeciwnik | Komputer albo Druga osoba (gracie na zmianę przy klawiaturze) |
-| Siła | Łatwy (patrzy jeden ruch naprzód i nie zawsze ma rację), Zwykły (trzy ruchy naprzód), Trudny (myśli do sekundy nad ruchem, tak daleko naprzód, jak zdąży) |
+| Siła | Łatwy (patrzy jeden ruch naprzód i nie zawsze ma rację), Normalny (trzy ruchy naprzód), Trudny (myśli do sekundy nad ruchem, tak daleko naprzód, jak zdąży) |
 | Grasz | Ciemne, które zaczynają, albo Jasne |
 
 OK zaczyna nową grę. Ustawienia są zapisywane w `navigator.ini` w sekcji `[plugin_reversi]`.

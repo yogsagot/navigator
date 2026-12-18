@@ -37,7 +37,7 @@ Igre, ki ste jih proti računalniku dobili, izgubili ali končali neodločeno, s
 | Izbira | Kaj naredi |
 |---|---|
 | Nasprotnik | Računalnik ali druga oseba (za tipkovnico se izmenjujeta) |
-| Moč | Lahka (gleda eno potezo naprej in nima vedno prav), Normal (tri poteze naprej), Težka (razmišlja do sekunde na potezo, tako daleč naprej, kot pride) |
+| Moč | Lahka (gleda eno potezo naprej in nima vedno prav), Normalna (tri poteze naprej), Težka (razmišlja do sekunde na potezo, tako daleč naprej, kot pride) |
 | Igrate z | Temni, ki so prvi na potezi, ali Svetli |
 
 OK začne novo igro. Hranijo se v `navigator.ini` pod `[plugin_reversi]`.

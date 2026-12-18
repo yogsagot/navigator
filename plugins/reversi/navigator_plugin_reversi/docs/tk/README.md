@@ -1,13 +1,13 @@
 # Rewersi
 
-Garaňky we açyk iki tarap üçin stol oýny. Kompýutere garşy ýa-da şol bir klawiaturada başga adama garşy oýnaň.
+Gara we ak iki tarap üçin stol oýny. Kompýutere garşy ýa-da şol bir klawiaturada başga adama garşy oýnaň.
 `≡ > Oýunlar > Rewersi` saýlaň.
 
 ## Düzgünler
 
 Her ýöriş boş öýjüge siziň reňkiňizdäki daşany goýýar, özem ol özi bilen siziň başga bir daşaňyzyň arasynda garşy
 tarapyň daşalarynyň göni hataryny (keseligine, dikligine ýa-da diagonal boýunça) gabap almaly. Gabalan her daşa siziň
-reňkiňize öwrülýär. Ilki Garaňky ýöreýär. Ýörişi bolmadyk tarap ýörişini geçirýär; iki tarapyň hem ýörişi galmasa,
+reňkiňize öwrülýär. Ilki Gara ýöreýär. Ýörişi bolmadyk tarap ýörişini geçirýär; iki tarapyň hem ýörişi galmasa,
 oýun gutarýar we daşasy köp bolan tarap ýeňýär.
 
 ## Oýnamak
@@ -38,6 +38,6 @@ Kompýutere garşy utan, utulan we deňme-deň oýunlaryňyz her güýç üçin 
 |---|---|
 | Garşydaş | Kompýuter ýa-da Başga adam (klawiaturada nobatma-nobat oýnaýarsyňyz) |
 | Güýji | Ýeňil (bir ýöriş öňe garaýar we hemişe dogry däl), Adaty (üç ýöriş öňe), Güýçli (her ýörişe bir sekunda çenli pikirlenýär, näçe öňe ýetip bilse, şonça) |
-| Siz oýnaýarsyňyz | Ilki ýöreýän Garaňky ýa-da Açyk |
+| Siz oýnaýarsyňyz | Ilki ýöreýän Gara ýa-da Ak |
 
 OK täze oýun başlaýar. Olar `navigator.ini` faýlynda `[plugin_reversi]` bölüminde saklanýar.

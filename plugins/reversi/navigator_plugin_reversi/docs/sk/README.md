@@ -36,7 +36,7 @@ Partie, ktoré ste proti počítaču vyhrali, prehrali a remizovali, sa uchováv
 | Voľba | Čo robí |
 |---|---|
 | Súper | Počítač alebo ďalší človek (pri klávesnici sa striedate) |
-| Sila | Ľahký (pozerá o jeden ťah dopredu a nemá vždy pravdu), Normal (o tri ťahy dopredu), Ťažký (premýšľa až sekundu na ťah, tak ďaleko dopredu, ako stihne) |
+| Sila | Ľahký (pozerá o jeden ťah dopredu a nemá vždy pravdu), Normálny (o tri ťahy dopredu), Ťažký (premýšľa až sekundu na ťah, tak ďaleko dopredu, ako stihne) |
 | Hráte za | Tmavé, ktoré ťahajú prvé, alebo Svetlé |
 
 OK spustí novú hru. Uchovávajú sa v `navigator.ini` v sekcii `[plugin_reversi]`.
