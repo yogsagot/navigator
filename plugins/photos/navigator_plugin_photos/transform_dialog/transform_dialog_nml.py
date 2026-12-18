@@ -68,7 +68,7 @@ class TransformDialog(Dialog, _Component):
         self.operations.width = 58    # transform_dialog.nml:22
         self.operations.height = 4    # transform_dialog.nml:23
         self.operations.items = _bind(    # transform_dialog.nml:24
-            lambda _o: [_tr('~T~urn upright, as the camera recorded'), _tr('~M~ake smaller'), _tr('~S~trip metadata (EXIF, location, colour profile)'), _tr('~K~eep file times')],
+            lambda _o: [_tr('~T~urn upright, as the camera recorded'), _tr('~M~ake smaller'), _tr('~S~trip metadata (EXIF, location, colour profile)'), _tr('K~e~ep file times')],
             yielding=True,
         )
 
