@@ -44,7 +44,7 @@ Suratlary belläň we `Gurallar > Plaginler > Suratlar (EXIF) > Suratlary özger
 | *Metamaglumaty aýyrmak* | EXIF-i (kamera, sazlamalar, düşürilen ýeri) we reňk profilini taşlaýar. Muny suratlary paýlaşmazdan öň ediň |
 | *Faýl wagtlaryny saklamak* | Täze faýllar asyl faýllaryň üýtgedilen wagtlaryny saklaýar |
 | *Faýl formaty* | JPEG, PNG, WebP ýa-da TIFF hökmünde, ýa-da her birini öz formatynda saklaýar |
-| *Hiline* | JPEG we WebP üçin: 95 asyldan zordan tapawutlanýar, has pesi has kiçi |
+| *Hili* | JPEG we WebP üçin: 95 asyldan zordan tapawutlanýar, has pesi has kiçi |
 | *Ýazmak* | Asyl faýllaryň üstüne ýa-da adyna goşulma goşulan täze faýllar hökmünde (`photo_edited.jpg`) |
 
 JPEG-i täzeden saklamak, näme saýlanan hem bolsa, her gezek birneme hil ýitirýär. Başga formata öwürmek täze faýl
