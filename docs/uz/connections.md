@@ -10,12 +10,12 @@ saqlangan ulanishlarni, oʻngda esa bitta ulanishning satrlarini ochadi.
 
 ![SSH ulanishi oynasi: chapda uchta saqlangan ulanish, oʻngda birinchisining nomi, hosti, logini, porti va jildi](shots/link-manager.svg)
 
-- Oyna satrlari boʻsh holda ochiladi. Saqlanmaydigan ulanish uchun ularni toʻldiring va *Ulanish* ni bosing.
+- Oyna satrlari boʻsh holda ochiladi. Saqlanmaydigan ulanish uchun ularni toʻldiring va *Bogʻlanish* ni bosing.
 - Ulanishni satrlarga qoʻyish uchun *Saqlangan* ostidan tanlang. Ikki marta bosish unga ulanadi.
 - *Yangi* saqlanadigan ulanish yaratadi, nomini ustidan yozish mumkin. *Saqlash* oʻzgartirganingizni saqlaydi;
   oʻzgartirilgan ulanish `*` bilan belgilanadi va undan chiqishda saqlash-saqlamaslik soʻraladi. *Oʻchirish*
   ulanishni olib tashlaydi.
-- *Ulanish* faol panelni shu yerga yuboradi. *Yordamchi dasturlar > Masofaviy shell* dan ochilsa, oʻrniga oynada
+- *Bogʻlanish* faol panelni shu yerga yuboradi. *Yordamchi dasturlar > Masofaviy shell* dan ochilsa, oʻrniga oynada
   shell ochadi.
 
 Satrlar [ulanish](#ulanish) satrlaridir. Har biri avval nima borligini eslab qoladi; satrda `Down` uning
@@ -82,7 +82,7 @@ yuboriladigan joy. Dinamik yoʻnaltirishning manzili yoʻq.
 ## Saqlangan ulanishlar
 
 *Yordamchi dasturlar > Saqlangan ulanishlar* har bir protokolning saqlangan ulanishlarini bitta oynada roʻyxatlaydi.
-*Ulanish* kursor turganini ochadi, *Tahrir* uni oʻzgartiradi, *Qoʻshish* yangisini yaratadi, *Oʻchirish* esa uni olib
+*Bogʻlanish* kursor turganini ochadi, *Tahrir* uni oʻzgartiradi, *Qoʻshish* yangisini yaratadi, *Oʻchirish* esa uni olib
 tashlaydi. Oʻzgarishlar *OK* bilan chiqqaningizda saqlanadi.
 
 ![Saqlangan ulanishlar oynasi: SFTP, FTP, SMB va S3 boʻyicha beshta ulanish, har birining nomi, protokoli va serveri](shots/saved-links.svg)

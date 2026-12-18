@@ -11,7 +11,7 @@ boʻladi, uning maslahati esa nimani oʻrnatish kerakligini aytadi.
 `Yordamchi dasturlar > Ulanish > Docker konteyneri...`, *Podman konteyneri...* yoki *Android qurilmasi (adb)...*
 (ular `Alt+F1`/`Alt+F2` oynasida *Havola* ostida ham bor) boshqa protokollarniki kabi ulanishlar menejerini ochadi.
 Saqlangan ulanishlaringiz ostida u hozir mavjud narsalarni roʻyxatlaydi: ishlab turgan konteynerlarni obrazlari bilan
-yoki ulangan qurilmalarni modellari bilan. Birini tanlang va *Ulanish* tugmasini bosing. `Ctrl+R` roʻyxatni qayta
+yoki ulangan qurilmalarni modellari bilan. Birini tanlang va *Bogʻlanish* tugmasini bosing. `Ctrl+R` roʻyxatni qayta
 oʻqiydi, *Yangi* esa tanlanganini saqlangan ulanish sifatida saqlab qoʻyadi.
 
 | Satr | Bu nima |

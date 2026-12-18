@@ -23,7 +23,7 @@ Oxirgi band *Bu jildni qoʻshish* panel jildini xatchoʻpga qoʻshadi, u allaqac
 olib tashlash*.
 
 Chiziq ostida hozir ulangan va xatchoʻp boʻlmagan disklar turadi, masalan USB xotira. Ular oʻtish joylari;
-saqlanmaydi. Roʻyxatning *Ulanish* qismi ham bor, unda [saqlangan ulanishlaringiz](connections.md).
+saqlanmaydi. Roʻyxatning *Havola* qismi ham bor, unda [saqlangan ulanishlaringiz](connections.md).
 
 Oʻchirish avval soʻraydi. Savoldagi *Boshqa soʻramaslik* yoki [Tasdiqlar](settings.md#tasdiqlar)
 sahifasidagi *Xatchoʻpni oʻchirish* savolni oʻchiradi.

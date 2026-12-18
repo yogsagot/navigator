@@ -9,7 +9,7 @@ oʻrnatilgan va klasteringiz uchun sozlangan boʻlishi kerak (`kubectl get pods`
 
 `Yordamchi dasturlar > Ulanish > Kubernetes pod...` (yoki `Alt+F1`/`Alt+F2` oynasida *Havola* ostidagi *Kubernetes
 pod...*) ulanishlar menejerini ochadi. Saqlangan ulanishlaringiz ostida u joriy kontekst podlarida ishlab turgan
-barcha konteynerlarni `namespace/pod/container` koʻrinishida roʻyxatlaydi; birini tanlang va *Ulanish* tugmasini
+barcha konteynerlarni `namespace/pod/container` koʻrinishida roʻyxatlaydi; birini tanlang va *Bogʻlanish* tugmasini
 bosing. `Ctrl+R` roʻyxatni qayta oʻqiydi. *Yangi* tanlanganini saqlangan ulanish sifatida saqlab qoʻyadi.
 
 Buyruq satridan: `nav k8s://CONTEXT/NAMESPACE/POD/CONTAINER/path` yoki joriy kontekstning `default` nomlar fazosi
