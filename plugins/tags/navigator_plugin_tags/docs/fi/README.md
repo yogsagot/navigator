@@ -10,7 +10,7 @@ Tunnisteliitännäisellä voit lisätä tiedostoille ja hakemistoille tunnisteit
 
 ## Tunnisteiden lisääminen
 
-Merkitse tiedostot (tai vie kohdistin yhden kohdalle) ja valitse `Työkalut > Laajennukset > Työpöydän tunnisteet > Lisää tunnisteita...` tai paneelin hiiren oikean painikkeen valikosta *Tunnisteet...* (kohdassa *Laajennukset*). Valintaikkuna näyttää tunnisteet, jotka ovat kaikille tiedostoille yhteisiä, pilkuilla erotettuina. Muuta niitä ja paina `Enter`:
+Merkitse tiedostot (tai vie kohdistin yhden kohdalle) ja valitse `Työkalut > Laajennukset > Tunnisteet > Lisää tunnisteita...` tai paneelin hiiren oikean painikkeen valikosta *Tunnisteet...* (kohdassa *Laajennukset*). Valintaikkuna näyttää tunnisteet, jotka ovat kaikille tiedostoille yhteisiä, pilkuilla erotettuina. Muuta niitä ja paina `Enter`:
 
 - lisäämäsi tunniste lisätään jokaiselle merkitylle tiedostolle;
 - poistamasi tunniste poistetaan jokaiselta merkityltä tiedostolta;
@@ -22,7 +22,7 @@ Tunnisteet kirjoitetaan samoin kuin tiedostomääritteet (`Alt+E`), joten tiedos
 
 ## Etsiminen tunnisteella
 
-`Työkalut > Laajennukset > Työpöydän tunnisteet > Etsi tunnisteella...` kysyy tunnistetta ja luettelee kaikki paneelin hakemiston alla olevat tiedostot ja hakemistot, joilla se on, kirjainkoosta riippumatta (`Red` löytää `red`). Luettelo on hakuluettelo: käsittele tiedostoja kuten missä tahansa paneelissa, ja `..` vie sinut takaisin.
+`Työkalut > Laajennukset > Tunnisteet > Etsi tunnisteella...` kysyy tunnistetta ja luettelee kaikki paneelin hakemiston alla olevat tiedostot ja hakemistot, joilla se on, kirjainkoosta riippumatta (`Red` löytää `red`). Luettelo on hakuluettelo: käsittele tiedostoja kuten missä tahansa paneelissa, ja `..` vie sinut takaisin.
 
 ## Missä tunnisteet toimivat
 

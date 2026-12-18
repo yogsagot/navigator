@@ -14,7 +14,7 @@ putuju s datotekom kada se kopira ili premješta na disk iste vrste.
 
 ## Označavanje
 
-Odaberite datoteke (ili postavite pokazivač na jednu) i izaberite `Alati > Dodaci > Označavanje > Označi...` ili
+Odaberite datoteke (ili postavite pokazivač na jednu) i izaberite `Alati > Dodaci > Oznake > Označi...` ili
 *Oznake...* u izborniku desnog klika ploče (pod *Dodaci*). Okvir prikazuje oznake koje sve datoteke dijele, odvojene
 zarezima. Promijenite ih i pritisnite `Enter`:
 
@@ -29,7 +29,7 @@ nudi se ondje gdje nemate dopuštenje. `Datoteka > Poništi` (`Ctrl+Z`) vraća o
 
 ## Traženje po oznaci
 
-`Alati > Dodaci > Označavanje > Traži po oznaci...` traži oznaku i navodi svaku datoteku i mapu ispod mape ploče koja
+`Alati > Dodaci > Oznake > Traži po oznaci...` traži oznaku i navodi svaku datoteku i mapu ispod mape ploče koja
 je ima, bez obzira na veličinu slova (`Red` pronalazi `red`). Popis je popis rezultata pretraživanja: radite s
 datotekama kao u bilo kojoj ploči, a `..` vas vraća natrag.
 

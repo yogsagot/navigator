@@ -15,7 +15,7 @@ v Dolphinu in obratno, z datoteko pa potujejo, ko jo kopirate ali premaknete na 
 
 ## Označevanje
 
-Izberite datoteke (ali postavite kazalec na eno) in izberite `Orodja > Vtičniki > Označevanje > Označi...` ali
+Izberite datoteke (ali postavite kazalec na eno) in izberite `Orodja > Vtičniki > Oznake > Označi...` ali
 *Oznake...* v kontekstnem meniju plošče (pod *Vtičniki*). Okno prikaže oznake, ki so skupne vsem datotekam, ločene
 z vejicami. Spremenite jih in pritisnite `Enter`:
 
@@ -30,7 +30,7 @@ kjer nimate dovoljenja, pa se ponudi *Kot root*. `Datoteka > Razveljavi` (`Ctrl+
 
 ## Iskanje po oznaki
 
-`Orodja > Vtičniki > Označevanje > Išči po oznaki...` vpraša za oznako in našteje vse datoteke in mape pod mapo
+`Orodja > Vtičniki > Oznake > Išči po oznaki...` vpraša za oznako in našteje vse datoteke in mape pod mapo
 plošče, ki jo imajo, ne glede na velike in male črke (`Red` najde `red`). Seznam je seznam najdenih datotek:
 z datotekami delajte kot na kateri koli plošči, `..` pa vas vrne nazaj.
 

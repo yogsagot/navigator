@@ -16,7 +16,7 @@ ileile.
 
 ## Kuweka lebo
 
-Chagua faili (au weka kielekezi juu ya mojawapo) kisha chagua `Vifaa > Programu-jalizi > Lebo > Lebo...`, au
+Chagua faili (au weka kielekezi juu ya mojawapo) kisha chagua `Vifaa > Programu-jalizi > Lebo > Weka lebo...`, au
 *Lebo...* katika menyu ya kubofya kulia ya paneli (chini ya *Programu-jalizi*). Kisanduku kinaonyesha lebo ambazo
 faili zote zinashiriki, zikitenganishwa kwa koma. Zibadilishe kisha bonyeza `Enter`:
 
