@@ -1,7 +1,7 @@
 # Alat PDF
 
 Alat PDF bekerja pada berkas PDF yang dipilih di panel: berkas bertanda, atau berkas di bawah kursor. Alat ini ada di
-`Utilitas > Plugin > Pengolah PDF`; *Putar halaman* dan *Ambil halaman* juga ada di menu klik kanan sebuah PDF (di
+`Utilitas > Plugin > Alat PDF`; *Putar halaman* dan *Ambil halaman* juga ada di menu klik kanan sebuah PDF (di
 bawah *Plugin*).
 
 Setiap berkas baru diletakkan di samping berkas asli, di direktori yang sama, dan berkas yang sudah ada tidak pernah

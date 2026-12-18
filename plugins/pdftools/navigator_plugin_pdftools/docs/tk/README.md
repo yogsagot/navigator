@@ -1,7 +1,7 @@
 # PDF gurallary
 
 PDF gurallary paneldäki saýlanan PDF faýllary bilen işleýär: bellenen faýllar ýa-da kursoryň astyndaky faýl. Olar
-`Gurallar > Plaginler > PDF özgertmeleri` içinde; *Sahypalary öwürmek* we *Sahypalary çykarmak* PDF-iň sag düwme
+`Gurallar > Plaginler > PDF gurallary` içinde; *Sahypalary öwürmek* we *Sahypalary çykarmak* PDF-iň sag düwme
 menýusynda hem bar (*Plaginler* bölüminde).
 
 Her täze faýl asyl faýlyň gapdalynda, şol bir bukjada döredilýär we bar bolan faýlyň üstüne hiç haçan ýazylmaýar:

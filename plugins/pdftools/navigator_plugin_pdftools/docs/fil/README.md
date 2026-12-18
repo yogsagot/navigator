@@ -6,7 +6,7 @@ Inilalagay ang bawat bagong file sa tabi ng orihinal, sa parehong direktoryo, at
 
 ## Pagsamahin
 
-Inilalagay ng `Pagsamahin...` ang mga pahina ng mga napiling PDF (dalawa o higit pa) nang sunud-sunod sa isang bagong file. Inililista sila ng kahon sa ayos na susundan ng kanilang mga pahina: ilipat ang isa gamit ang *Iakyat pataas* at *Ibaba*, at bigyan ng pangalan ang bagong file (`merged.pdf` sa simula).
+Inilalagay ng `Pagsamahin...` ang mga pahina ng mga napiling PDF (dalawa o higit pa) nang sunud-sunod sa isang bagong file. Inililista sila ng kahon sa ayos na susundan ng kanilang mga pahina: ilipat ang isa gamit ang *Itaas* at *Ibaba*, at bigyan ng pangalan ang bagong file (`merged.pdf` sa simula).
 
 ## Hatiin sa mga pahina
 

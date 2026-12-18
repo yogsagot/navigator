@@ -74,7 +74,7 @@ class RotateDialog(Dialog, _Component):
         self.angle.width = 40    # rotate_dialog.nml:36
         self.angle.height = 3    # rotate_dialog.nml:37
         self.angle.items = _bind(    # rotate_dialog.nml:38
-            lambda _o: [_tr('90 degrees ~c~lockwise'), _tr('~1~80 degrees'), _tr('90 degrees ~a~nticlockwise')],
+            lambda _o: [_tr('90 degrees clock~w~ise'), _tr('~1~80 degrees'), _tr('90 degrees ~a~nticlockwise')],
             yielding=True,
         )
 

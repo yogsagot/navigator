@@ -1,7 +1,7 @@
 # PDF įrankiai
 
 PDF įrankiai dirba su skydelyje pasirinktais PDF failais: pažymėtais arba tuo, ant kurio yra žymeklis. Jie yra
-`Įrankiai > Papildiniai > PDF įrankiai`; *Pasukti puslapius* ir *Išskleisti puslapius* yra ir PDF failo kontekstiniame
+`Įrankiai > Papildiniai > PDF įrankiai`; *Pasukti puslapius* ir *Ištraukti puslapius* yra ir PDF failo kontekstiniame
 meniu (skyriuje *Papildiniai*).
 
 Kiekvienas naujas failas atsiranda šalia originalo, tame pačiame kataloge, ir esamas failas niekada neperrašomas: užimtas
@@ -19,7 +19,7 @@ pradžių `merged.pdf`).
 Kiekvienas kiekvieno pasirinkto PDF puslapis tampa atskiru failu: iš `report.pdf` gaunami `report-001.pdf`,
 `report-002.pdf` ir t. t.
 
-## Išskleisti puslapius
+## Ištraukti puslapius
 
 Klausia, kurių puslapių, tada įrašo juos nurodyta tvarka į naują failą, pavadintą pagal juos: `report-p1-3,5.pdf`.
 Puslapiai nurodomi kaip spausdinimo dialoge: `1-3, 5, 8-` yra puslapiai nuo 1 iki 3, 5 puslapis ir puslapiai nuo 8 iki
@@ -39,5 +39,5 @@ apie tai pranešama.
 
 `Iššifruoti...` paprašo pasirinktų šifruotų PDF failų slaptažodžio ir įrašo `report-decrypted.pdf` be jo.
 
-PDF failo, kuriam reikia slaptažodžio, negalima sujungti, suskaidyti, iš jo išskleisti puslapių ar jo pasukti: pirmiausia
+PDF failo, kuriam reikia slaptažodžio, negalima sujungti, suskaidyti, iš jo ištraukti puslapių ar jo pasukti: pirmiausia
 jį iššifruokite.
