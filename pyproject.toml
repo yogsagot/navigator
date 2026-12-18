@@ -63,16 +63,19 @@ classifiers = [
 # DN.HGL, and watchdog what tells a panel its directory changed
 # (`navigator.lib.system.dirwatch`, *Auto refresh panels*); markdown-it-py
 # reads Markdown for F3's *Markup view* (reStructuredText and PDF are the
-# documents plugin's); python-bidi (held at the last pure-Python release, see
-# requirements.txt) and arabic-reshaper lay out right-to-left text
-# (`navkit.bidi`); PyYAML reads YAML for F3's structured view.  All are pure
-# Python (PyYAML's C speed-up is used when its wheel has it, never needed).  Everything else is stdlib.  Test
+# documents plugin's); python-bidi and arabic-reshaper lay out right-to-left
+# text (`navkit.bidi`, which runs python-bidi's pure-Python `bidi.algorithm',
+# kept beside the Rust one in 0.5 and later, so any release from 0.4.2 serves
+# and a distribution's own copy is taken -- the .deb's is held at 0.4.2, see
+# packaging/linux/constraints.txt); PyYAML reads YAML for F3's structured
+# view.  All are pure Python, or have a compiled half Navigator never needs
+# (python-bidi 0.5+'s Rust, PyYAML's libyaml speed-up).  Everything else is stdlib.  Test
 # tooling lives in requirements-dev.txt and in the `dev` extra below, which
 # mirrors it.
 dependencies = [
     "pyte>=0.8.2", "pygments>=2.21", "watchdog>=6",
     "markdown-it-py>=3.0",
-    "python-bidi>=0.4.2,<0.5", "arabic-reshaper>=3.0", "PyYAML>=6",
+    "python-bidi>=0.4.2", "arabic-reshaper>=3.0", "PyYAML>=6",
 ]
 
 # Navigator's own two languages, made Pygments' own once installed

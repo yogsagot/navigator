@@ -86,7 +86,9 @@ previous build left in `build/lib`, removed help pages included, which `build.sh
   is the moment the claim stops being true. One is removed first: wcwidth (pyte's) ships an *optional* C accelerator
   in a platform wheel since 0.9 and falls back to its own Python without it (`HAS_C_EXTENSION`). PyYAML's libyaml loader (`yaml/_yaml*.so`) goes the same way, `yaml` falling back to its
   pure-Python reader. python-bidi is held
-  below 0.5 for the same reason (0.5+ is Rust); it and arabic-reshaper are vendored like the rest, `six` with them,
+  below 0.5 for the same reason (0.5+ is Rust, and its `__init__` imports the compiled half, so the `.so` cannot just
+  be deleted) -- by `packaging/linux/constraints.txt`, which `build.sh` passes to pip as `--constraint`, not by
+  `pyproject.toml`, which takes any release so distributions can use their own (`navkit-bidi`); it and arabic-reshaper are vendored like the rest, `six` with them,
   so distributions' `python3-bidi` (Ubuntu 24.04: 0.4.2) is never a dependency.
 - **`/usr/bin/nav` runs `python3 -sP`, and the `-P` is not hygiene.** A file manager is launched inside arbitrary
   directories, and without it a directory that merely *contains* an `icons.py` or a `pyte.py` shadows the real module,

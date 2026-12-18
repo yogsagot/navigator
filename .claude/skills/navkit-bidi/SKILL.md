@@ -22,9 +22,14 @@ language reads its screen right to left). It is the second standing exception be
   before ordering, so a reversed run cannot put niqqud/harakat first. Brackets are mirrored at odd levels (L4).
   Persian, Dari (`fa_AF`, Persian's letters) and Urdu go through the same reshaper (پ چ ژ گ ک ی, ٹ ڈ ڑ ں ہ ے ھ); Persian's ZWNJ (U+200C, `می‌شود`)
   breaks the joining and takes zero cells. A terminal has no Nastaliq: Urdu shows in Naskh-style shapes.
-- python-bidi is **held below 0.5**: 0.5+ is a Rust extension returning only the display string; Navigator needs each
-  character's place (style, caret) and the Linux packages are `arch: all`. Its `bidi.algorithm` steps are run one by
-  one with an `at` index stamped on each char dict.
+- python-bidi's **pure-Python `bidi.algorithm`** is run step by step with an `at` index stamped on each char dict:
+  `get_display` returns only a string, and Navigator needs each character's place (style, caret). 0.5+ moved
+  `get_display` to Rust but **kept `bidi.algorithm`** (checked 2026-12-18 on 0.6.12: the steps navkit imports are
+  unchanged but for variables initialised before use; `tests/test_bidi*.py` and the Hebrew pty test pass on it), so
+  `pyproject.toml` takes `>=0.4.2` and a distribution's own copy serves. `requirements.txt` and the `.deb`/`.rpm`
+  (`packaging/linux/constraints.txt`) hold 0.4.2: 0.5+'s `__init__` imports the compiled wrapper, which would end
+  `arch: all`. CI runs the right-to-left tests on the newest too. Should a release ever drop `bidi.algorithm`, vendor
+  0.4.2's (LGPL-3) into navkit rather than pin again.
 - **0.4 predates Unicode 6.3's isolates and knows no class `""`**: an LRI/RLI/FSI/PDI, an unassigned code point or a
   noncharacter beside an RTL letter failed `resolve_implicit_levels`' assert inside a paint. `_classifiable()` hands
   the algorithm stand-ins of the same length (isolates as LRE/RLE/PDF, FSI by the next strong letter, the classless

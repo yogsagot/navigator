@@ -40,6 +40,15 @@ jobs:
         run: |
           ulimit -c unlimited
           python -m pytest -o addopts="" -v
+      # requirements.txt holds python-bidi at 0.4.2, the one the .deb ships;
+      # pyproject.toml takes any release, and pip and the distributions give
+      # 0.5 and later (Rust, with the pure-Python `bidi.algorithm' navkit runs
+      # kept beside it).  The right-to-left tests again on the newest.
+      - name: Right-to-left on the newest python-bidi
+        run: |
+          pip install --upgrade "python-bidi>=0.5"
+          python -c "import bidi; print('python-bidi', bidi.VERSION)"
+          python -m pytest -o addopts="" -v tests/test_bidi.py tests/test_bidi_editor.py tests/test_graphemes.py tests/test_diff_window.py
       # The plugins kept in this repository (plugins/*): not part of Navigator's
       # packages, but kept working with every change.  Each runs on its own, since
       # each tests directory has a conftest.py of its own.

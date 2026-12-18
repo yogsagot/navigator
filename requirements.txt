@@ -20,11 +20,14 @@ markdown-it-py>=3.0
 # Right-to-left text (`navkit.bidi`): python-bidi's Unicode Bidi Algorithm puts
 # Hebrew and Arabic in visual order, and arabic-reshaper gives each Arabic
 # letter the form its neighbours call for, since few terminals do either well
-# and VTE does it to a whole screen row.  python-bidi is held below 0.5, the
-# last pure-Python release: 0.5 and later are a Rust extension whose API
-# returns only the reordered string, while Navigator needs each character's
-# place (its style, the caret), and a compiled wheel would end the one
-# architecture-independent Linux package.  It brings `six`.
+# and VTE does it to a whole screen row.  Navigator runs python-bidi's
+# pure-Python `bidi.algorithm' step by step, since it needs each character's
+# place (its style, the caret) and `get_display' returns only a string.  0.5
+# and later keep that module beside a Rust `get_display', so pyproject.toml
+# takes any release; this file holds the development venv at 0.4.2, the last
+# without a compiled half, because that is the one the .deb and .rpm ship
+# (packaging/linux/constraints.txt) -- CI runs the right-to-left tests on the
+# newest as well.  It brings `six`.
 python-bidi>=0.4.2,<0.5
 arabic-reshaper>=3.0
 # F3's structured view of a YAML file (`navigator.lib.viewer.structured`):

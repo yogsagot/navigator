@@ -50,8 +50,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   makes Ctrl+O possible at all, `pygments`, the lexers behind syntax highlighting (`navigator/lib/highlight/__init__.py`),
   `watchdog`, which tells a panel its directory changed on disk (`navigator/lib/system/dirwatch.py`), `markdown-it-py`,
   which reads Markdown for F3's View > *Markup view* (HTML is the stdlib's `html.parser`; reStructuredText and PDF
-  are the `documents` plugin's, with docutils and pypdf, since 2026-12-10), and `python-bidi` (held
-  below 0.5, the last pure-Python release) with `arabic-reshaper`, which lay out Hebrew and Arabic (`navkit/bidi.py`), and
+  are the `documents` plugin's, with docutils and pypdf, since 2026-12-10), and `python-bidi` (any
+  release from 0.4.2: navkit runs its pure-Python `bidi.algorithm`, which 0.5+ keeps beside the Rust one; the
+  development venv and the `.deb`/`.rpm` hold 0.4.2, the last without a compiled half) with `arabic-reshaper`, which lay out Hebrew and Arabic (`navkit/bidi.py`), and
   `PyYAML`, which reads YAML for F3's structured view (`navigator/lib/viewer/structured.py`) —
   install them with `./venv/bin/pip install -r requirements.txt`. Everything else is stdlib. Test tooling lives in `requirements-dev.txt`: `./venv/bin/pip install -r requirements-dev.txt`
 - FFmpeg's `ffprobe`, when installed, gives Ctrl+L's *Current file* an audio or video file's duration, streams and

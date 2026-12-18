@@ -1,0 +1,10 @@
+# What the .deb and .rpm vendor, where it is narrower than pyproject.toml
+# (build.sh passes this to pip as --constraint).
+#
+# python-bidi 0.5 and later are a Rust extension.  Navigator uses only their
+# pure-Python `bidi.algorithm', but their `bidi/__init__.py' imports the
+# compiled wrapper, so the .so cannot be removed as wcwidth's and PyYAML's
+# optional ones are -- and with it the package would stop being `arch: all'.
+# 0.4.2 runs the same algorithm (the steps navkit.bidi calls are unchanged in
+# 0.6.12) without one.
+python-bidi<0.5

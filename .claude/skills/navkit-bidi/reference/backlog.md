@@ -50,4 +50,5 @@ Ordered by how likely a user is to meet each item. Strike an item through, or re
      `Цель ссылки`.
 8. **Packaging:** nfpm is not installed here, so the `.deb` and `.rpm` themselves are unbuilt (`build.sh` passes every
    check up to them with `NFPM=/bin/false`). Fedora's packaging of python-bidi is unchecked; it does not matter while
-   Navigator vendors its own copy.
+   the `.deb`/`.rpm` vendor their own copy, and since 2026-12-18 a distribution's own 0.5+ serves a native package
+   too (`bidi.algorithm` is kept there).

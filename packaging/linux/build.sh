@@ -50,7 +50,10 @@ mkdir -p "$LIB" build/root/usr/bin "$OUT"
 # --no-compile because a .pyc is tagged with the interpreter that wrote it and
 # is useless -- worse, confusing -- on any other.  The postinstall generates
 # them on the target instead, where they match.
-"$PYTHON" -m pip install --quiet --no-compile --target "$LIB" "$WHEEL"
+# constraints.txt narrows what pyproject.toml allows to what stays pure
+# Python: python-bidi below 0.5 (see there).
+"$PYTHON" -m pip install --quiet --no-compile --target "$LIB" \
+    --constraint packaging/linux/constraints.txt "$WHEEL"
 
 # pip --target leaves the console-script shims behind; the shim we ship is
 # ours, and theirs carry a shebang pointing at whatever built the package.
