@@ -1,7 +1,7 @@
 # Sudoku
 
 Udfyld diagrammet, så hver række, hver kolonne og hver 3 × 3-boks indeholder cifrene 1 til 9 én gang hver. Vælg
-`≡ > Spil > Sudoku-spil`. Hver opgave laves ny og har præcis én løsning.
+`≡ > Spil > Sudoku`. Hver opgave laves ny og har præcis én løsning.
 
 ## Sådan spiller du
 

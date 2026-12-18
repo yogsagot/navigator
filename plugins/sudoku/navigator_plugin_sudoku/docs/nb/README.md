@@ -1,6 +1,6 @@
 # Sudoku
 
-Fyll ut rutenettet slik at hver rad, hver kolonne og hver 3 × 3-boks inneholder sifrene 1 til 9 én gang hver. Velg `≡ > Spill > Sudoku-spill`. Hver sudoku lages ny og har nøyaktig én løsning.
+Fyll ut rutenettet slik at hver rad, hver kolonne og hver 3 × 3-boks inneholder sifrene 1 til 9 én gang hver. Velg `≡ > Spill > Sudoku`. Hver sudoku lages ny og har nøyaktig én løsning.
 
 ## Spille
 

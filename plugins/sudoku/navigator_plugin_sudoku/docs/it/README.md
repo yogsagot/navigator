@@ -27,7 +27,7 @@ il cursore viene evidenziata.
 **Note**: cifre piccole in una casella (se ne vedono fino a tre; la riga sotto la griglia elenca tutte quelle della
 casella del cursore). Inserire una cifra la toglie dalle note intorno.
 
-**Aiuto** riempie una casella e spiega perché: l'unica cifra che ci sta, oppure l'unico posto rimasto per una cifra
+**Suggerimento** riempie una casella e spiega perché: l'unica cifra che ci sta, oppure l'unico posto rimasto per una cifra
 nella sua riga, colonna o riquadro. **Verifica** segna le caselle inserite in modo sbagliato, fino alla tua prossima
 mossa.
 

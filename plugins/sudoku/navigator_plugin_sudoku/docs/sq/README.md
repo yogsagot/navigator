@@ -10,7 +10,7 @@ një herë. Zgjidhni `≡ > Lojëra > Sudoku`. Çdo enigmë krijohet e re dhe ka
 | Shigjetat | Lëvizin kursorin (përtej një skaji, rrotull në anën tjetër) |
 | `1`–`9` | Vendos shifrën; e njëjta shifër përsëri e fshin |
 | `Del`, `Backspace`, `0` | Pastron kutinë |
-| `Ins`, `P` | Mënyra laps e ndezur ose e fikur: shifrat atëherë bëhen shënime |
+| `Ins`, `P` | Mënyra lapsi e ndezur ose e fikur: shifrat atëherë bëhen shënime |
 | `Alt+1`–`Alt+9` | Një shënim, në cilëndo mënyrë |
 | `F3` | Ndihmë |
 | `F6` | Kontrollo |

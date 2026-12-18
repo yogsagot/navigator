@@ -16,7 +16,7 @@ Torê wisa tije bike ku di her rêzê, her stûnê û her qutiya 3 × 3 de reqem
 | `F6` | Kontrol |
 | `Ctrl+Z`, `Alt+Backspace` / `Ctrl+Y` | Paşve bibe / Dîsa bike |
 | `F2` | Ya nû |
-| `F4` | Demên baş |
+| `F4` | Demên herî baş |
 | `F5` | Rêk bixe |
 | `Esc` | Paceyê digire |
 
@@ -35,7 +35,7 @@ tenê ew cih maye. **Kontrol** xaneyên ku şaş hatine nivîsandin heta tevgera
 Heke tu paceyê bigirî, an ji Navigator derkevî, dema mamik neqediyaye, cara din ku tu Sudoku vekî ew wekî ku te
 hiştibû vedigere (bi not, dem û her tiştî). `F2` li şûna wê yeke nû dide destpêkirin.
 
-## Demên baş
+## Demên herî baş
 
 Ji bo her dijwariyê deh demên herî baş tên parastin. Mamikeke ku bi alîkariyê hatibe çareserkirin nayê rêzkirin.
 

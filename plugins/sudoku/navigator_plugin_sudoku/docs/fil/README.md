@@ -14,7 +14,7 @@ ang bawat isa. Piliin ang `≡ > Mga laro > Sudoku`. Bagong gawa ang bawat puzzl
 | `Alt+1`–`Alt+9` | Isang tala, sa alinmang mode |
 | `F3` | Isang pahiwatig |
 | `F6` | Suriin |
-| `Ctrl+Z`, `Alt+Backspace` / `Ctrl+Y` | I-undo / Redo |
+| `Ctrl+Z`, `Alt+Backspace` / `Ctrl+Y` | I-undo / I-redo |
 | `F2` | Isang bagong puzzle |
 | `F4` | Ang pinakamabilis na oras |
 | `F5` | Ayusin |

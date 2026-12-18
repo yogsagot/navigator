@@ -42,7 +42,7 @@ Pre každú obtiažnosť sa uchováva desať najlepších časov. Úloha vyrieš
 
 | Obtiažnosť | Čo si riešenie vyžaduje |
 |---|---|
-| Ľahký | Len políčka, do ktorých sa hodí jediná číslica; zadaných aspoň 36 číslic |
+| Ľahká | Len políčka, do ktorých sa hodí jediná číslica; zadaných aspoň 36 číslic |
 | Stredná | Aj číslice, ktorým zostalo jediné miesto v riadku, stĺpci alebo štvorci |
 | Ťažká | Viac než to: dvojice, reťazce alebo skúšanie číslice |
 
