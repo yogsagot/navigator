@@ -11,9 +11,9 @@ alayên te nîşan dide.
 
 | Mişk | Çi dike |
 |---|---|
-| Bişkoka çepê | Xaneyê vedike. Li ser hejmareke vekirî ku hemû alayên wê hatine danîn, hemû xaneyên din ên li dora wê vedike |
-| Bişkoka rastê | Alayekê datîne ser xaneyê; dîsa, nîşana pirsê (li Rêk bixe binêre); dîsa, tiştek na |
-| Bişkoka navîn | Li dora hejmareke vekirî vedike, wekî ku bişkoka çepê li ser wê dike |
+| Bişkojka çepê | Xaneyê vedike. Li ser hejmareke vekirî ku hemû alayên wê hatine danîn, hemû xaneyên din ên li dora wê vedike |
+| Bişkojka rastê | Alayekê datîne ser xaneyê; dîsa, nîşana pirsê (li Rêk bixe binêre); dîsa, tiştek na |
+| Bişkojka navîn | Li dora hejmareke vekirî vedike, wekî ku bişkojka çepê li ser wê dike |
 
 | Bişkojk | Çi dike |
 |---|---|

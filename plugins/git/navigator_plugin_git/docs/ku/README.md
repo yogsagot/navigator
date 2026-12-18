@@ -10,8 +10,8 @@ tê de ye, û fermana `git` bi xwe dimeşîne, ji ber vê yekê ji bilî git a s
 | `Amûr > Pêvek > Git > Commit...` | `Alt+Shift+G` | [Paceya commitê](#paceya-commitê) |
 | `Amûr > Pêvek > Git > Şax...` | `Ctrl+Shift+B` | [Şax](#şax) |
 
-Bişkojkek ku pêvekek din an girêdanên bişkokan ên we yên xwe berê bi kar tînin vala tê hiştin; `Vebijark > Veavakirin >
-Girêdanên bişkokan` bişkojkên paceyan di bin *Tomara Git* û *Git commit* de rêz dike. Li derveyî depoyekê ferman gewr
+Bişkojkek ku pêvekek din an girêdanên bişkojkan ên we yên xwe berê bi kar tînin vala tê hiştin; `Vebijark > Veavakirin >
+Girêdanên bişkojkan` bişkojkên paceyan di bin *Tomara Git* û *Git commit* de rêz dike. Li derveyî depoyekê ferman gewr
 dibin, û menu sedemê dibêje. Di menuya klîka rast a pelekê de di panelê de (di bin *Pêvek* de) *Git: dîroka vê pelê*
 heye, ku Tomara tenê wê pelê vedike.
 

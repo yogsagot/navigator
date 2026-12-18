@@ -11,15 +11,15 @@
 - *Vybrať* označí v každom paneli súbory, ktoré nemajú zhodu v druhom. Skopírovaním označených súborov na druhú
   stranu sa druhý adresár zaktualizuje.
 - *Zrušiť výber* namiesto toho odstráni označenie z týchto súborov.
-- *Okno, rekurzívne* porovná adresáre so všetkým, čo obsahujú, a otvorí okno Synchronizácie.
+- *Okno, rekurzívne* porovná adresáre so všetkým, čo obsahujú, a otvorí okno synchronizácie.
 
 ## Synchronizácia
 
-Okno Synchronizácie uvádza každý súbor, ktorý je iba na jednej strane alebo sa líši, pričom adresár ľavého panela
+Okno synchronizácie uvádza každý súbor, ktorý je iba na jednej strane alebo sa líši, pričom adresár ľavého panela
 je vľavo. Každý riadok má akciu: kopírovať doprava, kopírovať doľava, odstrániť alebo preskočiť. Okno jednu
 navrhne a ponuka *Synchronizovať* ju zmení pre riadok pod kurzorom alebo pre všetky riadky naraz.
 
-![Okno Synchronizácie: tri súbory, ktoré sa líšia, každý so smerom, ktorým by sa kopíroval, a veľkosťami a dátumami na oboch stranách](shots/synchronize.svg)
+![Okno synchronizácie: tri súbory, ktoré sa líšia, každý so smerom, ktorým by sa kopíroval, a veľkosťami a dátumami na oboch stranách](shots/synchronize.svg)
 
 - *Synchronizovať*, `F5`, vykoná akcie po opýtaní.
 - *Porovnať súbory*, `Enter` alebo `F3`, ukáže dva súbory riadka vedľa seba.
@@ -31,7 +31,7 @@ navrhne a ponuka *Synchronizovať* ju zmení pre riadok pod kurzorom alebo pre v
 
 ### Možnosti
 
-*Možnosti* v okne Synchronizácie určujú, čo sa porovnáva a ako. *OK* porovná oba adresáre znova.
+*Možnosti* v okne synchronizácie určujú, čo sa porovnáva a ako. *OK* porovná oba adresáre znova.
 
 - *Maska* vyberá súbory, ktoré sa sledujú; prázdna porovná všetko. Vzory sa oddeľujú znakom `;`. Znak `-` pred
   vzorom vynechá jeho súbory a `/` za ním označuje adresáre: `*.py;-.git/`.

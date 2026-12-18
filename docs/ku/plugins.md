@@ -47,7 +47,7 @@ Katalog yên mayî lîste dike: paşvekişandin, wêneyên rewşê (snapshot), k
 
 Rêzên di bin lîsteyê de li ser pêveka di bin kursorê de ne: heke bi ser neket an hate derxistin, çima, paşê danasîna wê, kategorî û etîketên wê, paşê ji ku tê: Navigator saz kiriye, bi pip hatiye sazkirin, an peldankek e di `plugins/` de li tenişta `navigator.ini`.
 
-| Bişkok | Çi dike |
+| Bişkojk | Çi dike |
 |---|---|
 | Çalak bike, Neçalak bike | Pêvekê ji destpêkirina din ve vedike an digire. Ev di `navigator.ini` de, di bin `[plugins]` de, tê nivîsandin |
 | Rake | Pêvekeke ku Navigator saz kiriye radike, û dipirse ka mîhengên wê, tabloyên wê yên di danegehê de û pelên wê jî werin rakirin. Pêvekeke ku bi pip hatiye sazkirin bi pip tê rakirin; ya di `plugins/` de bi jêbirina peldanka wê |
@@ -56,7 +56,7 @@ Rêzên di bin lîsteyê de li ser pêveka di bin kursorê de ne: heke bi ser ne
 | Mîheng | Rûpela pêvekê ya di `Vebijark > Mîheng` de vedike, ji bo pêvekeke ku dixebite û rûpeleke wê heye |
 | Çima | Ji bo pêvekeke ku bi ser neket an hate derxistin: [sedem](#dema-ku-pêvekek-bi-ser-nakeve), bi tevahî |
 | Ji nû ve veke | Navigator ji nû ve dide destpêkirin, paceyên li ser sermaseyê diparêze, da ku guherîn derbas bibin. Wekî derketinê, li ser nivîsên netomarkirî û karên li paşxanê dipirse |
-| Bigire | Qutiyê digire. Tiştê ku bişkokan kirine dimîne |
+| Bigire | Qutiyê digire. Tiştê ku bişkojkan kirine dimîne |
 
 ## Dema ku pêvekek bi ser nakeve
 
@@ -85,7 +85,7 @@ Sedemên berbelav:
 
 Pêvekên sazkirî bi rengê ronîkirinê yê lîsteyê têne xêzkirin, nûkirin stûr, û yên ne berdest kêmreng. Li sernavê stûnekê bitikîne da ku li gorî wê were rêzkirin, û dîsa da ku rêz berevajî bibe. Rêza li ser torê pêvekên lîstekirî dijmêre, çend jê sazkirî ne û çend nûkirineke wan heye. Di bin torê de danasîna pêveka li ber kursorê, kategorî û etîketên wê, û çi jê sazkirî ye heye.
 
-Bişkoka li tenişta wê dibêje ka ew ê çi bike: `Saz bike` weşana herî nû ya guncav saz dike, `Nû bike` guhertoya te pê diguherîne, û gava ya herî nû li ba te be `Sazkirî` li ser dinivîse (û tiştekî nake). Du-klîka li ser rêzekê, an `Enter` li ser wê, heman tiştî dike. Katalog vekirî dimîne, rêza wê dibe *Sazkirî*, da ku tu karibî bi pêveka din re bidomînî. `Hemûyan nû bike`, li jor, her pêveka ku nûkirineke wê heye yek li dû yekê di bin darikê pêşveçûnê de nû dike; `Betal` dema ku pêveka tê sazkirin xilas dibe disekine, û pêvekeke ku bi ser nakeve di dawiyê de tê gotin dema ku yên mayî hîn nû dibin. Tiştê ku hatiye sazkirin ji destpêkirina din a Navigator dixebite: girtina katalogê vedigere qutiya Pêvekan, li wir `Ji nû ve veke` vê dike.
+Bişkojka li tenişta wê dibêje ka ew ê çi bike: `Saz bike` weşana herî nû ya guncav saz dike, `Nû bike` guhertoya te pê diguherîne, û gava ya herî nû li ba te be `Sazkirî` li ser dinivîse (û tiştekî nake). Du-klîka li ser rêzekê, an `Enter` li ser wê, heman tiştî dike. Katalog vekirî dimîne, rêza wê dibe *Sazkirî*, da ku tu karibî bi pêveka din re bidomînî. `Hemûyan nû bike`, li jor, her pêveka ku nûkirineke wê heye yek li dû yekê di bin darikê pêşveçûnê de nû dike; `Betal` dema ku pêveka tê sazkirin xilas dibe disekine, û pêvekeke ku bi ser nakeve di dawiyê de tê gotin dema ku yên mayî hîn nû dibin. Tiştê ku hatiye sazkirin ji destpêkirina din a Navigator dixebite: girtina katalogê vedigere qutiya Pêvekan, li wir `Ji nû ve veke` vê dike.
 
 Her pêvek û her pirtûkxaneya ku hewce dike tê daxistin û li hember checksuma ku pêrist dide tê kontrolkirin; pelekî cuda tê redkirin. Pêrist îmzekirî ye, û Navigator dema ku `gpg` sazkirî be îmzeyê kontrol dike. Dema ku rêza li binê katalogê dibêje ku pêrist nehatiye piştrastkirin, Navigator nikaribû wê kontrol bike, û xwe dispêre girêdana ewle û checksuman.
 

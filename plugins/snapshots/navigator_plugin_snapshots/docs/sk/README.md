@@ -19,7 +19,7 @@ Keď je panel už vnútri snímky, zoznam začína položkou *Aktuálna verzia*,
 
 ## Porovnať so snímkou
 
-`Disk > Zásuvné moduly > Porovnať so snímkou...` sa rovnakým spôsobom opýta na snímku, postaví panely vedľa seba a otvorí okno *Synchronizovať*: každý súbor, ktorý sa líši medzi snímkou a súčasným stavom, v oboch stromoch do hĺbky. Jeho `F5` skopíruje zvolenú stranu na druhú, ako v `Porovnať adresáre`.
+`Disk > Zásuvné moduly > Porovnať so snímkou...` sa rovnakým spôsobom opýta na snímku, postaví panely vedľa seba a otvorí okno synchronizácie: každý súbor, ktorý sa líši medzi snímkou a súčasným stavom, v oboch stromoch do hĺbky. Jeho `F5` skopíruje zvolenú stranu na druhú, ako v `Porovnať adresáre`.
 
 ## Verzie súboru
 

@@ -36,7 +36,7 @@ Súbory a adresáre:
   odkazy, rozdelenie a spojenie, UU, kontrolné súčty, prevod textu, otvorenie v inej aplikácii,
   tlač
 - [Archívy](archives.md): formáty, otvorenie, testovanie, vytvorenie archívu a rozbalenie z neho
-- [Porovnávanie](compare.md): adresáre, okno Synchronizovať, dva súbory
+- [Porovnávanie](compare.md): adresáre, okno synchronizácie, dva súbory
 - [Stromy adresárov](trees.md): strom vedľa panela, zmena adresára, okno stromu
 - [Iné miesta než disk](drives.md): archívy, servery, kontajnery, zväzky, obrazy diskov, kôš
 - [Práca ako root](as-root.md): vykonanie toho, na čo nemáte oprávnenie, a prístup root

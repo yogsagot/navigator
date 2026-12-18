@@ -5,7 +5,7 @@ li xwe lîstikê diqedîne. `≡ > Lîstik > Mar` hilbijêre.
 
 ## Lîstin
 
-Lîstik li benda bişkoka tîrê ya yekem dimîne. Paşê mar ber bi wî alî ve diçe ku cara dawî lê hate zivirandin:
+Lîstik li benda bişkojka tîrê ya yekem dimîne. Paşê mar ber bi wî alî ve diçe ku cara dawî lê hate zivirandin:
 
 | Bişkojk | Çi dike |
 |---|---|

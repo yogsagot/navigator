@@ -96,7 +96,7 @@ Vebijarkên edîtorê:
 - *Rêzê ronî bike* û *Stûnê ronî bike*: rêz û stûna nîşankerê tê ronîkirin.
 - *Blokên domdar*: dema nîşanker diçe blok nîşankirî dimîne. *Li ser blokan binivîse*, dema ew girtî be: nivîsandin û lipandin blokê diguherînin.
 - *Pelê kilît bike*: edîtor li ser pelê xwe kilîtekê digire ku bernameyên din dikarin bibînin.
-- *Bişkoka Tab tabê dinivîse*: `Tab` tîpeke tabê dinivîse, ne valahî.
+- *Bişkojka Tab tabê dinivîse*: `Tab` tîpeke tabê dinivîse, ne valahî.
 - *Hejmarên rêzan*: rêz li çepê têne hejmartin.
 - *Benda vebijarkan*: çarçoveya jêrîn vebijarkên paceyê nîşan dide, û klîk yekê diguherîne.
 
@@ -115,7 +115,7 @@ Kîjan pel `F3` wekî tiştekî ji nivîsa xwe cuda nîşan dide: Markdown û HT
 
 ## Panelên pelan
 
-![Qutiya Mîheng li ser rûpela Panelên pelan: vebijarkên tevgera û nîşandana panelan, bişkoka rastê, û bîrxistina mîhengên peldankan](shots/settings-file-manager.svg)
+![Qutiya Mîheng li ser rûpela Panelên pelan: vebijarkên tevgera û nîşandana panelan, bişkojka rastê, û bîrxistina mîhengên peldankan](shots/settings-file-manager.svg)
 
 Tevger:
 
@@ -125,7 +125,7 @@ Tevger:
 - *ENTER arşîvê vedike*: `Enter` li ser arşîvekê wekî peldankekê dikeve hundirê wê.
 - *ENTER wêneyên dîskê girê dide*: `Enter` li ser pelê `.iso` an `.img` wê girê dide û vedike.
 - *SPACE hilbijartinê diguherîne*, *DEL pelan jê dibe*, *BS - here peldanka jor*: dema rêza fermanê vala be ev bişkojk li ser panelê dixebitin.
-- *Bişkokên ←/→ bikar bîne*: tîr, `Home` û `End` rêza fermanê ya ku nivîs tê de heye vedigerînin. Heke were girtin, bi `Shift` wiya dikin.
+- *Bişkojkên ←/→ bikar bîne*: tîr, `Home` û `End` rêza fermanê ya ku nivîs tê de heye vedigerînin. Heke were girtin, bi `Shift` wiya dikin.
 - *Panelan xweber nû bike*: dema peldankek li ser dîskê biguhere panel wê dîsa dixwîne.
 - *F8 dibe selika çopê*: `F8` pelan dibe Selika çopê li şûna jêbirinê.
 - *Pelên din bide sermaseyê*: `Enter` li ser pelekî ku ji bo wî bernameyek nehatiye danîn, wî di bernameya sermaseyê de vedike.
@@ -140,7 +140,7 @@ Nîşandan:
 - *Rêza armanca girêdanê*: rêzek li binê panelê nîşan dide girêdana sembolîk ber bi ku ve diçe.
 - *Alayên vebijarkê*: çarçoveya jêrîn vebijarkên panelê nîşan dide, û klîk yekê diguherîne.
 
-*Bişkoka rastê* hildibijêre ku bişkoka mişkê ya rastê di panelê de çi dike: menuya naverokê vedike, an pelan nîşan dike. *Mîhengên peldankê bîne bîrê* hildibijêre ku kîjan peldank rêzkirin, dîtin, stûn û maska pelan a xwe diparêzin.
+*Bişkojka rastê* hildibijêre ku bişkojka mişkê ya rastê di panelê de çi dike: menuya naverokê vedike, an pelan nîşan dike. *Mîhengên peldankê bîne bîrê* hildibijêre ku kîjan peldank rêzkirin, dîtin, stûn û maska pelan a xwe diparêzin.
 
 ## Panela agahiyê
 

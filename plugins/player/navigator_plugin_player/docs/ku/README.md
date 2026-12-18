@@ -34,7 +34,7 @@ pencereyê muzîkê radinawestîne; *Lêdêrê nîşan bide* wê dîsa vedike. B
 | `Del` | Strana ku nîşanker li ser e ji rêzê derxe |
 
 Heman ferman di menuya *Lêdêr* a pencereyê de jî hene, û bişkojkên wan dikarin di
-`Vebijark > Veavakirin > Girêdanên bişkokan` de werin guhertin.
+`Vebijark > Veavakirin > Girêdanên bişkojkan` de werin guhertin.
 
 ## Dema ku Navigator diqede
 

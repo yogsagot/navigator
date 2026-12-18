@@ -25,7 +25,7 @@ niu.
 ## Saleidzynuot ar momentuzjāmumu
 
 `Disks > Spraudni > Saleidzynuot ar momentuzjāmumu...` taipat līk izavieleit momentuzjāmumu, nūlīk paneļus blokus i
-attaisa lūgu *Sinhronizēt*: kotru failu, kas atsaškir storp momentuzjāmumu i niu, obejūs kūkūs vysā dziļumā. Juo `F5`
+attaisa sinhronizacejis lūgu: kotru failu, kas atsaškir storp momentuzjāmumu i niu, obejūs kūkūs vysā dziļumā. Juo `F5`
 puorkopej izavieleitū pusi iz ūtru, kai `Saleidzynuot direktorejis`.
 
 ## Faila versejis

@@ -1,11 +1,11 @@
-# Ormur
+# Snákur
 
-Stýrðu ormi um reitinn að matnum hans. Hver biti lengir hann um einn lið og gefur stig; ef hann rekst á vegginn eða á
-sjálfan sig er leiknum lokið. Veldu `≡ > Leikir > Ormur`.
+Stýrðu snáki um reitinn að matnum hans. Hver biti lengir hann um einn lið og gefur stig; ef hann rekst á vegginn eða á
+sjálfan sig er leiknum lokið. Veldu `≡ > Leikir > Snákur`.
 
 ## Að spila
 
-Leikurinn bíður eftir fyrsta örvalyklinum. Eftir það heldur ormurinn áfram í þá átt sem honum var síðast snúið:
+Leikurinn bíður eftir fyrsta örvalyklinum. Eftir það heldur snákurinn áfram í þá átt sem honum var síðast snúið:
 
 | Lykill | Hvað hann gerir |
 |---|---|
@@ -16,7 +16,7 @@ Leikurinn bíður eftir fyrsta örvalyklinum. Eftir það heldur ormurinn áfram
 | `F5` | Stillingar |
 | `Esc` | Loka glugganum |
 
-Leikurinn gerir sjálfur hlé hvenær sem þú skiptir yfir í annan glugga. Stigin, lengd ormsins, hraðinn og bestu stig
+Leikurinn gerir sjálfur hlé hvenær sem þú skiptir yfir í annan glugga. Stigin, lengd snáksins, hraðinn og bestu stig
 til þessa eru sýnd fyrir ofan reitinn. Fylltu allan reitinn og þú vinnur.
 
 ## Stigagjöf
@@ -34,6 +34,6 @@ biður um nafnið þitt.
 | Valkostur | Hvað hann gerir |
 |---|---|
 | Hraði | 1 (hægast) til 9 |
-| Veggir | Á: jaðar reitsins bindur enda á leikinn. Af: ormurinn kemur út hinum megin (og fær hálf stig) |
+| Veggir | Á: jaðar reitsins bindur enda á leikinn. Af: snákurinn kemur út hinum megin (og fær hálf stig) |
 
 Í lagi byrjar nýjan leik. Hvort tveggja er geymt í `navigator.ini` undir `[plugin_snake]` (`speed`, `walls`).

@@ -19,7 +19,7 @@ Kapag nasa loob na ng isang snapshot ang panel, nagsisimula ang listahan sa *Kas
 
 ## Ihambing sa snapshot
 
-Humihingi ng snapshot ang `Disk > Mga plugin > Ihambing sa snapshot...` sa parehong paraan, pinagtatabi ang mga panel, at binubuksan ang window na *I-sync*: bawat file na magkaiba sa pagitan ng snapshot at ngayon, hanggang sa kailaliman ng dalawang puno. Kinokopya ng `F5` ng window na ito ang napiling panig sa kabila, gaya sa `Ihambing ang mga direktoryo`.
+Humihingi ng snapshot ang `Disk > Mga plugin > Ihambing sa snapshot...` sa parehong paraan, pinagtatabi ang mga panel, at binubuksan ang window ng sync: bawat file na magkaiba sa pagitan ng snapshot at ngayon, hanggang sa kailaliman ng dalawang puno. Kinokopya ng `F5` ng window na ito ang napiling panig sa kabila, gaya sa `Ihambing ang mga direktoryo`.
 
 ## Mga bersyon ng isang file
 

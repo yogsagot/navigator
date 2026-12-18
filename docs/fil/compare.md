@@ -13,16 +13,16 @@ Inihahambing ng *Panel > Ihambing ang mga direktoryo* ang mga file ng dalawang p
   markadong file sa kabila ay nag-a-update sa kabilang direktoryo.
 - Inaalisan naman ng *Alisin sa pagpili* ng marka ang mga file na iyon.
 - Inihahambing ng *Window, recursive* ang mga direktoryo kasama ang lahat ng nasa loob, at binubuksan ang window ng
-  Synchronize.
+  sync.
 
 ## I-sync
 
-Inililista ng window ng Synchronize ang bawat file na nasa isang panig lamang o magkaiba, na nasa kaliwa ang
+Inililista ng window ng sync ang bawat file na nasa isang panig lamang o magkaiba, na nasa kaliwa ang
 direktoryo ng kaliwang panel. May aksyon ang bawat hanay: kopyahin pakanan, kopyahin pakaliwa, burahin, o laktawan.
 Nagmumungkahi ang window ng isa, at binabago ito ng menu na *I-sync* para sa hanay sa ilalim ng cursor o para sa
 lahat ng hanay nang sabay.
 
-![Ang window ng Synchronize: tatlong file na magkaiba, bawat isa na may direksyong pagkokopyahan, at ang mga laki at petsa sa magkabilang panig](shots/synchronize.svg)
+![Ang window ng sync: tatlong file na magkaiba, bawat isa na may direksyong pagkokopyahan, at ang mga laki at petsa sa magkabilang panig](shots/synchronize.svg)
 
 - Isinasagawa ng *I-sync*, `F5`, ang mga aksyon, pagkatapos magtanong.
 - Ipinapakita ng *Ihambing ang mga file*, `Enter` o `F3`, ang dalawang file ng hanay nang magkatabi.
@@ -35,7 +35,7 @@ lahat ng hanay nang sabay.
 
 ### Mga opsyon
 
-Itinatakda ng *Mga opsyon* sa window ng Synchronize kung ano ang inihahambing at paano. Inihahambing muli ng *OK* ang
+Itinatakda ng *Mga opsyon* sa window ng sync kung ano ang inihahambing at paano. Inihahambing muli ng *OK* ang
 dalawang direktoryo.
 
 - Pinipili ng *Mask ng file* ang mga file na titingnan; ang walang laman ay naghahambing ng lahat. Pinaghihiwalay

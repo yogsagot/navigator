@@ -25,7 +25,7 @@ Rêza jorîn rêbaz, URL û *Şîne* digire; rêza binê wê, ew **jîngeh** ku 
 - *Rastandin*: tune, *inherit* (ya peldankê an ya berhevokê), Basic, Bearer, mifteyeke API di sernivîsekê de an di queryê de, an OAuth2 client credentials, ku tokena wê carekê tê girtin û heta ku dema wê biqede tê parastin.
 - *Guherbar*: guherbarên daxwazê bi xwe.
 
-Li ser rûpelekê ya rêzan, `Ins` yekê zêde dike, `Enter` wê diguherîne, `Del` wê jê dibe û `Space` wê di navbera tê şandin û tê parastin lê nayê şandin de diguherîne, wek bişkokên li kêleka lîsteyê dikin.
+Li ser rûpelekê ya rêzan, `Ins` yekê zêde dike, `Enter` wê diguherîne, `Del` wê jê dibe û `Space` wê di navbera tê şandin û tê parastin lê nayê şandin de diguherîne, wek bişkojkên li kêleka lîsteyê dikin.
 
 Di bin rûpelan de ya ku vegeriya ye: rewş, dema ku girt û mezinahî, paşê laş -- JSON bi vekişandin û reng, Markdown û HTML wek ku `F3` wan nîşan dide -- û sernivîs. Guherbarek ku tiştek wê saz nake li kêleka jîngehê tê navandin, û wek ku hatiye nivîsandin tê şandin.
 

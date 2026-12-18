@@ -1,6 +1,6 @@
-# Snake
+# Wąż
 
-Prowadź węża po planszy do jedzenia. Każdy kęs wydłuża go o jedno pole i daje punkty; wjechanie w ścianę lub w samego siebie kończy grę. Wybierz `≡ > Gry > Snake`.
+Prowadź węża po planszy do jedzenia. Każdy kęs wydłuża go o jedno pole i daje punkty; wjechanie w ścianę lub w samego siebie kończy grę. Wybierz `≡ > Gry > Wąż`.
 
 ## Gra
 
