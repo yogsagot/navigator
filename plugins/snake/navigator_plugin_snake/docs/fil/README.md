@@ -12,7 +12,7 @@ nito:
 | Key | Ano ang ginagawa nito |
 |---|---|
 | Mga arrow | Lumiko. Itinatago ang dalawang mabilis na liko, kaya gumagana ang masikip na pag-U-turn; hindi pinapansin ang pagliko nang diretsong pabalik |
-| `Space`, `F3` | Ihinto, o magpatuloy (nagpapatuloy din ang arrow) |
+| `Space`, `F3` | I-pause, o magpatuloy (nagpapatuloy din ang arrow) |
 | `F2` | Isang bagong laro |
 | `F4` | Ang pinakamatataas na iskor |
 | `F5` | Ayusin |
