@@ -88,6 +88,22 @@ the shebang is `/usr/bin/env python3`. Old unpacked copies are **not** cleaned u
 `build.sh` smoke-tests the result from another directory with a private `SHIV_ROOT` (`--version` must name that
 cache, `--list-themes` must list `default`).
 
+**The AUR** (`packaging/aur/`): `PKGBUILD` is a *template* -- its `pkgver` is a placeholder and its `sha256sums` is
+`SKIP`, because the tag's tarball does not exist until the release is tagged, and the version stays written in one
+place. `packaging/aur/update.sh VERSION [TARBALL]` writes the published `PKGBUILD` and `.SRCINFO` into `build/aur/`
+(downloading `vVERSION`'s GitHub tarball, checking its top directory is `navigator-VERSION`, refusing a `SKIP`;
+`PKGREL=` for a packaging-only fix); `.SRCINFO` is made by sourcing the PKGBUILD, not by `makepkg --printsrcinfo`, so
+it runs without pacman. The source is the **GitHub tarball, not the PyPI sdist**, which lacks `packaging/share/`.
+Unlike the `.deb`, it vendors nothing: the dependencies are Arch's (`python-bidi` 0.6 and `python-arabic-reshaper`
+from the AUR), which is why the python-bidi pin had to go first. `conflicts=('nav')`: the AUR's `nav`, a directory
+jumper, installs `/usr/bin/nav` too. `check()` runs the installed wheel from outside the tree and the right-to-left
+tests only (the suite takes minutes). Checked 2026-12-18 without pacman by running `build`, `check` and `package` from
+the generated PKGBUILD on a tarball of the working tree, in a venv with python-bidi 0.6.12: all pass, and the tree
+has the desktop files, man page and licence. Not done: pushing to the AUR (needs the maintainer's account and SSH
+key; a release job could run `update.sh` and push `build/aur/` to `ssh://aur@aur.archlinux.org/navigator-fm.git`),
+and a real `makepkg`/`namcap` run in an Arch container. `tests/test_aur.py` checks the depends against pyproject's
+(`ARCH_NAMES` maps them), the files `package()` installs, and `update.sh` on a tarball of its own.
+
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in
 `build/pkg/` (gitignored). Three things about it are load-bearing:

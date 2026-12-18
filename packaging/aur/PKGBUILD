@@ -1,0 +1,72 @@
+# Maintainer: Juris Krumgolds <juris dot krumgolds at gmail dot com>
+#
+# The template of the AUR's navigator-fm.  `pkgver' and `sha256sums' here are
+# placeholders: packaging/aur/update.sh VERSION writes the published copy, with
+# the tag's tarball checksummed, and .SRCINFO beside it, into build/aur/.
+# Navigator's dependencies are the distribution's own (python-bidi and
+# python-arabic-reshaper from the AUR), not the copies the .deb vendors.
+
+pkgname=navigator-fm
+pkgver=0.0.4
+pkgrel=1
+pkgdesc="A recreation of the DOS Navigator two-panel file manager for terminals"
+arch=('any')
+url="https://navigatorfm.org/"
+license=('MIT')
+depends=(
+  'python'
+  'python-pyte'
+  'python-pygments'
+  'python-watchdog'
+  'python-markdown-it-py'
+  'python-bidi'
+  'python-arabic-reshaper'
+  'python-yaml'
+)
+makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
+checkdepends=('python-pytest')
+optdepends=(
+  'python-paramiko: SSH (SFTP) links'
+  'python-keyring: passwords kept in the desktop keyring'
+  'python-pillow: pictures other than PNG in the viewer and quick view'
+  '7zip: 7z and rar archives'
+  'ffmpeg: duration, streams and tags of audio and video files'
+  'squashfs-tools: SquashFS images and AppImages as archives'
+)
+# The AUR's `nav' (a directory jumper) installs /usr/bin/nav as well.
+conflicts=('nav')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/yogsagot/navigator/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "navigator-$pkgver"
+  python -m build --wheel --no-isolation
+}
+
+check() {
+  cd "navigator-$pkgver"
+  # The wheel installed into a scratch root and run from outside the source
+  # tree: that is what proves its assets (themes, Help) are found through
+  # importlib.resources rather than beside the checkout.
+  local root="$srcdir/check-root"
+  rm -rf "$root"
+  python -m installer --destdir="$root" dist/*.whl
+  local site="$root$(python -c 'import sysconfig; print(sysconfig.get_path("purelib"))')"
+  (cd "$srcdir" && PYTHONPATH="$site" python -m navigator --version | grep -qF "from $site/navigator")
+  (cd "$srcdir" && PYTHONPATH="$site" python -m navigator --list-themes | grep -qx default)
+  # The whole suite takes many minutes; these cover what differs here from
+  # the .deb, which carries python-bidi 0.4.2: the distribution's newer one.
+  python -m pytest -o addopts="" -p no:cacheprovider \
+    tests/test_bidi.py tests/test_bidi_editor.py tests/test_graphemes.py tests/test_diff_window.py
+}
+
+package() {
+  cd "navigator-$pkgver"
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 packaging/share/applications/org.navigatorfm.Navigator.desktop -t "$pkgdir/usr/share/applications/"
+  install -Dm644 packaging/share/metainfo/org.navigatorfm.Navigator.metainfo.xml -t "$pkgdir/usr/share/metainfo/"
+  install -Dm644 packaging/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg \
+    -t "$pkgdir/usr/share/icons/hicolor/scalable/apps/"
+  install -Dm644 packaging/share/man/nav.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+}
