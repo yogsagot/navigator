@@ -155,14 +155,18 @@ menu bar (`Language.themes`, translated in each row, also the gallery's title) a
 - **Without a release**: `.github/workflows/site.yml` (*Website*) runs by hand from the Actions tab, and on a push
   to master that changes `docs/`, `tools/website/`, `navigator/styles/themes/`, `tools/screenshot.py` or the slug function -- so github.io can show
   docs a release has not shipped yet. It runs `--check`, refuses while a release runs, then
-  `tools/website/publish-gh-pages.sh`: restores the published tree, replaces only the site's names, refuses if any
-  other file changed, commits one parentless commit (as the release does) and pushes it with
-  `--force-with-lease` on the commit it read, so a release publishing meanwhile wins and the site run fails
-  harmlessly -- **with status 75** when gh-pages moved (the lease refused, `ls-remote` no longer the commit read),
-  which the workflow step answers by running the script again over what landed, three attempts with 20/40 s
-  pauses (2026-12-09: the plugin index and the site, started by one push, raced and the site's publish was
-  lost). Any other failure is status 1 and is not retried. `tests/test_publish_gh_pages.py` lands a commit
-  mid-run through a stub `PYTHON`. **Not release.yml's concurrency group**: GitHub cancels a pending run when another queues in the same
+  `tools/website/publish-gh-pages.sh`: **builds the site first**, then restores the published tree, replaces only
+  the site's names, refuses if any other file changed, commits one parentless commit (as the release does) and pushes
+  it with `--force-with-lease` on the commit it read, so a release or plugin index publishing meanwhile wins. When the
+  lease refused because gh-pages moved (`ls-remote` no longer the commit read), the script repeats restore-to-push
+  over what landed, the build kept, up to `ATTEMPTS` (5) times with 10/20/30... s pauses, then exits **75**. Any other
+  failure is status 1 and is not retried; each attempt runs in a subshell with `-e`, since a function called as
+  `f && ...` runs with errexit off. **Never build inside the lease's window**: until 2026-12-18 the script read
+  gh-pages and then built (some 5 minutes), and a burst of pushes to master each published a plugin index
+  (seconds) during every build, so all three of the workflow's whole-script retries were refused and nothing
+  was published (2026-12-09 the first race, between one push's index and site). `tests/test_publish_gh_pages.py`
+  lands a commit just before the first push through a `git` shim and a stub `PYTHON`, and checks one build.
+  **Not release.yml's concurrency group**: GitHub cancels a pending run when another queues in the same
   group, which could drop a queued release. The script works on a temporary directory with its own index, never
   the checkout's; tried against a local bare repository (packages kept, stale pages gone, stale lease refused,
   first publish).

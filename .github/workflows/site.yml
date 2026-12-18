@@ -68,12 +68,5 @@ jobs:
           fi
 
       - name: Publish on gh-pages
-        # gh-pages moved while it ran (another publish landed: status 75): again, over what is there now.
-        run: |
-          for attempt in 1 2 3; do
-            ./tools/website/publish-gh-pages.sh origin https://navigatorfm.org/ && exit 0 || status=$?
-            [ "$status" -eq 75 ] || exit "$status"
-            echo "gh-pages moved; attempt $attempt of 3 published nothing, trying again"
-            sleep $((attempt * 20))
-          done
-          exit 1
+        # Builds once, then retries only the quick swap when another publish moved gh-pages (the script's ATTEMPTS).
+        run: ./tools/website/publish-gh-pages.sh origin https://navigatorfm.org/
