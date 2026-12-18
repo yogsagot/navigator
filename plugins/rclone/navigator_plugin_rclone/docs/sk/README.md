@@ -11,7 +11,7 @@ a upravovať súbory a pomocou `F5` ich kopírovať dnu aj von. Potrebuje príka
 vašimi uloženými pripojeniami vypíše každé vzdialené úložisko, ktoré nastavil `rclone config`, aj s jeho druhom;
 jedno vyberte a stlačte *Pripojiť*. `Ctrl+R` načíta zoznam znova.
 
-- *Remote* je názov vzdialeného úložiska, presne ako ho pomenoval `rclone config`.
+- *Vzdialené úložisko* je názov vzdialeného úložiska, presne ako ho pomenoval `rclone config`.
 - *Adresár* je miesto, kde panel začne; prázdny znamená koreň úložiska.
 - *Konfigurovať...* spustí `rclone config` v okne, aby ste mohli úložiská nastaviť, zmeniť alebo odstrániť.
 

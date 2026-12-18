@@ -6,7 +6,7 @@ rclone-viðbótin opnar í spjaldi hvaða fjarstað sem `rclone` þekkir: Google
 
 `Tól > Tenging > rclone-fjarstaður...` (eða *rclone-fjarstaður* undir *Tenging* í lista `Alt+F1`/`Alt+F2`) opnar tengingastjóra eins og hjá hinum samskiptareglunum (síðan *Tengingar* í hjálpinni). Fyrir neðan vistaðar tengingar þínar listar hann alla fjarstaði sem `rclone config` hefur sett upp, með tegund þeirra; veldu einn og ýttu á *Tengjast*. `Ctrl+R` les listann aftur.
 
-- *Remote* er heiti fjarstaðarins, nákvæmlega eins og `rclone config` nefndi hann.
+- *Fjarstaður* er heiti fjarstaðarins, nákvæmlega eins og `rclone config` nefndi hann.
 - *Mappa* er þar sem spjaldið byrjar; autt er rót fjarstaðarins.
 - *Stilla...* keyrir `rclone config` í glugga, til að setja upp fjarstaði, breyta þeim eða fjarlægja þá.
 

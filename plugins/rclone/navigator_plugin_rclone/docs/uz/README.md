@@ -12,7 +12,7 @@ boʻladi.
 sahifasi). Saqlangan ulanishlaringiz ostida u `rclone config` sozlagan har bir masofaviy joyni turi bilan
 roʻyxatlaydi; bittasini tanlang va *Bogʻlanish* tugmasini bosing. `Ctrl+R` roʻyxatni qayta oʻqiydi.
 
-- *Remote* -- masofaviy joyning nomi, aynan `rclone config` uni qanday nomlagan boʻlsa.
+- *Masofaviy joy* -- masofaviy joyning nomi, aynan `rclone config` uni qanday nomlagan boʻlsa.
 - *Jild* -- panel boshlanadigan joy; boʻsh boʻlsa, masofaviy joyning ildizi.
 - *Sozlash...* masofaviy joylarni sozlash, oʻzgartirish yoki oʻchirish uchun `rclone config` ni oynada ishga
   tushiradi.

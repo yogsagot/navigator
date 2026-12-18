@@ -11,7 +11,7 @@ digər protokollarınkı kimi bağlantı meneceri açır (Köməkdə *Bağlantı
 altında o, `rclone config`-in qurduğu hər uzaq yeri növü ilə birlikdə göstərir; birini seçin və *Qoşul* düyməsini
 basın. `Ctrl+R` siyahını yenidən oxuyur.
 
-- *Remote* uzaq yerin adıdır, `rclone config` onu necə adlandırıbsa, eynilə elə.
+- *Uzaq yer* uzaq yerin adıdır, `rclone config` onu necə adlandırıbsa, eynilə elə.
 - *Qovluq* panelin başladığı yerdir; boş olanda uzaq yerin kökü olur.
 - *Konfiqurasiya...* uzaq yerləri qurmaq, dəyişmək və ya silmək üçün `rclone config`-i pəncərədə işə salır.
 

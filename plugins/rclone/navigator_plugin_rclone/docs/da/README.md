@@ -10,7 +10,7 @@ kopiér dem ind og ud med `F5`. Det kræver kommandoen `rclone`; uden den er det
 linkhåndtering som de andre protokollers (Hjælps side *Forbindelser*). Under dine gemte links viser den hvert remote,
 som `rclone config` har sat op, med dets type; vælg et og *Forbind*. `Ctrl+R` læser listen igen.
 
-- *Remote* er remotets navn, præcis som `rclone config` navngav det.
+- *Fjernlager* er remotets navn, præcis som `rclone config` navngav det.
 - *Mappe* er, hvor panelet starter; tom er remotets rod.
 - *Konfigurér...* kører `rclone config` i et vindue for at sætte remotes op, ændre dem eller fjerne dem.
 

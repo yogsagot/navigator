@@ -12,7 +12,7 @@ upravitelja povezav, kot ga imajo drugi protokoli (stran *Povezave* v Pomoči). 
 izpiše vsako oddaljeno shrambo, ki jo je nastavil `rclone config`, z njeno vrsto; izberite eno in pritisnite *Poveži*.
 `Ctrl+R` znova prebere seznam.
 
-- *Remote* je ime oddaljene shrambe, natanko tako, kot jo je poimenoval `rclone config`.
+- *Oddaljeno* je ime oddaljene shrambe, natanko tako, kot jo je poimenoval `rclone config`.
 - *Mapa* je mesto, kjer se plošča začne; prazno pomeni koren shrambe.
 - *Nastavi...* zažene `rclone config` v oknu, da shrambe nastavite, spremenite ali odstranite.
 

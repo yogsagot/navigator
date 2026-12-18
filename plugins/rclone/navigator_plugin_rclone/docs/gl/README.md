@@ -6,7 +6,7 @@ O complemento rclone abre nun panel calquera remoto que `rclone` coñeza: Google
 
 `Utilidades > Ligazón > Remoto rclone...` (ou *Remoto rclone* baixo *Ligazón* na lista de `Alt+F1`/`Alt+F2`) abre un xestor de ligazóns coma o dos outros protocolos (a páxina *Conexións* da Axuda). Debaixo das súas ligazóns gardadas lista todos os remotos que `rclone config` configurou, co seu tipo; escolla un e prema *Conectar*. `Ctrl+R` le a lista de novo.
 
-- *Remote* é o nome do remoto, exactamente como o chamou `rclone config`.
+- *Remoto* é o nome do remoto, exactamente como o chamou `rclone config`.
 - *Directorio* é onde comeza o panel; baleiro é a raíz do remoto.
 - *Configurar...* executa `rclone config` nunha xanela, para configurar remotos, cambialos ou eliminalos.
 

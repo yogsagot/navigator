@@ -4,9 +4,9 @@ Pluginul rclone deschide într-un panou orice locație la distanță pe care o c
 
 ## Deschiderea unei locații la distanță
 
-`Utilitare > Legătură > Distanță rclone...` (sau *Distanță rclone* sub *Legătură* în lista `Alt+F1`/`Alt+F2`) deschide un manager de legături ca al celorlalte protocoale (pagina de ajutor *Conexiuni*). Sub legăturile dumneavoastră salvate, listează fiecare locație la distanță configurată de `rclone config`, cu tipul ei; alegeți una și *Conectare*. `Ctrl+R` citește lista din nou.
+`Utilitare > Legătură > Locație rclone la distanță...` (sau *Locație rclone la distanță* sub *Legătură* în lista `Alt+F1`/`Alt+F2`) deschide un manager de legături ca al celorlalte protocoale (pagina de ajutor *Conexiuni*). Sub legăturile dumneavoastră salvate, listează fiecare locație la distanță configurată de `rclone config`, cu tipul ei; alegeți una și *Conectare*. `Ctrl+R` citește lista din nou.
 
-- *Distanță* este numele locației, exact cum a numit-o `rclone config`.
+- *Locație la distanță* este numele locației, exact cum a numit-o `rclone config`.
 - *Director* este locul unde pornește panoul; gol înseamnă rădăcina locației.
 - *Configurare...* rulează `rclone config` într-o fereastră, pentru a configura locații la distanță, a le modifica sau a le elimina.
 

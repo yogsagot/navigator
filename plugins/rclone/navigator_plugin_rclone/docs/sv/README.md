@@ -10,7 +10,7 @@ redigera filer, och kopiera dem in och ut med `F5`. Det behöver kommandot `rclo
 länkhanterare som de andra protokollens (Hjälpens sida *Anslutningar*). Under dina sparade länkar listar den varje
 fjärr som `rclone config` har ställt in, med dess typ; välj en och tryck på *Anslut*. `Ctrl+R` läser listan igen.
 
-- *Remote* är fjärrens namn, precis som `rclone config` namngav den.
+- *Fjärrlager* är fjärrens namn, precis som `rclone config` namngav den.
 - *Katalog* är där panelen börjar; tomt är fjärrens rot.
 - *Konfigurera...* kör `rclone config` i ett fönster, för att ställa in fjärrar, ändra dem eller ta bort dem.
 

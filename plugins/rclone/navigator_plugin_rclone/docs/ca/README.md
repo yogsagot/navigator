@@ -11,7 +11,7 @@ d'enllaços com el dels altres protocols (la pàgina *Connexions* de l'Ajuda). S
 remots que `rclone config` ha configurat, amb el seu tipus; trieu-ne un i premeu *Connecta*. `Ctrl+R` torna a llegir
 la llista.
 
-- *Remote* és el nom del remot, exactament com l'ha anomenat `rclone config`.
+- *Remot* és el nom del remot, exactament com l'ha anomenat `rclone config`.
 - *Directori* és on comença el plafó; buit és l'arrel del remot.
 - *Configura...* executa `rclone config` en una finestra, per configurar remots, canviar-los o retirar-los.
 

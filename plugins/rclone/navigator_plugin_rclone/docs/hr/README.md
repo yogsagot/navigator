@@ -6,7 +6,7 @@ Dodatak rclone otvara na ploči bilo koje udaljeno spremište koje `rclone` pozn
 
 `Alati > Veza > rclone udaljeno...` (ili *rclone udaljeno* pod *Veza* u popisu `Alt+F1`/`Alt+F2`) otvara upravitelj veza poput onoga za ostale protokole (stranica *Veze* u Pomoći). Ispod vaših spremljenih veza navodi svako udaljeno spremište koje je `rclone config` postavio, s njegovom vrstom; odaberite jedno i pritisnite *Poveži*. `Ctrl+R` ponovno čita popis.
 
-- *Remote* je ime udaljenog spremišta, točno onako kako ga je `rclone config` nazvao.
+- *Udaljeno* je ime udaljenog spremišta, točno onako kako ga je `rclone config` nazvao.
 - *Mapa* je mjesto gdje ploča počinje; prazno je korijen udaljenog spremišta.
 - *Konfiguriraj...* pokreće `rclone config` u prozoru, za postavljanje, mijenjanje ili uklanjanje udaljenih
   spremišta.

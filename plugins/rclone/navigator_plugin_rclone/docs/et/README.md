@@ -4,9 +4,9 @@ Plugin rclone avab paneelil mis tahes kaugkoha, mida `rclone` tunneb – Google 
 
 ## Kaugkoha avamine
 
-`Tööriistad > Ühendus > rclone kaug...` (või *rclone kaug* `Alt+F1`/`Alt+F2` loendi osas *Ühendus*) avab ühenduste halduri nagu teistel protokollidel (abi leht *Ühendused*). Teie salvestatud ühenduste all loetleb see kõik kaugkohad, mille käsk `rclone config` on seadistanud, koos nende liigiga; valige üks ja vajutage *Ühenda*. `Ctrl+R` loeb loendi uuesti.
+`Tööriistad > Ühendus > rclone kaugkoht...` (või *rclone kaugkoht* `Alt+F1`/`Alt+F2` loendi osas *Ühendus*) avab ühenduste halduri nagu teistel protokollidel (abi leht *Ühendused*). Teie salvestatud ühenduste all loetleb see kõik kaugkohad, mille käsk `rclone config` on seadistanud, koos nende liigiga; valige üks ja vajutage *Ühenda*. `Ctrl+R` loeb loendi uuesti.
 
-- *Kaug* on kaugkoha nimi täpselt nii, nagu käsk `rclone config` selle nimetas.
+- *Kaugkoht* on kaugkoha nimi täpselt nii, nagu käsk `rclone config` selle nimetas.
 - *Kataloog* on koht, kust paneel alustab; tühi tähendab kaugkoha juurt.
 - *Seadista...* käivitab aknas käsu `rclone config`, et kaugkohti seadistada, muuta või eemaldada.
 

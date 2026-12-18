@@ -6,7 +6,7 @@ Utvidelsen rclone åpner enhver remote som `rclone` kjenner, i et panel — Goog
 
 `Verktøy > Kobling > rclone-fjern...` (eller *rclone-fjern* under *Kobling* i `Alt+F1`/`Alt+F2`-listen) åpner en koblingsbehandler som for de andre protokollene (hjelpesiden *Tilkoblinger*). Under de lagrede koblingene dine viser den hver remote som `rclone config` har satt opp, med typen sin; velg en og *Koble til*. `Ctrl+R` leser listen på nytt.
 
-- *Remote* er navnet på remoten, nøyaktig slik `rclone config` navnga den.
+- *Fjernlager* er navnet på remoten, nøyaktig slik `rclone config` navnga den.
 - *Mappe* er der panelet starter; tom betyr remotens rot.
 - *Konfigurer...* kjører `rclone config` i et vindu, for å sette opp remoter, endre dem eller fjerne dem.
 

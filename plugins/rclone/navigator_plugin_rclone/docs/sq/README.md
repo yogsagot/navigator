@@ -12,7 +12,7 @@ menaxher lidhjesh si ai i protokolleve të tjera (faqja *Lidhjet* e Ndihmës). P
 liston çdo hapësirë të largët që ka konfiguruar `rclone config`, me llojin e saj; zgjidhni njërën dhe shtypni
 *Lidhu*. `Ctrl+R` e lexon listën përsëri.
 
-- *Remote* është emri i hapësirës së largët, saktësisht siç e ka emërtuar `rclone config`.
+- *E largët* është emri i hapësirës së largët, saktësisht siç e ka emërtuar `rclone config`.
 - *Dosja* është vendi ku fillon paneli; bosh do të thotë rrënja e hapësirës.
 - *Konfiguro...* nis `rclone config` në një dritare, për t'i konfiguruar, ndryshuar ose hequr hapësirat.
 

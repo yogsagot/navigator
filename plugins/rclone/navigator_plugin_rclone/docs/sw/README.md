@@ -6,7 +6,7 @@ faili, na uzinakili kuingia na kutoka kwa `F5`. Inahitaji amri ya `rclone`; bila
 
 ## Kufungua rimoti
 
-`Vifaa > Kiungo > Mbali ya rclone...` (au *Rimoti ya rclone* chini ya *Kiungo* katika orodha ya `Alt+F1`/`Alt+F2`)
+`Vifaa > Kiungo > Rimoti ya rclone...` (au *Rimoti ya rclone* chini ya *Kiungo* katika orodha ya `Alt+F1`/`Alt+F2`)
 hufungua kidhibiti cha viungo kama cha itifaki nyingine (ukurasa wa *Miunganisho* wa Usaidizi). Chini ya viungo vyako
 vilivyohifadhiwa huorodhesha kila rimoti ambayo `rclone config` imeiweka, pamoja na aina yake; chagua moja na bonyeza
 *Unganisha*. `Ctrl+R` husoma orodha tena.
