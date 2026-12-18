@@ -1,6 +1,6 @@
-# Version control
+# Kontrol ng bersyon
 
-Minamarkahan ng version control plugin ang mga file sa mga panel para sa mga working copy ng Mercurial, Subversion at
+Minamarkahan ng plugin ng kontrol ng bersyon ang mga file sa mga panel para sa mga working copy ng Mercurial, Subversion at
 Jujutsu, gaya ng pagmamarka ng git plugin sa mga ito para sa git. Sa isang direktoryo ng working copy, bawat entry na
 nagbago ay nagkakaroon ng letra pagkatapos ng pangalan nito, sa mga kulay ng mga entry na *VCS* ng `Mga opsyon > Mga kulay`:
 
