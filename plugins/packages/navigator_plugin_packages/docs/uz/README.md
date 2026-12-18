@@ -13,9 +13,9 @@ paket. Hech bir paket oʻrnatmagan fayllar va bir nechta paket boʻlishadigan ji
 Ustun birinchi marta koʻrsatilganda paketlar bazasi fonda oʻqiladi, bu koʻp paketli tizimda bir necha soniya oladi;
 oʻqish tugagach ustun toʻladi. Baza faqat paketlar oʻrnatilgan yoki olib tashlangandan keyin qayta oʻqiladi.
 
-## Fayl paketi
+## Ushbu fayl paketi
 
-Faylning oʻng tugma menyusidagi *Fayl paketi* (*Plaginlar* ostida) uni qaysi paket oʻrnatganini versiyasi bilan
+Faylning oʻng tugma menyusidagi *Ushbu fayl paketi* (*Plaginlar* ostida) uni qaysi paket oʻrnatganini versiyasi bilan
 aytadi va oʻsha paketning barcha fayllarini koʻrish yoki nusxalash uchun qidiruv roʻyxati sifatida roʻyxatlashni taklif
 qiladi; `..` jildga qaytaradi.
 
