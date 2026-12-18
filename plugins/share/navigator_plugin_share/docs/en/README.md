@@ -9,7 +9,7 @@ Select files (and directories) and choose `Utilities > Plugins > Web share...`, 
 menu (under *Plugins*). A window opens with:
 
 - a QR code: scan it with the phone's camera to open the page;
-- the address, to type into another computer's browser (`Copy address` puts it on the clipboard);
+- the address, to type into another computer's browser (*Copy address* puts it on the clipboard);
 - how many times something has been downloaded, in the title and beside the address.
 
 The page lists what is shared: each file to download, each directory as a zip of what is in it, and, with more than
