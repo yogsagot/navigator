@@ -1421,7 +1421,7 @@ name = "Kurmancî"
 # navigator/widgets/setup/communications_page/communications_page.nml:118
 "Ne~v~er" = "~Q~et"
 # navigator/widgets/setup/communications_page/communications_page.nml:126
-"~D~esktop integration: volumes, links, opening files" = "~S~ermase: dengdêr, girêdan, vekirina pelan"
+"~D~esktop integration: volumes, links, opening files" = "~S~ermase: cild, girêdan, vekirina pelan"
 # navigator/widgets/setup/communications_page/communications_page.nml:138
 "Au~t~o" = "~X~weber"
 # navigator/widgets/setup/communications_page/communications_page.nml:138
@@ -1505,9 +1505,9 @@ name = "Kurmancî"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "Medi~a~ information" = "Agahiya ~m~edyayê"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
-"Volume ~S~ize" = "Mezinahiya ~d~engdêrê"
+"Volume ~S~ize" = "Mezinahiya ~c~ildê"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
-"Volume ~F~ree space" = "Cihê ~v~ala yê dengdêrê"
+"Volume ~F~ree space" = "Cihê ~v~ala yê cildê"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "Volume ~L~abel" = "Navê d~e~ngdêrê"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
@@ -2299,11 +2299,11 @@ name = "Kurmancî"
 # navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~D~îsk"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
-"The directory tree, volumes and the Trash" = "Dara peldankan, dengdêr û selika çopê"
+"The directory tree, volumes and the Trash" = "Dara peldankan, cild û selika çopê"
 # navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "~D~ara peldankan"
 # navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
-"~V~olumes" = "D~e~ngdêr"
+"~V~olumes" = "C~i~ld"
 # navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Dîsk û beş: girê bide, veqetîne û derxe"
 # navigator/widgets/shell/main_menu/main_menu.nml:329
@@ -2553,7 +2553,7 @@ name = "Kurmancî"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Here ~p~eldankê"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
-"Volumes" = "Dengdêr"
+"Volumes" = "Cild"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
 "~S~how all mounts" = "Hemû ~g~irêdanan nîşan bide"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:115, navigator/widgets/shell/volumes_window/volumes_window.nml:206
@@ -2569,7 +2569,7 @@ name = "Kurmancî"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:163, navigator/widgets/shell/volumes_window/volumes_window.nml:210
 "~E~ject" = "~D~erxe"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:203
-"Mount, unmount and eject volumes" = "Dengdêran girê bide, veqetîne û derxe"
+"Mount, unmount and eject volumes" = "Cildan girê bide, veqetîne û derxe"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:212
 "Mount ~i~mage..." = "Wê~n~eyê girê bide..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:213
@@ -2577,7 +2577,7 @@ name = "Kurmancî"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:214
 "Unmount ima~g~e" = "Wêne~y~ê veqetîne"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:215
-"The disk image this volume is on: every file system of it unmounted, and detached" = "Wêneyê dîskê ku ev dengdêr li ser e: hemû pergalên pelan ên wê tên veqetandin û ew tê rakirin"
+"The disk image this volume is on: every file system of it unmounted, and detached" = "Wêneyê dîskê ku ev cild li ser e: hemû pergalên pelan ên wê tên veqetandin û ew tê rakirin"
 # navigator/widgets/tree/change_dir_dialog/change_dir_dialog.nml:28
 "Choose Directory" = "Peldankê hilbijêre"
 # navigator/widgets/tree/change_dir_dialog/change_dir_dialog.nml:72
@@ -3157,7 +3157,7 @@ name = "Kurmancî"
 # navigator/lib/system/diskinfo.py:361, navigator/widgets/manager/info_panel/info_panel.py:299
 "~{n:,}~K bytes total memory" = "~{n:,}~K bayt bîra giştî"
 # navigator/lib/system/diskinfo.py:352
-"Volume label on ~{mount}: {label}~" = "Navê dengdêrê li ser ~{mount}: {label}~"
+"Volume label on ~{mount}: {label}~" = "Navê cildê li ser ~{mount}: {label}~"
 # navigator/lib/system/elevate.py:65
 "Not an absolute path" = "Ne rêçeke rehayî ye"
 # navigator/lib/system/elevate.py:66, navigator/lib/system/processes.py:446, navigator/widgets/shell/process_window/process_window.py:271
@@ -5202,9 +5202,9 @@ name = "Kurmancî"
 # navigator/widgets/shell/volumes_window/volumes_window.py:219
 "~I~mage file" = "Pelê ~w~êneyê"
 # navigator/widgets/shell/volumes_window/volumes_window.py:287
-"Not for this volume" = "Ne ji bo vê dengdêrê"
+"Not for this volume" = "Ne ji bo vê cildê"
 # navigator/widgets/shell/volumes_window/volumes_window.py:284
-"The cursor is on no volume" = "Nîşanker ne li ser dengdêrekê ye"
+"The cursor is on no volume" = "Nîşanker ne li ser cildekê ye"
 # navigator/widgets/shell/volumes_window/volumes_window.py:286
 "Neither GIO, Solid nor udisks is installed" = "Ne GIO, ne Solid û ne jî udisks sazkirî ye"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
@@ -5734,7 +5734,7 @@ name = "Kurmancî"
 # navigator/lib/config/keybindings.py
 "Tree window" = "Paceya darê"
 # navigator/lib/config/keybindings.py
-"Volumes window" = "Paceya dengdêran"
+"Volumes window" = "Paceya cildan"
 # navigator/lib/config/keybindings.py
 "Synchronize window" = "Paceya hevdemkirinê"
 # navigator/lib/config/keybindings.py
@@ -5870,7 +5870,7 @@ name = "Kurmancî"
 # navigator/settings.py
 "Minutes root access stays open after its last use; 0 closes it after each operation" = "Deqeyên ku gihîştina root piştî bikaranîna dawî vekirî dimîne; 0 piştî her karî digire"
 # navigator/settings.py
-"The desktop's plumbing for volumes, links and opening files: GIO, KIO, or off; auto is KIO under KDE, else GIO" = "Mekanîzmaya sermaseyê ji bo dengdêr, girêdan û vekirina pelan: GIO, KIO an girtî; auto di KDE de KIO ye, an na GIO"
+"The desktop's plumbing for volumes, links and opening files: GIO, KIO, or off; auto is KIO under KDE, else GIO" = "Mekanîzmaya sermaseyê ji bo cild, girêdan û vekirina pelan: GIO, KIO an girtî; auto di KDE de KIO ye, an na GIO"
 # navigator/settings.py
 "When a long operation ends while the terminal is in the background, tell the desktop: through the terminal (OSC 9/777), notify-send, or off; auto picks what this terminal shows" = "Dema kareke dirêj diqede û termînal di paşperdeyê de ye, sermaseyê agahdar bike: bi termînalê (OSC 9/777), notify-send an girtî; auto ya ku ev termînal nîşan dide hildibijêre"
 # navigator/settings.py

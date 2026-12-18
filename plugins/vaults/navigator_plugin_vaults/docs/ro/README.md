@@ -25,7 +25,7 @@ privat al lui Navigator, iar panoul merge acolo. Seifurile deschise sunt listate
 ## Încuiere
 
 `Disc > Pluginuri > Seifuri criptate > Încuiere seif` încuie seiful în care se află panoul (sau întreabă care, când sunt
-deschise mai multe), iar *Încuiere toate* le încuie pe fiecare. Fiecare panou din interiorul lui se întoarce mai întâi în
+deschise mai multe), iar *Încuierea tuturor* le încuie pe fiecare. Fiecare panou din interiorul lui se întoarce mai întâi în
 directorul în care se află seiful, ca nimic să nu-l țină deschis; un seif încă ocupat pentru o clipă este încercat din
 nou.
 

@@ -28,11 +28,11 @@ Tu dikarî navnîşanekê jî binivîsî li cihê ku peldankek tê xwestin, wek�
 *Amûr > Şêla dûr* şêlekê li ser server, di konteynerê de an li ser amûrê vedike. *Amûr > Qet bike*, `Alt+H`, girêdanekê
 digire; panela ku wê nîşan dida dîsa diçe dîskê.
 
-## Dengdêr
+## Cild
 
-*Dîsk > Dengdêr* dîsk û medyayên guhêzbar lîste dike, û wan girê dide, vediqetîne û derdixe.
+*Dîsk > Cild* dîsk û medyayên guhêzbar lîste dike, û wan girê dide, vediqetîne û derdixe.
 
-![Paceya Dengdêr: sê dengdêr bi cure, çiqas tijî ne, û cihê wan ê vala û mezinahiya wan](shots/volumes.svg)
+![Paceya Cild: sê cild bi cure, çiqas tijî ne, û cihê wan ê vala û mezinahiya wan](shots/volumes.svg)
 
 ### Wêneyên dîskê
 

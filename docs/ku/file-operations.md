@@ -311,7 +311,7 @@ hilbijartin, yê asayî pêşî.
 - *Ferman...* rêzeke fermanê ya te ya xwe dipirse. `!.!` tê de ji bo pelê ye; bê wê navê pelê li dawiyê tê danîn. Ferman
   di konsolê de dixebite, û her paşgir dîroka fermanên bikaranî digire.
 
-Ew `gio` a sermaseyê an amûrên KDE hewce dike; li *Sermase: dengdêr, girêdan, vekirina pelan* a li rûpela [Ragihandin](settings.md#ragihandin) a mîhengan
+Ew `gio` a sermaseyê an amûrên KDE hewce dike; li *Sermase: cild, girêdan, vekirina pelan* a li rûpela [Ragihandin](settings.md#ragihandin) a mîhengan
 binêre. Pelê li ser pêşkêşkarekê pêşî tê anîn. Tiştê ku sepanek diguherîne nayê şandin vegere; tiştê ku *Ferman...* diguherîne,
 dema ferman diqede tê şandin.
 

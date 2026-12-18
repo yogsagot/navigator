@@ -146,7 +146,7 @@ Nîşandan:
 
 ![Qutiya Mîheng li ser rûpela Panela agahiyê: rêzên ku panela agahiyê nîşan dide, hemû nîşankirî](shots/settings-drive-info.svg)
 
-Panela agahiyê (`Ctrl+L`) kîjan rêzan nîşan dide: navê peldankê, giştiyên wê, pelê li ser nîşankerê, hûrgiliyên medyayê, mezinahî, cihê vala û etîketa dengdêrê, bîra makîneyê, û pelê agahiyê yê peldankê.
+Panela agahiyê (`Ctrl+L`) kîjan rêzan nîşan dide: navê peldankê, giştiyên wê, pelê li ser nîşankerê, hûrgiliyên medyayê, mezinahî, cihê vala û etîketa cildê, bîra makîneyê, û pelê agahiyê yê peldankê.
 
 ## Defaultên panelan
 
@@ -189,6 +189,6 @@ Ev kom navan di panelan de reng dikin; rengên nivîsa di hundirê pelekî de di
 - *Girêdana bêkar bigire*: girêdaneke nehatî bikaranîn çiqas vekirî dimîne.
 - *Li guhertinan bigere, her*: peldanka pêşkêşkarê her çend caran ji bo guhertinan tê kontrolkirin.
 - *Pelê ku bernameyekê guhertiye vedigere*: gelo pelekî wiha dîsa tê barkirin: piştî pirsînê, her dem, an qet.
-- *Sermase: dengdêr, girêdan, vekirina pelan*: xizmetên kîjan sermaseyê ji bo dengdêr, girêdan û vekirina pelan têne bikaranîn.
+- *Sermase: cild, girêdan, vekirina pelan*: xizmetên kîjan sermaseyê ji bo cild, girêdan û vekirina pelan têne bikaranîn.
 - *Vebijarkên ssh yên şêla dûr*: peyvên ku li fermana `ssh` ya her şêleke dûr têne zêdekirin.
 - *Dema kareke dirêj bêyî dîtinê diqede agahdar bike*: dema termînal li paşîn bû û karekî dirêj qediya, sermase çawa tê agahdarkirin.

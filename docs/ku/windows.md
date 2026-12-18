@@ -36,7 +36,7 @@ yê kevintir pêşî, bi nîşanker li ser yê ku li benda bersivekê ye.
 ## Tomarkirina sermaseyê
 
 *Vebijark > Sermaseyê tomar bike* paceyên vekirî diparêze: her rêveberê pelan bi peldank, dîtin û rêzkirina panelên
-wî, her edîtor bi pel û cihê wî, her nîşander bi pel û cihê wî, her tablo bi tomara wê, paceya darê, paceya Dengdêr,
+wî, her edîtor bi pel û cihê wî, her nîşander bi pel û cihê wî, her tablo bi tomara wê, paceya darê, paceya Cild,
 hesabker, salname, û cihê her paceyê. *Vebijark > Sermaseyê bar bike* paceyên vekirî yên niha digire û yên parastî
 vedigerîne; panela çalak di peldanka ku niha tê de ye dimîne, heya *Peldankê bihêle* li ser rûpela
 [Destpêk](settings.md#destpêk) a mîhengan nîşankirî be. Gava *Sermaseyê xweber tomar bike* li wir nîşankirî be, sermase
