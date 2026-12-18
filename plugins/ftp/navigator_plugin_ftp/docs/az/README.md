@@ -11,7 +11,7 @@ bağlantı meneceri açır (Köməkdə *Bağlantılar* səhifəsi), bir əlavə 
 - *TLS ilə şifrələ (FTPS)*: işarələnibsə, sessiya və məlumatlar TLS üzərindən gedir (`ftps://`); işarələnməyibsə,
   adi FTP (`ftp://`). Yeni bağlantı işarəsiz başlayır.
 
-Boş qalan *Login* anonim (anonymous) kimi daxil olur. Server istədikdə parol soruşulur və onu masaüstünün açar
+Boş qalan *İstifadəçi* anonim (anonymous) kimi daxil olur. Server istədikdə parol soruşulur və onu masaüstünün açar
 dəstəsində saxlamaq olar.
 
 Əmr sətrindən: `nav ftp://user@host/dir` və ya `nav ftps://host/`.

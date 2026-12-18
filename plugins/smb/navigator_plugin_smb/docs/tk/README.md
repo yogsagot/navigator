@@ -8,7 +8,7 @@ gelýär.
 
 `Gurallar > Baglanyşyk > SMB (Windows umumy bukjasy)...` (ýa-da `Alt+F1`/`Alt+F2` penjiresinde *Baglanyşyk*
 bölüminiň aşagyndaky *SMB*) beýleki protokollaryňky ýaly baglanyşyk dolandyryjysyny açýar (Kömegiň *Baglanyşyklar*
-sahypasy). *Umumy bukja/dir* setiriniň birinji ady umumy bukjadyr, ondan soňky bölegi bolsa onuň içindäki bukja:
+sahypasy). *Paýlaşyk/bukja* setiriniň birinji ady umumy bukjadyr, ondan soňky bölegi bolsa onuň içindäki bukja:
 `public/docs`. Boş galdyrylsa, panel serweriň umumy bukjalaryny sanawlaýar.
 
 Serwer parol isleýän bolsa, parol soralýar we ony iş stolunyň açarlar toplumynda saklap bolýar. *Ulanyjy* bolmasa,

@@ -32,7 +32,7 @@ SSH menecerində daha üçü var:
 | Sətir | Nədir |
 |---|---|
 | *Host* | Serverin adı və ya ünvanı. SSH üçün `~/.ssh/config`-dakı `Host` adı işləyir və faylın dediyi boş buraxılmış login və portu doldurur |
-| *Login* | Qoşulacaq istifadəçi |
+| *İstifadəçi* | Qoşulacaq istifadəçi |
 | *Port* | Protokolun adi portu olmadıqda port |
 | *Qovluq* | Panelin serverdə başladığı yer |
 | *Ad* | Bağlantının saxlandığı ad |

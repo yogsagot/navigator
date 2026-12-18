@@ -8,7 +8,7 @@ sazkirina pêvekê bi xwe re tîne.
 
 `Amûr > Girêdan > SMB (parvekirina Windows)...` (an *SMB* di beşa *Girêdan* a qutiya `Alt+F1`/`Alt+F2` de)
 rêvebirê girêdanan wekî yê protokolên din vedike (rûpela *Girêdan* a Alîkariyê). Navê yekem ê rêza
-*Parvekirin/dir* parvekirin e, û ya ku li pey wê tê peldankek di hundirê wê de ye: `public/docs`. Eger rêz vala
+*Parvekirin/peldank* parvekirin e, û ya ku li pey wê tê peldankek di hundirê wê de ye: `public/docs`. Eger rêz vala
 bimîne, panel parvekirinên pêşkêşkarê lîste dike.
 
 Dema pêşkêşkar şîfreyê bixwaze, şîfre tê pirsîn, û dikare di kilîtdanka sermaseyê de were hilanîn. Eger

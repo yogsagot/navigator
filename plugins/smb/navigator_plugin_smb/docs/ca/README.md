@@ -8,7 +8,7 @@ s'instal·la amb el connector.
 
 `Utilitats > Enllaç > SMB (recurs de Windows)...` (o *SMB* sota *Enllaç* a la llista d'`Alt+F1`/`Alt+F2`) obre un
 gestor d'enllaços com el dels altres protocols (la pàgina *Connexions* de l'Ajuda). El primer nom de la línia
-*Recurs/dir* és el recurs, i el que el segueix, un directori a dins: `public/docs`. Si es deixa buida, el plafó llista
+*Recurs/carpeta* és el recurs, i el que el segueix, un directori a dins: `public/docs`. Si es deixa buida, el plafó llista
 els recursos del servidor.
 
 La contrasenya es demana quan el servidor en vol una, i es pot desar a l'anell de claus de l'escriptori. Sense

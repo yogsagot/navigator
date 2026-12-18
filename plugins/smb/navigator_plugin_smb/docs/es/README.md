@@ -4,7 +4,7 @@ El complemento SMB abre en un panel los archivos de un recurso compartido de Win
 
 ## Abrir un recurso compartido
 
-`Utilidades > Conexión > SMB (recurso de Windows)...` (o *SMB* bajo *Conexión* en el cuadro de `Alt+F1`/`Alt+F2`) abre un gestor de conexiones como el de los demás protocolos (la página *Conexiones* de la Ayuda). El primer nombre de la línea *Recurso/dir* es el recurso compartido, y lo que le sigue, un directorio dentro de él: `public/docs`. Si se deja vacía, el panel lista los recursos compartidos del servidor.
+`Utilidades > Conexión > SMB (recurso de Windows)...` (o *SMB* bajo *Conexión* en el cuadro de `Alt+F1`/`Alt+F2`) abre un gestor de conexiones como el de los demás protocolos (la página *Conexiones* de la Ayuda). El primer nombre de la línea *Recurso/carpeta* es el recurso compartido, y lo que le sigue, un directorio dentro de él: `public/docs`. Si se deja vacía, el panel lista los recursos compartidos del servidor.
 
 La contraseña se pide cuando el servidor la quiere, y puede guardarse en el llavero del escritorio. Sin *Usuario*, Navigator se conecta como invitado, o con un ticket de Kerberos que ya tenga.
 

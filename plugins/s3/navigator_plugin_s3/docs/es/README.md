@@ -10,7 +10,7 @@ El complemento S3 abre buckets en un panel: en Amazon S3 o en cualquier servicio
 |---|---|
 | *Endpoint* | La dirección del servicio. Una conexión nueva empieza con la de Amazon, `s3.amazonaws.com`; también sirve una regional, como `s3.eu-west-1.amazonaws.com`. Cualquier otra dirección, como `minio.lan:9000`, es un servicio aparte |
 | *Clave de acceso* | Quién es usted. Vacía, usa las credenciales de AWS ya configuradas (el entorno, `~/.aws`, el rol de una instancia); el nombre de un perfil de `~/.aws` usa ese perfil; cualquier otra cosa es un ID de clave de acceso, y su clave secreta se pide como contraseña |
-| *Bucket/dir* | El bucket, y un directorio dentro de él, donde empieza el panel. Vacío, lista los buckets |
+| *Bucket/carpeta* | El bucket, y un directorio dentro de él, donde empieza el panel. Vacío, lista los buckets |
 | *Cifrar con TLS (HTTPS)* | Marcada, se llega al servicio por HTTPS (`s3://`); sin marcar, por HTTP sin cifrar (`s3+http://`), como suele ocurrir con un MinIO en la máquina de al lado |
 
 La clave secreta puede guardarse en el llavero del escritorio cuando se pide; nunca se escribe en ningún otro sitio.

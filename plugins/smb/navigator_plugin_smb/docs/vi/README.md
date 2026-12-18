@@ -7,7 +7,7 @@ chép chúng vào và ra bằng `F5`. Nó cần gói Python `smbprotocol`, gói 
 
 `Tiện ích > Liên kết > SMB (chia sẻ Windows)...` (hoặc *SMB* dưới *Liên kết* trong hộp `Alt+F1`/`Alt+F2`) mở một
 trình quản lý liên kết giống như của các giao thức khác (trang *Kết nối* trong Trợ giúp). Tên đầu tiên trên dòng
-*Share/thư mục* là thư mục chia sẻ, phần theo sau là một thư mục bên trong nó: `public/docs`. Để trống thì bảng liệt
+*Chia sẻ/thư mục* là thư mục chia sẻ, phần theo sau là một thư mục bên trong nó: `public/docs`. Để trống thì bảng liệt
 kê các thư mục chia sẻ của máy chủ.
 
 Mật khẩu được hỏi khi máy chủ cần, và có thể được lưu trong keyring của desktop. Khi không có *Đăng nhập*, Navigator

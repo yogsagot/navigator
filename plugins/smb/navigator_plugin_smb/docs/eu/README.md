@@ -4,7 +4,7 @@ SMB osagarriak Windows edo Samba partekatze baten fitxategiak panel batean ireki
 
 ## Partekatze bat irekitzea
 
-`Tresnak > Esteka > SMB (Windows partekatzea)...` aukerak (edo `Alt+F1`/`Alt+F2` zerrendako *Esteka* zatiko *SMB* aukerak) beste protokoloen antzeko esteka-kudeatzaile bat irekitzen du (Laguntzaren *Konexioak* orria). *Partekatzea/dir* lerroko lehen izena partekatzea da, eta haren ondoren datorrena barruko karpeta bat: `public/docs`. Hutsik utziz gero, panelak zerbitzariaren partekatzeak zerrendatzen ditu.
+`Tresnak > Esteka > SMB (Windows partekatzea)...` aukerak (edo `Alt+F1`/`Alt+F2` zerrendako *Esteka* zatiko *SMB* aukerak) beste protokoloen antzeko esteka-kudeatzaile bat irekitzen du (Laguntzaren *Konexioak* orria). *Partekatzea/karpeta* lerroko lehen izena partekatzea da, eta haren ondoren datorrena barruko karpeta bat: `public/docs`. Hutsik utziz gero, panelak zerbitzariaren partekatzeak zerrendatzen ditu.
 
 Pasahitza zerbitzariak eskatzen duenean galdetzen da, eta mahaigainaren gako-sortan gorde daiteke. *Erabiltz.* gabe, Navigator gonbidatu gisa konektatzen da, edo dagoeneko duzun Kerberos txartel batekin.
 

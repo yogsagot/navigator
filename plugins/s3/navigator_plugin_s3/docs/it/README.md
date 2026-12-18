@@ -10,7 +10,7 @@ Il plugin S3 apre i bucket in un pannello: su Amazon S3, o su qualsiasi servizio
 |---|---|
 | *Endpoint* | L'indirizzo del servizio. Un nuovo collegamento parte con quello di Amazon, `s3.amazonaws.com`; funziona anche uno regionale come `s3.eu-west-1.amazonaws.com`. Qualsiasi altro indirizzo, come `minio.lan:9000`, è un servizio a sé |
 | *Chiave di accesso* | Chi sei. Vuota usa le credenziali AWS già configurate (l'ambiente, `~/.aws`, il ruolo di un'istanza); il nome di un profilo di `~/.aws` usa quel profilo; qualsiasi altra cosa è un ID di chiave di accesso, e la sua chiave segreta viene chiesta come una password |
-| *Bucket/dir* | Il bucket, e una directory al suo interno, dove parte il pannello. Vuoto elenca i bucket |
+| *Bucket/cartella* | Il bucket, e una directory al suo interno, dove parte il pannello. Vuoto elenca i bucket |
 | *Cifra con TLS (HTTPS)* | Se spuntata, il servizio viene raggiunto via HTTPS (`s3://`); se non spuntata, via HTTP semplice (`s3+http://`), come spesso accade con un MinIO sulla macchina accanto |
 
 La chiave segreta può essere conservata nel portachiavi del desktop quando viene chiesta; non viene mai scritta altrove.

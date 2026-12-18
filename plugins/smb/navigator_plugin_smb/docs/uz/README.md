@@ -1,4 +1,4 @@
-# SMB (Windows share)
+# SMB (Windows umumiy papkasi)
 
 SMB plagini Windows yoki Samba umumiy papkasining fayllarini panelda ochadi: ularni koʻzdan kechiring, fayllarni
 koʻring va tahrirlang, `F5` bilan ichkariga va tashqariga nusxalang. Unga `smbprotocol` Python paketi kerak, u plagin
@@ -6,7 +6,7 @@ oʻrnatilganda birga keladi.
 
 ## Umumiy papkani ochish
 
-`Yordamchi dasturlar > Ulanish > SMB (Windows share)...` (yoki `Alt+F1`/`Alt+F2` oynasida *Havola* ostidagi *SMB*)
+`Yordamchi dasturlar > Ulanish > SMB (Windows umumiy papkasi)...` (yoki `Alt+F1`/`Alt+F2` oynasida *Havola* ostidagi *SMB*)
 boshqa protokollarniki kabi ulanishlar menejerini ochadi (Yordamning *Ulanishlar* sahifasi). *Umumiy papka/jild*
 satridagi birinchi nom umumiy papka, undan keyingisi esa uning ichidagi katalog: `public/docs`. Boʻsh qoldirilsa,
 panel serverning umumiy papkalarini roʻyxatlaydi.

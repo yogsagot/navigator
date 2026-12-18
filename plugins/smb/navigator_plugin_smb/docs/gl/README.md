@@ -4,7 +4,7 @@ O complemento SMB abre nun panel os ficheiros dun recurso compartido de Windows 
 
 ## Abrir un recurso
 
-`Utilidades > Ligazón > SMB (recurso de Windows)...` (ou *SMB* baixo *Ligazón* na lista de `Alt+F1`/`Alt+F2`) abre un xestor de ligazóns coma o dos outros protocolos (a páxina *Conexións* da Axuda). O primeiro nome da liña *Recurso/dir* é o recurso, e o que vén despois, un directorio dentro del: `public/docs`. Se se deixa baleira, o panel lista os recursos do servidor.
+`Utilidades > Ligazón > SMB (recurso de Windows)...` (ou *SMB* baixo *Ligazón* na lista de `Alt+F1`/`Alt+F2`) abre un xestor de ligazóns coma o dos outros protocolos (a páxina *Conexións* da Axuda). O primeiro nome da liña *Recurso/cartafol* é o recurso, e o que vén despois, un directorio dentro del: `public/docs`. Se se deixa baleira, o panel lista os recursos do servidor.
 
 O contrasinal pídese cando o servidor o quere, e pódese gardar no anel de claves do escritorio. Sen *Usuario*, Navigator conéctase como convidado, ou cun tique de Kerberos que xa teña.
 

@@ -4,7 +4,7 @@ Pluginul SMB deschide într-un panou fișierele unei partajări Windows sau Samb
 
 ## Deschiderea unei partajări
 
-`Utilitare > Legătură > SMB (partajare Windows)...` (sau *SMB* sub *Legătură* în lista `Alt+F1`/`Alt+F2`) deschide un manager de legături ca al celorlalte protocoale (pagina de ajutor *Conexiuni*). Primul nume de pe linia *Partajare/dir* este partajarea, iar ce urmează după el, un director din interiorul ei: `public/docs`. Dacă linia rămâne goală, panoul listează partajările serverului.
+`Utilitare > Legătură > SMB (partajare Windows)...` (sau *SMB* sub *Legătură* în lista `Alt+F1`/`Alt+F2`) deschide un manager de legături ca al celorlalte protocoale (pagina de ajutor *Conexiuni*). Primul nume de pe linia *Partajare/dosar* este partajarea, iar ce urmează după el, un director din interiorul ei: `public/docs`. Dacă linia rămâne goală, panoul listează partajările serverului.
 
 Parola este cerută când serverul o vrea și poate fi păstrată în portcheiul desktopului. Fără *Utilizator*, Navigator se conectează ca vizitator sau cu un tichet Kerberos pe care îl aveți deja.
 

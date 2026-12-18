@@ -10,7 +10,7 @@ Pluginul S3 deschide bucket-uri într-un panou: pe Amazon S3 sau pe orice servic
 |---|---|
 | *Endpoint* | Adresa serviciului. O legătură nouă pornește cu cea a Amazon, `s3.amazonaws.com`; merge și una regională, cum ar fi `s3.eu-west-1.amazonaws.com`. Orice altă adresă, cum ar fi `minio.lan:9000`, este un serviciu aparte |
 | *Cheie de acces* | Cine sunteți. Goală, folosește credențialele AWS deja configurate (mediul, `~/.aws`, rolul unei instanțe); numele unui profil din `~/.aws` folosește acel profil; orice altceva este un ID de cheie de acces, iar cheia sa secretă este cerută ca o parolă |
-| *Bucket/dir* | Bucket-ul și un director din el unde pornește panoul. Gol, listează bucket-urile |
+| *Bucket/dosar* | Bucket-ul și un director din el unde pornește panoul. Gol, listează bucket-urile |
 | *Criptare cu TLS (HTTPS)* | Bifată, serviciul este accesat prin HTTPS (`s3://`); nebifată, prin HTTP simplu (`s3+http://`), cum este adesea un MinIO de pe mașina de alături |
 
 Cheia secretă poate fi păstrată în portcheiul desktopului când este cerută; nu este scrisă niciodată în altă parte.
