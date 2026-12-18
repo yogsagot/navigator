@@ -208,7 +208,10 @@ def test_history_lists_filters_opens_and_deletes(shop, server):  # noqa: F811
         window.filter.value = "404"
 
     run_app(app, [Until(started), fill, lambda a: a.spawn(a.run_command(ShowHistory())),
-                  Until(lambda a: isinstance(active(a), HistoryWindow), timeout=5.0), IDLE, filtered, IDLE,
+                  Until(lambda a: isinstance(active(a), HistoryWindow), timeout=5.0), IDLE, filtered,
+                  # The filter follows the line through an effect, which runs when the loop next drains its
+                  # queue, not when a task ends: wait for the list it leaves.
+                  Until(lambda a: len(active(a).entries.items) == 1, timeout=5.0),
                   lambda a: seen.update(two=list(active(a).entries.items), status=active(a).status.text),
                   lambda a: active(a).entries.focus(), KeyEvent("enter"),
                   Until(lambda a: isinstance(active(a), RequestWindow), timeout=5.0), IDLE,
