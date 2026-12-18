@@ -6,7 +6,7 @@ asennettuna (paketti `mpv`); ilman sitä komennot ovat harmaina ja kertovat sen.
 
 ## Soittaminen
 
-`Työkalut > Laajennukset > Mediasoitin` tai äänitiedoston tai hakemiston hiiren oikean painikkeen valikko (kohdassa
+`Työkalut > Laajennukset > Soittojono` tai äänitiedoston tai hakemiston hiiren oikean painikkeen valikko (kohdassa
 *Laajennukset*):
 
 | Komento | Mitä se tekee |

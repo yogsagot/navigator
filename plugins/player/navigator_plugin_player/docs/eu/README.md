@@ -35,7 +35,7 @@ du. Haren teklak:
 | `Ins` | Panelaren hautapena ilarara gehitu |
 | `Del` | Kurtsorearen azpiko pista ilaratik kendu |
 
-Tekla berberak daude leihoaren *Jogailua* menuan, eta beste tekla batzuei esleitu dakizkieke
+Tekla berberak daude leihoaren *Erreproduzigailua* menuan, eta beste tekla batzuei esleitu dakizkieke
 `Aukerak > Konfigurazioa > Laster-teklak` atalean.
 
 ## Navigator ixten denean

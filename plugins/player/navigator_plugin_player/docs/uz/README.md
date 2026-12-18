@@ -6,7 +6,7 @@ boʻlishi kerak (`mpv` paketi); usiz buyruqlar xira boʻladi va buni aytadi.
 
 ## Ijro etish
 
-`Yordamchi dasturlar > Plaginlar > Pleyer navbati` yoki ovoz faylining yoxud jildning oʻng tugma menyusi
+`Yordamchi dasturlar > Plaginlar > Ijro navbati` yoki ovoz faylining yoxud jildning oʻng tugma menyusi
 (*Plaginlar* ostida):
 
 | Buyruq | Nima qiladi |

@@ -6,7 +6,7 @@ speel ze af, en een klein venster toont de wachtrij. Hij gebruikt [mpv](https://
 
 ## Afspelen
 
-`Hulpmiddelen > Plugins > Afspeelqueue`, of het rechtsklikmenu (onder *Plugins*) van een geluidsbestand of een map:
+`Hulpmiddelen > Plugins > Afspeelwachtrij`, of het rechtsklikmenu (onder *Plugins*) van een geluidsbestand of een map:
 
 | Opdracht | Wat het doet |
 |---|---|

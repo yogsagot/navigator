@@ -6,7 +6,7 @@ príkazy sivé a povedia prečo.
 
 ## Prehrávanie
 
-`Nástroje > Zásuvné moduly > Prehrávač` alebo kontextová ponuka (pod *Zásuvné moduly*) zvukového súboru alebo
+`Nástroje > Zásuvné moduly > Fronta prehrávania` alebo kontextová ponuka (pod *Zásuvné moduly*) zvukového súboru alebo
 adresára:
 
 | Príkaz | Čo robí |

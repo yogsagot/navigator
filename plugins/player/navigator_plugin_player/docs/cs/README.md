@@ -4,7 +4,7 @@ Zásuvný modul player přehrává hudbu na pozadí, zatímco pracujete: vyberte
 
 ## Přehrávání
 
-`Nástroje > Zásuvné moduly > Přehrávač` nebo místní nabídka (pravé tlačítko myši, pod *Zásuvné moduly*) zvukového souboru či adresáře:
+`Nástroje > Zásuvné moduly > Fronta přehrávání` nebo místní nabídka (pravé tlačítko myši, pod *Zásuvné moduly*) zvukového souboru či adresáře:
 
 | Příkaz | Co dělá |
 |---|---|

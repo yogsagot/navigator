@@ -6,7 +6,7 @@ naredbe zasivljene i to navode.
 
 ## Reprodukcija
 
-`Alati > Dodaci > Slušanje glazbe` ili izbornik desnog klika (pod *Dodaci*) na zvučnoj datoteci ili mapi:
+`Alati > Dodaci > Red reprodukcije` ili izbornik desnog klika (pod *Dodaci*) na zvučnoj datoteci ili mapi:
 
 | Naredba | Što radi |
 |---|---|

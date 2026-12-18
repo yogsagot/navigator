@@ -6,7 +6,7 @@ komandos yra pilkos ir pasako kodėl.
 
 ## Grojimas
 
-`Įrankiai > Papildiniai > Grotuvas` arba garso failo ar katalogo kontekstinis meniu (skyriuje *Papildiniai*):
+`Įrankiai > Papildiniai > Grojimo eilė` arba garso failo ar katalogo kontekstinis meniu (skyriuje *Papildiniai*):
 
 | Komanda | Ką daro |
 |---|---|

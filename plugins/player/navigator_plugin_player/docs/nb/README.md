@@ -6,7 +6,7 @@ er kommandoene grået ut og sier det.
 
 ## Avspilling
 
-`Verktøy > Utvidelser > Jukeboks`, eller høyreklikkmenyen (under *Utvidelser*) til en lydfil eller en mappe:
+`Verktøy > Utvidelser > Avspillingskø`, eller høyreklikkmenyen (under *Utvidelser*) til en lydfil eller en mappe:
 
 | Kommando | Hva den gjør |
 |---|---|

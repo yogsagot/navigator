@@ -6,7 +6,7 @@ ukazi sivi in povedo, zakaj.
 
 ## Predvajanje
 
-`Orodja > Vtičniki > Poslušanje glasbe` ali kontekstni meni (pod *Vtičniki*) zvočne datoteke ali mape:
+`Orodja > Vtičniki > Vrsta predvajanja` ali kontekstni meni (pod *Vtičniki*) zvočne datoteke ali mape:
 
 | Ukaz | Kaj naredi |
 |---|---|
