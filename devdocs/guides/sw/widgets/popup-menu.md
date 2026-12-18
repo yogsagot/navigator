@@ -93,7 +93,7 @@ Baada ya kufungwa, `selected` ni faharasa ya kipengee kilichokuwa kimechaguliwa 
 | Enter, herufi iliyowekwa alama | Huchagua; menyu ndogo hufunguka kando ya kipengee chake |
 | Right, Left | Hufungua menyu ndogo iliyochaguliwa; hufunga kisanduku cha juu |
 | Esc | Hufunga kisanduku cha juu; cha mwisho hujibu None |
-| F1 | Msaada: `help_topic` ya kipengee kilichochaguliwa |
+| F1 | Usaidizi: `help_topic` ya kipengee kilichochaguliwa |
 
 Kubofya huchagua kile kitufe kinachoachiliwa juu yake; kubonyeza nje ya kila kisanduku hufunga menyu ibukizi.
 

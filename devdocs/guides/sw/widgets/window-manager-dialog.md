@@ -67,7 +67,7 @@ Ni [Dialog](dialog.md) ya 70 kwa 14, kila mstatili ukiwa wa asili. Close huwa ki
 | Alt+L | Hufunga dirisha hilo |
 | 1 .. 9 | Hujibu kwa dirisha la nambari hiyo |
 | Esc | Hughairi |
-| Alt+H | Msaada: amri ya `Help` ya programu |
+| Alt+H | Usaidizi: amri ya `Help` ya programu |
 
 ## Tazama pia
 

@@ -29,7 +29,7 @@ Kipengele kilichokuwa sehemu ya Navigator kabla hakijawa mojawapo ya
 
 Waandishi wa Navigator huandika programu-jalizi hizi pia, lakini si sehemu ya vifurushi vya Navigator: sakinisha moja
 kutoka [katalogi](#katalogi) au kwa `nav plugin install ID`. Ikishasakinishwa, mwongozo wake huorodheshwa chini ya
-*Programu-jalizi* mwishoni mwa yaliyomo ya Msaada.
+*Programu-jalizi* mwishoni mwa yaliyomo ya Usaidizi.
 
 | Programu-jalizi | Kile inachoongeza |
 |---|---|

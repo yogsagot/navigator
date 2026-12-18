@@ -6,7 +6,7 @@ Wtyczka FTP otwiera w panelu pliki serwera FTP lub FTPS: możesz je przeglądać
 
 `Narzędzia > Połączenie > FTP...` (lub *FTP* w sekcji *Połączenie* listy `Alt+F1`/`Alt+F2`) otwiera menedżer połączeń taki jak dla innych protokołów (strona pomocy *Połączenia*), z jednym dodatkowym wierszem:
 
-- *Szyfruj TLS (FTPS)*: gdy jest zaznaczone, sesja i dane idą przez TLS (`ftps://`); gdy nie jest, przez zwykłe FTP (`ftp://`). W nowym połączeniu pole jest niezaznaczone.
+- *Szyfruj przez TLS (FTPS)*: gdy jest zaznaczone, sesja i dane idą przez TLS (`ftps://`); gdy nie jest, przez zwykłe FTP (`ftp://`). W nowym połączeniu pole jest niezaznaczone.
 
 Puste pole *Login* oznacza logowanie jako użytkownik anonimowy. O hasło program pyta, gdy serwer go wymaga; można je przechować w pęku kluczy pulpitu.
 

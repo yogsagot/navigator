@@ -60,7 +60,7 @@ Chaguo:
 
 ## Toa faili
 
-![Kisanduku cha Toa faili: mahali pa kutoa, Toa pamoja na njia ikiwa imeteuliwa, Jaribu tu, na vitufe vya Sawa, Ghairi, Mti na Msaada](shots/extract.svg)
+![Kisanduku cha Toa faili: mahali pa kutoa, Toa pamoja na njia ikiwa imeteuliwa, Jaribu tu, na vitufe vya Sawa, Ghairi, Mti na Usaidizi](shots/extract.svg)
 
 `Shift+F2` kwenye jalada, au *Faili > Jalada > Toa jalada*, hulifungua kwenye folda unayoitaja. Ndani ya jalada,
 *Toa kwenda* hufungua uteuzi.
