@@ -52,8 +52,24 @@ exist.
 pipx install navigator-fm
 ```
 
+`uv tool install navigator-fm` does the same with uv.
+
 Three optional extras add more: `navigator-fm[sftp]` (SSH connections), `navigator-fm[keyring]` (passwords in the
 desktop keyring) and `navigator-fm[images]` (every kind of picture in the viewer).
+
+### One file
+
+`nav.pyz` is Navigator with everything it needs in one file, for any Python 3.12 or later, and nothing to install.
+Download it from the [latest release](https://github.com/yogsagot/navigator/releases/latest):
+
+```sh
+curl -fLo ~/.local/bin/nav https://github.com/yogsagot/navigator/releases/latest/download/nav.pyz
+chmod +x ~/.local/bin/nav
+```
+
+The first start unpacks it into `~/.shiv/` (or `$SHIV_ROOT`), about 110 MB, and later ones start from there. A newer
+file unpacks beside the old one, so delete the older `nav_*` directories there (named after the file) after updating.
+If the system's `python3` is older than 3.12, run it with a newer one: `python3.12 ~/.local/bin/nav`.
 
 Navigator's own plugins -- FTP, SMB, S3 and rclone drives, containers, git, encryption, projects, the process list,
 services and more -- are not in any of these packages. Install one with `nav plugin install ID` or from *Options >

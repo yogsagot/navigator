@@ -26,7 +26,7 @@ markdown-it-py>=3.0
 # and later keep that module beside a Rust `get_display', so pyproject.toml
 # takes any release; this file holds the development venv at 0.4.2, the last
 # without a compiled half, because that is the one the .deb and .rpm ship
-# (packaging/linux/constraints.txt) -- CI runs the right-to-left tests on the
+# (packaging/constraints.txt) -- CI runs the right-to-left tests on the
 # newest as well.  It brings `six`.
 python-bidi>=0.4.2,<0.5
 arabic-reshaper>=3.0

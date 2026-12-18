@@ -41,7 +41,7 @@ things about it were decided rather than fallen into:
 - **The files repeat the directory's name** rather than being `component.py`. Everything navml prints is a bare
   filename — `__navml_source__`, the `# button.nml:12` source map, `--check`'s `button_nml.py: stale from line 14`,
   `MarkupError`'s `button.nml:12:` — and a generic name would make every one of those ambiguous across components.
-  `packaging/linux/build.sh` relies on it too: it finds a component's three other files by stripping `_nml.py`.
+  `packaging/stage.sh` relies on it too: it finds a component's three other files by stripping `_nml.py`.
 - **Every component gets one, including the ones written in Python alone.** `spacer/` holds a single `spacer.py`.
   The directory is what a component *is*, so gaining a markup half adds files instead of moving them — which is what
   keeps `spacer.py`'s own claim (*adding a `spacer.nml` later would not change one line of this file*) literally true.
@@ -291,7 +291,7 @@ it merges with the exact keys beside it rather than replacing them. Naming the p
 to do, and a component being a directory is what ended it: markup and stubs now live one package deeper than the
 library that holds them and these keys do not inherit, so the honest spelling would be one line per component and a
 silent hole — working from a checkout, absent from a wheel — the first time somebody forgot one.
-`packaging/linux/build.sh` still asserts all three extensions are staged, with the severities kept apart: a missing
+`packaging/stage.sh` still asserts all three extensions are staged, with the severities kept apart: a missing
 `*_nml.py` or `*.pyi` is a broken install, a missing `*.nml` is a stripped one. That is now belt and braces rather than
 the only defence — and its smoke import had to grow teeth for the same reason, because `import navml.widgets` imports
 no component at all and would pass with every component directory missing.

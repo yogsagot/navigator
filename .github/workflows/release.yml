@@ -184,6 +184,16 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/signing.key"' EXIT
           NFPM_SIGNING_KEY_FILE="$RUNNER_TEMP/signing.key" ./packaging/linux/build.sh
 
+      # nav.pyz: the same staged tree in one file for any Python 3.12+, built
+      # from the same wheel.  Into build/pyz/, not build/pkg/, which the
+      # repository job reads as the apt and dnf pool.  shiv is pinned so the
+      # file stays reproducible from the wheel.
+      - name: Build nav.pyz
+        run: |
+          set -eu
+          pip install shiv==1.0.8
+          ./packaging/pyz/build.sh build/pyz
+
       - uses: actions/upload-artifact@v7
         with:
           name: packages
@@ -194,6 +204,7 @@ jobs:
           files: |
             build/pkg/*.deb
             build/pkg/*.rpm
+            build/pyz/nav.pyz
             dist/*.whl
             dist/*.tar.gz
 

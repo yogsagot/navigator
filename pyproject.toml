@@ -67,7 +67,7 @@ classifiers = [
 # text (`navkit.bidi`, which runs python-bidi's pure-Python `bidi.algorithm',
 # kept beside the Rust one in 0.5 and later, so any release from 0.4.2 serves
 # and a distribution's own copy is taken -- the .deb's is held at 0.4.2, see
-# packaging/linux/constraints.txt); PyYAML reads YAML for F3's structured
+# packaging/constraints.txt); PyYAML reads YAML for F3's structured
 # view.  All are pure Python, or have a compiled half Navigator never needs
 # (python-bidi 0.5+'s Rust, PyYAML's libyaml speed-up).  Everything else is stdlib.  Test
 # tooling lives in requirements-dev.txt and in the `dev` extra below, which
@@ -147,7 +147,7 @@ version = { attr = "navigator.__version__" }
 # stub live one package deeper than the library that holds them, and these
 # keys do not inherit.  Naming them would be one line per component and a
 # silent hole -- working from a checkout, absent from a wheel -- the first
-# time somebody forgot one.  packaging/linux/build.sh still asserts the files
+# time somebody forgot one.  packaging/stage.sh still asserts the files
 # arrived, but that is now belt and braces rather than the only defence.
 "*" = ["*.nml", "*.pyi"]
 

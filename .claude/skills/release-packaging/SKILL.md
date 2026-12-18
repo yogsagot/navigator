@@ -66,14 +66,36 @@ check them (`desktop-file-validate`, `appstreamcli validate`, `groff -ww`, each 
 there yet: Name/Comment translations, `<releases>` and `<screenshots>` (a PNG at a public address) in the metainfo.
 
 **Build the wheel with `python -m build`, not `pip wheel .`**: the latter builds in-tree and takes whatever a
-previous build left in `build/lib`, removed help pages included, which `build.sh`'s count then rejects.
+previous build left in `build/lib`, removed help pages included, which `stage.sh`'s count then rejects.
+
+**`nav.pyz`** (`packaging/pyz/build.sh [OUT]`, default `build/pyz/`; needs shiv in `PYTHON` and a wheel in `dist/`)
+is the same staged tree as one file for any Python 3.12+, attached to each GitHub release by `release.yml` (shiv pinned
+there, 1.0.8, since `--reproducible` makes one wheel give one byte-identical file -- checked). It is a shiv archive,
+not a plain zipapp: shiv unpacks it on first run into `~/.shiv/<file name>_<hash>/` (`$SHIV_ROOT`), about 110 MB,
+because Navigator reads assets as files (`Path(str(files(...)))` in `scheme.py` and `keybindings.py`) and runs its
+root helper from `_ROOT`. Verified 2026-12-18 rather than assumed:
+- `sys.path[0]` is the archive, never the current directory: a decoy `pyte.py` there is ignored without `-P`;
+- shiv puts its `site-packages` before the system's and the user's, so nothing installed elsewhere shadows a
+  dependency;
+- it sets no environment variable (`--extend-pythonpath` stays off), so the console's children see neither
+  `PYTHONPATH` nor `SHIV_*` (checked on a pty with `env`, as the `.deb`'s launcher fix was);
+- `restart_process` re-runs `orig_argv`, which is the archive again.
+
+`packaging/pyz/preamble.py` (shiv runs it after unpacking, before Navigator is imported) refuses a Python older than
+3.12 with a message naming the archive (its `archive` global; `sys.argv[0]` there is the preamble's own path), since
+the shebang is `/usr/bin/env python3`. Old unpacked copies are **not** cleaned up automatically: deleting one under a
+`nav` still running from it would break its later lazy imports; the Install page tells users to delete them.
+`build.sh` smoke-tests the result from another directory with a private `SHIV_ROOT` (`--version` must name that
+cache, `--list-themes` must list `default`).
 
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in
 `build/pkg/` (gitignored). Three things about it are load-bearing:
 
 - **The tree is staged by `pip install --target`, not by copying directories**, so the files that reach the package
-  are exactly the ones the wheel declares -- `navigator/styles/*.nss` included. `build.sh` then asserts the stylesheet
+  are exactly the ones the wheel declares -- `navigator/styles/*.nss` included. That staging and its checks are
+  **`packaging/stage.sh DIR WHEEL`**, shared with `nav.pyz` (below), which `build.sh` runs into
+  `/usr/lib/navigator-fm`'s place; it asserts the stylesheet
   and every theme the checkout has (counted there, not a fixed number) are present, because losing them yields an
   application that starts and *then* fails to theme. The same for **Help**: every `docs/**/*.md` and `*.ans`
   the checkout has must be under `navigator/docs/` (setup.py's `package_dir`), and no SVG -- without the pages F1
@@ -87,7 +109,7 @@ previous build left in `build/lib`, removed help pages included, which `build.sh
   in a platform wheel since 0.9 and falls back to its own Python without it (`HAS_C_EXTENSION`). PyYAML's libyaml loader (`yaml/_yaml*.so`) goes the same way, `yaml` falling back to its
   pure-Python reader. python-bidi is held
   below 0.5 for the same reason (0.5+ is Rust, and its `__init__` imports the compiled half, so the `.so` cannot just
-  be deleted) -- by `packaging/linux/constraints.txt`, which `build.sh` passes to pip as `--constraint`, not by
+  be deleted) -- by `packaging/constraints.txt`, which `packaging/stage.sh` passes to pip as `--constraint`, not by
   `pyproject.toml`, which takes any release so distributions can use their own (`navkit-bidi`); it and arabic-reshaper are vendored like the rest, `six` with them,
   so distributions' `python3-bidi` (Ubuntu 24.04: 0.4.2) is never a dependency.
 - **`/usr/bin/nav` runs `python3 -sP`, and the `-P` is not hygiene.** A file manager is launched inside arbitrary

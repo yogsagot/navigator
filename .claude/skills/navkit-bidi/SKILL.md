@@ -27,7 +27,7 @@ language reads its screen right to left). It is the second standing exception be
   `get_display` to Rust but **kept `bidi.algorithm`** (checked 2026-12-18 on 0.6.12: the steps navkit imports are
   unchanged but for variables initialised before use; `tests/test_bidi*.py` and the Hebrew pty test pass on it), so
   `pyproject.toml` takes `>=0.4.2` and a distribution's own copy serves. `requirements.txt` and the `.deb`/`.rpm`
-  (`packaging/linux/constraints.txt`) hold 0.4.2: 0.5+'s `__init__` imports the compiled wrapper, which would end
+  (`packaging/constraints.txt`) hold 0.4.2: 0.5+'s `__init__` imports the compiled wrapper, which would end
   `arch: all`. CI runs the right-to-left tests on the newest too. Should a release ever drop `bidi.algorithm`, vendor
   0.4.2's (LGPL-3) into navkit rather than pin again.
 - **0.4 predates Unicode 6.3's isolates and knows no class `""`**: an LRI/RLI/FSI/PDI, an unassigned code point or a

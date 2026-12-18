@@ -91,7 +91,7 @@ and `from navml.widgets.dialog.button import Button` is the same line for all th
 ## A component is a directory; components come in groups
 
 - The files live in `navml/widgets/dialog/button/` beside an `__init__.py` re-exporting the class (and any event it
-  declares). **Files repeat the directory's name** (`packaging/linux/build.sh` finds siblings by stripping `_nml.py`).
+  declares). **Files repeat the directory's name** (`packaging/stage.sh` finds siblings by stripping `_nml.py`).
   **Every component gets a directory**, Python-only ones too. The flat shape stays legal (`tests/test_nml_build.py`'s
   `package` fixture is flat on purpose).
 - Groups: layouts under `navml/widgets/layout/`, the *Dialogs* components under `navml/widgets/dialog/`, menus under
