@@ -6,7 +6,7 @@ skenira kodo QR.
 
 ## Souporaba
 
-Izberite datoteke (in mape) ter izberite `Orodja > Vtičniki > Souporaba v omrežju...` ali *Deli v omrežju...* v
+Izberite datoteke (in mape) ter izberite `Orodja > Vtičniki > Spletna souporaba...` ali *Deli v omrežju...* v
 kontekstnem meniju (pod *Vtičniki*). Odpre se okno, v katerem so:
 
 - koda QR: skenirajte jo s kamero telefona, da se stran odpre;

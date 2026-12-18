@@ -5,7 +5,7 @@ Navigator udostępnia pliki na tymczasowej stronie internetowej, a drugie urząd
 
 ## Udostępnianie
 
-Zaznacz pliki (i katalogi) i wybierz `Narzędzia > Wtyczki > Udostępnij w sieci...` albo *Udostępnij w sieci...* w menu
+Zaznacz pliki (i katalogi) i wybierz `Narzędzia > Wtyczki > Udostępnianie w sieci...` albo *Udostępnij w sieci...* w menu
 prawego przycisku myszy (pod *Wtyczki*). Otworzy się okno, w którym są:
 
 - kod QR: zeskanuj go aparatem telefonu, aby otworzyć stronę;
