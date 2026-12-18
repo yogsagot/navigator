@@ -12,8 +12,8 @@ si ai i protokolleve të tjera (faqja *Lidhjet* e Ndihmës), me këto rreshta:
 
 | Rreshti | Çfarë është |
 |---|---|
-| *Endpoint* | Adresa e shërbimit. Një lidhje e re fillon me atë të Amazon-it, `s3.amazonaws.com`; funksionon edhe një rajonale si `s3.eu-west-1.amazonaws.com`. Çdo adresë tjetër, si `minio.lan:9000`, është një shërbim më vete |
-| *Access key* | Kush jeni. Bosh përdor kredencialet AWS të konfiguruara tashmë (mjedisin, `~/.aws`, rolin e një instance); emri i një profili të `~/.aws` përdor atë profil; çdo gjë tjetër është një ID e çelësit të qasjes, dhe çelësi i tij sekret kërkohet si fjalëkalim |
+| *Pika fundore* | Adresa e shërbimit. Një lidhje e re fillon me atë të Amazon-it, `s3.amazonaws.com`; funksionon edhe një rajonale si `s3.eu-west-1.amazonaws.com`. Çdo adresë tjetër, si `minio.lan:9000`, është një shërbim më vete |
+| *Çelësi i qasjes* | Kush jeni. Bosh përdor kredencialet AWS të konfiguruara tashmë (mjedisin, `~/.aws`, rolin e një instance); emri i një profili të `~/.aws` përdor atë profil; çdo gjë tjetër është një ID e çelësit të qasjes, dhe çelësi i tij sekret kërkohet si fjalëkalim |
 | *Bucket/dosja* | Bucket-i dhe një dosje brenda tij, ku fillon paneli. Bosh liston bucket-et |
 | *Enkripto me TLS (HTTPS)* | Kur është shënuar, shërbimi arrihet përmes HTTPS (`s3://`); kur nuk është, përmes HTTP të thjeshtë (`s3+http://`), siç është shpesh një MinIO në makinën ngjitur |
 
@@ -32,5 +32,5 @@ emrit. Brenda një bucket-i, dosjet janë parashtesat e objekteve deri te një `
 
 ## Kur dështon
 
-Një endpoint që nuk mund të arrihet e mbyll lidhjen, dhe paneli kthehet në disk. Një çelës sekret i gabuar kërkohet
+Një pikë fundore që nuk mund të arrihet e mbyll lidhjen, dhe paneli kthehet në disk. Një çelës sekret i gabuar kërkohet
 përsëri. Pa asnjë kredencial, Navigator thotë të jepni një çelës qasjeje ose ta konfiguroni një në `~/.aws`.

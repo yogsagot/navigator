@@ -12,8 +12,8 @@ kidhibiti cha viungo kama cha itifaki nyingine (ukurasa wa *Miunganisho* wa Usai
 
 | Mstari | Ni nini |
 |---|---|
-| *Endpoint* | Anwani ya huduma. Kiungo kipya huanza na ya Amazon, `s3.amazonaws.com`; ya kikanda kama `s3.eu-west-1.amazonaws.com` hufanya kazi pia. Anwani nyingine yoyote, kama `minio.lan:9000`, ni huduma yake yenyewe |
-| *Ufikiaji (access key)* | Wewe ni nani. Tupu hutumia vitambulisho vya AWS vilivyokwisha kuwekwa (mazingira, `~/.aws`, jukumu la instance); jina la wasifu wa `~/.aws` hutumia wasifu huo; kitu kingine chochote ni kitambulisho cha ufunguo wa ufikiaji (access key ID), na ufunguo wake wa siri huulizwa kama nenosiri |
+| *Kituo* | Anwani ya huduma. Kiungo kipya huanza na ya Amazon, `s3.amazonaws.com`; ya kikanda kama `s3.eu-west-1.amazonaws.com` hufanya kazi pia. Anwani nyingine yoyote, kama `minio.lan:9000`, ni huduma yake yenyewe |
+| *Ufunguo wa ufikiaji* | Wewe ni nani. Tupu hutumia vitambulisho vya AWS vilivyokwisha kuwekwa (mazingira, `~/.aws`, jukumu la instance); jina la wasifu wa `~/.aws` hutumia wasifu huo; kitu kingine chochote ni kitambulisho cha ufunguo wa ufikiaji (access key ID), na ufunguo wake wa siri huulizwa kama nenosiri |
 | *Bucket/folda* | Bucket, na folda ndani yake, mahali paneli inapoanzia. Tupu huorodhesha bucket |
 | *Simba fiche kwa TLS (HTTPS)* | Kikiwa kimewekwa alama, huduma hufikiwa kupitia HTTPS (`s3://`); kisipowekwa alama, kupitia HTTP ya kawaida (`s3+http://`), kama MinIO kwenye mashine iliyo jirani mara nyingi ilivyo |
 
@@ -32,5 +32,5 @@ Ndani ya bucket, folda ni viambishi awali (prefix) vya vitu hadi `/`.
 
 ## Inaposhindwa
 
-Endpoint isiyoweza kufikiwa hufunga muunganisho, na paneli hurudi kwenye diski. Ufunguo wa siri usio sahihi huulizwa
+Kituo kisichoweza kufikiwa hufunga muunganisho, na paneli hurudi kwenye diski. Ufunguo wa siri usio sahihi huulizwa
 tena. Bila vitambulisho vyovyote, Navigator husema utoe ufunguo wa ufikiaji au uweke mmoja katika `~/.aws`.

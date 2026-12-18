@@ -8,9 +8,9 @@ S3 osagarriak bucketak panel batean irekitzen ditu: Amazon S3-n, edo haren proto
 
 | Lerroa | Zer den |
 |---|---|
-| *Endpoint* | Zerbitzuaren helbidea. Esteka berri bat Amazonenarekin hasten da, `s3.amazonaws.com`; eskualde batekoak ere balio du, adibidez `s3.eu-west-1.amazonaws.com`. Beste edozein helbide, adibidez `minio.lan:9000`, zerbitzu bereizi bat da |
+| *Amaiera-puntua* | Zerbitzuaren helbidea. Esteka berri bat Amazonenarekin hasten da, `s3.amazonaws.com`; eskualde batekoak ere balio du, adibidez `s3.eu-west-1.amazonaws.com`. Beste edozein helbide, adibidez `minio.lan:9000`, zerbitzu bereizi bat da |
 | *Sarbide-gakoa* | Nor zaren. Hutsik, dagoeneko konfiguratuta dauden AWS kredentzialak erabiltzen ditu (ingurunea, `~/.aws`, instantzia baten rola); `~/.aws` profil baten izenak profil hori erabiltzen du; beste edozer sarbide-gakoaren IDa da, eta haren gako sekretua pasahitz gisa galdetzen da |
-| *Bucket/dir* | Panela hasten den bucketa, eta haren barruko karpeta bat. Hutsik, bucketak zerrendatzen ditu |
+| *Bucket/karpeta* | Panela hasten den bucketa, eta haren barruko karpeta bat. Hutsik, bucketak zerrendatzen ditu |
 | *Zifratu TLS bidez (HTTPS)* | Markatuta, zerbitzura HTTPS bidez iristen da (`s3://`); markatu gabe, HTTP arruntaren bidez (`s3+http://`), ondoko makinako MinIO batekin askotan gertatzen den bezala |
 
 Gako sekretua mahaigainaren gako-sortan gorde daiteke galdetzen denean; ez da inoiz beste inon idazten.
@@ -27,4 +27,4 @@ Erroak kontuaren bucketak zerrendatzen ditu. Haiek zerrendatzeko baimenik ez due
 
 ## Huts egiten duenean
 
-Iritsi ezin den endpoint batek konexioa ixten du, eta panela diskora itzultzen da. Gako sekretu okerra berriro galdetzen da. Kredentzialik batere ez badago, Navigator-ek sarbide-gako bat emateko edo `~/.aws`-n bat konfiguratzeko esaten du.
+Iritsi ezin den amaiera-puntu batek konexioa ixten du, eta panela diskora itzultzen da. Gako sekretu okerra berriro galdetzen da. Kredentzialik batere ez badago, Navigator-ek sarbide-gako bat emateko edo `~/.aws`-n bat konfiguratzeko esaten du.

@@ -14,7 +14,7 @@ wekî yê protokolên din vedike (rûpela *Girêdan* a Alîkariyê), bi van rêz
 |---|---|
 | *Xala dawî* | Navnîşana xizmetê. Girêdaneke nû bi ya Amazonê, `s3.amazonaws.com`, dest pê dike; navnîşaneke herêmî wekî `s3.eu-west-1.amazonaws.com` jî dixebite. Her navnîşaneke din, wekî `minio.lan:9000`, xizmeteke serbixwe ye |
 | *Kilîta gihîştinê* | Tu kî yî. Vala, nasnameyên AWS ên ku berê hatine sazkirin bi kar tîne (jîngeh, `~/.aws`, rola mînakekê); navê profîleke `~/.aws` wê profîlê bi kar tîne; her tiştê din ID ya kilîta gihîştinê ye, û kilîta wê ya veşartî wekî şîfreyê tê pirsîn |
-| *Setil/dir* | Setil, û peldankek di hundirê wê de, ku panel lê dest pê dike. Vala, setilan lîste dike |
+| *Setil/peldank* | Setil, û peldankek di hundirê wê de, ku panel lê dest pê dike. Vala, setilan lîste dike |
 | *Bi TLS şîfre bike (HTTPS)* | Dema nîşankirî be, xizmet bi HTTPS tê gihîştin (`s3://`); dema nenîşankirî be, bi HTTP ya sade (`s3+http://`), wekî ku MinIO li ser makîneya cîran gelek caran e |
 
 Dema kilîta veşartî tê pirsîn, dikare di kilîtdanka sermaseyê de were hilanîn; ew li tu cihekî din nayê nivîsandin.

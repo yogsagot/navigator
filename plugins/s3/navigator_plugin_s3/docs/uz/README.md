@@ -12,8 +12,8 @@ protokollarniki kabi ulanishlar menejerini ochadi (Yordamning *Ulanishlar* sahif
 
 | Satr | Bu nima |
 |---|---|
-| *Endpoint* | Xizmatning manzili. Yangi ulanish Amazonning manzili, `s3.amazonaws.com` bilan boshlanadi; `s3.eu-west-1.amazonaws.com` kabi mintaqaviy manzil ham ishlaydi. `minio.lan:9000` kabi boshqa har qanday manzil alohida xizmatdir |
-| *Access key* | Siz kimsiz. Boʻsh boʻlsa, allaqachon sozlangan AWS hisob maʼlumotlari ishlatiladi (muhit, `~/.aws`, instansiya roli); `~/.aws` profilining nomi oʻsha profilni ishlatadi; boshqa har qanday qiymat access key ID boʻlib, uning maxfiy kaliti parol sifatida soʻraladi |
+| *Yakuniy nuqta* | Xizmatning manzili. Yangi ulanish Amazonning manzili, `s3.amazonaws.com` bilan boshlanadi; `s3.eu-west-1.amazonaws.com` kabi mintaqaviy manzil ham ishlaydi. `minio.lan:9000` kabi boshqa har qanday manzil alohida xizmatdir |
+| *Kirish kaliti* | Siz kimsiz. Boʻsh boʻlsa, allaqachon sozlangan AWS hisob maʼlumotlari ishlatiladi (muhit, `~/.aws`, instansiya roli); `~/.aws` profilining nomi oʻsha profilni ishlatadi; boshqa har qanday qiymat kirish kalitining ID si boʻlib, uning maxfiy kaliti parol sifatida soʻraladi |
 | *Bucket/jild* | Panel boshlanadigan bucket va uning ichidagi jild. Boʻsh boʻlsa, bucketlar roʻyxati chiqadi |
 | *TLS bilan shifrlash (HTTPS)* | Belgilangan boʻlsa, xizmatga HTTPS orqali ulaniladi (`s3://`); belgilanmagan boʻlsa, oddiy HTTP orqali (`s3+http://`), qoʻshni mashinadagi MinIO koʻpincha shunday boʻladi |
 
@@ -32,5 +32,5 @@ ocha oladi. Bucket ichida jildlar -- obyektlarning `/` gacha boʻlgan prefikslar
 
 ## Ishlamay qolganda
 
-Yetib boʻlmaydigan endpoint ulanishni yopadi va panel diskka qaytadi. Notoʻgʻri maxfiy kalit qayta soʻraladi. Hisob
-maʼlumotlari umuman boʻlmasa, Navigator access key berishni yoki uni `~/.aws` da sozlashni aytadi.
+Yetib boʻlmaydigan yakuniy nuqta ulanishni yopadi va panel diskka qaytadi. Notoʻgʻri maxfiy kalit qayta soʻraladi. Hisob
+maʼlumotlari umuman boʻlmasa, Navigator kirish kalitini berishni yoki uni `~/.aws` da sozlashni aytadi.

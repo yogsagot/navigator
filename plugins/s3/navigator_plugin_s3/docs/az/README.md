@@ -11,8 +11,8 @@ protokollarınkı kimi bağlantı meneceri açır (Köməkdə *Bağlantılar* s�
 
 | Sətir | Nədir |
 |---|---|
-| *Endpoint* | Xidmətin ünvanı. Yeni bağlantı Amazon-un ünvanı ilə, `s3.amazonaws.com` ilə başlayır; `s3.eu-west-1.amazonaws.com` kimi regional ünvan da işləyir. İstənilən başqa ünvan, məsələn `minio.lan:9000`, ayrıca xidmətdir |
-| *Access key* | Kim olduğunuz. Boş olanda artıq qurulmuş AWS etimadnamələri istifadə olunur (mühit, `~/.aws`, instansiyanın rolu); `~/.aws` profilinin adı həmin profili istifadə edir; qalan hər şey access key ID-dir və onun gizli açarı parol kimi soruşulur |
+| *Son nöqtə* | Xidmətin ünvanı. Yeni bağlantı Amazon-un ünvanı ilə, `s3.amazonaws.com` ilə başlayır; `s3.eu-west-1.amazonaws.com` kimi regional ünvan da işləyir. İstənilən başqa ünvan, məsələn `minio.lan:9000`, ayrıca xidmətdir |
+| *Giriş açarı* | Kim olduğunuz. Boş olanda artıq qurulmuş AWS etimadnamələri istifadə olunur (mühit, `~/.aws`, instansiyanın rolu); `~/.aws` profilinin adı həmin profili istifadə edir; qalan hər şey giriş açarının ID-sidir və onun gizli açarı parol kimi soruşulur |
 | *Bucket/qovluq* | Panelin başladığı bucket və onun içindəki qovluq. Boş olanda bucket-lər siyahılanır |
 | *TLS ilə şifrələ (HTTPS)* | İşarələnibsə, xidmətə HTTPS üzərindən (`s3://`) qoşulur; işarələnməyibsə, adi HTTP üzərindən (`s3+http://`), qonşu maşındakı MinIO çox vaxt belə olur |
 
@@ -31,5 +31,5 @@ Bucket-in içində qovluqlar obyektlərin `/` işarəsinə qədər olan prefiksl
 
 ## Uğursuz olanda
 
-Əlçatmaz endpoint bağlantını bağlayır və panel diskə qayıdır. Səhv gizli açar yenidən soruşulur. Heç bir etimadnamə
-olmadıqda Navigator access key verməyi və ya onu `~/.aws`-də qurmağı deyir.
+Əlçatmaz son nöqtə bağlantını bağlayır və panel diskə qayıdır. Səhv gizli açar yenidən soruşulur. Heç bir etimadnamə
+olmadıqda Navigator giriş açarı verməyi və ya onu `~/.aws`-də qurmağı deyir.

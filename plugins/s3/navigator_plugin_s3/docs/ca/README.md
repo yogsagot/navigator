@@ -12,9 +12,9 @@ d'enllaços com el dels altres protocols (la pàgina *Connexions* de l'Ajuda), a
 
 | Línia | Què és |
 |---|---|
-| *Endpoint* | L'adreça del servei. Un enllaç nou comença amb la d'Amazon, `s3.amazonaws.com`; una de regional com `s3.eu-west-1.amazonaws.com` també funciona. Qualsevol altra adreça, com `minio.lan:9000`, és un servei a part |
-| *Access key* | Qui sou. Buit, fa servir les credencials d'AWS ja configurades (l'entorn, `~/.aws`, el rol d'una instància); el nom d'un perfil de `~/.aws` fa servir aquest perfil; qualsevol altra cosa és un identificador de clau d'accés (access key ID), i la seva clau secreta es demana com una contrasenya |
-| *Bucket/dir* | El bucket, i un directori a dins, on comença el plafó. Buit, llista els buckets |
+| *Punt d'accés* | L'adreça del servei. Un enllaç nou comença amb la d'Amazon, `s3.amazonaws.com`; una de regional com `s3.eu-west-1.amazonaws.com` també funciona. Qualsevol altra adreça, com `minio.lan:9000`, és un servei a part |
+| *Clau d'accés* | Qui sou. Buit, fa servir les credencials d'AWS ja configurades (l'entorn, `~/.aws`, el rol d'una instància); el nom d'un perfil de `~/.aws` fa servir aquest perfil; qualsevol altra cosa és un identificador de clau d'accés (access key ID), i la seva clau secreta es demana com una contrasenya |
+| *Bucket/carpeta* | El bucket, i un directori a dins, on comença el plafó. Buit, llista els buckets |
 | *Xifra amb TLS (HTTPS)* | Marcada, s'arriba al servei per HTTPS (`s3://`); desmarcada, per HTTP sense xifrar (`s3+http://`), com sovint passa amb un MinIO a la màquina del costat |
 
 La clau secreta es pot desar a l'anell de claus de l'escriptori quan es demana; no s'escriu enlloc més.
@@ -32,5 +32,5 @@ bucket, els directoris són els prefixos dels objectes fins a una `/`.
 
 ## Quan falla
 
-Un endpoint que no es pot assolir tanca la connexió, i el plafó torna al disc. Una clau secreta incorrecta es torna a
+Un punt d'accés que no es pot assolir tanca la connexió, i el plafó torna al disc. Una clau secreta incorrecta es torna a
 demanar. Sense cap credencial, Navigator diu que doneu una clau d'accés o que en configureu una a `~/.aws`.

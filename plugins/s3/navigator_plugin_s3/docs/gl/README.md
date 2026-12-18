@@ -8,9 +8,9 @@ O complemento S3 abre buckets nun panel: en Amazon S3, ou en calquera servizo qu
 
 | Liña | Que é |
 |---|---|
-| *Endpoint* | O enderezo do servizo. Unha ligazón nova comeza co de Amazon, `s3.amazonaws.com`; tamén vale un rexional como `s3.eu-west-1.amazonaws.com`. Calquera outro enderezo, como `minio.lan:9000`, é un servizo propio |
-| *Access key* | Quen é vostede. Baleira usa as credenciais de AWS xa configuradas (o ambiente, `~/.aws`, o rol dunha instancia); o nome dun perfil de `~/.aws` usa ese perfil; calquera outra cousa é un ID de clave de acceso, e a súa clave secreta pídese como un contrasinal |
-| *Bucket/dir* | O bucket, e un directorio dentro del, onde comeza o panel. Baleiro lista os buckets |
+| *Punto de acceso* | O enderezo do servizo. Unha ligazón nova comeza co de Amazon, `s3.amazonaws.com`; tamén vale un rexional como `s3.eu-west-1.amazonaws.com`. Calquera outro enderezo, como `minio.lan:9000`, é un servizo propio |
+| *Clave de acceso* | Quen é vostede. Baleira usa as credenciais de AWS xa configuradas (o ambiente, `~/.aws`, o rol dunha instancia); o nome dun perfil de `~/.aws` usa ese perfil; calquera outra cousa é un ID de clave de acceso, e a súa clave secreta pídese como un contrasinal |
+| *Bucket/cartafol* | O bucket, e un directorio dentro del, onde comeza o panel. Baleiro lista os buckets |
 | *Cifrar con TLS (HTTPS)* | Marcada, chégase ao servizo por HTTPS (`s3://`); desmarcada, por HTTP simple (`s3+http://`), como adoita ser un MinIO na máquina do lado |
 
 A clave secreta pódese gardar no anel de claves do escritorio cando se pide; nunca se escribe en ningún outro sitio.
@@ -27,4 +27,4 @@ A raíz lista os buckets da conta. Unha clave que non pode listalos aínda pode 
 
 ## Cando falla
 
-Un endpoint que non se pode alcanzar pecha a conexión, e o panel volve ao disco. Unha clave secreta incorrecta pídese de novo. Sen ningunha credencial, Navigator indica que se dea unha clave de acceso ou que se configure unha en `~/.aws`.
+Un punto de acceso que non se pode alcanzar pecha a conexión, e o panel volve ao disco. Unha clave secreta incorrecta pídese de novo. Sen ningunha credencial, Navigator indica que se dea unha clave de acceso ou que se configure unha en `~/.aws`.
