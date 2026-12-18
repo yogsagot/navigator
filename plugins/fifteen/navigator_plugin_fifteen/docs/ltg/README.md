@@ -17,13 +17,13 @@ sajaukumu var atrysynuot.
 | Tausteņs | Kū dora |
 |---|---|
 | `F2` | Jauna spēle |
-| `F4` | Rekordi |
+| `F4` | Lobuokī rezultati |
 | `F5` | Īstateišona |
 | `Esc` | Aiztaisa lūgu |
 
 Tys pats ir lūga izvieļnē *Spēle* i juo lobuo klikšķa izvieļnē.
 
-## Rekordi
+## Lobuokī rezultati
 
 Kotram laukuma lelumam teik glabuotys desmit lobuokuos spēlis: vyspyrms tuos ar vysmozuok guojīnu, blokus laiks.
 Spēle, kas ir pītīkami loba sarokstam, prosa jiusu vuordu.

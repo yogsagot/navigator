@@ -18,13 +18,13 @@ kurį sumaišymą galima išspręsti.
 | Klavišas | Ką daro |
 |---|---|
 | `F2` | Naujas žaidimas |
-| `F4` | Rekordai |
+| `F4` | Geriausi rezultatai |
 | `F5` | Nustatymai |
 | `Esc` | Uždaro langą |
 
 Tas pats yra lango meniu *Žaidimas* ir jo dešiniojo spustelėjimo meniu.
 
-## Rekordai
+## Geriausi rezultatai
 
 Kiekvienam lentos dydžiui saugoma dešimt geriausių žaidimų: pirmiausia su mažiausiai ėjimų, šalia – laikas. Žaidimas,
 pakankamai geras patekti į sąrašą, paprašo jūsų vardo.

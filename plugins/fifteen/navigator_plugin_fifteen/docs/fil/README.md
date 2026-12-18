@@ -1,7 +1,7 @@
-# Fifteen puzzle
+# Palaisipang labinlima
 
 Ang sliding tile puzzle: mga may-numerong tile sa isang parisukat na may isang puwang, na kailangang i-slide pabalik
-sa ayos, ang 1 sa kaliwang itaas at ang puwang sa kanang ibaba. Piliin ang `≡ > Mga laro > Fifteen puzzle`.
+sa ayos, ang 1 sa kaliwang itaas at ang puwang sa kanang ibaba. Piliin ang `≡ > Mga laro > Palaisipang labinlima`.
 
 ## Paglalaro
 
@@ -30,5 +30,5 @@ ang oras. Hihingin ang pangalan mo kapag sapat ang galing ng laro para sa listah
 
 ## Ayusin
 
-Ang laki ng board: 3 × 3 (walong tile), 4 × 4 (ang klasikong fifteen), 5 × 5 o 6 × 6. Nagsisimula ang OK ng bagong
+Ang laki ng board: 3 × 3 (walong tile), 4 × 4 (ang klasikong labinlima), 5 × 5 o 6 × 6. Nagsisimula ang OK ng bagong
 laro sa laking iyon. Itinatago ito sa `navigator.ini` bilang `size` sa ilalim ng `[plugin_fifteen]`.

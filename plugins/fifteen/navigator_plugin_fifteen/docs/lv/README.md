@@ -17,13 +17,13 @@ sajaukumu var atrisināt.
 | Taustiņš | Ko tas dara |
 |---|---|
 | `F2` | Jauna spēle |
-| `F4` | Rekordi |
+| `F4` | Labākie rezultāti |
 | `F5` | Iestatīšana |
 | `Esc` | Aizver logu |
 
 Tas pats ir loga izvēlnē *Spēle* un tā labā klikšķa izvēlnē.
 
-## Rekordi
+## Labākie rezultāti
 
 Katram laukuma izmēram tiek glabātas desmit labākās spēles: vispirms tās ar vismazāk gājieniem, blakus tām laiks.
 Spēle, kas ir pietiekami laba sarakstam, prasa jūsu vārdu.

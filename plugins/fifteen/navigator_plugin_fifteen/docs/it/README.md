@@ -30,5 +30,5 @@ accanto. Una partita abbastanza buona per l'elenco ti chiede il nome.
 
 ## Impostazioni
 
-La dimensione della tavola: 3 × 3 (otto pezzi), 4 × 4 (il classico quindici), 5 × 5 o 6 × 6. OK avvia una nuova
+La dimensione della tavola: 3 × 3 (otto tessere), 4 × 4 (il classico quindici), 5 × 5 o 6 × 6. OK avvia una nuova
 partita con quella dimensione. È conservata in `navigator.ini` come `size` sotto `[plugin_fifteen]`.

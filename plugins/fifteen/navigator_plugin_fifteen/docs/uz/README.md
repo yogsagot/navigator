@@ -17,13 +17,13 @@ boʻlganingizda toʻxtab turadi. Har qanday aralashtirishni yechish mumkin.
 | Tugma | Nima qiladi |
 |---|---|
 | `F2` | Yangi oʻyin |
-| `F4` | Eng yaxshilar roʻyxati |
+| `F4` | Eng yaxshi natijalar |
 | `F5` | Sozlash |
 | `Esc` | Oynani yopish |
 
 Shular oynaning *Oʻyin* menyusida va sichqonchaning oʻng tugmasi menyusida ham bor.
 
-## Eng yaxshilar
+## Eng yaxshi natijalar
 
 Taxtaning har bir oʻlchami uchun oʻnta eng yaxshi oʻyin saqlanadi: avval eng kam yurishlilari, yonida vaqti.
 Roʻyxatga kirishga yetarlicha yaxshi oʻyin ismingizni soʻraydi.
